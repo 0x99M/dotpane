@@ -1,0 +1,182 @@
+{
+  "storage": {
+    "ws:": "5f1e2d3c4b5a69788a9b0c1d"
+  },
+  "responses": [
+    {
+      "match": ["api.zenhub.com/public/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "workspace": {
+            "id": "5f1e2d3c4b5a69788a9b0c1d",
+            "name": "Example Product",
+            "pipelinesConnection": {
+              "nodes": [
+                {
+                  "id": "Z2lkOi8vcmFwdG9yL1BpcGVsaW5lLzEwMDAwMQ",
+                  "name": "New Issues",
+                  "issues": {
+                    "nodes": [
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwMQ",
+                        "number": 412,
+                        "title": "Search results flicker on slow networks",
+                        "pullRequest": false,
+                        "estimate": null,
+                        "repository": {
+                          "name": "web-app"
+                        },
+                        "labels": {
+                          "nodes": [
+                            {
+                              "name": "bug",
+                              "color": "d73a4a"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwMg",
+                        "number": 409,
+                        "title": "Export to CSV drops the last row",
+                        "pullRequest": false,
+                        "estimate": null,
+                        "repository": {
+                          "name": "api"
+                        },
+                        "labels": {
+                          "nodes": []
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "Z2lkOi8vcmFwdG9yL1BpcGVsaW5lLzEwMDAwMg",
+                  "name": "Backlog",
+                  "issues": {
+                    "nodes": [
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwMw",
+                        "number": 388,
+                        "title": "Team billing page",
+                        "pullRequest": false,
+                        "estimate": {
+                          "value": 8
+                        },
+                        "repository": {
+                          "name": "web-app"
+                        },
+                        "labels": {
+                          "nodes": [
+                            {
+                              "name": "feature",
+                              "color": "a2eeef"
+                            },
+                            {
+                              "name": "billing",
+                              "color": "0e8a16"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwNA",
+                        "number": 395,
+                        "title": "Rate limit the public endpoints",
+                        "pullRequest": false,
+                        "estimate": {
+                          "value": 5
+                        },
+                        "repository": {
+                          "name": "api"
+                        },
+                        "labels": {
+                          "nodes": []
+                        }
+                      },
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwNQ",
+                        "number": 401,
+                        "title": "Dark mode for the dashboard",
+                        "pullRequest": false,
+                        "estimate": {
+                          "value": 3
+                        },
+                        "repository": {
+                          "name": "web-app"
+                        },
+                        "labels": {
+                          "nodes": []
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "Z2lkOi8vcmFwdG9yL1BpcGVsaW5lLzEwMDAwMw",
+                  "name": "In Progress",
+                  "issues": {
+                    "nodes": [
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwNg",
+                        "number": 377,
+                        "title": "Move uploads to signed URLs",
+                        "pullRequest": false,
+                        "estimate": {
+                          "value": 5
+                        },
+                        "repository": {
+                          "name": "api"
+                        },
+                        "labels": {
+                          "nodes": [
+                            {
+                              "name": "security",
+                              "color": "b60205"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "Z2lkOi8vcmFwdG9yL1BpcGVsaW5lLzEwMDAwNA",
+                  "name": "Review/QA",
+                  "issues": {
+                    "nodes": [
+                      {
+                        "id": "Z2lkOi8vcmFwdG9yL0lzc3VlLzUwMDAwNw",
+                        "number": 415,
+                        "title": "Fix timezone in weekly report",
+                        "pullRequest": true,
+                        "estimate": {
+                          "value": 2
+                        },
+                        "repository": {
+                          "name": "api"
+                        },
+                        "labels": {
+                          "nodes": []
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "Z2lkOi8vcmFwdG9yL1BpcGVsaW5lLzEwMDAwNQ",
+                  "name": "Done",
+                  "issues": {
+                    "nodes": []
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

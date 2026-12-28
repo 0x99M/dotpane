@@ -1,0 +1,25 @@
+{
+  "name": "YNAB budget",
+  "description": "This month in your YNAB plan: what is Ready to Assign and what is left in each category, with how much of each assignment is already spent. Uses your own YNAB personal access token.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "plan": {
+      "type": "string",
+      "label": "Plan id (last-used picks the plan you opened last)",
+      "default": "last-used"
+    },
+    "hideEmpty": {
+      "type": "boolean",
+      "label": "Hide categories with nothing assigned, spent or left",
+      "default": true
+    }
+  },
+  "secrets": {
+    "YNAB_TOKEN": {
+      "label": "YNAB personal access token (Account settings → Developer settings)",
+      "hosts": ["api.ynab.com"],
+      "required": true
+    }
+  },
+  "network": ["api.ynab.com"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "One-rep max",
+  "description": "Type the weight you lifted and how many reps you did, and see your estimated one-rep max by the Epley formula, with the Brzycki formula alongside. Kilograms or pounds.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "unit": { "type": "select", "label": "Unit", "options": ["kg", "lb"], "default": "kg" },
+    "weight": {
+      "type": "number",
+      "label": "Starting weight",
+      "default": 100,
+      "min": 1,
+      "max": 1000
+    },
+    "reps": { "type": "number", "label": "Starting reps", "default": 5, "min": 1, "max": 12 }
+  }
+}

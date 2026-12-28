@@ -1,0 +1,13 @@
+{
+  "name": "PandaDoc to sign",
+  "description": "PandaDoc documents sent out and still waiting for a signature: whether the recipient opened them, how long they have waited and when they expire.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "PANDADOC_KEY": {
+      "label": "PandaDoc API key",
+      "hosts": ["api.pandadoc.com"],
+      "required": true
+    }
+  },
+  "network": ["api.pandadoc.com"]
+}

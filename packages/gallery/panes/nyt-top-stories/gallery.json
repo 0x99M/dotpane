@@ -1,0 +1,20 @@
+{
+  "order": 918,
+  "summary": "The New York Times top stories for a section, with abstracts and bylines, on your own key.",
+  "tags": ["news", "nyt", "reading", "headlines"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Create a free key at developer.nytimes.com with the Top Stories API enabled and bind it to the pane. It is sent as a placeholder and filled in on the server."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the Top Stories API for the section in its settings. That is 96 calls a day, well inside the NYT's 500 a day."
+    },
+    {
+      "head": "Show.",
+      "text": "Each story has its kicker or section, the headline linking to nytimes.com, the abstract, the byline and how long ago it was published."
+    }
+  ]
+}

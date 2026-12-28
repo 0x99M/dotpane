@@ -1,0 +1,426 @@
+{
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=AAPL"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-01-28",
+            "epsActual": null,
+            "epsEstimate": 2.6731,
+            "hour": "amc",
+            "quarter": 1,
+            "revenueActual": null,
+            "revenueEstimate": 138242000000,
+            "symbol": "AAPL",
+            "year": 2027
+          },
+          {
+            "date": "2026-10-29",
+            "epsActual": 1.85,
+            "epsEstimate": 1.7708,
+            "hour": "amc",
+            "quarter": 4,
+            "revenueActual": 102466000000,
+            "revenueEstimate": 101652000000,
+            "symbol": "AAPL",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=MSFT"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-01-27",
+            "epsActual": null,
+            "epsEstimate": 3.9214,
+            "hour": "amc",
+            "quarter": 2,
+            "revenueActual": null,
+            "revenueEstimate": 80391500000,
+            "symbol": "MSFT",
+            "year": 2027
+          },
+          {
+            "date": "2026-10-28",
+            "epsActual": 4.13,
+            "epsEstimate": 3.6735,
+            "hour": "amc",
+            "quarter": 1,
+            "revenueActual": 77673000000,
+            "revenueEstimate": 75387000000,
+            "symbol": "MSFT",
+            "year": 2027
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=NVDA"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2026-11-19",
+            "epsActual": null,
+            "epsEstimate": 1.2496,
+            "hour": "amc",
+            "quarter": 3,
+            "revenueActual": null,
+            "revenueEstimate": 54912330000,
+            "symbol": "NVDA",
+            "year": 2027
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=AMZN"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-02-04",
+            "epsActual": null,
+            "epsEstimate": 1.9542,
+            "hour": "amc",
+            "quarter": 4,
+            "revenueActual": null,
+            "revenueEstimate": 211780000000,
+            "symbol": "AMZN",
+            "year": 2026
+          },
+          {
+            "date": "2026-10-30",
+            "epsActual": 1.95,
+            "epsEstimate": 1.5749,
+            "hour": "amc",
+            "quarter": 3,
+            "revenueActual": 180169000000,
+            "revenueEstimate": 177820000000,
+            "symbol": "AMZN",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=GOOGL"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-02-02",
+            "epsActual": null,
+            "epsEstimate": 2.6105,
+            "hour": "amc",
+            "quarter": 4,
+            "revenueActual": null,
+            "revenueEstimate": 111920000000,
+            "symbol": "GOOGL",
+            "year": 2026
+          },
+          {
+            "date": "2026-10-28",
+            "epsActual": 2.87,
+            "epsEstimate": 2.2869,
+            "hour": "amc",
+            "quarter": 3,
+            "revenueActual": 102346000000,
+            "revenueEstimate": 99886000000,
+            "symbol": "GOOGL",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=META"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2026-10-29",
+            "epsActual": 1.05,
+            "epsEstimate": 6.7108,
+            "hour": "amc",
+            "quarter": 3,
+            "revenueActual": 51242000000,
+            "revenueEstimate": 49529000000,
+            "symbol": "META",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=AAPL"],
+      "json": [
+        {
+          "actual": 1.85,
+          "estimate": 1.7708,
+          "period": "2026-09-30",
+          "quarter": 4,
+          "surprise": 0.0792,
+          "surprisePercent": 4.4726,
+          "symbol": "AAPL",
+          "year": 2026
+        },
+        {
+          "actual": 1.57,
+          "estimate": 1.4344,
+          "period": "2026-06-30",
+          "quarter": 3,
+          "surprise": 0.1356,
+          "surprisePercent": 9.4535,
+          "symbol": "AAPL",
+          "year": 2026
+        },
+        {
+          "actual": 1.65,
+          "estimate": 1.6253,
+          "period": "2026-03-31",
+          "quarter": 2,
+          "surprise": 0.0247,
+          "surprisePercent": 1.5197,
+          "symbol": "AAPL",
+          "year": 2026
+        },
+        {
+          "actual": 2.4,
+          "estimate": 2.3507,
+          "period": "2025-12-31",
+          "quarter": 1,
+          "surprise": 0.0493,
+          "surprisePercent": 2.0972,
+          "symbol": "AAPL",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=MSFT"],
+      "json": [
+        {
+          "actual": 4.13,
+          "estimate": 3.6735,
+          "period": "2026-09-30",
+          "quarter": 1,
+          "surprise": 0.4565,
+          "surprisePercent": 12.4269,
+          "symbol": "MSFT",
+          "year": 2027
+        },
+        {
+          "actual": 3.65,
+          "estimate": 3.3729,
+          "period": "2026-06-30",
+          "quarter": 4,
+          "surprise": 0.2771,
+          "surprisePercent": 8.2155,
+          "symbol": "MSFT",
+          "year": 2026
+        },
+        {
+          "actual": 3.46,
+          "estimate": 3.2211,
+          "period": "2026-03-31",
+          "quarter": 3,
+          "surprise": 0.2389,
+          "surprisePercent": 7.4167,
+          "symbol": "MSFT",
+          "year": 2026
+        },
+        {
+          "actual": 3.23,
+          "estimate": 3.1131,
+          "period": "2025-12-31",
+          "quarter": 2,
+          "surprise": 0.1169,
+          "surprisePercent": 3.7551,
+          "symbol": "MSFT",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=NVDA"],
+      "json": [
+        {
+          "actual": 1.05,
+          "estimate": 1.0123,
+          "period": "2026-07-31",
+          "quarter": 2,
+          "surprise": 0.0377,
+          "surprisePercent": 3.7242,
+          "symbol": "NVDA",
+          "year": 2027
+        },
+        {
+          "actual": 0.81,
+          "estimate": 0.7517,
+          "period": "2026-04-30",
+          "quarter": 1,
+          "surprise": 0.0583,
+          "surprisePercent": 7.7558,
+          "symbol": "NVDA",
+          "year": 2027
+        },
+        {
+          "actual": 0.89,
+          "estimate": 0.8466,
+          "period": "2026-01-31",
+          "quarter": 4,
+          "surprise": 0.0434,
+          "surprisePercent": 5.1264,
+          "symbol": "NVDA",
+          "year": 2026
+        },
+        {
+          "actual": 0.81,
+          "estimate": 0.7543,
+          "period": "2025-10-31",
+          "quarter": 3,
+          "surprise": 0.0557,
+          "surprisePercent": 7.3843,
+          "symbol": "NVDA",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=AMZN"],
+      "json": [
+        {
+          "actual": 1.95,
+          "estimate": 1.5749,
+          "period": "2026-09-30",
+          "quarter": 3,
+          "surprise": 0.3751,
+          "surprisePercent": 23.8174,
+          "symbol": "AMZN",
+          "year": 2026
+        },
+        {
+          "actual": 1.68,
+          "estimate": 1.3291,
+          "period": "2026-06-30",
+          "quarter": 2,
+          "surprise": 0.3509,
+          "surprisePercent": 26.4013,
+          "symbol": "AMZN",
+          "year": 2026
+        },
+        {
+          "actual": 1.59,
+          "estimate": 1.3612,
+          "period": "2026-03-31",
+          "quarter": 1,
+          "surprise": 0.2288,
+          "surprisePercent": 16.8087,
+          "symbol": "AMZN",
+          "year": 2026
+        },
+        {
+          "actual": 1.86,
+          "estimate": 1.4862,
+          "period": "2025-12-31",
+          "quarter": 4,
+          "surprise": 0.3738,
+          "surprisePercent": 25.1514,
+          "symbol": "AMZN",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=GOOGL"],
+      "json": [
+        {
+          "actual": 2.87,
+          "estimate": 2.2869,
+          "period": "2026-09-30",
+          "quarter": 3,
+          "surprise": 0.5831,
+          "surprisePercent": 25.4974,
+          "symbol": "GOOGL",
+          "year": 2026
+        },
+        {
+          "actual": 2.31,
+          "estimate": 2.1772,
+          "period": "2026-06-30",
+          "quarter": 2,
+          "surprise": 0.1328,
+          "surprisePercent": 6.0996,
+          "symbol": "GOOGL",
+          "year": 2026
+        },
+        {
+          "actual": 2.81,
+          "estimate": 2.0116,
+          "period": "2026-03-31",
+          "quarter": 1,
+          "surprise": 0.7984,
+          "surprisePercent": 39.6898,
+          "symbol": "GOOGL",
+          "year": 2026
+        },
+        {
+          "actual": 2.15,
+          "estimate": 2.1298,
+          "period": "2025-12-31",
+          "quarter": 4,
+          "surprise": 0.0202,
+          "surprisePercent": 0.9484,
+          "symbol": "GOOGL",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/earnings?symbol=META"],
+      "json": [
+        {
+          "actual": 1.05,
+          "estimate": 6.7108,
+          "period": "2026-09-30",
+          "quarter": 3,
+          "surprise": -5.6608,
+          "surprisePercent": -84.3536,
+          "symbol": "META",
+          "year": 2026
+        },
+        {
+          "actual": 7.14,
+          "estimate": 5.8665,
+          "period": "2026-06-30",
+          "quarter": 2,
+          "surprise": 1.2735,
+          "surprisePercent": 21.7083,
+          "symbol": "META",
+          "year": 2026
+        },
+        {
+          "actual": 6.43,
+          "estimate": 5.2779,
+          "period": "2026-03-31",
+          "quarter": 1,
+          "surprise": 1.1521,
+          "surprisePercent": 21.8288,
+          "symbol": "META",
+          "year": 2026
+        },
+        {
+          "actual": 8.02,
+          "estimate": 6.7656,
+          "period": "2025-12-31",
+          "quarter": 4,
+          "surprise": 1.2544,
+          "surprisePercent": 18.5409,
+          "symbol": "META",
+          "year": 2025
+        }
+      ]
+    }
+  ]
+}

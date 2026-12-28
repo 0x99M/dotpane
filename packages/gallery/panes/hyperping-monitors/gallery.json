@@ -1,0 +1,22 @@
+{
+  "order": 3318,
+  "plan": "pro",
+  "summary": "Your Hyperping monitors, up or down, with expiring certificates and domains flagged.",
+  "note": "Hyperping’s API is on its paid plans; a key from a free plan won’t work.",
+  "tags": ["hyperping", "uptime", "monitoring", "devops", "status", "ssl"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Hyperping for your project's monitors, with your API token as a placeholder the server fills in."
+    },
+    {
+      "head": "Sort.",
+      "text": "Monitors that are down come first, then up, then paused. You can hide the healthy ones in settings."
+    },
+    {
+      "head": "Warn.",
+      "text": "Each row shows what the monitor checks and how often. A certificate or domain inside its alert window gets a warning note."
+    }
+  ]
+}

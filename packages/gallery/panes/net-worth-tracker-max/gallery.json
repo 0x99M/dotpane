@@ -1,0 +1,26 @@
+{
+  "order": 3909,
+  "plan": "max",
+  "extends": "net-worth-tracker",
+  "summary": "Accounts by category with a monthly history: net worth, assets and debts charted, and a CSV.",
+  "tags": ["finance", "money", "net-worth", "assets", "debts", "personal", "charts", "csv"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Accounts.",
+      "text": "Add each account with a category: cash, investments, retirement, property and vehicles on one side; mortgage, loans and cards on the other. Update amounts in place."
+    },
+    {
+      "head": "History.",
+      "text": "Each time you update, this month's totals are kept. Months build up a chart of net worth, assets and debts, and cards show the change this month and over a year."
+    },
+    {
+      "head": "Breakdown.",
+      "text": "Bars show each category and its share of what you own or owe, with the debt-to-assets ratio on top."
+    },
+    {
+      "head": "Export.",
+      "text": "The CSV link shows every month's totals as text to copy, made in your browser. Up to 60 months are kept in dash.storage; nothing is sent anywhere."
+    }
+  ]
+}

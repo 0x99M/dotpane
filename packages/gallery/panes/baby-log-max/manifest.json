@@ -1,0 +1,28 @@
+{
+  "name": "Baby day",
+  "description": "A baby log with a 24-hour timeline of feeds, sleeps and nappies for each day, charts of the last seven days with daily averages, every entry editable afterwards, and a CSV export. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "unit": {
+      "type": "select",
+      "label": "Bottle amounts in",
+      "options": ["ml", "oz"],
+      "default": "ml"
+    },
+    "bottle": {
+      "type": "number",
+      "label": "Usual bottle amount, in the unit above",
+      "default": 120,
+      "min": 1,
+      "max": 999
+    },
+    "days": {
+      "type": "number",
+      "label": "Days on the timeline",
+      "default": 7,
+      "min": 2,
+      "max": 14
+    }
+  },
+  "network": []
+}

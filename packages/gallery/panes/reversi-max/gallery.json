@@ -1,0 +1,26 @@
+{
+  "order": 4907,
+  "plan": "max",
+  "extends": "reversi",
+  "summary": "Reversi against a look-ahead computer with four levels, three board sizes, hints, undo, a lead chart and stats.",
+  "tags": ["fun", "games", "board-game", "strategy", "reversi", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Pick the computer's level, a 6×6, 8×8 or 10×10 board, and who starts: you, the computer, or each in turn."
+    },
+    {
+      "head": "Think.",
+      "text": "The computer runs an alpha-beta search over square weights and mobility, deepened step by step inside 0.14 seconds. Near the end, Hard and Expert count the final discs exactly."
+    },
+    {
+      "head": "Help.",
+      "text": "Hint runs the same search for you and marks the square it likes. Undo goes back to your last move. Keys: H, U and the arrows."
+    },
+    {
+      "head": "Review.",
+      "text": "The move list and a chart of the disc lead follow the game. Wins, losses, draws and your best margin per level are kept in dash.storage."
+    }
+  ]
+}

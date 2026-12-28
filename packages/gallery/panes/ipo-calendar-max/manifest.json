@@ -1,0 +1,35 @@
+{
+  "name": "IPO tracker",
+  "description": "US IPOs coming up, priced recently and newly filed, filtered by exchange and deal size, with how each recent IPO has done since: today's price against its IPO price on a chart, the average return and how many trade above their IPO price. From Finnhub with your free API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "daysAhead": { "type": "number", "label": "Days ahead", "default": 30, "min": 7, "max": 90 },
+    "daysBack": {
+      "type": "select",
+      "label": "Recent IPOs from the last",
+      "options": ["30 days", "90 days"],
+      "default": "90 days"
+    },
+    "exchange": {
+      "type": "select",
+      "label": "Exchange",
+      "options": ["All exchanges", "NASDAQ", "NYSE"],
+      "default": "All exchanges"
+    },
+    "minDeal": {
+      "type": "number",
+      "label": "Smallest deal size, in millions of dollars",
+      "default": 0,
+      "min": 0,
+      "max": 5000
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

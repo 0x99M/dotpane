@@ -1,0 +1,21 @@
+{
+  "order": 4720,
+  "plan": "pro",
+  "summary": "The anime series on Japanese TV this week, next episode first, with new shows marked.",
+  "tags": ["anime", "tv", "japan", "tvmaze", "schedule", "media"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane reads Japan's TV schedule for the next seven days from TVmaze's keyless API: seven calls, each cached for an hour."
+    },
+    {
+      "head": "Sort.",
+      "text": "It keeps the animated series, one row per show at its next episode, soonest first, in your time zone."
+    },
+    {
+      "head": "Mark.",
+      "text": "Shows that premiered in the last three months are marked New; a setting shows only those."
+    }
+  ]
+}

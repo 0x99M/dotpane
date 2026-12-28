@@ -1,0 +1,50 @@
+<div class="pane">
+  <header>
+    <strong id="place">Place</strong>
+    <span id="date"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile"><span>Sunrise</span><b id="rise">--:--</b></div>
+    <div class="tile"><span>Sunset</span><b id="set">--:--</b></div>
+    <div class="tile main"><span>Day length</span><b id="len">--</b><small id="diff"></small></div>
+    <div class="tile"><span>Solar noon</span><b id="noon">--:--</b><small id="peak"></small></div>
+  </div>
+  <p id="polar" role="status"></p>
+  <figure>
+    <svg
+      id="band"
+      viewBox="0 0 480 22"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Today from midnight to midnight: night, twilight, blue hour, golden hour and daylight"
+    ></svg>
+    <div class="hours" aria-hidden="true">
+      <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span>
+    </div>
+    <figcaption class="legend">
+      <span><i class="night"></i>Night</span>
+      <span><i class="nautical"></i>Twilight</span>
+      <span><i class="blue"></i>Blue hour</span>
+      <span><i class="golden"></i>Golden hour</span>
+      <span><i class="day"></i>Daylight</span>
+    </figcaption>
+  </figure>
+  <div class="cols">
+    <table>
+      <caption>
+        Twilight and the photographers' hours
+      </caption>
+      <tbody id="table"></tbody>
+    </table>
+    <figure class="yearfig">
+      <svg
+        id="year"
+        viewBox="0 0 300 124"
+        role="img"
+        aria-label="Day length through the year"
+      ></svg>
+      <figcaption id="extremes"></figcaption>
+    </figure>
+  </div>
+  <p id="warn" role="status"></p>
+</div>

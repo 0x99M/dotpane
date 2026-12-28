@@ -1,0 +1,14 @@
+{
+  "name": "Countdown timeline",
+  "description": "Several countdowns on one timeline, to the second. Yearly events such as birthdays roll on to their next date; one-off events count up once they have passed. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "rangeDays": {
+      "type": "number",
+      "label": "Days the timeline shows",
+      "default": 365,
+      "min": 7,
+      "max": 3650
+    }
+  }
+}

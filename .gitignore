@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+.cache/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+test-results/
+test-results-smoke/
+playwright-report/
+playwright-report-smoke/
+.DS_Store
+.vitest-reports/
+.drift-*/
+load-summary.md
+.next/
+next-env.d.ts
+.astro/
+# A link to apps/site/public/gallery for `next dev` (apps/web/scripts/pictures.ts).
+apps/web/public/pane-pictures

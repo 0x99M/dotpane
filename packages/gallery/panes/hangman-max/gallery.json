@@ -1,0 +1,26 @@
+{
+  "order": 4915,
+  "plan": "max",
+  "extends": "hangman",
+  "summary": "Word guessing with ten themed lists, your own words, three levels, hints, a friend's secret word and your record.",
+  "tags": ["fun", "games", "word-game", "puzzle", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a list.",
+      "text": "Ten themed lists of about 30 words each, all of them mixed, or your own words from the settings. The list and level can be changed in the pane too."
+    },
+    {
+      "head": "Pick a level.",
+      "text": "Easy gives you eight misses and shows the first and last letter, Normal six misses, Hard four misses and no hints."
+    },
+    {
+      "head": "Play a friend.",
+      "text": "Friend's word lets someone type a secret word, hidden as they type, for you to guess. Hint shows one letter for the cost of a miss."
+    },
+    {
+      "head": "Track it.",
+      "text": "Wins, games and best streak per list, your current streak and the last 20 words are kept in dash.storage."
+    }
+  ]
+}

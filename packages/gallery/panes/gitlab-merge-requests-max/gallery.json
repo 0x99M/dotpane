@@ -1,0 +1,22 @@
+{
+  "order": 1203,
+  "plan": "max",
+  "extends": "gitlab-merge-requests",
+  "summary": "Open merge requests across GitLab projects, with approvals, pipelines and quick filters.",
+  "tags": ["gitlab", "devops", "code-review", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GitLab GraphQL call reads the 20 oldest open merge requests of each project in the settings, with your token as a placeholder."
+    },
+    {
+      "head": "Read.",
+      "text": "For each it reads the approvals still needed, the state of the head pipeline, GitLab's merge status and whether it has conflicts."
+    },
+    {
+      "head": "Filter.",
+      "text": "Buttons narrow the list to what needs approval, has a failed pipeline, has conflicts or is ready to merge; the project chips narrow it to one project."
+    }
+  ]
+}

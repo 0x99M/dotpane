@@ -1,0 +1,30 @@
+{
+  "order": 2,
+  "component": "PaneDonut",
+  "tag": "data",
+  "name": "Traffic by source",
+  "summary": "Shares of a total, drawn in SVG.",
+  "intro": "A pane that asks Plausible for a site’s visitors by source every five minutes and draws each source’s share as a donut.",
+  "description": "A pane that reads a site’s visitors by source from the Plausible Stats API and draws the shares as an SVG donut. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": "Every 5 minutes",
+  "demoNote": "Running here on sample numbers; the real pane reads your site’s from Plausible.",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every five minutes the pane asks Plausible’s Stats API for visitors by source, with the API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Group.",
+      "text": "It keeps the four biggest sources and adds every other source together as Other."
+    },
+    {
+      "head": "Draw.",
+      "text": "Each share becomes an SVG circle whose dash covers that part of the ring, and the chart’s label lists every share for screen readers."
+    },
+    {
+      "head": "Pick.",
+      "text": "Choosing a source in the list thickens its slice and shows its share in the middle."
+    }
+  ],
+  "more": ["live-requests-chart", "sortable-table", "deploy-log"]
+}

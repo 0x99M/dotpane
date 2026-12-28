@@ -1,0 +1,14 @@
+{
+  "name": "Sea ice",
+  "description": "Today's Arctic or Antarctic sea ice extent from the NSIDC Sea Ice Index, how far it is from the 1981–2010 average for the date, and how it moved over the past week, with three weeks as a sparkline. No key needed.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "hemisphere": {
+      "type": "select",
+      "label": "Hemisphere",
+      "options": ["Arctic", "Antarctic"],
+      "default": "Arctic"
+    }
+  },
+  "network": ["nsidc.org"]
+}

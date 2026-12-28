@@ -1,0 +1,26 @@
+{
+  "order": 1711,
+  "plan": "max",
+  "extends": "plant-watering",
+  "summary": "Plant care with watering schedules by season, an overdue view and a watering history.",
+  "tags": ["plants", "garden", "home", "reminders", "watering", "history"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Seasons.",
+      "text": "Each plant gets a watering interval for spring, summer, autumn and winter. The pane uses the one for today's season, from the hemisphere in the pane settings."
+    },
+    {
+      "head": "Due.",
+      "text": "Due lists overdue plants first, then today's and the coming week's, grouped by room. Water all waters every plant that is due."
+    },
+    {
+      "head": "Plants.",
+      "text": "All shows each plant with its last eight weeks of watering and how often you really water it."
+    },
+    {
+      "head": "History.",
+      "text": "History lists every watering by day, so you can see what was done and undo a mistake. Kept in dash.storage."
+    }
+  ]
+}

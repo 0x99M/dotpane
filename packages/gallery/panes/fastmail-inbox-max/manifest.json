@@ -1,0 +1,20 @@
+{
+  "name": "Fastmail mail",
+  "description": "Your Fastmail mailboxes with their unread counts beside the newest messages of the one you pick, or of everything flagged, with buttons to mark read and to flag or unflag.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "mailboxes": {
+      "type": "string[]",
+      "label": "Mailboxes to list by name (empty: all of them)",
+      "default": []
+    }
+  },
+  "secrets": {
+    "FASTMAIL_TOKEN": {
+      "label": "Fastmail API token with Mail read-write access (Settings, Privacy & Security)",
+      "hosts": ["api.fastmail.com"],
+      "required": true
+    }
+  },
+  "network": ["api.fastmail.com"]
+}

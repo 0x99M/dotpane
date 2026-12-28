@@ -1,0 +1,838 @@
+{
+  "responses": [
+    {
+      "match": ["api.transferwise.com/v2/profiles"],
+      "json": [
+        {
+          "type": "PERSONAL",
+          "id": 14575282,
+          "publicId": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+          "userId": 9889627,
+          "address": {
+            "id": 36086782,
+            "addressFirstLine": "1 Example Street",
+            "city": "Bristol",
+            "countryIso2Code": "GB",
+            "countryIso3Code": "gbr",
+            "postCode": "BS1 0XX",
+            "stateCode": null
+          },
+          "email": "sarah.jenkins@example.com",
+          "createdAt": "2023-01-15T10:30:00",
+          "updatedAt": "2025-06-18T14:20:00",
+          "obfuscated": false,
+          "avatar": null,
+          "currentState": "VISIBLE",
+          "contactDetails": {
+            "email": "sarah.contact@example.com",
+            "phoneNumber": "+447700900123"
+          },
+          "firstName": "Sarah",
+          "lastName": "Jenkins",
+          "preferredName": "Sal",
+          "dateOfBirth": "1985-05-20",
+          "phoneNumber": "+447700900456",
+          "secondaryAddresses": [],
+          "fullName": "Sarah Jenkins"
+        },
+        {
+          "type": "BUSINESS",
+          "id": 14575283,
+          "publicId": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+          "userId": 9889627,
+          "email": "info@example.com",
+          "createdAt": "2023-02-01T09:00:00",
+          "updatedAt": "2025-06-18T14:20:00",
+          "currentState": "VISIBLE",
+          "businessName": "Example Studio Ltd",
+          "registrationNumber": "00000000",
+          "companyType": "LIMITED_COMPANY",
+          "companyRole": "OWNER",
+          "webpage": "https://www.example.com",
+          "fullName": "Example Studio Ltd"
+        }
+      ]
+    },
+    {
+      "match": ["api.transferwise.com/v4/profiles/14575282/balances"],
+      "json": [
+        {
+          "id": 200001,
+          "currency": "EUR",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "EUR"
+          },
+          "cashAmount": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "totalWorth": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200002,
+          "currency": "USD",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 1250.4,
+            "currency": "USD"
+          },
+          "reservedAmount": {
+            "value": 45.0,
+            "currency": "USD"
+          },
+          "cashAmount": {
+            "value": 1250.4,
+            "currency": "USD"
+          },
+          "totalWorth": {
+            "value": 1295.4,
+            "currency": "USD"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200003,
+          "currency": "GBP",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "GBP"
+          },
+          "cashAmount": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "totalWorth": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200004,
+          "currency": "EUR",
+          "type": "SAVINGS",
+          "name": "Holiday",
+          "icon": {
+            "type": "EMOJI",
+            "value": "🏖️"
+          },
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "EUR"
+          },
+          "cashAmount": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "totalWorth": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "match": ["api.transferwise.com/v1/profiles/14575282/activities"],
+      "json": {
+        "cursor": "MjAyNi0xMS0wMVQxMDowMDowMC4wMDBa",
+        "activities": [
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN0",
+            "type": "CARD_PAYMENT",
+            "resource": {
+              "type": "CARD_TRANSACTION",
+              "id": "343049"
+            },
+            "title": "<strong>Corner Café</strong>",
+            "description": "Spent by you",
+            "primaryAmount": "4.80 EUR",
+            "secondaryAmount": "",
+            "status": "IN_PROGRESS",
+            "createdOn": "__AGO_2h__",
+            "updatedOn": "__AGO_2h__"
+          },
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN1",
+            "type": "TRANSFER",
+            "resource": {
+              "type": "TRANSFER",
+              "id": "343050"
+            },
+            "title": "To <strong>Alex Morgan</strong>",
+            "description": "Sent by you",
+            "primaryAmount": "250 EUR",
+            "secondaryAmount": "",
+            "status": "COMPLETED",
+            "createdOn": "__AGO_20h__",
+            "updatedOn": "__AGO_20h__"
+          },
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN2",
+            "type": "BALANCE_DEPOSIT",
+            "resource": {
+              "type": "BALANCE_TRANSACTION",
+              "id": "343051"
+            },
+            "title": "<positive>Added</positive> to <strong>USD balance</strong>",
+            "description": "Received",
+            "primaryAmount": "<positive>+ 1,000 USD</positive>",
+            "secondaryAmount": "",
+            "status": "COMPLETED",
+            "createdOn": "__AGO_2d__",
+            "updatedOn": "__AGO_2d__"
+          },
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN3",
+            "type": "INTERBALANCE",
+            "resource": {
+              "type": "BALANCE_TRANSACTION",
+              "id": "343052"
+            },
+            "title": "Moved to <strong>Holiday</strong> jar",
+            "description": "Moved by you",
+            "primaryAmount": "200 EUR",
+            "secondaryAmount": "",
+            "status": "COMPLETED",
+            "createdOn": "__AGO_3d__",
+            "updatedOn": "__AGO_3d__"
+          },
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN4",
+            "type": "AUTO_CONVERSION",
+            "resource": {
+              "type": "BALANCE_TRANSACTION",
+              "id": "343053"
+            },
+            "title": "Converted <strong>GBP</strong> to <strong>EUR</strong>",
+            "description": "Auto conversion",
+            "primaryAmount": "57.02 EUR",
+            "secondaryAmount": "50 GBP",
+            "status": "COMPLETED",
+            "createdOn": "__AGO_5d__",
+            "updatedOn": "__AGO_5d__"
+          },
+          {
+            "id": "TU9ORVRBUllfQUNUSVZJVFk6OjE0NTU4OTk4OjpDQVJEX1RSQU5TQUNUSU9OOjozNDMwN5",
+            "type": "CARD_PAYMENT",
+            "resource": {
+              "type": "CARD_TRANSACTION",
+              "id": "343054"
+            },
+            "title": "<strikethrough><strong>Book Shop</strong></strikethrough>",
+            "description": "Payment cancelled",
+            "primaryAmount": "<strikethrough>18.20 GBP</strikethrough>",
+            "secondaryAmount": "",
+            "status": "CANCELLED",
+            "createdOn": "__AGO_6d__",
+            "updatedOn": "__AGO_6d__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.transferwise.com/v1/rates?source=EUR&target=USD&from="],
+      "json": [
+        {
+          "rate": 1.162,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-18T00:00:00+0000"
+        },
+        {
+          "rate": 1.16589,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-19T00:00:00+0000"
+        },
+        {
+          "rate": 1.16553,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-20T00:00:00+0000"
+        },
+        {
+          "rate": 1.16288,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-21T00:00:00+0000"
+        },
+        {
+          "rate": 1.16322,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-22T00:00:00+0000"
+        },
+        {
+          "rate": 1.16739,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-23T00:00:00+0000"
+        },
+        {
+          "rate": 1.17056,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-24T00:00:00+0000"
+        },
+        {
+          "rate": 1.16927,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-25T00:00:00+0000"
+        },
+        {
+          "rate": 1.1665,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-26T00:00:00+0000"
+        },
+        {
+          "rate": 1.16729,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-27T00:00:00+0000"
+        },
+        {
+          "rate": 1.17133,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-28T00:00:00+0000"
+        },
+        {
+          "rate": 1.17342,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-29T00:00:00+0000"
+        },
+        {
+          "rate": 1.17107,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-30T00:00:00+0000"
+        },
+        {
+          "rate": 1.16814,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-08-31T00:00:00+0000"
+        },
+        {
+          "rate": 1.16918,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-01T00:00:00+0000"
+        },
+        {
+          "rate": 1.17278,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-02T00:00:00+0000"
+        },
+        {
+          "rate": 1.17359,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-03T00:00:00+0000"
+        },
+        {
+          "rate": 1.17022,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-04T00:00:00+0000"
+        },
+        {
+          "rate": 1.16722,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-05T00:00:00+0000"
+        },
+        {
+          "rate": 1.16846,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-06T00:00:00+0000"
+        },
+        {
+          "rate": 1.17144,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-07T00:00:00+0000"
+        },
+        {
+          "rate": 1.17099,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-08T00:00:00+0000"
+        },
+        {
+          "rate": 1.16682,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-09T00:00:00+0000"
+        },
+        {
+          "rate": 1.16398,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-10T00:00:00+0000"
+        },
+        {
+          "rate": 1.16547,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-11T00:00:00+0000"
+        },
+        {
+          "rate": 1.16785,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-12T00:00:00+0000"
+        },
+        {
+          "rate": 1.16631,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-13T00:00:00+0000"
+        },
+        {
+          "rate": 1.16172,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-14T00:00:00+0000"
+        },
+        {
+          "rate": 1.15938,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-15T00:00:00+0000"
+        },
+        {
+          "rate": 1.16128,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-16T00:00:00+0000"
+        },
+        {
+          "rate": 1.16318,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-17T00:00:00+0000"
+        },
+        {
+          "rate": 1.16086,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-18T00:00:00+0000"
+        },
+        {
+          "rate": 1.15631,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-19T00:00:00+0000"
+        },
+        {
+          "rate": 1.15484,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-20T00:00:00+0000"
+        },
+        {
+          "rate": 1.1573,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-21T00:00:00+0000"
+        },
+        {
+          "rate": 1.15888,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-22T00:00:00+0000"
+        },
+        {
+          "rate": 1.15614,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-23T00:00:00+0000"
+        },
+        {
+          "rate": 1.15209,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-24T00:00:00+0000"
+        },
+        {
+          "rate": 1.15178,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-25T00:00:00+0000"
+        },
+        {
+          "rate": 1.1549,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-26T00:00:00+0000"
+        },
+        {
+          "rate": 1.15628,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-27T00:00:00+0000"
+        },
+        {
+          "rate": 1.15343,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-28T00:00:00+0000"
+        },
+        {
+          "rate": 1.15022,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-29T00:00:00+0000"
+        },
+        {
+          "rate": 1.15121,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-09-30T00:00:00+0000"
+        },
+        {
+          "rate": 1.15496,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-01T00:00:00+0000"
+        },
+        {
+          "rate": 1.15616,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-02T00:00:00+0000"
+        },
+        {
+          "rate": 1.15338,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-03T00:00:00+0000"
+        },
+        {
+          "rate": 1.15118,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-04T00:00:00+0000"
+        },
+        {
+          "rate": 1.15342,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-05T00:00:00+0000"
+        },
+        {
+          "rate": 1.1576,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-06T00:00:00+0000"
+        },
+        {
+          "rate": 1.15849,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-07T00:00:00+0000"
+        },
+        {
+          "rate": 1.15583,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-08T00:00:00+0000"
+        },
+        {
+          "rate": 1.15465,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-09T00:00:00+0000"
+        },
+        {
+          "rate": 1.1579,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-10T00:00:00+0000"
+        },
+        {
+          "rate": 1.16214,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-11T00:00:00+0000"
+        },
+        {
+          "rate": 1.16252,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-12T00:00:00+0000"
+        },
+        {
+          "rate": 1.1599,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-13T00:00:00+0000"
+        },
+        {
+          "rate": 1.15956,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-14T00:00:00+0000"
+        },
+        {
+          "rate": 1.16345,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-15T00:00:00+0000"
+        },
+        {
+          "rate": 1.16731,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-16T00:00:00+0000"
+        },
+        {
+          "rate": 1.16691,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-17T00:00:00+0000"
+        },
+        {
+          "rate": 1.1642,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-18T00:00:00+0000"
+        },
+        {
+          "rate": 1.16448,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-19T00:00:00+0000"
+        },
+        {
+          "rate": 1.16856,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-20T00:00:00+0000"
+        },
+        {
+          "rate": 1.17162,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-21T00:00:00+0000"
+        },
+        {
+          "rate": 1.17022,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-22T00:00:00+0000"
+        },
+        {
+          "rate": 1.16732,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-23T00:00:00+0000"
+        },
+        {
+          "rate": 1.16797,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-24T00:00:00+0000"
+        },
+        {
+          "rate": 1.17187,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-25T00:00:00+0000"
+        },
+        {
+          "rate": 1.1738,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-26T00:00:00+0000"
+        },
+        {
+          "rate": 1.17129,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-27T00:00:00+0000"
+        },
+        {
+          "rate": 1.16821,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-28T00:00:00+0000"
+        },
+        {
+          "rate": 1.16909,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-29T00:00:00+0000"
+        },
+        {
+          "rate": 1.17252,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-30T00:00:00+0000"
+        },
+        {
+          "rate": 1.17318,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-10-31T00:00:00+0000"
+        },
+        {
+          "rate": 1.16965,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-01T00:00:00+0000"
+        },
+        {
+          "rate": 1.16651,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-02T00:00:00+0000"
+        },
+        {
+          "rate": 1.16762,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-03T00:00:00+0000"
+        },
+        {
+          "rate": 1.17048,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-04T00:00:00+0000"
+        },
+        {
+          "rate": 1.1699,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-05T00:00:00+0000"
+        },
+        {
+          "rate": 1.16563,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-06T00:00:00+0000"
+        },
+        {
+          "rate": 1.16271,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-07T00:00:00+0000"
+        },
+        {
+          "rate": 1.16414,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-08T00:00:00+0000"
+        },
+        {
+          "rate": 1.16646,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-09T00:00:00+0000"
+        },
+        {
+          "rate": 1.16488,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-10T00:00:00+0000"
+        },
+        {
+          "rate": 1.16027,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-11T00:00:00+0000"
+        },
+        {
+          "rate": 1.15794,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-12T00:00:00+0000"
+        },
+        {
+          "rate": 1.15985,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-13T00:00:00+0000"
+        },
+        {
+          "rate": 1.16178,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-14T00:00:00+0000"
+        },
+        {
+          "rate": 1.15951,
+          "source": "EUR",
+          "target": "USD",
+          "time": "2026-11-15T00:00:00+0000"
+        }
+      ]
+    },
+    {
+      "match": ["api.transferwise.com/v1/rates?source=USD&target=EUR"],
+      "json": [
+        {
+          "rate": 0.8604,
+          "source": "USD",
+          "target": "EUR",
+          "time": "2026-11-16T06:00:02+0000"
+        }
+      ]
+    },
+    {
+      "match": ["api.transferwise.com/v1/rates?source=GBP&target=EUR"],
+      "json": [
+        {
+          "rate": 1.1403,
+          "source": "GBP",
+          "target": "EUR",
+          "time": "2026-11-16T06:00:02+0000"
+        }
+      ]
+    }
+  ]
+}

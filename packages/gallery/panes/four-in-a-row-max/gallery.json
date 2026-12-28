@@ -1,0 +1,26 @@
+{
+  "order": 1819,
+  "plan": "max",
+  "extends": "four-in-a-row",
+  "summary": "Four in a row against a look-ahead computer, with four levels, bigger boards, undo, hints and your record.",
+  "tags": ["fun", "games", "board-game", "strategy", "puzzle"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Pick the computer's level, a board from 6 by 5 to 9 by 7, and who starts: you, the computer, or each in turn."
+    },
+    {
+      "head": "Think.",
+      "text": "The computer searches the moves ahead with alpha-beta pruning, scoring every open line of four and favouring the middle. Harder levels look further, and each move takes under 0.2 seconds."
+    },
+    {
+      "head": "Help.",
+      "text": "Undo takes back your last move and the reply. Hint runs the same search for you and marks the column it likes. Keys: 1 to 9, arrows and Enter, U and H."
+    },
+    {
+      "head": "Record.",
+      "text": "Wins, losses and draws per level, and your last 30 games, are kept in dash.storage. Games where you used undo or a hint are marked."
+    }
+  ]
+}

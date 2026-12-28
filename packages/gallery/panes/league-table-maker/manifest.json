@@ -1,0 +1,28 @@
+{
+  "name": "League table maker",
+  "description": "Your own league table: list the teams, type each result as it comes in, and the table sorts itself by points, goal difference and goals scored.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "title": { "type": "string", "label": "League name", "default": "Sunday league" },
+    "teams": {
+      "type": "string[]",
+      "label": "Teams to start with",
+      "default": ["Rovers", "United", "Athletic", "City", "Wanderers", "Albion"]
+    },
+    "winPoints": {
+      "type": "number",
+      "label": "Points for a win",
+      "default": 3,
+      "min": 0,
+      "max": 10
+    },
+    "drawPoints": {
+      "type": "number",
+      "label": "Points for a draw",
+      "default": 1,
+      "min": 0,
+      "max": 10
+    }
+  },
+  "network": []
+}

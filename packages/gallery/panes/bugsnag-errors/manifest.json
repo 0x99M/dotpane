@@ -1,0 +1,32 @@
+{
+  "name": "BugSnag errors",
+  "description": "The open errors of one BugSnag project, most recently seen first, with each error's class, message, where it happened, how many events and users it hit and when it was last seen.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project name or ID (blank for your first project)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Where your BugSnag dashboard lives",
+      "options": ["app.bugsnag.com", "app.bugsnag.smartbear.com"],
+      "default": "app.bugsnag.com"
+    },
+    "sort": {
+      "type": "select",
+      "label": "Sort errors by",
+      "options": ["Last seen", "Events", "Users"],
+      "default": "Last seen"
+    }
+  },
+  "secrets": {
+    "BUGSNAG_TOKEN": {
+      "label": "BugSnag personal auth token",
+      "hosts": ["api.bugsnag.com", "api.bugsnag.smartbear.com"],
+      "required": true
+    }
+  },
+  "network": ["api.bugsnag.com", "api.bugsnag.smartbear.com"]
+}

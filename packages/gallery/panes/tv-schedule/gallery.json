@@ -1,0 +1,21 @@
+{
+  "order": 4702,
+  "plan": "pro",
+  "summary": "Tonight's TV schedule for a country: time, show, channel and episode, from TVmaze.",
+  "tags": ["tv", "schedule", "tvmaze", "media", "entertainment"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks TVmaze's keyless API for today's schedule in the country in its settings. Answers are cached for 30 minutes."
+    },
+    {
+      "head": "Filter.",
+      "text": "It keeps the evening (from 6 pm by default, or the whole day) and sorts by time. Times are local to the country's channels."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the time, the show, the channel and the season and episode, with whatever is on right now highlighted."
+    }
+  ]
+}

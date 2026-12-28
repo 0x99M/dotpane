@@ -1,0 +1,40 @@
+{
+  "name": "Podcast charts worldwide",
+  "description": "Apple Podcasts top charts for up to six countries side by side, overall or in one of 19 genres. Select a show to see its rank in every country, its newest episode and its description. No key needed.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "countries": {
+      "type": "string[]",
+      "label": "Country codes, up to six (such as us, gb, ca, au)",
+      "default": ["us", "gb", "ca", "au"]
+    },
+    "genre": {
+      "type": "select",
+      "label": "Genre",
+      "options": [
+        "All podcasts",
+        "Arts",
+        "Business",
+        "Comedy",
+        "Education",
+        "Fiction",
+        "Government",
+        "Health & Fitness",
+        "History",
+        "Kids & Family",
+        "Leisure",
+        "Music",
+        "News",
+        "Religion & Spirituality",
+        "Science",
+        "Society & Culture",
+        "Sports",
+        "Technology",
+        "True Crime",
+        "TV & Film"
+      ],
+      "default": "All podcasts"
+    }
+  },
+  "network": ["itunes.apple.com"]
+}

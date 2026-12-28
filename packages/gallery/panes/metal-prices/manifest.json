@@ -1,0 +1,40 @@
+{
+  "name": "Metal prices",
+  "description": "Spot prices of gold, silver, platinum and palladium in your currency, per troy ounce, gram or kilogram, from the free gold-api.com price API. No key needed.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "US dollar (USD)",
+        "Euro (EUR)",
+        "British pound (GBP)",
+        "Swiss franc (CHF)",
+        "Japanese yen (JPY)",
+        "Canadian dollar (CAD)",
+        "Australian dollar (AUD)",
+        "New Zealand dollar (NZD)",
+        "Chinese yuan (CNY)",
+        "Hong Kong dollar (HKD)",
+        "Singapore dollar (SGD)",
+        "Indian rupee (INR)",
+        "South Korean won (KRW)",
+        "Swedish krona (SEK)",
+        "Norwegian krone (NOK)",
+        "Danish krone (DKK)",
+        "Mexican peso (MXN)",
+        "Brazilian real (BRL)",
+        "South African rand (ZAR)"
+      ],
+      "default": "US dollar (USD)"
+    },
+    "unit": {
+      "type": "select",
+      "label": "Price per",
+      "options": ["Troy ounce", "Gram", "Kilogram"],
+      "default": "Troy ounce"
+    }
+  },
+  "network": ["api.gold-api.com"]
+}

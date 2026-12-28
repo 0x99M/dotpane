@@ -1,0 +1,22 @@
+{
+  "order": 605,
+  "plan": "max",
+  "extends": "lemon-squeezy-sales",
+  "summary": "Thirty days of Lemon Squeezy revenue per day, top products, refunds and active subscriptions.",
+  "tags": ["lemon-squeezy", "payments", "revenue", "sales", "subscriptions"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes the pane reads your Lemon Squeezy orders, newest first and 100 at a time, back to 30 days ago, with your API key as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "Each day's revenue, less refunds, becomes a bar; today's is the lime one. Products are ranked by what they brought in."
+    },
+    {
+      "head": "Count.",
+      "text": "Refunded and partly refunded orders are counted with the amount given back, and one more call counts your active subscriptions."
+    }
+  ]
+}

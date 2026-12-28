@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <strong>News desk</strong>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-tab="Market">
+        Market <span id="unreadMarket" class="count"></span>
+      </button>
+      <button type="button" data-tab="Watchlist">
+        Watchlist <span id="unreadWatchlist" class="count"></span>
+      </button>
+    </div>
+  </header>
+  <div id="cats" class="chips" role="group" aria-label="Market category">
+    <button type="button" data-cat="general">General</button>
+    <button type="button" data-cat="forex">Forex</button>
+    <button type="button" data-cat="crypto">Crypto</button>
+    <button type="button" data-cat="merger">Mergers</button>
+  </div>
+  <div class="tools">
+    <label class="search">
+      <span class="sr">Keyword</span>
+      <input id="q" type="search" placeholder="Filter by keyword" autocomplete="off" />
+    </label>
+    <label>
+      <span class="sr">Source</span>
+      <select id="source"></select>
+    </label>
+    <label class="check"><input id="unread" type="checkbox" /> Unread</label>
+    <button id="markAll" type="button">Mark all read</button>
+  </div>
+  <ul id="list" aria-label="Headlines"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

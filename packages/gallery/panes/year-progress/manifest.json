@@ -1,0 +1,19 @@
+{
+  "name": "Year progress",
+  "description": "How much of this year has passed, as a percentage and a bar, with the days left and today's progress.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "decimals": {
+      "type": "number",
+      "label": "Decimal places in the percentage",
+      "default": 1,
+      "min": 0,
+      "max": 4
+    },
+    "showToday": {
+      "type": "boolean",
+      "label": "Show today's progress",
+      "default": true
+    }
+  }
+}

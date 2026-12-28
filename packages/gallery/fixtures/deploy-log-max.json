@@ -1,0 +1,24 @@
+{
+  "responses": [
+    {
+      "match": ["api.example.com/deploys/latest/log", "service=api"],
+      "json": {
+        "build": "b-214",
+        "status": "failed",
+        "started_at": "__AGO_6m__",
+        "lines": [
+          "$ pnpm install --frozen-lockfile",
+          "Lockfile is up to date, resolution step is skipped",
+          "WARN deprecated inflight@1.0.6: This module is not supported",
+          "✓ Dependencies installed",
+          "$ pnpm build",
+          "Compiling 214 files",
+          "src/routes/users.ts(42,7): error TS2322: Type 'string' is not assignable to type 'number'.",
+          "Build failed with 1 error"
+        ],
+        "next": 8,
+        "finished": true
+      }
+    }
+  ]
+}

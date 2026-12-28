@@ -1,0 +1,21 @@
+{
+  "order": 2114,
+  "plan": "pro",
+  "summary": "US debt to the penny, its daily and yearly change, and the average rate on marketable debt.",
+  "tags": ["finance", "economy", "government", "treasury", "debt", "interest-rates"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the US Treasury's Fiscal Data API, which is public and needs no key, for the last year of Debt to the Penny reports. Answers are cached for an hour."
+    },
+    {
+      "head": "Compare.",
+      "text": "The newest total is compared with the report before it and with the one closest to a year earlier. A bar splits it into debt held by the public and intragovernmental holdings."
+    },
+    {
+      "head": "Rate.",
+      "text": "A second call reads the average interest rate on all marketable Treasury securities for the latest month and the month before."
+    }
+  ]
+}

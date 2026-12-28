@@ -1,0 +1,20 @@
+{
+  "name": "Grid mix",
+  "description": "A power grid's last 24 hours from Electricity Maps with your own API key: carbon intensity hour by hour with the renewable share behind it, and for any hour the mix of sources, the fossil-free and renewable shares and the imports by neighbour.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "zone": {
+      "type": "string",
+      "label": "Electricity Maps zone, such as DE, FR, GB or US-CAL-CISO",
+      "default": "DE"
+    }
+  },
+  "secrets": {
+    "ELECTRICITY_MAPS_TOKEN": {
+      "label": "Electricity Maps API token (the free tier works for your own use)",
+      "hosts": ["api.electricitymap.org"],
+      "required": true
+    }
+  },
+  "network": ["api.electricitymap.org"]
+}

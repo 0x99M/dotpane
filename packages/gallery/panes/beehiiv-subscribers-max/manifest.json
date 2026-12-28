@@ -1,0 +1,26 @@
+{
+  "name": "beehiiv growth",
+  "description": "Your beehiiv newsletter in depth: active, free and premium subscribers, sign-ups per day for 30 days, the change in active subscribers, and your latest posts with their open and click rates.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "publicationId": {
+      "type": "string",
+      "label": "Publication ID (Settings → API, starts with pub_)",
+      "default": ""
+    },
+    "days": {
+      "type": "select",
+      "label": "Days in the chart",
+      "options": ["14 days", "30 days"],
+      "default": "30 days"
+    }
+  },
+  "secrets": {
+    "BEEHIIV_KEY": {
+      "label": "beehiiv API key",
+      "hosts": ["api.beehiiv.com"],
+      "required": true
+    }
+  },
+  "network": ["api.beehiiv.com"]
+}

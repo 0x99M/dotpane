@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <strong>Healthchecks log</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Checks"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" class="msg"></p>
+      <h3 id="uptime-label">Last 30 days</h3>
+      <svg id="timeline" class="timeline" role="img" aria-label="Up and down over 30 days"></svg>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="pings" aria-selected="true">Pings</button>
+        <button type="button" role="tab" data-tab="flips" aria-selected="false">
+          Status changes
+        </button>
+      </div>
+      <ul id="rows" class="events" role="tabpanel"></ul>
+      <p id="actions" class="actions"></p>
+      <p id="note" class="msg" role="status"></p>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

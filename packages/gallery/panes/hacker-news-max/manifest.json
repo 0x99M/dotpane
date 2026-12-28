@@ -1,0 +1,26 @@
+{
+  "name": "Hacker News reader",
+  "description": "Hacker News with Top, New, Best, Ask and Show tabs, your keywords highlighted, and stories you opened marked as read.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Tab to open first",
+      "options": ["Top", "New", "Best", "Ask", "Show"],
+      "default": "Top"
+    },
+    "keywords": {
+      "type": "string[]",
+      "label": "Keywords to highlight in titles",
+      "default": ["rust", "postgres", "llm"]
+    },
+    "count": {
+      "type": "number",
+      "label": "Stories per tab (10 to 50)",
+      "default": 30,
+      "min": 10,
+      "max": 50
+    }
+  },
+  "network": ["hn.algolia.com"]
+}

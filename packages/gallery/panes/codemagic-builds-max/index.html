@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <strong>Codemagic build stats</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Apps"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <h3 id="chart-label">Builds per day</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Builds per day"></svg>
+      <p id="form" class="actions" hidden>
+        <label
+          >Workflow
+          <select id="workflow"></select
+        ></label>
+        <label
+          >Branch <input id="branch" type="text" autocomplete="off" spellcheck="false"
+        /></label>
+        <button id="start" type="button" class="act">Start build</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <ul id="builds" class="events" aria-label="Builds"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

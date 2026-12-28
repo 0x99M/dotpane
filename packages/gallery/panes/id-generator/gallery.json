@@ -1,0 +1,21 @@
+{
+  "order": 3204,
+  "plan": "pro",
+  "summary": "UUID v4 and v7, ULID and Nano ID at a click, from the browser's secure random generator.",
+  "tags": ["uuid", "ulid", "nanoid", "developer", "tools", "generator"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Choose UUID v4 (random), UUID v7 (starts with the time, so it sorts), ULID (time-sorted, 26 characters) or Nano ID (21 URL-safe characters)."
+    },
+    {
+      "head": "Make.",
+      "text": "Each ID is built from crypto.getRandomValues, the browser's cryptographic random generator, following RFC 9562 for UUIDs."
+    },
+    {
+      "head": "Copy.",
+      "text": "Copy puts the ID on your clipboard; New makes another, and the last five stay listed below. Nothing is saved or sent."
+    }
+  ]
+}

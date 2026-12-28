@@ -1,0 +1,426 @@
+{
+  "responses": [
+    {
+      "match": ["api.paddle.com/transactions", "include=adjustments_totals"],
+      "json": {
+        "data": [
+          {
+            "id": "txn_01hv8wptq8987qeep44cyrewp9",
+            "status": "completed",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a5j",
+            "subscription_id": "sub_01hv8x29kz0t586xy6zn1a62ny",
+            "currency_code": "USD",
+            "origin": "web",
+            "collection_mode": "automatic",
+            "created_at": "__AGO_3h__",
+            "billed_at": "__AGO_3h__",
+            "items": [
+              {
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "description": "Monthly",
+                  "type": "standard",
+                  "name": "Monthly (per seat)",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "unit_price": { "amount": "3000", "currency_code": "USD" }
+                },
+                "quantity": 10,
+                "proration": null
+              },
+              {
+                "price": {
+                  "id": "pri_01h1vjfevh5etwq3rb416a23h2",
+                  "description": "Monthly",
+                  "type": "standard",
+                  "name": "Monthly (recurring addon)",
+                  "product_id": "pro_01h1vjes1y163xfj1rh1tkfb65",
+                  "unit_price": { "amount": "10000", "currency_code": "USD" }
+                },
+                "quantity": 1,
+                "proration": null
+              },
+              {
+                "price": {
+                  "id": "pri_01gsz98e27ak2tyhexptwc58yk",
+                  "description": "One-time addon",
+                  "type": "standard",
+                  "name": "One-time addon",
+                  "product_id": "pro_01gsz97mq9pa4fkyy0wqenepkz",
+                  "unit_price": { "amount": "19900", "currency_code": "USD" }
+                },
+                "quantity": 1,
+                "proration": null
+              }
+            ],
+            "details": {
+              "totals": {
+                "subtotal": "59900",
+                "tax": "5315",
+                "discount": "0",
+                "total": "65215",
+                "grand_total": "65215",
+                "grand_total_tax": "5315",
+                "fee": "3311",
+                "credit": "0",
+                "credit_to_balance": "0",
+                "balance": "0",
+                "earnings": "56589",
+                "currency_code": "USD"
+              },
+              "adjusted_totals": {
+                "subtotal": "59900",
+                "tax": "5315",
+                "total": "65215",
+                "grand_total": "65215",
+                "grand_total_tax": "5315",
+                "fee": "3311",
+                "earnings": "56589",
+                "currency_code": "USD",
+                "retained_fee": "0"
+              },
+              "line_items": [
+                {
+                  "id": "txnitm_01hv8wt98jahpbm1t1tzr06z6n",
+                  "price_id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "quantity": 10,
+                  "totals": {
+                    "subtotal": "30000",
+                    "tax": "2662",
+                    "discount": "0",
+                    "total": "32662"
+                  },
+                  "product": {
+                    "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                    "name": "AeroEdit Pro",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.08875",
+                  "unit_totals": {
+                    "subtotal": "3000",
+                    "tax": "266",
+                    "discount": "0",
+                    "total": "3266"
+                  },
+                  "proration": null
+                },
+                {
+                  "id": "txnitm_01hv8wt98jahpbm1t1v1sd067y",
+                  "price_id": "pri_01h1vjfevh5etwq3rb416a23h2",
+                  "quantity": 1,
+                  "totals": {
+                    "subtotal": "10000",
+                    "tax": "887",
+                    "discount": "0",
+                    "total": "10887"
+                  },
+                  "product": {
+                    "id": "pro_01h1vjes1y163xfj1rh1tkfb65",
+                    "name": "Analytics addon",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.08875",
+                  "unit_totals": {
+                    "subtotal": "10000",
+                    "tax": "887",
+                    "discount": "0",
+                    "total": "10887"
+                  },
+                  "proration": null
+                },
+                {
+                  "id": "txnitm_01hv8wt98jahpbm1t1v67vqnb6",
+                  "price_id": "pri_01gsz98e27ak2tyhexptwc58yk",
+                  "quantity": 1,
+                  "totals": {
+                    "subtotal": "19900",
+                    "tax": "1766",
+                    "discount": "0",
+                    "total": "21666"
+                  },
+                  "product": {
+                    "id": "pro_01gsz97mq9pa4fkyy0wqenepkz",
+                    "name": "Custom domains",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.08875",
+                  "unit_totals": {
+                    "subtotal": "19900",
+                    "tax": "1766",
+                    "discount": "0",
+                    "total": "21666"
+                  },
+                  "proration": null
+                }
+              ]
+            }
+          },
+          {
+            "id": "txn_01hv8wnvvtedwjrhfhpr9vkq9w",
+            "status": "completed",
+            "customer_id": "ctm_01hv6y1jedq4p1n0yqn5ba3ky4",
+            "subscription_id": "sub_01hv8x29kz0t586xy6zn1a62nz",
+            "currency_code": "USD",
+            "origin": "subscription_recurring",
+            "collection_mode": "automatic",
+            "created_at": "__AGO_6d__",
+            "billed_at": "__AGO_6d__",
+            "items": [
+              {
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "description": "Monthly",
+                  "type": "standard",
+                  "name": "Monthly (per seat)",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "unit_price": { "amount": "3000", "currency_code": "USD" }
+                },
+                "quantity": 15,
+                "proration": null
+              }
+            ],
+            "details": {
+              "totals": {
+                "subtotal": "45000",
+                "tax": "3994",
+                "discount": "0",
+                "total": "48994",
+                "grand_total": "48994",
+                "grand_total_tax": "3994",
+                "fee": "2500",
+                "credit": "0",
+                "credit_to_balance": "0",
+                "balance": "0",
+                "earnings": "42500",
+                "currency_code": "USD"
+              },
+              "adjusted_totals": {
+                "subtotal": "39000",
+                "tax": "3461",
+                "total": "42461",
+                "grand_total": "42461",
+                "grand_total_tax": "3461",
+                "fee": "2200",
+                "earnings": "36800",
+                "currency_code": "USD",
+                "retained_fee": "0"
+              },
+              "line_items": [
+                {
+                  "id": "txnitm_01hv8wt98jahpbm1t1tzr06z7p",
+                  "price_id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "quantity": 15,
+                  "totals": {
+                    "subtotal": "45000",
+                    "tax": "3994",
+                    "discount": "0",
+                    "total": "48994"
+                  },
+                  "product": {
+                    "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                    "name": "AeroEdit Pro",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.08875",
+                  "unit_totals": {
+                    "subtotal": "3000",
+                    "tax": "266",
+                    "discount": "0",
+                    "total": "3266"
+                  },
+                  "proration": null
+                }
+              ]
+            },
+            "adjustments_totals": {
+              "subtotal": "6000",
+              "tax": "533",
+              "total": "6533",
+              "fee": "300",
+              "retained_fee": "0",
+              "earnings": "5700",
+              "breakdown": { "credit": "0", "refund": "6533", "chargeback": "0" },
+              "currency_code": "USD"
+            }
+          },
+          {
+            "id": "txn_01hv8m0mnx3sj85e7gxc6kga03",
+            "status": "completed",
+            "customer_id": "ctm_01hv6y1jedq4p1n0yqn5ba3ky5",
+            "subscription_id": null,
+            "currency_code": "EUR",
+            "origin": "web",
+            "collection_mode": "automatic",
+            "created_at": "__AGO_9d__",
+            "billed_at": "__AGO_9d__",
+            "items": [
+              {
+                "price": {
+                  "id": "pri_01gsz98e27ak2tyhexptwc58yk",
+                  "description": "One-time addon",
+                  "type": "standard",
+                  "name": "One-time addon",
+                  "product_id": "pro_01gsz97mq9pa4fkyy0wqenepkz",
+                  "unit_price": { "amount": "18900", "currency_code": "EUR" }
+                },
+                "quantity": 1,
+                "proration": null
+              }
+            ],
+            "details": {
+              "totals": {
+                "subtotal": "18900",
+                "tax": "3591",
+                "discount": "0",
+                "total": "22491",
+                "grand_total": "22491",
+                "grand_total_tax": "3591",
+                "fee": "1175",
+                "credit": "0",
+                "credit_to_balance": "0",
+                "balance": "0",
+                "earnings": "17725",
+                "currency_code": "EUR"
+              },
+              "adjusted_totals": {
+                "subtotal": "18900",
+                "tax": "3591",
+                "total": "22491",
+                "grand_total": "22491",
+                "grand_total_tax": "3591",
+                "fee": "1175",
+                "earnings": "17725",
+                "currency_code": "EUR",
+                "retained_fee": "0"
+              },
+              "line_items": [
+                {
+                  "id": "txnitm_01hv8m0n3a8w8q4w5v6x7y8z9a",
+                  "price_id": "pri_01gsz98e27ak2tyhexptwc58yk",
+                  "quantity": 1,
+                  "totals": {
+                    "subtotal": "18900",
+                    "tax": "3591",
+                    "discount": "0",
+                    "total": "22491"
+                  },
+                  "product": {
+                    "id": "pro_01gsz97mq9pa4fkyy0wqenepkz",
+                    "name": "Custom domains",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.19",
+                  "unit_totals": {
+                    "subtotal": "18900",
+                    "tax": "3591",
+                    "discount": "0",
+                    "total": "22491"
+                  },
+                  "proration": null
+                }
+              ]
+            }
+          },
+          {
+            "id": "txn_01hv8kxg3hxyxs9t471ms9kfsz",
+            "status": "completed",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a5j",
+            "subscription_id": "sub_01hv8x29kz0t586xy6zn1a62ny",
+            "currency_code": "USD",
+            "origin": "subscription_recurring",
+            "collection_mode": "automatic",
+            "created_at": "__AGO_38d__",
+            "billed_at": "__AGO_38d__",
+            "items": [
+              {
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "description": "Monthly",
+                  "type": "standard",
+                  "name": "Monthly (per seat)",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "unit_price": { "amount": "3000", "currency_code": "USD" }
+                },
+                "quantity": 10,
+                "proration": null
+              }
+            ],
+            "details": {
+              "totals": {
+                "subtotal": "30000",
+                "tax": "2662",
+                "discount": "0",
+                "total": "32662",
+                "grand_total": "32662",
+                "grand_total_tax": "2662",
+                "fee": "1683",
+                "credit": "0",
+                "credit_to_balance": "0",
+                "balance": "0",
+                "earnings": "28317",
+                "currency_code": "USD"
+              },
+              "adjusted_totals": {
+                "subtotal": "30000",
+                "tax": "2662",
+                "total": "32662",
+                "grand_total": "32662",
+                "grand_total_tax": "2662",
+                "fee": "1683",
+                "earnings": "28317",
+                "currency_code": "USD",
+                "retained_fee": "0"
+              },
+              "line_items": [
+                {
+                  "id": "txnitm_01hv8kxg9q2w3e4r5t6y7u8i9o",
+                  "price_id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "quantity": 10,
+                  "totals": {
+                    "subtotal": "30000",
+                    "tax": "2662",
+                    "discount": "0",
+                    "total": "32662"
+                  },
+                  "product": {
+                    "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                    "name": "AeroEdit Pro",
+                    "type": "standard",
+                    "tax_category": "standard",
+                    "status": "active"
+                  },
+                  "tax_rate": "0.08875",
+                  "unit_totals": {
+                    "subtotal": "3000",
+                    "tax": "266",
+                    "discount": "0",
+                    "total": "3266"
+                  },
+                  "proration": null
+                }
+              ]
+            }
+          }
+        ],
+        "meta": {
+          "request_id": "b93d9c94-c28f-4e5d-af2e-044854d7afe8",
+          "pagination": {
+            "per_page": 30,
+            "next": "https://api.paddle.com/transactions?after=txn_01hv8kxg3hxyxs9t471ms9kfsz",
+            "has_more": false,
+            "estimated_total": 4
+          }
+        }
+      }
+    }
+  ]
+}

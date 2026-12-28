@@ -1,0 +1,13 @@
+{
+  "name": "npm downloads",
+  "description": "Weekly downloads of an npm package, the change on the week before, and a bar per day for the last 30 days. Uses npm's public download counts; no key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "npm package (such as react or @babel/core)",
+      "default": "react"
+    }
+  },
+  "network": ["api.npmjs.org"]
+}

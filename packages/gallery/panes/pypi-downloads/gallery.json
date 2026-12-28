@@ -1,0 +1,21 @@
+{
+  "order": 416,
+  "plan": "pro",
+  "summary": "Downloads of a Python package from PyPI in the last day, week and month.",
+  "tags": ["python", "pypi", "devops", "stats"],
+  "refresh": "Every 12 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 12 hours the pane asks the PyPI Stats API (pypistats.org) for the package in its settings. No key is needed; the answer is cached for an hour."
+    },
+    {
+      "head": "Why slowly.",
+      "text": "PyPI Stats is a free service run by the Python Software Foundation that updates once a day and asks callers to cache, so the pane asks rarely."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the last week's downloads, with the last day and the last month below. Known mirrors are not counted."
+    }
+  ]
+}

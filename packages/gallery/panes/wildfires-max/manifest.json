@@ -1,0 +1,44 @@
+{
+  "name": "Fire map",
+  "description": "A week of satellite fire detections around a place from NASA FIRMS with your own free map key: a map of every hotspot by age and strength, a bar per day, and the fires grouped by place with distance, direction and peak power.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "Los Angeles" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 34.05,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -118.24,
+      "min": -180,
+      "max": 180
+    },
+    "radius": {
+      "type": "number",
+      "label": "Radius in km",
+      "default": 150,
+      "min": 5,
+      "max": 300
+    },
+    "source": {
+      "type": "select",
+      "label": "Satellite",
+      "options": ["VIIRS NOAA-20", "VIIRS NOAA-21", "VIIRS S-NPP", "MODIS"],
+      "default": "VIIRS NOAA-20"
+    }
+  },
+  "secrets": {
+    "FIRMS_MAP_KEY": {
+      "label": "NASA FIRMS map key (free at firms.modaps.eosdis.nasa.gov/api)",
+      "hosts": ["firms.modaps.eosdis.nasa.gov"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["firms.modaps.eosdis.nasa.gov"]
+}

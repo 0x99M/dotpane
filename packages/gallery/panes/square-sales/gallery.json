@@ -1,0 +1,21 @@
+{
+  "order": 3506,
+  "plan": "pro",
+  "summary": "Today's Square takings, payment count, average ticket and sales by hour.",
+  "tags": ["square", "payments", "sales", "retail"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane lists the payments Square has taken since midnight, with your personal access token as a placeholder: all of them once an hour, and every 5 minutes only the new ones."
+    },
+    {
+      "head": "Add.",
+      "text": "Completed payments are added up, refunds taken off, and divided by their number for the average ticket."
+    },
+    {
+      "head": "Show.",
+      "text": "A small chart shows sales per hour, the current hour in lime, and the four latest payments sit below."
+    }
+  ]
+}

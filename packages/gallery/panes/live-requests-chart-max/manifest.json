@@ -1,0 +1,34 @@
+{
+  "name": "Service health",
+  "description": "Requests per second, errors per second and p95 latency for one service over up to a day, with a threshold that marks the chart as over, min/avg/max and a readout of any point.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "service": { "type": "string", "label": "Service", "default": "api" },
+    "watch": {
+      "type": "select",
+      "label": "Threshold applies to",
+      "options": ["Requests per second", "Errors per second", "p95 latency (ms)"],
+      "default": "p95 latency (ms)"
+    },
+    "threshold": {
+      "type": "number",
+      "label": "Threshold (0 for none)",
+      "default": 500,
+      "min": 0
+    },
+    "window": {
+      "type": "select",
+      "label": "Show at first",
+      "options": ["1 hour", "6 hours", "24 hours"],
+      "default": "6 hours"
+    }
+  },
+  "secrets": {
+    "METRICS_TOKEN": {
+      "label": "Metrics API token",
+      "hosts": ["api.example.com"],
+      "required": true
+    }
+  },
+  "network": ["api.example.com"]
+}

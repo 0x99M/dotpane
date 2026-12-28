@@ -1,0 +1,20 @@
+{
+  "name": "ListenBrainz listens",
+  "description": "What you are playing now and your latest listens on ListenBrainz, with cover art.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "username": {
+      "type": "string",
+      "label": "ListenBrainz user (empty for the token's owner)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "LISTENBRAINZ_TOKEN": {
+      "label": "ListenBrainz user token (from your settings page)",
+      "hosts": ["api.listenbrainz.org"],
+      "required": true
+    }
+  },
+  "network": ["api.listenbrainz.org"]
+}

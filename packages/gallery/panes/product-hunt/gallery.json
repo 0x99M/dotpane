@@ -1,0 +1,20 @@
+{
+  "order": 920,
+  "summary": "Today's top launches on Product Hunt, ranked, with votes and comments, on your own token.",
+  "tags": ["product-hunt", "startups", "launches", "news"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Token.",
+      "text": "Create an application at api.producthunt.com and copy its developer token, which does not expire. Product Hunt's API is for personal use, so the pane runs on your token."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane sends one GraphQL query for the featured posts since midnight Pacific time, when the Product Hunt day starts, ranked as on the site."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the rank, the thumbnail, the name linking to its Product Hunt page, the tagline and the votes."
+    }
+  ]
+}

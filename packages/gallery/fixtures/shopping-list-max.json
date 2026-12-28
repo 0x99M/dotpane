@@ -1,0 +1,19 @@
+{
+  "storage": {
+    "lists": [
+      { "id": 1, "name": "Groceries" },
+      { "id": 2, "name": "Hardware store" }
+    ],
+    "list:1": [
+      { "id": 1, "name": "Milk", "qty": 2, "aisle": "Dairy & eggs", "done": false },
+      { "id": 2, "name": "Bananas", "qty": 6, "aisle": "Produce", "done": false },
+      { "id": 3, "name": "Sourdough", "qty": 1, "aisle": "Bakery", "done": true }
+    ],
+    "list:2": [{ "id": 1, "name": "Light bulbs", "qty": 4, "aisle": "Household", "done": false }],
+    "freq": {
+      "eggs": { "name": "Eggs", "aisle": "Dairy & eggs", "n": 9 },
+      "coffee": { "name": "Coffee", "aisle": "Pantry", "n": 6 },
+      "milk": { "name": "Milk", "aisle": "Dairy & eggs", "n": 12 }
+    }
+  }
+}

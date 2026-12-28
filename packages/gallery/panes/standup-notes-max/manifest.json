@@ -1,0 +1,12 @@
+{
+  "name": "Team standup",
+  "description": "Standup notes for each teammate: yesterday, today and blockers, a team view for the day, a history to look back on any date, and the whole standup copied as plain text for chat. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "teammates": {
+      "type": "string[]",
+      "label": "Teammates (up to 10)",
+      "default": ["Me", "Alex", "Sam"]
+    }
+  }
+}

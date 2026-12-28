@@ -1,0 +1,16 @@
+{
+  "name": "Workflow runs",
+  "description": "The latest GitHub Actions workflow runs of a repository, with their status, branch and how long they took.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Actions read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

@@ -1,0 +1,20 @@
+{
+  "responses": [
+    {
+      "match": ["api.github.com/search/issues"],
+      "json": {
+        "total_count": 2,
+        "items": [
+          {
+            "title": "Add retries to the webhook sender",
+            "repository_url": "https://api.github.com/repos/acme/hooks"
+          },
+          {
+            "title": "Docs for the new settings page",
+            "repository_url": "https://api.github.com/repos/acme/web"
+          }
+        ]
+      }
+    }
+  ]
+}

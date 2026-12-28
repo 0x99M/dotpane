@@ -1,0 +1,44 @@
+{
+  "name": "Unsplash gallery",
+  "description": "A rotating gallery of Unsplash photos from a topic or one of Unsplash's collections, with credits, details, thumbnails, and downloads counted for the photographer as Unsplash asks.",
+  "size": { "default": [7, 5], "min": [4, 3] },
+  "props": {
+    "source": {
+      "type": "select",
+      "label": "Photos from",
+      "options": ["Topic", "Collection"],
+      "default": "Topic"
+    },
+    "topic": {
+      "type": "string",
+      "label": "Topic, such as mountains or coffee",
+      "default": "mountains"
+    },
+    "collection": {
+      "type": "string",
+      "label": "Collection ID (from its unsplash.com/collections/ID link)",
+      "default": ""
+    },
+    "seconds": {
+      "type": "number",
+      "label": "Seconds per photo",
+      "default": 30,
+      "min": 5,
+      "max": 3600
+    },
+    "orientation": {
+      "type": "select",
+      "label": "Orientation",
+      "options": ["landscape", "portrait", "squarish"],
+      "default": "landscape"
+    }
+  },
+  "secrets": {
+    "UNSPLASH_KEY": {
+      "label": "Unsplash Access Key of your app",
+      "hosts": ["api.unsplash.com"],
+      "required": true
+    }
+  },
+  "network": ["api.unsplash.com"]
+}

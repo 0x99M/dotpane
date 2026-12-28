@@ -1,0 +1,33 @@
+{
+  "name": "League season",
+  "description": "Run whole leagues: generate a round-robin fixture list by matchday, type the scores, and follow the table with form, home and away tables, and season stats such as best attack, best defence and biggest win. Keep several leagues.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "teams": {
+      "type": "string[]",
+      "label": "Teams for the first league",
+      "default": ["Rovers", "United", "Athletic", "City", "Wanderers", "Albion"]
+    },
+    "legs": {
+      "type": "select",
+      "label": "Each pair meets",
+      "options": ["Once", "Home and away"],
+      "default": "Home and away"
+    },
+    "winPoints": {
+      "type": "number",
+      "label": "Points for a win",
+      "default": 3,
+      "min": 0,
+      "max": 10
+    },
+    "drawPoints": {
+      "type": "number",
+      "label": "Points for a draw",
+      "default": 1,
+      "min": 0,
+      "max": 10
+    }
+  },
+  "network": []
+}

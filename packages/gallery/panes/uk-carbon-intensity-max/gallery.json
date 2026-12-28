@@ -1,0 +1,26 @@
+{
+  "order": 1907,
+  "plan": "max",
+  "extends": "uk-carbon-intensity",
+  "summary": "A 48-hour grid carbon forecast with the greenest hours marked, all regions, and the generation mix.",
+  "tags": ["energy", "carbon", "electricity", "uk", "climate", "science"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks NESO's public Carbon Intensity API for the 48-hour forecast, the regional figures and the national generation mix. No key is needed."
+    },
+    {
+      "head": "Plan.",
+      "text": "The chart draws the next 48 hours half hour by half hour and marks in lime the cheapest-in-carbon window of the length in settings, a good time for the laundry or the car."
+    },
+    {
+      "head": "Compare.",
+      "text": "The Regions tab ranks every region from cleanest to dirtiest right now. Pick one to make it your region; the choice is kept in the pane's storage."
+    },
+    {
+      "head": "Mix.",
+      "text": "The Mix tab shows what the power is made from, for Great Britain or your region. The data is CC BY 4.0 and credited at the bottom."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <button id="prev" type="button" class="icon" aria-label="Earlier week">‹</button>
+    <strong id="week">This week</strong>
+    <button id="next" type="button" class="icon" aria-label="Later week">›</button>
+    <span id="status"></span>
+  </header>
+  <ol id="steps" class="steps" aria-label="Progress"></ol>
+  <section id="ask" class="ask">
+    <label id="q" for="answer" class="q">Question</label>
+    <textarea id="answer" maxlength="500" placeholder="Write a few lines"></textarea>
+    <div id="rate" class="rate" role="group" aria-labelledby="q" hidden></div>
+    <div class="nav">
+      <button id="back" type="button">Back</button>
+      <span id="count" class="count"></span>
+      <button id="forward" type="button" class="primary">Next</button>
+    </div>
+  </section>
+  <section id="read" class="read" hidden>
+    <dl id="answers"></dl>
+    <button id="edit" type="button">Edit answers</button>
+  </section>
+</div>

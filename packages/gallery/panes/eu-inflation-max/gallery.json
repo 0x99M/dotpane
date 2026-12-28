@@ -1,0 +1,22 @@
+{
+  "order": 4821,
+  "plan": "max",
+  "extends": "eu-inflation",
+  "summary": "Up to 10 years of inflation against core, every EU and EFTA country ranked, and each spending category.",
+  "tags": ["inflation", "economy", "europe", "eurostat", "prices", "finance", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane makes three calls to Eurostat's open data API, no key needed: the area's monthly rates for the chosen years, every country's newest rate, and the area's rate per spending category."
+    },
+    {
+      "head": "Trend.",
+      "text": "The chart draws the headline rate against core inflation (without energy, food and drinks), with a 2 % line for the euro area's target and the peak in range."
+    },
+    {
+      "head": "Compare.",
+      "text": "Countries are ranked by their newest rate; pick one and the trend and categories switch to it. Categories show each rate and how it moved since the month before."
+    }
+  ]
+}

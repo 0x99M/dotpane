@@ -1,0 +1,885 @@
+---
+// SITE-P02 (docs/design/site/SitePricing.dc.html). Plan numbers are docs/SITE.md §3; Max was
+// added on 2026-11-15 (OQ-87) as a second card with the Pro card's structure; Max panes, AI
+// agents (MCP) and pane export were added to it on 2026-11-16 (OQ-88, OQ-89, OQ-90). The Free
+// plan replaced the 14-day trial on 2026-11-17 (PRD FR-12.7): its card takes the trial card's
+// place. Ultra, the sellers' plan with the Marketplace (PRD FR-12.8, FR-15), is the fourth card.
+// Each card's sharing line and the sharing rows of the table (pictures, TV mode, read-only links,
+// sharing with people) were added on 2026-11-20 (PRD FR-16 to FR-20, SITE.md §3).
+// The only script is the billing period switch; without it the page shows the monthly prices.
+import Base from '../../layouts/Base.astro';
+import { breadcrumbs, organization } from '../../lib/schema.ts';
+import { APP_URL, LIVE, PAGES } from '../../lib/site.ts';
+
+const meta = PAGES['/pricing'];
+
+/** One plan card. `b` is the bold start of a line, `t` the rest (design: SitePricing, 2026-11-18). */
+interface Plan {
+  id: 'free' | 'pro' | 'max' | 'ultra';
+  name: string;
+  tagline: string;
+  monthly: string;
+  yearly: string;
+  /** Under the price: monthly, then yearly. */
+  per: [string, string];
+  /** How many dots of the plan's mark are filled, and their colour class. */
+  dots: number;
+  cta: string;
+  /** "Already on Free?" link in live mode, or none. */
+  sub: { label: string; href: string } | null;
+  lead: string;
+  items: { b: string; t: string }[];
+}
+
+const plans: Plan[] = [
+  {
+    id: 'free',
+    name: 'Free',
+    tagline: 'One canvas for your own panes and the Gallery’s. No card.',
+    monthly: '$0',
+    yearly: '$0',
+    per: ['Free for as long as you like', 'Free for as long as you like'],
+    dots: 1,
+    cta: 'Start free',
+    sub: null,
+    lead: 'To get going:',
+    items: [
+      { b: 'One canvas', t: ' with up to six panes' },
+      { b: 'Write your own panes', t: ', or add ready-made ones from the Gallery' },
+      { b: 'Two keys', t: ' of your own, for panes that need one' },
+      { b: '10,000 API calls with your keys', t: ', once' },
+      { b: '', t: 'Panes that need no key keep running after that' },
+      { b: '', t: 'Panes refresh every five minutes or slower' },
+      { b: 'Boards and TV mode', t: ', and pictures of your canvas to share' },
+    ],
+  },
+  {
+    id: 'pro',
+    name: 'Pro',
+    tagline: 'Room for all your canvases, and calls that start again every month.',
+    monthly: '$9',
+    yearly: '$7.50',
+    per: ['Per month', 'Per month, billed $90 a year'],
+    dots: 4,
+    cta: 'Start free, then subscribe',
+    sub: { label: 'Already on Free? Subscribe now', href: '/checkout' },
+    lead: 'Everything in Free, plus:',
+    items: [
+      { b: '20 canvases', t: ' and 100 panes' },
+      { b: '50 keys', t: ' in the encrypted vault' },
+      { b: '100,000 API calls', t: ' a month, every month' },
+      { b: '', t: 'Panes refresh as often as every 15 seconds' },
+      { b: 'Read-only links', t: ' to a live canvas, for anyone or for a TV' },
+      { b: 'Pictures of your canvas', t: ' without the Dotpane mark' },
+      { b: '', t: 'A usage page with every call your panes make' },
+    ],
+  },
+  {
+    id: 'max',
+    name: 'Max',
+    tagline: 'Pro, with Max panes, AI agents and the Gallery’s code.',
+    monthly: '$19',
+    yearly: '$15.83',
+    per: ['Per month', 'Per month, billed $190 a year'],
+    dots: 6,
+    cta: 'Start free, then subscribe',
+    sub: { label: 'Already on Free? Subscribe to Max', href: '/checkout?plan=max' },
+    lead: 'Everything in Pro, plus:',
+    items: [
+      { b: 'More room:', t: ' 50 canvases, 300 panes, 100 keys' },
+      { b: '300,000 API calls', t: ' a month, 120 a minute' },
+      { b: 'A Max version', t: ' of every Gallery pane: more history, several items, actions' },
+      { b: 'AI agents', t: ' build canvases and panes for you, through MCP' },
+      { b: 'Export and import', t: ' panes as files' },
+      { b: 'The Gallery’s code', t: ', to open in the editor and change' },
+      { b: 'Share with people and groups', t: ', on your keys or theirs' },
+    ],
+  },
+  {
+    id: 'ultra',
+    name: 'Ultra',
+    tagline: 'Max, plus your own shop on the Marketplace.',
+    monthly: '$39',
+    yearly: '$32.50',
+    per: ['Per month', 'Per month, billed $390 a year'],
+    dots: 9,
+    cta: 'Start free, then subscribe',
+    sub: { label: 'Already on Free? Subscribe to Ultra', href: '/checkout?plan=ultra' },
+    lead: 'Everything in Max, plus:',
+    items: [
+      { b: 'About twice the room:', t: ' 100 canvases, 600 panes, 200 keys' },
+      { b: '600,000 API calls', t: ' a month, 240 a minute' },
+      { b: '', t: 'Panes that refresh every 5 seconds' },
+      { b: 'Sell on the Marketplace', t: ', free or paid, and keep 100% of every sale' },
+      { b: 'License keys', t: ' for your store, or your Gumroad and Lemon Squeezy keys' },
+      { b: '', t: 'A seller profile, updates for buyers and redemption stats' },
+      { b: 'Bigger groups:', t: ' share with 20 groups of 100 people' },
+    ],
+  },
+];
+
+/** The plan marks: nine cells of the dotted grid, the centre first. */
+const CELLS = [
+  [17, 17],
+  [9, 9],
+  [25, 9],
+  [9, 25],
+  [25, 25],
+  [17, 9],
+  [17, 25],
+  [9, 17],
+  [25, 17],
+] as const;
+
+const rows = [
+  ['Make and change your own panes', 'Yes', 'Yes', 'Yes', 'Yes'],
+  ['Max panes, AI agents, pane files and the Gallery’s code', 'No', 'No', 'Yes', 'Yes'],
+  ['Sell your panes on the Marketplace', 'No', 'No', 'No', 'Up to 25'],
+  ['Dashboards and boards', 'Yes', 'Yes', 'Yes', 'Yes'],
+  ['Share a picture of a canvas', 'With a Dotpane mark', 'Yes', 'Yes', 'Yes'],
+  ['TV mode', 'Yes', 'Yes', 'Yes', 'Yes'],
+  ['Read-only link to a canvas', 'No', 'Yes', 'Yes', 'Yes'],
+  ['Share a canvas with people', 'No', 'No', '5 groups of 25', '20 groups of 100'],
+  ['Open canvases shared with you', 'Yes', 'Yes', 'Yes', 'Yes'],
+  ['Your pane on the public canvas', '2 × 2 cells', '4 × 2', '4 × 4', '6 × 4'],
+  ['Canvases', '1', '20', '50', '100'],
+  ['Panes', '6', '100', '300', '600'],
+  ['Panes on one canvas', '6', '40', '40', '40'],
+  ['Keys', '2', '50', '100', '200'],
+  ['API calls', '10,000 with your keys, once', '100,000 a month', '300,000 a month', '600,000 a month'],
+  ['API calls a minute', '10', '60', '120', '240'],
+  ['Fastest refresh', '5 min', '15 s', '15 s', '5 s'],
+  ['Largest API response', '2 MB', '2 MB', '2 MB', '2 MB'],
+  ['Code per pane', '256 KB', '256 KB', '256 KB', '256 KB'],
+  ['Saved data per pane', '256 KB', '256 KB', '256 KB', '256 KB'],
+] as const;
+
+const notes = [
+  ['Prices exclude tax', 'Prices are in US dollars. Sales tax or VAT is added at checkout where it applies.'],
+  ['Paid through Paddle', 'Paddle is our merchant of record. It takes the payment and sends your receipt.'],
+  ['Cancel any time', 'Your plan stays active until the end of the period you paid for. It does not renew after that.'],
+  ['14-day refunds', 'Ask within 14 days of a payment and you can have it back: see the Refund Policy.'],
+] as const;
+
+const faq = [
+  [
+    'Is there a free plan?',
+    'Yes. Free has one canvas with up to six panes, your own or ready-made ones from the Gallery, and needs only your email. It comes with 10,000 API calls with your keys, once.',
+  ],
+  [
+    'Do I need a card to start?',
+    'No. You sign up with your email and start on Free. We only ask for payment if you decide to subscribe.',
+  ],
+  [
+    'What can I do on Free?',
+    'Write your own panes or add Gallery panes, up to six, on one canvas (a dashboard or a board), and move and resize them. You get two keys of your own and 10,000 API calls with them. Those calls are counted once and do not start again: when they are used up, panes that use a key stop, and panes that need no key keep running. Panes refresh every five minutes or slower. You can share a picture of your canvas, show it in TV mode, and open canvases other people share with you. Read-only links, Max panes, AI agents and pane files are on the paid plans.',
+  ],
+  [
+    'What counts as an API call on Free?',
+    'A request a pane sends through Dotpane with one of your keys: Free has 10,000 of those, once. A request without a key usually goes straight from your browser to the service and is not counted. When the service does not allow that, the request goes through Dotpane, and Free has 3,000 of those a month. Answers from the cache are never counted.',
+  ],
+  [
+    'What happens when my subscription ends?',
+    'You move to Free. Nothing is deleted: your canvases and panes stay, and your own panes are still yours to change. Free’s limits apply, so you can’t add more than Free allows until you subscribe again, and calls with your keys draw on Free’s 10,000. Read-only links and canvases you share with people pause, and come back when you subscribe again.',
+  ],
+  [
+    'What does Max add?',
+    'More room: 50 canvases, 300 panes, 100 keys and 300,000 API calls a month. And five things. A Max version of every Gallery pane, with more history, several items at once and actions with your own keys. AI agents such as Claude Code or Cursor can build canvases and panes for you through Dotpane’s MCP server. You can export panes to a file and import them. The Gallery’s code opens in the editor, so you can change it. And you can share a canvas read-only with people and saved groups.',
+  ],
+  [
+    'Do AI agents cost extra?',
+    'No. The agent is yours and runs on your own AI subscription; Dotpane runs no AI model. Agent calls have their own limits: 60 a minute for each access token and 2,000 a day.',
+  ],
+  [
+    'Do the services my panes call cost extra?',
+    'Not from Dotpane, and your plan doesn’t include them. A pane that uses your key uses your own account with that service: its plan, limits and charges apply to you, and some APIs are only on a paid plan of the service. Panes without a key use free public services, which can limit, change or stop. Each Gallery pane’s page says which kind it is.',
+  ],
+  [
+    'What happens to Max features if I move to Pro?',
+    'What you made stays. Max panes you added and copies of Gallery panes keep running, but their code closes again. Imported panes are yours and stay open. Access tokens for AI agents stop working, and canvases you share with people pause, until you are on Max again. Read-only links keep working on Pro.',
+  ],
+  [
+    'Can I show a canvas to someone without an account?',
+    'Yes. On Pro and up, a read-only link shows a canvas live to anyone you send it to, with no sign-in, and they can’t change anything. Your keys stay on Dotpane’s servers. On any plan, Free included, you can share a picture of a canvas instead.',
+  ],
+  [
+    'Can I share a canvas with particular people?',
+    'On Max and Ultra, yes: with single addresses and with saved groups, read-only. Max saves 5 groups of up to 25 people and Ultra 20 groups of up to 100. The people you share with can be on any plan, Free included.',
+  ],
+  [
+    'Whose API calls does a shared canvas use?',
+    'You choose. On your keys, viewers’ panes can only repeat calls your own panes made, the answers are shared for at least a minute, and the calls count as yours. On each viewer’s own keys, they add their keys, the calls count toward their plan, and their panes can only read.',
+  ],
+  [
+    'Can I put a canvas on a TV?',
+    'Yes. TV mode shows one canvas alone, fitted to the screen, and is on every plan. With a read-only link, on Pro and up, the TV needs no sign-in, and panes that use your keys keep working while the TV shows it.',
+  ],
+  [
+    'Can I earn free months?',
+    'Yes. Every account has an invite link. For every three people who join through it and stay on a paid plan for a month, you get one month free, up to 12 months a year.',
+  ],
+  [
+    'Can I switch plans?',
+    'Yes, between Pro, Max and Ultra, in Settings, under Plan and billing. Moving up, you pay the difference for the rest of the period. Moving down, the unused part becomes credit for your next payments.',
+  ],
+  [
+    'What is the Marketplace?',
+    'Panes made by other developers. On any plan, Free included, you can add a free one or redeem a key for a paid one, and you get the pane’s source under the seller’s license. Selling there is on Ultra.',
+  ],
+  [
+    'Do you take a cut of Marketplace sales?',
+    'No. Sellers sell on their own store, such as Gumroad, Lemon Squeezy or Patreon, and keep every sale. Dotpane takes no part in the payment.',
+  ],
+  [
+    'Who handles refunds for Marketplace panes?',
+    'The seller, under their store’s terms. Dotpane refunds only its own plans. After a refund the seller can revoke the key, and the pane stops getting updates.',
+  ],
+  [
+    'What counts as an API call?',
+    'Each request a pane makes with dash.fetch counts as one call. An answer served from the cache does not count, and neither does loading a canvas or editing a pane.',
+  ],
+  [
+    'What happens when I reach a limit?',
+    'Calls stop until the next month starts, or until you move to a bigger plan. The pane shows an error in the meantime, and you are never charged extra.',
+  ],
+  ['How do I cancel?', 'In Settings, under Plan and billing. You keep your plan until the end of the period you paid for.'],
+  ['Can I get a refund?', 'Yes, within 14 days of a payment. Email support with your order number.'],
+  [
+    'Do you store my card?',
+    'No. Paddle handles the payment. Dotpane only learns your email, your plan and whether the payment went through.',
+  ],
+  [
+    'Is there a team plan?',
+    'Not yet. An account is for one person. On Max and Ultra you can share canvases with other people, who see them and can’t change them.',
+  ],
+] as const;
+
+// SITE.md §1: the lead and the last button differ by mode.
+const lead = LIVE
+  ? 'Start on Free with no card: write your own panes or add them from the Gallery. Pro is $9 a month for more room and calls every month, Max $19 adds AI agents and pane export, and Ultra $39 lets you sell your panes.'
+  : 'Dotpane is not open yet. When it opens, Free has one canvas for your own panes and the Gallery’s, with no card. Pro is $9 a month for more room and calls every month, Max $19 adds AI agents and pane export, and Ultra $39 lets you sell your panes.';
+const finalLink = LIVE
+  ? { label: 'Start free', href: APP_URL }
+  : { label: 'Read the blog meanwhile', href: '/blog' };
+---
+
+<Base
+  path="/pricing"
+  title={meta.title}
+  description={meta.description}
+  section="pricing"
+  schema={[organization(), breadcrumbs([{ name: 'Pricing', path: '/pricing' }])]}
+  gap={72}
+  phoneGap={56}
+>
+  <Fragment slot="decor">
+    <div aria-hidden="true" class="glow glow-lime"></div>
+    <div aria-hidden="true" class="glow glow-violet"></div>
+  </Fragment>
+
+  <main id="main" class="pr">
+    <section class="hero">
+      <h1>Start free. Pay when you need more room.</h1>
+      <p class="lead">{lead}</p>
+      <div role="group" aria-label="Billing period" class="period" data-period hidden>
+        <button type="button" aria-pressed="true" data-pick="monthly">Monthly</button>
+        <button type="button" aria-pressed="false" data-pick="yearly">
+          Yearly<span class="badge">2 months free</span>
+        </button>
+      </div>
+    </section>
+
+    <section aria-label="The plans" class="plans">
+      {
+        plans.map((p) => (
+          <article class={`plan plan-${p.id}`} aria-labelledby={`plan-${p.id}`}>
+            <div class="plan-head">
+              <svg class="mark" viewBox="0 0 34 34" aria-hidden="true">
+                {CELLS.map(([x, y], i) => (
+                  <circle cx={x} cy={y} r="3.4" class={i < p.dots ? 'on' : 'off'} />
+                ))}
+              </svg>
+              <h2 id={`plan-${p.id}`}>{p.name}</h2>
+            </div>
+            <p class="tagline">{p.tagline}</p>
+            <p class="amount" aria-live="polite" data-amount data-monthly={p.monthly} data-yearly={p.yearly}>
+              {p.monthly}
+            </p>
+            <p class="per" data-per data-monthly={p.per[0]} data-yearly={p.per[1]}>
+              {p.per[0]}
+              {p.id !== 'free' && (
+                <noscript>
+                  {' '}
+                  (or {p.yearly}, {p.per[1].toLowerCase().replace('per month, ', '')})
+                </noscript>
+              )}
+            </p>
+            <div class="cta">
+              {LIVE ? (
+                <a href={APP_URL} class:list={['btn', p.id === 'free' ? 'btn-line' : 'btn-dark']}>
+                  {p.cta}
+                </a>
+              ) : (
+                <span class="btn btn-soon">
+                  <span aria-hidden="true" class="dot" />
+                  Opening soon
+                </span>
+              )}
+            </div>
+            <div class="sub">{LIVE && p.sub !== null && <a href={p.sub.href}>{p.sub.label}</a>}</div>
+            <hr />
+            <p class="lead-in">{p.lead}</p>
+            <ul class="ticks">
+              {p.items.map((it) => (
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" />
+                  </svg>
+                  <span>
+                    {it.b !== '' && <b>{it.b}</b>}
+                    {it.t}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </section>
+    <p class="plans-note">Prices in US dollars. Switch between Pro, Max and Ultra any time in Settings.</p>
+
+    <section class="limits">
+      <h2 class="h2">Every limit</h2>
+      <!-- Four plans don't fit a phone: the table scrolls, so its box takes keyboard focus. -->
+      <div class="table-wrap" role="region" aria-label="Every limit, by plan" tabindex="0">
+        <table class="st-table">
+          <caption class="visually-hidden">What Free, Pro, Max and Ultra include</caption>
+          <thead>
+            <tr>
+              <th scope="col">Limit</th>
+              <th scope="col">Free</th>
+              <th scope="col">Pro</th>
+              <th scope="col">Max</th>
+              <th scope="col">Ultra</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map(([name, f, p, m, u]) => (
+                <tr>
+                  <th scope="row">{name}</th>
+                  <td>{f}</td>
+                  <td class="pro-col">{p}</td>
+                  <td class="pro-col">{m}</td>
+                  <td class="pro-col">{u}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="small">
+        Answers a pane gets from the cache never count as API calls, on any plan. Subscribing lifts the limits at once,
+        and what you built stays.
+      </p>
+    </section>
+
+    <section aria-label="Billing" class="notes">
+      {
+        notes.map(([title, text]) => (
+          <div class="note">
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </div>
+        ))
+      }
+    </section>
+
+    <section class="faq">
+      <h2 class="h2 faq-title">Billing questions</h2>
+      <div class="faq-list">
+        {
+          faq.map(([q, a]) => (
+            <details class="st-faq">
+              <summary>
+                <span class="q">{q}</span>
+                <svg class="st-plus" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </summary>
+              <p>{a}</p>
+            </details>
+          ))
+        }
+        <p class="small more">
+          More detail is in the <a href="/terms">Terms</a> and the <a href="/refund">Refund Policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="final">
+      <h2>Start with one canvas. No card.</h2>
+      <a href={finalLink.href}>{finalLink.label}</a>
+    </section>
+  </main>
+</Base>
+
+<script>
+  // The billing period switch (SITE.md §5). Without it the monthly price stays.
+  const group = document.querySelector<HTMLElement>('[data-period]');
+  const fields = [...document.querySelectorAll<HTMLElement>('[data-amount], [data-per]')];
+  if (group && fields.length > 0) {
+    const buttons = [...group.querySelectorAll<HTMLButtonElement>('button[data-pick]')];
+    const show = (yearly: boolean): void => {
+      for (const f of fields) f.textContent = (yearly ? f.dataset['yearly'] : f.dataset['monthly']) ?? '';
+      for (const b of buttons) b.setAttribute('aria-pressed', String((b.dataset['pick'] === 'yearly') === yearly));
+    };
+    for (const b of buttons) {
+      b.addEventListener('click', () => {
+        show(b.dataset['pick'] === 'yearly');
+      });
+    }
+    group.hidden = false;
+  }
+</script>
+
+<style>
+  .glow {
+    position: absolute;
+  }
+  .glow-lime {
+    right: -240px;
+    top: 40px;
+    width: 760px;
+    height: 760px;
+    background: radial-gradient(closest-side, rgb(var(--lime-rgb) / 0.75), rgb(var(--lime-rgb) / 0));
+  }
+  .glow-violet {
+    left: -280px;
+    top: -220px;
+    width: 820px;
+    height: 820px;
+    background: radial-gradient(closest-side, rgb(var(--violet-rgb) / 0.5), rgb(var(--violet-rgb) / 0));
+  }
+  .pr {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+  h1 {
+    margin: 0;
+    max-width: 860px;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  .lead {
+    margin: 0;
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--secondary);
+    text-wrap: pretty;
+  }
+  .period {
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--card);
+    box-shadow: 0 1px 2px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .period[hidden] {
+    display: none;
+  }
+  .period button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .period button[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .badge {
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 12px;
+  }
+  /* The four cards share one grid; each card spans its nine rows (subgrid), so name, tagline,
+     price, button, divider and list line up across cards whatever their lengths. */
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 16px;
+  }
+  .plan {
+    display: grid;
+    grid-row: span 9;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    padding: 28px 28px 30px;
+    border: 1px solid var(--stage);
+    border-radius: 24px;
+    background: var(--card);
+  }
+  .plan-max {
+    border-color: var(--line-4);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .plan-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .plan h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  .mark {
+    flex: none;
+    width: 34px;
+    height: 34px;
+  }
+  .mark .off {
+    fill: var(--stage);
+  }
+  .plan-free .mark .on {
+    fill: var(--dot);
+  }
+  .plan-pro .mark .on {
+    fill: var(--ink);
+  }
+  .plan-max .mark .on {
+    fill: var(--lime-deep);
+  }
+  .plan-ultra .mark .on {
+    fill: var(--violet-deep);
+  }
+  .tagline {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  .amount {
+    margin: 24px 0 0;
+    color: var(--ink);
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .per {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .cta {
+    margin-top: 20px;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+  }
+  .btn-dark {
+    border: 1px solid var(--ink);
+    background: var(--cta-bg);
+    color: var(--cta-text);
+  }
+  .btn-line {
+    border: 1px solid var(--line-4);
+    background: var(--card);
+    color: var(--ink);
+  }
+  .btn-soon {
+    background: var(--wash);
+    color: var(--secondary);
+  }
+  .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--lime-deep-2);
+    color: var(--on-accent);
+  }
+  .sub {
+    min-height: 8px;
+    margin-top: 6px;
+    font-size: 13px;
+    text-align: center;
+  }
+  .sub a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--secondary);
+  }
+  .plan hr {
+    width: 100%;
+    margin: 16px 0 0;
+    border: 0;
+    border-top: 1px solid var(--line-1);
+  }
+  .lead-in {
+    margin: 20px 0 0;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .ticks {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ticks li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--secondary);
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+  .ticks b {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .ticks svg {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .plans-note {
+    margin: -48px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+  @container (max-width: 1100px) {
+    .plans {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 16px;
+    }
+  }
+  @container (max-width: 640px) {
+    .plans {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .limits {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .h2 {
+    margin: 0;
+    font-size: clamp(26px, 3.4cqi, 40px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+  .table-wrap {
+    border-radius: 28px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+    overflow-x: auto;
+  }
+  .st-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 15px;
+  }
+  .st-table thead th {
+    padding: 18px 24px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .st-table tbody tr {
+    border-top: 1px solid var(--page);
+  }
+  .st-table tbody th {
+    padding: 15px 24px;
+    font-weight: 600;
+  }
+  .st-table td {
+    padding: 15px 24px;
+    font-variant-numeric: tabular-nums;
+  }
+  .st-table td.pro-col {
+    font-weight: 700;
+  }
+  .small {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--secondary);
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    gap: 16px;
+  }
+  .note {
+    padding: 22px 24px;
+    border-radius: 24px;
+    background: rgb(var(--card-rgb) / 0.7);
+  }
+  .note h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .note p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--secondary);
+  }
+  .faq {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 56px;
+  }
+  .faq-title {
+    flex: 1 1 260px;
+  }
+  .faq-list {
+    flex: 2 1 480px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .st-faq {
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+  }
+  .st-faq summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 60px;
+    padding: 0 22px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .st-faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .q {
+    flex: 1;
+    padding: 12px 0;
+  }
+  .st-plus {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    transition: transform 0.2s;
+  }
+  .st-faq[open] .st-plus {
+    transform: rotate(45deg);
+  }
+  .st-faq p {
+    margin: 0;
+    padding: 0 22px 20px;
+    color: var(--secondary);
+  }
+  .more {
+    margin-top: 8px;
+  }
+  .final {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px 40px;
+    padding: clamp(28px, 5cqi, 56px);
+    border-radius: 36px;
+    background: var(--lime);
+    --ink: var(--on-accent);
+    --body: var(--on-accent);
+    --secondary: var(--on-accent-3);
+    --muted: var(--on-accent-3);
+    --ink-rgb: 26 28 31;
+    color: var(--on-accent);
+  }
+  .final h2 {
+    margin: 0;
+    max-width: 560px;
+    font-size: clamp(28px, 4cqi, 46px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+  .final a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 58px;
+    padding: 0 32px;
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  @container (max-width: 560px) {
+    .plan {
+      padding: 24px;
+    }
+    .st-table th,
+    .st-table td,
+    .st-table thead th,
+    .st-table tbody th {
+      padding: 12px 10px;
+      font-size: 14px;
+    }
+  }
+</style>

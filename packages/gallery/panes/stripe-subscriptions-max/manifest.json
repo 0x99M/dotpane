@@ -1,0 +1,21 @@
+{
+  "name": "Stripe subscription trends",
+  "description": "Your Stripe subscriptions over time: an MRR trend, new against churned subscriptions per month, MRR by plan, the trials that end soon and the subscriptions at risk.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "months": {
+      "type": "select",
+      "label": "Months in the trend",
+      "options": ["6 months", "12 months"],
+      "default": "12 months"
+    }
+  },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Subscriptions, Customers and Products read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

@@ -1,0 +1,42 @@
+{
+  "storage": {
+    "history": [
+      {
+        "at": 1763380000000,
+        "input": "Hello, World!",
+        "source": "",
+        "results": [
+          { "to": "DE", "text": "Hallo, Welt!", "from": "EN", "glossary": false },
+          { "to": "FR", "text": "Bonjour à tous !", "from": "EN", "glossary": false }
+        ]
+      }
+    ]
+  },
+  "responses": [
+    {
+      "match": ["api-free.deepl.com/v2/usage"],
+      "json": { "character_count": 180118, "character_limit": 500000 }
+    },
+    {
+      "match": ["api-free.deepl.com/v3/glossaries"],
+      "json": {
+        "glossaries": [
+          {
+            "glossary_id": "def3a26b-3e84-45b3-84ae-0c0aaf3525f7",
+            "name": "My Glossary",
+            "dictionaries": [
+              { "source_lang": "en", "target_lang": "de", "entry_count": 1 },
+              { "source_lang": "de", "target_lang": "en", "entry_count": 2 }
+            ],
+            "creation_time": "2021-08-03T14:16:18.329Z"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api-free.deepl.com/v2/translate"],
+      "method": "POST",
+      "json": { "translations": [{ "detected_source_language": "EN", "text": "Hallo, Welt!" }] }
+    }
+  ]
+}

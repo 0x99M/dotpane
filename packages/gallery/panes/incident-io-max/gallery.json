@@ -1,0 +1,22 @@
+{
+  "order": 1319,
+  "plan": "max",
+  "extends": "incident-io",
+  "summary": "Open incident.io incidents by severity, each with its timeline of updates and its follow-ups.",
+  "tags": ["incident-io", "incidents", "on-call", "devops", "sre", "postmortem"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your open incidents and, once an hour, your severity levels. Chips count the open incidents at each severity."
+    },
+    {
+      "head": "Follow.",
+      "text": "Pick an incident to see its summary, lead, Slack channel and a timeline of every update, with who posted it and each change of status or severity. It reloads every 20 minutes."
+    },
+    {
+      "head": "Learn.",
+      "text": "The Follow-ups tab lists the actions raised for the incident, open ones first, with assignee, priority and linked issue."
+    }
+  ]
+}

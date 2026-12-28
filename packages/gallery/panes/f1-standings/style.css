@@ -1,0 +1,120 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 10px 8px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0 4px;
+}
+
+#title {
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+#leader {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+ol {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) auto;
+  gap: 0 8px;
+  align-items: baseline;
+  padding: 5px 4px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  font-variant-numeric: tabular-nums;
+}
+
+.pos {
+  color: var(--dash-muted, #555d6a);
+  font-weight: 700;
+  text-align: right;
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pts {
+  font-weight: 800;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.team {
+  grid-column: 2;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wins {
+  grid-column: 3;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.bar {
+  grid-column: 2 / 4;
+  height: 4px;
+  margin-top: 3px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--dash-text, #1a1c1f);
+}
+
+li:first-child .bar span {
+  background: #c9f24d;
+}
+
+.note {
+  margin: 0;
+  padding: 0 4px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.note.error {
+  color: #b42318;
+}

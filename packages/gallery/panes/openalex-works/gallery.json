@@ -1,0 +1,20 @@
+{
+  "order": 4304,
+  "summary": "The newest works of an author or on a topic from OpenAlex, with citation counts.",
+  "tags": ["science", "research", "openalex", "citations", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "For an author, the pane looks the name up in OpenAlex once and keeps the match in its storage. For a topic, it searches titles and abstracts."
+    },
+    {
+      "head": "Ask.",
+      "text": "Once an hour it asks OpenAlex's free API for the 15 newest works, plus the author's totals. No key is needed; OpenAlex gives every network a small free daily budget, which an hourly pane stays well inside."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the title, where it appeared, the date and how often it has been cited. Choose a title and Dotpane offers to open it."
+    }
+  ]
+}

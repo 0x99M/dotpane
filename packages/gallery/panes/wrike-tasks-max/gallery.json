@@ -1,0 +1,22 @@
+{
+  "order": 3703,
+  "plan": "max",
+  "extends": "wrike-tasks",
+  "summary": "Your active Wrike tasks by project, with late counts, project status and one-click completion.",
+  "tags": ["wrike", "tasks", "projects", "productivity", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Wrike for the active tasks you are responsible for and, at most once an hour, the list of your account's projects."
+    },
+    {
+      "head": "Group.",
+      "text": "Each task shows the project it sits in. The Projects tab draws open and late tasks per project with the project's status and end date."
+    },
+    {
+      "head": "Complete.",
+      "text": "Press Done, then Sure? to mark a task Completed in Wrike; the pane drops it from the list straight away."
+    }
+  ]
+}

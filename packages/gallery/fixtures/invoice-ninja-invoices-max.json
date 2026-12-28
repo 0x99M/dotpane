@@ -1,0 +1,113 @@
+{
+  "responses": [
+    {
+      "match": ["invoicing.co/api/v1/invoices?client_status=unpaid"],
+      "json": {
+        "data": [
+          {
+            "id": "Opnel5aKBz",
+            "user_id": "Ua6Rw4pVbS",
+            "client_id": "Wpmbk5ezJn",
+            "status_id": "2",
+            "number": "INV-0101",
+            "po_number": "PO-1234",
+            "amount": 1250,
+            "balance": 1250,
+            "paid_to_date": 0,
+            "is_deleted": false,
+            "date": "2026-09-15",
+            "last_sent_date": "2026-09-15",
+            "due_date": "2026-10-15",
+            "updated_at": 1760000000,
+            "archived_at": 0,
+            "client": {
+              "id": "Wpmbk5ezJn",
+              "name": "Northwind Analytics",
+              "display_name": "Northwind Analytics",
+              "balance": 1250,
+              "paid_to_date": 9800,
+              "is_deleted": false
+            }
+          },
+          {
+            "id": "Kz7mQ2bXyP",
+            "user_id": "Ua6Rw4pVbS",
+            "client_id": "Vq3xR8nLtD",
+            "status_id": "3",
+            "number": "INV-0107",
+            "po_number": "",
+            "amount": 4200,
+            "balance": 2100,
+            "paid_to_date": 2100,
+            "is_deleted": false,
+            "date": "2026-11-01",
+            "last_sent_date": "2026-11-01",
+            "due_date": "2030-12-01",
+            "updated_at": 1762000000,
+            "archived_at": 0,
+            "client": {
+              "id": "Vq3xR8nLtD",
+              "name": "Harbor Supply Co.",
+              "display_name": "Harbor Supply Co.",
+              "balance": 2100,
+              "paid_to_date": 2100,
+              "is_deleted": false
+            }
+          }
+        ],
+        "meta": {
+          "pagination": {
+            "total": 2,
+            "count": 2,
+            "per_page": 500,
+            "current_page": 1,
+            "total_pages": 1,
+            "links": []
+          }
+        }
+      }
+    },
+    {
+      "match": ["invoicing.co/api/v1/invoices?status_id=1"],
+      "json": {
+        "data": [
+          {
+            "id": "Lm4nP8qRsT",
+            "user_id": "Ua6Rw4pVbS",
+            "client_id": "Wpmbk5ezJn",
+            "status_id": "1",
+            "number": "INV-0112",
+            "po_number": "",
+            "amount": 980,
+            "balance": 0,
+            "paid_to_date": 0,
+            "is_deleted": false,
+            "date": "2026-11-16",
+            "last_sent_date": "",
+            "due_date": "2026-12-16",
+            "updated_at": 1763300000,
+            "archived_at": 0,
+            "client": {
+              "id": "Wpmbk5ezJn",
+              "name": "Northwind Analytics",
+              "display_name": "Northwind Analytics",
+              "balance": 1250,
+              "paid_to_date": 9800,
+              "is_deleted": false
+            }
+          }
+        ],
+        "meta": {
+          "pagination": {
+            "total": 1,
+            "count": 1,
+            "per_page": 50,
+            "current_page": 1,
+            "total_pages": 1,
+            "links": []
+          }
+        }
+      }
+    }
+  ]
+}

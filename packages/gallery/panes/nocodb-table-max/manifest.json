@@ -1,0 +1,25 @@
+{
+  "name": "NocoDB views",
+  "description": "A NocoDB Cloud table with a switcher for its views, search, paging, and a form that adds a record.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "tableId": {
+      "type": "string",
+      "label": "Table ID (from the table's API snippets)",
+      "default": ""
+    },
+    "viewId": {
+      "type": "string",
+      "label": "Start in view ID (empty: the default view)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NOCODB_TOKEN": {
+      "label": "NocoDB API token (Account > Tokens)",
+      "hosts": ["app.nocodb.com"],
+      "required": true
+    }
+  },
+  "network": ["app.nocodb.com"]
+}

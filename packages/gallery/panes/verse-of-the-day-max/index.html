@@ -1,0 +1,37 @@
+<div class="pane">
+  <header>
+    <div class="grow">
+      <h2 id="plan-name">Reading plan</h2>
+      <p id="status" class="small"></p>
+    </div>
+    <button id="restart" type="button" class="ghost">Start over</button>
+  </header>
+  <div class="meter" role="progressbar" aria-label="Plan progress" aria-valuemin="0" id="meter">
+    <span id="fill"></span>
+  </div>
+  <p id="votd" class="votd"></p>
+  <div class="body">
+    <article id="reader" aria-live="polite">
+      <div class="nav">
+        <button id="prev" type="button" aria-label="Previous chapter">‹</button>
+        <h3 id="chapter">–</h3>
+        <button id="next" type="button" aria-label="Next chapter">›</button>
+        <button id="mark" type="button" aria-pressed="false">Mark read</button>
+      </div>
+      <div id="text" class="text"></div>
+    </article>
+    <aside>
+      <form id="lookup" class="lookup">
+        <input id="ref" type="search" placeholder="Look up, e.g. Psalm 23" aria-label="Passage" />
+        <button type="submit">Go</button>
+      </form>
+      <p class="small">Every chapter of the plan</p>
+      <div id="map" class="map" role="group" aria-label="Chapters"></div>
+    </aside>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <span id="tr"></span>
+    <span>bible-api.com</span>
+  </footer>
+</div>

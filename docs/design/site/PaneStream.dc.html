@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live chart pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Live requests" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; text-align: left">
+<div style="display: flex; align-items: center; gap: 8px; padding: 4px 8px 0 18px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {{dot}}"></span>
+<span style="flex: 1; font-size: 12.5px; font-weight: 600; color: #5b6270">Requests per second, live</span>
+<button aria-pressed="{{paused}}" onClick="{{toggle}}" style="min-width: 76px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: #1a1c1f; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer">{{toggleLabel}}</button>
+</div>
+<div style="display: flex; align-items: baseline; gap: 8px; padding: 0 18px"><span style="font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; font-variant-numeric: tabular-nums">{{current}}</span><span style="font-size: 12.5px; color: #5b6270; font-variant-numeric: tabular-nums">peak {{peak}}</span></div>
+<div style="flex: 1; min-height: 0; padding-top: 8px">
+<svg viewBox="0 0 400 110" preserveAspectRatio="none" role="img" aria-label="A line chart of the last minute of requests" style="display: block; width: 100%; height: 100%">
+<path d="M0 28 L400 28 M0 56 L400 56 M0 84 L400 84" style="fill: none; stroke: #eceef1; stroke-width: 1; vector-effect: non-scaling-stroke"></path>
+<path d="{{area}}" style="fill: #c9f24d; fill-opacity: 0.5"></path>
+<path d="{{line}}" style="fill: none; stroke: #1a1c1f; stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke"></path>
+</svg>
+</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":560,"height":244}}'>
+class Component extends DCLogic {
+  next(prev) {
+    this.seed = ((this.seed || 17) * 1103515245 + 12345) % 2147483648;
+    const step = (this.seed / 2147483648 - 0.5) * 26;
+    return Math.max(12, Math.min(96, prev + step + (55 - prev) * 0.08));
+  }
+  points() {
+    if (!this.pts) {
+      this.pts = [50];
+      for (let i = 1; i < 40; i++) this.pts.push(this.next(this.pts[i - 1]));
+    }
+    return this.pts;
+  }
+  componentDidMount() {
+    this.timer = setInterval(() => {
+      if (this.state && this.state.paused) return;
+      const pts = this.points();
+      this.pts = pts.slice(1).concat(this.next(pts[pts.length - 1]));
+      this.forceUpdate();
+    }, 800);
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+  }
+  renderVals() {
+    const pts = this.points();
+    const paused = !!(this.state && this.state.paused);
+    const line = 'M' + pts.map((v, i) => ((i * 400) / 39).toFixed(1) + ' ' + (110 - v).toFixed(1)).join(' L');
+    return {
+      line: line,
+      area: line + ' L400 110 L0 110 Z',
+      current: Math.round(pts[pts.length - 1] * 4.2),
+      peak: Math.round(Math.max.apply(null, pts) * 4.2),
+      paused: paused,
+      dot: paused ? '#c3c8d0' : '#8fbf14',
+      toggleLabel: paused ? 'Resume' : 'Pause',
+      toggle: () => this.setState({ paused: !paused }),
+    };
+  }
+}
+</script>
+</body>
+</html>

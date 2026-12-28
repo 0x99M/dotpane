@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>NocoDB</span>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="records" aria-selected="true">Records</button>
+      <button type="button" role="tab" data-view="add" aria-selected="false">Add record</button>
+    </div>
+    <span id="count"></span>
+  </header>
+  <form id="tools">
+    <select id="view" data-dash-private aria-label="NocoDB view"></select>
+    <input
+      id="search"
+      data-dash-private
+      type="search"
+      placeholder="Search the display column"
+      aria-label="Search"
+    />
+    <button type="submit">Search</button>
+  </form>
+  <div id="body" data-dash-private></div>
+  <p id="message" hidden></p>
+</div>

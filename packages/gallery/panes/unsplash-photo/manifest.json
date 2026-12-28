@@ -1,0 +1,26 @@
+{
+  "name": "Unsplash photo",
+  "description": "A fresh Unsplash photo on a topic you choose every half hour, credited to its photographer the way Unsplash asks.",
+  "size": { "default": [4, 4], "min": [2, 2] },
+  "props": {
+    "topic": {
+      "type": "string",
+      "label": "Topic, such as mountains or coffee",
+      "default": "mountains"
+    },
+    "orientation": {
+      "type": "select",
+      "label": "Orientation",
+      "options": ["landscape", "portrait", "squarish"],
+      "default": "landscape"
+    }
+  },
+  "secrets": {
+    "UNSPLASH_KEY": {
+      "label": "Unsplash Access Key of your app",
+      "hosts": ["api.unsplash.com"],
+      "required": true
+    }
+  },
+  "network": ["api.unsplash.com"]
+}

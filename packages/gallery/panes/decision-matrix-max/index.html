@@ -1,0 +1,55 @@
+<div class="pane">
+  <aside class="list">
+    <h2>Decisions</h2>
+    <ul id="decisions" data-dash-private></ul>
+    <button id="new" type="button">+ New decision</button>
+  </aside>
+  <section class="main">
+    <div class="top">
+      <label class="sr" for="title">Decision</label>
+      <input
+        data-dash-private
+        id="title"
+        maxlength="60"
+        autocomplete="off"
+        placeholder="What are you deciding?"
+      />
+      <span id="delete-box" class="ask"></span>
+    </div>
+    <div class="tabs" id="tabs" role="group" aria-label="Show"></div>
+    <p id="best" class="best" data-dash-private></p>
+    <div id="view-scores" class="view">
+      <div class="scroll"><table id="matrix" data-dash-private></table></div>
+      <div class="buttons">
+        <button id="add-option" type="button">+ Option</button>
+        <button id="add-criterion" type="button">+ Criterion</button>
+      </div>
+      <svg
+        data-dash-private
+        id="chart"
+        role="img"
+        aria-label="Options ranked by weighted score"
+      ></svg>
+    </div>
+    <div id="view-sens" class="view" hidden>
+      <p class="muted">
+        Each row tries that criterion's weight from 0 to 10, others unchanged. Lime cells keep the
+        current leader on top; the ring is the weight you set.
+      </p>
+      <ul id="sens" class="sens" data-dash-private></ul>
+    </div>
+    <div id="view-notes" class="view" hidden>
+      <label class="sr" for="notes">Notes</label>
+      <textarea
+        data-dash-private
+        id="notes"
+        maxlength="3000"
+        placeholder="Why, what else to check, who to ask"
+      ></textarea>
+      <div class="decide">
+        <span id="decided" data-dash-private></span>
+        <button id="decide" type="button" class="primary">Mark decided</button>
+      </div>
+    </div>
+  </section>
+</div>

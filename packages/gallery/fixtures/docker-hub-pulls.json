@@ -1,0 +1,53 @@
+{
+  "responses": [
+    {
+      "match": ["hub.docker.com/v2/repositories/library/nginx/"],
+      "json": {
+        "user": "library",
+        "name": "nginx",
+        "namespace": "library",
+        "repository_type": "image",
+        "status": 1,
+        "status_description": "active",
+        "description": "Official build of Nginx.",
+        "is_private": false,
+        "is_automated": false,
+        "star_count": 21422,
+        "pull_count": 13595579248,
+        "last_updated": "__AGO_2d__",
+        "last_modified": "__AGO_25d__",
+        "date_registered": "2014-06-05T19:14:45Z",
+        "collaborator_count": 0,
+        "affiliation": null,
+        "hub_user": "stackbrew",
+        "has_starred": false,
+        "full_description": "# Quick reference\n\n-\t**Maintained by**:  \n\t[the NGINX Docker Maintainers](https://github.com/nginx/docker-nginx)\n\n-\t**Where to get help**:  \n\t[the Docker Community Slack](https://dockr.ly/comm-slack), [Server Fault](https://serverfault.com/help/on-topic), [Unix & Linux](https://unix.stackexchange.co",
+        "permissions": {
+          "read": true,
+          "write": false,
+          "admin": false
+        },
+        "media_types": [
+          "application/octet-stream",
+          "application/vnd.docker.container.image.v1+json",
+          "application/vnd.docker.distribution.manifest.list.v2+json",
+          "application/vnd.docker.distribution.manifest.v1+prettyjws",
+          "application/vnd.oci.image.index.v1+json"
+        ],
+        "content_types": ["unrecognized", "image"],
+        "categories": [
+          {
+            "name": "Web servers",
+            "slug": "web-servers"
+          }
+        ],
+        "immutable_tags_settings": {
+          "enabled": false,
+          "rules": [".*"]
+        },
+        "storage_size": 260603801776,
+        "source": null
+      }
+    }
+  ]
+}

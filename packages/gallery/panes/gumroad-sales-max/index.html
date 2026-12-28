@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <span>Gumroad · last 30 days</span>
+    <span id="status"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Revenue</span><span id="revenue" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Sales</span><span id="count" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Best day</span><span id="best" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Refunded</span><span id="refunds" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="split">
+    <section>
+      <h3>Revenue per day</h3>
+      <svg
+        id="chart"
+        data-dash-private
+        class="chart"
+        viewBox="0 0 300 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Loading"
+      ></svg>
+    </section>
+    <section>
+      <h3>By product</h3>
+      <ol id="products" class="bars"></ol>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

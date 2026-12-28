@@ -1,0 +1,22 @@
+{
+  "order": 703,
+  "plan": "max",
+  "extends": "todoist-today",
+  "summary": "Today, the next 7 days and your projects from Todoist; tick tasks off and add new ones.",
+  "tags": ["todoist", "tasks", "productivity", "todo", "planner"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Todoist for the overdue tasks and the next 7 days, and once an hour for your projects, with your API token as a placeholder."
+    },
+    {
+      "head": "Plan.",
+      "text": "Three tabs: today with the overdue tasks, the week grouped by day, and each project's overdue, today and later counts as a bar."
+    },
+    {
+      "head": "Act.",
+      "text": "The round button closes a task in Todoist. The form adds a task to the chosen project with a priority, due \"today\" unless the settings say otherwise."
+    }
+  ]
+}

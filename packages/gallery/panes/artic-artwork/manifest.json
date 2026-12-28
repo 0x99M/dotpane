@@ -1,0 +1,14 @@
+{
+  "name": "Chicago art of the day",
+  "description": "A public-domain work from the Art Institute of Chicago each day, with its artist, date, medium, main colour and whether it is on view. No key needed.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "props": {
+    "kind": {
+      "type": "select",
+      "label": "Kind of work",
+      "options": ["Any", "Paintings", "Prints", "Drawings", "Photographs", "Textiles"],
+      "default": "Paintings"
+    }
+  },
+  "network": ["api.artic.edu"]
+}

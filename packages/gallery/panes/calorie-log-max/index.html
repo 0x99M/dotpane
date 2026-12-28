@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <button id="prev" type="button" class="nav" aria-label="Day before">‹</button>
+    <span id="day">Today</span>
+    <button id="next" type="button" class="nav" aria-label="Day after">›</button>
+    <button id="today" type="button" class="nav">Today</button>
+    <span id="sum"></span>
+  </header>
+  <section class="diary" aria-label="Diary">
+    <div class="add">
+      <select id="meal" aria-label="Meal">
+        <option value="0">Breakfast</option>
+        <option value="1">Lunch</option>
+        <option value="2">Dinner</option>
+        <option value="3">Snacks</option>
+      </select>
+      <input
+        id="food"
+        class="wide"
+        type="text"
+        maxlength="60"
+        placeholder="Food"
+        aria-label="Food"
+      />
+      <input id="kcal" type="number" min="0" max="5000" placeholder="kcal" aria-label="Calories" />
+      <input id="p" type="number" min="0" max="500" placeholder="P g" aria-label="Protein, grams" />
+      <input id="c" type="number" min="0" max="500" placeholder="C g" aria-label="Carbs, grams" />
+      <input id="f" type="number" min="0" max="500" placeholder="F g" aria-label="Fat, grams" />
+      <button id="addBtn" type="button" class="primary">Add</button>
+    </div>
+    <div id="recent" class="recent" role="group" aria-label="Add a recent food again"></div>
+    <div id="meals" class="meals"></div>
+  </section>
+  <section class="side" aria-label="Day summary">
+    <div class="split">
+      <svg id="donut" viewBox="0 0 100 100" role="img" aria-label="Macro split">
+        <circle class="track" cx="50" cy="50" r="38"></circle>
+        <g id="arcs" transform="rotate(-90 50 50)"></g>
+        <text id="donutKcal" class="big" x="50" y="52">0</text>
+        <text class="small" x="50" y="66">kcal</text>
+      </svg>
+      <div id="targets" class="targets"></div>
+    </div>
+    <svg id="week" class="week" role="img" aria-label="Last seven days"></svg>
+  </section>
+</div>

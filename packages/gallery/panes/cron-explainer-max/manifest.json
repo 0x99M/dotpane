@@ -1,0 +1,30 @@
+{
+  "name": "Cron studio",
+  "description": "Build a cron expression field by field or type one, read it in plain English, see its next runs side by side in several time zones and a seven-day timeline of when it fires, and keep the expressions you use in a saved list.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "expression": {
+      "type": "string",
+      "label": "Cron expression to open with",
+      "default": "0 9 * * 1-5"
+    },
+    "scheduleZone": {
+      "type": "string",
+      "label": "Time zone the schedule runs in, such as UTC (empty for yours)",
+      "default": "UTC"
+    },
+    "zones": {
+      "type": "string[]",
+      "label": "Time zones to show the runs in (up to 4)",
+      "default": ["America/New_York", "Europe/London", "Asia/Tokyo"]
+    },
+    "count": {
+      "type": "number",
+      "label": "How many next runs to list",
+      "default": 10,
+      "min": 3,
+      "max": 25
+    }
+  },
+  "network": []
+}

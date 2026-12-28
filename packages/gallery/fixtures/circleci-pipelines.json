@@ -1,0 +1,284 @@
+{
+  "responses": [
+    {
+      "match": ["circleci.com/api/v2/project/gh/CircleCI-Public/circleci-cli/pipeline"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "id": "12ada52a-5a41-4f1f-92ae-a039b2e9ccea",
+            "errors": [],
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "updated_at": "__AGO_6m__",
+            "number": 8306,
+            "state": "created",
+            "created_at": "__AGO_6m__",
+            "warnings": [],
+            "trigger": {
+              "received_at": "__AGO_6m__",
+              "type": "webhook",
+              "actor": {
+                "login": "example-dev",
+                "avatar_url": null
+              }
+            },
+            "vcs": {
+              "origin_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "target_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "review_url": "",
+              "revision": "9f91d149801415b3a71413c5c7aba2f45dececa4",
+              "review_id": "",
+              "provider_name": "GitHub",
+              "commit": {
+                "subject": "Add run artifacts and run list --status",
+                "body": ""
+              },
+              "branch": "main"
+            }
+          },
+          {
+            "id": "26706fc0-48de-443e-bb09-22ca787b711d",
+            "errors": [],
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "updated_at": "__AGO_50m__",
+            "number": 8305,
+            "state": "created",
+            "created_at": "__AGO_50m__",
+            "warnings": [],
+            "trigger": {
+              "received_at": "__AGO_50m__",
+              "type": "webhook",
+              "actor": {
+                "login": "a.lee",
+                "avatar_url": null
+              }
+            },
+            "vcs": {
+              "origin_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "target_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "review_url": "",
+              "revision": "93e18f22b872ec943c05d9953bdddb83078bc19b",
+              "review_id": "",
+              "provider_name": "GitHub",
+              "commit": {
+                "subject": "Fix config validate for orbs with private images",
+                "body": ""
+              },
+              "branch": "main"
+            }
+          },
+          {
+            "id": "c67ac29b-3cba-4537-a9e5-4d0cf73eb321",
+            "errors": [],
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "updated_at": "__AGO_3h__",
+            "number": 8304,
+            "state": "created",
+            "created_at": "__AGO_3h__",
+            "warnings": [],
+            "trigger": {
+              "received_at": "__AGO_3h__",
+              "type": "webhook",
+              "actor": {
+                "login": "example-dev",
+                "avatar_url": null
+              }
+            },
+            "vcs": {
+              "origin_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "target_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "review_url": "",
+              "revision": "d8cf7d2d24acc13ae04dc3efebecceb9e71fb87f",
+              "review_id": "",
+              "provider_name": "GitHub",
+              "commit": {
+                "subject": "Add run artifacts and run list --status",
+                "body": ""
+              },
+              "branch": "feature/run-artifacts"
+            }
+          },
+          {
+            "id": "5c8204c2-af25-42c3-bb81-4796ca19242a",
+            "errors": [],
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "updated_at": "__AGO_9h__",
+            "number": 8303,
+            "state": "created",
+            "created_at": "__AGO_9h__",
+            "warnings": [],
+            "trigger": {
+              "received_at": "__AGO_9h__",
+              "type": "webhook",
+              "actor": {
+                "login": "dependabot[bot]",
+                "avatar_url": null
+              }
+            },
+            "vcs": {
+              "origin_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "target_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "review_url": "",
+              "revision": "a0e50f0ec219648669adccae2101eeab9994a295",
+              "review_id": "",
+              "provider_name": "GitHub",
+              "commit": {
+                "subject": "Bump golang.org/x/net from 0.46.0 to 0.47.0",
+                "body": ""
+              },
+              "branch": "dependabot/go_modules/golang.org/x/net-0.47.0"
+            }
+          },
+          {
+            "id": "829b3194-88f8-42f2-9006-267427dbd36f",
+            "errors": [],
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "updated_at": "__AGO_1d__",
+            "number": 8302,
+            "state": "created",
+            "created_at": "__AGO_1d__",
+            "warnings": [],
+            "trigger": {
+              "received_at": "__AGO_1d__",
+              "type": "webhook",
+              "actor": {
+                "login": "m.ortiz",
+                "avatar_url": "https://avatars.githubusercontent.com/u/17709309?v=4"
+              }
+            },
+            "vcs": {
+              "origin_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "target_repository_url": "https://github.com/CircleCI-Public/circleci-cli",
+              "review_url": "",
+              "revision": "58dd7e89a6ce95147927176f10db5f6b3545e7a2",
+              "review_id": "",
+              "provider_name": "GitHub",
+              "commit": {
+                "subject": "Release v0.1.33000",
+                "body": ""
+              },
+              "branch": "main"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/pipeline/12ada52a-5a41-4f1f-92ae-a039b2e9ccea/workflow"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "pipeline_id": "12ada52a-5a41-4f1f-92ae-a039b2e9ccea",
+            "id": "00000001-1111-4222-8333-000000000007",
+            "name": "ci",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "running",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8306,
+            "created_at": "__AGO_6m__",
+            "stopped_at": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/pipeline/26706fc0-48de-443e-bb09-22ca787b711d/workflow"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "pipeline_id": "26706fc0-48de-443e-bb09-22ca787b711d",
+            "id": "00000011-1111-4222-8333-000000000017",
+            "name": "ci",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "failed",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8305,
+            "created_at": "__AGO_50m__",
+            "stopped_at": "__AGO_43m__"
+          },
+          {
+            "pipeline_id": "26706fc0-48de-443e-bb09-22ca787b711d",
+            "id": "00000012-1111-4222-8333-000000000018",
+            "name": "release",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "not_run",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8305,
+            "created_at": "__AGO_50m__",
+            "stopped_at": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/pipeline/c67ac29b-3cba-4537-a9e5-4d0cf73eb321/workflow"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "pipeline_id": "c67ac29b-3cba-4537-a9e5-4d0cf73eb321",
+            "id": "00000021-1111-4222-8333-000000000027",
+            "name": "ci",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "success",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8304,
+            "created_at": "__AGO_3h__",
+            "stopped_at": "__AGO_174m__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/pipeline/5c8204c2-af25-42c3-bb81-4796ca19242a/workflow"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "pipeline_id": "5c8204c2-af25-42c3-bb81-4796ca19242a",
+            "id": "00000031-1111-4222-8333-000000000037",
+            "name": "ci",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "success",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8303,
+            "created_at": "__AGO_9h__",
+            "stopped_at": "__AGO_535m__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/pipeline/829b3194-88f8-42f2-9006-267427dbd36f/workflow"],
+      "json": {
+        "next_page_token": null,
+        "items": [
+          {
+            "pipeline_id": "829b3194-88f8-42f2-9006-267427dbd36f",
+            "id": "00000041-1111-4222-8333-000000000047",
+            "name": "ci",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "success",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8302,
+            "created_at": "__AGO_1d__",
+            "stopped_at": "__AGO_1431m__"
+          },
+          {
+            "pipeline_id": "829b3194-88f8-42f2-9006-267427dbd36f",
+            "id": "00000042-1111-4222-8333-000000000048",
+            "name": "release",
+            "project_slug": "gh/CircleCI-Public/circleci-cli",
+            "status": "success",
+            "started_by": "5e8bd4cc-6a4e-4c8d-9f0b-2c8f0f6c1a11",
+            "pipeline_number": 8302,
+            "created_at": "__AGO_1d__",
+            "stopped_at": "__AGO_1431m__"
+          }
+        ]
+      }
+    }
+  ]
+}

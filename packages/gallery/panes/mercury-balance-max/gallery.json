@@ -1,0 +1,26 @@
+{
+  "order": 4807,
+  "plan": "max",
+  "extends": "mercury-balance",
+  "summary": "Mercury balances with weekly money in and out, burn and runway, top payees and a searchable list.",
+  "tags": ["mercury", "banking", "business", "cash-flow", "runway", "chart", "finance", "startups"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your account balances; every 30 minutes up to 500 transactions per account for the last 30 or 90 days, with your read-only token as a placeholder."
+    },
+    {
+      "head": "Add up.",
+      "text": "Failed, cancelled and reversed transactions are left out, and so are moves between your own Mercury accounts. Each week gets a bar for money in and one for money out."
+    },
+    {
+      "head": "Runway.",
+      "text": "Burn is the net money out per 30 days over the window; runway is the balance divided by that burn. It shows only when you spend more than comes in."
+    },
+    {
+      "head": "Search.",
+      "text": "Type in the search box to filter the transaction list by payee, description or note, right in the pane."
+    }
+  ]
+}

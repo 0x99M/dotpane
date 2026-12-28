@@ -1,0 +1,495 @@
+{
+  "props": { "team": "acme" },
+  "responses": [
+    {
+      "match": ["api.vercel.com/v7/deployments"],
+      "json": {
+        "deployments": [
+          {
+            "uid": "dpl_1v4ysjB4f0RsD8LHZg6RakGnRAxP",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-1v4ysjb4f-acme.vercel.app",
+            "created": 1794767160000,
+            "createdAt": 1794767160000,
+            "buildingAt": 1794767167000,
+            "source": "git",
+            "state": "BUILDING",
+            "readyState": "BUILDING",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/1v4ysjB4f0RsD8LHZg6RakGnRAxP",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Fix the pricing table on mobile",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "de11cc9dea959c212e9c82b1478c281d687c966c",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false
+          },
+          {
+            "uid": "dpl_JqqeJJA6AP0PL6LUWNk7urPMvN8a",
+            "name": "acme-docs",
+            "projectId": "prj_7Kd2pQwE4rTyU6iOaS8dF0gH",
+            "url": "acme-docs-jqqejja6a-acme.vercel.app",
+            "created": 1794754020000,
+            "createdAt": 1794754020000,
+            "buildingAt": 1794754023000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-docs/JqqeJJA6AP0PL6LUWNk7urPMvN8a",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Bump next to 16.4.2",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "dark-mode",
+              "githubCommitRepo": "acme-docs",
+              "githubCommitSha": "2a7c18806a3753915c76f18a0585a01c4c7d6df0",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794754053000
+          },
+          {
+            "uid": "dpl_XV3poApuwXEVY3VgvWMggwMDSByY",
+            "name": "acme-api",
+            "projectId": "prj_1Zx3cVbN5mLkJ7hGfD9sA2qW",
+            "url": "acme-api-xv3poapuw-acme.vercel.app",
+            "created": 1794748380000,
+            "createdAt": 1794748380000,
+            "buildingAt": 1794748383000,
+            "source": "git",
+            "state": "ERROR",
+            "readyState": "ERROR",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-api/XV3poApuwXEVY3VgvWMggwMDSByY",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Add the changelog page",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "fix-pricing",
+              "githubCommitRepo": "acme-api",
+              "githubCommitSha": "c9a937a68c8f95ef04a012e8677fd139d84a1d3a",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794748459000,
+            "errorCode": "BUILD_FAILED",
+            "errorMessage": "Command \"npm run build\" exited with 1"
+          },
+          {
+            "uid": "dpl_o4AeCwMqNHzR3fYiY8jS0fGoy02Z",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-o4aecwmqn-acme.vercel.app",
+            "created": 1794734340000,
+            "createdAt": 1794734340000,
+            "buildingAt": 1794734348000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/o4AeCwMqNHzR3fYiY8jS0fGoy02Z",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Speed up image loading",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "docs-search",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "f21ff5eb6ed78f5d0960afe94bbdbb01dc14ed57",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794734416000
+          },
+          {
+            "uid": "dpl_iqZ9KXTvkFVuWVM2FrKxvVgLxDFp",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-iqz9kxtvk-acme.vercel.app",
+            "created": 1794730380000,
+            "createdAt": 1794730380000,
+            "buildingAt": 1794730387000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/iqZ9KXTvkFVuWVM2FrKxvVgLxDFp",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Update the docs search",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "3cc217790825c7cc67e84707ec717f158895787f",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": true,
+            "ready": 1794730445000
+          },
+          {
+            "uid": "dpl_fscKD9rC2hX4PJxnJr81cGLdZKD5",
+            "name": "acme-api",
+            "projectId": "prj_1Zx3cVbN5mLkJ7hGfD9sA2qW",
+            "url": "acme-api-fsckd9rc2-acme.vercel.app",
+            "created": 1794718620000,
+            "createdAt": 1794718620000,
+            "buildingAt": 1794718626000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-api/fscKD9rC2hX4PJxnJr81cGLdZKD5",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Refactor auth middleware",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-api",
+              "githubCommitSha": "ec08693c7401f5ce2425d75a4b78dc3d6baf71d7",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": true,
+            "ready": 1794718738000
+          },
+          {
+            "uid": "dpl_hvxWgTUgb8KHa3kMrh6XMFhTi1m6",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-hvxwgtugb-acme.vercel.app",
+            "created": 1794712260000,
+            "createdAt": 1794712260000,
+            "buildingAt": 1794712269000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/hvxWgTUgb8KHa3kMrh6XMFhTi1m6",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Merge pull request #212 from acme/dark-mode",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "dark-mode",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "cb8f1137c938c68d1027e5d35c7fe05880b91b2e",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794712347000
+          },
+          {
+            "uid": "dpl_ZmwtT4hS0vwUXsMo5Agm0SWtTfU3",
+            "name": "acme-docs",
+            "projectId": "prj_7Kd2pQwE4rTyU6iOaS8dF0gH",
+            "url": "acme-docs-zmwtt4hs0-acme.vercel.app",
+            "created": 1794700140000,
+            "createdAt": 1794700140000,
+            "buildingAt": 1794700146000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-docs/ZmwtT4hS0vwUXsMo5Agm0SWtTfU3",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Fix the pricing table on mobile",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "fix-pricing",
+              "githubCommitRepo": "acme-docs",
+              "githubCommitSha": "5b48368ecc3136d8ac738c8ca5be6d6b8016e14d",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794700172000
+          },
+          {
+            "uid": "dpl_y4cY4M66veZXjKjLN4Z5gUvFxtxc",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-y4cy4m66v-acme.vercel.app",
+            "created": 1794688260000,
+            "createdAt": 1794688260000,
+            "buildingAt": 1794688267000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/y4cY4M66veZXjKjLN4Z5gUvFxtxc",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Bump next to 16.4.2",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "docs-search",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "94b24700efac6de6c7c66f539de552dd2bfcd686",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794688329000
+          },
+          {
+            "uid": "dpl_qm06rTxBNLoeqsMQzuMrwCgQLD8J",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-qm06rtxbn-acme.vercel.app",
+            "created": 1794671220000,
+            "createdAt": 1794671220000,
+            "buildingAt": 1794671226000,
+            "source": "git",
+            "state": "ERROR",
+            "readyState": "ERROR",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/qm06rTxBNLoeqsMQzuMrwCgQLD8J",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Add the changelog page",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "7b8fba722e79e0d7f7cd9231513de7811c5f4755",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794671297000,
+            "errorCode": "BUILD_FAILED",
+            "errorMessage": "Command \"npm run build\" exited with 1"
+          },
+          {
+            "uid": "dpl_fYatqEoPRw8ZAYbT5c6Hv4mZCmqV",
+            "name": "acme-docs",
+            "projectId": "prj_7Kd2pQwE4rTyU6iOaS8dF0gH",
+            "url": "acme-docs-fyatqeopr-acme.vercel.app",
+            "created": 1794664080000,
+            "createdAt": 1794664080000,
+            "buildingAt": 1794664088000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-docs/fYatqEoPRw8ZAYbT5c6Hv4mZCmqV",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Speed up image loading",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-docs",
+              "githubCommitSha": "56e12b56833ce1378b93983c4b978eaf18463b8a",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": true,
+            "ready": 1794664114000
+          },
+          {
+            "uid": "dpl_cc3nskZfKLpangNJpFY38tAaGWn9",
+            "name": "acme-api",
+            "projectId": "prj_1Zx3cVbN5mLkJ7hGfD9sA2qW",
+            "url": "acme-api-cc3nskzfk-acme.vercel.app",
+            "created": 1794653880000,
+            "createdAt": 1794653880000,
+            "buildingAt": 1794653884000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-api/cc3nskZfKLpangNJpFY38tAaGWn9",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Update the docs search",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "dark-mode",
+              "githubCommitRepo": "acme-api",
+              "githubCommitSha": "a1240c23535005d32404f2668a17aa7b9d7ba71e",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794653966000
+          },
+          {
+            "uid": "dpl_QhUgwaa59LppSyVhScBWVhUKgBHt",
+            "name": "acme-web",
+            "projectId": "prj_3Fh8sYkL2mNqR7tVwX9zA1bC",
+            "url": "acme-web-qhugwaa59-acme.vercel.app",
+            "created": 1794641160000,
+            "createdAt": 1794641160000,
+            "buildingAt": 1794641168000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-web/QhUgwaa59LppSyVhScBWVhUKgBHt",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Refactor auth middleware",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "fix-pricing",
+              "githubCommitRepo": "acme-web",
+              "githubCommitSha": "4b08ce113ed91bb971871853f5f904149f26dab2",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false,
+            "ready": 1794641240000
+          },
+          {
+            "uid": "dpl_AgkmTRg1CRhT5KxUUhpgjs6p7y8H",
+            "name": "acme-docs",
+            "projectId": "prj_7Kd2pQwE4rTyU6iOaS8dF0gH",
+            "url": "acme-docs-agkmtrg1c-acme.vercel.app",
+            "created": 1794638760000,
+            "createdAt": 1794638760000,
+            "buildingAt": 1794638768000,
+            "source": "git",
+            "state": "CANCELED",
+            "readyState": "CANCELED",
+            "type": "LAMBDAS",
+            "target": null,
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-docs/AgkmTRg1CRhT5KxUUhpgjs6p7y8H",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Merge pull request #212 from acme/dark-mode",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "docs-search",
+              "githubCommitRepo": "acme-docs",
+              "githubCommitSha": "4847ec0e4cfa01162043a7e2c2a97ce20423e5e2",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": false
+          },
+          {
+            "uid": "dpl_qUxjBfYZuy3oJCASmfu9G7ukNAd0",
+            "name": "acme-api",
+            "projectId": "prj_1Zx3cVbN5mLkJ7hGfD9sA2qW",
+            "url": "acme-api-quxjbfyzu-acme.vercel.app",
+            "created": 1794621180000,
+            "createdAt": 1794621180000,
+            "buildingAt": 1794621187000,
+            "source": "git",
+            "state": "READY",
+            "readyState": "READY",
+            "type": "LAMBDAS",
+            "target": "production",
+            "creator": {
+              "uid": "eLrCnEgbKhsHyfbiNR7E8496",
+              "email": "dev@example.com",
+              "username": "acme-dev",
+              "githubLogin": "acme-dev"
+            },
+            "inspectorUrl": "https://vercel.com/acme/acme-api/qUxjBfYZuy3oJCASmfu9G7ukNAd0",
+            "meta": {
+              "githubCommitAuthorName": "Acme Dev",
+              "githubCommitMessage": "Fix the pricing table on mobile",
+              "githubCommitOrg": "acme",
+              "githubCommitRef": "main",
+              "githubCommitRepo": "acme-api",
+              "githubCommitSha": "b06370a2935d428e984ad8fa6d7fd04dceba5b30",
+              "githubDeployment": "1"
+            },
+            "isRollbackCandidate": true,
+            "ready": 1794621292000
+          }
+        ],
+        "pagination": { "count": 15, "next": 1794621179999, "prev": 1794767160001 }
+      }
+    }
+  ]
+}

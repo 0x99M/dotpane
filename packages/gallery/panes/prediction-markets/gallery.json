@@ -1,0 +1,21 @@
+{
+  "order": 4816,
+  "plan": "pro",
+  "summary": "Open yes/no questions on Manifold with the crowd's chance, today's trading and when each closes.",
+  "tags": ["prediction-markets", "forecasting", "manifold", "markets", "odds"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Manifold's public API for open yes/no markets, sorted and filtered as in its settings. No key is needed; answers are cached for 5 minutes."
+    },
+    {
+      "head": "Read.",
+      "text": "Each row is a question with the market's chance of YES, how much play money (mana) changed hands today, how many people traded and when it closes."
+    },
+    {
+      "head": "Open.",
+      "text": "Pick a question to open it on Manifold, after Dotpane shows you where the link goes."
+    }
+  ]
+}

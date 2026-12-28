@@ -1,0 +1,20 @@
+{
+  "order": 608,
+  "summary": "Active Paddle subscriptions and the next ones to renew.",
+  "tags": ["paddle", "payments", "subscriptions", "saas"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Paddle for your active subscriptions, 200 a page, with your API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Sort.",
+      "text": "They are sorted by the next billing date, and one more call looks up the email of each customer in the list."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the active count; below are the next renewals with the plan, the amount before tax and when."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sortable table pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Deploys" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 13px; font-weight: 500; line-height: 1.4; text-align: left">
+<div style="display: flex; justify-content: space-between; gap: 12px; padding: 13px 18px 2px; font-size: 12.5px; font-weight: 600; color: #5b6270"><span>Deploys</span><span>Sorted by {{sortedBy}}</span></div>
+<div style="flex: 1; min-height: 0; padding: 0 8px 6px; overflow: auto">
+<div style="min-width: 400px">
+<div style="display: grid; grid-template-columns: minmax(0, 1.3fr) 96px 86px 92px; align-items: center">
+<sc-for list="{{heads}}" as="h" hint-placeholder-count="4"><button onClick="{{h.sort}}" aria-label="{{h.aria}}" style="display: flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px; border: 0; border-radius: 10px; background: transparent; color: {{h.fg}}; font: inherit; font-size: 12px; font-weight: 700; text-align: left; cursor: pointer">{{h.label}}<span aria-hidden="true" style="font-size: 11px">{{h.arrow}}</span></button></sc-for>
+</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="5"><div style="display: grid; grid-template-columns: minmax(0, 1.3fr) 96px 86px 92px; align-items: center; min-height: 33px; border-top: 1px solid #eceef1">
+<span style="padding: 0 10px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.service}}</span>
+<span style="padding: 0 10px"><span style="display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: {{r.bg}}; color: {{r.fg}}">{{r.status}}</span></span>
+<span style="padding: 0 10px; color: #5b6270; font-variant-numeric: tabular-nums">{{r.took}}</span>
+<span style="padding: 0 10px; color: #5b6270">{{r.when}}</span>
+</div></sc-for>
+</div>
+</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":560,"height":244}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const key = (this.state && this.state.key) || 'age';
+    const dir = (this.state && this.state.dir) || 1;
+    const pills = { Live: ['#e6f4ea', '#166c2f', 2], Building: ['#fdf3dc', '#8a5a00', 1], Failed: ['#fdecea', '#912018', 0] };
+    const data = [
+      { service: 'api', status: 'Live', secs: 48, took: '48 s', age: 2, when: '2 min ago' },
+      { service: 'web', status: 'Live', secs: 92, took: '1 m 32 s', age: 14, when: '14 min ago' },
+      { service: 'usercontent', status: 'Live', secs: 37, took: '37 s', age: 60, when: '1 h ago' },
+      { service: 'jobs', status: 'Building', secs: 21, took: '21 s', age: 0, when: 'Just now' },
+      { service: 'egress', status: 'Failed', secs: 12, took: '12 s', age: 180, when: '3 h ago' },
+    ];
+    const value = (r) => (key === 'status' ? pills[r.status][2] : r[key]);
+    const rows = data
+      .slice()
+      .sort((a, b) => (value(a) < value(b) ? -1 : value(a) > value(b) ? 1 : 0) * dir)
+      .map((r) => ({ service: r.service, status: r.status, took: r.took, when: r.when, bg: pills[r.status][0], fg: pills[r.status][1] }));
+    const cols = [['service', 'Service'], ['status', 'Status'], ['secs', 'Took'], ['age', 'Deployed']];
+    const heads = cols.map((c) => {
+      const on = c[0] === key;
+      return {
+        label: c[1],
+        arrow: on ? (dir === 1 ? '↑' : '↓') : '',
+        fg: on ? '#1a1c1f' : '#5b6270',
+        aria: 'Sort by ' + c[1],
+        sort: () => this.setState({ key: c[0], dir: on ? -dir : 1 }),
+      };
+    });
+    const label = cols.filter((c) => c[0] === key)[0][1].toLowerCase();
+    return { rows: rows, heads: heads, sortedBy: label };
+  }
+}
+</script>
+</body>
+</html>

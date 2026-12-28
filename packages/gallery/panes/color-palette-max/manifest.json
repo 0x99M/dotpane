@@ -1,0 +1,22 @@
+{
+  "name": "Palette studio",
+  "description": "Colour palettes from harmony rules (analogous, complementary, triad and more) around a base colour, a WCAG contrast check of every pair, and saved palettes in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "harmony": {
+      "type": "select",
+      "label": "Harmony to open with",
+      "options": [
+        "Analogous",
+        "Complementary",
+        "Split complementary",
+        "Triad",
+        "Tetrad",
+        "Monochrome",
+        "Random"
+      ],
+      "default": "Analogous"
+    }
+  },
+  "network": []
+}

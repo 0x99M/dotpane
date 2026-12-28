@@ -1,0 +1,21 @@
+{
+  "name": "Packing list",
+  "description": "A packing list for your next trip, started from a template for the kind of trip: tick things off as they go in the bag, add your own, and start over for the next trip. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "template": {
+      "type": "select",
+      "label": "Kind of trip",
+      "options": [
+        "Weekend away",
+        "Beach holiday",
+        "City break",
+        "Business trip",
+        "Hiking",
+        "Ski trip"
+      ],
+      "default": "Weekend away"
+    }
+  },
+  "network": []
+}

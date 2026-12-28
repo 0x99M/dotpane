@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <div class="row" id="add">
+      <input
+        id="code"
+        type="text"
+        inputmode="numeric"
+        autocomplete="off"
+        maxlength="20"
+        placeholder="Add a barcode"
+        aria-label="Barcode digits to add"
+      />
+      <button type="button" class="go">Add</button>
+    </div>
+    <div class="basis" role="group" aria-label="Values per">
+      <button type="button" data-basis="100" aria-pressed="true">100 g</button>
+      <button type="button" data-basis="serving" aria-pressed="false">Serving</button>
+    </div>
+  </header>
+  <div class="scroll"><table id="table"></table></div>
+  <section id="detail" aria-live="polite">
+    <div class="detail-head">
+      <strong id="dName"></strong>
+      <span id="dMeta"></span>
+    </div>
+    <p id="dIng"></p>
+  </section>
+  <p id="msg" hidden></p>
+</div>

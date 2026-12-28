@@ -1,0 +1,105 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 12px 6px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+}
+
+.who {
+  min-width: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.who p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.name {
+  font-weight: 800;
+}
+
+.muted,
+footer,
+.label,
+.record {
+  color: var(--dash-muted, #555d6a);
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  align-content: start;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+li.top {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+li.top .label,
+li.top .record {
+  color: #3f5800;
+}
+
+.label {
+  font-size: 12px;
+}
+
+.rating {
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.record {
+  font-size: 11px;
+}
+
+.msg {
+  margin: auto;
+  text-align: center;
+  color: var(--dash-muted, #555d6a);
+}
+
+footer {
+  font-size: 11px;
+}

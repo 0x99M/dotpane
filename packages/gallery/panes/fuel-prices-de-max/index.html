@@ -1,0 +1,45 @@
+<div class="pane">
+  <header>
+    <span id="place" class="title">Fuel price board</span>
+    <div class="tabs" role="group" aria-label="Fuel">
+      <button type="button" data-fuel="e5" aria-pressed="false">E5</button>
+      <button type="button" data-fuel="e10" aria-pressed="true">E10</button>
+      <button type="button" data-fuel="diesel" aria-pressed="false">Diesel</button>
+      <button type="button" id="openOnly" aria-pressed="true">Open only</button>
+    </div>
+  </header>
+  <div id="tiles" class="tiles"></div>
+  <div class="body">
+    <section class="history">
+      <p id="histTitle" class="small">Lowest open price nearby</p>
+      <div class="chart">
+        <span id="hi" class="hi" aria-hidden="true"></span>
+        <svg
+          id="chart"
+          viewBox="0 0 400 120"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Lowest nearby price over time"
+        ></svg>
+        <span id="lo" class="lo" aria-hidden="true"></span>
+      </div>
+      <p id="histNote" class="small"></p>
+    </section>
+    <div class="tablewrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Station</th>
+            <th>E5</th>
+            <th>E10</th>
+            <th>Diesel</th>
+            <th>km</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>Tankerkönig · MTS-K · CC BY 4.0</footer>
+</div>

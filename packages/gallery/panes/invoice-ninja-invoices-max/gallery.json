@@ -1,0 +1,26 @@
+{
+  "order": 3521,
+  "plan": "max",
+  "extends": "invoice-ninja-invoices",
+  "summary": "Invoice Ninja receivables by age and client, days late, and marking drafts as sent.",
+  "tags": ["invoice-ninja", "invoices", "accounting", "billing", "aging"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane makes two calls to hosted Invoice Ninja: your unpaid invoices and your newest drafts."
+    },
+    {
+      "head": "Age.",
+      "text": "Aging sorts what is owed into not due, 1–30, 31–60, 61–90 and over 90 days late; By client ranks who owes the most."
+    },
+    {
+      "head": "Chase.",
+      "text": "Unpaid lists every open invoice, latest first, with its balance and how many days late it is; the tiles add the average days late."
+    },
+    {
+      "head": "Send.",
+      "text": "In Drafts, press Mark sent, then confirm: Invoice Ninja marks the draft as sent (no email goes out) and the pane reloads."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 4909,
+  "plan": "max",
+  "extends": "gomoku",
+  "summary": "Gomoku with four computer levels, two board sizes, an exactly-five rule, undo, hints and your record.",
+  "tags": ["fun", "games", "board-game", "strategy", "gomoku", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Pick the level, a 15 by 15 or 19 by 19 board, who starts, and whether six or more in a row counts or only exactly five."
+    },
+    {
+      "head": "Think.",
+      "text": "Easy and Medium score every free point by the lines of five it opens and closes. Hard and Expert search the best of them several moves deep with alpha-beta pruning, within 0.15 seconds."
+    },
+    {
+      "head": "Help.",
+      "text": "Undo takes back your last move and the reply. Hint asks the Hard search for your best point. Move numbers show the order of play. Keys: arrows and Enter, U and H."
+    },
+    {
+      "head": "Record.",
+      "text": "Wins, losses and draws per level and your last 30 games are kept in dash.storage, with games where you used undo or a hint marked."
+    }
+  ]
+}

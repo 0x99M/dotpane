@@ -1,0 +1,15 @@
+{
+  "name": "Secret fetch",
+  "description": "Calls mock-upstream /echo and /leak with TEST_TOKEN (TC-E2E-024).",
+  "size": {
+    "default": [4, 3]
+  },
+  "secrets": {
+    "TEST_TOKEN": {
+      "label": "Test token",
+      "hosts": ["upstream.mock.dotpane.com"],
+      "required": true
+    }
+  },
+  "network": ["upstream.mock.dotpane.com"]
+}

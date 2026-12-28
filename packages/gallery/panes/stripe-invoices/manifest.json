@@ -1,0 +1,13 @@
+{
+  "name": "Stripe invoices",
+  "description": "Your open Stripe invoices: how much is owed, how much of it is overdue, and the invoices that are most late first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Invoices read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

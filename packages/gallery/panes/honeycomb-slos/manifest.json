@@ -1,0 +1,26 @@
+{
+  "name": "Honeycomb SLOs",
+  "description": "Your Honeycomb SLOs with how much error budget each has left and its recent compliance against the target, the ones closest to running out first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Honeycomb region",
+      "options": ["US", "EU"],
+      "default": "US"
+    },
+    "dataset": {
+      "type": "string",
+      "label": "Dataset slug (__all__ for the whole environment)",
+      "default": "__all__"
+    }
+  },
+  "secrets": {
+    "HONEYCOMB_API_KEY": {
+      "label": "Honeycomb configuration key (Manage SLOs)",
+      "hosts": ["api.eu1.honeycomb.io", "api.honeycomb.io"],
+      "required": true
+    }
+  },
+  "network": ["api.eu1.honeycomb.io", "api.honeycomb.io"]
+}

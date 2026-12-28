@@ -1,0 +1,162 @@
+{
+  "responses": [
+    {
+      "match": ["api.usemotion.com/v1/users/me"],
+      "json": { "id": "usr_8kq2Lw3pXa", "name": "Avery Example", "email": "avery@example.com" }
+    },
+    {
+      "match": ["api.usemotion.com/v1/tasks?assigneeId=usr_8kq2Lw3pXa"],
+      "json": {
+        "meta": { "pageSize": 4 },
+        "tasks": [
+          {
+            "id": "tsk_Q1aZ8pR2",
+            "name": "Prepare board update",
+            "description": "<p>Numbers for October and the hiring plan.</p>",
+            "duration": 90,
+            "dueDate": "__IN_1d__",
+            "deadlineType": "HARD",
+            "parentRecurringTaskId": null,
+            "completed": false,
+            "completedTime": null,
+            "updatedTime": "__AGO_2h__",
+            "startOn": "__TODAY__",
+            "creator": {
+              "id": "usr_8kq2Lw3pXa",
+              "name": "Avery Example",
+              "email": "avery@example.com"
+            },
+            "project": {
+              "id": "prj_7Hf2kD9s",
+              "name": "Company ops",
+              "description": "",
+              "workspaceId": "wsp_3mN8xQ2r",
+              "status": {
+                "name": "In progress",
+                "isDefaultStatus": false,
+                "isResolvedStatus": false
+              }
+            },
+            "workspace": {
+              "id": "wsp_3mN8xQ2r",
+              "name": "Example Inc",
+              "teamId": "tm_5Gh7Jk2L",
+              "type": "TEAM",
+              "labels": [{ "name": "Finance" }],
+              "statuses": [
+                { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+                { "name": "In progress", "isDefaultStatus": false, "isResolvedStatus": false },
+                { "name": "Completed", "isDefaultStatus": false, "isResolvedStatus": true }
+              ]
+            },
+            "status": { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+            "priority": "ASAP",
+            "labels": [{ "name": "Finance" }],
+            "assignees": [
+              { "id": "usr_8kq2Lw3pXa", "name": "Avery Example", "email": "avery@example.com" }
+            ],
+            "scheduledStart": "__IN_1h__",
+            "createdTime": "__AGO_3d__",
+            "scheduledEnd": "__IN_2h__",
+            "schedulingIssue": false,
+            "lastInteractedTime": "__AGO_2h__",
+            "customFieldValues": {},
+            "chunks": []
+          },
+          {
+            "id": "tsk_Q1aZ8pR3",
+            "name": "Review onboarding emails",
+            "description": "",
+            "duration": 45,
+            "dueDate": "__IN_3d__",
+            "deadlineType": "SOFT",
+            "completed": false,
+            "completedTime": null,
+            "updatedTime": "__AGO_1d__",
+            "creator": {
+              "id": "usr_8kq2Lw3pXa",
+              "name": "Avery Example",
+              "email": "avery@example.com"
+            },
+            "project": {
+              "id": "prj_2Lk9sF4d",
+              "name": "Growth",
+              "description": "",
+              "workspaceId": "wsp_3mN8xQ2r",
+              "status": {
+                "name": "In progress",
+                "isDefaultStatus": false,
+                "isResolvedStatus": false
+              }
+            },
+            "workspace": {
+              "id": "wsp_3mN8xQ2r",
+              "name": "Example Inc",
+              "teamId": "tm_5Gh7Jk2L",
+              "type": "TEAM",
+              "labels": [],
+              "statuses": [
+                { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+                { "name": "Completed", "isDefaultStatus": false, "isResolvedStatus": true }
+              ]
+            },
+            "status": { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+            "priority": "MEDIUM",
+            "labels": [],
+            "assignees": [
+              { "id": "usr_8kq2Lw3pXa", "name": "Avery Example", "email": "avery@example.com" }
+            ],
+            "scheduledStart": "__IN_26h__",
+            "createdTime": "__AGO_5d__",
+            "scheduledEnd": "__IN_27h__",
+            "schedulingIssue": false,
+            "lastInteractedTime": "__AGO_1d__",
+            "customFieldValues": {},
+            "chunks": []
+          },
+          {
+            "id": "tsk_Q1aZ8pR4",
+            "name": "Renew domain names",
+            "description": "",
+            "duration": 15,
+            "dueDate": "__AGO_1d__",
+            "deadlineType": "SOFT",
+            "completed": false,
+            "completedTime": null,
+            "updatedTime": "__AGO_2d__",
+            "creator": {
+              "id": "usr_8kq2Lw3pXa",
+              "name": "Avery Example",
+              "email": "avery@example.com"
+            },
+            "project": null,
+            "workspace": {
+              "id": "wsp_3mN8xQ2r",
+              "name": "Example Inc",
+              "teamId": "tm_5Gh7Jk2L",
+              "type": "TEAM",
+              "labels": [],
+              "statuses": [
+                { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+                { "name": "Completed", "isDefaultStatus": false, "isResolvedStatus": true }
+              ]
+            },
+            "status": { "name": "Todo", "isDefaultStatus": true, "isResolvedStatus": false },
+            "priority": "HIGH",
+            "labels": [],
+            "assignees": [
+              { "id": "usr_8kq2Lw3pXa", "name": "Avery Example", "email": "avery@example.com" }
+            ],
+            "scheduledStart": null,
+            "createdTime": "__AGO_9d__",
+            "scheduledEnd": null,
+            "schedulingIssue": true,
+            "lastInteractedTime": "__AGO_2d__",
+            "customFieldValues": {},
+            "chunks": []
+          }
+        ]
+      }
+    }
+  ]
+}

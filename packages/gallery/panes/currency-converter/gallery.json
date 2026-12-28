@@ -1,0 +1,21 @@
+{
+  "order": 804,
+  "plan": "pro",
+  "summary": "Convert an amount between two currencies at today's rate, with a swap button.",
+  "tags": ["finance", "currency", "converter", "forex", "money", "travel"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane asks the free Frankfurter API for today's rates from the euro to every currency it knows, once an hour, in one call. No key is needed."
+    },
+    {
+      "head": "Convert.",
+      "text": "Any pair is worked out from those rates in your browser, so typing, picking currencies and swapping make no calls."
+    },
+    {
+      "head": "Remember.",
+      "text": "The last amount and pair are kept in pane storage, so the pane opens where you left it."
+    }
+  ]
+}

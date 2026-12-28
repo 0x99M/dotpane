@@ -1,0 +1,20 @@
+{
+  "order": 1004,
+  "summary": "The next forecast periods for a US place, from the National Weather Service, with no key.",
+  "tags": ["weather", "forecast", "usa", "nws"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane asks api.weather.gov which forecast grid covers the latitude and longitude in its settings, once, and keeps the answer in pane storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes it fetches that grid's forecast. The Weather Service is public and needs no key; it covers the United States only."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row is a forecast period, such as Tonight or Tuesday: the sky in a few words, the temperature and the chance of rain."
+    }
+  ]
+}

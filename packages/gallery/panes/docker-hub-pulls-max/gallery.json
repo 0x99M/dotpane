@@ -1,0 +1,26 @@
+{
+  "order": 519,
+  "plan": "max",
+  "extends": "docker-hub-pulls",
+  "summary": "Up to 5 Docker Hub images: pulls gained since first seen, a daily chart and the latest tags.",
+  "tags": ["docker", "containers", "devops", "open-source", "stats", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane reads each image and its 10 newest tags from Docker Hub's public API. No key; the proxy keeps each answer for an hour."
+    },
+    {
+      "head": "Remember.",
+      "text": "The first pull count it sees for an image, and one count a day after that, are kept in the pane's own storage."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each image shows its pulls and how many it gained since first seen; pick one for a daily chart and the average per day."
+    },
+    {
+      "head": "Tags.",
+      "text": "The newest tags with their compressed size and when each was pushed."
+    }
+  ]
+}

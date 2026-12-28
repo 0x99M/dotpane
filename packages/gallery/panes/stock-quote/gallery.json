@@ -1,0 +1,20 @@
+{
+  "order": 806,
+  "summary": "One stock's price and today's change, from Finnhub with your own free key.",
+  "tags": ["stocks", "finance", "markets", "finnhub"],
+  "refresh": "Every 5 minutes in market hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane asks Finnhub's quote endpoint for the symbol in its settings, with your free Finnhub key as a placeholder the server fills in."
+    },
+    {
+      "head": "Pace.",
+      "text": "While the US market is open it asks every 5 minutes; outside market hours once an hour, since the price does not move."
+    },
+    {
+      "head": "Show.",
+      "text": "You see the price, the change since yesterday's close in money and per cent, the day's open and range, and the previous close."
+    }
+  ]
+}

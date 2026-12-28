@@ -1,0 +1,21 @@
+{
+  "order": 3118,
+  "plan": "pro",
+  "summary": "A domain's A, AAAA, MX and TXT records with TTLs, from Cloudflare's public DNS resolver.",
+  "tags": ["dns", "domains", "network", "devops"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Cloudflare's public DNS-over-HTTPS resolver (cloudflare-dns.com) for the domain's A, AAAA, MX and TXT records, one query each. No key is needed; answers are cached for 5 minutes."
+    },
+    {
+      "head": "Read.",
+      "text": "IPv4 and IPv6 addresses, mail servers in order of preference, and TXT records such as SPF and site checks, each with how long resolvers may keep it (the TTL). Aliases followed on the way are shown too."
+    },
+    {
+      "head": "Check.",
+      "text": "A DNSSEC mark shows when the resolver confirmed the answers are signed. A domain that does not exist says so."
+    }
+  ]
+}

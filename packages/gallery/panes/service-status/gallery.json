@@ -1,0 +1,20 @@
+{
+  "order": 502,
+  "summary": "Is GitHub, Cloudflare, OpenAI or another popular service up? One glance at its status page.",
+  "tags": ["status", "uptime", "devops", "incidents", "monitoring"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Choose one of 20 popular services in the settings. Each has a public status page with a JSON summary, so no key is needed."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads that summary through the proxy, which keeps a copy for 5 minutes."
+    },
+    {
+      "head": "Show.",
+      "text": "A coloured dot for the overall state, then open incidents and any component that is degraded or down. When all is well it says so."
+    }
+  ]
+}

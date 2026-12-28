@@ -1,0 +1,26 @@
+{
+  "order": 1915,
+  "plan": "max",
+  "extends": "ocean-buoys",
+  "summary": "Several ocean buoys at once, with 24-hour and 5-day charts of waves, wind and gusts.",
+  "tags": ["ocean", "waves", "surf", "noaa", "weather", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane reads the public five-day text file of each of your NDBC stations, up to four. No key is needed."
+    },
+    {
+      "head": "Compare.",
+      "text": "A card per buoy shows its newest wave height and wind, so you can see at a glance where the sea is up."
+    },
+    {
+      "head": "Chart.",
+      "text": "For the buoy you pick, two charts draw wave height and wind speed, with gusts as a lighter line, over the last 24 hours or 5 days of its readings, with the highs and lows."
+    },
+    {
+      "head": "Keep.",
+      "text": "The chosen buoy and chart range are kept in the pane's storage."
+    }
+  ]
+}

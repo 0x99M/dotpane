@@ -1,0 +1,448 @@
+{
+  "responses": [
+    {
+      "match": ["uptime.betterstack.com/api/v2/monitors?"],
+      "json": {
+        "data": [
+          {
+            "id": "238",
+            "type": "monitor",
+            "attributes": {
+              "url": "https://example.com/",
+              "pronounceable_name": "Homepage",
+              "auth_username": "",
+              "auth_password": "",
+              "monitor_type": "status",
+              "monitor_group_id": null,
+              "last_checked_at": "__AGO_1m__",
+              "status": "up",
+              "policy_id": null,
+              "expiration_policy_id": null,
+              "team_name": "Engineering",
+              "required_keyword": null,
+              "verify_ssl": true,
+              "check_frequency": 180,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "team_wait": null,
+              "http_method": "get",
+              "request_timeout": 30,
+              "recovery_period": 180,
+              "request_headers": [],
+              "request_body": "",
+              "follow_redirects": true,
+              "remember_cookies": true,
+              "created_at": "__AGO_200d__",
+              "updated_at": "__AGO_20d__",
+              "ssl_expiration": 14,
+              "domain_expiration": 30,
+              "regions": ["us", "eu", "as", "au"],
+              "expected_status_codes": [],
+              "port": null,
+              "confirmation_period": 0,
+              "paused_at": null,
+              "paused": false,
+              "maintenance_from": null,
+              "maintenance_to": null,
+              "maintenance_timezone": "UTC",
+              "maintenance_days": [],
+              "playwright_script": null,
+              "environment_variables": {},
+              "ip_version": null,
+              "checks_version": "v2"
+            },
+            "relationships": {
+              "policy": {
+                "data": null
+              },
+              "expiration_policy": {
+                "data": null
+              }
+            }
+          },
+          {
+            "id": "239",
+            "type": "monitor",
+            "attributes": {
+              "url": "https://api.example.com/v1/health",
+              "pronounceable_name": "Checkout API",
+              "auth_username": "",
+              "auth_password": "",
+              "monitor_type": "status",
+              "monitor_group_id": null,
+              "last_checked_at": "__AGO_2m__",
+              "status": "down",
+              "policy_id": null,
+              "expiration_policy_id": null,
+              "team_name": "Engineering",
+              "required_keyword": null,
+              "verify_ssl": true,
+              "check_frequency": 60,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "team_wait": null,
+              "http_method": "get",
+              "request_timeout": 30,
+              "recovery_period": 180,
+              "request_headers": [],
+              "request_body": "",
+              "follow_redirects": true,
+              "remember_cookies": true,
+              "created_at": "__AGO_200d__",
+              "updated_at": "__AGO_20d__",
+              "ssl_expiration": 14,
+              "domain_expiration": 30,
+              "regions": ["us", "eu", "as", "au"],
+              "expected_status_codes": [],
+              "port": null,
+              "confirmation_period": 0,
+              "paused_at": null,
+              "paused": false,
+              "maintenance_from": null,
+              "maintenance_to": null,
+              "maintenance_timezone": "UTC",
+              "maintenance_days": [],
+              "playwright_script": null,
+              "environment_variables": {},
+              "ip_version": null,
+              "checks_version": "v2"
+            },
+            "relationships": {
+              "policy": {
+                "data": null
+              },
+              "expiration_policy": {
+                "data": null
+              }
+            }
+          },
+          {
+            "id": "240",
+            "type": "monitor",
+            "attributes": {
+              "url": "https://docs.example.com/",
+              "pronounceable_name": "Docs",
+              "auth_username": "",
+              "auth_password": "",
+              "monitor_type": "status",
+              "monitor_group_id": null,
+              "last_checked_at": "__AGO_3m__",
+              "status": "up",
+              "policy_id": null,
+              "expiration_policy_id": null,
+              "team_name": "Engineering",
+              "required_keyword": null,
+              "verify_ssl": true,
+              "check_frequency": 180,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "team_wait": null,
+              "http_method": "get",
+              "request_timeout": 30,
+              "recovery_period": 180,
+              "request_headers": [],
+              "request_body": "",
+              "follow_redirects": true,
+              "remember_cookies": true,
+              "created_at": "__AGO_200d__",
+              "updated_at": "__AGO_20d__",
+              "ssl_expiration": 14,
+              "domain_expiration": 30,
+              "regions": ["us", "eu", "as", "au"],
+              "expected_status_codes": [],
+              "port": null,
+              "confirmation_period": 0,
+              "paused_at": null,
+              "paused": false,
+              "maintenance_from": null,
+              "maintenance_to": null,
+              "maintenance_timezone": "UTC",
+              "maintenance_days": [],
+              "playwright_script": null,
+              "environment_variables": {},
+              "ip_version": null,
+              "checks_version": "v2"
+            },
+            "relationships": {
+              "policy": {
+                "data": null
+              },
+              "expiration_policy": {
+                "data": null
+              }
+            }
+          },
+          {
+            "id": "241",
+            "type": "monitor",
+            "attributes": {
+              "url": "https://blog.example.org/",
+              "pronounceable_name": "Old blog",
+              "auth_username": "",
+              "auth_password": "",
+              "monitor_type": "status",
+              "monitor_group_id": null,
+              "last_checked_at": "__AGO_3d__",
+              "status": "paused",
+              "policy_id": null,
+              "expiration_policy_id": null,
+              "team_name": "Engineering",
+              "required_keyword": null,
+              "verify_ssl": true,
+              "check_frequency": 180,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "team_wait": null,
+              "http_method": "get",
+              "request_timeout": 30,
+              "recovery_period": 180,
+              "request_headers": [],
+              "request_body": "",
+              "follow_redirects": true,
+              "remember_cookies": true,
+              "created_at": "__AGO_200d__",
+              "updated_at": "__AGO_20d__",
+              "ssl_expiration": 14,
+              "domain_expiration": 30,
+              "regions": ["us", "eu", "as", "au"],
+              "expected_status_codes": [],
+              "port": null,
+              "confirmation_period": 0,
+              "paused_at": "__AGO_3d__",
+              "paused": true,
+              "maintenance_from": null,
+              "maintenance_to": null,
+              "maintenance_timezone": "UTC",
+              "maintenance_days": [],
+              "playwright_script": null,
+              "environment_variables": {},
+              "ip_version": null,
+              "checks_version": "v2"
+            },
+            "relationships": {
+              "policy": {
+                "data": null
+              },
+              "expiration_policy": {
+                "data": null
+              }
+            }
+          }
+        ],
+        "pagination": {
+          "first": "https://uptime.betterstack.com/api/v2/monitors?page=1",
+          "last": "https://uptime.betterstack.com/api/v2/monitors?page=1",
+          "prev": null,
+          "next": null
+        }
+      }
+    },
+    {
+      "match": ["uptime.betterstack.com/api/v3/incidents"],
+      "json": {
+        "data": [
+          {
+            "id": "123456789",
+            "type": "incident",
+            "attributes": {
+              "name": "Checkout API",
+              "url": "https://api.example.com/v1/health",
+              "http_method": "get",
+              "cause": "Status 503",
+              "incident_group_id": null,
+              "started_at": "__AGO_12m__",
+              "acknowledged_at": null,
+              "acknowledged_by": null,
+              "resolved_at": null,
+              "resolved_by": null,
+              "status": "Started",
+              "team_name": "Engineering",
+              "response_content": "",
+              "response_options": "",
+              "regions": ["us", "eu"],
+              "response_url": null,
+              "screenshot_url": null,
+              "origin_url": null,
+              "escalation_policy_id": null,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "slack_channels": [],
+              "metadata": {}
+            },
+            "relationships": {
+              "monitor": {
+                "data": {
+                  "id": "239",
+                  "type": "monitor"
+                }
+              }
+            }
+          },
+          {
+            "id": "123456790",
+            "type": "incident",
+            "attributes": {
+              "name": "Homepage",
+              "url": "https://example.com/",
+              "http_method": "get",
+              "cause": "Timeout (no headers received)",
+              "incident_group_id": null,
+              "started_at": "__AGO_2d__",
+              "acknowledged_at": "__AGO_2d__",
+              "acknowledged_by": "ops@example.com",
+              "resolved_at": "__AGO_47h__",
+              "resolved_by": "Automatically",
+              "status": "Resolved",
+              "team_name": "Engineering",
+              "response_content": "",
+              "response_options": "",
+              "regions": ["us", "eu"],
+              "response_url": null,
+              "screenshot_url": null,
+              "origin_url": null,
+              "escalation_policy_id": null,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "slack_channels": [],
+              "metadata": {}
+            },
+            "relationships": {
+              "monitor": {
+                "data": {
+                  "id": "238",
+                  "type": "monitor"
+                }
+              }
+            }
+          },
+          {
+            "id": "123456791",
+            "type": "incident",
+            "attributes": {
+              "name": "Docs",
+              "url": "https://docs.example.com/",
+              "http_method": "get",
+              "cause": "Status 500",
+              "incident_group_id": null,
+              "started_at": "__AGO_6d__",
+              "acknowledged_at": "__AGO_6d__",
+              "acknowledged_by": "ops@example.com",
+              "resolved_at": "__AGO_143h__",
+              "resolved_by": "ops@example.com",
+              "status": "Resolved",
+              "team_name": "Engineering",
+              "response_content": "",
+              "response_options": "",
+              "regions": ["us", "eu"],
+              "response_url": null,
+              "screenshot_url": null,
+              "origin_url": null,
+              "escalation_policy_id": null,
+              "call": false,
+              "sms": false,
+              "email": true,
+              "push": true,
+              "critical_alert": false,
+              "slack_channels": [],
+              "metadata": {}
+            },
+            "relationships": {
+              "monitor": {
+                "data": {
+                  "id": "240",
+                  "type": "monitor"
+                }
+              }
+            }
+          }
+        ],
+        "pagination": {
+          "first": "https://uptime.betterstack.com/api/v3/incidents?page=1",
+          "last": "https://uptime.betterstack.com/api/v3/incidents?page=1",
+          "prev": null,
+          "next": null
+        }
+      }
+    },
+    {
+      "match": ["uptime.betterstack.com/api/v2/monitors/", "/sla"],
+      "json": {
+        "data": {
+          "id": "239",
+          "type": "monitor_sla",
+          "attributes": {
+            "availability": 99.87,
+            "total_downtime": 3360,
+            "number_of_incidents": 3,
+            "longest_incident": 1800,
+            "average_incident": 1120
+          }
+        }
+      }
+    },
+    {
+      "match": ["/acknowledge"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "id": "123456789",
+          "type": "incident",
+          "attributes": {
+            "name": "Checkout API",
+            "url": "https://api.example.com/v1/health",
+            "http_method": "get",
+            "cause": "Status 503",
+            "incident_group_id": null,
+            "started_at": "__AGO_12m__",
+            "acknowledged_at": null,
+            "acknowledged_by": null,
+            "resolved_at": null,
+            "resolved_by": null,
+            "status": "Started",
+            "team_name": "Engineering",
+            "response_content": "",
+            "response_options": "",
+            "regions": ["us", "eu"],
+            "response_url": null,
+            "screenshot_url": null,
+            "origin_url": null,
+            "escalation_policy_id": null,
+            "call": false,
+            "sms": false,
+            "email": true,
+            "push": true,
+            "critical_alert": false,
+            "slack_channels": [],
+            "metadata": {}
+          },
+          "relationships": {
+            "monitor": {
+              "data": {
+                "id": "239",
+                "type": "monitor"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

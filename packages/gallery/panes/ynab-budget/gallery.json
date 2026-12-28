@@ -1,0 +1,21 @@
+{
+  "order": 2116,
+  "plan": "pro",
+  "summary": "What is left in each YNAB category this month, and what is Ready to Assign.",
+  "tags": ["ynab", "budget", "personal-finance", "money"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks YNAB for the current month of your plan, with your personal access token as a placeholder the server fills in. That is 6 of YNAB's 200 calls an hour."
+    },
+    {
+      "head": "Group.",
+      "text": "Categories are listed under their groups as in YNAB; hidden, deleted and internal ones, and the credit card payment group, are left out."
+    },
+    {
+      "head": "Show.",
+      "text": "Each category shows what is left to spend and a bar of how much of its assignment is spent. Overspent categories turn red."
+    }
+  ]
+}

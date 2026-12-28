@@ -1,0 +1,45 @@
+# Exact findings gitleaks reports that were checked and are not secrets (SEC-20, TC-STA-002).
+# Only for history that can't change (main is never force-pushed); current files must pass
+# without an entry. scripts/gitleaks.sec.test.ts pins this list.
+# 69baa25: MARKET.keyAlphabet, the 31 letters and digits Dotpane's license keys are drawn from
+# (FR-15.5), read as a generic API key because its name has "key". Moved to UNAMBIGUOUS since.
+69baa25d8b91be74fd52a7a7e433b0765e9c331b:packages/shared/src/market.ts:generic-api-key:23
+# 02e9155: the Honeycomb SLO panes' manifests list their two hosts, api.honeycomb.io and
+# api.eu1.honeycomb.io; the second host read as a generic API key after "api". Order swapped since.
+02e9155eeb54de10ce6ce4a3cfce29ce09d4efd1:packages/gallery/panes/honeycomb-slos-max/manifest.json:generic-api-key:27
+02e9155eeb54de10ce6ce4a3cfce29ce09d4efd1:packages/gallery/panes/honeycomb-slos-max/manifest.json:generic-api-key:31
+02e9155eeb54de10ce6ce4a3cfce29ce09d4efd1:packages/gallery/panes/honeycomb-slos/manifest.json:generic-api-key:21
+02e9155eeb54de10ce6ce4a3cfce29ce09d4efd1:packages/gallery/panes/honeycomb-slos/manifest.json:generic-api-key:25
+# 648ff24: the Rijksmuseum fixture's search cursor, pageToken=, base64 of a public collection URL.
+# Shortened since.
+648ff24e7eccd2a323ee7adfa67cba52e949029e:packages/gallery/fixtures/rijksmuseum-art.json:generic-api-key:18
+648ff24e7eccd2a323ee7adfa67cba52e949029e:packages/gallery/fixtures/rijksmuseum-art.json:generic-api-key:23
+# c6f595a: the Gallery design boards' sample data, where a pane's "key" need sits before its picture's
+# file name. Renamed "own" since.
+c6f595a5816ec7e7a2be94c21f33281a9eb14c4c:docs/design/site/LandingGallery.dc.html:generic-api-key:148
+c6f595a5816ec7e7a2be94c21f33281a9eb14c4c:docs/design/site/SiteGalleryIndex.dc.html:generic-api-key:167
+# da7283e: the Crossref fixture's reference keys, citation ids like BFnature12373_CR1. Shortened since.
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:127
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:133
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:144
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:155
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:166
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:177
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:188
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:199
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:210
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:221
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:232
+da7283e989855cde3fc228ce872dd7b9a33d18eb:packages/gallery/fixtures/crossref-doi-max.json:generic-api-key:243
+# dd5ff76: the Typeform fixtures' response tokens and the Square fixture's version_token, sample ids
+# of responses and orders. Replaced with plain sample names since.
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/square-sales.json:generic-api-key:32
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/square-sales.json:generic-api-key:52
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/square-sales.json:generic-api-key:64
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/typeform-responses-max.json:generic-api-key:105
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/typeform-responses-max.json:generic-api-key:46
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/typeform-responses-max.json:generic-api-key:78
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/typeform-responses.json:generic-api-key:33
+dd5ff76f8520dc0278032d81d6b42694376df3e9:packages/gallery/fixtures/typeform-responses.json:generic-api-key:78
+# fc2359d: the sign-in link page test's made-up 43-character token (LR-74), not a secret; made low-entropy since.
+fc2359dc35a21f0245333895ddfac3513b150210:apps/web/src/features/auth/link-confirm.test.tsx:generic-api-key:12

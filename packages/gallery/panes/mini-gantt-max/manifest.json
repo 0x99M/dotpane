@@ -1,0 +1,18 @@
+{
+  "name": "Project timeline",
+  "description": "A Gantt chart with dependencies drawn as arrows, milestones, progress on every bar, day, week and month zoom, and a task editor. Tasks that depend on a moved task shift along with it, and late tasks are marked. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "zoom": {
+      "type": "select",
+      "label": "Starting zoom",
+      "options": ["Days", "Weeks", "Months"],
+      "default": "Weeks"
+    },
+    "autoShift": {
+      "type": "boolean",
+      "label": "Move dependent tasks along when a task moves",
+      "default": true
+    }
+  }
+}

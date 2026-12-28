@@ -1,0 +1,17 @@
+{
+  "name": "Now playing",
+  "description": "The track a Last.fm user is listening to now, or the last one they scrobbled, with its cover.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "user": { "type": "string", "label": "Last.fm username", "default": "rj" }
+  },
+  "secrets": {
+    "LASTFM_API_KEY": {
+      "label": "Last.fm API key",
+      "hosts": ["ws.audioscrobbler.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["ws.audioscrobbler.com"]
+}

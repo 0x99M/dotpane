@@ -1,0 +1,14 @@
+{
+  "name": "Reading year",
+  "description": "Every book you are reading and have finished, with finish dates, a pages-per-day chart and a yearly goal with your pace. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "goal": {
+      "type": "number",
+      "label": "Books to finish this year",
+      "default": 12,
+      "min": 1,
+      "max": 365
+    }
+  }
+}

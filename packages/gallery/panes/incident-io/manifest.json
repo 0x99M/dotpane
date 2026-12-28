@@ -1,0 +1,13 @@
+{
+  "name": "incident.io open incidents",
+  "description": "The incidents open in incident.io right now (in triage, active or paused) with their reference, severity, status, lead and how long they have been open.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "INCIDENT_IO_KEY": {
+      "label": "incident.io API key (can view data)",
+      "hosts": ["api.incident.io"],
+      "required": true
+    }
+  },
+  "network": ["api.incident.io"]
+}

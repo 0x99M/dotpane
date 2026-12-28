@@ -1,0 +1,25 @@
+{
+  "responses": [
+    {
+      "match": ["api.postmarkapp.com/stats/outbound?fromdate="],
+      "json": {
+        "Sent": 6150,
+        "Bounced": 64,
+        "SMTPApiErrors": 25,
+        "BounceRate": 1.041,
+        "SpamComplaints": 10,
+        "SpamComplaintsRate": 0.163,
+        "Opens": 4120,
+        "UniqueOpens": 2970,
+        "TotalClicks": 812,
+        "UniqueLinksClicked": 603,
+        "TotalTrackedLinksSent": 5320,
+        "Tracked": 5870,
+        "WithLinkTracking": 5320,
+        "WithOpenTracking": 5870,
+        "WithClientRecorded": 2860,
+        "WithPlatformRecorded": 2905
+      }
+    }
+  ]
+}

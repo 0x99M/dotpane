@@ -1,0 +1,36 @@
+{
+  "name": "Meeting cost",
+  "description": "The live cost of a meeting: set how many people and an hourly rate, press Start and watch the money add up by the second. Keeps running after a reload. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "CHF",
+        "JPY",
+        "INR",
+        "SEK",
+        "NOK",
+        "DKK",
+        "PLN",
+        "BRL",
+        "SGD",
+        "NZD"
+      ],
+      "default": "USD"
+    },
+    "rate": {
+      "type": "number",
+      "label": "Hourly rate per person",
+      "min": 0,
+      "max": 10000,
+      "default": 75
+    }
+  }
+}

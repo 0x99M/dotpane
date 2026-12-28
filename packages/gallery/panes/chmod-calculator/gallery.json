@@ -1,0 +1,21 @@
+{
+  "order": 3214,
+  "plan": "pro",
+  "summary": "Unix file permissions as boxes, octal and rwx, kept in step, with the chmod command to copy.",
+  "tags": ["chmod", "unix", "linux", "permissions", "developer", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Tick.",
+      "text": "Nine boxes: read, write and run for the owner, the group and others. Each tick adds 4, 2 or 1 to that digit of the octal mode."
+    },
+    {
+      "head": "Type.",
+      "text": "Or type an octal mode like 640 and the boxes follow. The rwx string is what ls -l shows for the file."
+    },
+    {
+      "head": "Copy.",
+      "text": "Copy the ready chmod command for the file named in the pane's settings. The last mode is kept in dash.storage."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 319,
+  "plan": "max",
+  "extends": "loan-calculator",
+  "summary": "Payments, a full amortisation schedule and chart, what extra payments save, and two loans side by side.",
+  "tags": ["finance", "money", "calculator", "loan", "mortgage", "amortisation"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Enter the amount, rate and years, and an extra amount you could pay each month. The pane works through the loan month by month."
+    },
+    {
+      "head": "See.",
+      "text": "A chart shows the balance falling, with and without the extra payments, and the schedule lists interest, principal and balance by year or by month."
+    },
+    {
+      "head": "Save.",
+      "text": "A card shows how much interest the extra payments save and how much sooner the loan is paid off."
+    },
+    {
+      "head": "Compare.",
+      "text": "Enter a second loan to compare monthly payments, total interest, total paid and payoff dates. Inputs are kept in dash.storage."
+    }
+  ]
+}

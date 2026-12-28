@@ -1,0 +1,13 @@
+{
+  "name": "World clock",
+  "description": "The current time in a few cities, with the day and the difference from your own time.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "zones": {
+      "type": "string[]",
+      "label": "Time zones, such as Europe/Paris",
+      "default": ["America/New_York", "Europe/London", "Asia/Tokyo"]
+    },
+    "hour12": { "type": "boolean", "label": "12-hour clock (am/pm)", "default": false }
+  }
+}

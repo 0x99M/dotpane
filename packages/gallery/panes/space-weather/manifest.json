@@ -1,0 +1,23 @@
+{
+  "name": "Space weather",
+  "description": "The planetary Kp index from NOAA's Space Weather Prediction Center, the storm level, the highest Kp expected in the next 24 hours, and an estimate of the aurora chance at your place.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": { "type": "string", "label": "Place name, for the label", "default": "Oslo" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude of the place",
+      "default": 59.91,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude of the place",
+      "default": 10.75,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "network": ["services.swpc.noaa.gov"]
+}

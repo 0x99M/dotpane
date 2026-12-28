@@ -1,0 +1,1 @@
+CREATE INDEX "usage_monthly_month_idx" ON "usage_monthly" USING btree ("month","user_id");

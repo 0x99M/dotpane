@@ -1,0 +1,263 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  container-type: inline-size;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+#project {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#summary {
+  white-space: nowrap;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+section {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: auto;
+}
+
+h2 {
+  margin: 6px 0 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent h2 {
+  margin-top: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cols,
+.flow {
+  display: grid;
+  grid-template-columns: minmax(50px, 1fr) 48px 40px 52px 52px;
+  gap: 6px;
+  align-items: center;
+}
+
+.cols {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.cols span:not(:first-child),
+.flow span:not(:first-child) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.flow {
+  width: 100%;
+  padding: 5px 4px;
+  border: 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.flow[aria-pressed='true'] {
+  background: #e3f7a8;
+}
+
+.flow .name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.flow .low {
+  color: #c62828;
+  font-weight: 700;
+}
+
+.bars {
+  flex: none;
+  height: 64px;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  border-bottom: 1px solid #1a1c1f;
+}
+
+.bars span {
+  flex: 1 1 0;
+  min-width: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--dash-border, #d5d9df);
+}
+
+.bars .success {
+  background: #c9f24d;
+  box-shadow: inset 0 0 0 1px #3f5800;
+}
+
+.bars .failure {
+  background: #c62828;
+}
+
+.legend {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.pipe {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  gap: 2px 8px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.mark {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 14px;
+  text-align: center;
+}
+
+.mark.success {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.mark.failure {
+  background: #c62828;
+  color: #fff;
+}
+
+.mark.running {
+  background: #f5b700;
+  color: #1a1c1f;
+}
+
+.mark.other {
+  background: #e4e7eb;
+  color: #555d6a;
+}
+
+.pipe .title {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pipe .detail {
+  grid-column: 2 / 4;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pipe .actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.pipe button {
+  padding: 2px 8px;
+  border: 1px solid #1a1c1f;
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.pipe button.go {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.pipe button:disabled {
+  border-color: var(--dash-border, #d5d9df);
+  cursor: default;
+}
+
+.empty {
+  padding: 6px 0;
+  color: var(--dash-muted, #555d6a);
+}
+
+#note {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}
+
+@container (max-width: 600px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: auto;
+  }
+
+  section {
+    flex: none;
+    overflow: visible;
+  }
+}

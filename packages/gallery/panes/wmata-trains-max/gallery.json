@@ -1,0 +1,22 @@
+{
+  "order": 4507,
+  "plan": "max",
+  "extends": "wmata-trains",
+  "summary": "Metrorail trains at several DC stations, a line filter, rail incidents and elevator outages.",
+  "tags": ["transit", "washington-dc", "wmata", "metro", "travel", "commute", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 3 minutes one WMATA call brings the predictions for all your stations, with your free key added by the server as a header."
+    },
+    {
+      "head": "Filter.",
+      "text": "Each station gets a card with the next trains per line and destination, train length and track. Tap a line's chip to hide or show it."
+    },
+    {
+      "head": "Incidents.",
+      "text": "Every 15 minutes the pane also reads the rail incidents and the elevator and escalator outages; those on your lines and stations come first."
+    }
+  ]
+}

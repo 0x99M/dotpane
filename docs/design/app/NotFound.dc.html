@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found and page error</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; display: grid; place-items: center; min-height: 100vh; padding: 24px 16px; overflow: hidden; background-color: #eceef1; background-size: 96px 64px; background-image: radial-gradient(circle at 0 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 0 100%, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 100%, #aab0ba 1.6px, transparent 2.3px); color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.45">
+
+<main style="position: relative; width: 100%; max-width: 480px; box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 34px 30px 30px; border-radius: 32px; background: #ffffff; box-shadow: 0 2px 6px rgba(20, 24, 32, 0.05), 0 30px 80px rgba(20, 24, 32, 0.14)">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg viewBox="0 0 24 24" role="img" aria-label="Dotpane" style="width: 30px; height: 30px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 19px; font-weight: 700; letter-spacing: -0.02em">dotpane</span>
+</div>
+
+<sc-if value="{{isMissing}}" hint-placeholder-val="{{true}}">
+<h1 style="margin: 10px 0 0; font-size: 30px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1">Page not found</h1>
+<p style="margin: 0; font-size: 15px; color: #3d434d">This page doesn't exist, or it belongs to someone else.</p>
+<a href="Canvas.dc.html" style="display: inline-flex; align-items: center; min-height: 52px; margin-top: 8px; padding: 0 26px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-size: 14px; font-weight: 700; text-decoration: none">Go to Dotpane</a>
+</sc-if>
+
+<sc-if value="{{isError}}" hint-placeholder-val="{{false}}">
+<h1 style="margin: 10px 0 0; font-size: 30px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1">Something went wrong</h1>
+<p style="margin: 0; font-size: 15px; color: #3d434d">This page failed to load. Try again, or reload the page.</p>
+<button style="min-height: 52px; margin-top: 8px; padding: 0 26px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Try again</button>
+</sc-if>
+</main>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"kind":{"editor":"enum","options":["not found","error"],"default":"not found"},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const kind = this.props.kind || 'not found';
+    return { isMissing: kind !== 'error', isError: kind === 'error' };
+  }
+}
+</script>
+</body>
+</html>

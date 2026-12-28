@@ -1,0 +1,49 @@
+<div class="pane">
+  <header>
+    <span>SendGrid · last 30 days</span>
+    <span id="when" data-dash-private></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Delivered</span
+      ><span id="delivered" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Open rate</span><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Click rate</span><span id="click" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Bounce rate</span
+      ><span id="bounce" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Spam reports</span
+      ><span id="spam" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Trend" aria-selected="true">Trend</button>
+    <button type="button" role="tab" id="tab-Categories" aria-selected="false">Categories</button>
+    <button type="button" role="tab" id="tab-Bounces" aria-selected="false">Bounces</button>
+  </div>
+  <section id="trend" class="view chart">
+    <div role="group" class="tabs" id="metrics" aria-label="Chart metric"></div>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Daily chart"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div class="labels">
+      <span id="from"></span><span id="peak" data-dash-private></span><span>Today</span>
+    </div>
+  </section>
+  <ul id="list" data-dash-private class="list view" hidden></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

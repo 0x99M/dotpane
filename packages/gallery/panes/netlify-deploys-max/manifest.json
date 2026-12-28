@@ -1,0 +1,20 @@
+{
+  "name": "Netlify deploy board",
+  "description": "Build times of a Netlify site's last 30 deploys as a chart, what the failed builds said, and an overview of all your sites with their live deploy.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Site name, domain or ID (empty: your most recently updated site)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NETLIFY_TOKEN": {
+      "label": "Netlify personal access token",
+      "hosts": ["api.netlify.com"],
+      "required": true
+    }
+  },
+  "network": ["api.netlify.com"]
+}

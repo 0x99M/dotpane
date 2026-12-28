@@ -1,0 +1,26 @@
+{
+  "order": 321,
+  "plan": "max",
+  "extends": "text-tools",
+  "summary": "Deep counts, case changes, Base64 and URL encoding, JSON formatting and find-and-replace.",
+  "tags": ["writing", "text", "tools", "developer", "json", "base64", "regex", "word-count"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Words, characters, sentences, lines, unique words, reading and speaking time, the longest word and the ten words you use most."
+    },
+    {
+      "head": "Change.",
+      "text": "UPPER, lower, Title, Sentence, camelCase, PascalCase, snake_case, kebab-case and CONSTANT_CASE; Base64 and URL encode and decode; escape HTML."
+    },
+    {
+      "head": "Check.",
+      "text": "Format, minify or sort the keys of JSON, with the parser's error when it isn't valid. Find and replace with plain text or a regular expression."
+    },
+    {
+      "head": "Keep.",
+      "text": "Copy the result or use it as the next input. The input text is kept in dash.storage."
+    }
+  ]
+}

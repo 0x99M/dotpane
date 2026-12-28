@@ -1,0 +1,23 @@
+{
+  "name": "Weather",
+  "description": "Current conditions and today's high and low for a city, from OpenWeatherMap with your own free API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "city": { "type": "string", "label": "City, such as London or Paris,FR", "default": "London" },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["metric", "imperial"],
+      "default": "metric"
+    }
+  },
+  "secrets": {
+    "OPENWEATHER_API_KEY": {
+      "label": "OpenWeatherMap API key (free plan)",
+      "hosts": ["api.openweathermap.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.openweathermap.org"]
+}

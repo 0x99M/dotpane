@@ -1,0 +1,115 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+select {
+  min-height: 28px;
+  padding: 0 6px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+}
+
+.muted {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.id,
+.recent button {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.id {
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.primary,
+.quiet {
+  min-height: 28px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.quiet {
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+}
+
+.recent {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.recent button {
+  display: block;
+  width: 100%;
+  padding: 3px 0;
+  overflow: hidden;
+  border: 0;
+  border-bottom: 1px solid var(--dash-border, #d5d9df);
+  background: transparent;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11.5px;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: copy;
+}
+
+.recent button.done {
+  color: #3f5800;
+}
+
+.offscreen {
+  position: fixed;
+  top: -100px;
+  opacity: 0;
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4517,
+  "plan": "max",
+  "extends": "sweden-departures",
+  "summary": "Real-time departures from three Swedish stops, a mode filter and the deviations on your lines.",
+  "tags": ["transit", "sweden", "stockholm", "trafiklab", "travel", "commute", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask in turn.",
+      "text": "Every 3 minutes the pane refreshes one of your stops from Trafiklab's realtime API. Each answer covers the next hour, so three stops cost no more calls than one."
+    },
+    {
+      "head": "Filter.",
+      "text": "Each stop gets a card with live minutes, delays and platform changes. Tap a mode to hide or show it on every card."
+    },
+    {
+      "head": "Deviations.",
+      "text": "Notices from the stops and their departures are gathered in the Deviations tab with the lines they affect."
+    }
+  ]
+}

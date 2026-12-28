@@ -1,0 +1,21 @@
+{
+  "name": "Fixtures and results",
+  "description": "Up to six teams from any sport on TheSportsDB in one pane: their coming matches day by day, recent results with win, draw or loss, and a card per team with its form and next match. Uses your TheSportsDB API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "teams": {
+      "type": "string[]",
+      "label": "TheSportsDB team IDs, e.g. 133604 for Arsenal (up to 6)",
+      "default": ["133604", "133602", "134867"]
+    }
+  },
+  "secrets": {
+    "THESPORTSDB_KEY": {
+      "label": "TheSportsDB API key (the free key 123 shows only one home match)",
+      "hosts": ["www.thesportsdb.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["www.thesportsdb.com"]
+}

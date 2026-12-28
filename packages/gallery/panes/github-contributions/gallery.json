@@ -1,0 +1,21 @@
+{
+  "order": 412,
+  "plan": "pro",
+  "summary": "Your GitHub contribution calendar for the last year, with the total.",
+  "tags": ["github", "devops", "stats", "calendar"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane sends one GraphQL query to GitHub for the contribution calendar of you, or of the username in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Draw.",
+      "text": "Each day of the last year is a square in a column per week. The more contributions that day, the darker the green."
+    },
+    {
+      "head": "Total.",
+      "text": "The header shows the year's total and today's count."
+    }
+  ]
+}

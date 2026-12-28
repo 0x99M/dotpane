@@ -1,0 +1,21 @@
+{
+  "order": 4506,
+  "plan": "pro",
+  "summary": "The next Metrorail trains at a DC station, by line and destination, counted down in minutes.",
+  "tags": ["transit", "washington-dc", "wmata", "metro", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks WMATA's real-time rail predictions for your station, with your free key added by the server as a header."
+    },
+    {
+      "head": "Group.",
+      "text": "One row per line and destination shows the train length and the next three trains; Arriving and Boarding are marked."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and trains that have left drop off."
+    }
+  ]
+}

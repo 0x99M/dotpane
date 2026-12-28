@@ -1,0 +1,309 @@
+{
+  "responses": [
+    {
+      "match": ["api.hyperping.io/v1/monitors"],
+      "json": [
+        {
+          "name": "API",
+          "url": "https://api.example.com",
+          "uuid": "mon_exampleapi01",
+          "external_id": null,
+          "paused": false,
+          "protocol": "http",
+          "projectUuid": "proj_example01",
+          "port": null,
+          "http_method": "GET",
+          "regions": ["amsterdam", "london", "paris", "frankfurt"],
+          "check_frequency": 30,
+          "follow_redirects": true,
+          "ip_version": 4,
+          "expected_status_code": "2xx",
+          "request_body": "",
+          "request_headers": [],
+          "status": "up",
+          "ssl_expiration": 12,
+          "ssl_alert_days": 30,
+          "ssl_reminders": true,
+          "ssl_notify_on_change": false,
+          "domain_alert_days": 30,
+          "domain_expiration": 214,
+          "alerts_wait": 0,
+          "escalation_policy": {
+            "uuid": "policy_example01",
+            "name": "On-Call DevOps"
+          }
+        },
+        {
+          "name": "Checkout",
+          "url": "https://shop.example.com/checkout",
+          "uuid": "mon_examplecheckout",
+          "external_id": null,
+          "paused": false,
+          "protocol": "http",
+          "projectUuid": "proj_example01",
+          "port": null,
+          "http_method": "GET",
+          "regions": ["london", "virginia", "singapore"],
+          "check_frequency": 60,
+          "follow_redirects": true,
+          "ip_version": 4,
+          "expected_status_code": "2xx",
+          "request_body": "",
+          "request_headers": [],
+          "status": "down",
+          "ssl_expiration": 180,
+          "ssl_alert_days": 30,
+          "ssl_reminders": true,
+          "ssl_notify_on_change": false,
+          "domain_alert_days": 30,
+          "domain_expiration": 300,
+          "alerts_wait": 0,
+          "escalation_policy": null
+        },
+        {
+          "name": "Postgres",
+          "url": "db.example.com",
+          "uuid": "mon_examplepostgres",
+          "external_id": "db-primary",
+          "paused": false,
+          "protocol": "port",
+          "projectUuid": "proj_example01",
+          "port": 5432,
+          "http_method": "GET",
+          "regions": ["frankfurt"],
+          "check_frequency": 120,
+          "follow_redirects": false,
+          "ip_version": 4,
+          "expected_status_code": "2xx",
+          "request_body": "",
+          "request_headers": [],
+          "status": "up",
+          "ssl_expiration": null,
+          "ssl_alert_days": 30,
+          "ssl_reminders": false,
+          "ssl_notify_on_change": false,
+          "domain_alert_days": 30,
+          "domain_expiration": null,
+          "alerts_wait": 0,
+          "escalation_policy": null
+        },
+        {
+          "name": "Staging",
+          "url": "https://staging.example.com",
+          "uuid": "mon_examplestaging",
+          "external_id": null,
+          "paused": true,
+          "protocol": "http",
+          "projectUuid": "proj_example01",
+          "port": null,
+          "http_method": "GET",
+          "regions": ["paris"],
+          "check_frequency": 300,
+          "follow_redirects": true,
+          "ip_version": 4,
+          "expected_status_code": "2xx",
+          "request_body": "",
+          "request_headers": [],
+          "status": "up",
+          "ssl_expiration": 90,
+          "ssl_alert_days": 30,
+          "ssl_reminders": true,
+          "ssl_notify_on_change": false,
+          "domain_alert_days": 30,
+          "domain_expiration": 21,
+          "alerts_wait": 0,
+          "escalation_policy": null
+        }
+      ]
+    },
+    {
+      "match": ["api.hyperping.io/v2/reporting/monitor-reports?"],
+      "json": {
+        "period": {
+          "from": "__AGO_7d__",
+          "to": "__AGO_0m__"
+        },
+        "monitors": [
+          {
+            "uuid": "mon_exampleapi01",
+            "name": "API",
+            "protocol": "http",
+            "sla": 100,
+            "outages": {
+              "count": 0,
+              "totalDowntime": 0,
+              "totalDowntimeFormatted": "0s"
+            },
+            "mttr": 0,
+            "mttrFormatted": "0s"
+          },
+          {
+            "uuid": "mon_examplecheckout",
+            "name": "Checkout",
+            "protocol": "http",
+            "sla": 99.184,
+            "outages": {
+              "count": 2,
+              "totalDowntime": 4231,
+              "totalDowntimeFormatted": "1hr 10min 31s"
+            },
+            "mttr": 2116,
+            "mttrFormatted": "35min 16s"
+          },
+          {
+            "uuid": "mon_examplepostgres",
+            "name": "Postgres",
+            "protocol": "port",
+            "sla": 99.99,
+            "outages": {
+              "count": 1,
+              "totalDowntime": 60,
+              "totalDowntimeFormatted": "1min 0s"
+            },
+            "mttr": 60,
+            "mttrFormatted": "1min 0s"
+          },
+          {
+            "uuid": "mon_examplestaging",
+            "name": "Staging",
+            "protocol": "http",
+            "sla": 100,
+            "outages": {
+              "count": 0,
+              "totalDowntime": 0,
+              "totalDowntimeFormatted": "0s"
+            },
+            "mttr": 0,
+            "mttrFormatted": "0s"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.hyperping.io/v2/reporting/monitor-reports/mon_"],
+      "json": {
+        "uuid": "mon_examplecheckout",
+        "name": "Checkout",
+        "protocol": "http",
+        "period": {
+          "from": "__AGO_7d__",
+          "to": "__AGO_0m__"
+        },
+        "sla": 99.184,
+        "outages": {
+          "count": 2,
+          "totalDowntime": 4231,
+          "totalDowntimeFormatted": "1hr 10min 31s",
+          "longestOutage": 4171,
+          "longestOutageFormatted": "1hr 9min 31s",
+          "details": [
+            {
+              "startDate": "__AGO_3d__",
+              "endDate": "__AGO_4250m__",
+              "duration": 4171,
+              "durationFormatted": "1hr 9min 31s"
+            },
+            {
+              "startDate": "__AGO_1d__",
+              "endDate": "__AGO_1439m__",
+              "duration": 60,
+              "durationFormatted": "1min 0s"
+            }
+          ]
+        },
+        "mttr": 2116,
+        "mttrFormatted": "35min 16s"
+      }
+    },
+    {
+      "match": ["api.hyperping.io/v2/outages"],
+      "json": {
+        "outages": [
+          {
+            "uuid": "outage_example01",
+            "startDate": "__AGO_25m__",
+            "endDate": null,
+            "durationMs": 1500000,
+            "statusCode": 500,
+            "description": "Server returned 500",
+            "isResolved": false,
+            "detectedLocation": "london",
+            "confirmedLocations": "london,virginia,singapore",
+            "protocol": "http",
+            "severity": "critical",
+            "acknowledgedAt": null,
+            "acknowledgedBy": null,
+            "monitor": {
+              "uuid": "mon_examplecheckout",
+              "name": "Checkout",
+              "url": "https://shop.example.com/checkout",
+              "protocol": "http"
+            },
+            "incidentNumber": 43,
+            "escalationPolicy": null
+          },
+          {
+            "uuid": "outage_example02",
+            "startDate": "__AGO_1d__",
+            "endDate": "__AGO_1439m__",
+            "durationMs": 60000,
+            "statusCode": 503,
+            "description": "Service unavailable",
+            "isResolved": true,
+            "detectedLocation": "paris",
+            "confirmedLocations": "paris,london,frankfurt",
+            "protocol": "http",
+            "severity": "critical",
+            "acknowledgedAt": "__AGO_1d__",
+            "acknowledgedBy": {
+              "uuid": "user_example01",
+              "email": "jane@example.com",
+              "name": "Jane Doe"
+            },
+            "monitor": {
+              "uuid": "mon_examplecheckout",
+              "name": "Checkout",
+              "url": "https://shop.example.com/checkout",
+              "protocol": "http"
+            },
+            "incidentNumber": 42,
+            "escalationPolicy": {
+              "uuid": "policy_example01",
+              "name": "On-Call DevOps",
+              "alertedSteps": 2,
+              "totalSteps": 3
+            }
+          },
+          {
+            "uuid": "outage_example03",
+            "startDate": "__AGO_3d__",
+            "endDate": "__AGO_4250m__",
+            "durationMs": 4171000,
+            "statusCode": 0,
+            "description": "Connection timed out",
+            "isResolved": true,
+            "detectedLocation": "frankfurt",
+            "confirmedLocations": "frankfurt",
+            "protocol": "port",
+            "severity": "critical",
+            "acknowledgedAt": null,
+            "acknowledgedBy": null,
+            "monitor": {
+              "uuid": "mon_examplepostgres",
+              "name": "Postgres",
+              "url": "db.example.com",
+              "protocol": "port"
+            },
+            "incidentNumber": 41,
+            "escalationPolicy": null
+          }
+        ],
+        "hasNextPage": false,
+        "total": 3,
+        "ongoingCount": 1,
+        "page": 0,
+        "resultsPerPage": 20
+      }
+    }
+  ]
+}

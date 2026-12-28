@@ -1,0 +1,26 @@
+{
+  "order": 1317,
+  "plan": "max",
+  "extends": "healthchecks-io",
+  "summary": "Healthchecks.io checks with a 30-day uptime timeline, ping log, status changes and Pause.",
+  "tags": ["healthchecks", "cron", "monitoring", "uptime", "devops", "logs"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your checks; every 20 minutes the picked check's status changes for 30 days and its logged pings."
+    },
+    {
+      "head": "Timeline.",
+      "text": "A strip shows when the check was up (lime) and down (red) over 30 days, with its uptime, number of outages and total downtime."
+    },
+    {
+      "head": "Log.",
+      "text": "Pings lists successes, starts and failures with the job's run time, method, source address and exit status. Status changes lists each outage and how long it lasted."
+    },
+    {
+      "head": "Act.",
+      "text": "Pause a check during maintenance or resume a paused one, with a second click to confirm. The ping log and these buttons need a full-access key."
+    }
+  ]
+}

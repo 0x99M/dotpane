@@ -1,0 +1,13 @@
+{
+  "name": "Trip packer",
+  "description": "Packing lists for several trips, built from the kind of trip, the number of nights and the weather, with amounts worked out per night. Items are split across your bags with progress for each, and each trip keeps its own notes. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "bags": {
+      "type": "string[]",
+      "label": "Bags (the first holds documents and chargers, the second clothes)",
+      "default": ["Carry-on", "Suitcase", "Day bag"]
+    }
+  },
+  "network": []
+}

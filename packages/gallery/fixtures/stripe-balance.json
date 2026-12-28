@@ -1,0 +1,36 @@
+{
+  "responses": [
+    {
+      "match": ["api.stripe.com/v1/balance"],
+      "json": {
+        "object": "balance",
+        "livemode": false,
+        "available": [
+          {
+            "amount": 841230,
+            "currency": "usd",
+            "source_types": {
+              "card": 841230
+            }
+          },
+          {
+            "amount": 12000,
+            "currency": "eur",
+            "source_types": {
+              "card": 12000
+            }
+          }
+        ],
+        "pending": [
+          {
+            "amount": 190410,
+            "currency": "usd",
+            "source_types": {
+              "card": 190410
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

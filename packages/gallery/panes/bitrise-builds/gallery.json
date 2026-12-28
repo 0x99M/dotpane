@@ -1,0 +1,16 @@
+{
+  "order": 3418,
+  "summary": "The latest builds of a Bitrise app with status, workflow, branch and how long each took.",
+  "tags": ["bitrise", "ci", "mobile", "builds", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Bitrise API for the last 15 builds of your app, with your access token as a placeholder. The app list is read once an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows success, failed, running or aborted, with the build number, workflow, branch or pull request, commit message and duration. The header counts failures."
+    }
+  ]
+}

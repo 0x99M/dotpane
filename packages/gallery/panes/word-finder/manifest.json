@@ -1,0 +1,17 @@
+{
+  "name": "Rhymes and synonyms",
+  "description": "Words that rhyme with a word, and words that mean the same, from Wordnik's word graph with your own free Wordnik API key. Click a result to look that word up next.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "word": { "type": "string", "label": "Word to show first", "default": "light" }
+  },
+  "secrets": {
+    "WORDNIK_API_KEY": {
+      "label": "Wordnik API key",
+      "hosts": ["api.wordnik.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.wordnik.com"]
+}

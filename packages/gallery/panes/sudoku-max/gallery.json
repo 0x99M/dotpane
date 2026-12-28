@@ -1,0 +1,26 @@
+{
+  "order": 1803,
+  "plan": "max",
+  "extends": "sudoku",
+  "summary": "Four levels of number puzzle with pencil marks, hints, undo, a timer and your best times.",
+  "tags": ["fun", "games", "puzzle", "sudoku", "logic", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a level.",
+      "text": "Easy to Expert set how many numbers are given, from 38 down to the fewest that still leave exactly one solution. Every puzzle is made in the pane."
+    },
+    {
+      "head": "Pencil in.",
+      "text": "Notes mode (N) writes small candidates, and All notes fills them in. Placing a number clears it from the notes around it. Undo steps back."
+    },
+    {
+      "head": "Get unstuck.",
+      "text": "Hint fills the chosen square, or the easiest one left. Check marks wrong squares, or turn on mistakes as you type in the settings."
+    },
+    {
+      "head": "Beat your time.",
+      "text": "The timer starts at your first move and pauses when the pane is hidden. Wins, best and average times per level stay in dash.storage."
+    }
+  ]
+}

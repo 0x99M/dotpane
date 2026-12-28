@@ -1,0 +1,30 @@
+{
+  "name": "Jira board",
+  "description": "Your Jira issues in To do, In progress and Done, with a menu on each to move it through its workflow.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Jira site (your-team, from your-team.atlassian.net)",
+      "default": ""
+    },
+    "jql": {
+      "type": "string",
+      "label": "JQL search",
+      "default": "assignee = currentUser() AND (statusCategory != Done OR resolved >= -7d) ORDER BY priority DESC, updated DESC"
+    }
+  },
+  "secrets": {
+    "JIRA_EMAIL": {
+      "label": "The email address of your Atlassian account",
+      "hosts": ["*.atlassian.net"],
+      "required": true
+    },
+    "JIRA_TOKEN": {
+      "label": "Atlassian API token (id.atlassian.com, Security, API tokens)",
+      "hosts": ["*.atlassian.net"],
+      "required": true
+    }
+  },
+  "network": ["*.atlassian.net"]
+}

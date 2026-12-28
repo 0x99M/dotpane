@@ -1,0 +1,31 @@
+{
+  "name": "Loan planner",
+  "description": "A loan's monthly payment with its full amortisation schedule and balance chart, what extra monthly payments save in time and interest, and a side-by-side comparison with a second loan. Inputs are kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,21 @@
+{
+  "order": 3116,
+  "plan": "pro",
+  "summary": "Posts in this month's Hacker News \"Who is hiring?\" thread that mention your word.",
+  "tags": ["hacker-news", "jobs", "hiring", "search"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane asks the HN Algolia search API for the newest \"Ask HN: Who is hiring?\" thread, posted on the first weekday of each month. No key is needed."
+    },
+    {
+      "head": "Search.",
+      "text": "Every 30 minutes it searches that thread's top-level posts, the job posts, for the word in its settings, with typo tolerance off so only real mentions count."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the company, the rest of the post's first line (role, place, pay) and its age, with a Remote mark when it says so. Click one to open it on Hacker News."
+    }
+  ]
+}

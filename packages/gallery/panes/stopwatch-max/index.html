@@ -1,0 +1,24 @@
+<div class="pane">
+  <section class="left" aria-label="Timers">
+    <form id="form">
+      <label class="sr" for="tname">Timer name</label>
+      <input
+        id="tname"
+        name="name"
+        maxlength="40"
+        autocomplete="off"
+        placeholder="New timer, such as Client A"
+      />
+      <button type="submit">Add timer</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <ul id="timers"></ul>
+    <p id="empty" hidden>No timers yet. Add one for each thing you want to time.</p>
+  </section>
+  <section class="right" aria-label="Totals">
+    <div class="total"><span>Today</span><b id="todaytotal">0 min</b></div>
+    <ul id="split"></ul>
+    <p id="nosplit">Nothing timed today yet.</p>
+    <svg id="chart" role="img" aria-label="Time tracked per day"></svg>
+  </section>
+</div>

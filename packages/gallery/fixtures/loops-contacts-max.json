@@ -1,0 +1,96 @@
+{
+  "props": {
+    "emails": ["alex@example.com"]
+  },
+  "responses": [
+    {
+      "match": ["app.loops.so/api/v1/lists"],
+      "json": [
+        {
+          "id": "clm2k8j4h6g0f8d6s4a2b0z8",
+          "name": "Product updates",
+          "description": "Monthly product news and release notes",
+          "isPublic": true
+        },
+        {
+          "id": "clm9x7w5v3u1t9s7r5q3p1o9",
+          "name": "Beta testers",
+          "description": null,
+          "isPublic": false
+        }
+      ]
+    },
+    {
+      "match": ["/api/v1/campaigns/clc4m6n8p0q2r4s6t8u0v2x4/metrics"],
+      "json": {
+        "sends": 4210,
+        "opens": 1922,
+        "clicks": 301,
+        "unsubscribes": 12,
+        "spamReports": 1,
+        "hardBounces": 9,
+        "softBounces": 13
+      }
+    },
+    {
+      "match": ["/api/v1/campaigns?perPage=20"],
+      "json": {
+        "pagination": {
+          "totalResults": 2,
+          "returnedResults": 2,
+          "perPage": 20,
+          "totalPages": 1,
+          "nextCursor": null,
+          "nextPage": null
+        },
+        "data": [
+          {
+            "id": "clc4m6n8p0q2r4s6t8u0v2x4",
+            "url": "https://app.loops.so/campaigns/clc4m6n8p0q2r4s6t8u0v2x4",
+            "name": "Spring announcement",
+            "status": "Sent",
+            "createdAt": "__AGO_9d__",
+            "updatedAt": "__AGO_7d__",
+            "emailMessageId": "cle5f7g9h1i3j5k7l9m1n3p5",
+            "campaignGroupId": null,
+            "mailingListId": "clm2k8j4h6g0f8d6s4a2b0z8",
+            "audienceSegmentId": null,
+            "audienceFilter": null,
+            "scheduling": { "method": "now", "timestamp": null }
+          },
+          {
+            "id": "clc8q0r2s4t6u8v0w2x4y6z8",
+            "url": "https://app.loops.so/campaigns/clc8q0r2s4t6u8v0w2x4y6z8",
+            "name": "Summer launch",
+            "status": "Draft",
+            "createdAt": "__AGO_1d__",
+            "updatedAt": "__AGO_1d__",
+            "emailMessageId": "cle9g1h3i5j7k9l1m3n5p7q9",
+            "campaignGroupId": null,
+            "mailingListId": null,
+            "audienceSegmentId": null,
+            "audienceFilter": null,
+            "scheduling": { "method": "now", "timestamp": null }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/api/v1/contacts/find?email=alex%40example.com"],
+      "json": [
+        {
+          "id": "clh3k9m2p4q6r8s0t2v4x6z8",
+          "email": "alex@example.com",
+          "firstName": "Alex",
+          "lastName": "Rivera",
+          "source": "API",
+          "subscribed": true,
+          "userGroup": "customers",
+          "userId": "usr_7f8e9d0c1b2a",
+          "mailingLists": { "clm2k8j4h6g0f8d6s4a2b0z8": true },
+          "optInStatus": "accepted"
+        }
+      ]
+    }
+  ]
+}

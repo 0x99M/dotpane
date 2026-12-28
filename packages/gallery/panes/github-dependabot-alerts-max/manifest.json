@@ -1,0 +1,20 @@
+{
+  "name": "Dependabot triage",
+  "description": "Open Dependabot alerts across up to five GitHub repositories in one list, filtered by severity, ecosystem and repository, with the version that fixes each and a way to dismiss an alert with a reason.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (owner/repo, up to 5)",
+      "default": ["owner/repo"]
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Dependabot alerts read and write access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 617,
+  "plan": "max",
+  "extends": "calendly-upcoming",
+  "summary": "Your Calendly week as columns, plus cancellations, no-shows and meetings per event type.",
+  "tags": ["calendly", "calendar", "meetings", "scheduling"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane asks Calendly for your active events from 30 days ago to 7 days ahead, and for the cancelled ones of the last 14 days, with your token as a placeholder."
+    },
+    {
+      "head": "Week.",
+      "text": "The next 7 days are drawn as columns with each meeting's time, name and invitee; today is lime."
+    },
+    {
+      "head": "No-shows.",
+      "text": "For meetings of the last 7 days it reads the invitees, at most 10 a run and each again after 6 hours, and counts those you marked as no-show. Names are kept in storage."
+    },
+    {
+      "head": "Types.",
+      "text": "Meetings held in the last 30 days are counted per event type."
+    }
+  ]
+}

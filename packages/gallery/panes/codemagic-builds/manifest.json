@@ -1,0 +1,20 @@
+{
+  "name": "Codemagic builds",
+  "description": "The latest 15 Codemagic builds of your team or of one app: finished, failed or in progress, with workflow, branch or pull request, commit message, duration and the app files built.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "App name (empty: every app of the team)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CODEMAGIC_TOKEN": {
+      "label": "Codemagic API token",
+      "hosts": ["codemagic.io"],
+      "required": true
+    }
+  },
+  "network": ["codemagic.io"]
+}

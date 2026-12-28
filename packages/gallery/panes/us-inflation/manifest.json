@@ -1,0 +1,14 @@
+{
+  "name": "US inflation",
+  "description": "US consumer price inflation (CPI-U) from the Bureau of Labor Statistics: the 12-month rate, this month's seasonally adjusted change, and core, food, energy and shelter. Uses your free BLS API key. BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "secrets": {
+    "BLS_KEY": {
+      "label": "BLS Public Data API registration key (free at bls.gov)",
+      "hosts": ["api.bls.gov"],
+      "required": true,
+      "in": "body"
+    }
+  },
+  "network": ["api.bls.gov"]
+}

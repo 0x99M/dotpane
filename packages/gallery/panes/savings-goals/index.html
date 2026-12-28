@@ -1,0 +1,45 @@
+<div class="pane">
+  <header>
+    <b id="title" data-dash-private></b>
+    <button type="button" id="edit" class="x" aria-expanded="false">Edit</button>
+  </header>
+  <form id="goal" class="fields" hidden>
+    <label class="wide"
+      >Saving for <input id="g-name" data-dash-private type="text" maxlength="40" required
+    /></label>
+    <label
+      >Target <input id="g-target" data-dash-private type="text" inputmode="decimal" required
+    /></label>
+    <label>By <input id="g-date" type="date" required /></label>
+    <button type="submit" class="primary wide">Save goal</button>
+  </form>
+  <div class="hero">
+    <span id="of" data-dash-private></span>
+    <b id="saved" data-dash-private></b>
+  </div>
+  <div
+    class="bar"
+    id="meter"
+    role="meter"
+    aria-label="Share of the goal saved"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <i id="fill"></i>
+  </div>
+  <p id="pace" data-dash-private class="pace"></p>
+  <form id="add" class="add">
+    <input
+      id="amount"
+      data-dash-private
+      type="text"
+      inputmode="decimal"
+      placeholder="Amount"
+      aria-label="Amount"
+    />
+    <button type="submit" class="primary">Add</button>
+    <button type="button" id="out">Take out</button>
+  </form>
+  <ul id="list" data-dash-private class="rows" aria-label="Recent deposits"></ul>
+  <p id="error" class="error" hidden></p>
+</div>

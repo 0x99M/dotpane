@@ -1,0 +1,755 @@
+{
+  "responses": [
+    {
+      "match": ["app.terraform.io/api/v2/workspaces/ws-yF7z4gyEQRhaCNG9/runs"],
+      "json": {
+        "data": [
+          {
+            "id": "run-CZcmD7eagjhyX0vN",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": true,
+                "is-discardable": true,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_12m__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Add a read replica for the shop database",
+              "plan-only": false,
+              "source": "tfe-configuration-version",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_12m__"
+              },
+              "status": "planned",
+              "trigger-reason": "vcs",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-8F5JFydVYAmtTjET",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-CZcmD7eagjhyX0vN"
+            }
+          },
+          {
+            "id": "run-bWSq4YeYpfrW4mx7",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": false,
+                "is-discardable": false,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_1d__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Rotate the load balancer certificate",
+              "plan-only": false,
+              "source": "tfe-configuration-version",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_1d__"
+              },
+              "status": "applied",
+              "trigger-reason": "vcs",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-2Rp6ZYcKrNq3vL0a",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-bWSq4YeYpfrW4mx7"
+            }
+          },
+          {
+            "id": "run-q9Lm2HkWzT8sV4nB",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": false,
+                "is-discardable": false,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_2d__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Move logs bucket to eu-west-1",
+              "plan-only": false,
+              "source": "tfe-configuration-version",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_2d__"
+              },
+              "status": "errored",
+              "trigger-reason": "vcs",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-7Kd3QsPw9Xy2Fm1b",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-q9Lm2HkWzT8sV4nB"
+            }
+          },
+          {
+            "id": "run-Hx5Nc1VrJ7pQ3tLd",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": false,
+                "is-discardable": false,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_3d__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Nightly drift check",
+              "plan-only": false,
+              "source": "tfe-api",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_3d__"
+              },
+              "status": "planned_and_finished",
+              "trigger-reason": "manual",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-4Lt8WzYc6Nb1Qp2c",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-Hx5Nc1VrJ7pQ3tLd"
+            }
+          },
+          {
+            "id": "run-Zp4Wq8KjD2mF6sRt",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": false,
+                "is-discardable": false,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_6d__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Remove the old staging VPC",
+              "plan-only": false,
+              "source": "tfe-configuration-version",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_6d__"
+              },
+              "status": "applied",
+              "trigger-reason": "vcs",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-9Mv2XaBd4Pc7Rq3d",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-Zp4Wq8KjD2mF6sRt"
+            }
+          },
+          {
+            "id": "run-Tn7Bk3LxV9qH1wCe",
+            "type": "runs",
+            "attributes": {
+              "actions": {
+                "is-cancelable": false,
+                "is-confirmable": false,
+                "is-discardable": false,
+                "is-force-cancelable": false
+              },
+              "canceled-at": null,
+              "created-at": "__AGO_8d__",
+              "has-changes": true,
+              "auto-apply": false,
+              "allow-empty-apply": false,
+              "allow-config-generation": false,
+              "is-destroy": false,
+              "message": "Try bigger instances",
+              "plan-only": false,
+              "source": "tfe-configuration-version",
+              "status-timestamps": {
+                "plan-queueable-at": "__AGO_8d__"
+              },
+              "status": "discarded",
+              "trigger-reason": "vcs",
+              "target-addrs": null,
+              "permissions": {
+                "can-apply": true,
+                "can-cancel": true,
+                "can-comment": true,
+                "can-discard": true,
+                "can-force-execute": true,
+                "can-force-cancel": true,
+                "can-override-policy-check": true
+              },
+              "refresh": false,
+              "refresh-only": false,
+              "replace-addrs": null,
+              "save-plan": false,
+              "variables": []
+            },
+            "relationships": {
+              "plan": {
+                "data": {
+                  "id": "plan-1Nw5YbCe7Qd3Sr4e",
+                  "type": "plans"
+                }
+              },
+              "workspace": {
+                "data": {
+                  "id": "ws-yF7z4gyEQRhaCNG9",
+                  "type": "workspaces"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/runs/run-Tn7Bk3LxV9qH1wCe"
+            }
+          }
+        ],
+        "included": [
+          {
+            "id": "plan-8F5JFydVYAmtTjET",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": true,
+              "resource-additions": 3,
+              "resource-changes": 1,
+              "resource-destructions": 0,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "finished",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          },
+          {
+            "id": "plan-2Rp6ZYcKrNq3vL0a",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": true,
+              "resource-additions": 0,
+              "resource-changes": 2,
+              "resource-destructions": 0,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "finished",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          },
+          {
+            "id": "plan-7Kd3QsPw9Xy2Fm1b",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": true,
+              "resource-additions": 1,
+              "resource-changes": 0,
+              "resource-destructions": 1,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "errored",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          },
+          {
+            "id": "plan-4Lt8WzYc6Nb1Qp2c",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": false,
+              "resource-additions": 0,
+              "resource-changes": 0,
+              "resource-destructions": 0,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "finished",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          },
+          {
+            "id": "plan-9Mv2XaBd4Pc7Rq3d",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": true,
+              "resource-additions": 0,
+              "resource-changes": 0,
+              "resource-destructions": 14,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "finished",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          },
+          {
+            "id": "plan-1Nw5YbCe7Qd3Sr4e",
+            "type": "plans",
+            "attributes": {
+              "execution-details": {
+                "mode": "remote"
+              },
+              "generated-configuration": false,
+              "has-changes": true,
+              "resource-additions": 0,
+              "resource-changes": 6,
+              "resource-destructions": 0,
+              "resource-imports": 0,
+              "action-invocations": 0,
+              "status": "finished",
+              "status-timestamps": {}
+            },
+            "relationships": {},
+            "links": {}
+          }
+        ],
+        "links": {},
+        "meta": {
+          "pagination": {
+            "current-page": 1,
+            "page-size": 20,
+            "total-count": 6,
+            "total-pages": 1
+          }
+        }
+      }
+    },
+    {
+      "match": ["app.terraform.io/api/v2/organizations/acme/workspaces"],
+      "json": {
+        "data": [
+          {
+            "id": "ws-yF7z4gyEQRhaCNG9",
+            "type": "workspaces",
+            "attributes": {
+              "name": "shop-production",
+              "auto-apply": false,
+              "created-at": "__AGO_500d__",
+              "environment": "default",
+              "execution-mode": "remote",
+              "locked": false,
+              "resource-count": 214,
+              "terraform-version": "1.13.4",
+              "updated-at": "__AGO_12m__",
+              "latest-change-at": "__AGO_12m__",
+              "source": "tfe-ui",
+              "source-name": null,
+              "source-url": null,
+              "vcs-repo": {
+                "branch": "main",
+                "identifier": "acme/infra",
+                "display-identifier": "acme/infra",
+                "service-provider": "github"
+              },
+              "vcs-repo-identifier": "acme/infra",
+              "working-directory": "shop"
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "acme",
+                  "type": "organizations"
+                }
+              },
+              "current-run": {
+                "data": {
+                  "id": "run-CZcmD7eagjhyX0vN",
+                  "type": "runs"
+                },
+                "links": {
+                  "related": "/api/v2/runs/run-CZcmD7eagjhyX0vN"
+                }
+              },
+              "latest-run": {
+                "data": {
+                  "id": "run-CZcmD7eagjhyX0vN",
+                  "type": "runs"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/organizations/acme/workspaces/shop-production"
+            }
+          },
+          {
+            "id": "ws-2Kq8Rn4Lm7Vb1Zx3",
+            "type": "workspaces",
+            "attributes": {
+              "name": "shop-staging",
+              "auto-apply": true,
+              "created-at": "__AGO_500d__",
+              "environment": "default",
+              "execution-mode": "remote",
+              "locked": false,
+              "resource-count": 187,
+              "terraform-version": "1.13.4",
+              "updated-at": "__AGO_2d__",
+              "latest-change-at": "__AGO_2d__",
+              "source": "tfe-ui",
+              "source-name": null,
+              "source-url": null,
+              "vcs-repo": {
+                "branch": "main",
+                "identifier": "acme/infra",
+                "display-identifier": "acme/infra",
+                "service-provider": "github"
+              },
+              "vcs-repo-identifier": "acme/infra",
+              "working-directory": "shop"
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "acme",
+                  "type": "organizations"
+                }
+              },
+              "current-run": {
+                "data": {
+                  "id": "run-Pq2Lm8Kn4Rt6Wv1x",
+                  "type": "runs"
+                },
+                "links": {
+                  "related": "/api/v2/runs/run-Pq2Lm8Kn4Rt6Wv1x"
+                }
+              },
+              "latest-run": {
+                "data": {
+                  "id": "run-Pq2Lm8Kn4Rt6Wv1x",
+                  "type": "runs"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/organizations/acme/workspaces/shop-staging"
+            }
+          },
+          {
+            "id": "ws-9Ht3Wz6Qc1Np5Ly8",
+            "type": "workspaces",
+            "attributes": {
+              "name": "dns",
+              "auto-apply": false,
+              "created-at": "__AGO_500d__",
+              "environment": "default",
+              "execution-mode": "remote",
+              "locked": true,
+              "resource-count": 42,
+              "terraform-version": "1.13.4",
+              "updated-at": "__AGO_9d__",
+              "latest-change-at": "__AGO_9d__",
+              "source": "tfe-ui",
+              "source-name": null,
+              "source-url": null,
+              "vcs-repo": {
+                "branch": "main",
+                "identifier": "acme/dns",
+                "display-identifier": "acme/dns",
+                "service-provider": "github"
+              },
+              "vcs-repo-identifier": "acme/dns",
+              "working-directory": "dns"
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "acme",
+                  "type": "organizations"
+                }
+              },
+              "current-run": {
+                "data": {
+                  "id": "run-Dk7Ns2Qw9Lp4Xm3z",
+                  "type": "runs"
+                },
+                "links": {
+                  "related": "/api/v2/runs/run-Dk7Ns2Qw9Lp4Xm3z"
+                }
+              },
+              "latest-run": {
+                "data": {
+                  "id": "run-Dk7Ns2Qw9Lp4Xm3z",
+                  "type": "runs"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/organizations/acme/workspaces/dns"
+            }
+          },
+          {
+            "id": "ws-4Gm1Yx7Vd3Kp9Rs2",
+            "type": "workspaces",
+            "attributes": {
+              "name": "monitoring",
+              "auto-apply": false,
+              "created-at": "__AGO_500d__",
+              "environment": "default",
+              "execution-mode": "remote",
+              "locked": false,
+              "resource-count": 63,
+              "terraform-version": "1.13.4",
+              "updated-at": "__AGO_30d__",
+              "latest-change-at": "__AGO_30d__",
+              "source": "tfe-ui",
+              "source-name": null,
+              "source-url": null,
+              "vcs-repo": {
+                "branch": "main",
+                "identifier": "acme/monitoring",
+                "display-identifier": "acme/monitoring",
+                "service-provider": "github"
+              },
+              "vcs-repo-identifier": "acme/monitoring",
+              "working-directory": "monitoring"
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "acme",
+                  "type": "organizations"
+                }
+              },
+              "current-run": {
+                "data": {
+                  "id": "run-Lb3Pq7Wn1Ks5Yt9v",
+                  "type": "runs"
+                },
+                "links": {
+                  "related": "/api/v2/runs/run-Lb3Pq7Wn1Ks5Yt9v"
+                }
+              },
+              "latest-run": {
+                "data": {
+                  "id": "run-Lb3Pq7Wn1Ks5Yt9v",
+                  "type": "runs"
+                }
+              }
+            },
+            "links": {
+              "self": "/api/v2/organizations/acme/workspaces/monitoring"
+            }
+          }
+        ],
+        "links": {},
+        "meta": {
+          "pagination": {
+            "current-page": 1,
+            "page-size": 50,
+            "total-count": 4,
+            "total-pages": 1
+          }
+        }
+      }
+    },
+    {
+      "match": ["app.terraform.io/api/v2/organizations?"],
+      "json": {
+        "data": [
+          {
+            "id": "acme",
+            "type": "organizations",
+            "attributes": {
+              "name": "acme",
+              "email": "ops@example.com",
+              "created-at": "__AGO_800d__",
+              "plan-identifier": "free_standard",
+              "cost-estimation-enabled": true,
+              "collaborator-auth-policy": "password"
+            },
+            "links": {
+              "self": "/api/v2/organizations/acme"
+            }
+          }
+        ],
+        "links": {},
+        "meta": {
+          "pagination": {
+            "current-page": 1,
+            "page-size": 20,
+            "total-count": 1,
+            "total-pages": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 1019,
+  "plan": "max",
+  "extends": "country-facts",
+  "summary": "Compare two countries side by side with bars, or play a flag and capital quiz that keeps score.",
+  "tags": ["countries", "world", "geography", "learning", "quiz", "compare"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Compare.",
+      "text": "Pick two countries. The pane asks the World Bank's open data API, with no key, for seven figures about both in one call and draws a pair of bars for each."
+    },
+    {
+      "head": "Quiz.",
+      "text": "Switch to Quiz: name the country from its flag, or pick a capital from four answers. Questions are made in the pane from the World Bank's country list."
+    },
+    {
+      "head": "Score.",
+      "text": "Right answers, your streak and your best streak are kept in pane storage, so they are still there tomorrow."
+    }
+  ]
+}

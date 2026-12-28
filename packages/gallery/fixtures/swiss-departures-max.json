@@ -1,0 +1,2199 @@
+{
+  "responses": [
+    {
+      "match": ["transport.opendata.ch/v1/connections", "from=Z%C3%BCrich+HB", "to=Bern"],
+      "json": {
+        "connections": [
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_10m__",
+              "delay": 0,
+              "platform": "6",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": "__IN_10m__",
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_66m__",
+              "departure": null,
+              "delay": 0,
+              "platform": "7",
+              "prognosis": {
+                "platform": null,
+                "arrival": "__IN_66m__",
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d00:56:00",
+            "transfers": 0,
+            "service": null,
+            "products": ["IC 1"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "?",
+                  "category": "IC",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "1",
+                  "operator": "SBB",
+                  "to": "Genève-Aéroport",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_10m__",
+                      "delay": 0,
+                      "platform": "6",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": "__IN_10m__",
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_66m__",
+                      "departure": null,
+                      "delay": 0,
+                      "platform": "7",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": "__IN_66m__",
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_10m__",
+                  "delay": 0,
+                  "platform": "6",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": "__IN_10m__",
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_66m__",
+                  "departure": null,
+                  "delay": 0,
+                  "platform": "7",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": "__IN_66m__",
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_16m__",
+              "delay": null,
+              "platform": "15",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_94m__",
+              "departure": null,
+              "delay": null,
+              "platform": "8",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d01:18:00",
+            "transfers": 2,
+            "service": null,
+            "products": ["RE37", "RE12", "ICE"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "004836",
+                  "category": "RE",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "37",
+                  "operator": "SBB",
+                  "to": "Aarau",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_16m__",
+                      "delay": null,
+                      "platform": "15",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_43m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "4",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_16m__",
+                  "delay": null,
+                  "platform": "15",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_43m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "4",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  }
+                }
+              },
+              {
+                "journey": {
+                  "name": "004764",
+                  "category": "RE",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "12",
+                  "operator": "SBB",
+                  "to": "Olten",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_51m__",
+                      "delay": null,
+                      "platform": "5",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8500218",
+                        "name": "Olten",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.351934,
+                          "y": 7.907699
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_62m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "3AB",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8500218",
+                        "name": "Olten",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.351934,
+                          "y": 7.907699
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_51m__",
+                  "delay": null,
+                  "platform": "5",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8500218",
+                    "name": "Olten",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.351934,
+                      "y": 7.907699
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_62m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "3AB",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8500218",
+                    "name": "Olten",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.351934,
+                      "y": 7.907699
+                    },
+                    "distance": null
+                  }
+                }
+              },
+              {
+                "journey": {
+                  "name": "000107",
+                  "category": "ICE",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "000107",
+                  "operator": "SBB",
+                  "to": "Interlaken West",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8500218",
+                        "name": "Olten",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.351934,
+                          "y": 7.907699
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_67m__",
+                      "delay": null,
+                      "platform": "11",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8500218",
+                        "name": "Olten",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.351934,
+                          "y": 7.907699
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_94m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "8",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8500218",
+                    "name": "Olten",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.351934,
+                      "y": 7.907699
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_67m__",
+                  "delay": null,
+                  "platform": "11",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8500218",
+                    "name": "Olten",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.351934,
+                      "y": 7.907699
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_94m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "8",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_40m__",
+              "delay": null,
+              "platform": "31",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_96m__",
+              "departure": null,
+              "delay": null,
+              "platform": "6",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d00:56:00",
+            "transfers": 0,
+            "service": null,
+            "products": ["IC 8"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "010814",
+                  "category": "IC",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "8",
+                  "operator": "SBB",
+                  "to": "Brig",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_40m__",
+                      "delay": null,
+                      "platform": "31",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_96m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "6",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_40m__",
+                  "delay": null,
+                  "platform": "31",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_96m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "6",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_44m__",
+              "delay": null,
+              "platform": "14",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_122m__",
+              "departure": null,
+              "delay": null,
+              "platform": "12",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d01:18:00",
+            "transfers": 0,
+            "service": null,
+            "products": ["IR 16"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "002186",
+                  "category": "IR",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "16",
+                  "operator": "SBB",
+                  "to": "Bern",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_44m__",
+                      "delay": null,
+                      "platform": "14",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_122m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "12",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_44m__",
+                  "delay": null,
+                  "platform": "14",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_122m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "12",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_46m__",
+              "delay": null,
+              "platform": "16",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_122m__",
+              "departure": null,
+              "delay": null,
+              "platform": "12",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d01:16:00",
+            "transfers": 1,
+            "service": null,
+            "products": ["IR 37", "IR 16"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "002272",
+                  "category": "IR",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "37",
+                  "operator": "SBB",
+                  "to": "Basel SBB",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_46m__",
+                      "delay": null,
+                      "platform": "16",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_73m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "4",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_46m__",
+                  "delay": null,
+                  "platform": "16",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_73m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "4",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  }
+                }
+              },
+              {
+                "journey": {
+                  "name": "002186",
+                  "category": "IR",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "16",
+                  "operator": "SBB",
+                  "to": "Bern",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_84m__",
+                      "delay": null,
+                      "platform": "5",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8502113",
+                        "name": "Aarau",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.391362,
+                          "y": 8.051277
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_122m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "12",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_84m__",
+                  "delay": null,
+                  "platform": "5",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8502113",
+                    "name": "Aarau",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.391362,
+                      "y": 8.051277
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_122m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "12",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "from": {
+              "station": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              },
+              "arrival": null,
+              "departure": "__IN_70m__",
+              "delay": null,
+              "platform": "32",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8503000",
+                "name": "Zürich HB",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 47.378176,
+                  "y": 8.540212
+                },
+                "distance": null
+              }
+            },
+            "to": {
+              "station": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              },
+              "arrival": "__IN_126m__",
+              "departure": null,
+              "delay": null,
+              "platform": "6",
+              "prognosis": {
+                "platform": null,
+                "arrival": null,
+                "departure": null,
+                "capacity1st": null,
+                "capacity2nd": null
+              },
+              "realtimeAvailability": null,
+              "location": {
+                "id": "8507000",
+                "name": "Bern",
+                "score": null,
+                "coordinate": {
+                  "type": "WGS84",
+                  "x": 46.948831,
+                  "y": 7.439129
+                },
+                "distance": null
+              }
+            },
+            "duration": "00d00:56:00",
+            "transfers": 0,
+            "service": null,
+            "products": ["IC 1"],
+            "capacity1st": null,
+            "capacity2nd": null,
+            "sections": [
+              {
+                "journey": {
+                  "name": "000728",
+                  "category": "IC",
+                  "subcategory": null,
+                  "categoryCode": null,
+                  "number": "1",
+                  "operator": "SBB",
+                  "to": "Genève-Aéroport",
+                  "passList": [
+                    {
+                      "station": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      },
+                      "arrival": null,
+                      "departure": "__IN_70m__",
+                      "delay": null,
+                      "platform": "32",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8503000",
+                        "name": "Zürich HB",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 47.378176,
+                          "y": 8.540212
+                        },
+                        "distance": null
+                      }
+                    },
+                    {
+                      "station": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      },
+                      "arrival": "__IN_126m__",
+                      "departure": null,
+                      "delay": null,
+                      "platform": "6",
+                      "prognosis": {
+                        "platform": null,
+                        "arrival": null,
+                        "departure": null,
+                        "capacity1st": null,
+                        "capacity2nd": null
+                      },
+                      "realtimeAvailability": null,
+                      "location": {
+                        "id": "8507000",
+                        "name": "Bern",
+                        "score": null,
+                        "coordinate": {
+                          "type": "WGS84",
+                          "x": 46.948831,
+                          "y": 7.439129
+                        },
+                        "distance": null
+                      }
+                    }
+                  ],
+                  "capacity1st": null,
+                  "capacity2nd": null
+                },
+                "walk": null,
+                "departure": {
+                  "station": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  },
+                  "arrival": null,
+                  "departure": "__IN_70m__",
+                  "delay": null,
+                  "platform": "32",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8503000",
+                    "name": "Zürich HB",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 47.378176,
+                      "y": 8.540212
+                    },
+                    "distance": null
+                  }
+                },
+                "arrival": {
+                  "station": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  },
+                  "arrival": "__IN_126m__",
+                  "departure": null,
+                  "delay": null,
+                  "platform": "6",
+                  "prognosis": {
+                    "platform": null,
+                    "arrival": null,
+                    "departure": null,
+                    "capacity1st": null,
+                    "capacity2nd": null
+                  },
+                  "realtimeAvailability": null,
+                  "location": {
+                    "id": "8507000",
+                    "name": "Bern",
+                    "score": null,
+                    "coordinate": {
+                      "type": "WGS84",
+                      "x": 46.948831,
+                      "y": 7.439129
+                    },
+                    "distance": null
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "from": {
+          "id": "8503000",
+          "name": "Zürich HB",
+          "score": null,
+          "coordinate": {
+            "type": "WGS84",
+            "x": 47.378176,
+            "y": 8.540212
+          },
+          "distance": null
+        },
+        "to": {
+          "id": "8507000",
+          "name": "Bern",
+          "score": null,
+          "coordinate": {
+            "type": "WGS84",
+            "x": 46.948831,
+            "y": 7.439129
+          },
+          "distance": null
+        },
+        "stations": {
+          "from": [
+            {
+              "id": "8503000",
+              "name": "Zürich HB",
+              "score": null,
+              "coordinate": {
+                "type": "WGS84",
+                "x": 47.378176,
+                "y": 8.540212
+              },
+              "distance": null
+            }
+          ],
+          "to": [
+            {
+              "id": "8507000",
+              "name": "Bern",
+              "score": null,
+              "coordinate": {
+                "type": "WGS84",
+                "x": 46.948831,
+                "y": 7.439129
+              },
+              "distance": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["transport.opendata.ch/v1/stationboard", "station=Z%C3%BCrich+HB"],
+      "json": {
+        "station": {
+          "name": "Zürich HB"
+        },
+        "stationboard": [
+          {
+            "stop": {
+              "departure": "__AGO_1m__",
+              "delay": 1,
+              "platform": "4",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_0m__"
+              }
+            },
+            "category": "S",
+            "number": "24",
+            "to": "Zug"
+          },
+          {
+            "stop": {
+              "departure": "__IN_0m__",
+              "delay": 2,
+              "platform": "41/42",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_2m__"
+              }
+            },
+            "category": "S",
+            "number": "15",
+            "to": "Niederweningen"
+          },
+          {
+            "stop": {
+              "departure": "__IN_2m__",
+              "delay": 0,
+              "platform": "43/44",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_2m__"
+              }
+            },
+            "category": "S",
+            "number": "5",
+            "to": "Pfäffikon SZ"
+          },
+          {
+            "stop": {
+              "departure": "__IN_3m__",
+              "delay": 0,
+              "platform": "33",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_3m__"
+              }
+            },
+            "category": "S",
+            "number": "8",
+            "to": "Winterthur"
+          },
+          {
+            "stop": {
+              "departure": "__IN_4m__",
+              "delay": 1,
+              "platform": "41/42",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_5m__"
+              }
+            },
+            "category": "S",
+            "number": "3",
+            "to": "Zürich Hardbrücke"
+          },
+          {
+            "stop": {
+              "departure": "__IN_6m__",
+              "delay": 0,
+              "platform": "43/44",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_6m__"
+              }
+            },
+            "category": "S",
+            "number": "9",
+            "to": "Uster"
+          },
+          {
+            "stop": {
+              "departure": "__IN_7m__",
+              "delay": 1,
+              "platform": "41/42",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_8m__"
+              }
+            },
+            "category": "S",
+            "number": "11",
+            "to": "Aarau"
+          },
+          {
+            "stop": {
+              "departure": "__IN_7m__",
+              "delay": 0,
+              "platform": "14",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_7m__"
+              }
+            },
+            "category": "IR",
+            "number": "55",
+            "to": "Biel/Bienne"
+          },
+          {
+            "stop": {
+              "departure": "__IN_8m__",
+              "delay": 0,
+              "platform": "43/44",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_8m__"
+              }
+            },
+            "category": "S",
+            "number": "6",
+            "to": "Uetikon"
+          },
+          {
+            "stop": {
+              "departure": "__IN_9m__",
+              "delay": 0,
+              "platform": "41/42",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_9m__"
+              }
+            },
+            "category": "S",
+            "number": "6",
+            "to": "Baden"
+          },
+          {
+            "stop": {
+              "departure": "__IN_9m__",
+              "delay": 1,
+              "platform": "43/44",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_10m__"
+              }
+            },
+            "category": "S",
+            "number": "11",
+            "to": "Wila"
+          },
+          {
+            "stop": {
+              "departure": "__IN_10m__",
+              "delay": 0,
+              "platform": "34",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_10m__"
+              }
+            },
+            "category": "IC",
+            "number": "5",
+            "to": "St. Gallen"
+          },
+          {
+            "stop": {
+              "departure": "__IN_10m__",
+              "delay": 0,
+              "platform": "32",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_10m__"
+              }
+            },
+            "category": "IC",
+            "number": "1",
+            "to": "Genève-Aéroport"
+          },
+          {
+            "stop": {
+              "departure": "__IN_11m__",
+              "delay": 0,
+              "platform": "8",
+              "prognosis": {
+                "platform": null,
+                "departure": "__IN_11m__"
+              }
+            },
+            "category": "IC",
+            "number": "2",
+            "to": "Chiasso"
+          }
+        ]
+      }
+    }
+  ]
+}

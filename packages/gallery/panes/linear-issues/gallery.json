@@ -1,0 +1,20 @@
+{
+  "order": 514,
+  "summary": "The open Linear issues assigned to you, most urgent first, with state and due date.",
+  "tags": ["linear", "issues", "productivity", "project-management", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one call to Linear's GraphQL API, with your personal API key as a placeholder, asks for your assigned issues that are not done or canceled."
+    },
+    {
+      "head": "Sort.",
+      "text": "Urgent first, then high, medium, low and no priority; within each, the earliest due date first."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the issue key, title, state with its colour, priority and due date. Overdue dates are marked."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Board
+        <select id="size"></select
+      ></label>
+      <label
+        >Play
+        <select id="mode"></select
+      ></label>
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >First
+        <select id="first"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Your move</p>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="grid" class="grid" role="group" aria-label="Dots"></div>
+    </div>
+    <p class="score">
+      <span class="p1"><span id="name1">You</span> <b id="score1">0</b></span>
+      <span id="left" class="left">0 boxes left</span>
+      <span class="p2"><span id="name2">Computer</span> <b id="score2">0</b></span>
+    </p>
+  </section>
+  <aside class="side" aria-label="Your record">
+    <h2>Record against the computer</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Draws">D</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Margins, last 20 games</h2>
+    <svg id="chart" class="chart" viewBox="0 0 200 40" role="img" aria-label="No games yet">
+      <line x1="0" x2="200" y1="20" y2="20" />
+      <g id="bars"></g>
+    </svg>
+    <h2>Recent games</h2>
+    <ol id="games" class="games"></ol>
+    <p id="no-games" class="muted">No games yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

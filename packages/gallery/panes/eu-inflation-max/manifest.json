@@ -1,0 +1,53 @@
+{
+  "name": "European inflation explorer",
+  "description": "Annual HICP inflation from Eurostat: the trend of one area against its core rate over up to 10 years, every EU and EFTA country ranked side by side, and what each spending category adds. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "area": {
+      "type": "select",
+      "label": "Area",
+      "options": [
+        "Euro area",
+        "European Union",
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland"
+      ],
+      "default": "Euro area"
+    },
+    "years": {
+      "type": "select",
+      "label": "Years in the chart",
+      "options": ["2 years", "5 years", "10 years"],
+      "default": "5 years"
+    }
+  },
+  "network": ["ec.europa.eu"]
+}

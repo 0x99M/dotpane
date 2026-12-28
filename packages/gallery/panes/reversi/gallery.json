@@ -1,0 +1,21 @@
+{
+  "order": 4906,
+  "plan": "pro",
+  "summary": "Flip the computer's discs on an 8×8 board, with the legal moves marked and a running disc count.",
+  "tags": ["fun", "games", "board-game", "strategy", "reversi"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Place.",
+      "text": "Click a marked square to place a lime disc that closes a line of the computer's discs; every closed line flips to your colour. Arrow keys and Enter work too."
+    },
+    {
+      "head": "Reply.",
+      "text": "The computer weighs each square, prizing corners and edges and avoiding the squares next to an open corner, and checks your best answer before it plays."
+    },
+    {
+      "head": "Count.",
+      "text": "A side with no move passes. When neither can move, the most discs wins. The game in progress and your record are kept in dash.storage."
+    }
+  ]
+}

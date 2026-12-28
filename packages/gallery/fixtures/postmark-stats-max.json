@@ -1,0 +1,189 @@
+{
+  "responses": [
+    {
+      "match": ["/message-streams"],
+      "json": {
+        "MessageStreams": [
+          {
+            "ID": "outbound",
+            "ServerID": 123457,
+            "Name": "Default Transactional Stream",
+            "Description": "This is my first transactional stream",
+            "MessageStreamType": "Transactional",
+            "CreatedAt": "2024-02-14T10:01:12-05:00",
+            "UpdatedAt": null,
+            "ArchivedAt": null,
+            "ExpectedPurgeDate": null,
+            "SubscriptionManagementConfiguration": {
+              "UnsubscribeHandlingType": "None"
+            }
+          },
+          {
+            "ID": "broadcasts",
+            "ServerID": 123457,
+            "Name": "Newsletter",
+            "Description": "Monthly product news",
+            "MessageStreamType": "Broadcasts",
+            "CreatedAt": "2024-03-01T09:20:00-05:00",
+            "UpdatedAt": null,
+            "ArchivedAt": null,
+            "ExpectedPurgeDate": null,
+            "SubscriptionManagementConfiguration": {
+              "UnsubscribeHandlingType": "Postmark"
+            }
+          },
+          {
+            "ID": "inbound",
+            "ServerID": 123457,
+            "Name": "Default Inbound Stream",
+            "Description": null,
+            "MessageStreamType": "Inbound",
+            "CreatedAt": "2024-02-14T10:01:12-05:00",
+            "UpdatedAt": null,
+            "ArchivedAt": null,
+            "ExpectedPurgeDate": null,
+            "SubscriptionManagementConfiguration": {
+              "UnsubscribeHandlingType": "None"
+            }
+          }
+        ],
+        "TotalCount": 3
+      }
+    },
+    {
+      "match": ["/stats/outbound?", "messagestream=outbound"],
+      "json": {
+        "Sent": 4820,
+        "Bounced": 41,
+        "SMTPApiErrors": 12,
+        "BounceRate": 0.851,
+        "SpamComplaints": 2,
+        "SpamComplaintsRate": 0.041,
+        "Opens": 2950,
+        "UniqueOpens": 2110,
+        "TotalClicks": 640,
+        "UniqueLinksClicked": 480,
+        "TotalTrackedLinksSent": 4100,
+        "Tracked": 4600,
+        "WithLinkTracking": 4100,
+        "WithOpenTracking": 4600,
+        "WithClientRecorded": 2040,
+        "WithPlatformRecorded": 2075
+      }
+    },
+    {
+      "match": ["/stats/outbound?", "messagestream=broadcasts"],
+      "json": {
+        "Sent": 1330,
+        "Bounced": 23,
+        "SMTPApiErrors": 13,
+        "BounceRate": 1.729,
+        "SpamComplaints": 8,
+        "SpamComplaintsRate": 0.602,
+        "Opens": 1170,
+        "UniqueOpens": 860,
+        "TotalClicks": 172,
+        "UniqueLinksClicked": 123,
+        "TotalTrackedLinksSent": 1220,
+        "Tracked": 1270,
+        "WithLinkTracking": 1220,
+        "WithOpenTracking": 1270,
+        "WithClientRecorded": 820,
+        "WithPlatformRecorded": 830
+      }
+    },
+    {
+      "match": ["/stats/outbound?fromdate="],
+      "json": {
+        "Sent": 6150,
+        "Bounced": 64,
+        "SMTPApiErrors": 25,
+        "BounceRate": 1.041,
+        "SpamComplaints": 10,
+        "SpamComplaintsRate": 0.163,
+        "Opens": 4120,
+        "UniqueOpens": 2970,
+        "TotalClicks": 812,
+        "UniqueLinksClicked": 603,
+        "TotalTrackedLinksSent": 5320,
+        "Tracked": 5870,
+        "WithLinkTracking": 5320,
+        "WithOpenTracking": 5870,
+        "WithClientRecorded": 2860,
+        "WithPlatformRecorded": 2905
+      }
+    },
+    {
+      "match": ["/stats/outbound/sends?"],
+      "json": {
+        "Days": [
+          { "Date": "__AGO_2d__", "Sent": 240 },
+          { "Date": "__AGO_1d__", "Sent": 310 },
+          { "Date": "__TODAY__", "Sent": 132 }
+        ],
+        "Sent": 682
+      }
+    },
+    {
+      "match": ["/stats/outbound/bounces?"],
+      "json": {
+        "Days": [
+          { "Date": "__AGO_2d__", "HardBounce": 2, "SoftBounce": 1 },
+          { "Date": "__AGO_1d__", "HardBounce": 1, "Transient": 2 }
+        ],
+        "HardBounce": 12,
+        "SMTPApiError": 25,
+        "SoftBounce": 36,
+        "Transient": 16
+      }
+    },
+    {
+      "match": ["/bounces?count=25"],
+      "json": {
+        "TotalCount": 2,
+        "Bounces": [
+          {
+            "RecordType": "Bounce",
+            "ID": 692560173,
+            "Type": "HardBounce",
+            "TypeCode": 1,
+            "Name": "Hard bounce",
+            "Tag": "Invitation",
+            "MessageID": "2c1b63fe-43f2-4db5-91b0-8bdfa44a9316",
+            "ServerID": 123457,
+            "MessageStream": "outbound",
+            "Description": "The server was unable to deliver your message (ex: unknown user, mailbox not found).",
+            "Details": "action: failed\r\n",
+            "Email": "anything@example.com",
+            "From": "sender@example.org",
+            "BouncedAt": "__AGO_5h__",
+            "DumpAvailable": false,
+            "Inactive": true,
+            "CanActivate": true,
+            "Subject": "Your invitation"
+          },
+          {
+            "RecordType": "Bounce",
+            "ID": 676862817,
+            "Type": "SoftBounce",
+            "TypeCode": 4096,
+            "Name": "Soft bounce/Undeliverable",
+            "Tag": "Receipt",
+            "MessageID": "d7a5e0c1-0b6a-4d0c-9a47-2f3c9a4a1f6e",
+            "ServerID": 123457,
+            "MessageStream": "outbound",
+            "Description": "Unable to temporarily deliver this email.",
+            "Details": "smtp;452 4.2.2 mailbox full",
+            "Email": "full.mailbox@example.org",
+            "From": "sender@example.org",
+            "BouncedAt": "__AGO_2d__",
+            "DumpAvailable": false,
+            "Inactive": false,
+            "CanActivate": true,
+            "Subject": "Your receipt"
+          }
+        ]
+      }
+    }
+  ]
+}

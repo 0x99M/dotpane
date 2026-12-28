@@ -1,0 +1,326 @@
+{
+  "props": {
+    "txid": "5cd46e3df7ceab7046df5de5980a324f6e8bab6b2039ed28616dab6253f3a194"
+  },
+  "responses": [
+    {
+      "match": ["mempool.space/api/v1/fees/recommended"],
+      "json": {
+        "fastestFee": 2,
+        "halfHourFee": 1,
+        "hourFee": 1,
+        "economyFee": 1,
+        "minimumFee": 1
+      }
+    },
+    {
+      "match": ["mempool.space/api/v1/fees/mempool-blocks"],
+      "json": [
+        {
+          "blockSize": 1648023,
+          "blockVSize": 997937.25,
+          "nTx": 3922,
+          "totalFees": 1039004,
+          "medianFee": 1.0065,
+          "feeRange": [0.127, 0.131, 0.1333, 1.0036, 1.1854, 1.7258, 15.1086]
+        },
+        {
+          "blockSize": 1638913,
+          "blockVSize": 997988.5,
+          "nTx": 7909,
+          "totalFees": 123735,
+          "medianFee": 0.1236,
+          "feeRange": [0.1198, 0.1236, 0.1236, 0.1236, 0.1238, 0.1238, 0.131]
+        },
+        {
+          "blockSize": 1646095,
+          "blockVSize": 997918,
+          "nTx": 7978,
+          "totalFees": 122487,
+          "medianFee": 0.1224,
+          "feeRange": [0.1212, 0.1224, 0.1224, 0.1224, 0.123, 0.1236, 0.1236]
+        },
+        {
+          "blockSize": 1644699,
+          "blockVSize": 997893.75,
+          "nTx": 7979,
+          "totalFees": 122046,
+          "medianFee": 0.1222,
+          "feeRange": [0.1222, 0.1222, 0.1222, 0.1222, 0.1224, 0.1224, 0.1224]
+        },
+        {
+          "blockSize": 1642925,
+          "blockVSize": 997937,
+          "nTx": 7952,
+          "totalFees": 121748,
+          "medianFee": 0.1221,
+          "feeRange": [0.1198, 0.122, 0.1221, 0.1221, 0.1222, 0.1222, 0.1222]
+        },
+        {
+          "blockSize": 2885174,
+          "blockVSize": 997923.5,
+          "nTx": 3764,
+          "totalFees": 119900,
+          "medianFee": 0.12,
+          "feeRange": [0.1198, 0.1203, 0.1203, 0.1203, 0.1203, 0.1203, 0.1203]
+        },
+        {
+          "blockSize": 3970731,
+          "blockVSize": 997992,
+          "nTx": 73,
+          "totalFees": 119758,
+          "medianFee": 0.12,
+          "feeRange": [0.1179, 0.1198, 0.1198, 0.1198, 0.1198, 0.12, 0.12]
+        }
+      ]
+    },
+    {
+      "match": ["mempool.space/api/v1/blocks"],
+      "json": [
+        {
+          "id": "00000000000000000001e3ca38619ccbcccde9ffceb9df84c1bccfc0899740fa",
+          "height": 975999,
+          "version": 1040187392,
+          "timestamp": 1794764940,
+          "tx_count": 5923,
+          "size": 1871444,
+          "weight": 3992849,
+          "merkle_root": "82cadbc02669946e4afea6a342798fb056823b6dc8d2f477712c9817f163e1ab",
+          "previousblockhash": "000000000000000000004a818147271d8fd7ff1997f20736d0320763aab27747",
+          "mediantime": 1794762980,
+          "nonce": 2246773308,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 313032188,
+            "medianFee": 0.1238,
+            "feeRange": [0.1236, 0.1236, 0.1236, 0.1238, 0.125, 1.0048, 44.3308],
+            "totalFees": 532188,
+            "avgFee": 89,
+            "avgFeeRate": 0,
+            "pool": {
+              "id": 111,
+              "name": "Foundry USA",
+              "slug": "foundryusa",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "000000000000000000004a818147271d8fd7ff1997f20736d0320763aab27747",
+          "height": 975998,
+          "version": 642850816,
+          "timestamp": 1794764814,
+          "tx_count": 3979,
+          "size": 1625019,
+          "weight": 3992508,
+          "merkle_root": "493bdcd782112cf6d5f02e4692177e8db275eb22b21d792e4ba0ef473d1012f0",
+          "previousblockhash": "00000000000000000000091bf5bf33e8f57519e03fdb1ff687ada2a9d7ab4731",
+          "mediantime": 1794762118,
+          "nonce": 4062144362,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 314886747,
+            "medianFee": 1.3108,
+            "feeRange": [0.1286, 0.13, 1, 1.4343, 2.2837, 4, 920.3702],
+            "totalFees": 2386747,
+            "avgFee": 599,
+            "avgFeeRate": 2,
+            "pool": {
+              "id": 43,
+              "name": "Braiins Pool",
+              "slug": "braiinspool",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "00000000000000000000091bf5bf33e8f57519e03fdb1ff687ada2a9d7ab4731",
+          "height": 975997,
+          "version": 536928256,
+          "timestamp": 1794764117,
+          "tx_count": 4937,
+          "size": 1535877,
+          "weight": 3992796,
+          "merkle_root": "644921bc3aaff4becc5dd6ad307562074241cffd085eb44c65b36249a85b3d84",
+          "previousblockhash": "000000000000000000016a094c79e6a330c4f47991ef68ff3922096d622465f0",
+          "mediantime": 1794761869,
+          "nonce": 4263086882,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 313715954,
+            "medianFee": 0.4818,
+            "feeRange": [0.1223, 0.1238, 0.1238, 0.125, 1.0053, 2.2918, 140.4947],
+            "totalFees": 1215954,
+            "avgFee": 246,
+            "avgFeeRate": 1,
+            "pool": {
+              "id": 111,
+              "name": "Foundry USA",
+              "slug": "foundryusa",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "000000000000000000016a094c79e6a330c4f47991ef68ff3922096d622465f0",
+          "height": 975996,
+          "version": 590536704,
+          "timestamp": 1794763268,
+          "tx_count": 7268,
+          "size": 1629542,
+          "weight": 3990356,
+          "merkle_root": "8a31d6bfa988fd94b2af60d146376c1f9efc47c76f4539915fd2b518a14b045f",
+          "previousblockhash": "00000000000000000000ee3a19526b8e07326e6fab197f1b5b7a2177fb1d26b5",
+          "mediantime": 1794761749,
+          "nonce": 920701325,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 312842877,
+            "medianFee": 0.1238,
+            "feeRange": [0.1236, 0.1236, 0.1236, 0.1238, 0.1238, 0.1333, 101.305],
+            "totalFees": 342877,
+            "avgFee": 47,
+            "avgFeeRate": 0,
+            "pool": {
+              "id": 102,
+              "name": "SpiderPool",
+              "slug": "spiderpool",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "00000000000000000000ee3a19526b8e07326e6fab197f1b5b7a2177fb1d26b5",
+          "height": 975995,
+          "version": 536928256,
+          "timestamp": 1794763370,
+          "tx_count": 708,
+          "size": 316540,
+          "weight": 802147,
+          "merkle_root": "6a972da1e3e6ceed743d00e7c620957a71cc568df0f8644f89f234ddeb7e0b22",
+          "previousblockhash": "000000000000000000011176a1793fd965725e6429c76b68382a03819bf2eee5",
+          "mediantime": 1794761463,
+          "nonce": 1691397358,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 313189910,
+            "medianFee": 0,
+            "feeRange": [1, 1, 1.0929, 2, 2.9965, 4.2273, 140],
+            "totalFees": 689910,
+            "avgFee": 975,
+            "avgFeeRate": 3,
+            "pool": {
+              "id": 142,
+              "name": "OCEAN",
+              "slug": "ocean",
+              "minerNames": [" OCEANXYZ ", "SoV"]
+            }
+          }
+        },
+        {
+          "id": "000000000000000000011176a1793fd965725e6429c76b68382a03819bf2eee5",
+          "height": 975994,
+          "version": 575086592,
+          "timestamp": 1794762980,
+          "tx_count": 4903,
+          "size": 1602314,
+          "weight": 3992891,
+          "merkle_root": "83529cdfb4571b89e62bbe4d5f83bb5be3f6f0f0c2b87e14225fbd137131ca9e",
+          "previousblockhash": "000000000000000000005218e304243f587a7e032dbf2b5a26eb953454c35cd1",
+          "mediantime": 1794761214,
+          "nonce": 2415165250,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 314239611,
+            "medianFee": 1.0112,
+            "feeRange": [0.1212, 0.1238, 0.1238, 1, 2.0071, 3.016, 301.5929],
+            "totalFees": 1739611,
+            "avgFee": 354,
+            "avgFeeRate": 1,
+            "pool": {
+              "id": 111,
+              "name": "Foundry USA",
+              "slug": "foundryusa",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "000000000000000000005218e304243f587a7e032dbf2b5a26eb953454c35cd1",
+          "height": 975993,
+          "version": 596615168,
+          "timestamp": 1794762118,
+          "tx_count": 6208,
+          "size": 1640867,
+          "weight": 3993095,
+          "merkle_root": "c58905aec1aa00982828ea3e650ed2c91980e73c3bddeac24a661882d97c4f01",
+          "previousblockhash": "0000000000000000000077a6e959ac7aa013a08a386ae11035d473d40d55cf99",
+          "mediantime": 1794760905,
+          "nonce": 3925438888,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 313264857,
+            "medianFee": 0.1238,
+            "feeRange": [0.1098, 0.1236, 0.1236, 0.1238, 0.125, 1.2028, 89.4645],
+            "totalFees": 764857,
+            "avgFee": 123,
+            "avgFeeRate": 0,
+            "pool": {
+              "id": 111,
+              "name": "Foundry USA",
+              "slug": "foundryusa",
+              "minerNames": null
+            }
+          }
+        },
+        {
+          "id": "0000000000000000000077a6e959ac7aa013a08a386ae11035d473d40d55cf99",
+          "height": 975992,
+          "version": 821313536,
+          "timestamp": 1794761869,
+          "tx_count": 7682,
+          "size": 1648079,
+          "weight": 3997586,
+          "merkle_root": "57bfeabec85cc70aa8b9bcae4a4cec890e384389594d8195c2335d3a121cc310",
+          "previousblockhash": "00000000000000000000991f622982105b863d670f3f28d480561f1359242333",
+          "mediantime": 1794760467,
+          "nonce": 567363526,
+          "bits": 386012787,
+          "difficulty": 134823837323272.7,
+          "extras": {
+            "reward": 312829661,
+            "medianFee": 0.1236,
+            "feeRange": [0.12, 0.123, 0.1236, 0.1236, 0.1238, 0.1244, 117.9126],
+            "totalFees": 329661,
+            "avgFee": 42,
+            "avgFeeRate": 0,
+            "pool": {
+              "id": 36,
+              "name": "F2Pool",
+              "slug": "f2pool",
+              "minerNames": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": [
+        "mempool.space/api/tx/5cd46e3df7ceab7046df5de5980a324f6e8bab6b2039ed28616dab6253f3a194/status"
+      ],
+      "json": {
+        "confirmed": true,
+        "block_height": 975999,
+        "block_hash": "00000000000000000001e3ca38619ccbcccde9ffceb9df84c1bccfc0899740fa",
+        "block_time": 1794764940
+      }
+    }
+  ]
+}

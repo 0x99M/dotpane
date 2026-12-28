@@ -1,0 +1,9 @@
+{
+  "name": "Dart package",
+  "description": "A Dart or Flutter package on pub.dev: downloads in the last 30 days, likes, pub points and the latest version with its age. From pub.dev's public API, no key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "package": { "type": "string", "label": "pub.dev package (such as http)", "default": "http" }
+  },
+  "network": ["pub.dev"]
+}

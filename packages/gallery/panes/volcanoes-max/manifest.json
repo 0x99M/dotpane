@@ -1,0 +1,22 @@
+{
+  "name": "Volcano watch",
+  "description": "Every USGS-monitored US volcano on a map, coloured by its aviation colour code, with the full list by level and the latest observatory notices and their synopses. From the USGS Volcano Hazards Program; no key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "observatory": {
+      "type": "select",
+      "label": "Observatory",
+      "options": [
+        "All",
+        "Alaska (AVO)",
+        "Hawaii (HVO)",
+        "Cascades (CVO)",
+        "California (CalVO)",
+        "Yellowstone (YVO)",
+        "Northern Mariana Islands"
+      ],
+      "default": "All"
+    }
+  },
+  "network": ["volcanoes.usgs.gov"]
+}

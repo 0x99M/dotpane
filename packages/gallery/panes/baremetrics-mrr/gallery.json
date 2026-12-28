@@ -1,0 +1,21 @@
+{
+  "order": 3516,
+  "plan": "pro",
+  "summary": "Baremetrics MRR with its 30-day change, plus customers, churn and ARPU.",
+  "tags": ["baremetrics", "saas", "mrr", "revenue", "analytics"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Baremetrics for the summary metrics of each of the last 30 days, with your API key as a placeholder."
+    },
+    {
+      "head": "Compare.",
+      "text": "Today's MRR is the big number; the badge compares it with 30 days ago, and the sparkline shows the way there."
+    },
+    {
+      "head": "Round out.",
+      "text": "Below sit active customers, user churn and ARPU, with ARR in the footer."
+    }
+  ]
+}

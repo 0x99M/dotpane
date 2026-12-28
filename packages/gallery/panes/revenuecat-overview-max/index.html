@@ -1,0 +1,61 @@
+<div class="pane">
+  <header>
+    <span>RevenueCat charts</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="t-mrr" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Subscriptions</span
+      ><span id="t-subs" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Active trials</span
+      ><span id="t-trials" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Revenue · 28 days</span
+      ><span id="t-revenue" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <table id="projects" class="projects" hidden>
+    <thead>
+      <tr>
+        <th scope="col">Project</th>
+        <th scope="col">MRR</th>
+        <th scope="col">Subs</th>
+        <th scope="col">Trials</th>
+      </tr>
+    </thead>
+    <tbody id="rows" data-dash-private></tbody>
+  </table>
+  <section class="chart">
+    <div class="row">
+      <span id="chart-title" class="sub">Chart</span>
+      <span id="chart-change" data-dash-private class="sub"></span>
+    </div>
+    <div
+      id="tabs"
+      data-dash-private
+      class="tabs"
+      role="tablist"
+      aria-label="Project for the chart"
+    ></div>
+    <svg
+      id="plot"
+      data-dash-private
+      viewBox="0 0 600 120"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Chart"
+    >
+      <g id="plot-g"></g>
+    </svg>
+    <div class="row axis">
+      <span id="first"></span><span id="top" data-dash-private></span><span id="last"></span>
+    </div>
+  </section>
+  <p id="note" class="note">Loading…</p>
+</div>

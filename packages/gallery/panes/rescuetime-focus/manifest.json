@@ -1,0 +1,14 @@
+{
+  "name": "RescueTime focus",
+  "description": "Today's RescueTime productivity pulse, the time you have logged, and how it splits from very productive to very distracting.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "RESCUETIME_KEY": {
+      "label": "RescueTime API key",
+      "hosts": ["www.rescuetime.com"],
+      "required": true
+    }
+  },
+  "network": ["www.rescuetime.com"]
+}

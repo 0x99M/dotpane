@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stripe balance pane page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#eceef1}
+a{color:#1a1c1f}a:hover{color:#3d434d}
+.ldots{background-color:#f4f5f7;background-image:radial-gradient(#c3c8d0 1.2px,transparent 1.3px);background-size:22px 22px}
+.tab:focus-visible,.rel:focus-visible{outline:3px solid #1a1c1f;outline-offset:3px}
+.rel{transition:transform .18s ease, box-shadow .18s ease}
+.rel:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(20,24,32,.10)}
+@media (max-width:620px){
+  .navlinks{display:none !important}
+  .box{padding:28px 20px !important;border-radius:28px !important}
+  .facts{grid-template-columns:1fr !important}
+}
+</style>
+</helmet>
+<div style="background: #eceef1; font-family: Manrope, system-ui, sans-serif; color: #24272c; min-height: 100%; box-sizing: border-box; padding: 0 24px 64px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+<header style="display: flex; align-items: center; gap: 24px; padding: 20px 0">
+  <a href="Landing.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: -0.03em; color: #1a1c1f">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><circle cx="5" cy="5" r="3" fill="#1a1c1f"></circle><circle cx="13" cy="5" r="3" fill="#1a1c1f"></circle><circle cx="21" cy="5" r="3" fill="#c9f24d" stroke="#1a1c1f" stroke-width="1.4"></circle><circle cx="5" cy="13" r="3" fill="#1a1c1f"></circle><circle cx="13" cy="13" r="3" fill="#1a1c1f"></circle><circle cx="5" cy="21" r="3" fill="#1a1c1f"></circle></svg>
+    Dotpane
+  </a>
+  <nav class="navlinks" aria-label="Site" style="display: flex; gap: 24px; font-size: 15px; font-weight: 600; flex: 1 1 auto">
+    <a href="Landing.dc.html" style="text-decoration: none; color: #3d434d">Product</a>
+    <a href="SiteGalleryIndex.dc.html" aria-current="page" style="text-decoration: none; color: #1a1c1f; border-bottom: 2px solid #1a1c1f">Gallery</a>
+    <a href="#" style="text-decoration: none; color: #3d434d">Examples</a>
+    <a href="#" style="text-decoration: none; color: #3d434d">Pricing</a>
+    <a href="#" style="text-decoration: none; color: #3d434d">Docs</a>
+  </nav>
+  <a href="#" style="margin-left: auto; font-weight: 600; font-size: 15px; text-decoration: none; color: #1a1c1f">Sign in</a>
+  <a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-weight: 700; font-size: 15px; text-decoration: none">Start free</a>
+</header>
+
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5b6270; padding: 0 8px">
+  <a href="SiteGalleryIndex.dc.html" style="color: #3d434d">Gallery</a>
+  <span aria-hidden="true" style="margin: 0 6px">/</span>
+  <a href="SiteGalleryIndex.dc.html" style="color: #3d434d">Business and money</a>
+  <span aria-hidden="true" style="margin: 0 6px">/</span>
+  <span aria-current="page" style="color: #1a1c1f; font-weight: 600">Stripe balance</span>
+</nav>
+
+<section class="box" style="background: #ffffff; border-radius: 36px; padding: 48px; box-shadow: 0 10px 30px rgba(20,24,32,.05); display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+  <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+    <div style="display: flex; gap: 8px; flex-wrap: wrap">
+      <span style="background: #eceef1; color: #24272c; font-weight: 700; font-size: 13px; padding: 5px 11px; border-radius: 999px">Your Stripe key</span>
+      <span style="background: #eceef1; color: #24272c; font-weight: 700; font-size: 13px; padding: 5px 11px; border-radius: 999px">{{v.refresh}}</span>
+      <sc-if value="{{v.max}}" hint-placeholder-val="{{false}}"><span style="background: #b79cff; color: #1a1c1f; font-weight: 700; font-size: 13px; padding: 5px 11px; border-radius: 999px">Max</span></sc-if>
+    </div>
+    <h1 style="margin: 0; font-weight: 800; font-size: clamp(36px, 4.6vw, 60px); letter-spacing: -0.05em; line-height: 1.02; color: #1a1c1f">{{v.name}}</h1>
+    <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3d434d">{{v.lede}}</p>
+    <div role="tablist" aria-label="Version" style="align-self: flex-start; display: flex; gap: 6px; background: #eceef1; padding: 6px; border-radius: 999px">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="2">
+        <button type="button" role="tab" class="tab" aria-selected="{{t.selected}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button>
+      </sc-for>
+    </div>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; gap: 12px; flex-wrap: wrap">
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-weight: 800; text-decoration: none">Use this pane
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+        </a>
+        <a href="SiteGalleryIndex.dc.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1px solid #d5d9df; color: #1a1c1f; font-weight: 600; text-decoration: none">More Stripe panes</a>
+      </div>
+      <p style="margin: 0; font-size: 14px; color: #5b6270">{{v.planLine}}</p>
+    </div>
+  </div>
+  <figure class="ldots" style="flex: 1 1 560px; margin: 0; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 420px; box-sizing: border-box">
+    <img src="{{v.img}}" alt="{{v.alt}}" style="display: block; width: {{v.w}}px; max-width: 100%; border-radius: 14px; box-shadow: 0 10px 30px rgba(20,24,32,.14)">
+    <figcaption style="font-size: 13px; color: #5b6270">Sample data. On your canvas it shows your own account.</figcaption>
+  </figure>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+  <section class="box" style="flex: 1 1 560px; background: #ffffff; border-radius: 36px; padding: 40px 48px; box-shadow: 0 10px 30px rgba(20,24,32,.05); display: flex; flex-direction: column; gap: 20px">
+    <h2 style="margin: 0; font-weight: 800; font-size: 26px; letter-spacing: -0.03em; color: #1a1c1f">How it works</h2>
+    <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+      <sc-for list="{{v.steps}}" as="s" hint-placeholder-count="3">
+        <li style="display: flex; gap: 16px; align-items: flex-start">
+          <span style="flex: none; width: 36px; height: 36px; border-radius: 999px; background: #1a1c1f; color: #c9f24d; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px">{{s.n}}</span>
+          <p style="margin: 6px 0 0; font-size: 16px; line-height: 1.55; color: #24272c"><b style="color: #1a1c1f">{{s.head}}</b> {{s.text}}</p>
+        </li>
+      </sc-for>
+    </ol>
+    <sc-if value="{{v.hasAdds}}" hint-placeholder-val="{{false}}">
+      <div style="background: #f4f0ff; border-radius: 20px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px">
+        <b style="color: #1a1c1f">What Max adds to Stripe balance</b>
+        <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.5; color: #24272c">
+          <sc-for list="{{v.adds}}" as="a" hint-placeholder-count="3"><li>{{a}}</li></sc-for>
+        </ul>
+      </div>
+    </sc-if>
+  </section>
+
+  <aside class="box" style="flex: 1 1 380px; background: #ffffff; border-radius: 36px; padding: 40px; box-shadow: 0 10px 30px rgba(20,24,32,.05); display: flex; flex-direction: column; gap: 18px">
+    <h2 style="margin: 0; font-weight: 800; font-size: 22px; letter-spacing: -0.03em; color: #1a1c1f">What it needs</h2>
+    <dl class="facts" style="margin: 0; display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px 16px; font-size: 15px; line-height: 1.5">
+      <dt style="color: #5b6270">Key</dt><dd style="margin: 0; color: #1a1c1f">{{v.key}}</dd>
+      <dt style="color: #5b6270">Reaches</dt><dd style="margin: 0; color: #1a1c1f"><code style="font-family: 'JetBrains Mono', monospace; font-size: 14px; background: #f4f5f7; padding: 2px 6px; border-radius: 6px">api.stripe.com</code> and nothing else</dd>
+      <dt style="color: #5b6270">Refreshes</dt><dd style="margin: 0; color: #1a1c1f">{{v.refresh}}</dd>
+      <dt style="color: #5b6270">Settings</dt><dd style="margin: 0; color: #1a1c1f">{{v.settings}}</dd>
+      <dt style="color: #5b6270">Size</dt><dd style="margin: 0; color: #1a1c1f">{{v.size}}</dd>
+    </dl>
+    <div style="border-top: 1px solid #e3e6ea; padding-top: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.55; color: #3d434d">
+      <p style="margin: 0; display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1c1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg><span>Your key is stored encrypted on Dotpane’s servers and added to the call there. The pane itself only ever sees a placeholder.</span></p>
+      <p style="margin: 0; display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1c1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5"></path><path d="M12 16h.01"></path></svg><span>It uses your own Stripe account. Stripe’s plan, limits and terms apply to you.</span></p>
+    </div>
+  </aside>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+  <h2 style="margin: 0; padding: 0 8px; font-weight: 800; font-size: 26px; letter-spacing: -0.03em; color: #1a1c1f">Goes well with</h2>
+  <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+    <sc-for list="{{related}}" as="r" hint-placeholder-count="3">
+      <li style="display: flex">
+        <a class="rel" href="SiteGalleryPane.dc.html" style="flex: 1 1 auto; display: flex; flex-direction: column; background: #ffffff; border-radius: 28px; overflow: hidden; text-decoration: none; color: #24272c; box-shadow: 0 6px 20px rgba(20,24,32,.04)">
+          <div class="ldots" style="height: 200px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box">
+            <img src="{{r.img}}" alt="{{r.alt}}" style="display: block; max-width: 100%; max-height: 100%; border-radius: 12px; box-shadow: 0 6px 20px rgba(20,24,32,.12)">
+          </div>
+          <div style="padding: 16px 20px 20px; display: flex; justify-content: space-between; gap: 8px; align-items: center">
+            <b style="color: #1a1c1f">{{r.name}}</b><span style="font-size: 13px; color: #5b6270">{{r.service}}</span>
+          </div>
+        </a>
+      </li>
+    </sc-for>
+  </ul>
+</section>
+
+<section class="box" style="background: #26292e; color: #ffffff; border-radius: 36px; padding: 40px 48px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between">
+  <p style="margin: 0; flex: 1 1 520px; font-size: 16px; line-height: 1.55; color: #c9ced6"><b style="color: #ffffff">Want to change how it looks?</b> On Max, your copy of any Gallery pane opens in the editor, so you can read its code and make it yours.</p>
+  <a href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-weight: 700; text-decoration: none">See plans</a>
+</section>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2300}}'>
+// Pictures: the site's committed Gallery pictures (apps/site/public/gallery).
+const B = '../../../apps/site/public/gallery/';
+const px = (c) => Math.round((96 * c + 12 * (c - 1)) * 0.72);
+const V = {
+  pro: {
+    tab: 'Stripe balance',
+    name: 'Stripe balance',
+    lede: 'Your Stripe balance: what is available to pay out and what is still pending, in your currency.',
+    refresh: 'Every 5 minutes',
+    img: B + 'stripe-balance.webp',
+    cols: 3,
+    max: false,
+    key: 'A Stripe restricted key with Balance read access.',
+    settings: 'None',
+    size: '3 × 3 on the grid',
+    planLine: 'Runs on every plan, Free included. No card to start.',
+    steps: [
+      ['Ask.', 'Every 5 minutes the pane asks Stripe for the account’s balance, with your restricted key as a placeholder.'],
+      ['Pick.', 'The currency with the most money available becomes the big number; what is pending in it goes below.'],
+      ['List.', 'Any other currencies are listed at the bottom, each in its own format.'],
+    ],
+    adds: ['Net money in per day, for up to 30 days', 'Where the fees went, by type', 'The next payout and the recent ones'],
+  },
+  max: {
+    tab: 'Stripe cash flow',
+    name: 'Stripe cash flow',
+    lede: 'Your Stripe balance with net money in per day for up to 30 days, where the fees went, the next payout and the recent ones.',
+    refresh: 'Every 10 minutes',
+    img: B + 'stripe-balance-max.webp',
+    cols: 7,
+    max: true,
+    key: 'A Stripe restricted key with Balance and Payouts read access.',
+    settings: 'Days in the chart; currency',
+    size: '7 × 5 on the grid',
+    planLine: 'The Max version of Stripe balance. Runs on Max and Ultra.',
+    steps: [
+      ['Ask.', 'Every 10 minutes the pane makes three Stripe calls with your restricted key as a placeholder: the balance, the latest payouts and the new balance transactions.'],
+      ['Add up.', 'The first time it reads the last 30 days of balance transactions; after that only the newer ones. Each day’s net and fees are kept in the pane’s storage.'],
+      ['Draw.', 'A bar per day shows the net money in after fees and refunds. Below, fees by type and the payouts on their way and paid.'],
+    ],
+    adds: [],
+  },
+};
+const RELATED = [
+  ['Plausible realtime', 'Plausible', 'plausible-realtime.webp'],
+  ['Crypto prices', 'CoinGecko', 'crypto-prices.webp'],
+  ['FRED indicator', 'FRED', 'fred-indicator.webp'],
+];
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { which: 'pro' };
+  }
+  renderVals() {
+    const d = V[this.state.which] || V.pro;
+    const tabs = ['pro', 'max'].map((id) => {
+      const on = id === this.state.which;
+      return {
+        label: V[id].tab + (id === 'max' ? ' · Max' : ''),
+        selected: on ? 'true' : 'false',
+        pick: () => this.setState({ which: id }),
+        style: `min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; font: 600 14px Manrope, system-ui, sans-serif; cursor: pointer; ${on ? 'background: #1a1c1f; color: #ffffff' : 'background: transparent; color: #3d434d'}`,
+      };
+    });
+    return {
+      tabs,
+      v: {
+        name: d.name,
+        lede: d.lede,
+        refresh: d.refresh,
+        img: d.img,
+        alt: `${d.name} pane with sample data`,
+        w: px(d.cols),
+        max: d.max,
+        key: d.key,
+        settings: d.settings,
+        size: d.size,
+        planLine: d.planLine,
+        steps: d.steps.map(([head, text], i) => ({ n: i + 1, head, text })),
+        adds: d.adds,
+        hasAdds: d.adds.length > 0,
+      },
+      related: RELATED.map(([name, service, id]) => ({ name, service, img: B + id, alt: `${name} pane with sample data` })),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "Plane work items",
+  "description": "The open work items of a Plane Cloud project, most urgent first, with their state, priority and target date.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace slug (app.plane.so/<slug>)",
+      "default": ""
+    },
+    "project": {
+      "type": "string",
+      "label": "Project identifier, e.g. WEB (empty: the first project)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "PLANE_KEY": {
+      "label": "Plane personal access token",
+      "hosts": ["api.plane.so"],
+      "required": true
+    }
+  },
+  "network": ["api.plane.so"]
+}

@@ -1,0 +1,209 @@
+{
+  "responses": [
+    {
+      "match": ["https://hn.algolia.com/api/v1/search_by_date", "tags=story,author_whoishiring"],
+      "json": {
+        "exhaustive": {
+          "nbHits": true,
+          "typo": true
+        },
+        "exhaustiveNbHits": true,
+        "exhaustiveTypo": true,
+        "hits": [
+          {
+            "created_at_i": 1793635297,
+            "objectID": "50338728",
+            "title": "Ask HN: Who is hiring? (November 2026)"
+          },
+          {
+            "created_at_i": 1793635297,
+            "objectID": "50338726",
+            "title": "Ask HN: Who wants to be hired? (November 2026)"
+          },
+          {
+            "created_at_i": 1790866927,
+            "objectID": "49922569",
+            "title": "Ask HN: Who is hiring? (October 2026)"
+          },
+          {
+            "created_at_i": 1790866927,
+            "objectID": "49922568",
+            "title": "Ask HN: Who wants to be hired? (October 2026)"
+          },
+          {
+            "created_at_i": 1788274877,
+            "objectID": "49522897",
+            "title": "Ask HN: Who is hiring? (September 2026)"
+          },
+          {
+            "created_at_i": 1788274877,
+            "objectID": "49522896",
+            "title": "Ask HN: Who wants to be hired? (September 2026)"
+          }
+        ],
+        "hitsPerPage": 9,
+        "nbHits": 514,
+        "nbPages": 58,
+        "page": 0,
+        "params": "tags=story%2Cauthor_whoishiring&hitsPerPage=9&attributesToRetrieve=title%2Ccreated_at_i&attributesToHighlight=%5B%5D&advancedSyntax=true&analyticsTags=backend",
+        "processingTimeMS": 1,
+        "processingTimingsMS": {
+          "_request": {
+            "roundTrip": 15
+          },
+          "total": 1
+        },
+        "query": "",
+        "serverTimeMS": 1
+      }
+    },
+    {
+      "match": [
+        "https://hn.algolia.com/api/v1/search_by_date",
+        "story_50338728",
+        "query=typescript"
+      ],
+      "json": {
+        "exhaustive": {
+          "nbHits": true
+        },
+        "exhaustiveNbHits": true,
+        "hits": [
+          {
+            "comment_text": "Northwind | Backend Engineer | Remote (EU) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_4560m__",
+            "objectID": "50495944"
+          },
+          {
+            "comment_text": "Example Robotics | Frontend Engineer | Lisbon, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_5473m__",
+            "objectID": "50488627"
+          },
+          {
+            "comment_text": "Bluebird Logistics | Site Reliability Engineer | Remote (worldwide) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_5763m__",
+            "objectID": "50484305"
+          },
+          {
+            "comment_text": "Lakeside Health | Full-stack Engineer | Berlin, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_6273m__",
+            "objectID": "50479091"
+          },
+          {
+            "comment_text": "Harbor Analytics | Data Engineer | Toronto, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_6802m__",
+            "objectID": "50474550"
+          },
+          {
+            "comment_text": "Juniper Lane | Platform Engineer | Remote (US) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_8087m__",
+            "objectID": "50460895"
+          },
+          {
+            "comment_text": "Copper Kettle Software | Mobile Engineer | Amsterdam, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_8913m__",
+            "objectID": "50451710"
+          },
+          {
+            "comment_text": "Fieldnote | Staff Engineer | Remote (EU, UK) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_11083m__",
+            "objectID": "50432950"
+          },
+          {
+            "comment_text": "Paper Lantern | Support Engineer | Dublin, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_11246m__",
+            "objectID": "50430411"
+          },
+          {
+            "comment_text": "Northwind | Backend Engineer | Remote (EU) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_11277m__",
+            "objectID": "50429861"
+          },
+          {
+            "comment_text": "Example Robotics | Frontend Engineer | Lisbon, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_11404m__",
+            "objectID": "50428062"
+          },
+          {
+            "comment_text": "Bluebird Logistics | Site Reliability Engineer | Remote (worldwide) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_11414m__",
+            "objectID": "50427924"
+          },
+          {
+            "comment_text": "Lakeside Health | Full-stack Engineer | Berlin, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_12242m__",
+            "objectID": "50420399"
+          },
+          {
+            "comment_text": "Harbor Analytics | Data Engineer | Toronto, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_14595m__",
+            "objectID": "50403646"
+          },
+          {
+            "comment_text": "Juniper Lane | Platform Engineer | Remote (US) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_15469m__",
+            "objectID": "50398466"
+          },
+          {
+            "comment_text": "Copper Kettle Software | Mobile Engineer | Amsterdam, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_15473m__",
+            "objectID": "50398420"
+          },
+          {
+            "comment_text": "Fieldnote | Staff Engineer | Remote (EU, UK) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_16419m__",
+            "objectID": "50388471"
+          },
+          {
+            "comment_text": "Paper Lantern | Support Engineer | Dublin, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_16945m__",
+            "objectID": "50384008"
+          },
+          {
+            "comment_text": "Northwind | Backend Engineer | Remote (EU) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_17036m__",
+            "objectID": "50382899"
+          },
+          {
+            "comment_text": "Example Robotics | Frontend Engineer | Lisbon, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_19841m__",
+            "objectID": "50357486"
+          },
+          {
+            "comment_text": "Bluebird Logistics | Site Reliability Engineer | Remote (worldwide) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_19849m__",
+            "objectID": "50357360"
+          },
+          {
+            "comment_text": "Lakeside Health | Full-stack Engineer | Berlin, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_20058m__",
+            "objectID": "50354142"
+          },
+          {
+            "comment_text": "Harbor Analytics | Data Engineer | Toronto, hybrid | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_20069m__",
+            "objectID": "50353980"
+          },
+          {
+            "comment_text": "Juniper Lane | Platform Engineer | Remote (US) | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_20071m__",
+            "objectID": "50353951"
+          },
+          {
+            "comment_text": "Copper Kettle Software | Mobile Engineer | Amsterdam, onsite | Full-time<p>We are a small team and we use TypeScript, Rust and Python. This is a made-up post for the pane&#x27;s sample picture.<p>Apply: <a href=\"https:&#x2F;&#x2F;example.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;example.com&#x2F;jobs</a>",
+            "created_at_i": "__UNIX_AGO_20323m__",
+            "objectID": "50350981"
+          }
+        ],
+        "hitsPerPage": 100,
+        "nbHits": 51,
+        "nbPages": 1,
+        "page": 0,
+        "params": "query=typescript&tags=comment%2Cstory_50338728&numericFilters=parent_id%3D50338728&typoTolerance=false&queryType=prefixNone&hitsPerPage=100&attributesToRetrieve=comment_text%2Ccreated_at_i&attributesToHighlight=%5B%5D&advancedSyntax=true&analyticsTags=backend",
+        "processingTimeMS": 1,
+        "query": "typescript",
+        "serverTimeMS": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span id="count">Stretch break</span>
+    <span id="total"></span>
+  </header>
+  <div id="player" class="player">
+    <div class="step">
+      <div id="name"></div>
+      <p id="how"></p>
+    </div>
+    <div id="time">0:00</div>
+    <div
+      id="bar"
+      class="bar"
+      role="progressbar"
+      aria-label="This step"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <span id="fill"></span>
+    </div>
+    <p id="next"></p>
+    <div class="controls">
+      <button id="back" type="button">Back</button>
+      <button id="play" type="button" class="primary">Start</button>
+      <button id="skip" type="button">Skip</button>
+    </div>
+  </div>
+  <p id="empty" hidden>Add steps in the pane settings, such as Neck tilt 30.</p>
+</div>

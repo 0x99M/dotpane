@@ -1,0 +1,87 @@
+<div class="pane">
+  <div class="stage">
+    <div id="preview" class="preview checker" role="img" aria-label="Gradient preview">
+      <div id="fill" class="fill"></div>
+    </div>
+    <div id="track" class="track checker" title="Click to add a stop">
+      <div id="track-fill" class="fill"></div>
+      <div id="handles" class="handles"></div>
+    </div>
+    <div class="code-row">
+      <pre id="css" class="code" aria-label="CSS"></pre>
+      <button id="copy" type="button" class="primary">Copy</button>
+    </div>
+  </div>
+  <div class="side">
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="edit">Edit</button>
+      <button type="button" role="tab" data-tab="library">Library</button>
+    </div>
+    <section data-panel="edit" class="panel">
+      <div class="seg" role="group" aria-label="Type">
+        <button type="button" data-type="linear">Linear</button>
+        <button type="button" data-type="radial">Radial</button>
+        <button type="button" data-type="conic">Conic</button>
+      </div>
+      <label class="check"><input id="repeating" type="checkbox" /> Repeating</label>
+      <div class="field" data-for="linear conic">
+        <label for="angle">Angle</label>
+        <input id="angle" type="range" min="0" max="359" step="1" />
+        <output id="angle-value" for="angle"></output>
+      </div>
+      <div class="field" data-for="radial">
+        <select id="shape" aria-label="Shape">
+          <option value="ellipse">Ellipse</option>
+          <option value="circle">Circle</option>
+        </select>
+        <select id="size" aria-label="Size">
+          <option value="farthest-corner">Farthest corner</option>
+          <option value="farthest-side">Farthest side</option>
+          <option value="closest-corner">Closest corner</option>
+          <option value="closest-side">Closest side</option>
+        </select>
+      </div>
+      <div class="field" data-for="radial conic">
+        <label for="x">Centre X</label>
+        <input id="x" type="range" min="0" max="100" step="1" />
+        <output id="x-value" for="x"></output>
+      </div>
+      <div class="field" data-for="radial conic">
+        <label for="y">Centre Y</label>
+        <input id="y" type="range" min="0" max="100" step="1" />
+        <output id="y-value" for="y"></output>
+      </div>
+      <h3 id="stop-title">Stop</h3>
+      <div class="field">
+        <input id="stop-color" type="color" aria-label="Stop colour" />
+        <input
+          id="stop-hex"
+          class="hex"
+          spellcheck="false"
+          aria-label="Stop colour, hex or a CSS name"
+        />
+      </div>
+      <div class="field">
+        <label for="stop-pos">At</label>
+        <input id="stop-pos" class="num" type="number" min="0" max="100" step="1" />
+        <label for="stop-alpha">Opacity</label>
+        <input id="stop-alpha" class="num" type="number" min="0" max="100" step="1" />
+      </div>
+      <div class="bar">
+        <button id="del-stop" type="button" class="quiet">Remove stop</button>
+        <button id="reverse" type="button" class="quiet">Reverse</button>
+        <button id="random" type="button" class="quiet">Random</button>
+      </div>
+    </section>
+    <section data-panel="library" class="panel">
+      <h3>Presets</h3>
+      <div id="presets" class="swatches"></div>
+      <h3>Saved</h3>
+      <div class="bar">
+        <input id="name" class="hex" maxlength="40" placeholder="Name" aria-label="Name" />
+        <button id="save" type="button" class="primary">Save</button>
+      </div>
+      <div id="saved" class="swatches"></div>
+    </section>
+  </div>
+</div>

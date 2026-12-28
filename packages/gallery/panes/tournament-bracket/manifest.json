@@ -1,0 +1,14 @@
+{
+  "name": "Tournament bracket",
+  "description": "A single-elimination bracket for 2 to 16 entrants: type the names, click the winner of each match and follow them to the final. Top seeds get a bye when the field is not a full 4, 8 or 16.",
+  "size": { "default": [5, 4], "min": [3, 3] },
+  "props": {
+    "title": { "type": "string", "label": "Tournament name", "default": "Office cup" },
+    "entrants": {
+      "type": "string[]",
+      "label": "Entrants to start with, best seed first",
+      "default": ["Lions", "Tigers", "Bears", "Wolves", "Hawks", "Eagles", "Sharks", "Bulls"]
+    }
+  },
+  "network": []
+}

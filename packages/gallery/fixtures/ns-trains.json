@@ -1,0 +1,230 @@
+{
+  "responses": [
+    {
+      "match": ["gateway.apiportal.ns.nl/reisinformatie-api/api/v2/departures", "station=UT"],
+      "json": {
+        "payload": {
+          "source": "PPV",
+          "departures": [
+            {
+              "direction": "Amsterdam Centraal",
+              "name": "NS 3033",
+              "plannedDateTime": "__IN_2m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_2m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "5",
+              "product": {
+                "number": "3033",
+                "categoryCode": "IC",
+                "shortCategoryName": "IC",
+                "longCategoryName": "Intercity",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "IC",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400058",
+                  "mediumName": "Amsterdam C."
+                },
+                {
+                  "uicCode": "8400057",
+                  "mediumName": "Amsterdam Amstel"
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "5"
+            },
+            {
+              "direction": "Den Haag Centraal",
+              "name": "NS 2833",
+              "plannedDateTime": "__IN_4m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_7m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "18",
+              "product": {
+                "number": "2833",
+                "categoryCode": "IC",
+                "shortCategoryName": "IC",
+                "longCategoryName": "Intercity",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "IC",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400258",
+                  "mediumName": "Gouda"
+                },
+                {
+                  "uicCode": "8400282",
+                  "mediumName": "Den Haag C."
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "19"
+            },
+            {
+              "direction": "Baarn",
+              "name": "NS 6333",
+              "plannedDateTime": "__IN_6m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_6m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "11",
+              "product": {
+                "number": "6333",
+                "categoryCode": "SPR",
+                "shortCategoryName": "SPR",
+                "longCategoryName": "Sprinter",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "SPR",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400171",
+                  "mediumName": "Hilversum"
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "11"
+            },
+            {
+              "direction": "Schiphol Airport",
+              "name": "NS 3533",
+              "plannedDateTime": "__IN_9m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_9m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "7",
+              "product": {
+                "number": "3533",
+                "categoryCode": "IC",
+                "shortCategoryName": "IC",
+                "longCategoryName": "Intercity",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "IC",
+              "cancelled": true,
+              "routeStations": [
+                {
+                  "uicCode": "8400058",
+                  "mediumName": "Amsterdam Zuid"
+                }
+              ],
+              "messages": [
+                {
+                  "message": "Rijdt niet",
+                  "style": "INFO"
+                }
+              ],
+              "departureStatus": "INCOMING",
+              "actualTrack": "7"
+            },
+            {
+              "direction": "Rotterdam Centraal",
+              "name": "NS 2233",
+              "plannedDateTime": "__IN_12m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_12m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "19",
+              "product": {
+                "number": "2233",
+                "categoryCode": "IC",
+                "shortCategoryName": "IC",
+                "longCategoryName": "Intercity",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "IC",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400258",
+                  "mediumName": "Gouda"
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "19"
+            },
+            {
+              "direction": "Zwolle",
+              "name": "NS 731",
+              "plannedDateTime": "__IN_16m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_18m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "15",
+              "product": {
+                "number": "731",
+                "categoryCode": "ICE",
+                "shortCategoryName": "ICE",
+                "longCategoryName": "ICE International",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "ICE",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400045",
+                  "mediumName": "Amersfoort C."
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "15"
+            },
+            {
+              "direction": "Woerden",
+              "name": "NS 7433",
+              "plannedDateTime": "__IN_21m__",
+              "plannedTimeZoneOffset": 60,
+              "actualDateTime": "__IN_21m__",
+              "actualTimeZoneOffset": 60,
+              "plannedTrack": "12",
+              "product": {
+                "number": "7433",
+                "categoryCode": "SPR",
+                "shortCategoryName": "SPR",
+                "longCategoryName": "Sprinter",
+                "operatorCode": "NS",
+                "operatorName": "NS",
+                "type": "TRAIN"
+              },
+              "trainCategory": "SPR",
+              "cancelled": false,
+              "routeStations": [
+                {
+                  "uicCode": "8400690",
+                  "mediumName": "Utrecht Terwijde"
+                }
+              ],
+              "messages": [],
+              "departureStatus": "INCOMING",
+              "actualTrack": "12"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

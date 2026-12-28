@@ -1,0 +1,20 @@
+{
+  "order": 606,
+  "summary": "Your latest Gumroad sales with product, price, buyer and time.",
+  "tags": ["gumroad", "payments", "sales", "creator"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Gumroad's API for your newest sales, with your access token as a placeholder in the address that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the product and variant, the price as Gumroad formats it, the buyer's email and how long ago; refunds and chargebacks are marked."
+    },
+    {
+      "head": "Count.",
+      "text": "The header counts how many of them came in today."
+    }
+  ]
+}

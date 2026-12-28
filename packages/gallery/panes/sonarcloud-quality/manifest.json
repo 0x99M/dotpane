@@ -1,0 +1,20 @@
+{
+  "name": "Quality gate",
+  "description": "A SonarQube Cloud (SonarCloud) project's quality gate, passed or failed with the conditions that fail in plain words, and its main measures: bugs, vulnerabilities, code smells, hotspots, coverage, duplication and size.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project key (such as my-org_my-repo)",
+      "default": "SonarSource_echoes-react"
+    }
+  },
+  "secrets": {
+    "SONAR_TOKEN": {
+      "label": "SonarQube Cloud token (My Account → Security)",
+      "hosts": ["sonarcloud.io"],
+      "required": true
+    }
+  },
+  "network": ["sonarcloud.io"]
+}

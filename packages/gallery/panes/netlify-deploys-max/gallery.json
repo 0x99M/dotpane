@@ -1,0 +1,26 @@
+{
+  "order": 509,
+  "plan": "max",
+  "extends": "netlify-deploys",
+  "summary": "Build-time chart, failed deploy reasons and every Netlify site's live deploy on one board.",
+  "tags": ["netlify", "deploys", "devops", "ci", "hosting", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Netlify for the site's last 30 deploys; every 30 minutes it also reads your site list. Your token is a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "Build times become bars, oldest to newest: failed builds in red, the newest in lime, with the success rate and median build time above."
+    },
+    {
+      "head": "Explain.",
+      "text": "Recent failures list the commit, branch and what Netlify reported, such as the exit code of the build command."
+    },
+    {
+      "head": "Overview.",
+      "text": "All sites shows each site's live deploy and when it went out. Pick one to chart it instead."
+    }
+  ]
+}

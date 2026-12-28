@@ -1,0 +1,566 @@
+{
+  "props": {
+    "services": ["GitHub", "OpenAI", "Claude", "Zoom"]
+  },
+  "responses": [
+    {
+      "match": ["www.githubstatus.com/api/v2/summary.json"],
+      "json": {
+        "page": {
+          "id": "kctbh9vrtdwd",
+          "name": "GitHub",
+          "url": "https://www.githubstatus.com",
+          "time_zone": "Etc/UTC",
+          "updated_at": "__AGO_4m__"
+        },
+        "components": [
+          {
+            "id": "8l4ygp009s5s",
+            "name": "Git Operations",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": "Performance of git clones, pulls, pushes, and associated operations",
+            "showcase": true,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "4230lsnqdsld",
+            "name": "Webhooks",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "description": "Real time HTTP callbacks of user-generated and system events",
+            "showcase": true,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "0l2p9nhqnxpd",
+            "name": "Visit www.githubstatus.com for more information",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 3,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "brv1bkgrwx7q",
+            "name": "API Requests",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 4,
+            "description": "Requests for GitHub APIs",
+            "showcase": true,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "kr09ddfgbfsf",
+            "name": "Issues",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 5,
+            "description": "Requests for Issues on GitHub.com",
+            "showcase": true,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "hhtssxt0f5v2",
+            "name": "Pull Requests",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 6,
+            "description": "Requests for Pull Requests on GitHub.com",
+            "showcase": true,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "kctbh9vrtdwd",
+            "group": false,
+            "only_show_if_degraded": false
+          }
+        ],
+        "incidents": [],
+        "scheduled_maintenances": [],
+        "status": {
+          "indicator": "none",
+          "description": "All Systems Operational"
+        }
+      }
+    },
+    {
+      "match": ["status.openai.com/api/v2/summary.json"],
+      "json": {
+        "page": {
+          "id": "01JMDK9XYNY6RXSED6SDWW50WY",
+          "name": "OpenAI",
+          "url": "https://status.openai.com/",
+          "updated_at": "__AGO_4m__"
+        },
+        "status": {
+          "description": "All Systems Operational",
+          "indicator": "none"
+        },
+        "components": [
+          {
+            "id": "01JNKS9D9S72PMP1938PVFFQN4",
+            "name": "Compliance API",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 18,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01JMXBRMFE6N2NNT7DG6XZQ6PW",
+            "name": "Chat Completions",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 0,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01JP8CD9JR3HR6Y7G4Q75N4DVW",
+            "name": "Responses",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01M3Q6W0264T1RJS1YEM47CAQJ",
+            "name": "Agents",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01M3Q6W0262E8VW5DE1MJMMN0T",
+            "name": "Decisions",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 3,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01JMXBRMFEMZK0HPK19RYET250",
+            "name": "Fine-tuning",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 4,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          },
+          {
+            "id": "01JMXBRMFEV0AJ0VVS68N9CD6R",
+            "name": "Embeddings",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 5,
+            "page_id": "01JMDK9XYNY6RXSED6SDWW50WY"
+          }
+        ],
+        "incidents": [],
+        "scheduled_maintenances": []
+      }
+    },
+    {
+      "match": ["status.claude.com/api/v2/summary.json"],
+      "json": {
+        "page": {
+          "id": "tymt9n04zgry",
+          "name": "Claude",
+          "url": "https://status.claude.com",
+          "time_zone": "Etc/UTC",
+          "updated_at": "__AGO_4m__"
+        },
+        "components": [
+          {
+            "id": "rwppv331jlwc",
+            "name": "claude.ai",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": true,
+            "start_date": "2023-07-11",
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "60k546tlxqz7",
+            "name": "Claude on Cloud Platforms",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 7,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": true,
+            "only_show_if_degraded": false,
+            "components": ["w14q5j51spbm", "69zh8pryjjgp"]
+          },
+          {
+            "id": "w14q5j51spbm",
+            "name": "Claude Platform on AWS",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws",
+            "showcase": true,
+            "start_date": "2026-11-09",
+            "group_id": "60k546tlxqz7",
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "69zh8pryjjgp",
+            "name": "Claude in Microsoft Foundry",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "description": "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+            "showcase": true,
+            "start_date": "2026-11-09",
+            "group_id": "60k546tlxqz7",
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "0qbwn08sd68x",
+            "name": "Claude Console (platform.claude.com)",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "description": null,
+            "showcase": true,
+            "start_date": "2023-07-11",
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "k8w3r06qmzrp",
+            "name": "Claude API (api.anthropic.com)",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 3,
+            "description": null,
+            "showcase": true,
+            "start_date": "2023-07-11",
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "csth13wtqbd6",
+            "name": "Claude Models on Google Cloud (Anthropic managed)",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 3,
+            "description": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
+            "showcase": true,
+            "start_date": "2026-11-09",
+            "group_id": "60k546tlxqz7",
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "yyzkbfz2thpt",
+            "name": "Claude Code",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 4,
+            "description": null,
+            "showcase": true,
+            "start_date": "2025-02-06",
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "bpp5gb3hpjcl",
+            "name": "Claude Cowork",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 5,
+            "description": null,
+            "showcase": true,
+            "start_date": "2026-04-01",
+            "group_id": null,
+            "page_id": "tymt9n04zgry",
+            "group": false,
+            "only_show_if_degraded": false
+          }
+        ],
+        "incidents": [],
+        "scheduled_maintenances": [],
+        "status": {
+          "indicator": "none",
+          "description": "All Systems Operational"
+        }
+      }
+    },
+    {
+      "match": ["www.zoomstatus.com/api/v2/summary.json"],
+      "json": {
+        "page": {
+          "id": "14qjgk812kgk",
+          "name": "Zoom",
+          "url": "https://www.zoomstatus.com",
+          "time_zone": "America/Los_Angeles",
+          "updated_at": "__AGO_4m__"
+        },
+        "components": [
+          {
+            "id": "6zvc1tw9rpfm",
+            "name": "Zoom Chat",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": null,
+            "page_id": "14qjgk812kgk",
+            "group": true,
+            "only_show_if_degraded": false,
+            "components": ["t2jk6yrqbp4j", "qfc0730q37d7"]
+          },
+          {
+            "id": "t2jk6yrqbp4j",
+            "name": "Zoom Chat",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": "Access to Group Chats",
+            "showcase": false,
+            "start_date": null,
+            "group_id": "6zvc1tw9rpfm",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "qfc0730q37d7",
+            "name": "Chat Messaging: Peer To Peer Messaging, History, Channels, Mobile Push Notifications",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 2,
+            "description": null,
+            "showcase": false,
+            "start_date": "2022-05-03",
+            "group_id": "6zvc1tw9rpfm",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "3z7b6jks10hm",
+            "name": "Zoom Meetings",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": "Access to meetings",
+            "showcase": false,
+            "start_date": null,
+            "group_id": "6np407v7v25g",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "jh6w5p8b9yv9",
+            "name": "Zoom Phone",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": "gwtd6dbkck60",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "cn1j8pttz0wy",
+            "name": "Zoom Dashboard & Reporting",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": "1ndlrnp6r9js",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "jds2k69nx1t9",
+            "name": "Web SDK",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": false,
+            "start_date": null,
+            "group_id": "dhtlfcvrh3qh",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "xtgr15yv6hbn",
+            "name": "Zoom Rooms",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": false,
+            "start_date": "2021-05-18",
+            "group_id": "xxngg08dxtpq",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          },
+          {
+            "id": "vttvjkwmdfps",
+            "name": "Zoom Contact Center",
+            "status": "operational",
+            "created_at": "__AGO_400d__",
+            "updated_at": "__AGO_2d__",
+            "position": 1,
+            "description": null,
+            "showcase": false,
+            "start_date": "2022-03-18",
+            "group_id": "pdcbftj9pg7j",
+            "page_id": "14qjgk812kgk",
+            "group": false,
+            "only_show_if_degraded": false
+          }
+        ],
+        "incidents": [],
+        "scheduled_maintenances": [
+          {
+            "id": "5l69p57ndml8",
+            "name": "Zoom Phone Maintenance - SA01 - KSA1 Data Center: November 16, 2026",
+            "status": "scheduled",
+            "created_at": "__AGO_20d__",
+            "updated_at": "__AGO_20d__",
+            "monitoring_at": null,
+            "resolved_at": null,
+            "impact": "maintenance",
+            "shortlink": "https://stspg.io/l9hn4hph8rd3",
+            "started_at": "__AGO_20d__",
+            "page_id": "14qjgk812kgk",
+            "incident_updates": [
+              {
+                "id": "8r6jnf9z9gkh",
+                "status": "scheduled",
+                "body": "Zoom will perform service maintenance at our SA01-KSA1 Data Center starting at 9:00 AM Pacific on November 16, 2026. Zoom Phone users registered to the those sip zones will be automatically registered in the SA01-RUH1 sip zone sequentially. During the maintenance window, a brief disconnection may be experienced and notifications may be missed. If you get disconnected, the system will attempt to reconnect you automatically.",
+                "incident_id": "5l69p57ndml8",
+                "created_at": "__AGO_20d__",
+                "updated_at": "__AGO_20d__",
+                "display_at": "__AGO_20d__",
+                "affected_components": [
+                  {
+                    "code": "773zkp1jzkgl",
+                    "name": "Zoom Phone - EMEA - Zoom Phone",
+                    "old_status": "operational",
+                    "new_status": "operational"
+                  }
+                ],
+                "deliver_notifications": true,
+                "custom_tweet": null,
+                "tweet_id": null
+              }
+            ],
+            "components": [
+              {
+                "id": "773zkp1jzkgl",
+                "name": "Zoom Phone",
+                "status": "operational",
+                "created_at": "2022-05-03T10:43:27.197-07:00",
+                "updated_at": "2026-11-11T23:30:07.831-08:00",
+                "position": 1,
+                "description": null,
+                "showcase": false,
+                "start_date": "2022-05-03",
+                "group_id": "8sq44v6xhj9v",
+                "page_id": "14qjgk812kgk",
+                "group": false,
+                "only_show_if_degraded": false
+              }
+            ],
+            "scheduled_for": "__IN_1d__",
+            "scheduled_until": "__IN_2d__"
+          }
+        ],
+        "status": {
+          "indicator": "none",
+          "description": "All Systems Operational"
+        }
+      }
+    }
+  ]
+}

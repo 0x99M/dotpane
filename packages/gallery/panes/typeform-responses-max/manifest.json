@@ -1,0 +1,26 @@
+{
+  "name": "Typeform insights",
+  "description": "Thirty days of responses to your Typeform forms: a daily chart, answer charts for every choice, yes/no, rating and number question, finishing time and the latest responses. Switch forms in the pane.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "forms": {
+      "type": "string[]",
+      "label": "Form IDs to offer (empty for your 10 most recently edited)",
+      "default": []
+    },
+    "host": {
+      "type": "select",
+      "label": "API host (accounts in the EU data center use an EU host)",
+      "options": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"],
+      "default": "api.typeform.com"
+    }
+  },
+  "secrets": {
+    "TYPEFORM_TOKEN": {
+      "label": "Typeform personal access token (forms and responses read)",
+      "hosts": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"],
+      "required": true
+    }
+  },
+  "network": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"]
+}

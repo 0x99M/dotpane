@@ -1,0 +1,13 @@
+{
+  "name": "Resend emails",
+  "description": "The latest emails you sent through Resend, each with its recipient, subject and where it got to: delivered, opened, clicked, bounced and so on.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "RESEND_KEY": {
+      "label": "Resend API key (full access)",
+      "hosts": ["api.resend.com"],
+      "required": true
+    }
+  },
+  "network": ["api.resend.com"]
+}

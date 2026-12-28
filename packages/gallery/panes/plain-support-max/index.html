@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <span id="title">Plain inbox</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Todo</span><span id="todo" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Unassigned</span><span id="free" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Urgent or high</span
+      ><span id="hot" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Longest wait</span
+      ><span id="oldest" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-threads" aria-selected="true">Threads</button>
+      <button type="button" role="tab" id="tab-labels" aria-selected="false">By label</button>
+      <button type="button" role="tab" id="tab-people" aria-selected="false">By assignee</button>
+    </div>
+    <select id="filter" data-dash-private aria-label="Show threads with label"></select>
+  </div>
+  <ul id="list" class="list" data-dash-private role="tabpanel" aria-labelledby="tab-threads"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

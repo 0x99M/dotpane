@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <p class="title">US inflation · CPI-U</p>
+    <span id="rate" class="big">–</span>
+    <span id="month" class="muted">Loading BLS…</span>
+    <span class="stat muted">Month, adjusted <b id="monthly">–</b></span>
+    <span class="stat muted">Core <b id="core">–</b></span>
+  </header>
+  <div class="body">
+    <section class="col" aria-label="Chart">
+      <p class="legend">
+        <span class="key"></span> All items <span class="key other"></span>
+        <span id="otherName">Core</span> <span class="key target"></span> 2 %
+      </p>
+      <div id="plot" class="plot">
+        <svg id="chart" role="img" aria-label="12-month inflation over time"></svg>
+      </div>
+    </section>
+    <section class="col" aria-label="Categories">
+      <p class="muted">12-month rate · pick one to chart it</p>
+      <ul id="cats" class="bars"></ul>
+    </section>
+  </div>
+  <footer id="note">
+    BLS.gov cannot vouch for the data or analyses derived from these data after the data have been
+    retrieved from BLS.gov.
+  </footer>
+</div>

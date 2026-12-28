@@ -1,0 +1,19 @@
+{
+  "name": "Habitica quest log",
+  "description": "Play Habitica from a pane: health, experience and mana bars with your level and gold, and your dailies, to-dos and habits with buttons to tick them off or score them, streaks and checklists included.",
+  "size": { "default": [6, 6], "min": [4, 5] },
+  "props": {},
+  "secrets": {
+    "HABITICA_USER_ID": {
+      "label": "Habitica User ID (Settings, Site Data)",
+      "hosts": ["habitica.com"],
+      "required": true
+    },
+    "HABITICA_API_TOKEN": {
+      "label": "Habitica API Token (Settings, Site Data)",
+      "hosts": ["habitica.com"],
+      "required": true
+    }
+  },
+  "network": ["habitica.com"]
+}

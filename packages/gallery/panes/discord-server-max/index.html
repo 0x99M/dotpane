@@ -1,0 +1,41 @@
+<div class="pane">
+  <div class="split">
+    <aside class="side">
+      <div id="guild" class="guild">
+        <span class="initial" aria-hidden="true">?</span>
+        <div>
+          <p id="name" class="name" data-dash-private>Discord</p>
+          <p id="desc" class="sub" data-dash-private></p>
+        </div>
+      </div>
+      <div class="tiles">
+        <div class="tile hi">
+          <span class="label">Online</span
+          ><span id="online" class="value" data-dash-private>–</span>
+        </div>
+        <div class="tile">
+          <span class="label">Members</span
+          ><span id="members" class="value" data-dash-private>–</span>
+        </div>
+      </div>
+      <ul id="channels" class="channels" aria-label="Channels"></ul>
+    </aside>
+    <section class="main-col">
+      <header>
+        <span id="title" data-dash-private>Messages</span>
+        <span id="topic" data-dash-private></span>
+      </header>
+      <ul id="feed" class="feed" aria-live="polite"></ul>
+      <form id="compose" class="compose">
+        <textarea
+          id="text"
+          rows="1"
+          placeholder="Message as your bot"
+          aria-label="Message"
+        ></textarea>
+        <button id="post" type="submit" class="act primary">Post</button>
+      </form>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

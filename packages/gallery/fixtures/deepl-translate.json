@@ -1,0 +1,31 @@
+{
+  "storage": {
+    "last": {
+      "input": "Hello, World!",
+      "text": "Hallo, Welt!",
+      "from": "EN",
+      "to": "DE"
+    }
+  },
+  "responses": [
+    {
+      "match": ["api-free.deepl.com/v2/usage"],
+      "json": {
+        "character_count": 180118,
+        "character_limit": 500000
+      }
+    },
+    {
+      "match": ["api-free.deepl.com/v2/translate"],
+      "method": "POST",
+      "json": {
+        "translations": [
+          {
+            "detected_source_language": "EN",
+            "text": "Hallo, Welt!"
+          }
+        ]
+      }
+    }
+  ]
+}

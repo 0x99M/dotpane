@@ -1,0 +1,57 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-read" aria-selected="true">Read</button>
+      <button type="button" role="tab" id="tab-library" aria-selected="false">Library</button>
+      <button type="button" role="tab" id="tab-progress" aria-selected="false">Progress</button>
+    </div>
+    <span id="title" class="muted title-line"></span>
+  </div>
+
+  <section id="view-read" class="view">
+    <div class="word" aria-live="off">
+      <span id="pre"></span><b id="pivot"></b><span id="post"></span>
+    </div>
+    <p id="context" class="context" hidden></p>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="controls">
+      <button id="back" type="button" aria-label="Back one sentence">⏮</button>
+      <button id="play" type="button" class="primary">Play</button>
+      <button id="slower" type="button" aria-label="Slower">−</button>
+      <span id="speed" class="speed"></span>
+      <button id="faster" type="button" aria-label="Faster">+</button>
+    </div>
+    <p id="status" class="status"></p>
+  </section>
+
+  <section id="view-library" class="view" hidden>
+    <ul id="library" class="library"></ul>
+    <form id="add" class="add">
+      <input id="new-title" maxlength="60" placeholder="Title" aria-label="Title" />
+      <textarea
+        id="new-text"
+        maxlength="20000"
+        rows="3"
+        placeholder="Paste a text to keep (up to 20,000 characters)"
+        aria-label="Text"
+      ></textarea>
+      <button type="submit" class="primary">Add to library</button>
+    </form>
+  </section>
+
+  <section id="view-progress" class="view" hidden>
+    <div class="tiles">
+      <div><b id="t-today"></b><span class="muted">words today</span></div>
+      <div><b id="t-avg"></b><span class="muted">wpm, last 5 sessions</span></div>
+      <div><b id="t-best"></b><span class="muted">best session wpm</span></div>
+      <div><b id="t-total"></b><span class="muted">words in all</span></div>
+    </div>
+    <svg
+      id="chart"
+      class="chart"
+      viewBox="0 0 300 100"
+      role="img"
+      aria-label="Reading speed by session"
+    ></svg>
+  </section>
+</div>

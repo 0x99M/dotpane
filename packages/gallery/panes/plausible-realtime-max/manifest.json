@@ -1,0 +1,16 @@
+{
+  "name": "Plausible today",
+  "description": "Your site today from Plausible: visitors right now, today against yesterday hour by hour, top pages, sources and goal conversions.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "site": { "type": "string", "label": "Site (as in Plausible)", "default": "example.com" }
+  },
+  "secrets": {
+    "PLAUSIBLE_KEY": {
+      "label": "Plausible Stats API key",
+      "hosts": ["plausible.io"],
+      "required": true
+    }
+  },
+  "network": ["plausible.io"]
+}

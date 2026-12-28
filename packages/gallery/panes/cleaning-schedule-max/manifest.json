@@ -1,0 +1,20 @@
+{
+  "name": "Cleaning planner",
+  "description": "Cleaning tasks by room with how often and how long each takes, and who looks after it. See how fresh each room is, get a plan for the minutes you have that picks the most overdue tasks, and look back over eight weeks of cleaning. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "people": {
+      "type": "string[]",
+      "label": "People who clean (optional)",
+      "default": ["Alex", "Sam"]
+    },
+    "minutes": {
+      "type": "number",
+      "label": "Minutes for a plan",
+      "default": 30,
+      "min": 5,
+      "max": 480
+    }
+  },
+  "network": []
+}

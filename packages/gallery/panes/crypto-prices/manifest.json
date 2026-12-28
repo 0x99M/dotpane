@@ -1,0 +1,26 @@
+{
+  "name": "Crypto prices",
+  "description": "The price of a few coins and how much each moved in the last 24 hours, from CoinGecko with your free Demo API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "coins": {
+      "type": "string[]",
+      "label": "CoinGecko coin ids, such as bitcoin (up to 10)",
+      "default": ["bitcoin", "ethereum", "solana"]
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": ["usd", "eur", "gbp", "jpy", "cad", "aud", "chf", "inr", "btc"],
+      "default": "usd"
+    }
+  },
+  "secrets": {
+    "COINGECKO_KEY": {
+      "label": "CoinGecko Demo API key (free at coingecko.com)",
+      "hosts": ["api.coingecko.com"],
+      "required": true
+    }
+  },
+  "network": ["api.coingecko.com"]
+}

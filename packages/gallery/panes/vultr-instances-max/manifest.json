@@ -1,0 +1,13 @@
+{
+  "name": "Vultr account",
+  "description": "Your Vultr balance, pending charges and account bandwidth this month, your instances, a 30-day bandwidth chart for the one you pick, and Reboot and Start buttons.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "VULTR_KEY": {
+      "label": "Vultr API key (its access control must allow all IPv4)",
+      "hosts": ["api.vultr.com"],
+      "required": true
+    }
+  },
+  "network": ["api.vultr.com"]
+}

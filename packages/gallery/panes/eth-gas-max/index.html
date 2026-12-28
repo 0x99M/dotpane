@@ -1,0 +1,47 @@
+<div class="pane">
+  <header>
+    <span class="title">Ethereum gas planner</span>
+    <span id="price" class="muted"></span>
+  </header>
+  <div class="top">
+    <ul class="tiers" aria-label="Gas prices in gwei">
+      <li><span>Slow</span><b id="slow">–</b></li>
+      <li class="main"><span>Standard</span><b id="standard">–</b></li>
+      <li><span>Fast</span><b id="fast">–</b></li>
+    </ul>
+    <div class="facts">
+      <p id="base" class="muted">Base fee –</p>
+      <p id="full" class="muted"></p>
+      <p id="block" class="muted"></p>
+    </div>
+  </div>
+  <div class="body">
+    <section class="col" aria-label="History">
+      <p class="legend">
+        <span class="key"></span> Standard <span class="key base"></span> Base fee
+        <span id="range" class="muted"></span>
+      </p>
+      <div id="plot" class="plot">
+        <svg id="chart" role="img" aria-label="Gas prices over time"></svg>
+      </div>
+      <p id="cheapest" class="muted small"></p>
+    </section>
+    <section class="col" aria-label="What things cost">
+      <table>
+        <caption>
+          What it costs now, in US dollars
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Action</th>
+            <th scope="col">Slow</th>
+            <th scope="col">Standard</th>
+            <th scope="col">Fast</th>
+          </tr>
+        </thead>
+        <tbody id="costs"></tbody>
+      </table>
+    </section>
+  </div>
+  <footer id="note">Loading Etherscan…</footer>
+</div>

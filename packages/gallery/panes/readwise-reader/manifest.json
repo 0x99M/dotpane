@@ -1,0 +1,14 @@
+{
+  "name": "Reader queue",
+  "description": "How much waits in your Readwise Reader Inbox and Later, and the newest Inbox documents with their site, type, length and how far you read.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "READWISE_TOKEN": {
+      "label": "Readwise access token (readwise.io/access_token)",
+      "hosts": ["readwise.io"],
+      "required": true
+    }
+  },
+  "network": ["readwise.io"]
+}

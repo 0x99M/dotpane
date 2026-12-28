@@ -1,0 +1,21 @@
+<div class="pane">
+  <header>
+    <span id="title">Pantry</span>
+    <span id="score"></span>
+  </header>
+  <ul id="list" data-dash-private></ul>
+  <p id="empty" hidden>Nothing here yet. Add food below.</p>
+  <form id="form">
+    <label class="sr" for="name">Food</label>
+    <input id="name" data-dash-private maxlength="40" placeholder="Add food" required />
+    <label class="sr" for="where">Kept in</label>
+    <select id="where">
+      <option>Fridge</option>
+      <option>Freezer</option>
+      <option>Cupboard</option>
+    </select>
+    <label class="sr" for="date">Use by</label>
+    <input id="date" type="date" />
+    <button type="submit" class="go">Add</button>
+  </form>
+</div>

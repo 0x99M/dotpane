@@ -1,0 +1,26 @@
+{
+  "name": "London transit board",
+  "description": "Live arrivals at a London station or stop by platform, counted down to the minute, beside the status of the Tube, Elizabeth line, DLR, Overground and Trams, with each disruption's reason and how long it lasts. Uses your free TfL API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "stop": {
+      "type": "string",
+      "label": "Station or stop ID (NaPTAN, such as 940GZZLUOXC for Oxford Circus)",
+      "default": "940GZZLUOXC"
+    },
+    "modes": {
+      "type": "string[]",
+      "label": "Modes to show (tube, elizabeth-line, dlr, overground, tram)",
+      "default": ["tube", "elizabeth-line", "dlr", "overground", "tram"]
+    }
+  },
+  "secrets": {
+    "TFL_APP_KEY": {
+      "label": "TfL API app key (free at api-portal.tfl.gov.uk)",
+      "hosts": ["api.tfl.gov.uk"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.tfl.gov.uk"]
+}

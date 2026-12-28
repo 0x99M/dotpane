@@ -1,0 +1,21 @@
+{
+  "order": 2102,
+  "plan": "pro",
+  "summary": "The next earnings dates for your watchlist, with EPS and revenue estimates, from Finnhub.",
+  "tags": ["stocks", "earnings", "finance", "markets", "finnhub", "calendar"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks Finnhub's earnings calendar for each symbol in its settings, with your free Finnhub key as a placeholder the server fills in."
+    },
+    {
+      "head": "Merge.",
+      "text": "The dates of all symbols go into one list, soonest first, with how many days are left."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row gives the time of day (before the open or after the close) and the analysts' EPS and revenue estimates."
+    }
+  ]
+}

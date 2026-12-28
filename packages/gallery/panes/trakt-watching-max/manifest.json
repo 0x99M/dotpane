@@ -1,0 +1,16 @@
+{
+  "name": "Trakt diary",
+  "description": "A Trakt user's watching diary from their public profile: plays per week for 12 weeks, lifetime stats, what is playing now, the latest plays, and the next episodes of the shows they watch.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "username": { "type": "string", "label": "Trakt username (public profile)", "default": "sean" }
+  },
+  "secrets": {
+    "TRAKT_CLIENT_ID": {
+      "label": "Trakt API app Client ID",
+      "hosts": ["api.trakt.tv"],
+      "required": true
+    }
+  },
+  "network": ["api.trakt.tv"]
+}

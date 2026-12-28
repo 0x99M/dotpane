@@ -1,0 +1,26 @@
+{
+  "order": 3815,
+  "plan": "max",
+  "extends": "decision-matrix",
+  "summary": "Several weighted decisions with a ranking chart, a sensitivity check per weight, notes and a decided mark.",
+  "tags": ["decisions", "planning", "productivity", "matrix", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Decisions.",
+      "text": "Keep up to twelve decisions in one pane and switch between them from the list. Each has its own options, criteria and weights from 0 to 10."
+    },
+    {
+      "head": "Rank.",
+      "text": "Score each option from 1 to 5 per criterion. A bar chart ranks the options by weighted score and shows the lead."
+    },
+    {
+      "head": "Sensitivity.",
+      "text": "For each criterion the pane tries every weight from 0 to 10 and shows where the leader stays on top, and who takes over if it doesn't."
+    },
+    {
+      "head": "Decide.",
+      "text": "Write notes, then mark the decision made with the winning option and the date. Everything is kept in dash.storage."
+    }
+  ]
+}

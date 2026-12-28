@@ -1,0 +1,56 @@
+<div class="pane">
+  <header>
+    <span id="user" data-dash-private>Trakt diary</span>
+    <span id="note"></span>
+  </header>
+  <ul class="tiles">
+    <li>
+      <p class="label">Movies</p>
+      <p id="movies" data-dash-private class="big">–</p>
+    </li>
+    <li>
+      <p class="label">Episodes</p>
+      <p id="episodes" data-dash-private class="big">–</p>
+    </li>
+    <li>
+      <p class="label">Shows</p>
+      <p id="shows" data-dash-private class="big">–</p>
+    </li>
+    <li class="hl">
+      <p class="label">Hours watched</p>
+      <p id="hours" data-dash-private class="big">–</p>
+    </li>
+  </ul>
+  <div class="body">
+    <section class="left">
+      <div class="row">
+        <h3>Plays per week</h3>
+        <span id="weeks-total" data-dash-private class="small"></span>
+      </div>
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 360 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Plays per week"
+      >
+        <g id="bars"></g>
+        <line x1="0" x2="360" y1="99.5" y2="99.5" class="base"></line>
+      </svg>
+      <div class="row axis"><span>12 weeks ago</span><span>This week</span></div>
+      <div id="now" class="now" hidden>
+        <p class="label">Watching now</p>
+        <p id="now-title" data-dash-private class="title"></p>
+        <p id="now-sub" data-dash-private class="small"></p>
+      </div>
+    </section>
+    <section class="right">
+      <h3>Coming up</h3>
+      <ul id="next"></ul>
+      <h3>Latest plays</h3>
+      <ol id="recent"></ol>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

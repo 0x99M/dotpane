@@ -1,0 +1,35 @@
+{
+  "name": "Bible reading plan",
+  "description": "Follow a reading plan a chapter a day (the Gospels, the New Testament, Psalms, Proverbs or Genesis) with progress, a map of every chapter, the verse of the day, and a look-up for any passage. Public-domain translations from bible-api.com; no key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "plan": {
+      "type": "select",
+      "label": "Reading plan",
+      "options": [
+        "Gospels in 89 days",
+        "New Testament in 260 days",
+        "Psalms in 150 days",
+        "Proverbs in 31 days",
+        "Genesis in 50 days"
+      ],
+      "default": "Gospels in 89 days"
+    },
+    "translation": {
+      "type": "select",
+      "label": "Translation",
+      "options": [
+        "World English Bible",
+        "King James Version",
+        "American Standard Version (1901)",
+        "Berean Standard Bible",
+        "Bible in Basic English",
+        "World English Bible, British Edition",
+        "Darby Bible",
+        "Douay-Rheims 1899 American Edition"
+      ],
+      "default": "World English Bible"
+    }
+  },
+  "network": ["bible-api.com"]
+}

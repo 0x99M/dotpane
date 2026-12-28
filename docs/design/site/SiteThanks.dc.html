@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thank-you page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+@keyframes sx-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; display: flex; flex-direction: column; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+<div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 900px; height: 900px; margin: -450px 0 0 -450px; background: radial-gradient(closest-side, rgba(201, 242, 77, 0.8), rgba(201, 242, 77, 0))"></div>
+
+<header style="position: relative; display: flex; padding: 20px 24px 0">
+<a href="Landing.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; color: #1a1c1f; text-decoration: none">
+<svg viewBox="0 0 24 24" role="img" aria-label="Dotpane" style="width: 28px; height: 28px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 19px; font-weight: 800; letter-spacing: -0.02em">dotpane</span>
+</a>
+</header>
+
+<main style="position: relative; flex: 1; display: grid; place-items: center; padding: 32px 16px 56px">
+<div style="width: 100%; max-width: 560px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: clamp(30px, 6cqi, 56px); border-radius: 36px; background: #ffffff; text-align: center; box-shadow: 0 30px 80px rgba(20, 24, 32, 0.12)">
+<span aria-hidden="true" style="width: 72px; height: 72px; display: grid; place-items: center; border-radius: 50%; background: #1a1c1f; animation: sx-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3) both"><svg viewBox="0 0 24 24" style="width: 34px; height: 34px; fill: none; stroke: #c9f24d; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<h1 style="margin: 0; font-size: clamp(32px, 6cqi, 48px); font-weight: 800; letter-spacing: -0.045em; line-height: 1.04">You’re subscribed.</h1>
+<p style="margin: 0; max-width: 400px; color: #3d434d">Your new limits are active. Paddle has emailed your receipt, and the charge on your statement will carry Paddle’s name.</p>
+<a href="Canvas.dc.html" style="align-self: stretch; display: flex; align-items: center; justify-content: center; min-height: 58px; margin-top: 6px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-weight: 700; text-decoration: none">Open Dotpane</a>
+<a href="SiteGallery.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">Browse example panes</a>
+<p style="margin: 6px 0 0; padding-top: 18px; border-top: 1px solid #eceef1; font-size: 14px; color: #3d434d">Change or cancel your plan in Account, under Billing. Refunds are available for 14 days: see the <a href="SiteRefund.dc.html">Refund Policy</a>.</p>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<div class="pane">
+  <header>
+    <div class="sum">
+      <span class="label">Portfolio</span>
+      <strong id="total" data-dash-private>–</strong>
+      <span id="gain" data-dash-private></span>
+    </div>
+    <span id="updated"></span>
+  </header>
+  <div class="top">
+    <figure class="alloc">
+      <svg
+        id="donut"
+        data-dash-private
+        viewBox="0 0 42 42"
+        role="img"
+        aria-label="Allocation by value"
+      ></svg>
+      <ul id="legend" data-dash-private></ul>
+    </figure>
+    <figure class="hist">
+      <figcaption>
+        <span>Daily total</span>
+        <span id="histPerf" data-dash-private></span>
+      </figcaption>
+      <div class="plot">
+        <svg
+          id="chart"
+          data-dash-private
+          viewBox="0 0 400 120"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Daily portfolio total"
+        >
+          <path id="area"></path>
+          <path id="line"></path>
+        </svg>
+        <span id="hi" data-dash-private class="axis"></span>
+        <span id="lo" data-dash-private class="axis"></span>
+        <p id="histNote"></p>
+      </div>
+      <div class="dates"><span id="from"></span><span id="to"></span></div>
+    </figure>
+  </div>
+  <div class="table">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Holding</th>
+          <th scope="col">Price</th>
+          <th scope="col">Value</th>
+          <th scope="col">Gain or loss</th>
+          <th scope="col"><span class="hide">Remove</span></th>
+        </tr>
+      </thead>
+      <tbody id="rows" data-dash-private></tbody>
+    </table>
+  </div>
+  <form id="add" autocomplete="off">
+    <input
+      id="sym"
+      placeholder="Symbol"
+      aria-label="Symbol, such as AAPL or BINANCE:BTCUSDT"
+      maxlength="24"
+      required
+    />
+    <input
+      id="qty"
+      type="number"
+      step="any"
+      min="0"
+      placeholder="Qty"
+      aria-label="Quantity"
+      required
+    />
+    <input
+      id="cost"
+      type="number"
+      step="any"
+      min="0"
+      placeholder="Paid each"
+      aria-label="Price paid per unit"
+    />
+    <button type="submit">Add</button>
+  </form>
+  <p id="note" class="note"></p>
+</div>

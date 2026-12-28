@@ -1,0 +1,15 @@
+{
+  "name": "Citation desk",
+  "description": "Find a work in Crossref by DOI or title, read its abstract, walk its reference list, copy a citation in APA, MLA, Chicago, Harvard, IEEE, BibTeX or RIS, and build a reading list you can export. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "doi": { "type": "string", "label": "Starting DOI", "default": "10.1038/nature12373" },
+    "style": {
+      "type": "select",
+      "label": "Citation style",
+      "options": ["APA", "MLA", "Chicago", "Harvard", "IEEE", "BibTeX", "RIS"],
+      "default": "APA"
+    }
+  },
+  "network": ["api.crossref.org"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Mini Gantt",
+  "description": "A small timeline of tasks: each one is a bar from its start date for a number of days, with a line for today, ticks for done tasks and late ones marked. Kept in pane storage.",
+  "size": { "default": [5, 4], "min": [4, 3] },
+  "props": {
+    "weeks": {
+      "type": "number",
+      "label": "Weeks shown",
+      "min": 1,
+      "max": 12,
+      "default": 4
+    }
+  }
+}

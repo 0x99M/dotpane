@@ -1,0 +1,22 @@
+{
+  "order": 603,
+  "plan": "max",
+  "extends": "stripe-payments",
+  "summary": "MRR, new and cancelled subscriptions, failed payments and 12 months of Stripe revenue.",
+  "tags": ["stripe", "payments", "revenue", "subscriptions", "mrr"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Count MRR.",
+      "text": "Every 30 minutes the pane reads your active subscriptions and turns each recurring price into a monthly amount (yearly ÷ 12, weekly × 52 ÷ 12), before discounts."
+    },
+    {
+      "head": "This month.",
+      "text": "Subscription created and deleted events since the 1st give new and cancelled; this month's charges give revenue and the failed ones, with Stripe's reason."
+    },
+    {
+      "head": "History.",
+      "text": "Past months are added up once a day from your charges, net of refunds, and kept in the pane's storage, so the chart costs few calls."
+    }
+  ]
+}

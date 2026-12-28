@@ -1,0 +1,21 @@
+{
+  "name": "Hydration log",
+  "description": "Water drunk today in your own cup sizes, a pace that tells you when the next glass is due, and a 30-day chart against your goal. Kept in pane storage.",
+  "size": { "default": [7, 4], "min": [6, 4] },
+  "props": {
+    "goalMl": {
+      "type": "number",
+      "label": "Goal a day (ml)",
+      "default": 2000,
+      "min": 250,
+      "max": 8000
+    },
+    "cups": {
+      "type": "string[]",
+      "label": "Cups: a name and millilitres, such as Mug 350 (up to 5)",
+      "default": ["Glass 250", "Mug 350", "Bottle 500"]
+    },
+    "dayStart": { "type": "string", "label": "First glass at (HH:MM)", "default": "08:00" },
+    "dayEnd": { "type": "string", "label": "Last glass by (HH:MM)", "default": "21:00" }
+  }
+}

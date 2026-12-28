@@ -1,0 +1,109 @@
+<div class="pane">
+  <header>
+    <label class="car"
+      >Vehicle
+      <select id="car"></select>
+    </label>
+    <form id="new-car" class="add">
+      <input
+        id="car-name"
+        type="text"
+        maxlength="30"
+        placeholder="Add a vehicle"
+        aria-label="New vehicle name"
+        required
+      />
+      <button type="submit">Add</button>
+    </form>
+  </header>
+  <div class="cards">
+    <div><span>Average</span><b id="avg"></b></div>
+    <div><span id="per-label">Cost per km</span><b id="per" data-dash-private></b></div>
+    <div><span>This month</span><b id="month" data-dash-private></b></div>
+    <div><span id="price-label">Average price</span><b id="price" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="log">Log</button>
+    <button type="button" role="tab" data-tab="use">Consumption</button>
+    <button type="button" role="tab" data-tab="spend">Spending</button>
+    <button type="button" role="tab" data-tab="all">All vehicles</button>
+  </div>
+  <section id="panel-log" class="panel">
+    <form id="add" class="add">
+      <input id="f-date" type="date" aria-label="Date" required />
+      <input
+        id="f-odo"
+        type="text"
+        inputmode="numeric"
+        placeholder="Odometer"
+        aria-label="Odometer reading"
+        required
+      />
+      <input
+        id="f-vol"
+        type="text"
+        inputmode="decimal"
+        placeholder="Fuel"
+        aria-label="Fuel added"
+        required
+      />
+      <input
+        id="f-cost"
+        type="text"
+        inputmode="decimal"
+        placeholder="Paid"
+        aria-label="Amount paid"
+      />
+      <label class="check"><input id="f-full" type="checkbox" checked /> Full tank</label>
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ul id="list" class="rows" data-dash-private aria-label="Fill-ups"></ul>
+    <p class="export">
+      <a id="csv" download="fuel-log.csv" href="data:text/csv;charset=utf-8,"
+        >CSV of this vehicle</a
+      >
+    </p>
+  </section>
+  <section id="panel-use" class="panel" hidden>
+    <svg
+      id="use-chart"
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span id="u0"></span><span id="u1"></span></div>
+    <p id="use-note" class="legend"></p>
+  </section>
+  <section id="panel-spend" class="panel" hidden>
+    <svg
+      data-dash-private
+      id="spend-chart"
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span id="s0"></span><span id="s1"></span></div>
+    <p id="spend-note" class="legend" data-dash-private></p>
+  </section>
+  <section id="panel-all" class="panel" hidden>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Vehicle</th>
+            <th id="h-dist">Distance</th>
+            <th>Fuel cost</th>
+            <th id="h-avg">Average</th>
+            <th id="h-per">Per km</th>
+            <th>Fill-ups</th>
+          </tr>
+        </thead>
+        <tbody id="all-rows" data-dash-private></tbody>
+      </table>
+    </div>
+    <button type="button" id="remove-car" class="x">Remove this vehicle and its log</button>
+  </section>
+  <p id="error" class="error" hidden></p>
+</div>

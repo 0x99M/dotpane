@@ -1,0 +1,26 @@
+{
+  "name": "Copper pipeline",
+  "description": "Your Copper pipeline in depth: open and weighted value per stage, opportunities closing soon or overdue, quiet ones, and moving an opportunity to another stage from the pane.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "email": {
+      "type": "string",
+      "label": "Your Copper login email (Copper asks for it with the API key)",
+      "default": ""
+    },
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline name or ID (empty for your first pipeline)",
+      "default": ""
+    },
+    "currency": { "type": "string", "label": "Currency code for values", "default": "USD" }
+  },
+  "secrets": {
+    "COPPER_TOKEN": {
+      "label": "Copper API key",
+      "hosts": ["api.copper.com"],
+      "required": true
+    }
+  },
+  "network": ["api.copper.com"]
+}

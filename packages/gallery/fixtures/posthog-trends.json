@@ -1,0 +1,288 @@
+{
+  "responses": [
+    {
+      "match": ["us.posthog.com/api/projects/@current/insights/?saved=true&insight=TRENDS"],
+      "json": {
+        "count": 1,
+        "next": null,
+        "previous": null,
+        "results": [
+          {
+            "id": 48211,
+            "short_id": "Xk3pQ9aB",
+            "name": "Weekly traffic and sign-ups",
+            "derived_name": null,
+            "favorited": true,
+            "created_at": "__AGO_40d__",
+            "last_modified_at": "__AGO_2d__",
+            "tags": [],
+            "description": "",
+            "updated_at": "__AGO_2d__",
+            "last_refresh": "__AGO_12m__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["us.posthog.com/api/projects/@current/insights/Xk3pQ9aB/"],
+      "json": {
+        "id": 48211,
+        "short_id": "Xk3pQ9aB",
+        "name": "Weekly traffic and sign-ups",
+        "derived_name": null,
+        "query": {
+          "kind": "InsightVizNode",
+          "source": {
+            "kind": "TrendsQuery",
+            "series": [
+              {
+                "kind": "EventsNode",
+                "event": "$pageview",
+                "name": "$pageview",
+                "math": "total"
+              },
+              {
+                "kind": "EventsNode",
+                "event": "user signed up",
+                "name": "user signed up",
+                "math": "total"
+              }
+            ],
+            "interval": "day",
+            "dateRange": {
+              "date_from": "-7d"
+            },
+            "trendsFilter": {
+              "display": "ActionsLineGraph"
+            },
+            "filterTestAccounts": true,
+            "compareFilter": {
+              "compare": true
+            }
+          }
+        },
+        "order": null,
+        "deleted": false,
+        "last_refresh": "__AGO_12m__",
+        "cache_target_age": "__IN_3h__",
+        "next_allowed_client_refresh": "__IN_3m__",
+        "result": [
+          {
+            "data": [1840, 2210, 2034, 1976, 2388, 1420, 1302],
+            "labels": [
+              "4-Nov-2025",
+              "5-Nov-2025",
+              "6-Nov-2025",
+              "7-Nov-2025",
+              "8-Nov-2025",
+              "9-Nov-2025",
+              "10-Nov-2025"
+            ],
+            "days": [
+              "2025-11-04",
+              "2025-11-05",
+              "2025-11-06",
+              "2025-11-07",
+              "2025-11-08",
+              "2025-11-09",
+              "2025-11-10"
+            ],
+            "count": 13170.0,
+            "label": "$pageview",
+            "action": {
+              "days": [
+                "2025-11-04",
+                "2025-11-05",
+                "2025-11-06",
+                "2025-11-07",
+                "2025-11-08",
+                "2025-11-09",
+                "2025-11-10"
+              ],
+              "id": "$pageview",
+              "type": "events",
+              "order": 0,
+              "name": "$pageview",
+              "custom_name": null,
+              "math": "total",
+              "math_property": null,
+              "math_hogql": null,
+              "math_group_type_index": null,
+              "properties": {}
+            },
+            "compare": true,
+            "compare_label": "current"
+          },
+          {
+            "data": [42, 57, 49, 61, 66, 31, 28],
+            "labels": [
+              "4-Nov-2025",
+              "5-Nov-2025",
+              "6-Nov-2025",
+              "7-Nov-2025",
+              "8-Nov-2025",
+              "9-Nov-2025",
+              "10-Nov-2025"
+            ],
+            "days": [
+              "2025-11-04",
+              "2025-11-05",
+              "2025-11-06",
+              "2025-11-07",
+              "2025-11-08",
+              "2025-11-09",
+              "2025-11-10"
+            ],
+            "count": 334.0,
+            "label": "user signed up",
+            "action": {
+              "days": [
+                "2025-11-04",
+                "2025-11-05",
+                "2025-11-06",
+                "2025-11-07",
+                "2025-11-08",
+                "2025-11-09",
+                "2025-11-10"
+              ],
+              "id": "user signed up",
+              "type": "events",
+              "order": 1,
+              "name": "user signed up",
+              "custom_name": null,
+              "math": "total",
+              "math_property": null,
+              "math_hogql": null,
+              "math_group_type_index": null,
+              "properties": {}
+            },
+            "compare": true,
+            "compare_label": "current"
+          },
+          {
+            "data": [1702, 1988, 1911, 1850, 2104, 1366, 1250],
+            "labels": [
+              "28-Oct-2025",
+              "29-Oct-2025",
+              "30-Oct-2025",
+              "31-Oct-2025",
+              "1-Nov-2025",
+              "2-Nov-2025",
+              "3-Nov-2025"
+            ],
+            "days": [
+              "2025-10-28",
+              "2025-10-29",
+              "2025-10-30",
+              "2025-10-31",
+              "2025-11-01",
+              "2025-11-02",
+              "2025-11-03"
+            ],
+            "count": 12171.0,
+            "label": "$pageview",
+            "action": {
+              "days": [
+                "2025-11-04",
+                "2025-11-05",
+                "2025-11-06",
+                "2025-11-07",
+                "2025-11-08",
+                "2025-11-09",
+                "2025-11-10"
+              ],
+              "id": "$pageview",
+              "type": "events",
+              "order": 0,
+              "name": "$pageview",
+              "custom_name": null,
+              "math": "total",
+              "math_property": null,
+              "math_hogql": null,
+              "math_group_type_index": null,
+              "properties": {}
+            },
+            "compare": true,
+            "compare_label": "previous"
+          },
+          {
+            "data": [39, 44, 47, 52, 58, 30, 24],
+            "labels": [
+              "28-Oct-2025",
+              "29-Oct-2025",
+              "30-Oct-2025",
+              "31-Oct-2025",
+              "1-Nov-2025",
+              "2-Nov-2025",
+              "3-Nov-2025"
+            ],
+            "days": [
+              "2025-10-28",
+              "2025-10-29",
+              "2025-10-30",
+              "2025-10-31",
+              "2025-11-01",
+              "2025-11-02",
+              "2025-11-03"
+            ],
+            "count": 294.0,
+            "label": "user signed up",
+            "action": {
+              "days": [
+                "2025-11-04",
+                "2025-11-05",
+                "2025-11-06",
+                "2025-11-07",
+                "2025-11-08",
+                "2025-11-09",
+                "2025-11-10"
+              ],
+              "id": "user signed up",
+              "type": "events",
+              "order": 1,
+              "name": "user signed up",
+              "custom_name": null,
+              "math": "total",
+              "math_property": null,
+              "math_hogql": null,
+              "math_group_type_index": null,
+              "properties": {}
+            },
+            "compare": true,
+            "compare_label": "previous"
+          }
+        ],
+        "hasMore": false,
+        "columns": null,
+        "created_at": "__AGO_40d__",
+        "created_by": {
+          "id": 1,
+          "uuid": "0190e9d5-2c3a-0000-6b3c-9f6b8a9c1d2e",
+          "distinct_id": "example-user",
+          "first_name": "Emily",
+          "last_name": "",
+          "email": "emily@example.com",
+          "is_email_verified": true
+        },
+        "description": "",
+        "updated_at": "__AGO_2d__",
+        "tags": [],
+        "favorited": true,
+        "last_modified_at": "__AGO_2d__",
+        "is_sample": false,
+        "user_access_level": "editor",
+        "timezone": "UTC",
+        "is_cached": true,
+        "query_status": null,
+        "hogql": null,
+        "types": null,
+        "resolved_date_range": {
+          "date_from": "2025-11-04T00:00:00Z",
+          "date_to": "2025-11-10T23:59:59.999999Z"
+        },
+        "alerts": [],
+        "last_viewed_at": "__AGO_1h__"
+      }
+    }
+  ]
+}

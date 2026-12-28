@@ -1,0 +1,27 @@
+{
+  "order": 917,
+  "plan": "max",
+  "extends": "arxiv-papers",
+  "summary": "The newest papers across several arXiv categories, with a keyword filter, abstracts and a saved list.",
+  "note": "arXiv asks for no more than one request every 3 seconds, shared by every Dotpane user, so answers may come from the cache.",
+  "tags": ["science", "research", "arxiv", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "One call.",
+      "text": "Once an hour the pane asks the arXiv API for the 40 newest papers across all your categories in a single query, which keeps within arXiv's limit of one request every 3 seconds."
+    },
+    {
+      "head": "Narrow.",
+      "text": "Type keywords to filter titles, abstracts and authors; matches are highlighted. Category chips count the papers and show one category at a time."
+    },
+    {
+      "head": "Skim.",
+      "text": "Open an abstract in place without leaving the canvas, or follow the title to the paper on arxiv.org."
+    },
+    {
+      "head": "Save.",
+      "text": "Save keeps a paper in the Saved tab, up to 100, in the pane's storage, even after it drops out of the newest list."
+    }
+  ]
+}

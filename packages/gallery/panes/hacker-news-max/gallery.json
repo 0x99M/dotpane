@@ -1,0 +1,26 @@
+{
+  "order": 903,
+  "plan": "max",
+  "extends": "hacker-news",
+  "summary": "Hacker News with Top, New, Best, Ask and Show tabs, keyword highlights and read marks.",
+  "tags": ["news", "hacker-news", "tech", "reading"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick a list.",
+      "text": "Top, New, Best (the most voted of the last two days), Ask HN and Show HN each come from one call to the HN Algolia search API, every 10 minutes. No key is needed."
+    },
+    {
+      "head": "Spot topics.",
+      "text": "Your keywords are highlighted in titles and their rows tinted, and the footer counts how many stories match."
+    },
+    {
+      "head": "Keep track.",
+      "text": "Stories you open are marked as read in the pane's storage. Hide them, or mark a whole list read at once."
+    },
+    {
+      "head": "Compare.",
+      "text": "A bar beside each story shows its points against the best-scoring story in the list."
+    }
+  ]
+}

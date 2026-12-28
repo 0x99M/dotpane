@@ -1,0 +1,22 @@
+{
+  "order": 3413,
+  "plan": "max",
+  "extends": "bunny-cdn",
+  "summary": "30 days of bandwidth, requests, cache hits and errors per bunny.net zone, with Purge cache.",
+  "tags": ["bunny-net", "cdn", "bandwidth", "hosting", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your pull zones and 30 days of statistics for the zone you pick. Charges and balance are read once an hour."
+    },
+    {
+      "head": "Chart.",
+      "text": "Tiles give bandwidth, requests, cache hit rate, origin time and 4xx and 5xx errors. Tabs switch the daily chart between bandwidth, requests and 5xx errors."
+    },
+    {
+      "head": "Act.",
+      "text": "Purge the zone's whole cache after a second click, for example after a release that changed static files."
+    }
+  ]
+}

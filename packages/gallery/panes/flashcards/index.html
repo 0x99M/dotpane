@@ -1,0 +1,25 @@
+<div class="pane" id="pane">
+  <header>
+    <span id="score">0 of 0 known</span>
+    <span class="bar" aria-hidden="true"><i id="fill"></i></span>
+  </header>
+  <button id="card" type="button" class="card" aria-live="polite">
+    <small id="side">Front</small>
+    <span id="face" data-dash-private></span>
+  </button>
+  <div class="actions" id="grade">
+    <button id="miss" type="button" class="quiet">Don't know</button>
+    <button id="flip" type="button" class="primary">Show answer</button>
+    <button id="know" type="button" class="primary">Know</button>
+  </div>
+  <form id="add" class="add" hidden>
+    <input id="front" type="text" maxlength="200" placeholder="Front" aria-label="Front" required />
+    <input id="back" type="text" maxlength="200" placeholder="Back" aria-label="Back" required />
+    <button type="submit" class="primary">Add</button>
+  </form>
+  <footer>
+    <button id="toggle-add" type="button" class="link" aria-expanded="false">+ Add card</button>
+    <button id="delete" type="button" class="link">Delete this card</button>
+    <button id="restart" type="button" class="link">Start over</button>
+  </footer>
+</div>

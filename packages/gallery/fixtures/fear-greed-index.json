@@ -1,0 +1,21 @@
+{
+  "responses": [
+    {
+      "match": ["api.alternative.me/fng/", "limit=1"],
+      "json": {
+        "name": "Fear and Greed Index",
+        "data": [
+          {
+            "value": "10",
+            "value_classification": "Extreme Fear",
+            "timestamp": "1794700800",
+            "time_until_update": "20239"
+          }
+        ],
+        "metadata": {
+          "error": null
+        }
+      }
+    }
+  ]
+}

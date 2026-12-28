@@ -1,0 +1,27 @@
+{
+  "name": "Smartsheet tracker",
+  "description": "A Smartsheet sheet with a summary (rows, ticked share, past-due dates, a chart per dropdown column) and in-place editing of text, date, dropdown and checkbox cells.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "sheetId": {
+      "type": "string",
+      "label": "Sheet ID (File > Properties; empty: latest changed)",
+      "default": ""
+    },
+    "rows": { "type": "number", "label": "Rows to read", "default": 200, "min": 10, "max": 500 },
+    "host": {
+      "type": "select",
+      "label": "Smartsheet region",
+      "options": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"],
+      "default": "api.smartsheet.com"
+    }
+  },
+  "secrets": {
+    "SMARTSHEET_TOKEN": {
+      "label": "Smartsheet API access token",
+      "hosts": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"],
+      "required": true
+    }
+  },
+  "network": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"]
+}

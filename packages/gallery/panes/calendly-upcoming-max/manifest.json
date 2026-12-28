@@ -1,0 +1,13 @@
+{
+  "name": "Calendly week",
+  "description": "Your Calendly week at a glance: the next 7 days as columns, recent cancellations with reasons, no-shows, and meetings per event type over 30 days.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "secrets": {
+    "CALENDLY_TOKEN": {
+      "label": "Calendly personal access token",
+      "hosts": ["api.calendly.com"],
+      "required": true
+    }
+  },
+  "network": ["api.calendly.com"]
+}

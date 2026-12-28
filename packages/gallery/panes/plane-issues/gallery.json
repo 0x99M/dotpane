@@ -1,0 +1,21 @@
+{
+  "order": 3718,
+  "plan": "pro",
+  "summary": "The open work items of a Plane project, most urgent first, with state, priority and due date.",
+  "tags": ["plane", "issues", "project-management", "open-source"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "When the pane starts or its settings change, it lists the projects in your Plane Cloud workspace and picks the one with your identifier, or the first."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the project's 100 most recently updated work items with their states, with your personal access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Done and cancelled items are left out; the rest are sorted by priority and target date, each with its ID, state colour and overdue mark."
+    }
+  ]
+}

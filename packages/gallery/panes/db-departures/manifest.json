@@ -1,0 +1,25 @@
+{
+  "name": "DB departures",
+  "description": "The departure board of a German railway station from Deutsche Bahn: planned times with live delays, platform changes and cancellations, for the next two hours. Uses your free DB API Marketplace Client ID and API key (Timetables API).",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "Station name or EVA number (8011160 is Berlin Hbf)",
+      "default": "8011160"
+    }
+  },
+  "secrets": {
+    "DB_CLIENT_ID": {
+      "label": "DB API Marketplace Client ID (developers.deutschebahn.com)",
+      "hosts": ["apis.deutschebahn.com"],
+      "required": true
+    },
+    "DB_API_KEY": {
+      "label": "DB API Marketplace API key (subscribed to Timetables)",
+      "hosts": ["apis.deutschebahn.com"],
+      "required": true
+    }
+  },
+  "network": ["apis.deutschebahn.com"]
+}

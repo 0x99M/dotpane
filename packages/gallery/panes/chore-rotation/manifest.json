@@ -1,0 +1,24 @@
+{
+  "name": "Chore rotation",
+  "description": "Chores that rotate between the people in your home every week or every day: who does what now, ticks for what is done, and a look at the next turn. Ticks are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "people": {
+      "type": "string[]",
+      "label": "People",
+      "default": ["Alex", "Sam", "Jo"]
+    },
+    "chores": {
+      "type": "string[]",
+      "label": "Chores",
+      "default": ["Dishes", "Bins", "Vacuum", "Bathroom", "Laundry"]
+    },
+    "rotate": {
+      "type": "select",
+      "label": "Rotate",
+      "options": ["Every week", "Every day"],
+      "default": "Every week"
+    }
+  },
+  "network": []
+}

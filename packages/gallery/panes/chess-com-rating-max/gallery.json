@@ -1,0 +1,22 @@
+{
+  "order": 1111,
+  "plan": "max",
+  "extends": "chess-com-rating",
+  "summary": "Recent Chess.com games, six months of rating history, and results with white and black.",
+  "tags": ["chess", "games", "charts", "fun"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Archives.",
+      "text": "The pane reads the player's monthly game archives from Chess.com's keyless public API, one call at a time. Finished months are summed up once and kept in the pane's storage."
+    },
+    {
+      "head": "Refresh.",
+      "text": "Every 30 minutes only the current month is asked again, with answers cached for 10 minutes."
+    },
+    {
+      "head": "Show.",
+      "text": "For the time control you pick: a rating line over six months, wins, draws and losses with white and with black, and the last games with opponents."
+    }
+  ]
+}

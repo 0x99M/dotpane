@@ -1,0 +1,14 @@
+{
+  "name": "Speed reader",
+  "description": "Read faster, one word at a time: paste any text and the pane flashes it word by word at your chosen speed, with the letter your eye should rest on picked out. Pause, step back, change speed; the text and your place are kept in the pane. Works offline.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "wpm": {
+      "type": "number",
+      "label": "Words per minute",
+      "default": 300,
+      "min": 100,
+      "max": 1000
+    }
+  }
+}

@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Canvas with rich panes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+.dp-menu{display:none}
+@container (max-width: 768px){
+.dp-nav{flex:1 1 100%!important;padding:8px 12px!important;border-radius:22px!important}
+.dp-logo{padding:0 4px!important}
+.dp-menu{display:grid}
+.dp-navbody{display:none!important}
+.dp-nav:has(.dp-menu input:checked) .dp-navbody{display:flex!important;padding-top:8px}
+.dp-desktop{display:none!important}
+.dp-grid{grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:64px;min-width:0!important;background-size:25% 64px!important}
+.dp-grid>div{grid-column:1 / -1!important;grid-row-start:auto!important}
+}
+</style>
+</helmet>
+<div style="box-sizing: border-box; container-type: inline-size; display: flex; flex-wrap: wrap; gap: 16px; min-height: 100vh; padding: 16px; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4">
+
+<nav aria-label="Main" class="dp-nav" style="flex: 0 0 232px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; padding: 18px 12px 14px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<div class="dp-logo" style="display: flex; align-items: center; gap: 10px; padding: 0 10px 16px">
+<svg viewBox="0 0 24 24" role="img" aria-label="Dotpane" style="width: 26px; height: 26px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 17px; font-weight: 700; letter-spacing: -0.02em">dotpane</span>
+<label class="dp-menu" style="position: relative; margin-left: auto; width: 44px; height: 44px; place-items: center; border-radius: 14px; background: #f1f3f5; cursor: pointer"><input type="checkbox" aria-label="Menu" style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: #1a1c1f; stroke-width: 2.2; stroke-linecap: round"><path d="M5 8h14"></path><path d="M5 16h14"></path></svg></label>
+</div>
+<div class="dp-navbody" style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<div style="padding: 0 10px 4px; font-size: 12px; font-weight: 600; color: #5b6270">Canvases</div>
+<a href="Canvas.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 14px; background: #f1f3f5; color: #1a1c1f; font-weight: 600; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #1a1c1f; box-shadow: 0 0 0 4px #c9f24d"></span><span style="flex: 1">Ops</span><span style="font-size: 12px; color: #5b6270">17</span></a>
+<a href="Canvas.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #c3c8d0"></span><span style="flex: 1">Personal</span><span style="font-size: 12px; color: #5b6270">4</span></a>
+<a href="CanvasEmpty.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #c3c8d0"></span><span style="flex: 1">Launch</span><span style="font-size: 12px; color: #5b6270">0</span></a>
+<a href="CanvasEmpty.dc.html" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 14px; color: #5b6270; text-decoration: none">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>New canvas</a>
+<div style="height: 1px; margin: 8px 10px; background: #eceef1"></div>
+<a href="Panes.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none">My panes</a>
+<a href="Secrets.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none">Secrets</a>
+<a href="Usage.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none">Usage</a>
+<div style="margin-top: auto; padding: 14px 10px 6px">
+<div role="img" aria-label="42,180 of 100,000 proxy calls used this month" style="height: 8px; border-radius: 999px; background: #eceef1; overflow: hidden"><div style="width: 42%; height: 100%; border-radius: 999px; background: #1a1c1f"></div></div>
+<div style="margin-top: 8px; font-size: 12px; color: #5b6270; font-variant-numeric: tabular-nums">42,180 / 100,000 this month</div>
+</div>
+<a href="Account.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 10px; border-radius: 14px; color: #1a1c1f; text-decoration: none"><span aria-hidden="true" style="width: 24px; height: 24px; border-radius: 50%; background: #c9f24d"></span><span style="min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">you@example.com</span></a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 6px 8px 0 12px">
+<h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.03em"><button title="Rename (canvas name)" style="margin: 0 -10px; min-height: 44px; padding: 0 10px; border: 0; border-radius: 14px; background: transparent; color: inherit; font: inherit; letter-spacing: inherit; cursor: text">Ops</button></h1>
+<span aria-live="polite" style="color: #5b6270; font-size: 13px">{{saveStatus}}</span>
+<div style="margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<div class="dp-desktop" role="group" aria-label="Mode" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.06)">
+<button aria-pressed="{{isView}}" onClick="{{setView}}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; background: {{viewBg}}; color: {{viewFg}}">View</button>
+<button aria-pressed="{{isEdit}}" onClick="{{setEdit}}" style="min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; background: {{editBg}}; color: {{editFg}}">Edit</button>
+</div>
+<a href="CanvasAdd.dc.html" style="display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 22px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>Add pane</a>
+<a href="AppDialogs.dc.html" aria-label="Canvas settings" title="Canvas settings" style="width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.06)"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px; fill: #1a1c1f"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></a>
+</div>
+</header>
+
+<div style="position: relative; flex: 1; min-height: 600px; border-radius: 28px; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; right: -120px; bottom: -150px; width: 520px; height: 520px; background: radial-gradient(closest-side, rgba(201, 242, 77, 0.75), rgba(201, 242, 77, 0))"></div>
+<div aria-hidden="true" style="position: absolute; left: -140px; bottom: -220px; width: 560px; height: 560px; background: radial-gradient(closest-side, rgba(183, 156, 255, 0.5), rgba(183, 156, 255, 0))"></div>
+<div aria-hidden="true" style="position: absolute; left: 34%; top: -240px; width: 480px; height: 480px; background: radial-gradient(closest-side, rgba(109, 155, 255, 0.4), rgba(109, 155, 255, 0))"></div>
+<svg viewBox="0 0 420 420" aria-hidden="true" style="position: absolute; right: -60px; bottom: -150px; width: 420px; height: 420px; fill: none; stroke: #1a1c1f; stroke-opacity: 0.35; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 0.1 13"><circle cx="210" cy="210" r="200"></circle><circle cx="210" cy="210" r="150"></circle></svg>
+
+<div style="position: relative; height: 100%; box-sizing: border-box; padding: 4px; overflow-x: auto">
+<div class="dp-grid" style="position: relative; min-width: 900px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat({{rows}}, 64px); padding: 4px; background-origin: content-box; background-size: calc(100% / 12) 64px; background-image: {{dots}}">
+
+<div style="grid-column: 1 / span 3; grid-row: 1 / span 4; padding: 6px; min-width: 0">
+<article aria-label="Weather" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Weather · Lisbon</div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 18px 0">
+<div style="font-size: 56px; font-weight: 700; letter-spacing: -0.05em; line-height: 1">21°</div>
+<svg viewBox="0 0 48 48" role="img" aria-label="Sunny" style="width: 54px; height: 54px; fill: #c9f24d; stroke: #1a1c1f; stroke-width: 2.5; stroke-linecap: round"><circle cx="24" cy="24" r="9"></circle><path d="M24 4v5M24 39v5M4 24h5M39 24h5M9.9 9.9l3.5 3.5M34.6 34.6l3.5 3.5M9.9 38.1l3.5-3.5M34.6 13.4l3.5-3.5" style="fill: none"></path></svg>
+</div>
+<div style="padding: 6px 18px 0; font-size: 13px; color: #5b6270">Sunny · feels like 22°</div>
+<div style="margin-top: auto; display: flex; justify-content: space-between; padding: 12px 18px 16px; font-size: 12px; text-align: center; font-variant-numeric: tabular-nums">
+<div><div style="color: #5b6270">Now</div><div style="margin-top: 4px; font-size: 14px; font-weight: 700">21°</div></div>
+<div><div style="color: #5b6270">14</div><div style="margin-top: 4px; font-size: 14px; font-weight: 700">22°</div></div>
+<div><div style="color: #5b6270">16</div><div style="margin-top: 4px; font-size: 14px; font-weight: 700">22°</div></div>
+<div><div style="color: #5b6270">18</div><div style="margin-top: 4px; font-size: 14px; font-weight: 700">20°</div></div>
+<div><div style="color: #5b6270">20</div><div style="margin-top: 4px; font-size: 14px; font-weight: 700">17°</div></div>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 4 / span 5; grid-row: 1 / span 4; padding: 6px; min-width: 0">
+<article aria-label="API calls" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden; outline: {{selOutline}}; outline-offset: 3px">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 10px 0 18px">
+<span style="font-size: 12.5px; font-weight: 600; color: #5b6270">API calls</span>
+<div style="display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: #f1f3f5">
+<sc-for list="{{ranges}}" as="r" hint-placeholder-count="3"><button aria-pressed="{{r.on}}" onClick="{{r.pick}}" style="min-width: 44px; min-height: 32px; padding: 0 10px; border: 0; border-radius: 999px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; background: {{r.bg}}; color: {{r.fg}}">{{r.label}}</button></sc-for>
+</div>
+</div>
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 0 18px">
+<span style="font-size: 32px; font-weight: 700; letter-spacing: -0.04em; font-variant-numeric: tabular-nums">{{chartTotal}}</span>
+<span style="padding: 2px 8px; border-radius: 999px; background: #e3f7a8; color: #2f4200; font-size: 12px; font-weight: 700">{{chartDelta}}</span>
+</div>
+<div style="flex: 1; min-height: 0; padding: 8px 0 0">
+<svg viewBox="0 0 400 120" preserveAspectRatio="none" role="img" aria-label="API calls over the selected range" style="display: block; width: 100%; height: 100%">
+<path d="M0 30 L400 30 M0 60 L400 60 M0 90 L400 90" style="fill: none; stroke: #eceef1; stroke-width: 1; vector-effect: non-scaling-stroke"></path>
+<path d="{{chartArea}}" style="fill: #c9f24d; fill-opacity: 0.55"></path>
+<path d="{{chartLine}}" style="fill: none; stroke: #1a1c1f; stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke"></path>
+</svg>
+</div>
+<div style="display: flex; justify-content: space-between; padding: 6px 18px 12px; font-size: 11.5px; color: #5b6270"><span>{{chartFrom}}</span><span>{{chartMid}}</span><span>{{chartTo}}</span></div>
+</article>
+</div>
+
+<div style="grid-column: 9 / span 4; grid-row: 1 / span 5; padding: 6px; min-width: 0">
+<article aria-label="Calendar" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="display: flex; align-items: center; padding: 4px 6px 0 18px">
+<span style="flex: 1; font-size: 15px; font-weight: 700; letter-spacing: -0.02em">November 2026</span>
+<button aria-label="Previous month" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: transparent; color: #5b6270; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><path d="M14 7l-5 5 5 5"></path></svg></button>
+<button aria-label="Next month" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: transparent; color: #5b6270; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><path d="M10 7l5 5-5 5"></path></svg></button>
+</div>
+<div aria-hidden="true" style="display: flex; padding: 0 12px; font-size: 11px; font-weight: 600; color: #5b6270; text-align: center"><span style="flex: 1">M</span><span style="flex: 1">T</span><span style="flex: 1">W</span><span style="flex: 1">T</span><span style="flex: 1">F</span><span style="flex: 1">S</span><span style="flex: 1">S</span></div>
+<div style="padding: 4px 12px 0; font-size: 0; line-height: 0">
+<sc-for list="{{days}}" as="c" hint-placeholder-count="42"><span style="display: inline-block; width: 14.2857%; height: 33px; vertical-align: top; text-align: center"><span style="display: inline-grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; font-size: 12.5px; line-height: 1; font-variant-numeric: tabular-nums; background: {{c.bg}}; color: {{c.fg}}; font-weight: {{c.w}}">{{c.d}}</span><span style="display: block; width: 4px; height: 4px; margin: 0 auto; border-radius: 50%; background: {{c.dot}}"></span></span></sc-for>
+</div>
+<div style="margin-top: auto; display: flex; align-items: center; gap: 10px; margin-left: 12px; margin-right: 12px; margin-bottom: 12px; padding: 9px 12px; border-radius: 14px; background: #f1f3f5; font-size: 12.5px">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #1a1c1f; box-shadow: 0 0 0 3px #c9f24d"></span><span style="flex: 1; font-weight: 600">Launch review</span><span style="color: #5b6270">Fri 13 · 10:00</span>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 1 / span 3; grid-row: 5 / span 3; padding: 6px; min-width: 0">
+<article aria-label="Now playing" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; padding: 14px 14px 8px; background: #1a1c1f; color: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.12); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg viewBox="0 0 56 56" aria-hidden="true" style="flex: none; width: 56px; height: 56px; border-radius: 14px; background: #c9f24d; fill: none; stroke: #1a1c1f; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0.1 6"><circle cx="28" cy="28" r="20"></circle><circle cx="28" cy="28" r="12"></circle><circle cx="28" cy="28" r="3" style="fill: #1a1c1f; stroke-dasharray: none"></circle></svg>
+<div style="min-width: 0"><div style="font-size: 15px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Lo-fi focus</div><div style="font-size: 12px; color: #b9bfc8">Playlist · 42 tracks</div></div>
+</div>
+<div>
+<div role="img" aria-label="1 minute 12 of 3 minutes 40" style="height: 4px; border-radius: 999px; background: #3a3e45; overflow: hidden"><div style="width: 33%; height: 100%; background: #c9f24d"></div></div>
+<div style="display: flex; justify-content: space-between; margin-top: 4px; font-size: 11px; color: #b9bfc8; font-variant-numeric: tabular-nums"><span>1:12</span><span>3:40</span></div>
+</div>
+<div style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: auto">
+<button aria-label="Previous track" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: #ffffff; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: currentColor"><path d="M7 6h2v12H7zM20 6v12l-9-6z"></path></svg></button>
+<button aria-label="{{playLabel}}" aria-pressed="{{playing}}" onClick="{{togglePlay}}" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #c9f24d; color: #1a1c1f; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: currentColor"><path d="{{playIcon}}"></path></svg></button>
+<button aria-label="Next track" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: #ffffff; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: currentColor"><path d="M15 6h2v12h-2zM4 6v12l9-6z"></path></svg></button>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 4 / span 3; grid-row: 5 / span 4; padding: 6px; min-width: 0">
+<article aria-label="Tasks" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="display: flex; justify-content: space-between; padding: 13px 18px 4px; font-size: 12.5px; font-weight: 600; color: #5b6270"><span>Today</span><span style="font-variant-numeric: tabular-nums">{{tasksDone}} of 5</span></div>
+<div style="display: flex; flex-direction: column; padding: 0 18px">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="5"><label style="display: flex; align-items: center; gap: 10px; min-height: 33px; font-size: 13.5px; cursor: pointer"><input type="checkbox" checked="{{t.done}}" onChange="{{t.toggle}}" style="flex: none; width: 18px; height: 18px; margin: 0; accent-color: #1a1c1f"><span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: {{t.fg}}; text-decoration: {{t.deco}}">{{t.text}}</span></label></sc-for>
+</div>
+<label style="margin: auto 12px 12px; display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 14px; background: #f1f3f5; color: #5b6270">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="flex: none; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
+<input aria-label="Add a task" placeholder="Add a task" style="flex: 1; min-width: 0; border: 0; background: transparent; color: #1a1c1f; font: inherit; font-size: 13px"></label>
+</article>
+</div>
+
+<div style="grid-column: 7 / span 2; grid-row: 5 / span 4; padding: 6px; min-width: 0">
+<article aria-label="Focus timer" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="align-self: stretch; padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Focus</div>
+<div style="position: relative; width: 124px; height: 124px; margin-top: 8px">
+<svg viewBox="0 0 124 124" aria-hidden="true" style="width: 124px; height: 124px; transform: rotate(-90deg); fill: none; stroke-width: 9; stroke-linecap: round"><circle cx="62" cy="62" r="54" style="stroke: #eceef1"></circle><circle cx="62" cy="62" r="54" style="stroke: #1a1c1f; stroke-dasharray: 339.3; stroke-dashoffset: {{focusOffset}}"></circle></svg>
+<div style="position: absolute; inset: 0; display: grid; place-items: center; font-size: 26px; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">{{focusTime}}</div>
+</div>
+<button onClick="{{toggleFocus}}" style="margin-top: auto; margin-bottom: 14px; min-width: 96px; min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">{{focusLabel}}</button>
+</article>
+</div>
+
+<div style="grid-column: 9 / span 4; grid-row: 6 / span 3; padding: 6px; min-width: 0">
+<article aria-label="Commits" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="display: flex; justify-content: space-between; padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270"><span>Commits, 24 weeks</span><span style="color: #1a1c1f; font-variant-numeric: tabular-nums">{{heatTotal}}</span></div>
+<div role="img" aria-label="Commit activity for the last 24 weeks, busiest in recent weeks" style="width: 312px; max-width: calc(100% - 24px); margin: 12px auto 0; font-size: 0; line-height: 0; overflow: hidden; height: 91px">
+<sc-for list="{{heat}}" as="h" hint-placeholder-count="168"><span style="display: inline-block; width: 10px; height: 10px; margin: 0 3px 3px 0; border-radius: 3px; background: {{h.bg}}"></span></sc-for>
+</div>
+<div aria-hidden="true" style="margin-top: auto; display: flex; align-items: center; justify-content: flex-end; gap: 4px; padding: 0 18px 14px; font-size: 11px; color: #5b6270"><span style="margin-right: 4px">Less</span><span style="width: 10px; height: 10px; border-radius: 3px; background: #eceef1"></span><span style="width: 10px; height: 10px; border-radius: 3px; background: #e3f7a8"></span><span style="width: 10px; height: 10px; border-radius: 3px; background: #c9f24d"></span><span style="width: 10px; height: 10px; border-radius: 3px; background: #8fbf14"></span><span style="width: 10px; height: 10px; border-radius: 3px; background: #3f5800"></span><span style="margin-left: 4px">More</span></div>
+</article>
+</div>
+
+<div style="grid-column: 1 / span 3; grid-row: 8 / span 3; padding: 6px; min-width: 0">
+<article aria-label="Stripe balance" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Stripe balance</div>
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 0 16px 12px; text-align: center">
+<p style="margin: 0; font-size: 13px">Connect <code style="padding: 2px 7px; border-radius: 8px; background: #f1f3f5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px">STRIPE_KEY</code> to run this pane</p>
+<button style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #1a1c1f; color: #ffffff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Bind</button>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 4 / span 5; grid-row: 9 / span 3; padding: 6px; min-width: 0">
+<article aria-label="Life" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 8px; padding: 2px 8px 0 18px">
+<span style="font-size: 12.5px; font-weight: 600; color: #5b6270">Life</span>
+<span style="flex: 1; font-size: 12px; color: #5b6270; font-variant-numeric: tabular-nums">generation {{lifeGen}}</span>
+<button onClick="{{toggleLife}}" style="min-width: 64px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: #1a1c1f; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer">{{lifeLabel}}</button>
+<button onClick="{{resetLife}}" style="min-height: 44px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: #5b6270; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer">Reset</button>
+</div>
+<div role="img" aria-label="A grid of cells running Conway's Game of Life" style="width: 416px; max-width: calc(100% - 24px); height: 117px; margin: 2px auto 0; font-size: 0; line-height: 0; overflow: hidden">
+<sc-for list="{{life}}" as="c" hint-placeholder-count="288"><span style="display: inline-block; width: 9px; height: 9px; margin: 2px; border-radius: 50%; background: {{c.bg}}"></span></sc-for>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 9 / span 4; grid-row: 9 / span 3; padding: 6px; min-width: 0">
+<article aria-label="Currency converter" style="height: 100%; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden">
+<div style="padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Converter</div>
+<div style="display: flex; align-items: center; gap: 8px; padding: 8px 12px 0">
+<label style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 14px; background: #f1f3f5; font-size: 12px; font-weight: 700; color: #5b6270">USD<input aria-label="Amount in US dollars" inputmode="decimal" value="{{amount}}" onChange="{{setAmount}}" style="flex: 1; min-width: 0; border: 0; background: transparent; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 700; text-align: right"></label>
+<svg viewBox="0 0 24 24" aria-hidden="true" style="flex: none; width: 18px; height: 18px; fill: none; stroke: #5b6270; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+<div style="flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 14px; background: #1a1c1f; color: #ffffff; font-size: 12px; font-weight: 700"><span style="color: #c9f24d">EUR</span><output style="font-size: 15px; font-variant-numeric: tabular-nums">{{converted}}</output></div>
+</div>
+<div style="margin-top: auto; padding: 0 18px 14px; font-size: 12px; color: #5b6270; font-variant-numeric: tabular-nums">1 USD = 0.9214 EUR · updated 2 min ago</div>
+</article>
+</div>
+
+<div style="grid-column: 1 / span 3; grid-row: 11 / span 1; padding: 6px; min-width: 0">
+<article aria-label="Zen" style="height: 100%; box-sizing: border-box; display: flex; align-items: center; padding: 0 18px; background: #c9f24d; border-radius: 20px; font-size: 14px; font-weight: 700; letter-spacing: -0.01em; overflow: hidden">Keep it logically awesome.</article>
+</div>
+
+<div style="grid-column: 1 / span 7; grid-row: 12 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneKanban" hint-size="100%,244px"></dc-import></div>
+<div style="grid-column: 8 / span 2; grid-row: 12 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneClock" hint-size="100%,244px"></dc-import></div>
+<div style="grid-column: 10 / span 3; grid-row: 12 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneDonut" hint-size="100%,244px"></dc-import></div>
+<div style="grid-column: 1 / span 6; grid-row: 16 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneTable" hint-size="100%,244px"></dc-import></div>
+<div style="grid-column: 7 / span 3; grid-row: 16 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneSynth" hint-size="100%,244px"></dc-import></div>
+<div style="grid-column: 10 / span 3; grid-row: 16 / span 4; padding: 6px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneTerminal" hint-size="100%,244px"></dc-import></div>
+
+<sc-if value="{{isEdit}}" hint-placeholder-val="{{false}}">
+<div style="position: absolute; left: 4px; right: 4px; top: 4px; bottom: 4px; pointer-events: none; z-index: 2">
+<sc-for list="{{overlays}}" as="o" hint-placeholder-count="11"><div style="position: absolute; left: {{o.left}}; top: {{o.top}}; width: {{o.width}}; height: {{o.height}}">
+<div style="position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px); box-sizing: border-box; display: flex; align-items: center; height: 36px; border-radius: 999px; background: #1a1c1f; color: #ffffff; box-shadow: 0 4px 12px rgba(20, 24, 32, 0.25); pointer-events: auto">
+<span title="Drag to move" style="flex: none; width: 34px; height: 36px; display: grid; place-items: center; cursor: grab"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 14px; height: 14px; fill: #ffffff"><circle cx="8" cy="5" r="1.9"></circle><circle cx="16" cy="5" r="1.9"></circle><circle cx="8" cy="12" r="1.9"></circle><circle cx="16" cy="12" r="1.9"></circle><circle cx="8" cy="19" r="1.9"></circle><circle cx="16" cy="19" r="1.9"></circle></svg></span>
+<span style="min-width: 0; font-size: 12.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{o.name}}</span>
+<button aria-label="{{o.menu}}" style="flex: none; width: 40px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 999px; background: transparent; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: #ffffff"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+</div>
+<svg viewBox="0 0 20 20" aria-hidden="true" style="position: absolute; right: 1px; bottom: 1px; width: 20px; height: 20px; fill: none; stroke: #1a1c1f; stroke-width: 3; stroke-linecap: round"><path d="M17 5a12 12 0 0 1-12 12"></path></svg>
+</div></sc-for>
+<span aria-hidden="true" style="position: absolute; left: 45.83%; top: 244px; transform: translateX(-50%); padding: 3px 11px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums">5 × 4</span>
+</div>
+<section aria-label="Settings for API calls" style="position: absolute; left: calc(66.667% + 10px); top: 14px; width: calc(33.333% - 24px); min-width: 236px; box-sizing: border-box; z-index: 3; display: flex; flex-direction: column; gap: 16px; padding: 16px; border-radius: 22px; background: #ffffff; box-shadow: 0 2px 6px rgba(20, 24, 32, 0.08), 0 24px 60px rgba(20, 24, 32, 0.22)">
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em">API calls</h2>
+<button aria-label="Close settings" style="width: 44px; height: 44px; margin: -10px -12px -10px 0; display: grid; place-items: center; border: 0; background: transparent; color: #5b6270; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></button></div>
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend style="padding: 0 0 8px; font-size: 12.5px; font-weight: 700">Size and position</legend>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 600; color: #5b6270">W<input value="5" inputmode="numeric" style="width: 100%; height: 44px; box-sizing: border-box; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 600; text-align: center"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 600; color: #5b6270">H<input value="4" inputmode="numeric" style="width: 100%; height: 44px; box-sizing: border-box; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 600; text-align: center"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 600; color: #5b6270">X<input value="3" inputmode="numeric" style="width: 100%; height: 44px; box-sizing: border-box; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 600; text-align: center"></label>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 600; color: #5b6270">Y<input value="0" inputmode="numeric" style="width: 100%; height: 44px; box-sizing: border-box; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 600; text-align: center"></label>
+</div>
+</fieldset>
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend style="padding: 0 0 8px; font-size: 12.5px; font-weight: 700">Props</legend>
+<label style="display: flex; flex-direction: column; gap: 4px; font-size: 11px; font-weight: 600; color: #5b6270">Default range<select style="width: 100%; height: 44px; box-sizing: border-box; padding: 0 10px; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 13px"><option>30 days</option><option>7 days</option><option>24 hours</option></select></label>
+</fieldset>
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0">
+<legend style="padding: 0 0 8px; font-size: 12.5px; font-weight: 700">Secrets</legend>
+<label style="display: flex; flex-direction: column; gap: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 600; color: #5b6270">METRICS_TOKEN (required)<select style="width: 100%; height: 44px; box-sizing: border-box; padding: 0 10px; border: 0; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 12.5px"><option>METRICS_READ (mtrc…9f2c)</option><option>Not connected</option></select></label>
+<div style="margin-top: 6px; font-size: 12px; color: #5b6270">Metrics API token · used for api.example.com</div>
+<a href="SecretsAdd.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700">Create new secret</a>
+</fieldset>
+<button style="min-height: 48px; border: 0; border-radius: 999px; background: #fdecea; color: #912018; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Remove from canvas</button>
+</section>
+</sc-if>
+
+</div>
+</div>
+</div>
+
+</main>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"mode":{"editor":"enum","options":["view","edit"],"default":"view"},"$preview":{"width":1440,"height":1460}}'>
+class Component extends DCLogic {
+  s(key, fallback) {
+    return this.state && this.state[key] !== undefined ? this.state[key] : fallback;
+  }
+  seedLife() {
+    const W = 32, H = 9, cells = new Array(W * H).fill(0);
+    const put = (x, y, pts) => pts.forEach((p) => { cells[((y + p[1]) % H) * W + ((x + p[0]) % W)] = 1; });
+    const glider = [[1, 0], [2, 1], [0, 2], [1, 2], [2, 2]];
+    put(1, 1, glider); put(12, 3, glider); put(23, 0, glider);
+    put(7, 5, [[0, 0], [1, 0], [2, 0]]);
+    put(18, 6, [[1, 0], [2, 0], [0, 1], [1, 1], [1, 2]]);
+    put(28, 5, [[0, 0], [1, 0], [0, 1], [1, 1]]);
+    return cells;
+  }
+  stepLife(cells) {
+    const W = 32, H = 9, out = new Array(W * H);
+    for (let y = 0; y < H; y++) {
+      for (let x = 0; x < W; x++) {
+        let n = 0;
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            if (dx || dy) n += cells[((y + dy + H) % H) * W + ((x + dx + W) % W)];
+          }
+        }
+        const alive = cells[y * W + x];
+        out[y * W + x] = n === 3 || (alive && n === 2) ? 1 : 0;
+      }
+    }
+    return out;
+  }
+  componentWillUnmount() {
+    clearInterval(this.lifeTimer);
+    clearInterval(this.focusTimer);
+  }
+  renderVals() {
+    const isEdit = (this.s('mode', this.props.mode) || 'view') === 'edit';
+    const dotColor = isEdit ? '#6f7783' : '#aab0ba';
+    const dots = ['0 0', '100% 0', '0 100%', '100% 100%']
+      .map((at) => 'radial-gradient(circle at ' + at + ', ' + dotColor + ' 1.6px, transparent 2.3px)')
+      .join(', ');
+    const on = { bg: '#1a1c1f', fg: '#ffffff' };
+    const off = { bg: 'transparent', fg: '#5b6270' };
+
+    // API calls chart
+    const data = {
+      '24h': { total: '1,942', delta: '+4%', from: '00:00', mid: '12:00', to: 'now', ys: [96, 100, 92, 70, 48, 40, 52, 38, 44, 60, 74, 66] },
+      '7d': { total: '13,610', delta: '+9%', from: 'Thu', mid: 'Sun', to: 'Wed', ys: [70, 62, 84, 96, 90, 58, 44, 50, 36, 42, 30, 34] },
+      '30d': { total: '42,180', delta: '+12%', from: 'Oct 12', mid: 'Oct 27', to: 'Nov 11', ys: [104, 98, 96, 86, 82, 70, 66, 52, 44, 36, 22, 14] },
+    };
+    const range = this.s('range', '30d');
+    const cur = data[range];
+    const line = 'M' + cur.ys.map((y, i) => Math.round((i * 400) / 11) + ' ' + y).join(' L');
+    const ranges = ['24h', '7d', '30d'].map((label) => {
+      const c = label === range ? on : off;
+      return { label: label, on: label === range, bg: c.bg, fg: c.fg, pick: () => this.setState({ range: label }) };
+    });
+
+    // Calendar: November 2026 starts on a Sunday; weeks start on Monday
+    if (!this.days) {
+      this.days = [];
+      for (let i = 0; i < 42; i++) {
+        const n = i - 5;
+        const inMonth = n >= 1 && n <= 30;
+        const d = n < 1 ? 31 + n : n > 30 ? n - 30 : n;
+        const today = n === 11;
+        this.days.push({
+          d: d,
+          bg: today ? '#1a1c1f' : 'transparent',
+          fg: today ? '#ffffff' : inMonth ? '#1a1c1f' : '#8d94a0',
+          w: today ? 700 : 500,
+          dot: n === 13 || n === 19 ? '#1a1c1f' : 'transparent',
+        });
+      }
+    }
+
+    // Tasks
+    const texts = ['Rotate the Stripe key', 'Review PR #412', 'Write the launch post', 'Ship the chart template', 'Invite beta users'];
+    const done = this.s('done', [true, true, false, false, false]);
+    const tasks = texts.map((text, i) => ({
+      text: text,
+      done: done[i],
+      fg: done[i] ? '#5b6270' : '#1a1c1f',
+      deco: done[i] ? 'line-through' : 'none',
+      toggle: () => this.setState({ done: done.map((v, j) => (j === i ? !v : v)) }),
+    }));
+
+    // Focus timer
+    const left = this.s('focusLeft', 1500);
+    const focusOn = this.s('focusOn', false);
+    const two = (n) => (n < 10 ? '0' : '') + n;
+    const toggleFocus = () => {
+      if (this.focusTimer) {
+        clearInterval(this.focusTimer);
+        this.focusTimer = null;
+        this.setState({ focusOn: false });
+        return;
+      }
+      this.focusTimer = setInterval(() => {
+        const l = this.s('focusLeft', 1500);
+        this.setState({ focusLeft: l > 0 ? l - 1 : 1500 });
+      }, 1000);
+      this.setState({ focusOn: true });
+    };
+
+    // Commit heatmap: 7 rows of 24 weeks, row by row
+    if (!this.heat) {
+      const shades = ['#eceef1', '#e3f7a8', '#c9f24d', '#8fbf14', '#3f5800'];
+      let seed = 7, total = 0;
+      this.heat = [];
+      for (let i = 0; i < 168; i++) {
+        seed = (seed * 1103515245 + 12345) % 2147483648;
+        const week = i % 24, day = Math.floor(i / 24);
+        const lift = week / 24 + (day < 5 ? 0.25 : -0.2);
+        const level = Math.max(0, Math.min(4, Math.floor((seed / 2147483648) * 3.2 + lift * 1.6)));
+        total += level * 2;
+        this.heat.push({ bg: shades[level] });
+      }
+      this.heatTotal = total + ' commits';
+    }
+
+    // Life
+    const cells = this.s('life', null) || (this.seed || (this.seed = this.seedLife()));
+    const lifeOn = this.s('lifeOn', false);
+    const toggleLife = () => {
+      if (this.lifeTimer) {
+        clearInterval(this.lifeTimer);
+        this.lifeTimer = null;
+        this.setState({ lifeOn: false });
+        return;
+      }
+      this.lifeTimer = setInterval(() => {
+        const now = this.s('life', null) || this.seed;
+        this.setState({ life: this.stepLife(now), lifeGen: this.s('lifeGen', 0) + 1 });
+      }, 240);
+      this.setState({ lifeOn: true });
+    };
+    const resetLife = () => {
+      clearInterval(this.lifeTimer);
+      this.lifeTimer = null;
+      this.setState({ life: this.seed, lifeGen: 0, lifeOn: false });
+    };
+
+    // Converter
+    const amount = this.s('amount', '250');
+    const parsed = parseFloat(String(amount).replace(',', '.'));
+    const converted = isNaN(parsed) ? '—' : (parsed * 0.9214).toFixed(2);
+
+    // Edit overlays: x, y, w, h in cells
+    const rects = [
+      ['Weather', 0, 0, 3, 4], ['API calls', 3, 0, 5, 4], ['Calendar', 8, 0, 4, 5], ['Now playing', 0, 4, 3, 3],
+      ['Tasks', 3, 4, 3, 4], ['Focus timer', 6, 4, 2, 4], ['Commits', 8, 5, 4, 3], ['Stripe balance', 0, 7, 3, 3],
+      ['Life', 3, 8, 5, 3], ['Converter', 8, 8, 4, 3], ['Zen', 0, 10, 3, 1],
+      ['Launch board', 0, 11, 7, 4], ['Clock', 7, 11, 2, 4], ['Traffic by source', 9, 11, 3, 4],
+      ['Deploys', 0, 15, 6, 4], ['Synth', 6, 15, 3, 4], ['Deploy log', 9, 15, 3, 4],
+    ];
+    const overlays = rects.map((r) => ({
+      name: r[0],
+      menu: r[0] + ' menu',
+      left: (r[1] / 12) * 100 + '%',
+      top: r[2] * 64 + 'px',
+      width: (r[3] / 12) * 100 + '%',
+      height: r[4] * 64 + 'px',
+    }));
+
+    const playing = this.s('playing', true);
+    return {
+      isEdit: isEdit,
+      isView: !isEdit,
+      dots: dots,
+      rows: 20,
+      saveStatus: isEdit ? 'Saved' : '',
+      selOutline: isEdit ? '2.5px dotted #1a1c1f' : 'none',
+      viewBg: isEdit ? off.bg : on.bg, viewFg: isEdit ? off.fg : on.fg,
+      editBg: isEdit ? on.bg : off.bg, editFg: isEdit ? on.fg : off.fg,
+      setView: () => this.setState({ mode: 'view' }),
+      setEdit: () => this.setState({ mode: 'edit' }),
+      ranges: ranges,
+      chartTotal: cur.total, chartDelta: cur.delta, chartFrom: cur.from, chartMid: cur.mid, chartTo: cur.to,
+      chartLine: line, chartArea: line + ' L400 120 L0 120 Z',
+      days: this.days,
+      tasks: tasks,
+      tasksDone: done.filter(Boolean).length,
+      focusTime: two(Math.floor(left / 60)) + ':' + two(left % 60),
+      focusOffset: (339.3 * (1 - left / 1500)).toFixed(1),
+      focusLabel: focusOn ? 'Pause' : 'Start',
+      toggleFocus: toggleFocus,
+      heat: this.heat,
+      heatTotal: this.heatTotal,
+      life: cells.map((c) => ({ bg: c ? '#1a1c1f' : '#e4e7eb' })),
+      lifeGen: this.s('lifeGen', 0),
+      lifeLabel: lifeOn ? 'Pause' : 'Run',
+      toggleLife: toggleLife,
+      resetLife: resetLife,
+      amount: amount,
+      setAmount: (e) => this.setState({ amount: e.target.value }),
+      converted: converted,
+      overlays: overlays,
+      playing: playing,
+      playLabel: playing ? 'Pause' : 'Play',
+      playIcon: playing ? 'M7 5h4v14H7zM13 5h4v14h-4z' : 'M8 5v14l11-7z',
+      togglePlay: () => this.setState({ playing: !playing }),
+    };
+  }
+}
+</script>
+</body>
+</html>

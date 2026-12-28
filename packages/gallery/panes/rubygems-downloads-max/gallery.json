@@ -1,0 +1,22 @@
+{
+  "order": 3019,
+  "plan": "max",
+  "extends": "rubygems-downloads",
+  "summary": "Several Ruby gems compared, with each gem's downloads per version and its release history.",
+  "tags": ["ruby", "rubygems", "devops", "stats", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Compare.",
+      "text": "Every hour the pane asks the RubyGems.org API for each gem in its settings, up to five, and lists them by total downloads with their latest version. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Pick one.",
+      "text": "Choose a gem to read its versions: one more call. The chart shows the downloads of its last 20 releases in date order, the latest version in lime."
+    },
+    {
+      "head": "History.",
+      "text": "Below the chart are the releases per year over the last six years and the latest releases with their dates. Prereleases stay hidden unless you turn them on."
+    }
+  ]
+}

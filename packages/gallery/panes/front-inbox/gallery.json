@@ -1,0 +1,20 @@
+{
+  "order": 1414,
+  "summary": "Open conversations in a Front inbox, the longest waiting first, with contact, assignee and tags.",
+  "tags": ["front", "support", "inbox", "email"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Once an hour the pane reads your Front inboxes and picks the one named in settings, or the first, with your API token as a placeholder."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it reads that inbox's assigned and unassigned conversations, up to 50."
+    },
+    {
+      "head": "Sort.",
+      "text": "The contact waiting longest comes first. Each row shows the subject, the contact, who it is assigned to and its tags; unassigned ones are marked."
+    }
+  ]
+}

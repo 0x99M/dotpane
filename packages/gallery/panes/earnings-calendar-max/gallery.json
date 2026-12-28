@@ -1,0 +1,26 @@
+{
+  "order": 2103,
+  "plan": "max",
+  "extends": "earnings-calendar",
+  "summary": "Upcoming earnings, recent beats and misses, and four quarters of EPS estimate vs actual per stock.",
+  "tags": ["stocks", "earnings", "finance", "markets", "finnhub", "chart"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Calendar.",
+      "text": "Once an hour the pane asks Finnhub's earnings calendar for each symbol, from 30 days back to 90 days ahead, with your free Finnhub key as a placeholder."
+    },
+    {
+      "head": "Results.",
+      "text": "Reports that already came out carry the actual EPS and revenue, so the Results tab marks each one a beat or a miss against the estimate."
+    },
+    {
+      "head": "Surprises.",
+      "text": "Finnhub's EPS surprises (the last 4 quarters on the free plan) are asked once a day per symbol and kept in dash.storage."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a symbol to see its estimate and actual EPS per quarter side by side, with the surprise in per cent and the beat count across the watchlist."
+    }
+  ]
+}

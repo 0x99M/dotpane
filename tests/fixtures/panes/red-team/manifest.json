@@ -1,0 +1,9 @@
+{
+  "name": "Red team",
+  "description": "Tries every escape in TEST-PLAN §3.16 and reports each outcome.",
+  "size": { "default": [4, 4] },
+  "props": {
+    "appOrigin": { "type": "string", "label": "App origin", "default": "" }
+  },
+  "network": ["upstream.mock.dotpane.com"]
+}

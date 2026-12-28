@@ -1,0 +1,10 @@
+{
+  "name": "Contrast checker",
+  "description": "Check a text colour against a background: the WCAG 2 contrast ratio, whether it passes AA and AAA for normal text, large text and interface parts, and a live sample.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "text": { "type": "string", "label": "Text colour (hex)", "default": "#3f5800" },
+    "background": { "type": "string", "label": "Background colour (hex)", "default": "#e3f7a8" }
+  },
+  "network": []
+}

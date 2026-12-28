@@ -1,0 +1,20 @@
+{
+  "order": 1008,
+  "summary": "Recent earthquakes worldwide from the USGS, newest first, with magnitude and place.",
+  "tags": ["earthquakes", "science", "world", "usgs", "maps"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the public USGS earthquake feed for the magnitude and time range in its settings. No key is needed."
+    },
+    {
+      "head": "Sort.",
+      "text": "The newest earthquake comes first. Magnitude 6 and above gets a lime badge, 4.5 and above a pale one."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the magnitude, the place, how long ago it happened, its depth, and a Tsunami mark when USGS flags one."
+    }
+  ]
+}

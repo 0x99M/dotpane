@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span>Polar revenue board</span>
+    <span id="range" data-dash-private></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Revenue</span><span id="revenue" data-dash-private class="value">–</span>
+      <span id="revenue-vs" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Orders</span><span id="orders" data-dash-private class="value">–</span>
+      <span id="orders-vs" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">MRR</span><span id="mrr" data-dash-private class="value">–</span>
+      <span id="mrr-vs" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Subscriptions</span
+      ><span id="subs" data-dash-private class="value">–</span>
+      <span id="subs-vs" data-dash-private class="label"></span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-compare" aria-selected="true">Compare</button>
+    <button type="button" role="tab" id="tab-subscriptions" aria-selected="false">
+      Subscriptions
+    </button>
+    <button type="button" role="tab" id="tab-products" aria-selected="false">Products</button>
+  </div>
+  <section id="view-compare" class="view" role="tabpanel" aria-labelledby="tab-compare">
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Revenue per day, this period against the previous one"
+    ></svg>
+    <div class="axis"><span id="first-day"></span><span id="legend"></span><span>Today</span></div>
+  </section>
+  <ol id="list" class="list" role="tabpanel" hidden></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

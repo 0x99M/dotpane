@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <span class="title">Snyk projects</span>
+    <span id="org" data-dash-private></span>
+  </header>
+  <div class="top">
+    <ul
+      id="levels"
+      data-dash-private
+      class="levels"
+      aria-label="Open issues by severity, all projects"
+    ></ul>
+    <figure class="trend">
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 300 60"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Open issues over time, not loaded yet"
+      >
+        <path id="area" class="area" d=""></path>
+        <polyline id="line" class="line" points=""></polyline>
+        <polyline id="hot" class="hot" points=""></polyline>
+      </svg>
+      <figcaption id="trend-note" data-dash-private></figcaption>
+    </figure>
+  </div>
+  <div class="body">
+    <ul id="projects" data-dash-private class="projects" aria-label="Projects"></ul>
+    <section class="issues">
+      <div class="bar-row">
+        <strong id="pick" data-dash-private>All projects</strong>
+        <label class="only"><input type="checkbox" id="only-fix" /> Only fixable</label>
+      </div>
+      <ol id="list" data-dash-private aria-label="Open issues"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

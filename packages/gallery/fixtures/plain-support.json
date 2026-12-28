@@ -1,0 +1,45 @@
+{
+  "responses": [
+    {
+      "match": ["core-api.uk.plain.com/graphql/v1"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "threads": {
+            "totalCount": 14,
+            "edges": [
+              {
+                "node": {
+                  "id": "th_01HD44FHMCDSSWE38N14FSYV6K",
+                  "title": "Can't log in after password reset",
+                  "previewText": "Hi, I reset my password this morning and now the login page just reloads.",
+                  "priority": 1,
+                  "statusChangedAt": { "iso8601": "__AGO_18m__" },
+                  "customer": {
+                    "fullName": "Dana Reyes",
+                    "email": { "email": "dana@example.com" }
+                  },
+                  "assignedTo": null
+                }
+              },
+              {
+                "node": {
+                  "id": "th_01HD44FHMCDSSWE38N14FSYV6M",
+                  "title": "Invoice shows the wrong VAT number",
+                  "previewText": "Our VAT number changed in October, could you update it?",
+                  "priority": 2,
+                  "statusChangedAt": { "iso8601": "__AGO_5h__" },
+                  "customer": {
+                    "fullName": "Kenji Watanabe",
+                    "email": { "email": "kenji@example.org" }
+                  },
+                  "assignedTo": { "__typename": "User", "fullName": "Alex Morgan" }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

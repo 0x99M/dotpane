@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <strong>Pages deployments</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Projects"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <p id="tabs" class="tabs" role="tablist" aria-label="Environment">
+        <button type="button" role="tab" data-env="" aria-selected="true">All</button>
+        <button type="button" role="tab" data-env="production" aria-selected="false">
+          Production
+        </button>
+        <button type="button" role="tab" data-env="preview" aria-selected="false">Preview</button>
+      </p>
+      <p class="actions">
+        <button id="retry" type="button" class="act">Retry latest</button>
+        <button id="rollback" type="button" class="act">Roll back</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <h3 id="chart-label">Build and deploy time</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Deployment times"></svg>
+      <ul id="deploys" class="events" aria-label="Deployments"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,37 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  font: 500 14px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  color: var(--dash-muted, #555d6a);
+}
+
+#now {
+  display: block;
+  font-size: 34px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+svg {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+#line {
+  fill: none;
+  stroke: var(--dash-accent, #2456d3);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}

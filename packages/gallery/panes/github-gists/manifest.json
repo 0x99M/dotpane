@@ -1,0 +1,16 @@
+{
+  "name": "My gists",
+  "description": "Your most recently updated GitHub gists, with their files, languages, whether they are public or secret, and when they last changed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": { "type": "number", "label": "How many gists", "default": 15, "min": 5, "max": 30 }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Gists read access (classic: gist scope)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

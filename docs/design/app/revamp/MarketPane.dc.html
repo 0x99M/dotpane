@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Marketplace pane's page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; width: 1270px; height: 1130px; padding: 40px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Desktop (the pane and seller shown are examples)</h2>
+<div id="mp" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; width: 1190px; height: 1020px; padding: 24px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background: #eceef1">
+
+<a href="#mp" style="display: flex; align-items: center; gap: 6px; align-self: flex-start; flex: none; height: 36px; padding: 0 14px 0 10px; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Marketplace</a>
+
+<div style="display: flex; gap: 16px; flex: 1; min-height: 0">
+
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1; min-width: 0">
+
+<div style="display: flex; flex-direction: column; gap: 12px; flex: none; padding: 12px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div style="display: flex; align-items: center; justify-content: center; height: 380px; padding: 24px; box-sizing: border-box; border-radius: 16px; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 28px 28px"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="Team kanban at its usual size" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 14px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 16px 40px rgba(20,24,32,0.14)"></div>
+<div role="group" aria-label="Pictures" style="display: flex; gap: 10px">
+<button type="button" aria-pressed="true" style="display: flex; flex-direction: column; gap: 6px; width: 132px; padding: 6px 6px 8px; border: 0; border-radius: 12px; background: #f1f3f5; outline: 2px solid #1a1c1f; outline-offset: -2px; color: #1a1c1f; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="width: 100%; height: 64px; object-fit: cover; object-position: top left; border-radius: 8px">Usual size</button>
+<button type="button" aria-pressed="false" style="display: flex; flex-direction: column; gap: 6px; width: 132px; padding: 6px 6px 8px; border: 0; border-radius: 12px; background: #f1f3f5; color: #5b6270; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="width: 100%; height: 64px; object-fit: cover; object-position: center; border-radius: 8px">Wide</button>
+<button type="button" aria-pressed="false" style="display: flex; flex-direction: column; gap: 6px; width: 132px; padding: 6px 6px 8px; border: 0; border-radius: 12px; background: #f1f3f5; color: #5b6270; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="width: 100%; height: 64px; object-fit: cover; object-position: top right; border-radius: 8px">On a phone</button>
+</div>
+</div>
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; flex: none; padding: 22px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">About this pane</h2>
+<p style="margin: 0">[The seller’s own description: what the pane does, who it is for and how to set it up. Up to a few paragraphs.]</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; flex: none">
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">What’s new</h2>
+<p style="margin: 0"><strong>Version 3</strong> <span style="color: #5b6270">· 2 days ago</span></p>
+<p style="margin: 0; color: #5b6270; font-size: 13px">[The seller’s note for this version]</p>
+<a href="#mp" style="color: #1a1c1f; font-size: 13px; font-weight: 700">Earlier versions</a>
+</div>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">License: personal use</h2>
+<p style="margin: 0; color: #5b6270; font-size: 13px">You get the source. Use and change it on your own canvases. Don’t share, resell or re-publish the code. One key serves the accounts it was sold for.</p>
+</div>
+</div>
+
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px; flex: none; width: 400px">
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; flex: none; padding: 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; gap: 8px"><h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em">Team kanban</h1><span style="padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span></div>
+<p style="margin: 0; color: #5b6270">Cards the whole team can move between columns, with limits per column.</p>
+</div>
+
+<a href="#mp" style="display: flex; align-items: center; justify-content: center; gap: 8px; flex: none; height: 52px; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font-size: 15px; font-weight: 800; text-decoration: none">Buy from Northwind Panes<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7"></path></svg></a>
+<button type="button" style="flex: none; height: 48px; border: 0; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-weight: 700; cursor: pointer">I have a key</button>
+
+<ol style="display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 14px 0 0; border-top: 1px solid #e4e7eb; list-style: none; font-size: 13px">
+<li style="display: flex; gap: 10px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 22px; height: 22px; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font-size: 12px; font-weight: 800">1</span><span><strong>Buy on the seller’s own store.</strong> The price is theirs; Dotpane takes no part in the sale.</span></li>
+<li style="display: flex; gap: 10px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 22px; height: 22px; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font-size: 12px; font-weight: 800">2</span><span><strong>Their store sends you a key.</strong></span></li>
+<li style="display: flex; gap: 10px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 22px; height: 22px; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font-size: 12px; font-weight: 800">3</span><span><strong>Paste the key here.</strong> The pane, with its source, joins My panes.</span></li>
+</ol>
+<p style="margin: 0; color: #5b6270; font-size: 12px">Refunds are the seller’s.</p>
+</div>
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; flex: none; padding: 22px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">What you can count on</h2>
+<ul style="display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; font-size: 13px">
+<li style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#166c2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg><span><strong>It calls nothing outside your browser.</strong> A pane can never reach anything it didn’t declare.</span></li>
+<li style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#166c2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg><span><strong>Checked by Dotpane</strong> before this version was listed.</span></li>
+<li style="display: flex; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#166c2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg><span><strong>You get the source</strong> and the seller’s later versions.</span></li>
+</ul>
+</div>
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; flex: none; padding: 22px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<a href="#mp" style="display: flex; align-items: center; gap: 12px; color: #1a1c1f; text-decoration: none">
+<span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 9999px; background: #c9f24d"></span>
+<span style="display: flex; flex-direction: column; flex: 1; min-width: 0"><span style="font-weight: 800">Northwind Panes</span><span style="color: #5b6270; font-size: 12px">Selling here since Nov 2026 · 3 panes</span></span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<a href="#mp" style="display: flex; flex-direction: column; gap: 6px; padding: 6px 6px 8px; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; text-decoration: none"><img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="" style="width: 100%; height: 76px; object-fit: cover; object-position: top left; border-radius: 8px">Habit streaks</a>
+<a href="#mp" style="display: flex; flex-direction: column; gap: 6px; padding: 6px 6px 8px; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; text-decoration: none"><img src="/_blob/e58515d84dcc30860637c29af881db6c" alt="" style="width: 100%; height: 76px; object-fit: cover; object-position: top left; border-radius: 8px">Hydration</a>
+</div>
+</div>
+
+<a href="#mp" style="flex: none; align-self: flex-start; padding: 0 8px; color: #5b6270; font-size: 12px; font-weight: 700">Report this pane</a>
+</div>
+
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1270,"height":1130}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

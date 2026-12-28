@@ -1,0 +1,22 @@
+{
+  "order": 1005,
+  "plan": "max",
+  "extends": "us-weather",
+  "summary": "Several US places: a 48-hour chart, the seven-day forecast and active alerts, from the Weather Service.",
+  "tags": ["weather", "forecast", "usa", "nws", "alerts", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Places.",
+      "text": "Each latitude,longitude in the settings becomes a tab named after the nearest town. The forecast grid for each is looked up once and kept in pane storage."
+    },
+    {
+      "head": "Alerts.",
+      "text": "Every 15 minutes the pane asks api.weather.gov for the active watches, warnings and advisories at every place, and counts them on the tabs."
+    },
+    {
+      "head": "Forecast.",
+      "text": "For the open tab it fetches the hourly and the seven-day forecast, drawing the next 48 hours as a temperature line over bars for the chance of rain."
+    }
+  ]
+}

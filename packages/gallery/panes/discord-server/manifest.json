@@ -1,0 +1,20 @@
+{
+  "name": "Discord server",
+  "description": "Your Discord server at a glance: member and online counts, boosts, and its channels grouped by category. Uses a bot token from your own Discord app.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "guild": {
+      "type": "string",
+      "label": "Server ID (empty: the bot's first server)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "DISCORD_BOT_TOKEN": {
+      "label": "Discord bot token",
+      "hosts": ["discord.com"],
+      "required": true
+    }
+  },
+  "network": ["discord.com"]
+}

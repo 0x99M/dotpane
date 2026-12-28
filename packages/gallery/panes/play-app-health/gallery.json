@@ -1,0 +1,21 @@
+{
+  "order": 4925,
+  "summary": "An Android app's crash rate and not-responding rate from Google Play's vitals, with the 28-day rate and a 14-day chart.",
+  "note": "Needs a Google Cloud service account with the Google Play Developer Reporting API on. Invite its email in Play Console with “View app information” and store its JSON key file as the key. Play's figures are a day or two behind.",
+  "tags": ["google", "google-play", "android", "apps", "crashes", "monitoring"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Sign.",
+      "text": "On Dotpane's server, your service account's key file signs a request for a read-only Play reporting token that lasts an hour. The file never leaves Dotpane and never reaches the pane."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Play's reporting API which day its figures reach (kept for an hour), then for the 14 days up to it: the crash rate and the not-responding rate that users noticed."
+    },
+    {
+      "head": "Show.",
+      "text": "Each rate for the latest day with its 28-day rate under it, a bar for each day's crash rate with the not-responding rate as a line, and how many users the latest day counts."
+    }
+  ]
+}

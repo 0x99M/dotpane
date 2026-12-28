@@ -1,0 +1,273 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 8px;
+  overflow: hidden;
+  container-type: inline-size;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.name {
+  font-weight: 700;
+}
+
+button {
+  min-height: 26px;
+  padding: 0 12px;
+  border: 1px solid #1a1c1f;
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.go,
+.new[aria-expanded='false'] {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 14px;
+}
+
+.list {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.list button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 8px;
+  width: 100%;
+  min-height: 0;
+  padding: 6px 8px;
+  border: 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 0;
+  background: none;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+}
+
+.list button[aria-pressed='true'] {
+  border-radius: 6px;
+  background: #e3f7a8;
+}
+
+.g-title {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.g-age,
+.g-meta {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.g-meta {
+  grid-column: 1 / 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.secret {
+  margin-right: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.preview,
+.form {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+h2 a {
+  color: inherit;
+}
+
+.p-meta {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.p-meta:empty,
+.tabs:empty {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tabs button {
+  min-height: 22px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  font-weight: 600;
+}
+
+.tabs button[aria-selected='true'] {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.code {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 8px 10px;
+  overflow: auto;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  font:
+    12px/1.5 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  white-space: pre;
+  tab-size: 2;
+}
+
+.code:empty {
+  display: none;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.form label.grow {
+  flex: 1;
+  min-height: 60px;
+}
+
+.form label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-text, #17191c);
+}
+
+input[type='text'],
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+  font-size: 13px;
+}
+
+textarea {
+  flex: 1;
+  min-height: 50px;
+  resize: none;
+  font:
+    12px/1.5 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+}
+
+.buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.preview[hidden],
+.form[hidden] {
+  display: none;
+}
+
+#note {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}
+
+@container (max-width: 520px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+  }
+
+  .list {
+    flex: none;
+    max-height: 40%;
+  }
+
+  .code {
+    flex: none;
+    max-height: 200px;
+  }
+}

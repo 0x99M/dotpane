@@ -1,0 +1,23 @@
+{
+  "name": "Attio pipeline",
+  "description": "Your Attio deals as a pipeline: value and count per stage, open deals by size, recent wins and your win rate, and a note you can add to any deal from the pane.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "object": { "type": "string", "label": "Object slug", "default": "deals" },
+    "stage": { "type": "string", "label": "Stage (status) attribute slug", "default": "stage" },
+    "value": { "type": "string", "label": "Value (currency) attribute slug", "default": "value" },
+    "currency": {
+      "type": "string",
+      "label": "Currency code when records have no value",
+      "default": "USD"
+    }
+  },
+  "secrets": {
+    "ATTIO_TOKEN": {
+      "label": "Attio API key: record and object read, note read-write",
+      "hosts": ["api.attio.com"],
+      "required": true
+    }
+  },
+  "network": ["api.attio.com"]
+}

@@ -1,0 +1,140 @@
+{
+  "props": { "boardId": "1234567890" },
+  "responses": [
+    {
+      "match": ["api.monday.com/v2"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "boards": [
+            {
+              "id": "1234567890",
+              "name": "Website relaunch",
+              "groups": [
+                { "id": "topics", "title": "This week", "color": "#579bfc", "position": "65536" },
+                {
+                  "id": "group_title",
+                  "title": "Next week",
+                  "color": "#a25ddc",
+                  "position": "98304"
+                }
+              ],
+              "columns": [
+                {
+                  "id": "status",
+                  "title": "Status",
+                  "settings": {
+                    "labels": [
+                      {
+                        "id": 0,
+                        "label": "Working on it",
+                        "color": "working_orange",
+                        "hex": "#fdab3d",
+                        "index": 0,
+                        "is_done": false
+                      },
+                      {
+                        "id": 1,
+                        "label": "Done",
+                        "color": "done_green",
+                        "hex": "#00c875",
+                        "index": 1,
+                        "is_done": true
+                      },
+                      {
+                        "id": 2,
+                        "label": "Stuck",
+                        "color": "stuck_red",
+                        "hex": "#df2f4a",
+                        "index": 2,
+                        "is_done": false
+                      },
+                      {
+                        "id": 5,
+                        "label": "",
+                        "color": "grey",
+                        "hex": "#c4c4c4",
+                        "index": 3,
+                        "is_done": false
+                      }
+                    ]
+                  }
+                }
+              ],
+              "items_page": {
+                "cursor": null,
+                "items": [
+                  {
+                    "id": "9876543210",
+                    "name": "New pricing page",
+                    "updated_at": "__AGO_3h__",
+                    "group": { "id": "topics", "title": "This week" },
+                    "column_values": [
+                      {
+                        "id": "status",
+                        "text": "Working on it",
+                        "label": "Working on it",
+                        "index": 0,
+                        "is_done": false,
+                        "label_style": { "color": "#fdab3d", "border": "#e99729" }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9876543211",
+                    "name": "Migrate blog posts",
+                    "updated_at": "__AGO_1d__",
+                    "group": { "id": "topics", "title": "This week" },
+                    "column_values": [
+                      {
+                        "id": "status",
+                        "text": "Stuck",
+                        "label": "Stuck",
+                        "index": 2,
+                        "is_done": false,
+                        "label_style": { "color": "#df2f4a", "border": "#ce3048" }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9876543212",
+                    "name": "Hero illustration",
+                    "updated_at": "__AGO_2d__",
+                    "group": { "id": "topics", "title": "This week" },
+                    "column_values": [
+                      {
+                        "id": "status",
+                        "text": "Done",
+                        "label": "Done",
+                        "index": 1,
+                        "is_done": true,
+                        "label_style": { "color": "#00c875", "border": "#00b461" }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9876543213",
+                    "name": "Cookie banner copy",
+                    "updated_at": "__AGO_5d__",
+                    "group": { "id": "group_title", "title": "Next week" },
+                    "column_values": [
+                      {
+                        "id": "status",
+                        "text": null,
+                        "label": null,
+                        "index": null,
+                        "is_done": false,
+                        "label_style": null
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "account_id": 12345678
+      }
+    }
+  ]
+}

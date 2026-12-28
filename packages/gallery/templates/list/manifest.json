@@ -1,0 +1,9 @@
+{
+  "name": "Open issues",
+  "description": "The newest open issues of a GitHub repository.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/name)", "default": "vercel/next.js" }
+  },
+  "network": ["api.github.com"]
+}

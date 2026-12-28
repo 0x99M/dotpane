@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <span class="title">Code scanning triage</span>
+    <span id="summary"></span>
+  </header>
+  <div class="top">
+    <div class="levels" role="group" aria-label="Severity">
+      <button type="button" data-level="all" aria-pressed="true">All</button>
+      <button type="button" data-level="critical" aria-pressed="false">Critical</button>
+      <button type="button" data-level="high" aria-pressed="false">High</button>
+      <button type="button" data-level="medium" aria-pressed="false">Medium</button>
+      <button type="button" data-level="low" aria-pressed="false">Low</button>
+      <button type="button" data-level="other" aria-pressed="false">Other</button>
+    </div>
+    <figure class="trend">
+      <svg
+        id="chart"
+        viewBox="0 0 300 60"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Open alerts over 12 weeks, not loaded yet"
+      >
+        <path id="area" class="area" d=""></path>
+        <polyline id="line" class="line" points=""></polyline>
+      </svg>
+      <figcaption id="trend-note"></figcaption>
+    </figure>
+  </div>
+  <div id="repos" class="repos"></div>
+  <ol id="list" aria-label="Open alerts"></ol>
+  <p id="note" role="status"></p>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 4518,
+  "plan": "pro",
+  "summary": "Real-time departures from a Sydney or NSW stop: trains, metro, light rail, buses and ferries.",
+  "tags": ["transit", "sydney", "nsw", "australia", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks the Transport for NSW departure monitor for your stop, with your free key added by the server as a header."
+    },
+    {
+      "head": "Show.",
+      "text": "Each departure shows the line in its mode's colour, the destination and platform, with delays and cancellations marked."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and departed services drop off the list."
+    }
+  ]
+}

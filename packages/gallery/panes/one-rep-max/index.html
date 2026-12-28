@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <span class="title">One-rep max</span>
+    <span id="unitLabel"></span>
+  </header>
+  <div id="form" class="inputs">
+    <label>
+      <span>Weight</span>
+      <input id="weight" type="number" inputmode="decimal" min="1" max="2000" step="any" />
+    </label>
+    <label>
+      <span>Reps</span>
+      <input id="reps" type="number" inputmode="numeric" min="1" max="12" step="1" />
+    </label>
+  </div>
+  <div class="result">
+    <div id="max">--</div>
+    <div class="sub">Estimated one-rep max (Epley)</div>
+  </div>
+  <p id="other"></p>
+  <p class="note">An estimate from one set, not a tested lift.</p>
+</div>

@@ -1,0 +1,22 @@
+{
+  "order": 717,
+  "plan": "max",
+  "extends": "wakatime-coding",
+  "summary": "Your last 7 days of coding: a chart per day, your best day, and time by language, project or editor.",
+  "tags": ["wakatime", "coding", "time-tracking", "developer", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks WakaTime for your summaries of the last 7 days, today included, with your API key as a placeholder in the URL."
+    },
+    {
+      "head": "Chart.",
+      "text": "One bar per day with a dashed line at your daily average; the best day is in lime and named above the chart with the week's total."
+    },
+    {
+      "head": "Break down.",
+      "text": "Tabs add up the week by language, project or editor, with each one's time, share and a bar."
+    }
+  ]
+}

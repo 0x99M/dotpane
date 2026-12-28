@@ -1,0 +1,26 @@
+{
+  "name": "Four in a row arena",
+  "description": "Four in a row against a computer that looks ahead: four levels, boards from 6 by 5 to 9 by 7, undo and hints, with your record per level and recent games kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "board": {
+      "type": "select",
+      "label": "Board size (columns × rows)",
+      "options": ["6×5", "7×6", "8×7", "9×7"],
+      "default": "7×6"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

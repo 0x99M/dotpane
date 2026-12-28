@@ -1,0 +1,81 @@
+{
+  "storage": {
+    "inbox": {
+      "offset": 863449120,
+      "messages": [
+        {
+          "update": 863449119,
+          "id": 40,
+          "chat": 111222333,
+          "chatName": "Robin Lane",
+          "chatType": "private",
+          "from": "Robin Lane",
+          "date": 1794800000,
+          "text": "Is the shop open on Sunday?",
+          "edited": false
+        }
+      ]
+    }
+  },
+  "responses": [
+    {
+      "match": ["api.telegram.org/bot{{secrets.TELEGRAM_BOT_TOKEN}}/getUpdates?offset=863449120"],
+      "json": {
+        "ok": true,
+        "result": [
+          {
+            "update_id": 863449120,
+            "message": {
+              "message_id": 41,
+              "from": {
+                "id": 111222333,
+                "is_bot": false,
+                "first_name": "Robin",
+                "last_name": "Lane",
+                "username": "robinlane",
+                "language_code": "en"
+              },
+              "chat": {
+                "id": 111222333,
+                "first_name": "Robin",
+                "last_name": "Lane",
+                "username": "robinlane",
+                "type": "private"
+              },
+              "date": "__UNIX_AGO_40m__",
+              "text": "Never mind, found the hours on the site. Thanks!"
+            }
+          },
+          {
+            "update_id": 863449121,
+            "message": {
+              "message_id": 212,
+              "from": {
+                "id": 444555666,
+                "is_bot": false,
+                "first_name": "Sam",
+                "language_code": "de"
+              },
+              "chat": {
+                "id": -1001234567890,
+                "title": "Example Makers",
+                "type": "supergroup"
+              },
+              "date": "__UNIX_AGO_5m__",
+              "photo": [
+                {
+                  "file_id": "AgACAgQAAxkBAAIBEXAMPLE",
+                  "file_unique_id": "AQADEXAMPLE",
+                  "file_size": 1340,
+                  "width": 90,
+                  "height": 67
+                }
+              ],
+              "caption": "/order two more of these please"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

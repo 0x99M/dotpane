@@ -1,0 +1,15 @@
+{
+  "name": "Smoke zen",
+  "description": "Post-deploy smoke (TC-SMK-003): GitHub's zen through the proxy, with SMOKE_TOKEN injected.",
+  "size": {
+    "default": [4, 2]
+  },
+  "secrets": {
+    "SMOKE_TOKEN": {
+      "label": "Smoke token",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

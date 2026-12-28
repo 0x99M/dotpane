@@ -1,0 +1,26 @@
+{
+  "name": "YNAB budget board",
+  "description": "Your YNAB plan in one pane: overspent and underfunded categories flagged, what is left everywhere, six months of spending, every account with your net worth, and a form to add a transaction. Uses your own YNAB personal access token.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "plan": {
+      "type": "string",
+      "label": "Plan id (last-used picks the plan you opened last)",
+      "default": "last-used"
+    },
+    "view": {
+      "type": "select",
+      "label": "Tab at start",
+      "options": ["Budget", "Accounts", "Add"],
+      "default": "Budget"
+    }
+  },
+  "secrets": {
+    "YNAB_TOKEN": {
+      "label": "YNAB personal access token (Account settings → Developer settings)",
+      "hosts": ["api.ynab.com"],
+      "required": true
+    }
+  },
+  "network": ["api.ynab.com"]
+}

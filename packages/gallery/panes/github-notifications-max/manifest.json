@@ -1,0 +1,14 @@
+{
+  "name": "Notification triage",
+  "description": "Your unread GitHub notifications grouped by repository, filtered by reason or repository, with buttons to mark one notification or a whole repository as read.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub classic token with the notifications scope",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

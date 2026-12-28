@@ -1,0 +1,26 @@
+{
+  "order": 4013,
+  "plan": "max",
+  "extends": "cleaning-schedule",
+  "summary": "Cleaning by room with a freshness bar, a plan for the minutes you have, and eight weeks of history.",
+  "tags": ["cleaning", "home", "chores", "planner", "schedule", "history"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Rooms.",
+      "text": "Each room has a freshness bar: full just after its tasks are done, empty once they are all due. The least fresh room comes first."
+    },
+    {
+      "head": "Plan.",
+      "text": "Say how many minutes you have, and for whom. The pane picks the most overdue tasks that fit, so a short slot goes where it counts most."
+    },
+    {
+      "head": "People.",
+      "text": "A task can belong to one person from the pane settings, or to anyone. Each person's minutes over the last four weeks are added up."
+    },
+    {
+      "head": "History.",
+      "text": "A calendar of the last eight weeks shows how much was cleaned each day; recent entries can be undone. Kept in dash.storage."
+    }
+  ]
+}

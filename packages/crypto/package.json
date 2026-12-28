@@ -1,0 +1,18 @@
+{
+  "name": "@dotpane/crypto",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AES-256-GCM envelope encryption and KeyProvider (T-05).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,18 @@
+<div class="pane">
+  <div class="tiles" id="tiles"></div>
+  <div class="head">
+    <span id="readout">Monthly average and trend, ppm</span>
+    <div class="toggle" role="group" aria-label="Chart range">
+      <button type="button" data-range="all" aria-pressed="true">All</button>
+      <button type="button" data-range="10" aria-pressed="false">10 y</button>
+      <button type="button" data-range="2" aria-pressed="false">2 y</button>
+    </div>
+  </div>
+  <svg id="chart" role="img" aria-label="Monthly CO2 at Mauna Loa"></svg>
+  <div class="head">
+    <span>Growth each year, ppm</span>
+    <span id="decades"></span>
+  </div>
+  <svg id="growth" role="img" aria-label="Yearly CO2 growth"></svg>
+  <p id="status" role="status"></p>
+</div>

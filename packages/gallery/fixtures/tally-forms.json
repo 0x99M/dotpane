@@ -1,0 +1,142 @@
+{
+  "responses": [
+    {
+      "match": ["api.tally.so/forms?limit=100"],
+      "json": {
+        "items": [
+          {
+            "id": "wMDxQr",
+            "name": "Workshop sign-up",
+            "workspaceId": "mRq7Yb",
+            "status": "PUBLISHED",
+            "numberOfSubmissions": 86,
+            "isClosed": false,
+            "payments": [],
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-10-28T14:21:07.000Z"
+          },
+          {
+            "id": "3EKzVo",
+            "name": "Old feedback form",
+            "workspaceId": "mRq7Yb",
+            "status": "DRAFT",
+            "numberOfSubmissions": 4,
+            "isClosed": true,
+            "payments": [],
+            "createdAt": "2025-01-11T10:00:00.000Z",
+            "updatedAt": "2025-02-01T10:00:00.000Z"
+          }
+        ],
+        "page": 1,
+        "limit": 100,
+        "total": 2,
+        "hasMore": false
+      }
+    },
+    {
+      "match": ["api.tally.so/forms/wMDxQr/submissions"],
+      "json": {
+        "page": 1,
+        "limit": 10,
+        "hasMore": true,
+        "totalNumberOfSubmissionsPerFilter": { "all": 97, "completed": 86, "partial": 11 },
+        "questions": [
+          {
+            "id": "VPbqKX",
+            "type": "INPUT_TEXT",
+            "title": "Your name",
+            "isTitleModifiedByUser": false,
+            "formId": "wMDxQr",
+            "isDeleted": false,
+            "numberOfResponses": 86,
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-06-02T09:00:00.000Z",
+            "fields": [
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000001",
+                "type": "INPUT_TEXT",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000002",
+                "title": "Your name"
+              }
+            ]
+          },
+          {
+            "id": "Ap9Lqm",
+            "type": "INPUT_EMAIL",
+            "title": "Email",
+            "isTitleModifiedByUser": false,
+            "formId": "wMDxQr",
+            "isDeleted": false,
+            "numberOfResponses": 84,
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-06-02T09:00:00.000Z",
+            "fields": [
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000003",
+                "type": "INPUT_EMAIL",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000004",
+                "title": "Email"
+              }
+            ]
+          }
+        ],
+        "submissions": [
+          {
+            "id": "Lb7oQ2",
+            "formId": "wMDxQr",
+            "isCompleted": true,
+            "submittedAt": "__AGO_25m__",
+            "locale": null,
+            "responses": [
+              {
+                "id": "r1Wg8E",
+                "formId": "wMDxQr",
+                "questionId": "Ap9Lqm",
+                "respondentId": "Xj4kPa",
+                "submissionId": "Lb7oQ2",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000003",
+                "answer": "jane@example.com",
+                "formattedAnswer": "jane@example.com",
+                "createdAt": "__AGO_25m__",
+                "updatedAt": "__AGO_25m__"
+              },
+              {
+                "id": "r1Wg8D",
+                "formId": "wMDxQr",
+                "questionId": "VPbqKX",
+                "respondentId": "Xj4kPa",
+                "submissionId": "Lb7oQ2",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000003",
+                "answer": "Jane Doe",
+                "formattedAnswer": "Jane Doe",
+                "createdAt": "__AGO_25m__",
+                "updatedAt": "__AGO_25m__"
+              }
+            ]
+          },
+          {
+            "id": "Kq2mR9",
+            "formId": "wMDxQr",
+            "isCompleted": true,
+            "submittedAt": "__AGO_2d__",
+            "locale": "en",
+            "responses": [
+              {
+                "id": "r9Pz1A",
+                "formId": "wMDxQr",
+                "questionId": "VPbqKX",
+                "respondentId": "Yh2nQb",
+                "submissionId": "Kq2mR9",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000004",
+                "answer": "Omar Haddad",
+                "formattedAnswer": "Omar Haddad",
+                "createdAt": "__AGO_2d__",
+                "updatedAt": "__AGO_2d__"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

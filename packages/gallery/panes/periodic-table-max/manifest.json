@@ -1,0 +1,18 @@
+{
+  "name": "Periodic table",
+  "description": "The whole periodic table, coloured by family. Click any element for its weight, electrons, state, melting and boiling points, density and discovery year; pick out a family or search by name. Quiz mode asks for names, symbols or where an element sits, and keeps your score. Data from PubChem, built in; works offline.",
+  "size": { "default": [9, 6], "min": [6, 4] },
+  "props": {
+    "element": {
+      "type": "string",
+      "label": "Element to show first (name, symbol or number)",
+      "default": "Iron"
+    },
+    "quizRange": {
+      "type": "select",
+      "label": "Quiz on",
+      "options": ["First 36", "First 54", "All 118"],
+      "default": "First 36"
+    }
+  }
+}

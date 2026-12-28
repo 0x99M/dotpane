@@ -1,0 +1,26 @@
+{
+  "order": 905,
+  "plan": "max",
+  "extends": "hn-keyword-alerts",
+  "summary": "Watches Hacker News stories and comments for several keywords and counts what is new since you looked.",
+  "tags": ["news", "hacker-news", "alerts", "search", "monitoring"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Every 15 minutes the pane runs one HN Algolia search per keyword, up to four, over stories and comments. No key is needed."
+    },
+    {
+      "head": "Count.",
+      "text": "Each keyword shows a badge with the mentions that arrived since you last opened it. The first time, that is the last 24 hours."
+    },
+    {
+      "head": "Read.",
+      "text": "Open a keyword to see its mentions, new ones marked in lime. Comments show the words around the match, with a link to the comment."
+    },
+    {
+      "head": "Remember.",
+      "text": "What you have seen is kept in the pane's storage, so the counts survive a reload. Mark all seen clears every badge."
+    }
+  ]
+}

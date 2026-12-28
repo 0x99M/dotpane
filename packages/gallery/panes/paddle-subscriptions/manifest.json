@@ -1,0 +1,13 @@
+{
+  "name": "Paddle subscriptions",
+  "description": "How many Paddle subscriptions are active, and the next ones to renew with customer, plan, amount and date.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "PADDLE_KEY": {
+      "label": "Paddle API key with subscription and customer read access",
+      "hosts": ["api.paddle.com"],
+      "required": true
+    }
+  },
+  "network": ["api.paddle.com"]
+}

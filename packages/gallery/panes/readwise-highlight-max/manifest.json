@@ -1,0 +1,14 @@
+{
+  "name": "Readwise review",
+  "description": "Your Readwise daily review, one highlight at a time, your books by number of highlights, and a button to tag a highlight as a favorite.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "READWISE_TOKEN": {
+      "label": "Readwise access token (readwise.io/access_token)",
+      "hosts": ["readwise.io"],
+      "required": true
+    }
+  },
+  "network": ["readwise.io"]
+}

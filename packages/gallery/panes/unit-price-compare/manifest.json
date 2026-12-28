@@ -1,0 +1,37 @@
+{
+  "name": "Unit price",
+  "description": "Two or three packs with a price and a size, in grams, kilos, ounces, pounds, millilitres, litres, fluid ounces or items: see the price per unit of each and which is the best value.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "measure": {
+      "type": "select",
+      "label": "Show prices per",
+      "options": ["100 g or 100 ml", "kg or litre", "oz or fl oz", "lb or fl oz"],
+      "default": "100 g or 100 ml"
+    }
+  },
+  "network": []
+}

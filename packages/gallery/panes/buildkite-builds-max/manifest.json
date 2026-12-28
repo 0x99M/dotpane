@@ -1,0 +1,26 @@
+{
+  "name": "Buildkite health",
+  "description": "Buildkite across your pipelines over the last 100 builds: each pipeline's pass rate, median build time and a bar per build, the builds running or blocked now, and the failed builds with a button to rebuild them.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization slug (empty for your token's first organization)",
+      "default": ""
+    },
+    "pipelines": {
+      "type": "string[]",
+      "label": "Only these pipeline slugs (empty for all)",
+      "default": []
+    },
+    "branch": { "type": "string", "label": "Only this branch (empty for all)", "default": "" }
+  },
+  "secrets": {
+    "BUILDKITE_TOKEN": {
+      "label": "Buildkite token: read_builds, read_organizations, write_builds scopes",
+      "hosts": ["api.buildkite.com"],
+      "required": true
+    }
+  },
+  "network": ["api.buildkite.com"]
+}

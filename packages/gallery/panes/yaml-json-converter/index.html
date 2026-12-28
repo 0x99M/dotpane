@@ -1,0 +1,20 @@
+<div class="pane">
+  <div class="bar">
+    <span id="from" class="lang">YAML</span>
+    <button
+      id="swap"
+      type="button"
+      class="quiet"
+      title="Swap direction"
+      aria-label="Swap direction"
+    >
+      ⇄
+    </button>
+    <span id="to" class="lang">JSON</span>
+    <span class="grow"></span>
+    <button id="copy" type="button" class="primary">Copy</button>
+  </div>
+  <textarea id="input" spellcheck="false" aria-label="Input"></textarea>
+  <textarea id="output" spellcheck="false" readonly aria-label="Output"></textarea>
+  <p id="status" class="status" aria-live="polite"></p>
+</div>

@@ -1,0 +1,59 @@
+<div class="pane">
+  <header>
+    <div class="stat">
+      <span class="muted" id="who">Mercury · available</span>
+      <strong id="total" data-dash-private>–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">Money in</span>
+      <strong id="in" data-dash-private>–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">Money out</span>
+      <strong id="out" data-dash-private>–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted" id="netLabel">Net</span>
+      <strong id="net" data-dash-private>–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">Runway</span>
+      <strong id="runway" data-dash-private>–</strong>
+    </div>
+  </header>
+  <div class="body">
+    <section class="col">
+      <div class="bar">
+        <h3 id="chartTitle">Per week</h3>
+        <span class="legend"><i class="key in"></i>In <i class="key out"></i>Out</span>
+      </div>
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 400 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Money in and out per week"
+      ></svg>
+      <div class="dates">
+        <span id="from"></span><span id="peak" data-dash-private></span><span>This week</span>
+      </div>
+      <h3>Top payees</h3>
+      <ul id="payees" data-dash-private class="payees" aria-label="Top payees"></ul>
+    </section>
+    <section class="col">
+      <div class="bar">
+        <h3>Transactions</h3>
+        <input
+          id="search"
+          data-dash-private
+          type="search"
+          placeholder="Search"
+          aria-label="Search transactions"
+        />
+      </div>
+      <ul id="txs" data-dash-private class="list" aria-label="Transactions"></ul>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

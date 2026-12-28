@@ -1,0 +1,22 @@
+{
+  "order": 2007,
+  "plan": "max",
+  "extends": "hardcover-reading",
+  "summary": "Log pages on the books you're reading, track your reading goal's pace, and see your shelves.",
+  "tags": ["hardcover", "books", "reading", "goals"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane sends one GraphQL query to Hardcover with your token as a placeholder: books in progress, goals, shelf counts and your newest Want to Read books."
+    },
+    {
+      "head": "Log.",
+      "text": "Type the page you are on and Save to update that read on Hardcover. Finished, clicked twice, moves the book to your Read shelf."
+    },
+    {
+      "head": "Pace.",
+      "text": "Your current reading goal shows books or pages done, a mark for where you should be by today, and how far ahead or behind you are."
+    }
+  ]
+}

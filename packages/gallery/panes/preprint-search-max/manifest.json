@@ -1,0 +1,19 @@
+{
+  "name": "Preprint radar",
+  "description": "Several preprint searches side by side through Europe PMC: newest or most cited, filter by server, read abstracts in place, see who cites a preprint, follow an author and keep a saved list. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "queries": {
+      "type": "string[]",
+      "label": "Searches (up to 4)",
+      "default": ["single-cell sequencing", "CRISPR base editing", "long COVID"]
+    },
+    "sort": {
+      "type": "select",
+      "label": "Starting order",
+      "options": ["Newest first", "Most cited first"],
+      "default": "Newest first"
+    }
+  },
+  "network": ["www.ebi.ac.uk"]
+}

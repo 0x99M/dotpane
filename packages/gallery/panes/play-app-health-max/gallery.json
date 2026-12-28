@@ -1,0 +1,23 @@
+{
+  "order": 4927,
+  "plan": "max",
+  "extends": "play-app-health",
+  "summary": "An Android app's crash and not-responding rates from Google Play, with the latest day by app version.",
+  "note": "Needs a Google Cloud service account with the Google Play Developer Reporting API on. Invite its email in Play Console with “View app information” and store its JSON key file as the key. Play's figures are a day or two behind.",
+  "tags": ["google", "google-play", "android", "apps", "crashes", "releases"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Sign.",
+      "text": "On Dotpane's server, your service account's key file signs a request for a read-only Play reporting token that lasts an hour. The file never leaves Dotpane and never reaches the pane."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Play's reporting API which day its figures reach (kept for an hour), then for the 14 days up to it, and for that latest day again split by app version."
+    },
+    {
+      "head": "Compare.",
+      "text": "Under the two rates and the 14-day chart, a table lists the eight versions with the most users on the latest day, each with its crash rate, not-responding rate and users, so a bad release stands out."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Year at a glance",
+  "description": "Progress bars for the year, quarter, month and week, a dot for every day of the year, and your own goals with target dates, kept in pane storage.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "weekStart": {
+      "type": "select",
+      "label": "Weeks start on",
+      "options": ["Monday", "Sunday"],
+      "default": "Monday"
+    }
+  }
+}

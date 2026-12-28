@@ -1,0 +1,21 @@
+{
+  "order": 1614,
+  "plan": "pro",
+  "summary": "A cron expression in plain English, with the next five times it runs.",
+  "tags": ["developer", "cron", "schedule", "tools", "time"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "The pane splits the expression into minute, hour, day of month, month and weekday, and expands each field: lists, ranges, steps such as */15, and names such as MON or JAN."
+    },
+    {
+      "head": "Explain.",
+      "text": "It writes the schedule as a sentence. When both day fields are set, it runs on either one, as cron does."
+    },
+    {
+      "head": "Next.",
+      "text": "It walks forward from now, skipping days and hours that cannot match, to list the next five runs in your time zone. The expression is kept in dash.storage."
+    }
+  ]
+}

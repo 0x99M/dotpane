@@ -1,0 +1,22 @@
+{
+  "order": 709,
+  "plan": "max",
+  "extends": "trello-board",
+  "summary": "A Trello board as columns: move cards, tick off due dates, filter by member, label or week.",
+  "tags": ["trello", "kanban", "tasks", "productivity", "board"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 5 minutes the pane reads the board's open lists, cards, members and labels in one call, with your key and token as placeholders."
+    },
+    {
+      "head": "See.",
+      "text": "Cards sit in columns with their labels, members' initials and due date: red when late, lime when due within 7 days."
+    },
+    {
+      "head": "Act.",
+      "text": "The menu on a card moves it to another list, and the date button marks it done or not. Filter by member, label, overdue or due this week."
+    }
+  ]
+}

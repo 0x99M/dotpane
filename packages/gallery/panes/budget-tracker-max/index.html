@@ -1,0 +1,114 @@
+<div class="pane">
+  <header>
+    <div class="nav">
+      <button type="button" id="prev" aria-label="Previous month">‹</button>
+      <span id="month">This month</span>
+      <button type="button" id="next" aria-label="Next month">›</button>
+    </div>
+    <div role="tablist" aria-label="Views" id="tabs">
+      <button type="button" role="tab" data-tab="month" aria-selected="true">Month</button>
+      <button type="button" role="tab" data-tab="cats" aria-selected="false">Categories</button>
+      <button type="button" role="tab" data-tab="history" aria-selected="false">History</button>
+      <button type="button" role="tab" data-tab="recurring" aria-selected="false">Recurring</button>
+    </div>
+  </header>
+
+  <div class="summary">
+    <div><span id="left" data-dash-private>–</span> <span id="left-label">left to spend</span></div>
+    <div id="spent" data-dash-private></div>
+    <div
+      id="meter"
+      role="meter"
+      aria-label="Share of the budget spent"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <span id="fill"></span>
+    </div>
+  </div>
+
+  <section id="panel-month" role="tabpanel" aria-label="Month">
+    <form id="add">
+      <input id="date" type="date" aria-label="Date" required />
+      <input
+        id="amount"
+        type="number"
+        inputmode="decimal"
+        min="0.01"
+        step="0.01"
+        placeholder="Amount"
+        aria-label="Amount"
+        required
+      />
+      <select id="category" aria-label="Category"></select>
+      <input id="note" type="text" maxlength="60" placeholder="Note" aria-label="Note" />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="list" data-dash-private class="rows" aria-label="Expenses"></ul>
+    <p id="empty" class="muted" hidden>No expenses in this month.</p>
+    <div class="export">
+      <a id="csv-month" download="budget.csv" href="data:text/csv;charset=utf-8,"
+        >CSV for this month</a
+      >
+      <a id="csv-all" download="budget-all.csv" href="data:text/csv;charset=utf-8,"
+        >CSV for all months</a
+      >
+    </div>
+  </section>
+
+  <section id="panel-cats" role="tabpanel" aria-label="Categories" hidden>
+    <svg
+      id="donut"
+      data-dash-private
+      viewBox="0 0 120 120"
+      role="img"
+      aria-label="Spending by category"
+    ></svg>
+    <ul id="cats" data-dash-private class="rows"></ul>
+  </section>
+
+  <section id="panel-history" role="tabpanel" aria-label="History" hidden>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 360 130"
+      role="img"
+      aria-label="Spending in the last 12 months"
+    ></svg>
+    <ul id="months" class="rows"></ul>
+  </section>
+
+  <section id="panel-recurring" role="tabpanel" aria-label="Recurring" hidden>
+    <form id="add-recurring">
+      <label class="day"
+        >Day
+        <input
+          id="r-day"
+          type="number"
+          min="1"
+          max="28"
+          value="1"
+          aria-label="Day of the month"
+          required
+      /></label>
+      <input
+        id="r-amount"
+        type="number"
+        inputmode="decimal"
+        min="0.01"
+        step="0.01"
+        placeholder="Amount"
+        aria-label="Amount"
+        required
+      />
+      <select id="r-category" aria-label="Category"></select>
+      <input id="r-note" type="text" maxlength="60" placeholder="Note" aria-label="Note" />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="recurring" data-dash-private class="rows" aria-label="Recurring expenses"></ul>
+    <p class="muted">
+      Each one is added to the month on its day (1–28) the next time the pane is open.
+    </p>
+  </section>
+  <p id="status" role="status"></p>
+</div>

@@ -1,0 +1,31 @@
+{
+  "name": "Net worth history",
+  "description": "Your accounts by category, what you own and what you owe, with each month's totals kept as you update them: a chart of net worth, assets and debts over the months, the change this month and over a year, a breakdown by category and a CSV of every month. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

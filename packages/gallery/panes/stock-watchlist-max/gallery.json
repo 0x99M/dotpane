@@ -1,0 +1,26 @@
+{
+  "order": 809,
+  "plan": "max",
+  "extends": "stock-watchlist",
+  "summary": "Stocks with sparklines, your shares in each, their value and gain or loss.",
+  "tags": ["stocks", "finance", "markets", "finnhub", "alpha-vantage", "watchlist", "sparkline"],
+  "refresh": "Every 15 minutes in market hours",
+  "steps": [
+    {
+      "head": "Quote.",
+      "text": "Finnhub's quote endpoint gives each symbol's price and today's change, every 15 minutes while the US market is open and hourly otherwise."
+    },
+    {
+      "head": "Trend.",
+      "text": "Alpha Vantage's daily closes draw a 30-day sparkline per symbol. They are kept in dash.storage and asked once a day per symbol, inside the free 25 calls a day."
+    },
+    {
+      "head": "Hold.",
+      "text": "Enter the shares you own and what you paid for each. The pane shows each holding's value and gain or loss, and the totals."
+    },
+    {
+      "head": "Sort.",
+      "text": "Keep your own order, or sort by today's change or by value."
+    }
+  ]
+}

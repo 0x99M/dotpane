@@ -1,0 +1,22 @@
+{
+  "order": 4713,
+  "plan": "max",
+  "extends": "cleveland-art",
+  "summary": "Search the Cleveland Museum of Art by department, see what is on view, and plan a visit by gallery.",
+  "tags": ["art", "museum", "cleveland", "culture", "search", "visit"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Type words, pick a department and keep On view to see only works in the galleries now. One call to the museum's keyless Open Access API returns up to 40 works, cached for an hour."
+    },
+    {
+      "head": "Read.",
+      "text": "Select a work for its artist, date, culture, technique, gallery, \"did you know\" fact and description, with a link to its page."
+    },
+    {
+      "head": "Plan.",
+      "text": "Add works to the visit list in the pane's storage, up to 40. It sorts them by gallery number for a walk through the museum and marks those not on view."
+    }
+  ]
+}

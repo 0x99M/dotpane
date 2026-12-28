@@ -1,0 +1,14 @@
+{
+  "name": "Fasting log",
+  "description": "A fasting timer with a log: start now or at an earlier time, change the start while you fast, and keep every finished window. See the last 14 fasts against your goal, your average, goals met this week and month, and your streak. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "hours": {
+      "type": "number",
+      "label": "Starting goal in hours (you can change it in the pane)",
+      "default": 16,
+      "min": 1,
+      "max": 72
+    }
+  }
+}

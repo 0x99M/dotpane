@@ -1,0 +1,16 @@
+{
+  "name": "Cal.com bookings",
+  "description": "Your upcoming Cal.com bookings: when, what, with whom and where.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": { "type": "number", "label": "Bookings to show", "default": 8, "min": 1, "max": 20 }
+  },
+  "secrets": {
+    "CAL_KEY": {
+      "label": "Cal.com API key (starts with cal_)",
+      "hosts": ["api.cal.com"],
+      "required": true
+    }
+  },
+  "network": ["api.cal.com"]
+}

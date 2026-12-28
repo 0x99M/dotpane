@@ -1,0 +1,46 @@
+{
+  "name": "US inflation breakdown",
+  "description": "US CPI-U inflation from the Bureau of Labor Statistics: up to 10 years of the 12-month rate charted against any of 17 categories (groceries, gasoline, rent, used cars and more), all ranked by their latest rate. Uses your free BLS API key. BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "years": {
+      "type": "select",
+      "label": "Years in the chart",
+      "options": ["2 years", "5 years", "10 years"],
+      "default": "5 years"
+    },
+    "compare": {
+      "type": "select",
+      "label": "Category to chart first",
+      "options": [
+        "Core",
+        "Food",
+        "Groceries",
+        "Eating out",
+        "Energy",
+        "Gasoline",
+        "Electricity",
+        "Piped gas",
+        "Shelter",
+        "Rent",
+        "Owners’ equivalent rent",
+        "New vehicles",
+        "Used cars and trucks",
+        "Transportation services",
+        "Medical care",
+        "Apparel",
+        "Recreation"
+      ],
+      "default": "Core"
+    }
+  },
+  "secrets": {
+    "BLS_KEY": {
+      "label": "BLS Public Data API registration key (free at bls.gov)",
+      "hosts": ["api.bls.gov"],
+      "required": true,
+      "in": "body"
+    }
+  },
+  "network": ["api.bls.gov"]
+}

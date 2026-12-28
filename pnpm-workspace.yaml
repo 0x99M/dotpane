@@ -1,0 +1,20 @@
+packages:
+  - apps/*
+  - packages/*
+  - tooling/*
+
+# Dependency install scripts are denied unless listed true here (pnpm fails CI installs otherwise).
+# All current ones are dev-only and work without their scripts:
+allowBuilds:
+  esbuild: false # via drizzle-kit; the platform binary ships as an optional dependency
+  protobufjs: false # via testcontainers; postinstall is only a version check
+  ssh2: false # via testcontainers; optional native crypto addon, falls back to pure JS
+  cpu-features: false # via ssh2; optional native helper
+
+# Security overrides for transitive dependencies (docs/DEPENDENCIES.md). Remove each once the
+# parent package ships the fixed version.
+overrides:
+  # monaco-editor 0.57.0 pins 3.4.15 (GHSA-cg2g-xh64-v4q7 critical, GHSA-mrv2-3pqr-j5jr high and
+  # three low; 3.4.17 fixed those). 3.5.1 also fixes GHSA-hrxw-jjj6-2g2j (high) and a moderate one
+  # fixed in 3.4.18; there is no further 3.4 release. Monaco uses it to sanitize hover markdown.
+  dompurify: 3.5.1

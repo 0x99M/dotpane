@@ -1,0 +1,13 @@
+{
+  "name": "DigitalOcean droplets",
+  "description": "Your DigitalOcean droplets: whether each is running, its region, size and public address, and what they cost a month together.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "DO_TOKEN": {
+      "label": "DigitalOcean API token with droplet read access",
+      "hosts": ["api.digitalocean.com"],
+      "required": true
+    }
+  },
+  "network": ["api.digitalocean.com"]
+}

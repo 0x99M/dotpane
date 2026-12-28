@@ -1,0 +1,34 @@
+{
+  "name": "Ethereum gas planner",
+  "description": "Ethereum gas prices from Etherscan with what common actions cost in dollars at slow, standard and fast, a chart of the prices it has seen over the last hours, and the cheapest moment so far. Uses your own free Etherscan API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "hours": {
+      "type": "select",
+      "label": "Hours in the chart",
+      "options": ["6 hours", "24 hours", "48 hours"],
+      "default": "24 hours"
+    },
+    "customGas": {
+      "type": "number",
+      "label": "Gas units of your own action (0 to hide)",
+      "default": 0,
+      "min": 0,
+      "max": 30000000
+    },
+    "customName": {
+      "type": "string",
+      "label": "Name of your own action",
+      "default": "My contract call"
+    }
+  },
+  "secrets": {
+    "ETHERSCAN_KEY": {
+      "label": "Etherscan API key (free at etherscan.io)",
+      "hosts": ["api.etherscan.io"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.etherscan.io"]
+}

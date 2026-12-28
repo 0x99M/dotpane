@@ -1,0 +1,26 @@
+{
+  "order": 1505,
+  "plan": "max",
+  "extends": "monday-board",
+  "summary": "Work a monday.com board by group or status: change any item's status and add new items.",
+  "tags": ["monday", "boards", "tasks", "productivity", "project-management", "kanban"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GraphQL call reads the board's groups, its status column with every label, and up to 200 items, with your API token."
+    },
+    {
+      "head": "Two views.",
+      "text": "Groups shows each board group as a section; Status regroups the same items by status label, done labels last, each with its share of the board."
+    },
+    {
+      "head": "Move.",
+      "text": "Every item has a status menu. Pick a label and the pane sends change_simple_column_value, then reads the board again."
+    },
+    {
+      "head": "Add.",
+      "text": "Type a name, pick a group and press Add: the pane calls create_item and the new item shows up in its group."
+    }
+  ]
+}

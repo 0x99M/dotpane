@@ -1,0 +1,26 @@
+{
+  "order": 213,
+  "plan": "max",
+  "extends": "tally-counter",
+  "summary": "Several counters with daily totals, a 30-day chart and the best day.",
+  "tags": ["counter", "tally", "personal", "tracking", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Keep up to eight counters, each with its own + and − buttons. Add one with the field under the list."
+    },
+    {
+      "head": "Days.",
+      "text": "Every press is also added to that day's total, so you see how many today, this week, and on average per day."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a counter to see its last 30 days as bars, today in lime, with the best day of the last 90."
+    },
+    {
+      "head": "Save.",
+      "text": "Counts and 90 days of totals are kept in one dash.storage value, saved a second after the last press."
+    }
+  ]
+}

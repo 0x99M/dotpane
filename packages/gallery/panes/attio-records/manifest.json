@@ -1,0 +1,21 @@
+{
+  "name": "Attio records",
+  "description": "The newest records of an Attio object (companies, people or deals), with the detail that matters for each: a domain, an email, or a stage and value.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "object": {
+      "type": "select",
+      "label": "Object",
+      "options": ["companies", "people", "deals"],
+      "default": "companies"
+    }
+  },
+  "secrets": {
+    "ATTIO_TOKEN": {
+      "label": "Attio API key with record read and object configuration read scopes",
+      "hosts": ["api.attio.com"],
+      "required": true
+    }
+  },
+  "network": ["api.attio.com"]
+}

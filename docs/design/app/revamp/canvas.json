@@ -1,0 +1,1370 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-24T07:20:00Z"
+ },
+ "title": "Dotpane app redesign",
+ "launch": {
+  "view": "canvas",
+  "page": "public-canvas"
+ },
+ "pages": [
+  {
+   "id": "side-menu",
+   "name": "3 · Side menu"
+  },
+  {
+   "id": "top-bar",
+   "name": "4 · Canvas"
+  },
+  {
+   "id": "add-pane",
+   "name": "5 · Add pane"
+  },
+  {
+   "id": "canvas-settings",
+   "name": "6 · Canvas settings"
+  },
+  {
+   "id": "tv-mode",
+   "name": "8 · TV mode"
+  },
+  {
+   "id": "board",
+   "name": "9 · Board"
+  },
+  {
+   "id": "my-panes",
+   "name": "10 · My panes"
+  },
+  {
+   "id": "editor",
+   "name": "11 · Pane editor"
+  },
+  {
+   "id": "gallery",
+   "name": "12 · Gallery"
+  },
+  {
+   "id": "market",
+   "name": "13 · Marketplace"
+  },
+  {
+   "id": "keys",
+   "name": "14 · Keys"
+  },
+  {
+   "id": "usage",
+   "name": "15 · Usage"
+  },
+  {
+   "id": "invite",
+   "name": "16 · Invite friends"
+  },
+  {
+   "id": "settings",
+   "name": "17 · Account"
+  },
+  {
+   "id": "studio",
+   "name": "19 · Seller studio"
+  },
+  {
+   "id": "shared",
+   "name": "20 · Shared with you"
+  },
+  {
+   "id": "last",
+   "name": "21 · The last screens"
+  },
+  {
+   "id": "first-run",
+   "name": "23 · First canvas"
+  },
+  {
+   "id": "add-pane-cards",
+   "name": "24 · Add pane, in cards"
+  },
+  {
+   "id": "pane-options",
+   "name": "25 · A pane's options"
+  },
+  {
+   "id": "canvas-settings-2",
+   "name": "26 · Canvas settings, again"
+  },
+  {
+   "id": "new-canvas",
+   "name": "27 · New canvas"
+  },
+  {
+   "id": "share-steady",
+   "name": "28 · Share"
+  },
+  {
+   "id": "run-version",
+   "name": "29 · Run the new version?"
+  },
+  {
+   "id": "my-panes-dialogs",
+   "name": "30 · My panes and editor dialogs"
+  },
+  {
+   "id": "keys-dialogs",
+   "name": "31 · Keys dialogs"
+  },
+  {
+   "id": "add-key",
+   "name": "32 · Add a key, step 1"
+  },
+  {
+   "id": "market-dialogs",
+   "name": "33 · Marketplace dialogs"
+  },
+  {
+   "id": "last-dialogs",
+   "name": "34 · The last dialogs"
+  },
+  {
+   "id": "onboarding",
+   "name": "35 · Onboarding"
+  },
+  {
+   "id": "edit-mode",
+   "name": "36 · Edit mode"
+  },
+  {
+   "id": "empty-states",
+   "name": "37 · Empty states"
+  },
+  {
+   "id": "top-bar-gone",
+   "name": "38 · Canvas without a top bar"
+  },
+  {
+   "id": "public-canvas",
+   "name": "39 · The public canvas"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Side menu, open (try the buttons)",
+   "page": "side-menu",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SidebarCollapsed.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Side menu, collapsed",
+   "page": "side-menu",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SidebarAccount.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "Account menu, open",
+   "page": "side-menu",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SidebarPhone.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 390,
+   "h": 844,
+   "title": "Phone, menu open",
+   "page": "side-menu",
+   "is_interactive": true
+  },
+  "TopBarA.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1240,
+   "h": 1010,
+   "title": "A · Slim toolbar (chosen)",
+   "page": "top-bar"
+  },
+  "TopBarB.dc.html": {
+   "x": 1320,
+   "y": 0,
+   "w": 1240,
+   "h": 1010,
+   "title": "B · Editing is its own mode (not chosen)",
+   "page": "top-bar"
+  },
+  "Panes.dc.html": {
+   "x": 0,
+   "y": 1130,
+   "w": 1240,
+   "h": 990,
+   "title": "Panes without a name bar",
+   "page": "top-bar"
+  },
+  "PaneDialog.dc.html": {
+   "x": 1320,
+   "y": 1130,
+   "w": 1240,
+   "h": 900,
+   "title": "Editing: clicking a pane opens its options",
+   "page": "top-bar"
+  },
+  "ViewBar1.dc.html": {
+   "x": 0,
+   "y": 2240,
+   "w": 1680,
+   "h": 760,
+   "title": "Viewing, option 1 · Quiet header (chosen)",
+   "page": "top-bar"
+  },
+  "ViewBar2.dc.html": {
+   "x": 1760,
+   "y": 2240,
+   "w": 1680,
+   "h": 760,
+   "title": "Viewing, option 2 · Floating dock (not chosen)",
+   "page": "top-bar"
+  },
+  "AddPane.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1240,
+   "h": 860,
+   "title": "Add pane: browse on the left, set up and add on the right",
+   "page": "add-pane"
+  },
+  "CanvasSettings.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1240,
+   "h": 960,
+   "title": "Canvas settings (try the grid buttons)",
+   "page": "canvas-settings",
+   "is_interactive": true
+  },
+  "TvMode.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1760,
+   "h": 600,
+   "title": "TV mode: fills the screen, quieter controls, a night background",
+   "page": "tv-mode"
+  },
+  "Board.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1720,
+   "h": 920,
+   "title": "Board: one dock at the bottom, and a phone view that works",
+   "page": "board"
+  },
+  "MyPanes.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 900,
+   "title": "My panes: a searchable list, with a real phone view",
+   "page": "my-panes"
+  },
+  "Editor.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 900,
+   "title": "Pane editor: code and preview side by side, the rest tucked away",
+   "page": "editor"
+  },
+  "Gallery.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 900,
+   "title": "Gallery: real pictures of the panes, filters on the left",
+   "page": "gallery"
+  },
+  "GalleryPane.dc.html": {
+   "x": 1780,
+   "y": 0,
+   "w": 1270,
+   "h": 900,
+   "title": "One pane's page: its picture, and setup in place",
+   "page": "gallery"
+  },
+  "Market.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 1130,
+   "title": "Marketplace: a storefront with pictures",
+   "page": "market"
+  },
+  "MarketPane.dc.html": {
+   "x": 1780,
+   "y": 0,
+   "w": 1270,
+   "h": 1130,
+   "title": "One pane's page: pictures, how buying works, what you can trust",
+   "page": "market"
+  },
+  "Keys.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 960,
+   "title": "Keys: one card per service, what uses it, and how it stays safe",
+   "page": "keys"
+  },
+  "KeysDialogs.dc.html": {
+   "x": 0,
+   "y": 1080,
+   "w": 2040,
+   "h": 800,
+   "title": "Adding a key in two steps, and deleting one",
+   "page": "keys"
+  },
+  "Usage.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 960,
+   "title": "Usage: how much is left, which panes use it, what failed",
+   "page": "usage"
+  },
+  "Invite.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 960,
+   "title": "Invite friends: the link, your progress to a free month, who you invited",
+   "page": "invite"
+  },
+  "Settings.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 1540,
+   "title": "Account becomes Settings: sections on the left, one thing at a time",
+   "page": "settings"
+  },
+  "SettingsSections.dc.html": {
+   "x": 1780,
+   "y": 0,
+   "w": 1270,
+   "h": 2110,
+   "title": "Settings: Alerts, AI agents, People and groups",
+   "page": "settings"
+  },
+  "Studio.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 1000,
+   "title": "Seller studio: listings with pictures, what to do next, a phone view that fits",
+   "page": "studio"
+  },
+  "StudioKeys.dc.html": {
+   "x": 1780,
+   "y": 0,
+   "w": 1270,
+   "h": 1930,
+   "title": "Seller studio: license keys, the keys dialog, your profile",
+   "page": "studio"
+  },
+  "ListingForm.dc.html": {
+   "x": 0,
+   "y": 1120,
+   "w": 1700,
+   "h": 1460,
+   "title": "The listing form in three steps, with what buyers see beside it",
+   "page": "studio"
+  },
+  "Shared.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 1090,
+   "title": "Shared with you: who it is from, what it needs, one clear action",
+   "page": "shared"
+  },
+  "SharedCanvas.dc.html": {
+   "x": 0,
+   "y": 1210,
+   "w": 1700,
+   "h": 1970,
+   "title": "Looking at a shared canvas: signed in, by link, and when something is in the way",
+   "page": "shared"
+  },
+  "SellerPage.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1700,
+   "h": 930,
+   "title": "A seller's public page: who they are, their panes with pictures",
+   "page": "last"
+  },
+  "SmallScreens.dc.html": {
+   "x": 0,
+   "y": 1050,
+   "w": 1700,
+   "h": 880,
+   "title": "Allowing an AI agent, New pane, a missing page",
+   "page": "last"
+  },
+  "FirstRun.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · Name it, pick a kind, see it (chosen; type a name, switch the kind)",
+   "page": "first-run",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "FirstRunBoard.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · with Board chosen",
+   "page": "first-run",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "FirstRunPhone.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 390,
+   "h": 1360,
+   "title": "A · on a phone",
+   "page": "first-run",
+   "is_interactive": true
+  },
+  "FirstRunB.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Three ways to start (not chosen)",
+   "page": "first-run",
+   "expand": "fill"
+  },
+  "FirstRunToday.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was, for comparison",
+   "page": "first-run",
+   "expand": "fill"
+  },
+  "AddPaneCards.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 900,
+   "title": "A · Cards beside counted categories (chosen)",
+   "page": "add-pane-cards"
+  },
+  "AddPaneCardsChosen.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 1360,
+   "h": 900,
+   "title": "A · a pane chosen: its setup opens on the right",
+   "page": "add-pane-cards"
+  },
+  "AddPaneCardsPhone.dc.html": {
+   "x": 2880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · on a phone",
+   "page": "add-pane-cards"
+  },
+  "AddPaneStart.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1360,
+   "h": 900,
+   "title": "B · A start page: your panes, then the Gallery by category (not chosen)",
+   "page": "add-pane-cards"
+  },
+  "AddPaneStartTopic.dc.html": {
+   "x": 1440,
+   "y": 1020,
+   "w": 1360,
+   "h": 900,
+   "title": "B · a category opened",
+   "page": "add-pane-cards"
+  },
+  "AddPaneToday.dc.html": {
+   "x": 0,
+   "y": 2040,
+   "w": 1360,
+   "h": 900,
+   "title": "As it was, for comparison",
+   "page": "add-pane-cards"
+  },
+  "PaneOptionsSheet.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "B · A sheet at the side: the pane stays in view while it changes (not chosen)",
+   "page": "pane-options"
+  },
+  "PaneOptionsDialog.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · The dialog stays in the middle, put in order (chosen)",
+   "page": "pane-options"
+  },
+  "PaneOptionsPhone.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Either one, on a phone",
+   "page": "pane-options"
+  },
+  "PaneOptionsToday.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was, for comparison",
+   "page": "pane-options"
+  },
+  "CanvasSettingsCompact.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · One column, made compact, the buttons always in view (chosen)",
+   "page": "canvas-settings-2"
+  },
+  "CanvasSettingsCompactOther.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · with an exact number of columns",
+   "page": "canvas-settings-2"
+  },
+  "CanvasSettingsCompactPhone.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · on a phone",
+   "page": "canvas-settings-2"
+  },
+  "CanvasSettingsWide.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Wide, with your own canvas drawn on the grid (not chosen)",
+   "page": "canvas-settings-2"
+  },
+  "CanvasSettingsToday.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was: Cancel and Save were below the window",
+   "page": "canvas-settings-2"
+  },
+  "NewCanvasFramed.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · The same small dialog, in the frame the others now have (chosen)",
+   "page": "new-canvas"
+  },
+  "NewCanvasFramedPhone.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · on a phone",
+   "page": "new-canvas"
+  },
+  "NewCanvasSample.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Wide, with the first-canvas page's sample beside the form (not chosen)",
+   "page": "new-canvas"
+  },
+  "NewCanvasToday.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was, for comparison",
+   "page": "new-canvas"
+  },
+  "ShareSteadyPicture.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · One steady frame: Picture (chosen)",
+   "page": "share-steady"
+  },
+  "ShareSteadyPeople.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · People, on Max",
+   "page": "share-steady"
+  },
+  "ShareSteadyLink.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · Link, once it is made",
+   "page": "share-steady"
+  },
+  "ShareSteadyPhone.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · on a phone",
+   "page": "share-steady"
+  },
+  "ShareChooser.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Start with a choice, then a dialog the size of its job (not chosen)",
+   "page": "share-steady"
+  },
+  "ShareTodayPicture.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was: Picture filled the window",
+   "page": "share-steady"
+  },
+  "ShareTodayLink.dc.html": {
+   "x": 3040,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was: Link was a wide strip with one button",
+   "page": "share-steady"
+  },
+  "RunVersionGlance.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · What it adds, at a glance (chosen)",
+   "page": "run-version"
+  },
+  "RunVersionGlanceNothing.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · when the new version adds nothing",
+   "page": "run-version"
+  },
+  "RunVersionFramed.dc.html": {
+   "x": 0,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "B · Today's words in the shared frame, with a way to the editor (not chosen)",
+   "page": "run-version"
+  },
+  "RunVersionToday.dc.html": {
+   "x": 1520,
+   "y": 1020,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was (drawn from the code, not a screenshot)",
+   "page": "run-version"
+  },
+  "GroupNewPane.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "New pane: the shared frame only",
+   "page": "my-panes-dialogs"
+  },
+  "GroupAddToCanvas.dc.html": {
+   "x": 840,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Add to a canvas: the pane in the title, each canvas with its kind",
+   "page": "my-panes-dialogs"
+  },
+  "GroupRename.dc.html": {
+   "x": 1680,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Rename pane: says which pane",
+   "page": "my-panes-dialogs"
+  },
+  "GroupDelete.dc.html": {
+   "x": 2520,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Delete a pane: says which pane and its version",
+   "page": "my-panes-dialogs"
+  },
+  "GroupExport.dc.html": {
+   "x": 0,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Export panes: rows with a tile, and how many are chosen",
+   "page": "my-panes-dialogs"
+  },
+  "GroupImport.dc.html": {
+   "x": 840,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Import panes: a proper place to choose the file",
+   "page": "my-panes-dialogs"
+  },
+  "GroupVersions.dc.html": {
+   "x": 1680,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Versions: the latest marked",
+   "page": "my-panes-dialogs"
+  },
+  "KeysAddStep1.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Add a key, step 1: the first proposal (replaced by page 32)",
+   "page": "keys-dialogs"
+  },
+  "KeysAddStep2.dc.html": {
+   "x": 840,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Add a key, step 2: the service's tile and the step in the title row",
+   "page": "keys-dialogs"
+  },
+  "KeysReplace.dc.html": {
+   "x": 1680,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Replace (and Change) a key: which key, in the title row",
+   "page": "keys-dialogs"
+  },
+  "KeysDelete.dc.html": {
+   "x": 2520,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Delete a key: which key, in the title row",
+   "page": "keys-dialogs"
+  },
+  "AddKeyBrowse.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1240,
+   "h": 860,
+   "title": "A · Choose a service and see what its key runs (chosen)",
+   "page": "add-key"
+  },
+  "AddKeyBrowsePhone.dc.html": {
+   "x": 1320,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "A · on a phone: a service opens in place",
+   "page": "add-key"
+  },
+  "AddKeyOneScreen.dc.html": {
+   "x": 0,
+   "y": 980,
+   "w": 1240,
+   "h": 860,
+   "title": "B · One screen: pick the service and paste the key together (not chosen)",
+   "page": "add-key"
+  },
+  "AddKeyToday.dc.html": {
+   "x": 1320,
+   "y": 980,
+   "w": 1440,
+   "h": 900,
+   "title": "As it was, for comparison",
+   "page": "add-key"
+  },
+  "MarketAdd.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Add a free pane: the pane and its seller in the title row",
+   "page": "market-dialogs"
+  },
+  "MarketAdded.dc.html": {
+   "x": 840,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Added: said in lime, with “Open it” as a button",
+   "page": "market-dialogs"
+  },
+  "MarketRedeem1.dc.html": {
+   "x": 1680,
+   "y": 0,
+   "w": 760,
+   "h": 640,
+   "title": "Redeem a key, step 1: the steps shown, a larger field for the key",
+   "page": "market-dialogs"
+  },
+  "MarketRedeem2.dc.html": {
+   "x": 0,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Redeem a key, step 2: the pane in the title row",
+   "page": "market-dialogs"
+  },
+  "MarketLeave.dc.html": {
+   "x": 840,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Leaving for the seller’s store: the address made large",
+   "page": "market-dialogs"
+  },
+  "MarketReport.dc.html": {
+   "x": 1680,
+   "y": 760,
+   "w": 760,
+   "h": 640,
+   "title": "Report a pane: which pane, in the title row",
+   "page": "market-dialogs"
+  },
+  "LastPublish.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Publish a listing: which listing, in the title row",
+   "page": "last-dialogs"
+  },
+  "LastKeysMade.dc.html": {
+   "x": 840,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "The keys just made: the warning in amber, Download as the one lime button",
+   "page": "last-dialogs"
+  },
+  "LastConfirm.dc.html": {
+   "x": 1680,
+   "y": 0,
+   "w": 760,
+   "h": 700,
+   "title": "Every confirmation takes this shape (here: Remove a listing)",
+   "page": "last-dialogs"
+  },
+  "LastDeleteAccount.dc.html": {
+   "x": 0,
+   "y": 820,
+   "w": 760,
+   "h": 700,
+   "title": "Delete your account: what is lost, in red",
+   "page": "last-dialogs"
+  },
+  "LastNewGroup.dc.html": {
+   "x": 840,
+   "y": 820,
+   "w": 760,
+   "h": 700,
+   "title": "New group: the shared frame only",
+   "page": "last-dialogs"
+  },
+  "OnboardPick.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Step 2 of 2 · Pick your first panes (step 1 is today’s first-canvas page)",
+   "page": "onboarding",
+   "expand": "fill"
+  },
+  "OnboardCanvas.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Then the canvas opens with them, and a card says what to try next",
+   "page": "onboarding",
+   "expand": "fill"
+  },
+  "EditSelect.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "1 · Click a pane: its tools come to it (size, Duplicate, Options, Remove)",
+   "page": "edit-mode",
+   "expand": "fill"
+  },
+  "EditMove.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "2 · Moving: where it will land, and the edges it lines up with",
+   "page": "edit-mode",
+   "expand": "fill"
+  },
+  "EditDraw.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "3 · Drag on empty dots to draw a place, then pick the pane for it",
+   "page": "edit-mode",
+   "expand": "fill"
+  },
+  "EmptyPanes.dc.html": {
+   "page": "empty-states",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "My panes with no panes: a paid plan (Max shown) · built",
+   "expand": "fill"
+  },
+  "EmptyPanesFree.dc.html": {
+   "page": "empty-states",
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "My panes with no panes: Free · built",
+   "expand": "fill"
+  },
+  "EmptyMarket.dc.html": {
+   "page": "empty-states",
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "The Marketplace with no listings · built",
+   "expand": "fill"
+  },
+  "TopBarToday.dc.html": {
+   "page": "top-bar-gone",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Today: a bar across the top",
+   "expand": "fill"
+  },
+  "TopBarCorner.dc.html": {
+   "page": "top-bar-gone",
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "A · A pill floating in the corner (Miro, tldraw) · not chosen",
+   "expand": "fill"
+  },
+  "TopBarCornerEdit.dc.html": {
+   "page": "top-bar-gone",
+   "x": 1520,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "A in Edit mode · not chosen",
+   "expand": "fill"
+  },
+  "TopBarDock.dc.html": {
+   "page": "top-bar-gone",
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "B · A dock at the bottom (Figma) · not chosen",
+   "expand": "fill"
+  },
+  "TopBarRail.dc.html": {
+   "page": "top-bar-gone",
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "C · In the side menu, nothing floating · built for dashboards",
+   "expand": "fill"
+  },
+  "WallVisitor.dc.html": {
+   "page": "public-canvas",
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1650,
+   "title": "1 · The visitor’s page: today’s wall, and every pane listed under it",
+   "expand": "fill"
+  },
+  "WallCategory.dc.html": {
+   "page": "public-canvas",
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1350,
+   "title": "2 · A category picked: the others fade, nothing moves",
+   "expand": "fill"
+  },
+  "WallOpened.dc.html": {
+   "page": "public-canvas",
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "3 · A pane opened",
+   "expand": "fill"
+  },
+  "WallExport.dc.html": {
+   "page": "public-canvas",
+   "x": 3040,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "6 · Saving a picture, with your pane in focus",
+   "expand": "fill"
+  },
+  "WallMaker.dc.html": {
+   "page": "public-canvas",
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "4 · Making your pane, in the app",
+   "expand": "fill"
+  },
+  "WallStates.dc.html": {
+   "page": "public-canvas",
+   "x": 4560,
+   "y": 1000,
+   "w": 1100,
+   "h": 640,
+   "title": "5 · Where your pane stands: four states",
+   "expand": "fill"
+  },
+  "WallPhone.dc.html": {
+   "page": "public-canvas",
+   "x": 6080,
+   "y": 0,
+   "w": 390,
+   "h": 1290,
+   "title": "7 · On a phone",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "SidebarCollapsed.dc.html",
+  "SidebarAccount.dc.html",
+  "SidebarPhone.dc.html",
+  "TopBarA.dc.html",
+  "TopBarB.dc.html",
+  "Panes.dc.html",
+  "PaneDialog.dc.html",
+  "ViewBar1.dc.html",
+  "ViewBar2.dc.html",
+  "AddPane.dc.html",
+  "CanvasSettings.dc.html",
+  "TvMode.dc.html",
+  "Board.dc.html",
+  "MyPanes.dc.html",
+  "Editor.dc.html",
+  "Gallery.dc.html",
+  "GalleryPane.dc.html",
+  "Market.dc.html",
+  "MarketPane.dc.html",
+  "Keys.dc.html",
+  "KeysDialogs.dc.html",
+  "Usage.dc.html",
+  "Invite.dc.html",
+  "Settings.dc.html",
+  "SettingsSections.dc.html",
+  "Studio.dc.html",
+  "StudioKeys.dc.html",
+  "ListingForm.dc.html",
+  "Shared.dc.html",
+  "SharedCanvas.dc.html",
+  "SellerPage.dc.html",
+  "SmallScreens.dc.html",
+  "FirstRun.dc.html",
+  "FirstRunBoard.dc.html",
+  "FirstRunPhone.dc.html",
+  "FirstRunB.dc.html",
+  "FirstRunToday.dc.html",
+  "AddPaneCards.dc.html",
+  "AddPaneCardsChosen.dc.html",
+  "AddPaneCardsPhone.dc.html",
+  "AddPaneStart.dc.html",
+  "AddPaneStartTopic.dc.html",
+  "AddPaneToday.dc.html",
+  "PaneOptionsSheet.dc.html",
+  "PaneOptionsDialog.dc.html",
+  "PaneOptionsPhone.dc.html",
+  "PaneOptionsToday.dc.html",
+  "CanvasSettingsCompact.dc.html",
+  "CanvasSettingsCompactOther.dc.html",
+  "CanvasSettingsCompactPhone.dc.html",
+  "CanvasSettingsWide.dc.html",
+  "CanvasSettingsToday.dc.html",
+  "NewCanvasFramed.dc.html",
+  "NewCanvasFramedPhone.dc.html",
+  "NewCanvasSample.dc.html",
+  "NewCanvasToday.dc.html",
+  "ShareSteadyPicture.dc.html",
+  "ShareSteadyPeople.dc.html",
+  "ShareSteadyLink.dc.html",
+  "ShareSteadyPhone.dc.html",
+  "ShareChooser.dc.html",
+  "ShareTodayPicture.dc.html",
+  "ShareTodayLink.dc.html",
+  "RunVersionGlance.dc.html",
+  "RunVersionGlanceNothing.dc.html",
+  "RunVersionFramed.dc.html",
+  "RunVersionToday.dc.html",
+  "GroupNewPane.dc.html",
+  "GroupAddToCanvas.dc.html",
+  "GroupRename.dc.html",
+  "GroupDelete.dc.html",
+  "GroupExport.dc.html",
+  "GroupImport.dc.html",
+  "GroupVersions.dc.html",
+  "KeysAddStep1.dc.html",
+  "KeysAddStep2.dc.html",
+  "KeysReplace.dc.html",
+  "KeysDelete.dc.html",
+  "AddKeyBrowse.dc.html",
+  "AddKeyBrowsePhone.dc.html",
+  "AddKeyOneScreen.dc.html",
+  "AddKeyToday.dc.html",
+  "MarketAdd.dc.html",
+  "MarketAdded.dc.html",
+  "MarketRedeem1.dc.html",
+  "MarketRedeem2.dc.html",
+  "MarketLeave.dc.html",
+  "MarketReport.dc.html",
+  "LastPublish.dc.html",
+  "LastKeysMade.dc.html",
+  "LastConfirm.dc.html",
+  "LastDeleteAccount.dc.html",
+  "LastNewGroup.dc.html",
+  "OnboardPick.dc.html",
+  "OnboardCanvas.dc.html",
+  "EditSelect.dc.html",
+  "EditMove.dc.html",
+  "EditDraw.dc.html",
+  "EmptyPanes.dc.html",
+  "EmptyPanesFree.dc.html",
+  "EmptyMarket.dc.html",
+  "TopBarToday.dc.html",
+  "TopBarCorner.dc.html",
+  "TopBarCornerEdit.dc.html",
+  "TopBarDock.dc.html",
+  "TopBarRail.dc.html",
+  "WallVisitor.dc.html",
+  "WallCategory.dc.html",
+  "WallOpened.dc.html",
+  "WallExport.dc.html",
+  "WallMaker.dc.html",
+  "WallStates.dc.html",
+  "WallPhone.dc.html"
+ ],
+ "notes": {
+  "side-menu-title": {
+   "x": 0,
+   "y": -300,
+   "text": "3 · Side menu",
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "side-menu"
+  },
+  "top-bar-title": {
+   "x": 0,
+   "y": -300,
+   "text": "4 · Canvas: top bar and panes",
+   "kind": "title1",
+   "maxW": 2560,
+   "page": "top-bar"
+  },
+  "first-run-title": {
+   "x": 0,
+   "y": -300,
+   "text": "23 · First canvas (a new account)",
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "first-run"
+  },
+  "add-pane-cards-title": {
+   "x": 0,
+   "y": -300,
+   "text": "24 · Add pane, in cards with a count per category",
+   "kind": "title1",
+   "maxW": 3270,
+   "page": "add-pane-cards"
+  },
+  "pane-options-title": {
+   "x": 0,
+   "y": -300,
+   "text": "25 · A pane's options (click a pane in Edit)",
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "pane-options"
+  },
+  "canvas-settings-2-title": {
+   "x": 0,
+   "y": -300,
+   "text": "26 · Canvas settings, again",
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "canvas-settings-2"
+  },
+  "new-canvas-title": {
+   "x": 0,
+   "y": -300,
+   "text": "27 · New canvas",
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "new-canvas"
+  },
+  "share-steady-title": {
+   "x": 0,
+   "y": -300,
+   "text": "28 · Share: a picture, people, a link",
+   "kind": "title1",
+   "maxW": 4950,
+   "page": "share-steady"
+  },
+  "run-version-title": {
+   "x": 0,
+   "y": -300,
+   "text": "29 · Run the new version? (a pane with keys, when a newer version was saved outside the editor)",
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "run-version"
+  },
+  "my-panes-dialogs-title": {
+   "x": 0,
+   "y": -300,
+   "text": "30 · My panes and the editor: seven dialogs, built as drawn",
+   "kind": "title1",
+   "maxW": 3280,
+   "page": "my-panes-dialogs"
+  },
+  "keys-dialogs-title": {
+   "x": 0,
+   "y": -300,
+   "text": "31 · Keys: four dialogs; step 2, Replace and Delete built as drawn",
+   "kind": "title1",
+   "maxW": 3280,
+   "page": "keys-dialogs"
+  },
+  "add-key-title": {
+   "x": 0,
+   "y": -300,
+   "text": "32 · Add a key, step 1: which service is it for?",
+   "kind": "title1",
+   "maxW": 2760,
+   "page": "add-key"
+  },
+  "market-dialogs-title": {
+   "x": 0,
+   "y": -300,
+   "text": "33 · Marketplace: four dialogs (six states), built as drawn",
+   "kind": "title1",
+   "maxW": 2440,
+   "page": "market-dialogs"
+  },
+  "last-dialogs-title": {
+   "x": 0,
+   "y": -300,
+   "text": "34 · The last dialogs: built. Every dialog in the app now has one frame",
+   "kind": "title1",
+   "maxW": 2440,
+   "page": "last-dialogs"
+  },
+  "onboarding-title": {
+   "x": 0,
+   "y": -300,
+   "text": "35 · Onboarding for a new account: not wanted (owner, 2026-11-26). Kept for the record",
+   "kind": "title1",
+   "maxW": 2960,
+   "page": "onboarding"
+  },
+  "edit-mode-title": {
+   "x": 0,
+   "y": -300,
+   "text": "36 · Edit mode: arranging panes by hand. 1 and 2 are built; 3 is not",
+   "kind": "title1",
+   "maxW": 4480,
+   "page": "edit-mode"
+  },
+  "empty-states-title": {
+   "page": "empty-states",
+   "x": 0,
+   "y": -300,
+   "text": "37 · Empty states: My panes and the Marketplace. Built (OQ-134)",
+   "kind": "title1",
+   "maxW": 4480
+  },
+  "top-bar-gone-title": {
+   "page": "top-bar-gone",
+   "x": 0,
+   "y": -300,
+   "text": "38 · The canvas without a top bar. C is built for dashboards (OQ-141); boards keep their bar",
+   "kind": "title1",
+   "maxW": 6000
+  },
+  "public-canvas-title": {
+   "page": "public-canvas",
+   "x": 0,
+   "y": -300,
+   "text": "39 · The public canvas: one promotion pane for every account, a new wall drawn each day. Proposed, not built",
+   "kind": "title1",
+   "maxW": 6400
+  }
+ },
+ "designSystems": []
+}

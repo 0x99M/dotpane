@@ -1,0 +1,20 @@
+{
+  "order": 818,
+  "summary": "Your stock and crypto holdings valued with Finnhub quotes, kept in the pane.",
+  "tags": ["stocks", "crypto", "finance", "portfolio", "finnhub"],
+  "refresh": "Every 15 minutes in market hours",
+  "steps": [
+    {
+      "head": "Enter.",
+      "text": "Add each holding in the pane: the symbol, how many you hold and what you paid for each. They are kept in dash.storage, never sent anywhere."
+    },
+    {
+      "head": "Price.",
+      "text": "Each symbol is priced with Finnhub's quote endpoint and your free key, every 15 minutes while the US market is open and hourly otherwise."
+    },
+    {
+      "head": "Total.",
+      "text": "Each row shows its value; the top shows the total and how far it is above or below what you paid."
+    }
+  ]
+}

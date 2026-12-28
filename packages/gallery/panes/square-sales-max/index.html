@@ -1,0 +1,50 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>Square sales</span>
+    <span id="count" data-dash-private></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Today</span><span id="today" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Last 7 days</span><span id="week" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Last 30 days</span
+      ><span id="month" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Average order</span
+      ><span id="avg" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-days" aria-selected="true">30 days</button>
+    <button type="button" role="tab" id="tab-items" aria-selected="false">Top items</button>
+    <button type="button" role="tab" id="tab-places" aria-selected="false">Locations</button>
+  </div>
+  <div id="days" class="panel" role="tabpanel" aria-labelledby="tab-days">
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Sales per day for the last 30 days"
+    ></svg>
+    <div class="axis">
+      <span id="from"></span><span id="best" data-dash-private></span><span>Today</span>
+    </div>
+  </div>
+  <ul
+    id="list"
+    data-dash-private
+    class="list"
+    role="tabpanel"
+    aria-labelledby="tab-items"
+    hidden
+  ></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

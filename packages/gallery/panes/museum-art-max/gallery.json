@@ -1,0 +1,22 @@
+{
+  "order": 2017,
+  "plan": "max",
+  "extends": "museum-art",
+  "summary": "Search and browse The Met's open-access collection by department, with details and favourites.",
+  "tags": ["art", "museum", "met", "culture", "search"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Type words and pick a department, or leave it empty for the museum's highlights. One call to The Met's keyless API finds up to 100 works with images."
+    },
+    {
+      "head": "Browse.",
+      "text": "Step through the results one by one. Each work is one more call, cached for an hour; works still under copyright are skipped. The details list date, medium, size, gallery and credit."
+    },
+    {
+      "head": "Keep.",
+      "text": "Keep saves a work to the favourites strip in the pane's storage, up to 60. The starting place in the results changes every day."
+    }
+  ]
+}

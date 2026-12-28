@@ -1,0 +1,13 @@
+{
+  "name": "Country of the day",
+  "description": "A different country every day, or the one you choose: its flag, capital, region, population, land area, GDP per capita and life expectancy, from the World Bank's open data.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Two-letter country code, such as FR (empty for a country a day)",
+      "default": ""
+    }
+  },
+  "network": ["api.worldbank.org"]
+}

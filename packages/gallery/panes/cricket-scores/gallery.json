@@ -1,0 +1,22 @@
+{
+  "order": 4610,
+  "plan": "pro",
+  "summary": "Current cricket matches with runs, wickets, overs and status, live ones first.",
+  "note": "CricketData’s free plan has a small daily allowance of calls.",
+  "tags": ["sports", "cricket", "scores", "live", "cricketdata"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks CricketData.org for the current matches, with your API key as a placeholder. That is 48 calls a day, inside the free plan's 100."
+    },
+    {
+      "head": "Sort.",
+      "text": "Live matches come first, then ones about to start, then ones just finished. Pick Test, ODI or T20 in the settings to see one format."
+    },
+    {
+      "head": "Score.",
+      "text": "Each side shows its runs, wickets and overs for every innings, with the match status below. The footer shows how many calls your key has used today."
+    }
+  ]
+}

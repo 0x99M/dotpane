@@ -1,0 +1,19 @@
+{
+  "name": "Gradient studio",
+  "description": "Linear, radial and conic CSS gradients, repeating or not, with as many colour stops as you like: drag them along a bar, set exact positions and opacity, move the centre, start from a preset and save your own. Copy the CSS with a solid fallback colour. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Edit", "Library"],
+      "default": "Edit"
+    },
+    "checker": {
+      "type": "boolean",
+      "label": "Checkerboard behind see-through colours",
+      "default": true
+    }
+  },
+  "network": []
+}

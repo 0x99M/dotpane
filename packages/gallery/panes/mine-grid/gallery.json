@@ -1,0 +1,21 @@
+{
+  "order": 1804,
+  "plan": "pro",
+  "summary": "Clear a 9×9 grid without opening any of its ten hidden mines, using the numbers as clues.",
+  "tags": ["fun", "games", "puzzle", "logic", "mines"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Open.",
+      "text": "Click a square, or move with the arrow keys and press Enter. Mines are laid after your first click, never under it."
+    },
+    {
+      "head": "Read.",
+      "text": "A number tells how many of the eight squares around it hide a mine. An empty square opens its neighbours for you."
+    },
+    {
+      "head": "Clear.",
+      "text": "Open every safe square to win. Games played and won are kept in dash.storage."
+    }
+  ]
+}

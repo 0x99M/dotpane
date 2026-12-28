@@ -1,0 +1,37 @@
+{
+  "name": "Debt planner",
+  "description": "Snowball against avalanche on one chart for your own debts, what an extra monthly payment saves in months and interest, the debt-free date and each debt's payoff month, and the month-by-month schedule. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "budget": {
+      "type": "number",
+      "label": "Paid towards debts each month (before any extra)",
+      "default": 800,
+      "min": 0
+    }
+  },
+  "network": []
+}

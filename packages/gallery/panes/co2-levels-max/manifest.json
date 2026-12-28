@@ -1,0 +1,14 @@
+{
+  "name": "CO₂ record",
+  "description": "The whole Mauna Loa carbon dioxide record since 1958 from NOAA: monthly averages and the trend on one chart you can zoom to 10 or 2 years, the yearly growth rate as bars, and milestones. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 5] },
+  "props": {
+    "range": {
+      "type": "select",
+      "label": "Starting chart range",
+      "options": ["All years", "Last 10 years", "Last 2 years"],
+      "default": "All years"
+    }
+  },
+  "network": ["gml.noaa.gov"]
+}

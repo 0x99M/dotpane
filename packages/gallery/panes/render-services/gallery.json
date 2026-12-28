@@ -1,0 +1,20 @@
+{
+  "order": 1304,
+  "summary": "Your Render services with type, region and plan, and whether the latest deploy is live or failed.",
+  "tags": ["render", "deploys", "hosting", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Render API for your services, with your API key as a placeholder."
+    },
+    {
+      "head": "Check deploys.",
+      "text": "For the five most recently changed services it reads the latest deploy every 30 minutes, or every refresh while a build or deploy is still running."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows live, in progress, failed or suspended, with the commit message, type, region and plan. The header counts failed and suspended services."
+    }
+  ]
+}

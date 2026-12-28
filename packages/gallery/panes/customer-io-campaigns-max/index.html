@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span>Customer.io workspace</span>
+    <span id="when" data-dash-private></span>
+  </header>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Campaigns" aria-selected="true">Campaigns</button>
+    <button type="button" role="tab" id="tab-Segments" aria-selected="false">Segments</button>
+    <button type="button" role="tab" id="tab-Broadcasts" aria-selected="false">Broadcasts</button>
+  </div>
+  <section id="campaigns" class="view chart">
+    <div role="group" id="picker" class="tabs" aria-label="Campaign"></div>
+    <div class="tiles">
+      <div class="tile hi">
+        <span class="label">Sent · 30 days</span
+        ><span id="sent" class="value" data-dash-private>–</span>
+      </div>
+      <div class="tile">
+        <span class="label">Open rate</span><span id="open" class="value" data-dash-private>–</span>
+      </div>
+      <div class="tile">
+        <span class="label">Click rate</span
+        ><span id="click" class="value" data-dash-private>–</span>
+      </div>
+      <div class="tile">
+        <span class="label">Converted</span
+        ><span id="converted" class="value" data-dash-private>–</span>
+      </div>
+    </div>
+    <svg
+      data-dash-private
+      id="bars"
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Emails sent and opened per day"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div class="labels">
+      <span id="from"></span><span>Ink: sent · lime: opened</span><span>Today</span>
+    </div>
+  </section>
+  <ul id="list" class="list view" hidden></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

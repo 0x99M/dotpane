@@ -1,0 +1,33 @@
+{
+  "name": "New Relic alerts",
+  "description": "Open alert issues in your New Relic account, the most urgent first, with each issue's priority, the entities it touches, how long it has been open and whether someone acknowledged it.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "accountId": {
+      "type": "string",
+      "label": "Account ID (blank uses the first account your key can see)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Data center",
+      "options": ["US", "EU"],
+      "default": "US"
+    },
+    "days": {
+      "type": "number",
+      "label": "Look back this many days",
+      "default": 7,
+      "min": 1,
+      "max": 30
+    }
+  },
+  "secrets": {
+    "NEW_RELIC_API_KEY": {
+      "label": "New Relic user key (NRAK-…)",
+      "hosts": ["api.newrelic.com", "api.eu.newrelic.com"],
+      "required": true
+    }
+  },
+  "network": ["api.newrelic.com", "api.eu.newrelic.com"]
+}

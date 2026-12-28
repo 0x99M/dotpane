@@ -1,0 +1,49 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Output">
+      <button type="button" role="tab" data-mode="format">Format</button>
+      <button type="button" role="tab" data-mode="minify">Minify</button>
+    </div>
+    <select id="dialect" aria-label="Dialect">
+      <option>Standard</option>
+      <option>PostgreSQL</option>
+      <option>MySQL</option>
+      <option>SQLite</option>
+      <option>SQL Server</option>
+    </select>
+    <select id="keywords" aria-label="Keyword case">
+      <option value="UPPER">UPPER</option>
+      <option value="lower">lower</option>
+      <option value="Keep">Keep case</option>
+    </select>
+    <select id="indent" aria-label="Indent">
+      <option>2 spaces</option>
+      <option>4 spaces</option>
+      <option>Tab</option>
+    </select>
+    <select id="commas" aria-label="Commas">
+      <option value="Trailing">a, b</option>
+      <option value="Leading">, b</option>
+    </select>
+  </header>
+  <div class="sides">
+    <textarea
+      id="input"
+      spellcheck="false"
+      aria-label="SQL in"
+      placeholder="Paste SQL here"
+    ></textarea>
+    <div class="out">
+      <pre id="output" aria-label="Formatted SQL" tabindex="0"></pre>
+      <div class="actions">
+        <button id="copy" type="button" class="primary">Copy</button>
+        <button id="use" type="button" class="quiet">Replace input</button>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p id="summary" class="summary" aria-live="polite"></p>
+    <div role="group" id="tables" class="chips" aria-label="Tables"></div>
+    <ul id="problems" class="problems" aria-label="Problems"></ul>
+  </footer>
+</div>

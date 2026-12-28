@@ -1,0 +1,21 @@
+{
+  "order": 704,
+  "plan": "pro",
+  "summary": "The rows of a Notion database as a list, the most recently edited first.",
+  "tags": ["notion", "database", "productivity", "notes"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The first time, the pane asks Notion's API which data source the database link in its settings holds, and keeps the answer."
+    },
+    {
+      "head": "Query.",
+      "text": "Every 5 minutes it queries up to 50 rows, sorted by last edit, creation or title, with your integration secret as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row shows its icon and title, with the properties you name in settings, or the first two that have a value, as coloured chips."
+    }
+  ]
+}

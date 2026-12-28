@@ -1,0 +1,13 @@
+{
+  "name": "Cal.com week",
+  "description": "Your Cal.com week: the next 7 days as columns, 30-day stats (held, cancelled, no-shows, by event type), and cancelling or rescheduling a booking from the pane.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "secrets": {
+    "CAL_KEY": {
+      "label": "Cal.com API key (starts with cal_)",
+      "hosts": ["api.cal.com"],
+      "required": true
+    }
+  },
+  "network": ["api.cal.com"]
+}

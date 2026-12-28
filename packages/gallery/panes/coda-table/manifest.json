@@ -1,0 +1,23 @@
+{
+  "name": "Coda table",
+  "description": "The rows of a table in one of your Coda docs, in the order the table shows them. Leave the doc or the table empty to see what your token can open.",
+  "size": { "default": [5, 4], "min": [3, 3] },
+  "props": {
+    "docId": {
+      "type": "string",
+      "label": "Doc ID (the part after _d in the doc URL)",
+      "default": ""
+    },
+    "table": { "type": "string", "label": "Table or view (name or ID)", "default": "" },
+    "columns": { "type": "number", "label": "Columns to show", "default": 3, "min": 1, "max": 8 },
+    "limit": { "type": "number", "label": "Rows to show", "default": 25, "min": 1, "max": 100 }
+  },
+  "secrets": {
+    "CODA_TOKEN": {
+      "label": "Coda API token (Account settings, API settings)",
+      "hosts": ["coda.io"],
+      "required": true
+    }
+  },
+  "network": ["coda.io"]
+}

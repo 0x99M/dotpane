@@ -1,0 +1,20 @@
+{
+  "name": "ZenHub board",
+  "description": "The pipelines of a ZenHub workspace board: how many issues and estimate points sit in each, with the top issues.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: your first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "ZENHUB_KEY": {
+      "label": "ZenHub personal API key (GraphQL)",
+      "hosts": ["api.zenhub.com"],
+      "required": true
+    }
+  },
+  "network": ["api.zenhub.com"]
+}

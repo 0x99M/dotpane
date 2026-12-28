@@ -1,0 +1,21 @@
+{
+  "order": 118,
+  "plan": "pro",
+  "summary": "Tonight's Moon drawn to scale, how much of it is lit, and the next full and new moons.",
+  "tags": ["moon", "astronomy", "sky", "dates"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Compute.",
+      "text": "The pane works out where the Sun and Moon are from orbital formulas in your browser. No API is called."
+    },
+    {
+      "head": "Draw.",
+      "text": "It draws the lit part of the disc as a half-circle and an ellipse, mirrored for the southern hemisphere, and names the phase."
+    },
+    {
+      "head": "Look ahead.",
+      "text": "It finds the next full and new moons to within minutes with Meeus's algorithm, and redraws every 10 minutes."
+    }
+  ]
+}

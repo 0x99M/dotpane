@@ -1,0 +1,46 @@
+<div class="pane">
+  <div class="play">
+    <header>
+      <span id="moves" aria-live="polite">Moves 0</span>
+      <span id="clock">0:00</span>
+      <span id="status" aria-live="polite">Find the pairs</span>
+    </header>
+    <div id="board" class="board" role="grid" aria-label="Memory cards"></div>
+  </div>
+  <aside>
+    <div class="controls">
+      <label
+        >Board
+        <select id="size"></select
+      ></label>
+      <label
+        >Cards
+        <select id="theme"></select
+      ></label>
+      <label
+        >Players
+        <select id="mode"></select
+      ></label>
+    </div>
+    <button id="new" type="button" class="new">New game</button>
+    <div id="duel" class="duel" hidden>
+      <div id="p0" class="player"><b></b><span></span></div>
+      <div id="p1" class="player"><b></b><span></span></div>
+      <p id="tally" class="tally"></p>
+    </div>
+    <table class="bests">
+      <caption>
+        Solo bests
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Board</th>
+          <th scope="col">Moves</th>
+          <th scope="col">Time</th>
+          <th scope="col">Played</th>
+        </tr>
+      </thead>
+      <tbody id="bests"></tbody>
+    </table>
+  </aside>
+</div>

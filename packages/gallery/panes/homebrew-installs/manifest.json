@@ -1,0 +1,19 @@
+{
+  "name": "Homebrew installs",
+  "description": "How many times a Homebrew formula or cask was installed in the last 30, 90 and 365 days, with its current version, from Homebrew's public analytics (formulae.brew.sh). No key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "name": {
+      "type": "string",
+      "label": "Formula or cask name (such as wget)",
+      "default": "wget"
+    },
+    "kind": {
+      "type": "select",
+      "label": "Kind",
+      "options": ["Formula", "Cask"],
+      "default": "Formula"
+    }
+  },
+  "network": ["formulae.brew.sh"]
+}

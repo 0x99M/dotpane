@@ -1,0 +1,26 @@
+{
+  "order": 4107,
+  "plan": "max",
+  "extends": "one-rep-max",
+  "summary": "Seven one-rep max formulas, a loading table rounded to your plates, and a history chart per lift.",
+  "tags": ["fitness", "strength", "lifting", "calculator", "chart", "health"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Estimate.",
+      "text": "Pick a lift and type the weight and reps of a set. The pane works out the one-rep max with Epley, Brzycki, Lander, Lombardi, Mayhew, O'Conner and Wathan, and averages them."
+    },
+    {
+      "head": "Load.",
+      "text": "The table shows 50% to 100% of that average, each load rounded to the smallest step in the settings, with the reps the Brzycki formula expects at that load."
+    },
+    {
+      "head": "Track.",
+      "text": "Save the set to the lift's history. The chart shows every saved estimate over time, with your best so far marked."
+    },
+    {
+      "head": "Save.",
+      "text": "History is kept in dash.storage, up to 120 sets per lift, in kilograms, so switching the unit converts it."
+    }
+  ]
+}

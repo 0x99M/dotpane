@@ -1,0 +1,26 @@
+{
+  "order": 2113,
+  "plan": "max",
+  "extends": "fred-indicator",
+  "summary": "CPI, unemployment, rates and GDP from FRED side by side, with year-on-year change and charts.",
+  "tags": ["economy", "finance", "fred", "macro", "inflation", "interest-rates", "chart"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks FRED for 11 years of observations of each series in its settings, one call per series, with your free FRED key as a placeholder. Answers are cached for an hour."
+    },
+    {
+      "head": "Describe.",
+      "text": "Once a day it reads each series' title, units and frequency and keeps them in dash.storage."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each tile shows the latest value, the change from the observation closest to a year earlier (in points for series measured in per cent) and a two-year sparkline."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a tile to chart it over 1, 5 or 10 years up to its latest release, as levels or as the change from a year earlier."
+    }
+  ]
+}

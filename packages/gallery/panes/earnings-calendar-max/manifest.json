@@ -1,0 +1,26 @@
+{
+  "name": "Earnings tracker",
+  "description": "Your watchlist's earnings season in one pane: upcoming report dates with estimates, the last month's results with beat or miss, and each company's last four quarters of EPS estimate against actual. Uses your own free Finnhub key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "symbols": {
+      "type": "string[]",
+      "label": "Symbols to watch",
+      "default": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META"]
+    },
+    "tab": {
+      "type": "select",
+      "label": "Tab at start",
+      "options": ["Upcoming", "Results"],
+      "default": "Upcoming"
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

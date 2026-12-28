@@ -1,0 +1,14 @@
+{
+  "name": "Gumroad revenue",
+  "description": "Thirty days of Gumroad sales: revenue per day, your best day, revenue by product and refunds.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "GUMROAD_TOKEN": {
+      "label": "Gumroad access token (Settings → Advanced → Applications)",
+      "hosts": ["api.gumroad.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.gumroad.com"]
+}

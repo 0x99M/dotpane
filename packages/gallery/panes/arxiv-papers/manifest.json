@@ -1,0 +1,41 @@
+{
+  "name": "arXiv papers",
+  "description": "The newest papers submitted to an arXiv category, with authors and links to the abstracts.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Category",
+      "options": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL",
+        "cs.CV",
+        "cs.CR",
+        "cs.DC",
+        "cs.DS",
+        "cs.HC",
+        "cs.IR",
+        "cs.PL",
+        "cs.RO",
+        "cs.SE",
+        "stat.ML",
+        "math.CO",
+        "math.PR",
+        "quant-ph",
+        "hep-th",
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "cond-mat.mtrl-sci",
+        "physics.optics",
+        "q-bio.NC",
+        "econ.EM",
+        "eess.SP",
+        "q-fin.ST"
+      ],
+      "default": "cs.AI"
+    }
+  },
+  "network": ["export.arxiv.org"]
+}

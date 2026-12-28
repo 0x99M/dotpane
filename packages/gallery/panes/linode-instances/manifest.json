@@ -1,0 +1,13 @@
+{
+  "name": "Linode instances",
+  "description": "Your Akamai Cloud (Linode) instances: whether each is running, booting or offline, its region, plan, CPUs, memory, image and public IPv4 address.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "LINODE_TOKEN": {
+      "label": "Linode personal access token (Linodes read-only)",
+      "hosts": ["api.linode.com"],
+      "required": true
+    }
+  },
+  "network": ["api.linode.com"]
+}

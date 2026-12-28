@@ -1,0 +1,82 @@
+<div class="pane">
+  <header>
+    <label class="pick"
+      ><span class="sr">League</span>
+      <select id="which"></select>
+    </label>
+    <button id="add" type="button">New league</button>
+    <span id="count" class="muted"></span>
+  </header>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button id="tab-table" type="button" role="tab">Table</button>
+    <button id="tab-fixtures" type="button" role="tab">Fixtures</button>
+    <button id="tab-stats" type="button" role="tab">Stats</button>
+    <button id="tab-setup" type="button" role="tab">Setup</button>
+  </div>
+  <section id="table" class="panel" role="tabpanel" aria-labelledby="tab-table">
+    <div class="tabs small" role="group" aria-label="Games counted">
+      <button id="split-all" type="button">All</button>
+      <button id="split-home" type="button">Home</button>
+      <button id="split-away" type="button">Away</button>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th class="name">Team</th>
+          <th title="Played">P</th>
+          <th title="Won">W</th>
+          <th title="Drawn">D</th>
+          <th title="Lost">L</th>
+          <th class="wide" title="Goals for">GF</th>
+          <th class="wide" title="Goals against">GA</th>
+          <th title="Goal difference">GD</th>
+          <th title="Points">Pts</th>
+          <th class="form-col">Last 5</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+  <section id="fixtures" class="panel" role="tabpanel" aria-labelledby="tab-fixtures" hidden>
+    <div class="nav">
+      <button id="prev" type="button" aria-label="Previous matchday">‹</button>
+      <span id="md"></span>
+      <button id="next" type="button" aria-label="Next matchday">›</button>
+    </div>
+    <div id="games" class="games"></div>
+    <p id="rests" data-dash-private class="muted"></p>
+  </section>
+  <section id="stats" class="panel" role="tabpanel" aria-labelledby="tab-stats" hidden>
+    <div id="cards" class="cards"></div>
+    <svg id="chart" class="chart" viewBox="0 0 300 80" preserveAspectRatio="none" role="img"></svg>
+  </section>
+  <section id="setup" class="panel" role="tabpanel" aria-labelledby="tab-setup" hidden>
+    <div class="fields">
+      <label>League name <input id="name" data-dash-private type="text" maxlength="60" /></label>
+      <label
+        >Each pair meets
+        <select id="legs">
+          <option value="1">Once</option>
+          <option value="2">Home and away</option>
+        </select>
+      </label>
+      <label>Points for a win <input id="win" type="number" min="0" max="10" /></label>
+      <label>Points for a draw <input id="draw" type="number" min="0" max="10" /></label>
+    </div>
+    <label class="grow"
+      >Teams, one per line (2 to 20)
+      <textarea id="teams" data-dash-private rows="5" spellcheck="false"></textarea>
+    </label>
+    <p id="error" class="error" hidden></p>
+    <p class="muted wrap">
+      Renaming teams keeps the scores. A different number of teams, or once instead of home and
+      away, makes a new fixture list.
+    </p>
+    <div class="row">
+      <button id="reshuffle" type="button">New fixture order</button>
+      <button id="delete" type="button">Delete league</button>
+      <button id="save" type="button" class="primary">Save</button>
+    </div>
+  </section>
+</div>

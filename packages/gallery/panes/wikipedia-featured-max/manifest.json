@@ -1,0 +1,14 @@
+{
+  "name": "Wikipedia today",
+  "description": "English Wikipedia's front page in one pane: the featured article, the most-read articles with five-day trends, the picture of the day and the news.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Tab to open first",
+      "options": ["Featured", "Most read", "Picture", "In the news"],
+      "default": "Featured"
+    }
+  },
+  "network": ["en.wikipedia.org"]
+}

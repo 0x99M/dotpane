@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong>Honeycomb SLO burn</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="tabs" role="tablist">
+    <button id="slos-tab" type="button" role="tab" data-tab="slos" aria-selected="true">
+      SLOs
+    </button>
+    <button id="triggers-tab" type="button" role="tab" data-tab="triggers" aria-selected="false">
+      Triggers
+    </button>
+  </div>
+  <div id="slos" class="split" role="tabpanel">
+    <ul id="picker" class="picker" aria-label="SLOs"></ul>
+    <section id="detail" class="detail"></section>
+  </div>
+  <ul id="triggers" class="list" role="tabpanel" hidden></ul>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 4514,
+  "plan": "pro",
+  "summary": "Next departures from a Finnish public transport stop, in real-time minutes, via Digitransit.",
+  "tags": ["transit", "finland", "helsinki", "hsl", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane sends one GraphQL query to the Digitransit routing API for your stop, with your free key added by the server as a header."
+    },
+    {
+      "head": "Show.",
+      "text": "Each departure shows the line in its colour, the destination, the time and whether it is live or from the timetable, with delays marked."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and departed vehicles drop off the list."
+    }
+  ]
+}

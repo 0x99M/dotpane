@@ -1,0 +1,21 @@
+{
+  "order": 1220,
+  "plan": "pro",
+  "summary": "Downloads and likes of your Hugging Face models, most downloaded first.",
+  "tags": ["huggingface", "ai", "machine-learning", "stats"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Who.",
+      "text": "With no account set, the pane asks Hugging Face once an hour whose token it holds and shows that account's models."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes it asks the Hub for the account's 20 most downloaded models, with your token as a placeholder, so private models show too."
+    },
+    {
+      "head": "Count.",
+      "text": "Each row shows the model's downloads over the last 30 days (the Hub's own count), its likes, its task and when it last changed."
+    }
+  ]
+}

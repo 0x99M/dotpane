@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <b id="title"></b>
+    <span id="progress" class="muted"></span>
+  </header>
+  <section id="setup" hidden>
+    <label for="names">Entrants, one per line, best seed first (2 to 16)</label>
+    <textarea id="names" rows="6" spellcheck="false"></textarea>
+    <p id="error" class="error" hidden></p>
+    <div class="row">
+      <button id="shuffle" type="button">Shuffle</button>
+      <button id="cancel" type="button">Cancel</button>
+      <button id="start" type="button" class="primary">Make bracket</button>
+    </div>
+  </section>
+  <section id="play" hidden>
+    <p id="champion" data-dash-private class="hero"></p>
+    <div role="group" id="bracket" class="bracket" aria-label="Bracket"></div>
+    <div class="row">
+      <button id="edit" type="button">Edit entrants</button>
+      <button id="clear" type="button">Clear results</button>
+    </div>
+  </section>
+</div>

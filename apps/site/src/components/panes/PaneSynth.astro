@@ -1,0 +1,195 @@
+---
+// Example pane: five pads that play notes with Web Audio (PaneSynth.dc.html). The sound is
+// made in the browser; nothing is fetched.
+const waves = [
+  ['sine', 'Sine'],
+  ['square', 'Square'],
+  ['sawtooth', 'Saw'],
+] as const;
+const notes = ['C', 'D', 'E', 'G', 'A'];
+---
+
+<article aria-label="Synth" class="ps" data-pane="synth">
+  <div class="ps-top">
+    <span class="ps-title">Synth</span>
+    <div class="ps-waves">
+      {
+        waves.map(([id, label]) => (
+          <button type="button" class="ps-wave" aria-pressed={id === 'sine' ? 'true' : 'false'} data-wave={id}>
+            {label}
+          </button>
+        ))
+      }
+    </div>
+  </div>
+  <div class="ps-readout" aria-live="polite">
+    <span class="ps-note">Play</span>
+    <span class="ps-hz">tap a pad</span>
+  </div>
+  <div class="ps-pads">
+    {
+      notes.map((n, i) => (
+        <button type="button" class="ps-pad" aria-label={`Play ${n}`} data-i={i}>
+          {n}
+        </button>
+      ))
+    }
+  </div>
+</article>
+
+<style>
+  .ps {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 12px 12px;
+    background: var(--ink-bg);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.14);
+    overflow: hidden;
+    color: var(--on-dark);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .ps-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ps-title {
+    flex: 1;
+    padding-left: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--on-dark-2);
+  }
+  .ps-waves {
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--dark-2);
+  }
+  .ps-wave {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--on-dark-2);
+    font: inherit;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ps-wave[aria-pressed='true'] {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .ps-readout {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 0 6px;
+  }
+  .ps-note {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+  .ps-hz {
+    font-size: 12.5px;
+    color: var(--on-dark-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .ps-pads {
+    flex: 1;
+    min-height: 44px;
+    display: flex;
+    gap: 6px;
+  }
+  .ps-pad {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 0 10px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--dark-2);
+    color: var(--on-dark);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .ps-pad.on {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+</style>
+
+<script>
+  const NOTES: [string, number][] = [
+    ['C', 261.63],
+    ['D', 293.66],
+    ['E', 329.63],
+    ['G', 392.0],
+    ['A', 440.0],
+  ];
+  let audio: AudioContext | undefined;
+
+  function play(freq: number, wave: OscillatorType): void {
+    try {
+      audio ??= new AudioContext();
+      const t = audio.currentTime;
+      const osc = audio.createOscillator();
+      const gain = audio.createGain();
+      osc.type = wave;
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(wave === 'sine' ? 0.22 : 0.09, t + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
+      osc.connect(gain);
+      gain.connect(audio.destination);
+      osc.start(t);
+      osc.stop(t + 0.75);
+    } catch {
+      // No audio here; the pad still lights up.
+    }
+  }
+
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="synth"]')) {
+    let wave: OscillatorType = 'sine';
+    const note = pane.querySelector('.ps-note');
+    const hz = pane.querySelector('.ps-hz');
+    pane.addEventListener('click', (e) => {
+      const target = e.target as Element;
+      const waveButton = target.closest<HTMLElement>('.ps-wave');
+      if (waveButton) {
+        wave = (waveButton.dataset['wave'] ?? 'sine') as OscillatorType;
+        for (const b of pane.querySelectorAll<HTMLElement>('.ps-wave')) {
+          b.setAttribute('aria-pressed', String(b === waveButton));
+        }
+        return;
+      }
+      const pad = target.closest<HTMLElement>('.ps-pad');
+      const n = NOTES[Number(pad?.dataset['i'])];
+      if (!pad || !n) return;
+      play(n[1], wave);
+      for (const p of pane.querySelectorAll('.ps-pad')) p.classList.toggle('on', p === pad);
+      if (note) note.textContent = `${n[0]}4`;
+      if (hz) hz.textContent = `${n[1].toFixed(1)} Hz · ${wave}`;
+    });
+  }
+</script>

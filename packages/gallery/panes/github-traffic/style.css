@@ -1,0 +1,101 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+header .title {
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#repo {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+}
+
+dl div {
+  min-width: 0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+dt {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+dd {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+dd.u {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#chart {
+  flex: 1;
+  width: 100%;
+  min-height: 40px;
+  border-bottom: 1px solid #1a1c1f;
+}
+
+#chart .col {
+  fill: #c3c8cf;
+}
+
+#chart .hot {
+  fill: #c9f24d;
+}
+
+#chart .uniq {
+  fill: none;
+  stroke: #1a1c1f;
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+
+#note {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}

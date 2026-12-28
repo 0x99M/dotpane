@@ -1,0 +1,13 @@
+{
+  "name": "Polar sales",
+  "description": "Revenue and orders from Polar over the last 30 days, a bar per day, today's total and the latest orders.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "POLAR_TOKEN": {
+      "label": "Polar organization access token with orders:read and metrics:read",
+      "hosts": ["api.polar.sh"],
+      "required": true
+    }
+  },
+  "network": ["api.polar.sh"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 3907,
+  "plan": "max",
+  "extends": "fire-calculator",
+  "summary": "Three spending scenarios to financial independence, with paths, a savings-rate table and coast numbers.",
+  "tags": ["finance", "money", "calculator", "fire", "retirement", "investing", "charts"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Describe.",
+      "text": "Enter your age, what you have invested, your income after tax, the return after inflation and the withdrawal rate."
+    },
+    {
+      "head": "Scenarios.",
+      "text": "Name three ways of living with their yearly spending. Each saves your income minus its spending, needs its spending ÷ the withdrawal rate, and gets a year and an age."
+    },
+    {
+      "head": "Compare.",
+      "text": "Path draws each scenario's investments growing toward its dashed target. Savings rate lists the years to independence from saving 10% to 80% of your income."
+    },
+    {
+      "head": "Coast.",
+      "text": "Coast shows what you need invested now to reach each target by a chosen age with no more saving. Inputs are kept in dash.storage."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "responses": [
+    {
+      "match": ["slack.com/api/conversations.list?"],
+      "json": {
+        "ok": true,
+        "channels": [
+          {
+            "id": "C012AB3CD",
+            "name": "general",
+            "is_channel": true,
+            "is_group": false,
+            "is_im": false,
+            "is_private": false,
+            "is_archived": false,
+            "is_general": true,
+            "is_member": true,
+            "num_members": 42,
+            "topic": {
+              "value": "Company-wide announcements",
+              "creator": "U0G9QF9C6",
+              "last_set": 1449709364
+            },
+            "purpose": {
+              "value": "This channel is for team-wide communication.",
+              "creator": "U0G9QF9C6",
+              "last_set": 1449709334
+            }
+          },
+          {
+            "id": "C061EG9T2",
+            "name": "random",
+            "is_channel": true,
+            "is_group": false,
+            "is_im": false,
+            "is_private": false,
+            "is_archived": false,
+            "is_general": false,
+            "is_member": false,
+            "num_members": 40,
+            "topic": {
+              "value": "Non-work banter",
+              "creator": "U0G9QF9C6",
+              "last_set": 1449709352
+            },
+            "purpose": {
+              "value": "",
+              "creator": "",
+              "last_set": 0
+            }
+          }
+        ],
+        "response_metadata": {
+          "next_cursor": ""
+        }
+      }
+    },
+    {
+      "match": ["slack.com/api/conversations.history?channel=C012AB3CD"],
+      "json": {
+        "ok": true,
+        "messages": [
+          {
+            "type": "message",
+            "user": "U061F7AUR",
+            "text": "Release is out :tada: notes at <https://example.com/changelog|the changelog>",
+            "ts": "__UNIX_AGO_20m__",
+            "reply_count": 3,
+            "reactions": [
+              {
+                "name": "tada",
+                "users": ["U0G9QF9C6"],
+                "count": 5
+              }
+            ],
+            "thread_ts": "__UNIX_AGO_20m__"
+          },
+          {
+            "type": "message",
+            "subtype": "bot_message",
+            "bot_id": "B0123ABCD",
+            "username": "Deploy bot",
+            "text": "Deployed web to production (build 512)",
+            "ts": "__UNIX_AGO_1h__"
+          },
+          {
+            "type": "message",
+            "user": "U0G9QF9C6",
+            "text": "<@U061F7AUR> can you check the staging logs &amp; let me know?",
+            "ts": "__UNIX_AGO_2h__"
+          }
+        ],
+        "has_more": true,
+        "pin_count": 0,
+        "response_metadata": {
+          "next_cursor": ""
+        }
+      }
+    },
+    {
+      "match": ["slack.com/api/users.info?user=U061F7AUR"],
+      "json": {
+        "ok": true,
+        "user": {
+          "id": "U061F7AUR",
+          "team_id": "T012AB3C4",
+          "name": "robin",
+          "real_name": "Robin Lane",
+          "profile": {
+            "display_name": "robin",
+            "real_name": "Robin Lane"
+          }
+        }
+      }
+    },
+    {
+      "match": ["slack.com/api/users.info?user=U0G9QF9C6"],
+      "json": {
+        "ok": true,
+        "user": {
+          "id": "U0G9QF9C6",
+          "team_id": "T012AB3C4",
+          "name": "sam",
+          "real_name": "Sam Park",
+          "profile": {
+            "display_name": "",
+            "real_name": "Sam Park"
+          }
+        }
+      }
+    }
+  ],
+  "props": {
+    "channels": ["general", "random"]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Bitcoin address",
+  "description": "The balance of one Bitcoin address and its latest transactions, each with what it added or took away, from mempool.space's public API. No key needed; the pane only reads.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "address": {
+      "type": "string",
+      "label": "Bitcoin address (bc1…, 1… or 3…)",
+      "default": "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh"
+    },
+    "unit": {
+      "type": "select",
+      "label": "Show amounts in",
+      "options": ["BTC", "sats"],
+      "default": "BTC"
+    }
+  },
+  "network": ["mempool.space"]
+}

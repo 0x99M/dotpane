@@ -1,0 +1,54 @@
+{
+  "name": "Photo album",
+  "description": "A slideshow of your pictures with captions and dates, a different album for each time of day, shuffle, and a slow Ken Burns pan and zoom.",
+  "size": { "default": [6, 5], "min": [3, 3] },
+  "props": {
+    "photos": {
+      "type": "string[]",
+      "label": "Pictures: https link | caption | date (caption and date optional)",
+      "default": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg | The Great Wave off Kanagawa, Katsushika Hokusai | c. 1831",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/1280px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg | Water Lilies, Claude Monet | 1906",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg | The Starry Night, Vincent van Gogh | 1889",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg | Wanderer above the Sea of Fog, Caspar David Friedrich | c. 1817",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Albert_Bierstadt_-_Among_the_Sierra_Nevada%2C_California_-_Google_Art_Project.jpg/1280px-Albert_Bierstadt_-_Among_the_Sierra_Nevada%2C_California_-_Google_Art_Project.jpg | Among the Sierra Nevada, California, Albert Bierstadt | 1868"
+      ]
+    },
+    "morning": {
+      "type": "string[]",
+      "label": "Morning album, 5:00–12:00 (empty: use Pictures)",
+      "default": []
+    },
+    "afternoon": {
+      "type": "string[]",
+      "label": "Afternoon album, 12:00–17:00 (empty: use Pictures)",
+      "default": []
+    },
+    "evening": {
+      "type": "string[]",
+      "label": "Evening album, 17:00–21:00 (empty: use Pictures)",
+      "default": []
+    },
+    "night": {
+      "type": "string[]",
+      "label": "Night album, 21:00–5:00 (empty: use Pictures)",
+      "default": []
+    },
+    "interval": {
+      "type": "number",
+      "label": "Seconds per picture",
+      "default": 12,
+      "min": 3,
+      "max": 3600
+    },
+    "shuffle": { "type": "boolean", "label": "Shuffle", "default": false },
+    "kenBurns": { "type": "boolean", "label": "Slow pan and zoom (Ken Burns)", "default": true },
+    "captions": { "type": "boolean", "label": "Show captions and dates", "default": true },
+    "fit": {
+      "type": "select",
+      "label": "Fit",
+      "options": ["fill the frame", "show whole picture"],
+      "default": "fill the frame"
+    }
+  }
+}

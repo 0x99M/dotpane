@@ -1,0 +1,21 @@
+{
+  "order": 1816,
+  "plan": "pro",
+  "summary": "Wait for lime, then click as fast as you can. Your time in milliseconds, and your best.",
+  "tags": ["fun", "games", "reflexes", "timer"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Start.",
+      "text": "Click the pad or press Space. It turns dark and waits a random 1.5 to 4.5 seconds, so you can't guess the moment."
+    },
+    {
+      "head": "React.",
+      "text": "When it turns lime and says Now, click or press Space. Press too soon and the round doesn't count."
+    },
+    {
+      "head": "Measure.",
+      "text": "The time from the change to your press is measured with performance.now(). Your best time is kept in dash.storage."
+    }
+  ]
+}

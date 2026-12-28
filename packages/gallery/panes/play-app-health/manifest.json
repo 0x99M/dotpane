@@ -1,0 +1,20 @@
+{
+  "name": "Play app health",
+  "description": "An Android app's crash rate and not-responding (ANR) rate from Google Play's vitals: the latest day, the 28-day rate, and a chart of the last 14 days.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "Package name (com.example.app)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "PLAY_KEY": {
+      "label": "Google Play Console service account key file (the JSON from Google Cloud)",
+      "hosts": ["playdeveloperreporting.googleapis.com"],
+      "required": true
+    }
+  },
+  "network": ["playdeveloperreporting.googleapis.com"]
+}

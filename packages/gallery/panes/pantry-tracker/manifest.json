@@ -1,0 +1,15 @@
+{
+  "name": "Pantry tracker",
+  "description": "Food in your cupboard, fridge and freezer with its use-by date, soonest first. Things to use soon and things past their date stand out; press Used when one is gone. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "soonDays": {
+      "type": "number",
+      "label": "Mark as use soon this many days ahead",
+      "default": 3,
+      "min": 1,
+      "max": 30
+    }
+  },
+  "network": []
+}

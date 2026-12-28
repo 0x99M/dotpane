@@ -1,0 +1,27 @@
+{
+  "order": 3321,
+  "plan": "max",
+  "extends": "opsgenie-alerts",
+  "summary": "Opsgenie alerts you can acknowledge or close, who is on call now, and a seven-day alert review.",
+  "note": "Atlassian stopped selling Opsgenie in June 2025 and ends it on 5 April 2027. The pane stops working then.",
+  "tags": ["opsgenie", "alerts", "incidents", "on-call", "observability", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane runs your alert search. Every 30 minutes it reads your schedules, who is on call on up to four of them, and the last seven days of alerts."
+    },
+    {
+      "head": "Act.",
+      "text": "Click a priority chip to filter. Ack and Close ask for a second click, then send the action to Opsgenie, which applies it within seconds. The key needs update access."
+    },
+    {
+      "head": "Review.",
+      "text": "The 7 days tab charts alerts per day and shows the median time to acknowledge and to close, plus the sources that fired most."
+    },
+    {
+      "head": "Note.",
+      "text": "Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 5 April 2027. The pane works for existing accounts until Opsgenie is switched off."
+    }
+  ]
+}

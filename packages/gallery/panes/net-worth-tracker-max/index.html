@@ -1,0 +1,70 @@
+<div class="pane">
+  <div class="cards">
+    <div><span>Net worth</span><b id="net" data-dash-private></b></div>
+    <div><span>This month</span><b id="month" data-dash-private></b></div>
+    <div><span id="year-label">Over 12 months</span><b id="year" data-dash-private></b></div>
+    <div><span>Debt to assets</span><b id="ratio" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="accounts">Accounts</button>
+    <button type="button" role="tab" data-tab="history">History</button>
+    <button type="button" role="tab" data-tab="breakdown">Breakdown</button>
+  </div>
+  <section id="panel-accounts" class="panel">
+    <ul id="list" data-dash-private class="rows" aria-label="Accounts"></ul>
+    <p id="empty" class="muted" hidden>
+      Add what you own and what you owe. Each month's total is kept as you go.
+    </p>
+    <form id="add" class="add">
+      <input
+        id="name"
+        data-dash-private
+        type="text"
+        maxlength="40"
+        placeholder="Name"
+        aria-label="Name"
+        required
+      />
+      <input
+        id="amount"
+        data-dash-private
+        type="text"
+        inputmode="decimal"
+        placeholder="Amount"
+        aria-label="Amount"
+        required
+      />
+      <select id="cat" aria-label="Category"></select>
+      <button type="submit" class="primary">Add</button>
+    </form>
+  </section>
+  <section id="panel-history" class="panel" hidden>
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis">
+      <span id="ax0" data-dash-private></span><span id="ax1"></span><span id="ax2"></span>
+    </div>
+    <div class="foot">
+      <p class="legend">
+        <span><i class="key"></i>Net worth</span>
+        <span><i class="key lime"></i>Assets</span>
+        <span><i class="key grey"></i>Debts</span>
+      </p>
+      <p class="export">
+        <a id="csv" download="net-worth.csv" href="data:text/csv;charset=utf-8,"
+          >CSV of every month</a
+        >
+      </p>
+    </div>
+  </section>
+  <section id="panel-breakdown" class="panel" hidden>
+    <ul id="cats" data-dash-private class="rows cats" aria-label="By category"></ul>
+  </section>
+  <p id="error" class="error" hidden></p>
+</div>

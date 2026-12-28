@@ -1,0 +1,26 @@
+{
+  "order": 1009,
+  "plan": "max",
+  "extends": "earthquakes",
+  "summary": "A world map of the week's earthquakes, filters by size and time, and quakes near a place you pick.",
+  "tags": ["earthquakes", "science", "world", "usgs", "maps"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the public USGS feed of magnitude 2.5+ earthquakes of the past week. No key is needed."
+    },
+    {
+      "head": "Map.",
+      "text": "Each quake is a dot on an SVG world map: bigger and darker as the magnitude rises, lime from magnitude 6. Pointing at a row lights up its dot."
+    },
+    {
+      "head": "Filter.",
+      "text": "Chips narrow the map and list to 2.5+, 4.5+ or 6+ and to the past day or week. Your choice is kept in the pane's storage."
+    },
+    {
+      "head": "Near you.",
+      "text": "Near mode asks the USGS event search for quakes within your radius of the place in settings, zooms the map there and lists distances."
+    }
+  ]
+}

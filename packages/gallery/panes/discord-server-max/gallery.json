@@ -1,0 +1,22 @@
+{
+  "order": 3617,
+  "plan": "max",
+  "extends": "discord-server",
+  "summary": "Your Discord server with counts and channels, the latest messages of any text channel, and posting as your bot.",
+  "tags": ["discord", "community", "chat", "members", "messages"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Create a Discord app with a bot, turn on its Message Content intent (otherwise messages arrive without text), invite it with Read Message History and Send Messages, and save its token."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 5 minutes the pane asks Discord for the open channel's 30 latest messages; every 15 minutes also for the server's counts and channels. Click any text channel on the left to read it."
+    },
+    {
+      "head": "Post.",
+      "text": "Type in the box and press Enter or Post to send a message to the open channel as your bot. Shift+Enter adds a new line."
+    }
+  ]
+}

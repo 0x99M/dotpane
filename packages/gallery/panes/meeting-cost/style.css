@@ -1,0 +1,123 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+#state {
+  color: var(--dash-muted, #555d6a);
+}
+
+#state.on {
+  color: #3f5800;
+  font-weight: 800;
+}
+
+.live {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.cost {
+  max-width: 100%;
+  overflow: hidden;
+  font-size: clamp(24px, 9vw, 52px);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.live.on {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.elapsed {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.pace {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  text-align: center;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+input {
+  min-width: 0;
+  min-height: 30px;
+  box-sizing: border-box;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+  font-size: 13px;
+}
+
+.buttons {
+  display: flex;
+  gap: 6px;
+}
+
+button {
+  flex: 1;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+button.primary.on {
+  background: #c9f24d;
+  color: #1a1c1f;
+}

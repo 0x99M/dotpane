@@ -1,0 +1,13 @@
+{
+  "name": "Koyeb deployments",
+  "description": "Your Koyeb services with the last 20 deployments of the one you pick: status, commit, author and time to go live, a chart of deployment times, and buttons to redeploy, pause and resume.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "KOYEB_TOKEN": {
+      "label": "Koyeb API token",
+      "hosts": ["app.koyeb.com"],
+      "required": true
+    }
+  },
+  "network": ["app.koyeb.com"]
+}

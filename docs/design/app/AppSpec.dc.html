@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>App hand-off sheet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+</style>
+</helmet>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 44px; min-height: 100vh; padding: 48px clamp(16px, 4vw, 56px) 64px; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.45">
+
+<header style="display: flex; flex-direction: column; gap: 10px; max-width: 820px">
+<h1 style="margin: 0; font-size: 40px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.05">App hand-off sheet</h1>
+<p style="margin: 0; font-size: 16px; color: #3d434d">How the Glow look is applied to the app that is already built. The restyle changes colour, type, shape and spacing. It keeps every label, role and reading order, so the browser and accessibility tests keep passing.</p>
+</header>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em">Tokens: apps/web/src/styles/tokens.css</h2>
+<div style="padding: 8px 10px 10px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05); overflow-x: auto">
+<div style="min-width: 900px">
+<div style="display: grid; grid-template-columns: 250px 220px minmax(0, 1.4fr) minmax(0, 1.2fr); align-items: center; gap: 12px; padding: 10px 12px; font-size: 12px; font-weight: 600; color: #5b6270"><span>Token</span><span>Today</span><span>Glow</span><span>Used for</span></div>
+<sc-for list="{{tokens}}" as="t" hint-placeholder-count="20"><div style="display: grid; grid-template-columns: 250px 220px minmax(0, 1.4fr) minmax(0, 1.2fr); align-items: center; gap: 12px; min-height: 46px; padding: 4px 12px; border-top: 1px solid #eceef1">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">{{t.name}}</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #5b6270; overflow-wrap: anywhere">{{t.old}}</span>
+<span style="display: flex; align-items: center; gap: 10px; min-width: 0"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: {{t.swatch}}; box-shadow: inset 0 0 0 1px rgba(20, 24, 32, 0.14)"></span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 500; overflow-wrap: anywhere">{{t.next}}</span></span>
+<span style="color: #3d434d; font-size: 13px">{{t.use}}</span>
+</div></sc-for>
+</div>
+</div>
+<p style="margin: 0; max-width: 820px; color: #3d434d">The danger, success and warning colours and their soft tints stay as they are: they already pass contrast on white and on their tints.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em">Shared components: apps/web/src/components/ui</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 16px; align-items: start">
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Button: four variants, two sizes</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<button style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Primary</button>
+<button style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Secondary</button>
+<button style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #b42318; color: #ffffff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Danger</button>
+<button style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: transparent; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Ghost</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<button style="min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Small</button>
+<button style="min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Small</button>
+<button disabled aria-busy="true" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; opacity: 0.45">Loading or off</button>
+<button style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; outline: 2px solid #1a1c1f; outline-offset: 2px">Focused</button>
+</div>
+<p style="margin: 0; font-size: 13px; color: #3d434d">Medium is 48px tall, small is 40px. All buttons are pills. Focus is a 2px ink ring, 2px away, on every control.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Badge, icon button and mode toggle</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="padding: 4px 12px; border-radius: 999px; background: #f1f3f5; color: #3d434d; font-size: 12px; font-weight: 700">Neutral</span>
+<span style="padding: 4px 12px; border-radius: 999px; background: #e3f7a8; color: #2f4200; font-size: 12px; font-weight: 700">Accent</span>
+<span style="padding: 4px 12px; border-radius: 999px; background: #e6f4ea; color: #166c2f; font-size: 12px; font-weight: 700">Success</span>
+<span style="padding: 4px 12px; border-radius: 999px; background: #fdf3dc; color: #8a5a00; font-size: 12px; font-weight: 700">Warning</span>
+<span style="padding: 4px 12px; border-radius: 999px; background: #fdecea; color: #912018; font-size: 12px; font-weight: 700">Danger</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button aria-label="Canvas settings" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #f1f3f5; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: #1a1c1f"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+<button aria-label="Close" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: #5b6270; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></button>
+<div role="group" aria-label="Mode" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #f1f3f5">
+<button aria-pressed="true" style="min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: #1a1c1f; color: #ffffff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">View</button>
+<button aria-pressed="false" style="min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: transparent; color: #5b6270; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Edit</button>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #3d434d">Icon buttons are 44px circles. The selected side of a toggle, a file tab and a filter is ink with white text.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Field: input, select, textarea, checkbox</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #5b6270">Name<input value="Ops" style="width: 100%; height: 48px; box-sizing: border-box; padding: 0 14px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 600"><span style="font-size: 12.5px; font-weight: 500">A hint sits under the field.</span></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #5b6270">Template<select style="width: 100%; height: 48px; box-sizing: border-box; padding: 0 12px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 600"><option>Fetch JSON</option><option>Blank</option><option>Chart</option></select></label>
+</div>
+<label style="display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; cursor: pointer"><input type="checkbox" checked style="width: 20px; height: 20px; margin: 0; accent-color: #1a1c1f">Show seconds</label>
+<p style="margin: 0; font-size: 13px; color: #3d434d">Fields are filled, with no border. An invalid field gets a 2px danger ring, a soft danger fill and its message underneath.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Meter: three levels</h3>
+<sc-for list="{{meters}}" as="m" hint-placeholder-count="3"><div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px"><span style="font-weight: 700">Proxy calls</span><span style="color: #5b6270; font-variant-numeric: tabular-nums">{{m.text}}</span></div>
+<div role="img" aria-label="{{m.label}}" style="height: 8px; margin-top: 8px; border-radius: 999px; background: #eceef1; overflow: hidden"><div style="width: {{m.width}}; height: 100%; border-radius: 999px; background: {{m.color}}"></div></div>
+</div></sc-for>
+<p style="margin: 0; font-size: 13px; color: #3d434d">Ink below 80%, warning from 80%, danger at the limit. The lime bar is only for dark cards, where it has contrast.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Empty state and skeleton</h3>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 26px 20px; border-radius: 20px; background: #f1f3f5; text-align: center">
+<div style="font-size: 18px; font-weight: 700; letter-spacing: -0.02em">No secrets yet</div>
+<div style="max-width: 360px; color: #3d434d">Store an API key once, then let panes use it on the hosts you allow.</div>
+<button style="min-height: 48px; margin-top: 6px; padding: 0 22px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">Add secret</button>
+</div>
+<div role="img" aria-label="Loading" style="display: flex; flex-direction: column; gap: 10px">
+<div style="height: 44px; border-radius: 14px; background: #eceef1"></div>
+<div style="width: 70%; height: 44px; border-radius: 14px; background: #f1f3f5"></div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 24px; background: #1a1c1f; color: #ffffff">
+<h3 style="margin: 0; font-size: 15px; font-weight: 700">Type and shape</h3>
+<div style="font-size: 30px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1">Page title, 30px, 700</div>
+<div style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em">Dialog title, 20px, 700</div>
+<div style="font-size: 15px; font-weight: 700">Card title, 15px, 700</div>
+<div style="color: #c8ccd3">Body, 14px, 500. Labels and table headers, 12px, 600.</div>
+<div style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #c9f24d">Code, secret names and hosts: JetBrains Mono 12.5px</div>
+<div style="color: #c8ccd3">Radius: 24px cards, 28px dialogs, 20px panes, 16px fields, pills for buttons and badges.</div>
+</div>
+
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em">Changes the tokens file can't make alone</h2>
+<ol style="margin: 0; padding: 22px 26px 22px 46px; border-radius: 24px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 10px 30px rgba(20, 24, 32, 0.05); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 12px 48px">
+<sc-for list="{{notes}}" as="n" hint-placeholder-count="8"><li style="padding-left: 4px"><strong style="font-weight: 700">{{n.head}}</strong> <span style="color: #3d434d">{{n.text}}</span></li></sc-for>
+</ol>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":2700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const rows = [
+      ['--color-bg', '#f5f6f8', '#eceef1', 'Page behind everything'],
+      ['--color-surface', '#ffffff', '#ffffff', 'Cards, sidebar, dialogs, panes'],
+      ['--color-surface-muted', '#eef0f3', '#f1f3f5', 'Fields, secondary buttons, active nav row'],
+      ['--color-text', '#17191c', '#1a1c1f', 'Text, links, selected toggles, dark cards'],
+      ['--color-muted', '#555d6a', '#5b6270', 'Labels and secondary text, 5.2:1 or better'],
+      ['--color-border', '#d5d9df', '#e4e7eb', 'Row dividers only; cards have no border'],
+      ['--color-border-strong', '#9aa2ad', '#8d94a0', 'Resize handle mark'],
+      ['--color-accent', '#2456d3', '#c9f24d', 'Primary buttons and highlights, never text'],
+      ['--color-accent-hover', '#1c45ad', '#b9e535', 'Primary button, hover'],
+      ['--color-accent-soft', '#e8eefc', '#e3f7a8', 'Accent badge, drag placeholder'],
+      ['--color-on-accent', '#ffffff', '#1a1c1f', 'Text on lime, 13:1'],
+      ['--color-focus', '#2456d3', '#1a1c1f', 'Focus ring'],
+      ['--color-grid-dot', '#c3c8d0', '#aab0ba', 'Canvas dots, View mode'],
+      ['--color-grid-dot-strong', '#7d8794', '#6f7783', 'Canvas dots, Edit mode'],
+      ['--color-overlay', 'rgb(15 18 22 / 0.45)', 'rgb(26 28 31 / 0.38)', 'Behind dialogs and the phone menu'],
+      ['--radius-card', '8px', '24px', 'Cards and the sidebar'],
+      ['--radius-control', '8px', '16px', 'Fields and menus'],
+      ['--font-sans', 'system-ui', 'Manrope 500, 600, 700', 'All interface text'],
+      ['--font-mono', 'ui-monospace', 'JetBrains Mono 400, 500', 'Code, secret names, hosts'],
+      ['--shadow-card', '0 1px 2px, 6%', '0 1px 2px 4% + 0 10px 30px 5%', 'Cards at rest'],
+      ['--shadow-overlay', '0 12px 32px, 18%', '0 30px 80px 30%', 'Dialogs, menus, toasts'],
+    ];
+    const isColor = (v) => v.charAt(0) === '#' || v.indexOf('rgb') === 0;
+    return {
+      tokens: rows.map((r) => ({
+        name: r[0], old: r[1], next: r[2], use: r[3],
+        swatch: isColor(r[2]) ? r[2].replace('rgb(26 28 31 / 0.38)', 'rgba(26, 28, 31, 0.38)') : '#ffffff',
+      })),
+      meters: [
+        { text: '42,180 / 100,000 this month', label: '42 percent used', width: '42%', color: '#1a1c1f' },
+        { text: '86,400 / 100,000 this month', label: '86 percent used', width: '86%', color: '#8a5a00' },
+        { text: '100,000 / 100,000 this month', label: 'Limit reached', width: '100%', color: '#b42318' },
+      ],
+      notes: [
+        { head: 'Links and the active nav row.', text: 'They use the accent colour as text today. Lime on white is 1.3:1, so they become ink, bold, on the muted surface.' },
+        { head: 'Buttons.', text: 'Pills, 48px and 40px tall. Primary is lime with ink text; danger stays red with white text.' },
+        { head: 'Meter.', text: 'Ink instead of accent below 80%.' },
+        { head: 'Toast.', text: 'A dark card with a coloured dot for the tone, in place of the coloured left border.' },
+        { head: 'Shell.', text: 'The sidebar becomes a white card floating on the page, 16px from the edges; the page header loses its bar and border; the logo mark joins the word.' },
+        { head: 'Pane card.', text: '20px corners and a soft shadow instead of a border. The name bar with the drag handle and menu shows in Edit mode only.' },
+        { head: 'Fonts.', text: 'Served from the app itself. The app policy allows fonts from its own origin only, so no font service.' },
+        { head: 'Fields.', text: 'Filled, borderless; the error state is a ring plus a tint, so it does not rely on colour alone next to its message.' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

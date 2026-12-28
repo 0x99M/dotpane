@@ -1,0 +1,596 @@
+{
+  "responses": [
+    {
+      "match": ["api.transport.nsw.gov.au/v1/tp/departure_mon", "name_dm=200060"],
+      "json": {
+        "version": "10.2.1.42",
+        "systemMessages": [],
+        "locations": [
+          {
+            "id": "200060",
+            "name": "Central Station, Sydney",
+            "disassembledName": "Central Station",
+            "type": "stop",
+            "coord": [-33.883315, 151.206146],
+            "isGlobalId": true,
+            "properties": {
+              "stopId": "10101100"
+            }
+          }
+        ],
+        "stopEvents": [
+          {
+            "isRealtimeControlled": true,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Platform 18, Sydney",
+              "disassembledName": "Platform 18",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_1m__",
+            "transportation": {
+              "id": "nsw:010T1: :H:sj2",
+              "name": "Sydney Trains Network T1 North Shore & Western Line",
+              "disassembledName": "T1",
+              "number": "T1 North Shore & Western Line",
+              "iconId": 1,
+              "description": "Emu Plains or Richmond to City",
+              "product": {
+                "class": 1,
+                "name": "Sydney Trains Network",
+                "iconId": 1
+              },
+              "destination": {
+                "id": "0",
+                "name": "Emu Plains via Strathfield",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            },
+            "departureTimeEstimated": "__IN_2m__"
+          },
+          {
+            "isRealtimeControlled": true,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Platform 20, Sydney",
+              "disassembledName": "Platform 20",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_3m__",
+            "transportation": {
+              "id": "nsw:010T8: :H:sj2",
+              "name": "Sydney Trains Network T8 Airport & South Line",
+              "disassembledName": "T8",
+              "number": "T8 Airport & South Line",
+              "iconId": 1,
+              "description": "City to Macarthur via Airport",
+              "product": {
+                "class": 1,
+                "name": "Sydney Trains Network",
+                "iconId": 1
+              },
+              "destination": {
+                "id": "0",
+                "name": "Macarthur via Airport",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            },
+            "departureTimeEstimated": "__IN_3m__"
+          },
+          {
+            "isRealtimeControlled": true,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Platform 26, Sydney",
+              "disassembledName": "Platform 26",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_4m__",
+            "transportation": {
+              "id": "nsw:020M1: :H:sj2",
+              "name": "Sydney Metro Network M1 Metro North West & Bankstown Line",
+              "disassembledName": "M1",
+              "number": "M1 Metro North West & Bankstown Line",
+              "iconId": 2,
+              "description": "Tallawong to Sydenham",
+              "product": {
+                "class": 2,
+                "name": "Sydney Metro Network",
+                "iconId": 2
+              },
+              "destination": {
+                "id": "0",
+                "name": "Tallawong",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            },
+            "departureTimeEstimated": "__IN_4m__"
+          },
+          {
+            "isRealtimeControlled": true,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Central Chalmers Street, Platform 1, Sydney",
+              "disassembledName": "Central Chalmers Street, Platform 1",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_6m__",
+            "transportation": {
+              "id": "nsw:040L2: :H:sj2",
+              "name": "Sydney Light Rail Network L2 Randwick Line",
+              "disassembledName": "L2",
+              "number": "L2 Randwick Line",
+              "iconId": 4,
+              "description": "Circular Quay to Randwick",
+              "product": {
+                "class": 4,
+                "name": "Sydney Light Rail Network",
+                "iconId": 4
+              },
+              "destination": {
+                "id": "0",
+                "name": "Randwick",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            },
+            "departureTimeEstimated": "__IN_8m__"
+          },
+          {
+            "isRealtimeControlled": false,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Stand D, Sydney",
+              "disassembledName": "Stand D",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_9m__",
+            "transportation": {
+              "id": "nsw:050333: :H:sj2",
+              "name": "Sydney Buses Network 333",
+              "disassembledName": "333",
+              "number": "333",
+              "iconId": 5,
+              "description": "Bondi Beach to Circular Quay",
+              "product": {
+                "class": 5,
+                "name": "Sydney Buses Network",
+                "iconId": 5
+              },
+              "destination": {
+                "id": "0",
+                "name": "Bondi Beach",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            }
+          },
+          {
+            "isRealtimeControlled": true,
+            "location": {
+              "id": "2000338",
+              "name": "Central Station, Platform 16, Sydney",
+              "disassembledName": "Platform 16",
+              "type": "platform",
+              "coord": [-33.882924, 151.206464],
+              "properties": {
+                "stopId": "10101100",
+                "platform": "CE18"
+              },
+              "parent": {
+                "id": "200060",
+                "name": "Central Station, Sydney",
+                "disassembledName": "Central Station",
+                "type": "stop"
+              }
+            },
+            "departureTimePlanned": "__IN_12m__",
+            "transportation": {
+              "id": "nsw:010T4: :H:sj2",
+              "name": "Sydney Trains Network T4 Eastern Suburbs & Illawarra Line",
+              "disassembledName": "T4",
+              "number": "T4 Eastern Suburbs & Illawarra Line",
+              "iconId": 1,
+              "description": "Bondi Junction to Cronulla",
+              "product": {
+                "class": 1,
+                "name": "Sydney Trains Network",
+                "iconId": 1
+              },
+              "destination": {
+                "id": "0",
+                "name": "Cronulla",
+                "type": "stop"
+              },
+              "properties": {
+                "isTTB": true,
+                "tripCode": 271
+              }
+            },
+            "properties": {
+              "WheelchairAccess": "true"
+            },
+            "departureTimeEstimated": "__IN_12m__",
+            "isCancelled": true
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "api.transport.nsw.gov.au/v1/tp/trip?",
+        "name_origin=200060",
+        "name_destination=200020"
+      ],
+      "json": {
+        "version": "10.2.1.42",
+        "systemMessages": [],
+        "journeys": [
+          {
+            "rating": 0,
+            "isAdditional": false,
+            "interchanges": 0,
+            "legs": [
+              {
+                "duration": 420,
+                "isRealtimeControlled": true,
+                "origin": {
+                  "id": "2000338",
+                  "name": "Central Station, Platform 23, Sydney",
+                  "disassembledName": "Central Station",
+                  "type": "platform",
+                  "departureTimePlanned": "__IN_3m__",
+                  "departureTimeEstimated": "__IN_4m__"
+                },
+                "destination": {
+                  "id": "2000338",
+                  "name": "Circular Quay Station, Platform 1, Sydney",
+                  "disassembledName": "Circular Quay Station",
+                  "type": "platform",
+                  "arrivalTimePlanned": "__IN_10m__",
+                  "arrivalTimeEstimated": "__IN_11m__"
+                },
+                "transportation": {
+                  "id": "nsw:010T2: :H:sj2",
+                  "name": "Sydney Trains Network T2",
+                  "disassembledName": "T2",
+                  "number": "T2",
+                  "product": {
+                    "class": 1,
+                    "name": "Sydney Trains Network",
+                    "iconId": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "rating": 0,
+            "isAdditional": false,
+            "interchanges": 0,
+            "legs": [
+              {
+                "duration": 180,
+                "isRealtimeControlled": true,
+                "origin": {
+                  "id": "2000338",
+                  "name": "Central Station, Chalmers Street, Sydney",
+                  "disassembledName": "Central Chalmers Street",
+                  "type": "platform",
+                  "departureTimePlanned": "__IN_5m__"
+                },
+                "destination": {
+                  "id": "2000338",
+                  "name": "Central Chalmers Street Light Rail",
+                  "disassembledName": "Central Chalmers Street",
+                  "type": "platform",
+                  "arrivalTimePlanned": "__IN_8m__"
+                },
+                "transportation": {
+                  "product": {
+                    "class": 100,
+                    "name": "footpath",
+                    "iconId": 100
+                  }
+                }
+              },
+              {
+                "duration": 1020,
+                "isRealtimeControlled": true,
+                "origin": {
+                  "id": "2000338",
+                  "name": "Central Chalmers Street Light Rail, Platform 2",
+                  "disassembledName": "Central Chalmers Street",
+                  "type": "platform",
+                  "departureTimePlanned": "__IN_8m__",
+                  "departureTimeEstimated": "__IN_9m__"
+                },
+                "destination": {
+                  "id": "2000338",
+                  "name": "Circular Quay Light Rail, Platform 1",
+                  "disassembledName": "Circular Quay Light Rail",
+                  "type": "platform",
+                  "arrivalTimePlanned": "__IN_25m__",
+                  "arrivalTimeEstimated": "__IN_26m__"
+                },
+                "transportation": {
+                  "id": "nsw:010T2: :H:sj2",
+                  "name": "Sydney Light Rail Network L2",
+                  "disassembledName": "L2",
+                  "number": "L2",
+                  "product": {
+                    "class": 4,
+                    "name": "Sydney Light Rail Network",
+                    "iconId": 4
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "rating": 0,
+            "isAdditional": false,
+            "interchanges": 1,
+            "legs": [
+              {
+                "duration": 240,
+                "isRealtimeControlled": true,
+                "origin": {
+                  "id": "2000338",
+                  "name": "Central Station, Platform 26, Sydney",
+                  "disassembledName": "Central Station",
+                  "type": "platform",
+                  "departureTimePlanned": "__IN_9m__",
+                  "departureTimeEstimated": "__IN_9m__"
+                },
+                "destination": {
+                  "id": "2000338",
+                  "name": "Martin Place Station, Platform 2",
+                  "disassembledName": "Martin Place Station",
+                  "type": "platform",
+                  "arrivalTimePlanned": "__IN_13m__",
+                  "arrivalTimeEstimated": "__IN_13m__"
+                },
+                "transportation": {
+                  "id": "nsw:010T2: :H:sj2",
+                  "name": "Sydney Metro Network M1",
+                  "disassembledName": "M1",
+                  "number": "M1",
+                  "product": {
+                    "class": 2,
+                    "name": "Sydney Metro Network",
+                    "iconId": 2
+                  }
+                }
+              },
+              {
+                "duration": 420,
+                "isRealtimeControlled": true,
+                "origin": {
+                  "id": "2000338",
+                  "name": "Martin Place Station",
+                  "disassembledName": "Martin Place",
+                  "type": "platform",
+                  "departureTimePlanned": "__IN_13m__"
+                },
+                "destination": {
+                  "id": "2000338",
+                  "name": "Circular Quay, Alfred St, Stand B",
+                  "disassembledName": "Circular Quay",
+                  "type": "platform",
+                  "arrivalTimePlanned": "__IN_20m__"
+                },
+                "transportation": {
+                  "product": {
+                    "class": 100,
+                    "name": "footpath",
+                    "iconId": 100
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.transport.nsw.gov.au/v1/tp/add_info", "itdLPxx_selStop=200060"],
+      "json": {
+        "version": "10.2.1.42",
+        "systemMessages": [],
+        "infos": {
+          "current": [
+            {
+              "id": "ems-41022",
+              "version": 3,
+              "type": "lineInfo",
+              "infoType": "lineInfo",
+              "priority": "high",
+              "timestamps": {
+                "creation": "__AGO_2d__",
+                "lastModification": "__AGO_3h__",
+                "availability": {
+                  "from": "__AGO_2d__",
+                  "to": "__IN_3d__"
+                },
+                "validity": [
+                  {
+                    "from": "__AGO_1d__",
+                    "to": "__IN_1d__"
+                  }
+                ]
+              },
+              "urlText": "Trackwork: T8 Airport & South Line buses replace trains between Central and Revesby",
+              "url": "https://transportnsw.info/alerts/details#/ems-41022",
+              "content": "<div><p>Buses replace trains between <strong>Central</strong> and <strong>Revesby</strong> from 8pm Friday until 2am Monday.</p><p>Plan your trip and allow extra travel time.</p></div>",
+              "subtitle": "Trackwork: T8 Airport & South Line buses replace trains between Central and Revesby",
+              "properties": {
+                "publisher": "ems.comms.addinfo",
+                "infoType": "lineInfo",
+                "smsText": "Trackwork: T8 Airport & South Line buses replace trains between Central and Revesby"
+              },
+              "affected": {
+                "lines": [
+                  {
+                    "id": "nsw:0T8",
+                    "name": "T8",
+                    "number": "T8",
+                    "disassembledName": "T8",
+                    "product": {
+                      "class": 1,
+                      "name": "Sydney Trains Network"
+                    }
+                  }
+                ],
+                "stops": [
+                  {
+                    "id": "200060",
+                    "name": "Central Station, Sydney",
+                    "type": "stop"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ems-40918",
+              "version": 3,
+              "type": "lineInfo",
+              "infoType": "lineInfo",
+              "priority": "normal",
+              "timestamps": {
+                "creation": "__AGO_2d__",
+                "lastModification": "__AGO_3h__",
+                "availability": {
+                  "from": "__AGO_2d__",
+                  "to": "__IN_3d__"
+                },
+                "validity": [
+                  {
+                    "from": "__AGO_1d__",
+                    "to": "__IN_1d__"
+                  }
+                ]
+              },
+              "urlText": "Lift out of service at Central Station, Platform 23",
+              "url": "https://transportnsw.info/alerts/details#/ems-40918",
+              "content": "<p>The lift to Platform 23 is out of service. Use the lift at Platform 24 and the Eddy Avenue concourse.</p>",
+              "subtitle": "Lift out of service at Central Station, Platform 23",
+              "properties": {
+                "publisher": "ems.comms.addinfo",
+                "infoType": "lineInfo",
+                "smsText": "Lift out of service at Central Station, Platform 23"
+              },
+              "affected": {
+                "lines": [],
+                "stops": [
+                  {
+                    "id": "200060",
+                    "name": "Central Station, Sydney",
+                    "type": "stop"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["api.transport.nsw.gov.au/v1/tp/add_info", "itdLPxx_selStop=200020"],
+      "json": {
+        "version": "10.2.1.42",
+        "infos": {
+          "current": []
+        }
+      }
+    }
+  ]
+}

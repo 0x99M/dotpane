@@ -1,0 +1,26 @@
+{
+  "order": 4911,
+  "plan": "max",
+  "extends": "mancala",
+  "summary": "Sowing game with four computer levels, rule variants, undo, hints, a move log and your record per level.",
+  "tags": ["fun", "games", "board-game", "strategy", "mancala", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set the table.",
+      "text": "Pick the computer's level, three to six seeds a pit, whether a capture needs seeds opposite (or happens always, or never), and who gets the seeds left when a side runs dry."
+    },
+    {
+      "head": "Play it out.",
+      "text": "Seeds are sown one by one so you can follow them. The computer searches ahead with alpha-beta pruning, counting extra turns; Expert deepens until a short time budget runs out."
+    },
+    {
+      "head": "Get help.",
+      "text": "Undo takes back your last move and the computer's replies. Hint runs a deep search for you and lights up the pit it likes. Keys: 1 to 6, U and H."
+    },
+    {
+      "head": "Keep score.",
+      "text": "Every move goes into the log. Wins, losses, draws and your best winning margin per level are kept in dash.storage, and so is the game in progress."
+    }
+  ]
+}

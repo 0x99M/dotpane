@@ -1,0 +1,26 @@
+{
+  "order": 4305,
+  "plan": "max",
+  "extends": "openalex-works",
+  "summary": "An author's or topic's record from OpenAlex: h-index, citations per year, top works and co-authors.",
+  "tags": ["science", "research", "openalex", "citations", "chart"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "For an author, the pane looks the name up in OpenAlex once and keeps the match in storage. For a topic, it searches titles and abstracts."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours it asks OpenAlex's free API for the totals, the counts per year, the 20 newest and the 20 most cited works: three or four calls, well inside the free daily budget. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show citations or works per year for the years you choose, with the current year marked as partial. Tiles give works, citations, h-index and i10-index, or a topic's growth."
+    },
+    {
+      "head": "Explore.",
+      "text": "Tabs list the newest works, the most cited works and the people who appear most often beside the author. Choose a person to follow them instead."
+    }
+  ]
+}

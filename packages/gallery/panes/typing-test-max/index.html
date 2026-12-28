@@ -1,0 +1,65 @@
+<div class="pane">
+  <div class="top">
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="test">Test</button>
+      <button type="button" role="tab" data-tab="history">History</button>
+      <button type="button" role="tab" data-tab="keys">Keys</button>
+    </div>
+    <select id="mode" aria-label="Test">
+      <option>Timed 30 s</option>
+      <option>Timed 60 s</option>
+      <option>25 words</option>
+      <option>50 words</option>
+      <option>Passage</option>
+    </select>
+    <label class="check"><input id="punct" type="checkbox" /> Punctuation</label>
+  </div>
+
+  <section data-panel="test" class="panel">
+    <header>
+      <span class="stat"><b id="wpm">0</b> WPM</span>
+      <span class="stat"><b id="acc">100%</b> accuracy</span>
+      <span class="stat"><b id="clock">0</b> <span id="clock-unit">s left</span></span>
+      <span id="progress" class="progress"></span>
+    </header>
+    <p id="text" class="text"></p>
+    <input
+      id="type"
+      type="text"
+      autocomplete="off"
+      autocapitalize="off"
+      spellcheck="false"
+      aria-label="Type the text here"
+      aria-describedby="text"
+      placeholder="Start typing to begin"
+    />
+    <div class="bar">
+      <span id="msg" class="msg" aria-live="polite"></span>
+      <button id="restart" type="button" class="primary">Restart</button>
+    </div>
+  </section>
+
+  <section data-panel="history" class="panel">
+    <dl id="summary" class="stats"></dl>
+    <svg id="chart" class="chart" viewBox="0 0 320 110" role="img"></svg>
+    <ol id="runs" class="runs"></ol>
+    <div class="bar">
+      <span class="msg"></span>
+      <button id="clear-runs" type="button" class="quiet">Clear history</button>
+    </div>
+  </section>
+
+  <section data-panel="keys" class="panel">
+    <div id="kb" class="kb" role="img"></div>
+    <p class="legend">
+      <i class="k4"></i> 98%+ <i class="k3"></i> 94%+ <i class="k2"></i> 88%+
+      <i class="k1"></i> lower <i></i> too few presses
+    </p>
+    <p id="weak" class="msg"></p>
+    <div class="bar">
+      <button id="practise" type="button" class="primary">Practise weak keys</button>
+      <span class="msg"></span>
+      <button id="clear-keys" type="button" class="quiet">Reset key stats</button>
+    </div>
+  </section>
+</div>

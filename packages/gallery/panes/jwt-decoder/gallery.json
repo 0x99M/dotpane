@@ -1,0 +1,21 @@
+{
+  "order": 3202,
+  "plan": "pro",
+  "summary": "Paste a JWT to read its header and claims, and see when it was issued and when it expires.",
+  "tags": ["jwt", "developer", "tools", "auth", "decoder"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Paste a token, with or without “Bearer ”. The pane splits it at the dots and decodes the Base64url header and payload in your browser."
+    },
+    {
+      "head": "Read.",
+      "text": "The header and the claims are shown as indented JSON, and iat, nbf and exp become times you can read, like “expires in 3 h”."
+    },
+    {
+      "head": "Stay local.",
+      "text": "Nothing is saved or sent, so a live token never leaves the pane. The signature is not checked: decoding is not verifying."
+    }
+  ]
+}

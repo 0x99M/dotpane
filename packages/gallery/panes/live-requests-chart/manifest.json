@@ -1,0 +1,16 @@
+{
+  "name": "Live requests chart",
+  "description": "Requests per second for one service, as a line.",
+  "size": { "default": [6, 4], "min": [3, 3] },
+  "props": {
+    "service": { "type": "string", "label": "Service", "default": "api" }
+  },
+  "secrets": {
+    "METRICS_TOKEN": {
+      "label": "Metrics API token",
+      "hosts": ["api.example.com"],
+      "required": true
+    }
+  },
+  "network": ["api.example.com"]
+}

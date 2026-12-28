@@ -1,0 +1,26 @@
+{
+  "name": "Tic-tac-toe arena",
+  "description": "Tic-tac-toe against a computer with three levels, on 3 × 3, 4 × 4 or 5 × 5 boards, with undo, hints and a score history per board and level.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "size": {
+      "type": "select",
+      "label": "Board",
+      "options": ["3 × 3", "4 × 4", "5 × 5"],
+      "default": "3 × 3"
+    },
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard"],
+      "default": "Medium"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who goes first",
+      "options": ["Take turns", "You", "Computer"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

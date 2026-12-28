@@ -1,0 +1,55 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="week" aria-pressed="true">Week</button>
+      <button type="button" data-view="recipes" aria-pressed="false">Recipes</button>
+      <button type="button" data-view="shop" aria-pressed="false">Shopping</button>
+    </div>
+    <div class="nav" id="nav">
+      <button type="button" id="prev" aria-label="Last week">‹</button>
+      <span id="week">This week</span>
+      <button type="button" id="next" aria-label="Next week">›</button>
+    </div>
+  </header>
+
+  <section id="v-week">
+    <div class="grid" id="grid" data-dash-private></div>
+    <div class="bar">
+      <label class="hide" for="repeat">Repeat a week</label>
+      <select id="repeat" data-dash-private></select>
+      <button type="button" id="apply">Apply</button>
+      <button type="button" id="drop" class="quiet">Delete</button>
+      <span class="grow"></span>
+      <label class="hide" for="tname">Name for this week</label>
+      <input id="tname" data-dash-private maxlength="30" placeholder="Save week as…" />
+      <button type="button" id="tsave">Save</button>
+    </div>
+    <datalist id="recipe-names"></datalist>
+  </section>
+
+  <section id="v-recipes" hidden>
+    <ul id="rlist" data-dash-private class="rlist"></ul>
+    <form id="rform" class="editor">
+      <label for="rname">Recipe</label>
+      <input id="rname" data-dash-private maxlength="40" placeholder="Name, such as Pasta bake" />
+      <label for="rlines">Ingredients, one per line</label>
+      <textarea
+        id="rlines"
+        data-dash-private
+        placeholder="200 g pasta&#10;1 can tomatoes&#10;100 g cheese"
+      ></textarea>
+      <div class="row">
+        <button type="submit" class="go">Save recipe</button>
+        <button type="button" id="rnew">New</button>
+        <button type="button" id="rdel" class="quiet">Delete</button>
+        <span id="rnote" class="note"></span>
+      </div>
+    </form>
+  </section>
+
+  <section id="v-shop" hidden>
+    <p id="shead" class="note"></p>
+    <ul id="slist" data-dash-private class="slist"></ul>
+    <p id="sother" class="note"></p>
+  </section>
+</div>

@@ -1,0 +1,27 @@
+{
+  "name": "Home register",
+  "description": "A home inventory for insurance and moving: things by room and category with their value, purchase date, model or serial number and a small photo, room totals, a report of what is missing details, and CSV and backup export. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR"
+      ],
+      "default": "EUR"
+    }
+  },
+  "network": []
+}

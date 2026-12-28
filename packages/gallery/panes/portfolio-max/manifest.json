@@ -1,0 +1,13 @@
+{
+  "name": "Portfolio book",
+  "description": "Your holdings with an allocation donut, the gain or loss of each and of the whole, and a chart of the daily total kept in pane storage. Entered in the pane, valued with Finnhub quotes using your free API key. Crypto as Finnhub symbols such as BINANCE:BTCUSDT.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

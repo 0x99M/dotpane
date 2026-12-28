@@ -1,0 +1,21 @@
+{
+  "order": 306,
+  "plan": "pro",
+  "summary": "Strong random passwords with the length and characters you choose, one click to copy.",
+  "tags": ["tools", "security", "password", "generator"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "Set the length and tick the characters to use: lower case, upper case, digits and symbols, and whether to leave out look-alikes such as l, 1, O and 0."
+    },
+    {
+      "head": "Draw.",
+      "text": "Each character is drawn with crypto.getRandomValues, without bias, and every ticked set is used at least once."
+    },
+    {
+      "head": "Copy.",
+      "text": "Copy puts it on your clipboard. Passwords are never saved or sent anywhere."
+    }
+  ]
+}

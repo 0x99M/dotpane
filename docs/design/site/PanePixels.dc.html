@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pixel pad pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Pixel pad" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; text-align: left">
+<div style="display: flex; align-items: center; padding: 4px 6px 0 18px">
+<span style="flex: 1; font-size: 12.5px; font-weight: 600; color: #5b6270">Pixel pad</span>
+<button onClick="{{clear}}" style="min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #1a1c1f; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer">Clear</button>
+</div>
+<div role="group" aria-label="Drawing grid, 13 by 8" style="width: 221px; max-width: calc(100% - 16px); height: 136px; margin: 0 auto; font-size: 0; line-height: 0; overflow: hidden; touch-action: none">
+<sc-for list="{{cells}}" as="c" hint-placeholder-count="104"><button aria-label="{{c.label}}" onPointerDown="{{c.paint}}" onPointerEnter="{{c.drag}}" style="display: inline-block; width: 15px; height: 15px; margin: 1px; padding: 0; border: 0; border-radius: 4px; background: {{c.bg}}; cursor: crosshair"></button></sc-for>
+</div>
+<div role="group" aria-label="Colour" style="margin-top: auto; display: flex; justify-content: center; gap: 2px; padding: 0 8px 6px">
+<sc-for list="{{inks}}" as="k" hint-placeholder-count="4"><button aria-label="{{k.name}}" aria-pressed="{{k.on}}" onClick="{{k.pick}}" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: transparent; cursor: pointer"><span style="width: 24px; height: 24px; border-radius: 8px; background: {{k.color}}; box-shadow: {{k.ring}}"></span></button></sc-for>
+</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":280,"height":244}}'>
+class Component extends DCLogic {
+  start() {
+    const W = 13;
+    const grid = new Array(W * 8).fill('');
+    const rows = ['', '.....XX.XX...', '....XXXXXXX..', '....XXXXXXX..', '.....XXXXX...', '......XXX....', '.......X.....', ''];
+    rows.forEach((row, y) => {
+      for (let x = 0; x < row.length; x++) if (row[x] === 'X') grid[y * W + x] = '#1a1c1f';
+    });
+    grid[2 * W + 5] = '#c9f24d';
+    return grid;
+  }
+  renderVals() {
+    const grid = (this.state && this.state.grid) || (this.first || (this.first = this.start()));
+    const ink = (this.state && this.state.ink) || '#1a1c1f';
+    const set = (i, color) => {
+      const next = grid.slice();
+      next[i] = color;
+      this.setState({ grid: next });
+    };
+    return {
+      cells: grid.map((color, i) => ({
+        label: 'Row ' + (Math.floor(i / 13) + 1) + ', column ' + ((i % 13) + 1),
+        bg: color || '#eceef1',
+        paint: () => set(i, color === ink ? '' : ink),
+        drag: (e) => {
+          if (e.buttons === 1 && color !== ink) set(i, ink);
+        },
+      })),
+      inks: [['Ink', '#1a1c1f'], ['Lime', '#c9f24d'], ['Blue', '#6d9bff'], ['Violet', '#b79cff']].map((k) => ({
+        name: k[0],
+        color: k[1],
+        on: k[1] === ink,
+        ring: k[1] === ink ? '0 0 0 3px #ffffff, 0 0 0 5px #1a1c1f' : 'none',
+        pick: () => this.setState({ ink: k[1] }),
+      })),
+      clear: () => this.setState({ grid: new Array(104).fill('') }),
+    };
+  }
+}
+</script>
+</body>
+</html>

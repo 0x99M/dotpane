@@ -1,0 +1,33 @@
+{
+  "storage": {
+    "trips": [
+      {
+        "id": 1,
+        "name": "Lisbon in May",
+        "kind": "City break",
+        "nights": 4,
+        "weather": ["hot"],
+        "flying": true,
+        "notes": "Forecast 24 °C, a little rain on Saturday."
+      },
+      {
+        "id": 2,
+        "name": "Lake District",
+        "kind": "Hiking",
+        "nights": 2,
+        "weather": ["rain"],
+        "flying": false,
+        "notes": ""
+      }
+    ],
+    "trip:1": [
+      { "id": 1, "text": "Passport", "qty": 1, "bag": "Carry-on", "done": true },
+      { "id": 2, "text": "Phone charger", "qty": 1, "bag": "Carry-on", "done": false },
+      { "id": 3, "text": "Socks", "qty": 5, "bag": "Suitcase", "done": true },
+      { "id": 4, "text": "T-shirts", "qty": 4, "bag": "Suitcase", "done": false },
+      { "id": 5, "text": "Sunscreen", "qty": 1, "bag": "Day bag", "done": false },
+      { "id": 6, "text": "Walking shoes", "qty": 1, "bag": "Suitcase", "done": false }
+    ],
+    "trip:2": [{ "id": 1, "text": "Hiking boots", "qty": 1, "bag": "Suitcase", "done": false }]
+  }
+}

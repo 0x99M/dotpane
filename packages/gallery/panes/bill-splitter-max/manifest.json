@@ -1,0 +1,31 @@
+{
+  "name": "Itemised bill splitter",
+  "description": "Split a bill item by item: say who had what, share items between some or all, add tax and tip in proportion, round each share up, and copy a summary. The bill is kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

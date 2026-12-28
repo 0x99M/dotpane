@@ -1,0 +1,20 @@
+{
+  "name": "Reflex lab",
+  "description": "Reaction tests in rounds of 5 or 10, cued by colour, by a shape for colour-blind players, or both, with average, median and best, a chart of every attempt and a history of past sessions. No sound at all.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "rounds": {
+      "type": "select",
+      "label": "Rounds per session",
+      "options": ["5", "10"],
+      "default": "5"
+    },
+    "cue": {
+      "type": "select",
+      "label": "Cue",
+      "options": ["Colour and shape", "Colour only", "Shape only"],
+      "default": "Colour and shape"
+    }
+  },
+  "network": []
+}

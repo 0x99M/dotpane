@@ -1,0 +1,430 @@
+{
+  "responses": [
+    {
+      "match": ["api.stripe.com/v1/products"],
+      "json": {
+        "object": "list",
+        "url": "/v1/products",
+        "has_more": false,
+        "data": [
+          {
+            "id": "prod_examplepro001",
+            "object": "product",
+            "active": true,
+            "name": "Pro",
+            "livemode": false
+          },
+          {
+            "id": "prod_exampleteam01",
+            "object": "product",
+            "active": true,
+            "name": "Team",
+            "livemode": false
+          },
+          {
+            "id": "prod_examplebiz001",
+            "object": "product",
+            "active": true,
+            "name": "Business",
+            "livemode": false
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.stripe.com/v1/subscriptions", "status=all"],
+      "json": {
+        "object": "list",
+        "url": "/v1/subscriptions",
+        "has_more": false,
+        "data": [
+          {
+            "id": "sub_example000001",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_12d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000001",
+              "object": "customer",
+              "email": "ada@example.com",
+              "name": "Ada Lane",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000001",
+                  "object": "subscription_item",
+                  "quantity": 1,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_examplepromonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Pro monthly",
+                    "product": "prod_examplepro001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 2900,
+                    "unit_amount_decimal": "2900"
+                  },
+                  "subscription": "sub_example000001"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_12d__",
+            "status": "active",
+            "trial_end": null,
+            "trial_start": null
+          },
+          {
+            "id": "sub_example000002",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_12d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000002",
+              "object": "customer",
+              "email": "team@example.org",
+              "name": "Example Org",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000002",
+                  "object": "subscription_item",
+                  "quantity": 5,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_exampleteamyear",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Team yearly",
+                    "product": "prod_exampleteam01",
+                    "recurring": {
+                      "interval": "year",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 9600,
+                    "unit_amount_decimal": "9600"
+                  },
+                  "subscription": "sub_example000002"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_12d__",
+            "status": "trialing",
+            "trial_end": "__UNIX_IN_2d__",
+            "trial_start": "__UNIX_AGO_12d__"
+          },
+          {
+            "id": "sub_example000003",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_75d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000003",
+              "object": "customer",
+              "email": "ben@example.com",
+              "name": "Ben Ortiz",
+              "currency": "usd",
+              "delinquent": true,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000003",
+                  "object": "subscription_item",
+                  "quantity": 1,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_examplepromonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Pro monthly",
+                    "product": "prod_examplepro001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 2900,
+                    "unit_amount_decimal": "2900"
+                  },
+                  "subscription": "sub_example000003"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_75d__",
+            "status": "past_due",
+            "trial_end": null,
+            "trial_start": null
+          },
+          {
+            "id": "sub_example000004",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_210d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000004",
+              "object": "customer",
+              "email": "ops@example.net",
+              "name": "Example Net",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000004",
+                  "object": "subscription_item",
+                  "quantity": 1,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_examplebizyear",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Business yearly",
+                    "product": "prod_examplebiz001",
+                    "recurring": {
+                      "interval": "year",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 99000,
+                    "unit_amount_decimal": "99000"
+                  },
+                  "subscription": "sub_example000004"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_210d__",
+            "status": "active",
+            "trial_end": null,
+            "trial_start": null
+          },
+          {
+            "id": "sub_example000005",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": "__UNIX_AGO_9d__",
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_140d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000005",
+              "object": "customer",
+              "email": "cleo@example.com",
+              "name": "Cleo Park",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": "__UNIX_AGO_9d__",
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000005",
+                  "object": "subscription_item",
+                  "quantity": 1,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_examplepromonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Pro monthly",
+                    "product": "prod_examplepro001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 2900,
+                    "unit_amount_decimal": "2900"
+                  },
+                  "subscription": "sub_example000005"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_140d__",
+            "status": "canceled",
+            "trial_end": null,
+            "trial_start": null
+          },
+          {
+            "id": "sub_example000006",
+            "object": "subscription",
+            "cancel_at": "__UNIX_IN_12d__",
+            "cancel_at_period_end": true,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_320d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000006",
+              "object": "customer",
+              "email": "dev@example.com",
+              "name": "Dev Rao",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000006",
+                  "object": "subscription_item",
+                  "quantity": 1,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_examplepromonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Pro monthly",
+                    "product": "prod_examplepro001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 2900,
+                    "unit_amount_decimal": "2900"
+                  },
+                  "subscription": "sub_example000006"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_320d__",
+            "status": "active",
+            "trial_end": null,
+            "trial_start": null
+          },
+          {
+            "id": "sub_example000007",
+            "object": "subscription",
+            "cancel_at": null,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": "__UNIX_AGO_44d__",
+            "currency": "usd",
+            "customer": {
+              "id": "cus_example0000007",
+              "object": "customer",
+              "email": "crew@example.org",
+              "name": "Crew Example",
+              "currency": "usd",
+              "delinquent": false,
+              "livemode": false
+            },
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000007",
+                  "object": "subscription_item",
+                  "quantity": 8,
+                  "current_period_end": "__UNIX_IN_12d__",
+                  "price": {
+                    "id": "price_exampleteammonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "nickname": "Team monthly",
+                    "product": "prod_exampleteam01",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 1000,
+                    "unit_amount_decimal": "1000"
+                  },
+                  "subscription": "sub_example000007"
+                }
+              ],
+              "has_more": false
+            },
+            "livemode": false,
+            "start_date": "__UNIX_AGO_44d__",
+            "status": "active",
+            "trial_end": "__UNIX_AGO_25d__",
+            "trial_start": "__UNIX_AGO_44d__"
+          }
+        ]
+      }
+    }
+  ]
+}

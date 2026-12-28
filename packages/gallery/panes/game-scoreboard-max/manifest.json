@@ -1,0 +1,13 @@
+{
+  "name": "Score sheet",
+  "description": "A round-by-round score sheet for your games: several saved games, a player list you reuse, totals and the leader, a race chart of the running totals, and wins and averages per player across games. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "players": {
+      "type": "string[]",
+      "label": "Your regular players (only used while the pane is empty)",
+      "default": ["Ana", "Ben", "Cleo", "Dev"]
+    }
+  },
+  "network": []
+}

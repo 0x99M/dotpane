@@ -1,0 +1,31 @@
+{
+  "name": "Trip budget",
+  "description": "A budget for a trip with its dates. Add what you spend as you go and see what is left and how much that leaves for each day still to come. Kept in pane storage.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

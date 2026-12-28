@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <strong>Earnings tracker</strong>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-tab="Upcoming">Upcoming</button>
+      <button type="button" data-tab="Results">Results</button>
+    </div>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Next report</span>
+      <b id="next">–</b>
+    </div>
+    <div class="tile">
+      <span class="label">Beats, last 4 quarters</span>
+      <b id="beats">–</b>
+    </div>
+  </div>
+  <div class="body">
+    <ul id="list" aria-label="Earnings reports"></ul>
+    <section class="detail">
+      <div id="chips" class="chips" role="group" aria-label="Symbol"></div>
+      <div class="plot">
+        <svg
+          id="chart"
+          viewBox="0 0 320 150"
+          role="img"
+          aria-label="EPS estimate and actual per quarter"
+        ></svg>
+      </div>
+      <p class="legend">
+        <span class="key est"></span>Estimate <span class="key beat"></span>Beat
+        <span class="key miss"></span>Miss
+      </p>
+      <p id="summary" class="summary"></p>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

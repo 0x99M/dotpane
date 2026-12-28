@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dotpane side menu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+.dp-row:hover{background:#f1f3f5}
+.dp-row:focus-visible,.dp-rail:focus-visible{outline:2px solid #1a1c1f;outline-offset:2px}
+.dp-rail:hover{background:#f1f3f5}
+.dp-tip{position:absolute;left:56px;top:50%;transform:translateY(-50%);background:#1a1c1f;color:#ffffff;font-size:12px;font-weight:600;line-height:1;padding:8px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;z-index:8}
+.dp-rail:hover .dp-tip,.dp-rail:focus-visible .dp-tip{opacity:1}
+</style>
+</helmet>
+<div style="position: relative; display: flex; height: {{rootH}}; overflow: hidden; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+
+<sc-if value="{{ showRail }}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; z-index: 3; box-sizing: border-box; flex: none; display: flex; width: 84px; height: 900px; padding: 16px 0 16px 16px">
+<nav aria-label="Main" style="box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 68px; padding: 12px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<button type="button" class="dp-rail" aria-label="Open the side menu" aria-expanded="false" onClick="{{ toggle }}" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"></rect><path d="M9.5 4.5v15"></path></svg>
+<span class="dp-tip" aria-hidden="true">Open the side menu</span>
+</button>
+<button type="button" class="dp-rail" aria-label="New canvas" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: #1a1c1f; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 9999px; background: #c9f24d"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+<span class="dp-tip" aria-hidden="true">New canvas</span>
+</button>
+<a href="#main" class="dp-rail" aria-label="My panes" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"></rect><path d="M4 9.5h16"></path></svg>
+<span class="dp-tip" aria-hidden="true">My panes</span>
+</a>
+<a href="#main" class="dp-rail" aria-label="Gallery" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"></rect></svg>
+<span class="dp-tip" aria-hidden="true">Gallery</span>
+</a>
+<a href="#main" class="dp-rail" aria-label="Marketplace" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+<span class="dp-tip" aria-hidden="true">Marketplace</span>
+</a>
+<a href="#main" class="dp-rail" aria-label="Keys" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4"></circle><path d="M11 12.5l8.5-8.5M16.5 7l2.5 2.5M14 9.5l2 2"></path></svg>
+<span class="dp-tip" aria-hidden="true">Keys</span>
+</a>
+<a href="#main" class="dp-rail" aria-label="Shared with you" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.500" r="3.200"></circle><path d="M3 19.500a6 6 0 0 1 12 0M16 5.500a3.200 3.200 0 0 1 0 6.200M17.500 14.200a6 6 0 0 1 3.500 5.300"></path></svg>
+<span class="dp-tip" aria-hidden="true">Shared with you</span>
+</a>
+<a href="#main" class="dp-rail" aria-label="Seller studio" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; color: #1a1c1f">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5V5a1 1 0 0 1 1-1h6.5l8.5 8.5-7.5 7.5L4 11.5z"></path><circle cx="8.5" cy="8.5" r="1.3"></circle></svg>
+<span class="dp-tip" aria-hidden="true">Seller studio</span>
+</a>
+<span style="flex: 1"></span>
+<button type="button" class="dp-rail" aria-label="Account: you@example.com" aria-haspopup="menu" onClick="{{ toggleMenu }}" style="position: relative; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font-size: 13px; font-weight: 800">Y</span>
+<span class="dp-tip" aria-hidden="true">you@example.com</span>
+</button>
+</nav>
+</div>
+</sc-if>
+
+<sc-if value="{{ showBackdrop }}" hint-placeholder-val="{{ false }}">
+<button type="button" aria-label="Close the side menu" onClick="{{ closeDrawer }}" style="position: absolute; z-index: 2; left: 0; top: 0; width: 100%; height: 844px; border: 0; padding: 0; background: rgba(26,28,31,0.38); cursor: pointer"></button>
+</sc-if>
+
+<sc-if value="{{ showFull }}" hint-placeholder-val="{{ true }}">
+<div style="position: {{sbPosition}}; left: 0; top: 0; z-index: 3; box-sizing: border-box; flex: none; display: flex; width: 296px; height: {{rootH}}; padding: 16px 0 16px 16px">
+<nav aria-label="Main" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; width: 280px; padding: 12px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+
+<div style="display: flex; align-items: center; justify-content: space-between; height: 44px; padding-left: 10px; margin-bottom: 8px">
+<a href="#main" style="display: flex; align-items: center; gap: 10px; color: #1a1c1f; text-decoration: none; font-size: 19px; font-weight: 800; letter-spacing: -0.02em">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+Dotpane
+</a>
+<sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="dp-row" aria-label="Collapse the side menu" aria-expanded="true" onClick="{{ toggle }}" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"></rect><path d="M9.5 4.5v15"></path></svg>
+</button>
+</sc-if>
+<sc-if value="{{ isPhone }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="dp-row" aria-label="Close the side menu" onClick="{{ closeDrawer }}" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+</sc-if>
+</div>
+
+<button type="button" class="dp-row" style="display: flex; align-items: center; gap: 12px; width: 100%; height: 44px; padding: 0 10px; border: 0; border-radius: 12px; background: transparent; color: #1a1c1f; font: inherit; font-weight: 700; text-align: left; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin-left: -4px; border-radius: 9999px; background: #c9f24d"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+New canvas
+</button>
+
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"></rect><path d="M4 9.5h16"></path></svg>
+My panes
+</a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"></rect></svg>
+Gallery
+</a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+Marketplace
+</a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4"></circle><path d="M11 12.5l8.5-8.5M16.5 7l2.5 2.5M14 9.5l2 2"></path></svg>
+Keys
+</a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.500" r="3.200"></circle><path d="M3 19.500a6 6 0 0 1 12 0M16 5.500a3.200 3.200 0 0 1 0 6.200M17.500 14.200a6 6 0 0 1 3.500 5.300"></path></svg>
+Shared with you
+</a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5V5a1 1 0 0 1 1-1h6.5l8.5 8.5-7.5 7.5L4 11.5z"></path><circle cx="8.5" cy="8.5" r="1.3"></circle></svg>
+Seller studio
+<span style="margin-left: auto; padding: 2px 8px; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font-size: 11px; font-weight: 700">Ultra</span>
+</a>
+
+<h2 style="margin: 16px 0 4px; padding: 0 10px; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Canvases</h2>
+<div style="display: flex; flex-direction: column; gap: 2px; flex: 1; min-height: 0; overflow-y: auto">
+<a href="#main" aria-current="page" style="display: flex; align-items: center; flex: none; height: 40px; padding: 0 10px; border-radius: 12px; background: #f1f3f5; color: #1a1c1f; font-weight: 700; text-decoration: none"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Home dashboard</span></a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; flex: none; height: 40px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Server status</span></a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; gap: 8px; flex: none; height: 40px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Launch plan</span><span style="margin-left: auto; color: #5b6270; font-size: 12px">Board</span></a>
+<a href="#main" class="dp-row" style="display: flex; align-items: center; flex: none; height: 40px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">Weekly numbers for the whole team</span></a>
+</div>
+
+<button type="button" class="dp-row" aria-haspopup="menu" aria-expanded="{{ menuAria }}" onClick="{{ toggleMenu }}" style="display: flex; align-items: center; gap: 10px; width: 100%; height: 56px; padding: 0 8px; border: 0; border-radius: 16px; background: transparent; color: #1a1c1f; font: inherit; text-align: left; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 36px; height: 36px; border-radius: 9999px; background: #c9f24d; font-size: 14px; font-weight: 800">Y</span>
+<span style="display: flex; flex-direction: column; min-width: 0; flex: 1">
+<span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600">you@example.com</span>
+<span style="color: #5b6270; font-size: 12px">Pro plan</span>
+</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10l4-4 4 4M8 14l4 4 4-4"></path></svg>
+</button>
+</nav>
+</div>
+</sc-if>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div role="menu" aria-label="Account" style="position: absolute; z-index: 6; left: {{menuLeft}}; bottom: {{menuBottom}}; box-sizing: border-box; width: 256px; padding: 8px; background: #ffffff; border: 1px solid #e4e7eb; border-radius: 16px; box-shadow: 0 2px 6px rgba(20,24,32,0.05), 0 30px 80px rgba(20,24,32,0.3)">
+<p style="margin: 0; padding: 8px 10px 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #5b6270; font-size: 12px">you@example.com</p>
+<div style="margin: 4px 0 8px; padding: 10px 12px; border-radius: 12px; background: #f1f3f5">
+<div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px"><span style="font-weight: 700">Proxy calls</span><span style="color: #5b6270">0 / 100,000 this month</span></div>
+<div style="height: 6px; margin-top: 8px; border-radius: 9999px; background: #e4e7eb"></div>
+</div>
+<a href="#main" role="menuitem" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"></circle><path d="M5 20a7 7 0 0 1 14 0"></path></svg>
+Account
+</a>
+<a href="#main" role="menuitem" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"></path></svg>
+Usage
+</a>
+<a href="#main" role="menuitem" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="8.5" r="3.5"></circle><path d="M3 20a6.5 6.5 0 0 1 13 0M18.5 8v6M15.5 11h6"></path></svg>
+Invite friends
+</a>
+<div style="height: 1px; margin: 6px 4px; background: #e4e7eb"></div>
+<button type="button" role="menuitem" class="dp-row" style="display: flex; align-items: center; gap: 12px; width: 100%; height: 44px; padding: 0 10px; border: 0; border-radius: 12px; background: transparent; color: #1a1c1f; font: inherit; text-align: left; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9"></path></svg>
+Sign out
+</button>
+<a href="#main" role="menuitem" class="dp-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #b42318; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13"></path></svg>
+Delete account
+</a>
+</div>
+</sc-if>
+
+<main id="main" style="display: flex; flex-direction: column; flex: 1; min-width: 0">
+<sc-if value="{{ isPhone }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 8px; height: 56px; margin: 12px 12px 0; padding: 0 8px; background: #ffffff; border-radius: 9999px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<button type="button" class="dp-row" aria-label="Open the side menu" onClick="{{ openDrawer }}" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"></rect><path d="M9.5 4.5v15"></path></svg>
+</button>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="#1a1c1f" aria-hidden="true"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">Dotpane</span>
+</div>
+</sc-if>
+<div style="padding: 24px {{mainPad}} 0">
+<h1 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.035em">Home dashboard</h1>
+</div>
+<div style="display: grid; grid-template-columns: {{cols}}; gap: 16px; align-content: start; flex: 1; padding: 20px {{mainPad}}">
+<div style="height: 220px; padding: 16px; box-sizing: border-box; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #5b6270; font-size: 13px; font-weight: 600">Clock</div>
+<div style="height: 220px; padding: 16px; box-sizing: border-box; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #5b6270; font-size: 13px; font-weight: 600">Weather</div>
+<div style="height: 220px; padding: 16px; box-sizing: border-box; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #5b6270; font-size: 13px; font-weight: 600">To-do list</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"startCollapsed":{"editor":"boolean","default":false},"startMenu":{"editor":"boolean","default":false},"phone":{"editor":"boolean","default":false},"startDrawer":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const p = this.props || {};
+const phone = p.phone ?? false;
+const collapsed = s.collapsed ?? p.startCollapsed ?? false;
+const menu = s.menu ?? p.startMenu ?? false;
+const drawer = s.drawer ?? p.startDrawer ?? false;
+const showRail = !phone && collapsed;
+const showFull = phone ? drawer : !collapsed;
+return {
+isPhone: phone,
+isDesktop: !phone,
+showRail: showRail,
+showFull: showFull,
+showBackdrop: phone && drawer,
+menuOpen: menu && (showRail || showFull),
+menuAria: menu ? 'true' : 'false',
+menuLeft: showRail ? '92px' : '28px',
+menuBottom: showRail ? '28px' : '92px',
+sbPosition: phone ? 'absolute' : 'relative',
+rootH: phone ? '844px' : '900px',
+mainPad: phone ? '16px' : '24px',
+cols: phone ? 'minmax(0, 1fr)' : 'repeat(3, minmax(0, 1fr))',
+toggle: () => this.setState({ collapsed: !collapsed, menu: false }),
+toggleMenu: () => this.setState({ menu: !menu }),
+openDrawer: () => this.setState({ drawer: true }),
+closeDrawer: () => this.setState({ drawer: false, menu: false }),
+};
+}
+}
+</script>
+</body>
+</html>

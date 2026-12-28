@@ -1,0 +1,241 @@
+{
+  "props": {
+    "accountId": "1234567"
+  },
+  "responses": [
+    {
+      "match": ["api.newrelic.com/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "actor": {
+            "account": {
+              "name": "Example Production",
+              "aiIssues": {
+                "issues": {
+                  "issues": [
+                    {
+                      "acknowledgedAt": null,
+                      "acknowledgedBy": null,
+                      "activatedAt": 1794922000000,
+                      "createdAt": 1794921880000,
+                      "entityNames": ["checkout-service (production)"],
+                      "issueId": "1a3a0581-aefc-4027-91a0-a941072101c0",
+                      "priority": "CRITICAL",
+                      "state": "ACTIVATED",
+                      "title": [
+                        "Metric query result is > 0.69 for 5 minutes on 'Latency in Production'"
+                      ],
+                      "totalIncidents": 1
+                    },
+                    {
+                      "acknowledgedAt": 1794893000000,
+                      "acknowledgedBy": "ops@example.com",
+                      "activatedAt": 1794890000000,
+                      "createdAt": 1794889880000,
+                      "entityNames": [
+                        "hour-timeslice-writer (eu-production)",
+                        "metric-timeslice-service (eu-production)"
+                      ],
+                      "issueId": "fd5fda9e-6bfe-469a-8cf7-822986401033",
+                      "priority": "HIGH",
+                      "state": "ACTIVATED",
+                      "title": [
+                        "'Custom/CassandraClient/hour_timeslice_cluster_main/percentile/95th' > 0.5 for at least 5 minutes on 'hour-timeslice-writer (eu-production)'",
+                        "'Custom/CassandraClient/hour_timeslice_cluster_main/percentile/95th' > 0.5 for at least 5 minutes on 'metric-timeslice-service (eu-production)'"
+                      ],
+                      "totalIncidents": 2
+                    },
+                    {
+                      "acknowledgedAt": null,
+                      "acknowledgedBy": null,
+                      "activatedAt": null,
+                      "createdAt": 1794924500000,
+                      "entityNames": ["RB PV"],
+                      "issueId": "e506476f-d804-4e5c-92b5-da8db622f10d",
+                      "priority": "MEDIUM",
+                      "state": "CREATED",
+                      "title": ["PageView query result is > 1.3 for 2 minutes on 'RB PV '"],
+                      "totalIncidents": 1
+                    }
+                  ]
+                }
+              },
+              "nrql": {
+                "results": [
+                  {
+                    "beginTimeSeconds": 1794903300,
+                    "endTimeSeconds": 1794904200,
+                    "count": 3
+                  },
+                  {
+                    "beginTimeSeconds": 1794904200,
+                    "endTimeSeconds": 1794905100,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794905100,
+                    "endTimeSeconds": 1794906000,
+                    "count": 4
+                  },
+                  {
+                    "beginTimeSeconds": 1794906000,
+                    "endTimeSeconds": 1794906900,
+                    "count": 1
+                  },
+                  {
+                    "beginTimeSeconds": 1794906900,
+                    "endTimeSeconds": 1794907800,
+                    "count": 0
+                  },
+                  {
+                    "beginTimeSeconds": 1794907800,
+                    "endTimeSeconds": 1794908700,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794908700,
+                    "endTimeSeconds": 1794909600,
+                    "count": 5
+                  },
+                  {
+                    "beginTimeSeconds": 1794909600,
+                    "endTimeSeconds": 1794910500,
+                    "count": 3
+                  },
+                  {
+                    "beginTimeSeconds": 1794910500,
+                    "endTimeSeconds": 1794911400,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794911400,
+                    "endTimeSeconds": 1794912300,
+                    "count": 1
+                  },
+                  {
+                    "beginTimeSeconds": 1794912300,
+                    "endTimeSeconds": 1794913200,
+                    "count": 7
+                  },
+                  {
+                    "beginTimeSeconds": 1794913200,
+                    "endTimeSeconds": 1794914100,
+                    "count": 12
+                  },
+                  {
+                    "beginTimeSeconds": 1794914100,
+                    "endTimeSeconds": 1794915000,
+                    "count": 9
+                  },
+                  {
+                    "beginTimeSeconds": 1794915000,
+                    "endTimeSeconds": 1794915900,
+                    "count": 4
+                  },
+                  {
+                    "beginTimeSeconds": 1794915900,
+                    "endTimeSeconds": 1794916800,
+                    "count": 3
+                  },
+                  {
+                    "beginTimeSeconds": 1794916800,
+                    "endTimeSeconds": 1794917700,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794917700,
+                    "endTimeSeconds": 1794918600,
+                    "count": 1
+                  },
+                  {
+                    "beginTimeSeconds": 1794918600,
+                    "endTimeSeconds": 1794919500,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794919500,
+                    "endTimeSeconds": 1794920400,
+                    "count": 3
+                  },
+                  {
+                    "beginTimeSeconds": 1794920400,
+                    "endTimeSeconds": 1794921300,
+                    "count": 6
+                  },
+                  {
+                    "beginTimeSeconds": 1794921300,
+                    "endTimeSeconds": 1794922200,
+                    "count": 4
+                  },
+                  {
+                    "beginTimeSeconds": 1794922200,
+                    "endTimeSeconds": 1794923100,
+                    "count": 2
+                  },
+                  {
+                    "beginTimeSeconds": 1794923100,
+                    "endTimeSeconds": 1794924000,
+                    "count": 1
+                  },
+                  {
+                    "beginTimeSeconds": 1794924000,
+                    "endTimeSeconds": 1794924900,
+                    "count": 3
+                  }
+                ]
+              }
+            },
+            "entitySearch": {
+              "count": 5,
+              "results": {
+                "entities": [
+                  {
+                    "guid": "MXxBUE18QVBQTElDQVRJT058MzIxNjY2NA",
+                    "name": "checkout-service (production)",
+                    "domain": "APM",
+                    "type": "APPLICATION",
+                    "reporting": true,
+                    "alertSeverity": "CRITICAL"
+                  },
+                  {
+                    "guid": "MXxBUE18QVBQTElDQVRJT058MzIxNzY1NA",
+                    "name": "metric-timeslice-service (eu-production)",
+                    "domain": "APM",
+                    "type": "APPLICATION",
+                    "reporting": true,
+                    "alertSeverity": "WARNING"
+                  },
+                  {
+                    "guid": "MXxCUk9XU0VSfEFQUExJQ0FUSU9OfDQ0NTU2Ng",
+                    "name": "storefront (browser)",
+                    "domain": "BROWSER",
+                    "type": "APPLICATION",
+                    "reporting": true,
+                    "alertSeverity": "NOT_ALERTING"
+                  },
+                  {
+                    "guid": "MXxJTkZSQXxOQXw1ODIzMTc1ODk4Mjc1OTI4Mjk5",
+                    "name": "ip-10-0-1-23.ec2.internal",
+                    "domain": "INFRA",
+                    "type": "HOST",
+                    "reporting": false,
+                    "alertSeverity": "NOT_ALERTING"
+                  },
+                  {
+                    "guid": "MXxTWU5USHxNT05JVE9SfDEyMzQ1Njc4",
+                    "name": "Homepage ping",
+                    "domain": "SYNTH",
+                    "type": "MONITOR",
+                    "reporting": true,
+                    "alertSeverity": "NOT_ALERTING"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

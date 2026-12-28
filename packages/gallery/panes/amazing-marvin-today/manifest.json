@@ -1,0 +1,14 @@
+{
+  "name": "Marvin today",
+  "description": "Your Amazing Marvin tasks for today, open ones first, with stars, due dates and time estimates, and how much is done.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "MARVIN_TOKEN": {
+      "label": "Amazing Marvin API token (not the full-access one)",
+      "hosts": ["serv.amazingmarvin.com"],
+      "required": true
+    }
+  },
+  "network": ["serv.amazingmarvin.com"]
+}

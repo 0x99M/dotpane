@@ -1,0 +1,20 @@
+{
+  "name": "Tally submissions",
+  "description": "The latest submissions to a Tally form: how many completed and partial submissions it has and a short preview of each new one.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "form": {
+      "type": "string",
+      "label": "Form ID (empty for your most recently edited form)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TALLY_KEY": {
+      "label": "Tally API key",
+      "hosts": ["api.tally.so"],
+      "required": true
+    }
+  },
+  "network": ["api.tally.so"]
+}

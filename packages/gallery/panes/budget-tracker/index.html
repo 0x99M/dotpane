@@ -1,0 +1,37 @@
+<div class="pane">
+  <header>
+    <span id="month">This month</span>
+    <span id="spent" data-dash-private></span>
+  </header>
+  <div class="left">
+    <span id="left" data-dash-private>–</span>
+    <span id="left-label">left to spend</span>
+  </div>
+  <div
+    id="meter"
+    role="meter"
+    aria-label="Share of the budget spent"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <span id="fill"></span>
+  </div>
+  <p id="per-day" data-dash-private></p>
+  <form id="add">
+    <input
+      id="amount"
+      type="number"
+      inputmode="decimal"
+      min="0.01"
+      step="0.01"
+      placeholder="Amount"
+      aria-label="Amount"
+      required
+    />
+    <select id="category" aria-label="Category"></select>
+    <input id="note" type="text" maxlength="60" placeholder="Note (optional)" aria-label="Note" />
+    <button type="submit">Add</button>
+  </form>
+  <ul id="list" aria-label="This month's expenses"></ul>
+  <p id="empty" hidden>No expenses yet this month.</p>
+</div>

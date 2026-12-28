@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <div role="group" class="group" aria-label="Period">
+      <button type="button" data-days="30" aria-pressed="false">30 d</button>
+      <button type="button" data-days="60" aria-pressed="true">60 d</button>
+      <button type="button" data-days="180" aria-pressed="false">180 d</button>
+    </div>
+    <div role="group" class="group" aria-label="Closer than">
+      <button type="button" data-ld="1" aria-pressed="false">≤ 1 LD</button>
+      <button type="button" data-ld="5" aria-pressed="false">≤ 5 LD</button>
+      <button type="button" data-ld="19" aria-pressed="true">≤ 19 LD</button>
+    </div>
+    <div role="group" class="group" aria-label="Sort list by">
+      <button type="button" data-sort="date" aria-pressed="true">Date</button>
+      <button type="button" data-sort="dist" aria-pressed="false">Distance</button>
+      <button type="button" data-sort="size" aria-pressed="false">Size</button>
+    </div>
+  </header>
+  <div class="body">
+    <div class="chart-box">
+      <svg
+        id="chart"
+        viewBox="0 0 420 230"
+        role="img"
+        aria-label="Close approaches by date and distance"
+      ></svg>
+    </div>
+    <div class="side">
+      <p id="summary">Loading close approaches…</p>
+      <ol id="list"></ol>
+    </div>
+  </div>
+  <p id="detail"></p>
+</div>

@@ -1,0 +1,533 @@
+---
+// Home page: live code and preview (docs/design/site/LandingStudio.dc.html). The server HTML
+// holds all three examples; the script switches between them and applies the props.
+import { ACCENTS, BAR_HEIGHTS, CODE, LABELS, TABS, barWidth, liveLine, type Segment, type Tab } from './studio.ts';
+
+const COLORS: Record<Segment['k'], string> = {
+  keyword: 'var(--violet)',
+  string: 'var(--lime)',
+  function: 'var(--sky)',
+  number: 'var(--amber)',
+  comment: 'var(--on-dark-4)',
+  text: 'var(--on-dark-1)',
+};
+const initial: Record<Tab, string | number | boolean> = { counter: 1, clock: true, chart: 8 };
+const blocks = TABS.map(({ id }) => ({
+  id,
+  lines: [liveLine(id, LABELS[id], initial[id]), ...CODE[id]],
+}));
+---
+
+<div class="ls" data-studio style="--accent: var(--lime)">
+  <div class="ls-bar">
+    <div role="tablist" aria-label="Example panes" class="ls-tabs">
+      {
+        TABS.map((t, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`ls-tab-${t.id}`}
+            aria-controls="ls-panel"
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+            class="ls-tab"
+            data-tab={t.id}
+          >
+            {t.label}
+          </button>
+        ))
+      }
+    </div>
+    <span class="ls-file">component.js</span>
+  </div>
+
+  <div class="ls-main" role="tabpanel" id="ls-panel" aria-labelledby="ls-tab-counter">
+    <div class="ls-code" tabindex="0" role="region" aria-label="Code of the example pane">
+      {
+        blocks.map((b, bi) => (
+          <div data-code={b.id} hidden={bi !== 0}>
+            {b.lines.map((segs, i) => (
+              <div class:list={['ls-line', { first: i === 0 }]}>
+                <span aria-hidden="true" class="ls-n">
+                  {i + 1}
+                </span>
+                <span>
+                  {segs.map((s, si) => (
+                    <span style={`color: ${COLORS[s.k]}`} data-live={i === 0 && si === 1 ? 'label' : i === 0 && si === 3 ? 'value' : undefined}>
+                      {s.t}
+                    </span>
+                  ))}
+                </span>
+              </div>
+            ))}
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="ls-side">
+      <div class="ls-stage">
+        <article aria-label="Live preview" class="ls-preview">
+          <div class="ls-label">{LABELS.counter}</div>
+          <div data-view="counter" class="ls-counter">
+            <span class="ls-count" aria-live="polite">3</span>
+            <button type="button" aria-label="Subtract" class="ls-step" data-step="-1">−</button>
+            <button type="button" aria-label="Add" class="ls-step ls-plus" data-step="1">+</button>
+          </div>
+          <div data-view="clock" hidden class="ls-clock-wrap">
+            <div class="ls-clock">10:09:30</div>
+            <div aria-hidden="true" class="ls-clock-bar"></div>
+          </div>
+          <div data-view="chart" hidden role="img" aria-label="A bar chart with 8 bars" class="ls-chart">
+            {
+              BAR_HEIGHTS.map((h, i) => (
+                <span
+                  class:list={['ls-b', { last: i === 7 }]}
+                  hidden={i >= 8}
+                  style={`width: ${barWidth(8)}; height: ${h}%`}
+                />
+              ))
+            }
+          </div>
+        </article>
+      </div>
+
+      <div class="ls-props">
+        <div class="ls-props-title">Props for this canvas</div>
+        <label class="ls-field">
+          Label<input class="ls-input" value={LABELS.counter} maxlength="24" />
+        </label>
+        <div class="ls-row">
+          <span class="ls-small">Accent</span>
+          {
+            ACCENTS.map((a, i) => (
+              <button
+                type="button"
+                aria-label={`${a.name} accent`}
+                aria-pressed={i === 0 ? 'true' : 'false'}
+                class="ls-swatch"
+                data-color={a.color}
+              >
+                <span style={`background: ${a.color}`} />
+              </button>
+            ))
+          }
+          <label class="ls-field ls-grow" data-view="counter">
+            Step<input type="range" min="1" max="10" value="1" class="ls-range" data-prop="step" /><span class="ls-out">1</span>
+          </label>
+          <label class="ls-check ls-grow" data-view="clock" hidden>
+            <input type="checkbox" checked data-prop="seconds" />Show seconds
+          </label>
+          <label class="ls-field ls-grow" data-view="chart" hidden>
+            Bars<input type="range" min="4" max="12" value="8" class="ls-range" data-prop="bars" /><span class="ls-out">8</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ls {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 30px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .ls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .ls-tabs {
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--wash);
+  }
+  .ls-tab {
+    min-height: 44px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ls-tab[aria-selected='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .ls-file {
+    margin-left: auto;
+    padding-right: 8px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .ls-main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .ls-code {
+    flex: 3 1 380px;
+    min-width: 0;
+    min-height: 336px;
+    box-sizing: border-box;
+    padding: 16px 0;
+    border-radius: 20px;
+    background: var(--code-bg);
+    color: var(--on-dark-1);
+    font-family: var(--mono);
+    font-size: 12.5px;
+    line-height: 22px;
+    overflow-x: auto;
+  }
+  .ls-line {
+    display: flex;
+    white-space: pre;
+  }
+  .ls-line.first {
+    background: var(--dark-2);
+  }
+  .ls-n {
+    flex: none;
+    width: 42px;
+    padding-right: 14px;
+    box-sizing: border-box;
+    text-align: right;
+    color: var(--on-dark-4);
+  }
+  .ls-side {
+    flex: 2 1 280px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ls-stage {
+    flex: 1;
+    min-height: 196px;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    border-radius: 20px;
+    background-color: var(--page);
+    background-size: 48px 48px;
+    background-image:
+      radial-gradient(circle at 0 0, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 100% 0, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 0 100%, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 100% 100%, var(--dot) 1.5px, transparent 2.2px);
+  }
+  .ls-preview {
+    width: 100%;
+    max-width: 270px;
+    height: 164px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 14px 18px 16px;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgb(var(--shadow-rgb) / 0.08);
+    overflow: hidden;
+  }
+  .ls-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ls-counter {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .ls-counter[hidden],
+  .ls-clock-wrap[hidden],
+  .ls-chart[hidden],
+  .ls-grow[hidden] {
+    display: none;
+  }
+  .ls-count {
+    flex: 1;
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .ls-step {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--wash);
+    color: var(--ink);
+    font: inherit;
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ls-plus {
+    background: var(--accent);
+  }
+  .ls-clock-wrap {
+    margin-top: auto;
+  }
+  .ls-clock {
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .ls-clock-bar {
+    width: 56px;
+    height: 8px;
+    margin-top: 10px;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+  .ls-chart {
+    margin-top: auto;
+    height: 96px;
+    display: flex;
+    align-items: flex-end;
+    font-size: 0;
+    line-height: 0;
+    white-space: nowrap;
+  }
+  .ls-b {
+    display: inline-block;
+    flex: none;
+    margin-right: 4px;
+    border-radius: 4px;
+    background: var(--accent);
+  }
+  .ls-b[hidden] {
+    display: none;
+  }
+  .ls-b.last {
+    background: var(--ink-bg);
+  }
+  .ls-props {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px 16px;
+    border-radius: 20px;
+    background: var(--wash);
+  }
+  .ls-props-title {
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .ls-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .ls-input {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--card);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .ls-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+  }
+  .ls-small {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .ls-swatch {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .ls-swatch span {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+  }
+  .ls-swatch[aria-pressed='true'] span {
+    box-shadow:
+      0 0 0 3px var(--wash),
+      0 0 0 5px var(--ink);
+  }
+  .ls-grow {
+    flex: 1 1 150px;
+  }
+  .ls-range {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    accent-color: var(--ink);
+  }
+  .ls-out {
+    width: 18px;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .ls-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .ls-check input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--ink);
+  }
+</style>
+
+<script>
+  import { LABELS, TABS, barWidth, clockText, type Tab } from './studio.ts';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-studio]')) {
+    const $ = <T extends Element>(sel: string): T | null => root.querySelector<T>(sel);
+    const $$ = <T extends Element>(sel: string): T[] => [...root.querySelectorAll<T>(sel)];
+    const labels: Record<Tab, string> = { ...LABELS };
+    const state = { tab: 'counter' as Tab, count: 3, step: 1, seconds: true, bars: 8 };
+    const input = $<HTMLInputElement>('.ls-input');
+    const labelOut = $('.ls-label');
+    const panel = $('.ls-main');
+    let timer: ReturnType<typeof setInterval> | undefined;
+
+    const value = (tab: Tab): string =>
+      String(tab === 'counter' ? state.step : tab === 'clock' ? state.seconds : state.bars);
+
+    const tickClock = (): void => {
+      const out = $('.ls-clock');
+      if (out) out.textContent = clockText(new Date(), state.seconds);
+    };
+
+    const render = (): void => {
+      const tab = state.tab;
+      for (const b of $$<HTMLElement>('.ls-tab')) {
+        const on = b.dataset['tab'] === tab;
+        b.setAttribute('aria-selected', String(on));
+        b.tabIndex = on ? 0 : -1;
+      }
+      panel?.setAttribute('aria-labelledby', `ls-tab-${tab}`);
+      for (const block of $$<HTMLElement>('[data-code]')) block.hidden = block.dataset['code'] !== tab;
+      for (const v of $$<HTMLElement>('[data-view]')) v.hidden = v.dataset['view'] !== tab;
+      const live = $(`[data-code="${tab}"]`);
+      const liveLabel = live?.querySelector('[data-live="label"]');
+      const liveValue = live?.querySelector('[data-live="value"]');
+      if (liveLabel) liveLabel.textContent = `"${labels[tab]}"`;
+      if (liveValue) liveValue.textContent = value(tab);
+      if (labelOut) labelOut.textContent = labels[tab];
+      if (input && input.value !== labels[tab]) input.value = labels[tab];
+      const count = $('.ls-count');
+      if (count) count.textContent = String(state.count);
+      $$<HTMLElement>('.ls-b').forEach((bar, i) => {
+        bar.hidden = i >= state.bars;
+        bar.classList.toggle('last', i === state.bars - 1);
+        bar.style.width = barWidth(state.bars);
+      });
+      $('.ls-chart')?.setAttribute('aria-label', `A bar chart with ${state.bars} bars`);
+      for (const out of $$<HTMLElement>('.ls-out')) {
+        const range = out.previousElementSibling as HTMLInputElement | null;
+        if (range) out.textContent = range.value;
+      }
+      clearInterval(timer);
+      if (tab === 'clock') {
+        tickClock();
+        timer = setInterval(tickClock, 1000);
+      }
+    };
+
+    root.addEventListener('click', (e) => {
+      const t = e.target as Element;
+      const tab = t.closest<HTMLElement>('.ls-tab');
+      if (tab) {
+        state.tab = (tab.dataset['tab'] ?? 'counter') as Tab;
+        render();
+        return;
+      }
+      const step = t.closest<HTMLElement>('.ls-step');
+      if (step) {
+        state.count += Number(step.dataset['step']) * state.step;
+        render();
+        return;
+      }
+      const swatch = t.closest<HTMLElement>('.ls-swatch');
+      if (swatch) {
+        root.style.setProperty('--accent', swatch.dataset['color'] ?? 'var(--lime)');
+        for (const s of $$('.ls-swatch')) s.setAttribute('aria-pressed', String(s === swatch));
+      }
+    });
+
+    // Arrow keys move between tabs (WAI-ARIA tabs pattern).
+    $('.ls-tabs')?.addEventListener('keydown', (e) => {
+      const ke = e as KeyboardEvent;
+      if (ke.key !== 'ArrowLeft' && ke.key !== 'ArrowRight') return;
+      const i = TABS.findIndex((t) => t.id === state.tab);
+      const next = TABS[(i + (ke.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length];
+      if (!next) return;
+      state.tab = next.id;
+      render();
+      $<HTMLElement>(`#ls-tab-${next.id}`)?.focus();
+    });
+
+    input?.addEventListener('input', () => {
+      labels[state.tab] = input.value;
+      render();
+    });
+    root.addEventListener('input', (e) => {
+      const el = e.target as HTMLInputElement;
+      const prop = el.dataset['prop'];
+      if (prop === 'step') state.step = Number(el.value);
+      else if (prop === 'bars') state.bars = Number(el.value);
+      else if (prop === 'seconds') state.seconds = el.checked;
+      else return;
+      render();
+    });
+    render();
+  }
+</script>

@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <strong>Status board</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="board">
+    <div role="group" id="tiles" class="tiles" aria-label="Services"></div>
+    <section class="detail">
+      <div class="tabs" role="tablist" aria-label="Details">
+        <button type="button" role="tab" data-tab="components" aria-selected="true">
+          Components
+        </button>
+        <button type="button" role="tab" data-tab="incidents" aria-selected="false">
+          Incidents
+        </button>
+        <button type="button" role="tab" data-tab="maintenance" aria-selected="false">
+          Maintenance
+        </button>
+      </div>
+      <ul id="list" class="list" role="tabpanel"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

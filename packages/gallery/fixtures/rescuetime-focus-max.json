@@ -1,0 +1,142 @@
+{
+  "responses": [
+    {
+      "match": ["www.rescuetime.com/anapi/data?", "restrict_kind=productivity"],
+      "json": {
+        "notes": "data is an array of arrays (rows), column names for rows in row_headers",
+        "row_headers": ["Rank", "Time Spent (seconds)", "Number of People", "Productivity"],
+        "rows": [
+          [1, 9840, 1, 2],
+          [2, 3120, 1, 0],
+          [3, 2460, 1, 1],
+          [4, 1380, 1, -2],
+          [5, 720, 1, -1]
+        ]
+      }
+    },
+    {
+      "match": ["www.rescuetime.com/anapi/data?", "restrict_kind=overview"],
+      "json": {
+        "notes": "data is an array of arrays (rows), column names for rows in row_headers",
+        "row_headers": ["Rank", "Time Spent (seconds)", "Number of People", "Category"],
+        "rows": [
+          [1, 8460, 1, "Software Development"],
+          [2, 3240, 1, "Communication & Scheduling"],
+          [3, 2460, 1, "Reference & Learning"],
+          [4, 1380, 1, "Entertainment"],
+          [5, 1260, 1, "Utilities"],
+          [6, 720, 1, "News & Opinion"]
+        ]
+      }
+    },
+    {
+      "match": ["www.rescuetime.com/anapi/data?", "restrict_kind=activity"],
+      "json": {
+        "notes": "data is an array of arrays (rows), column names for rows in row_headers",
+        "row_headers": [
+          "Rank",
+          "Time Spent (seconds)",
+          "Number of People",
+          "Activity",
+          "Category",
+          "Productivity"
+        ],
+        "rows": [
+          [1, 6120, 1, "Visual Studio Code", "Editing & IDEs", 2],
+          [2, 2280, 1, "github.com", "General Software Development", 2],
+          [3, 1980, 1, "Slack", "Instant Message", 0],
+          [4, 1440, 1, "developer.mozilla.org", "General Reference & Learning", 1],
+          [5, 1260, 1, "Gmail", "Email", 0],
+          [6, 1380, 1, "youtube.com", "Video", -2],
+          [7, 720, 1, "news.example.com", "General News & Opinion", -1]
+        ]
+      }
+    },
+    {
+      "match": ["www.rescuetime.com/anapi/daily_summary_feed"],
+      "json": [
+        {
+          "id": 1794787200,
+          "date": "2026-11-16",
+          "productivity_pulse": 71,
+          "very_productive_percentage": 48.2,
+          "productive_percentage": 12.1,
+          "neutral_percentage": 21.4,
+          "distracting_percentage": 8.8,
+          "very_distracting_percentage": 9.5,
+          "all_productive_percentage": 60.3,
+          "all_distracting_percentage": 18.3,
+          "total_hours": 7.42,
+          "very_productive_hours": 3.58,
+          "productive_hours": 0.9,
+          "neutral_hours": 1.59,
+          "distracting_hours": 0.65,
+          "very_distracting_hours": 0.7,
+          "all_productive_hours": 4.48,
+          "all_distracting_hours": 1.35,
+          "total_duration_formatted": "7h 25m"
+        },
+        {
+          "id": 1794700800,
+          "date": "2026-11-15",
+          "productivity_pulse": 42,
+          "total_hours": 2.1,
+          "all_productive_hours": 0.6,
+          "neutral_hours": 0.7,
+          "all_distracting_hours": 0.8,
+          "total_duration_formatted": "2h 6m"
+        },
+        {
+          "id": 1794614400,
+          "date": "2026-11-14",
+          "productivity_pulse": 55,
+          "total_hours": 1.5,
+          "all_productive_hours": 0.5,
+          "neutral_hours": 0.6,
+          "all_distracting_hours": 0.4,
+          "total_duration_formatted": "1h 30m"
+        },
+        {
+          "id": 1794528000,
+          "date": "2026-11-13",
+          "productivity_pulse": 78,
+          "total_hours": 8.05,
+          "all_productive_hours": 5.6,
+          "neutral_hours": 1.65,
+          "all_distracting_hours": 0.8,
+          "total_duration_formatted": "8h 3m"
+        },
+        {
+          "id": 1794441600,
+          "date": "2026-11-12",
+          "productivity_pulse": 66,
+          "total_hours": 6.9,
+          "all_productive_hours": 3.9,
+          "neutral_hours": 1.9,
+          "all_distracting_hours": 1.1,
+          "total_duration_formatted": "6h 54m"
+        },
+        {
+          "id": 1794355200,
+          "date": "2026-11-11",
+          "productivity_pulse": 74,
+          "total_hours": 7.6,
+          "all_productive_hours": 4.9,
+          "neutral_hours": 1.8,
+          "all_distracting_hours": 0.9,
+          "total_duration_formatted": "7h 36m"
+        },
+        {
+          "id": 1794268800,
+          "date": "2026-11-10",
+          "productivity_pulse": 69,
+          "total_hours": 7.1,
+          "all_productive_hours": 4.3,
+          "neutral_hours": 1.7,
+          "all_distracting_hours": 1.1,
+          "total_duration_formatted": "7h 6m"
+        }
+      ]
+    }
+  ]
+}

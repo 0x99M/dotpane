@@ -1,0 +1,53 @@
+<div class="pane">
+  <header>
+    <span>Resend activity</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Delivered or better</span
+      ><span id="ok" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Opened</span><span id="opened" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Clicked</span><span id="clicked" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Bounced · failed</span
+      ><span id="bad" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Emails" aria-selected="true">Emails</button>
+    <button type="button" role="tab" id="tab-Chart" aria-selected="false">Chart</button>
+    <button type="button" role="tab" id="tab-Domains" aria-selected="false">Domains</button>
+  </div>
+  <div id="filters" class="filters">
+    <div role="group" id="chips" class="tabs" aria-label="Filter by status"></div>
+    <input
+      id="search"
+      type="search"
+      placeholder="Search subject or recipient"
+      aria-label="Search"
+    />
+  </div>
+  <section id="chart" class="view chart" hidden>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Emails sent per day"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div class="labels">
+      <span id="from"></span><span id="peak" data-dash-private></span><span>Today</span>
+    </div>
+  </section>
+  <ul id="list" data-dash-private class="list view"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

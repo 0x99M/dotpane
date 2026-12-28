@@ -1,0 +1,14 @@
+{
+  "name": "ISS now",
+  "description": "Where the International Space Station is right now on a small world map, with the area that can see it, its height and its speed. The position is worked out in the pane from the ISS orbit data, fetched once an hour.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["Kilometres", "Miles"],
+      "default": "Kilometres"
+    }
+  },
+  "network": ["api.wheretheiss.at"]
+}

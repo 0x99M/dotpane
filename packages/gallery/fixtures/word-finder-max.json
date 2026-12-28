@@ -1,0 +1,82 @@
+{
+  "storage": {
+    "saved": ["glow", "midnight"]
+  },
+  "responses": [
+    {
+      "match": ["api.wordnik.com/v4/word.json/light/relatedWords"],
+      "json": [
+        {
+          "relationshipType": "antonym",
+          "words": ["dark", "darkness", "heavy", "shadow"]
+        },
+        {
+          "relationshipType": "hypernym",
+          "words": ["energy", "radiation", "visual property"]
+        },
+        {
+          "relationshipType": "hyponym",
+          "words": ["candlelight", "daylight", "moonlight", "starlight", "sunlight", "torchlight"]
+        },
+        {
+          "relationshipType": "synonym",
+          "words": [
+            "illumination",
+            "radiance",
+            "glow",
+            "brightness",
+            "lamp",
+            "beam",
+            "gleam",
+            "shine",
+            "daylight",
+            "luminosity"
+          ]
+        },
+        {
+          "relationshipType": "same-context",
+          "words": ["heat", "sound", "colour", "shade", "warmth", "flame"]
+        },
+        {
+          "relationshipType": "rhyme",
+          "words": [
+            "bright",
+            "night",
+            "sight",
+            "white",
+            "flight",
+            "might",
+            "right",
+            "tight",
+            "write",
+            "kite",
+            "bite",
+            "height",
+            "fight",
+            "quite",
+            "slight",
+            "delight",
+            "polite",
+            "despite",
+            "invite",
+            "midnight"
+          ]
+        },
+        {
+          "relationshipType": "etymologically-related-term",
+          "words": ["lightning", "lighten", "lighthouse"]
+        }
+      ]
+    },
+    {
+      "match": ["api.wordnik.com/v4/word.json/light/hyphenation"],
+      "json": [
+        {
+          "seq": 0,
+          "type": "stress",
+          "text": "light"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <span id="title">Invoice Ninja receivables</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Outstanding</span><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Overdue</span><span id="late" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Average days late</span><span id="days" class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Drafts</span><span id="drafts" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-aging" aria-selected="true">Aging</button>
+    <button type="button" role="tab" id="tab-clients" aria-selected="false">By client</button>
+    <button type="button" role="tab" id="tab-unpaid" aria-selected="false">Unpaid</button>
+    <button type="button" role="tab" id="tab-drafts" aria-selected="false">
+      Drafts · mark sent
+    </button>
+  </div>
+  <ul id="list" class="list" role="tabpanel" aria-labelledby="tab-aging"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,26 @@
+{
+  "order": 3207,
+  "plan": "max",
+  "extends": "diff-checker",
+  "summary": "Side-by-side and unified diffs with changed words marked, whitespace and case options, and patch copy.",
+  "tags": ["diff", "developer", "tools", "text", "compare", "patch"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Put the old and new text on the Texts tab. Both, and your options, are kept in dash.storage."
+    },
+    {
+      "head": "Compare.",
+      "text": "Myers' diff finds the changed lines; inside each changed line a second diff marks the exact words that differ. Nothing leaves your browser."
+    },
+    {
+      "head": "Tune.",
+      "text": "Ignore spaces or case, keep 0, 3 or 10 lines around each change or the whole text, and open any folded stretch with a click. The arrows jump between changes."
+    },
+    {
+      "head": "Share.",
+      "text": "Copy patch puts a unified diff (--- old, +++ new, @@ hunks) on the clipboard, ready for a code review or the patch tool."
+    }
+  ]
+}

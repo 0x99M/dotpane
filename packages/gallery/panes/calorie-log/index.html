@@ -1,0 +1,36 @@
+<div class="pane">
+  <header>
+    <span id="day">Today</span>
+    <span id="total"></span>
+  </header>
+  <div class="left" aria-live="polite">
+    <span id="left">0</span>
+    <span id="leftLabel">kcal left</span>
+  </div>
+  <div
+    id="bar"
+    class="bar"
+    role="progressbar"
+    aria-label="Share of the daily target"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+  >
+    <span id="fill"></span>
+  </div>
+  <div class="add">
+    <input id="food" type="text" maxlength="60" placeholder="Food" aria-label="Food" />
+    <input
+      id="kcal"
+      type="number"
+      min="0"
+      max="5000"
+      inputmode="numeric"
+      placeholder="kcal"
+      aria-label="Calories"
+    />
+    <button id="addBtn" type="button">Add</button>
+  </div>
+  <ul id="list"></ul>
+  <p id="empty">Nothing logged yet today.</p>
+</div>

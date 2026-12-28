@@ -1,0 +1,21 @@
+{
+  "name": "Plain threads",
+  "description": "Your open Plain support threads: how many are waiting, and the newest ones with their customer, priority, assignee and age.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "status": {
+      "type": "select",
+      "label": "Threads to show",
+      "options": ["Todo", "Snoozed"],
+      "default": "Todo"
+    }
+  },
+  "secrets": {
+    "PLAIN_KEY": {
+      "label": "Plain API key (thread:read, customer:read)",
+      "hosts": ["core-api.uk.plain.com"],
+      "required": true
+    }
+  },
+  "network": ["core-api.uk.plain.com"]
+}

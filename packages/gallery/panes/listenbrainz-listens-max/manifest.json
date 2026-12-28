@@ -1,0 +1,35 @@
+{
+  "name": "Listening report",
+  "description": "Your ListenBrainz listening for a range you choose: top artists and albums with covers, listens over time, and what is playing now with your latest listens.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "username": {
+      "type": "string",
+      "label": "ListenBrainz user (empty for the token's owner)",
+      "default": ""
+    },
+    "range": {
+      "type": "select",
+      "label": "Range",
+      "options": [
+        "This week",
+        "This month",
+        "This year",
+        "Last week",
+        "Last month",
+        "Last quarter",
+        "Last year",
+        "All time"
+      ],
+      "default": "This month"
+    }
+  },
+  "secrets": {
+    "LISTENBRAINZ_TOKEN": {
+      "label": "ListenBrainz user token (from your settings page)",
+      "hosts": ["api.listenbrainz.org"],
+      "required": true
+    }
+  },
+  "network": ["api.listenbrainz.org"]
+}

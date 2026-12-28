@@ -1,0 +1,26 @@
+{
+  "order": 421,
+  "plan": "max",
+  "extends": "sentry-issues",
+  "summary": "Unresolved Sentry issues with sparklines, Resolve and Ignore buttons, and release health.",
+  "tags": ["sentry", "devops", "errors", "monitoring", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Sentry for the project's unresolved issues with their event counts over 24 hours or 14 days, with your auth token as a placeholder."
+    },
+    {
+      "head": "Spark.",
+      "text": "Each issue gets a sparkline of its events, so you can tell a spike from a steady trickle."
+    },
+    {
+      "head": "Triage.",
+      "text": "Resolve and Ignore change the issue's status in Sentry with a PUT and take it off the list. They need event:write."
+    },
+    {
+      "head": "Releases.",
+      "text": "Once an hour the pane reads the crash-free session rate of the busiest releases of the last 14 days. It needs org:read and Sentry's release health."
+    }
+  ]
+}

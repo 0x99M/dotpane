@@ -1,0 +1,1 @@
+ALTER TABLE "secrets" ADD COLUMN "weak" boolean DEFAULT false NOT NULL;

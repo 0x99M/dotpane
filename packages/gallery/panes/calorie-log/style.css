@@ -1,0 +1,147 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+.left {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+#left {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#leftLabel {
+  color: var(--dash-muted, #555d6a);
+}
+
+.over #leftLabel {
+  color: #a3261b;
+  font-weight: 700;
+}
+
+.bar {
+  flex: none;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+#fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 999px;
+  background: #c9f24d;
+}
+
+.over #fill {
+  background: #3f5800;
+}
+
+.add {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px auto;
+  gap: 6px;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  padding: 3px 6px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid #c9f24d;
+  border-radius: 6px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kcal {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+li button {
+  min-height: 22px;
+  padding: 0 6px;
+  border-color: transparent;
+  background: none;
+  color: var(--dash-muted, #555d6a);
+  font-weight: 500;
+}
+
+#empty {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#empty[hidden] {
+  display: none;
+}
+
+input[aria-invalid='true'] {
+  border-color: #a3261b;
+}

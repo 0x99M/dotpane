@@ -1,0 +1,26 @@
+{
+  "order": 3511,
+  "plan": "max",
+  "extends": "tally-forms",
+  "summary": "A Tally form's answers summed up per question, with a daily chart and completion rate.",
+  "tags": ["tally", "forms", "surveys", "submissions", "analytics"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "Pick any of your Tally forms in the pane's header; the list is read once an hour, newest edits first."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane reads up to 500 completed submissions from the last 30 days, with the form's questions."
+    },
+    {
+      "head": "Sum up.",
+      "text": "Questions shows bars for each choice, an average and spread for ratings and scales, and the latest answers to text questions."
+    },
+    {
+      "head": "Track.",
+      "text": "Trend charts submissions per day; the tiles compare completed with partial submissions for the completion rate."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Retro sessions",
+  "description": "A full team retrospective: cards in three columns with votes and sorting by votes, cards turned into action items with owners that carry over to the next retro, and past retros with their top cards and a chart of cards per retro. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "format": {
+      "type": "select",
+      "label": "Columns",
+      "options": ["Start, stop, continue", "Went well, to improve, ideas", "Mad, sad, glad"],
+      "default": "Start, stop, continue"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "order": 3505,
+  "plan": "max",
+  "extends": "copper-deals",
+  "summary": "Copper weighted pipeline by stage, what closes soon, quiet deals, and moving one to a new stage.",
+  "tags": ["copper", "crm", "sales", "pipeline", "forecast"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane searches up to 600 open opportunities in your Copper pipeline; pipelines and stages are read once an hour."
+    },
+    {
+      "head": "Weigh.",
+      "text": "Each opportunity's value is multiplied by its win probability. Stages show both bars: the pale one is the full value, the bright one the weighted value."
+    },
+    {
+      "head": "Watch.",
+      "text": "Closing soon lists what should close in the next 30 days, overdue ones marked; the tile counts opportunities nobody contacted for 14 days."
+    },
+    {
+      "head": "Move.",
+      "text": "In All, pick a new stage for an opportunity and press Move: the pane updates it in Copper and reloads."
+    }
+  ]
+}

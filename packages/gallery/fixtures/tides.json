@@ -1,0 +1,50 @@
+{
+  "responses": [
+    {
+      "match": ["api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json"],
+      "json": {
+        "count": 1,
+        "units": null,
+        "stations": [
+          {
+            "tidal": true,
+            "greatlakes": false,
+            "shefcode": "FTPC1",
+            "state": "CA",
+            "timezone": "PST",
+            "timezonecorr": -8,
+            "observedst": true,
+            "id": "9414290",
+            "name": "San Francisco",
+            "lat": 37.806305,
+            "lng": -122.46589,
+            "affiliations": "NWLORTS",
+            "portscode": "sf",
+            "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json",
+            "tideType": "Mixed"
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "product=predictions",
+        "station=9414290",
+        "interval=hilo"
+      ],
+      "json": {
+        "predictions": [
+          { "t": "2026-11-15 12:47", "v": "4.395", "type": "H" },
+          { "t": "2026-11-15 17:14", "v": "3.593", "type": "L" },
+          { "t": "2026-11-15 22:27", "v": "4.87", "type": "H" },
+          { "t": "2026-11-16 05:39", "v": "0.313", "type": "L" },
+          { "t": "2026-11-16 13:33", "v": "4.492", "type": "H" },
+          { "t": "2026-11-16 18:38", "v": "3.371", "type": "L" },
+          { "t": "2026-11-16 23:31", "v": "4.534", "type": "H" },
+          { "t": "2026-11-17 06:32", "v": "0.519", "type": "L" }
+        ]
+      }
+    }
+  ]
+}

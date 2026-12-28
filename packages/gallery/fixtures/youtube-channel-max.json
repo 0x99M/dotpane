@@ -1,0 +1,195 @@
+{
+  "storage": {
+    "history": {
+      "UCBR8-60-B28hp2BmDPdntcQ": [
+        ["2026-10-20", 45700000, 3381000000],
+        ["2026-10-27", 45750000, 3384500000],
+        ["2026-11-03", 45800000, 3387900000],
+        ["2026-11-10", 45850000, 3390100000]
+      ]
+    }
+  },
+  "responses": [
+    {
+      "match": ["www.googleapis.com/youtube/v3/channels", "forHandle=%40YouTube"],
+      "json": {
+        "kind": "youtube#channelListResponse",
+        "etag": "Y9n1hJ0wN3Jg2kGQ5p2xk8XyQ1E",
+        "pageInfo": { "totalResults": 1, "resultsPerPage": 5 },
+        "items": [
+          {
+            "kind": "youtube#channel",
+            "etag": "e7Tc0rN4cE3xg7mTl2Ky0Dq2o3c",
+            "id": "UCBR8-60-B28hp2BmDPdntcQ",
+            "snippet": {
+              "title": "YouTube",
+              "description": "The official YouTube channel.",
+              "customUrl": "@youtube",
+              "publishedAt": "2005-09-18T22:37:10Z",
+              "thumbnails": {
+                "default": {
+                  "url": "https://yt3.ggpht.com/example-avatar=s88-c-k-c0x00ffffff-no-rj",
+                  "width": 88,
+                  "height": 88
+                }
+              },
+              "country": "US"
+            },
+            "contentDetails": {
+              "relatedPlaylists": { "likes": "", "uploads": "UUBR8-60-B28hp2BmDPdntcQ" }
+            },
+            "statistics": {
+              "viewCount": "3392018117",
+              "subscriberCount": "45900000",
+              "hiddenSubscriberCount": false,
+              "videoCount": "1240"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["www.googleapis.com/youtube/v3/channels", "forHandle=%40GoogleDevelopers"],
+      "json": {
+        "kind": "youtube#channelListResponse",
+        "etag": "q8vLkq1yWm2xS3fN0aR5bT7cU9d",
+        "pageInfo": { "totalResults": 1, "resultsPerPage": 5 },
+        "items": [
+          {
+            "kind": "youtube#channel",
+            "etag": "f2Rb7tPq4nM8kL1jH6gF3dS0aZx",
+            "id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+            "snippet": {
+              "title": "Google for Developers",
+              "description": "Subscribe to join a community of creative developers.",
+              "customUrl": "@googledevelopers",
+              "publishedAt": "2007-08-23T00:34:43Z",
+              "thumbnails": {
+                "default": {
+                  "url": "https://yt3.ggpht.com/example-gdev=s88-c-k-c0x00ffffff-no-rj",
+                  "width": 88,
+                  "height": 88
+                }
+              }
+            },
+            "contentDetails": {
+              "relatedPlaylists": { "likes": "", "uploads": "UU_x5XG1OV2P6uZZ5FSM9Ttw" }
+            },
+            "statistics": {
+              "viewCount": "321456789",
+              "subscriberCount": "2510000",
+              "hiddenSubscriberCount": false,
+              "videoCount": "6512"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "www.googleapis.com/youtube/v3/playlistItems",
+        "playlistId=UUBR8-60-B28hp2BmDPdntcQ"
+      ],
+      "json": {
+        "kind": "youtube#playlistItemListResponse",
+        "etag": "h3Jk9LmN2oPq5rSt8uVw1xYz4aB",
+        "nextPageToken": "EAAaBlBUOkNBVQ",
+        "items": [
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "a1B2c3D4e5F6g7H8i9J0k1L2m3N",
+            "id": "VVVCUjgtNjAtQjI4aHAyQm1EUGRudGNRLmRRdzR3OVdnWGNR",
+            "snippet": {
+              "publishedAt": "__AGO_2d__",
+              "channelId": "UCBR8-60-B28hp2BmDPdntcQ",
+              "title": "What's new on YouTube this month",
+              "description": "A round-up of new features.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                }
+              },
+              "channelTitle": "YouTube",
+              "playlistId": "UUBR8-60-B28hp2BmDPdntcQ",
+              "position": 0,
+              "resourceId": { "kind": "youtube#video", "videoId": "dQw4w9WgXcQ" },
+              "videoOwnerChannelTitle": "YouTube",
+              "videoOwnerChannelId": "UCBR8-60-B28hp2BmDPdntcQ"
+            },
+            "contentDetails": { "videoId": "dQw4w9WgXcQ", "videoPublishedAt": "__AGO_2d__" }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "b2C3d4E5f6G7h8I9j0K1l2M3n4O",
+            "id": "VVVCUjgtNjAtQjI4aHAyQm1EUGRudGNRLjliWmtwN3E5OWNz",
+            "snippet": {
+              "publishedAt": "__AGO_9d__",
+              "channelId": "UCBR8-60-B28hp2BmDPdntcQ",
+              "title": "Creator stories: making it on YouTube",
+              "description": "",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/9bZkp7q19f0/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/9bZkp7q19f0/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                }
+              },
+              "channelTitle": "YouTube",
+              "playlistId": "UUBR8-60-B28hp2BmDPdntcQ",
+              "position": 1,
+              "resourceId": { "kind": "youtube#video", "videoId": "9bZkp7q19f0" },
+              "videoOwnerChannelTitle": "YouTube",
+              "videoOwnerChannelId": "UCBR8-60-B28hp2BmDPdntcQ"
+            },
+            "contentDetails": { "videoId": "9bZkp7q19f0", "videoPublishedAt": "__AGO_9d__" }
+          }
+        ],
+        "pageInfo": { "totalResults": 1240, "resultsPerPage": 10 }
+      }
+    },
+    {
+      "match": ["www.googleapis.com/youtube/v3/videos", "part=statistics"],
+      "json": {
+        "kind": "youtube#videoListResponse",
+        "etag": "c3D4e5F6g7H8i9J0k1L2m3N4o5P",
+        "items": [
+          {
+            "kind": "youtube#video",
+            "etag": "d4E5f6G7h8I9j0K1l2M3n4O5p6Q",
+            "id": "dQw4w9WgXcQ",
+            "statistics": {
+              "viewCount": "1523344",
+              "likeCount": "40211",
+              "favoriteCount": "0",
+              "commentCount": "3120"
+            }
+          },
+          {
+            "kind": "youtube#video",
+            "etag": "e5F6g7H8i9J0k1L2m3N4o5P6q7R",
+            "id": "9bZkp7q19f0",
+            "statistics": {
+              "viewCount": "872001",
+              "likeCount": "21877",
+              "favoriteCount": "0",
+              "commentCount": "1404"
+            }
+          }
+        ],
+        "pageInfo": { "totalResults": 2, "resultsPerPage": 2 }
+      }
+    }
+  ]
+}

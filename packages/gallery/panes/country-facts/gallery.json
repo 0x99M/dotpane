@@ -1,0 +1,21 @@
+{
+  "order": 1018,
+  "plan": "pro",
+  "summary": "A new country every day: flag, capital, population, area, income and life expectancy.",
+  "tags": ["countries", "world", "geography", "learning", "facts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "The pane reads the World Bank's list of 217 countries once a week and keeps it in pane storage. Each day it picks the next one, or shows the country code in your settings."
+    },
+    {
+      "head": "Facts.",
+      "text": "It asks the World Bank's open data API, which needs no key, for the latest population, land area, GDP per capita and life expectancy, each with the year it is from."
+    },
+    {
+      "head": "Flag.",
+      "text": "The flag image comes from flagcdn.com, loaded as a picture, so it costs no proxy call."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4409,
+  "plan": "max",
+  "extends": "drought-monitor",
+  "summary": "Up to ten years of a state's weekly drought map in one chart, with the US for comparison and the DSCI.",
+  "tags": ["drought", "climate", "earth", "agriculture", "usa", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the US Drought Monitor's public data service for the state's weekly maps, the contiguous US's, and the state's Drought Severity and Coverage Index (DSCI) over the period. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "Stacked areas show the share of the state at D0 or worse, D1 or worse and so on to D4, in the Drought Monitor's colours. A dashed line is the contiguous US in drought (D1 to D4)."
+    },
+    {
+      "head": "Compare.",
+      "text": "Click the chart to read any week. The table compares this week with 4, 13 and 52 weeks ago. Switch between 1, 2, 5 and 10 years in the pane."
+    }
+  ]
+}

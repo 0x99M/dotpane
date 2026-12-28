@@ -1,0 +1,24 @@
+{
+  "name": "@dotpane/mock-upstream",
+  "version": "0.0.0",
+  "private": true,
+  "description": "HTTPS test upstream for integration, security, E2E and load tests (TDD §15, TEST-PLAN §6.4).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@peculiar/x509": "3.1.0",
+    "fastify": "5.12.8",
+    "reflect-metadata": "0.2.2"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Museum explorer",
+  "description": "Browse The Met's open-access collection in the pane: search by word and department, step through the results with full details, and keep favourites in a strip below. No key needed.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "department": {
+      "type": "select",
+      "label": "Department",
+      "options": [
+        "Any department",
+        "American Decorative Arts",
+        "Ancient West Asian Art",
+        "Arms and Armor",
+        "Arts of Africa, Oceania, and the Americas",
+        "Asian Art",
+        "The Cloisters",
+        "The Costume Institute",
+        "Drawings and Prints",
+        "Egyptian Art",
+        "European Paintings",
+        "European Sculpture and Decorative Arts",
+        "Greek and Roman Art",
+        "Islamic Art",
+        "The Robert Lehman Collection",
+        "Medieval Art",
+        "Musical Instruments",
+        "Photographs",
+        "Modern Art"
+      ],
+      "default": "Any department"
+    },
+    "query": {
+      "type": "string",
+      "label": "Search words (empty for the museum's highlights)",
+      "default": ""
+    }
+  },
+  "network": ["collectionapi.metmuseum.org"]
+}

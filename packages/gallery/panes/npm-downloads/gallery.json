@@ -1,0 +1,21 @@
+{
+  "order": 414,
+  "plan": "pro",
+  "summary": "Weekly downloads of an npm package, with the change and the last 30 days.",
+  "tags": ["npm", "javascript", "devops", "stats"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks npm's public download counts API for the last 30 days of the package in its settings. No key is needed, and the answer is cached for an hour."
+    },
+    {
+      "head": "Add up.",
+      "text": "The big number is the last 7 days, compared with the 7 days before. npm counts up to yesterday."
+    },
+    {
+      "head": "Draw.",
+      "text": "A bar per day shows the weekly rhythm; the newest day is in lime."
+    }
+  ]
+}

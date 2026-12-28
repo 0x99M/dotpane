@@ -1,0 +1,16 @@
+{
+  "order": 1420,
+  "summary": "Active MailerLite subscribers, who joined in the last 30 days and how many unsubscribed.",
+  "tags": ["mailerlite", "newsletter", "email", "subscribers"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 30 minutes the pane asks MailerLite for three counts, with your API token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Active subscribers are the big number; below are the subscribers who joined in the last 30 days and everyone who has unsubscribed."
+    }
+  ]
+}

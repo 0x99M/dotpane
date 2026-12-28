@@ -1,0 +1,20 @@
+{
+  "name": "Prediction market watch",
+  "description": "Your own watchlist of Manifold yes/no markets: each one's chance now and since you added it, a chart of the chance over recent weeks with its 24-hour and 7-day moves, and a search to find more to watch. Play money, no key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "sort": {
+      "type": "select",
+      "label": "Order of search results",
+      "options": ["Most traded today", "Most popular", "Most liquid", "Closing soon", "Newest"],
+      "default": "Most traded today"
+    },
+    "days": {
+      "type": "select",
+      "label": "Days in the chart",
+      "options": ["7 days", "30 days"],
+      "default": "30 days"
+    }
+  },
+  "network": ["api.manifold.markets"]
+}

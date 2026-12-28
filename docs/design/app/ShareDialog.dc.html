@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share dialog</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1a1c1f;outline-offset:2px}
+</style>
+</helmet>
+<div style="display: grid; min-height: 1000px; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4">
+
+<div aria-hidden="true" style="grid-area: 1 / 1; display: flex; gap: 16px; padding: 16px; box-sizing: border-box">
+<div style="flex: 0 0 232px; border-radius: 24px; background: #ffffff; padding: 22px 22px; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700"><svg viewBox="0 0 24 24" style="width: 26px; height: 26px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>dotpane</div>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 18px; color: #5b6270"><span style="color: #1a1c1f; font-weight: 700">Ops</span><span>Personal</span><span>Launch</span><span>My panes</span><span>Secrets</span></div>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 8px 0 12px"><span style="font-size: 30px; font-weight: 700; letter-spacing: -0.03em">Ops</span><span style="margin-left: auto; padding: 14px 22px; border-radius: 999px; background: #ffffff; font-weight: 700">Share</span><span style="padding: 14px 22px; border-radius: 999px; background: #c9f24d; font-weight: 700">Add pane</span></div>
+<div style="flex: 1; border-radius: 28px; background-image: radial-gradient(circle, rgba(26,28,31,.18) 1.4px, transparent 1.8px); background-size: 28px 28px"></div>
+</div>
+</div>
+
+<div style="grid-area: 1 / 1; z-index: 1; display: flex; justify-content: center; align-items: flex-start; padding: 48px 16px; background: rgba(20, 24, 32, 0.42)">
+<section role="dialog" aria-modal="true" aria-labelledby="share-title" style="box-sizing: border-box; width: 100%; max-width: 1120px; display: flex; flex-direction: column; gap: 20px; padding: 24px; border-radius: 28px; background: #ffffff; box-shadow: 0 30px 80px rgba(20, 24, 32, 0.25)">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px">
+<h2 id="share-title" style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em">{{dialogTitle}}</h2>
+<div role="group" aria-label="Share as" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #f1f3f5">
+<button type="button" aria-pressed="{{isPicture}}" onClick="{{showPicture}}" style="min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; background: {{pictureTabBg}}; color: {{pictureTabFg}}">Picture</button>
+<button type="button" aria-pressed="{{isLink}}" onClick="{{showLink}}" style="min-height: 40px; padding: 0 18px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; background: {{linkTabBg}}; color: {{linkTabFg}}">Post</button>
+</div>
+<button type="button" aria-label="Close" style="margin-left: auto; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #f1f3f5; color: #1a1c1f; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="box-sizing: border-box; display: flex; justify-content: center; padding: 20px; border-radius: 20px; background: #f1f3f5">
+<div role="img" aria-label="{{previewLabel}}" style="width: {{previewWidth}}; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 2px rgba(20,24,32,.06), 0 12px 32px rgba(20,24,32,.12)">
+<dc-import name="ShareSnapshot" shape="{{shape}}" frame="{{frame}}" subject="{{subject}}" blur="{{blur}}" show-title="{{showTitle}}" mark="{{mark}}" hide="{{hideList}}" canvas-title="Ops" hint-size="100%,380px"></dc-import>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12.5px; color: #5b6270"><span>{{sizeNote}}</span><span>Made in your browser. It stays on your device.</span></div>
+</div>
+
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+
+<sc-if value="{{isPicture}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; flex-direction: column; gap: 22px">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span id="shape-label" style="font-size: 13px; font-weight: 700">Shape</span>
+<div role="group" aria-labelledby="shape-label" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{shapes}}" as="s" hint-placeholder-count="3">
+<button type="button" aria-pressed="{{s.on}}" onClick="{{s.pick}}" style="min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px solid {{s.border}}; border-radius: 14px; background: {{s.bg}}; color: #1a1c1f; font: inherit; cursor: pointer"><span style="font-size: 13px; font-weight: 700">{{s.label}}</span><span style="font-size: 11.5px; color: #5b6270">{{s.size}}</span></button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span id="bg-label" style="font-size: 13px; font-weight: 700">Background</span>
+<div role="group" aria-labelledby="bg-label" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{frames}}" as="f" hint-placeholder-count="4">
+<button type="button" aria-pressed="{{f.on}}" onClick="{{f.pick}}" style="min-height: 72px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 4px; border: 1px solid {{f.border}}; border-radius: 14px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer"><span aria-hidden="true" style="width: 100%; height: 30px; border-radius: 8px; background: {{f.swatch}}; box-shadow: inset 0 0 0 1px rgba(20,24,32,.08)"></span>{{f.label}}</button>
+</sc-for>
+</div>
+</div>
+
+<sc-if value="{{isCanvas}}" hint-placeholder-val="{{true}}">
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 6px">
+<legend style="padding: 0 0 8px; font-size: 13px; font-weight: 700">Panes in the picture</legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px">
+<sc-for list="{{panes}}" as="p" hint-placeholder-count="7">
+<label style="display: flex; align-items: center; gap: 10px; min-height: 40px; cursor: pointer"><input type="checkbox" checked="{{p.on}}" onChange="{{p.toggle}}" style="width: 18px; height: 18px; margin: 0; accent-color: #1a1c1f">{{p.label}}</label>
+</sc-for>
+</div>
+<span style="font-size: 12.5px; color: #5b6270">A pane you leave out stays an empty space, so the layout doesn't shift.</span>
+</fieldset>
+</sc-if>
+
+<div style="display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{switches}}" as="w" hint-placeholder-count="3">
+<label style="position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; cursor: {{w.cursor}}">
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13.5px; font-weight: 700">{{w.label}}</span><span style="font-size: 12.5px; color: #5b6270">{{w.hint}}</span></span>
+<span aria-hidden="true" style="flex: none; position: relative; width: 44px; height: 26px; border-radius: 999px; background: {{w.track}}; opacity: {{w.fade}}"><span style="position: absolute; top: 3px; left: {{w.knob}}; width: 20px; height: 20px; border-radius: 50%; background: #ffffff; box-shadow: 0 1px 3px rgba(20,24,32,.25)"></span></span>
+<input type="checkbox" role="switch" checked="{{w.on}}" disabled="{{w.locked}}" onChange="{{w.toggle}}" aria-label="{{w.label}}" style="position: absolute; right: 0; top: 6px; width: 48px; height: 34px; margin: 0; opacity: 0; cursor: {{w.cursor}}">
+</label>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" onClick="{{copyPicture}}" style="flex: 1 1 160px; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><rect x="8" y="8" width="12" height="12" rx="3"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>Copy picture</button>
+<button type="button" style="flex: 1 1 120px; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #c9d2dd; border-radius: 999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Download PNG</button>
+</div>
+<p aria-live="polite" style="margin: -8px 0 0; min-height: 20px; font-size: 13px; color: #2f4200; font-weight: 600">{{copyStatus}}</p>
+
+</div>
+</sc-if>
+
+<sc-if value="{{isLink}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3d434d">The picture stays on your device. Post it with your invite link: for every three people who join through it and stay on a paid plan for a month, you get a month free.</p>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="post-text" style="font-size: 13px; font-weight: 700">Text for your post</label>
+<textarea id="post-text" rows="3" style="box-sizing: border-box; min-height: 92px; padding: 12px 14px; border: 1px solid #c9d2dd; border-radius: 14px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 14px; line-height: 1.45; resize: vertical">{{postText}}</textarea>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 700">Post it</span>
+<button type="button" onClick="{{copyLink}}" style="min-height: 52px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer">{{copyLinkLabel}}</button>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<a href="https://x.com/intent/post" style="min-height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #c9d2dd; border-radius: 14px; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">X</a>
+<a href="https://www.linkedin.com/feed/" style="min-height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #c9d2dd; border-radius: 14px; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">LinkedIn</a>
+<a href="mailto:?subject=My%20Dotpane%20canvas" style="min-height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #c9d2dd; border-radius: 14px; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">Email</a>
+</div>
+<span style="font-size: 12.5px; color: #5b6270">Copy the picture and the text, then open X or LinkedIn and paste both. On a phone, Share picture sends both at once.</span>
+</div>
+</div>
+</sc-if>
+
+</div>
+</div>
+</section>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"subject":{"editor":"enum","options":["canvas","revenue"],"default":"canvas"},"plan":{"editor":"enum","options":["free","pro"],"default":"free"},"$preview":{"width":1440,"height":1000}}'>
+const SHAPES = [
+  { id: 'wide', label: 'Wide', size: '1600 × 900', width: '100%' },
+  { id: 'square', label: 'Square', size: '1080 × 1080', width: 'min(100%, 470px)' },
+  { id: 'tall', label: 'Tall', size: '1080 × 1350', width: 'min(100%, 400px)' },
+];
+const FRAMES = [
+  { id: 'glow', label: 'Glow', swatch: 'radial-gradient(circle at 85% 100%, #c9f24d, transparent 60%), radial-gradient(circle at 10% 100%, #b79cff, transparent 60%), #eceef1' },
+  { id: 'dots', label: 'Dots', swatch: 'radial-gradient(circle, rgba(26,28,31,.35) 1px, transparent 1.4px) 0 0 / 7px 7px, #f4f5f7' },
+  { id: 'plain', label: 'Plain', swatch: '#eceef1' },
+  { id: 'night', label: 'Night', swatch: 'radial-gradient(circle, rgba(255,255,255,.3) 1px, transparent 1.4px) 0 0 / 7px 7px, #141619' },
+];
+const PANES = [
+  { id: 'weather', label: 'Weather' },
+  { id: 'revenue', label: 'Revenue' },
+  { id: 'agenda', label: 'Agenda' },
+  { id: 'playing', label: 'Now playing' },
+  { id: 'tasks', label: 'Tasks' },
+  { id: 'focus', label: 'Focus' },
+  { id: 'commits', label: 'Commits' },
+];
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'picture', shape: 'wide', frame: 'glow', off: {}, blur: true, showTitle: true, mark: true, copied: false, link: false, linkCopied: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const subject = this.props.subject ?? 'canvas';
+    const free = (this.props.plan ?? 'free') === 'free';
+    const isCanvas = subject === 'canvas';
+    const shape = SHAPES.find((x) => x.id === s.shape) ?? SHAPES[0];
+    const mark = free ? true : s.mark;
+    const set = (patch) => this.setState({ ...patch, copied: false });
+    const sw = (key, label, hint, on, locked) => ({
+      label, hint, on, locked,
+      track: on ? '#1a1c1f' : '#c9d2dd',
+      knob: on ? '21px' : '3px',
+      fade: locked ? '0.55' : '1',
+      cursor: locked ? 'not-allowed' : 'pointer',
+      toggle: () => { if (!locked) set({ [key]: !s[key] }); },
+    });
+    return {
+      subject,
+      isCanvas,
+      dialogTitle: isCanvas ? 'Share “Ops”' : 'Share “Revenue”',
+      isPicture: s.tab === 'picture',
+      isLink: s.tab === 'link',
+      showPicture: () => this.setState({ tab: 'picture' }),
+      showLink: () => this.setState({ tab: 'link' }),
+      pictureTabBg: s.tab === 'picture' ? '#1a1c1f' : 'transparent',
+      pictureTabFg: s.tab === 'picture' ? '#ffffff' : '#3d434d',
+      linkTabBg: s.tab === 'link' ? '#1a1c1f' : 'transparent',
+      linkTabFg: s.tab === 'link' ? '#ffffff' : '#3d434d',
+      shape: s.shape,
+      frame: s.frame,
+      blur: s.blur,
+      showTitle: s.showTitle,
+      mark,
+      hideList: PANES.filter((p) => s.off[p.id]).map((p) => p.id).join(','),
+      previewWidth: shape.width,
+      previewLabel: 'Preview of the picture: ' + (isCanvas ? 'the Ops canvas' : 'the Revenue pane') + ', ' + shape.label.toLowerCase() + (s.blur ? ', private values blurred' : ''),
+      sizeNote: shape.size + ' PNG, sharp on any screen',
+      shapes: SHAPES.map((x) => ({ ...x, on: x.id === s.shape, bg: x.id === s.shape ? '#f1f3f5' : '#ffffff', border: x.id === s.shape ? '#1a1c1f' : '#e3e6ea', pick: () => set({ shape: x.id }) })),
+      frames: FRAMES.map((x) => ({ ...x, on: x.id === s.frame, border: x.id === s.frame ? '#1a1c1f' : '#e3e6ea', pick: () => set({ frame: x.id }) })),
+      panes: PANES.map((p) => ({ ...p, on: !s.off[p.id], toggle: () => set({ off: { ...s.off, [p.id]: !s.off[p.id] } }) })),
+      switches: [
+        sw('blur', 'Blur private values', 'Money, names and titles the panes mark as private.', s.blur, false),
+        sw('showTitle', isCanvas ? 'Show the canvas name' : 'Show the pane name', 'A heading at the top of the picture.', s.showTitle, false),
+        sw('mark', 'Made with Dotpane', free ? 'Stays on with Free. Pro and up can turn it off.' : 'A small mark and dotpane.com at the bottom.', mark, free),
+      ],
+      copyPicture: () => this.setState({ copied: true }),
+      copyStatus: s.copied ? 'Copied. Paste it into a post, a chat or a doc.' : '',
+      copyLink: () => this.setState({ linkCopied: true }),
+      copyLinkLabel: s.linkCopied ? 'Copied picture and text' : 'Copy picture and text',
+      postText: isCanvas ? 'My Ops canvas, made with Dotpane. Make yours: app.dotpane.com/i/mira-4f2k' : 'My revenue pane, made with Dotpane. Make yours: app.dotpane.com/i/mira-4f2k',
+    };
+  }
+}
+</script>
+</body>
+</html>

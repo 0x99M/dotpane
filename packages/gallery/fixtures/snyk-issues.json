@@ -1,0 +1,582 @@
+{
+  "responses": [
+    {
+      "match": ["api.snyk.io/rest/orgs?"],
+      "json": {
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "data": [
+          {
+            "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+            "type": "org",
+            "attributes": {
+              "name": "Acme",
+              "slug": "acme",
+              "is_personal": false,
+              "group_id": "0b1c2d3e-4f5a-4b6c-8d7e-9f0a1b2c3d4e",
+              "created_at": "2023-03-02T10:00:00Z",
+              "updated_at": "2026-10-01T10:00:00Z"
+            }
+          }
+        ],
+        "links": {
+          "self": "/orgs?version=2024-10-15&limit=100"
+        }
+      }
+    },
+    {
+      "match": ["api.snyk.io/rest/orgs/4a18d42f-0706-4ad0-b127-24078731fbed/issues", "status=open"],
+      "json": {
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "data": [
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800000",
+            "type": "issue",
+            "attributes": {
+              "key": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c:SNYK-JS-LODASH-567746",
+              "title": "Prototype Pollution",
+              "type": "package_vulnerability",
+              "effective_severity_level": "critical",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_9d__",
+              "updated_at": "__AGO_9d__",
+              "problems": [
+                {
+                  "id": "SNYK-JS-LODASH-567746",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": true,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": true,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "lodash",
+                        "package_version": "4.17.15"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 700
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800001",
+            "type": "issue",
+            "attributes": {
+              "key": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c:SNYK-JS-SEMVER-3247795",
+              "title": "Regular Expression Denial of Service (ReDoS)",
+              "type": "package_vulnerability",
+              "effective_severity_level": "high",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_21d__",
+              "updated_at": "__AGO_21d__",
+              "problems": [
+                {
+                  "id": "SNYK-JS-SEMVER-3247795",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": true,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": true,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "semver",
+                        "package_version": "5.7.1"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 660
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800002",
+            "type": "issue",
+            "attributes": {
+              "key": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c:SNYK-JS-AXIOS-6032459",
+              "title": "Server-side Request Forgery (SSRF)",
+              "type": "package_vulnerability",
+              "effective_severity_level": "high",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_4d__",
+              "updated_at": "__AGO_4d__",
+              "problems": [
+                {
+                  "id": "SNYK-JS-AXIOS-6032459",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": true,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": true,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "axios",
+                        "package_version": "0.21.1"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 620
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800003",
+            "type": "issue",
+            "attributes": {
+              "key": "9c3b6d2f-4a5e-4f7b-8c8d-2e3f4a5b6c7d:SNYK-PYTHON-REQUESTS-6928867",
+              "title": "Improper Certificate Validation",
+              "type": "package_vulnerability",
+              "effective_severity_level": "high",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_33d__",
+              "updated_at": "__AGO_33d__",
+              "problems": [
+                {
+                  "id": "SNYK-PYTHON-REQUESTS-6928867",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": true,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": true,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "requests",
+                        "package_version": "2.25.1"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 580
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "9c3b6d2f-4a5e-4f7b-8c8d-2e3f4a5b6c7d",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800004",
+            "type": "issue",
+            "attributes": {
+              "key": "9c3b6d2f-4a5e-4f7b-8c8d-2e3f4a5b6c7d:SNYK-PYTHON-URLLIB3-7267250",
+              "title": "Denial of Service (DoS)",
+              "type": "package_vulnerability",
+              "effective_severity_level": "medium",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_12d__",
+              "updated_at": "__AGO_12d__",
+              "problems": [
+                {
+                  "id": "SNYK-PYTHON-URLLIB3-7267250",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": false,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": false,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "urllib3",
+                        "package_version": "1.26.5"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 540
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "9c3b6d2f-4a5e-4f7b-8c8d-2e3f4a5b6c7d",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800005",
+            "type": "issue",
+            "attributes": {
+              "key": "ad4c7e3a-5b6f-4a8c-9d9e-3f4a5b6c7d8e:javascript/Sqli",
+              "title": "SQL Injection",
+              "type": "code",
+              "effective_severity_level": "high",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_6d__",
+              "updated_at": "__AGO_6d__",
+              "problems": [
+                {
+                  "id": "javascript/Sqli",
+                  "source": "SNYK",
+                  "type": "rule"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": false,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": false,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "resourcePath": "src/server/db.js"
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 500
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "ad4c7e3a-5b6f-4a8c-9d9e-3f4a5b6c7d8e",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800006",
+            "type": "issue",
+            "attributes": {
+              "key": "ad4c7e3a-5b6f-4a8c-9d9e-3f4a5b6c7d8e:javascript/HardcodedNonCryptoSecret/test",
+              "title": "Use of Hardcoded Credentials",
+              "type": "code",
+              "effective_severity_level": "medium",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_15d__",
+              "updated_at": "__AGO_15d__",
+              "problems": [
+                {
+                  "id": "javascript/HardcodedNonCryptoSecret/test",
+                  "source": "SNYK",
+                  "type": "rule"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": false,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": false,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "resourcePath": "src/server/db.js"
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 460
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "ad4c7e3a-5b6f-4a8c-9d9e-3f4a5b6c7d8e",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800007",
+            "type": "issue",
+            "attributes": {
+              "key": "be5d8f4b-6c7a-4b9d-8eaf-4a5b6c7d8e9f:SNYK-CC-TF-4",
+              "title": "S3 bucket server-side encryption is disabled",
+              "type": "config",
+              "effective_severity_level": "medium",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_40d__",
+              "updated_at": "__AGO_40d__",
+              "problems": [
+                {
+                  "id": "SNYK-CC-TF-4",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": false,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": false,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "resourcePath": "src/server/db.js"
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 420
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "be5d8f4b-6c7a-4b9d-8eaf-4a5b6c7d8e9f",
+                  "type": "project"
+                }
+              }
+            }
+          },
+          {
+            "id": "73832c6c-19ff-4a92-850c-2e1ff2800008",
+            "type": "issue",
+            "attributes": {
+              "key": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c:snyk:lic:npm:some-chart-lib:GPL-3.0",
+              "title": "GPL-3.0 license",
+              "type": "license",
+              "effective_severity_level": "medium",
+              "status": "open",
+              "ignored": false,
+              "created_at": "__AGO_60d__",
+              "updated_at": "__AGO_60d__",
+              "problems": [
+                {
+                  "id": "snyk:lic:npm:some-chart-lib:GPL-3.0",
+                  "source": "SNYK",
+                  "type": "vulnerability"
+                }
+              ],
+              "coordinates": [
+                {
+                  "is_fixable_manually": false,
+                  "is_fixable_snyk": false,
+                  "is_fixable_upstream": false,
+                  "is_patchable": false,
+                  "is_pinnable": false,
+                  "is_upgradeable": false,
+                  "reachability": "no-info",
+                  "representations": [
+                    {
+                      "dependency": {
+                        "package_name": "some-chart-lib",
+                        "package_version": "2.1.0"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "risk": {
+                "factors": [],
+                "score": {
+                  "model": "v5",
+                  "value": 380
+                }
+              }
+            },
+            "relationships": {
+              "organization": {
+                "data": {
+                  "id": "4a18d42f-0706-4ad0-b127-24078731fbed",
+                  "type": "organization"
+                }
+              },
+              "scan_item": {
+                "data": {
+                  "id": "8b2a5c1e-3f4d-4e6a-9b7c-1d2e3f4a5b6c",
+                  "type": "project"
+                }
+              }
+            }
+          }
+        ],
+        "links": {
+          "self": "/orgs/4a18d42f-0706-4ad0-b127-24078731fbed/issues?version=2024-10-15&status=open&limit=100"
+        }
+      }
+    }
+  ]
+}

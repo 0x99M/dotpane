@@ -1,0 +1,32 @@
+{
+  "name": "Translation desk",
+  "description": "Translate into several languages at once with DeepL and your own API key. Choose the source language and formality, apply one of your DeepL glossaries or create a new one, watch this period's character usage, and reopen recent translations, kept in the pane.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "targets": {
+      "type": "string[]",
+      "label": "Target language codes, such as DE or PT-BR (one per line)",
+      "default": ["DE", "FR", "ES", "JA"]
+    },
+    "formality": {
+      "type": "select",
+      "label": "Formality, where the language has it",
+      "options": ["Default", "More formal", "Less formal"],
+      "default": "Default"
+    },
+    "plan": {
+      "type": "select",
+      "label": "DeepL plan of your key",
+      "options": ["Free", "Pro"],
+      "default": "Free"
+    }
+  },
+  "secrets": {
+    "DEEPL_API_KEY": {
+      "label": "DeepL API key",
+      "hosts": ["api-free.deepl.com", "api.deepl.com"],
+      "required": true
+    }
+  },
+  "network": ["api-free.deepl.com", "api.deepl.com"]
+}

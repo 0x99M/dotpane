@@ -1,0 +1,28 @@
+{
+  "name": "Memory duel",
+  "description": "A memory game with five board sizes, emoji, shape or letter cards, a timer, and a two-player mode for taking turns at one screen. Best moves and times for every size are kept.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "size": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["4 × 3", "4 × 4", "5 × 4", "6 × 5", "6 × 6"],
+      "default": "4 × 4"
+    },
+    "theme": {
+      "type": "select",
+      "label": "Cards",
+      "options": ["Emoji", "Shapes", "Letters"],
+      "default": "Emoji"
+    },
+    "mode": {
+      "type": "select",
+      "label": "Players",
+      "options": ["Solo", "Two players"],
+      "default": "Solo"
+    },
+    "player1": { "type": "string", "label": "First player's name", "default": "Player 1" },
+    "player2": { "type": "string", "label": "Second player's name", "default": "Player 2" }
+  },
+  "network": []
+}

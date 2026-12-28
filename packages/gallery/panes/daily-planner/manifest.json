@@ -1,0 +1,13 @@
+{
+  "name": "Daily planner",
+  "description": "Today's top three priorities and a simple schedule with times, the current item marked. Starts a fresh page at midnight. Kept in pane storage.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "clock": {
+      "type": "select",
+      "label": "Clock",
+      "options": ["24-hour", "12-hour"],
+      "default": "24-hour"
+    }
+  }
+}

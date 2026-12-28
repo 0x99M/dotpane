@@ -1,0 +1,19 @@
+{
+  "name": "Research works",
+  "description": "The newest scholarly works of an author or on a topic from OpenAlex, the open catalogue of research, with citation counts. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "kind": {
+      "type": "select",
+      "label": "Follow",
+      "options": ["Author", "Topic"],
+      "default": "Author"
+    },
+    "search": {
+      "type": "string",
+      "label": "Author name or topic words",
+      "default": "Jennifer Doudna"
+    }
+  },
+  "network": ["api.openalex.org"]
+}

@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <div id="ranges" role="group" aria-label="Period">
+      <button type="button" data-days="30">30D</button>
+      <button type="button" data-days="90">90D</button>
+      <button type="button" data-days="180">180D</button>
+      <button type="button" data-days="365">1Y</button>
+    </div>
+    <span id="date"></span>
+  </header>
+  <div class="body">
+    <ul id="pairs" aria-label="Currency pairs"></ul>
+    <section id="detail">
+      <div class="head">
+        <div>
+          <h2 id="pair">Loading…</h2>
+          <div id="stats"></div>
+        </div>
+        <button type="button" id="flip" title="Flip the pair">⇄ Flip</button>
+      </div>
+      <div class="big"><span id="last"></span><span id="change"></span></div>
+      <div id="chart-wrap">
+        <svg
+          id="chart"
+          viewBox="0 0 300 120"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Rate chart"
+        >
+          <path id="area"></path>
+          <path id="line"></path>
+          <line id="cursor" y1="0" y2="120"></line>
+        </svg>
+        <span id="hi" class="axis"></span><span id="lo" class="axis"></span>
+      </div>
+      <div class="dates">
+        <span id="start"></span><span id="readout"></span><span id="end"></span>
+      </div>
+    </section>
+  </div>
+  <p id="status" role="status"></p>
+  <footer>
+    Rates from
+    <a href="https://frankfurter.dev" target="_blank" rel="noopener noreferrer">Frankfurter</a>
+  </footer>
+</div>

@@ -1,0 +1,22 @@
+{
+  "order": 3313,
+  "plan": "max",
+  "extends": "posthog-trends",
+  "summary": "Up to six PostHog trends and funnels side by side, one date range for all, and a large view of each.",
+  "tags": ["posthog", "product-analytics", "trends", "funnels", "analytics", "observability"],
+  "refresh": "Every 20 minutes",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "List up to six insight short IDs in settings, or leave the list empty for your four latest trends and two latest funnels. Choose the US or EU cloud."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 20 minutes the pane reads each insight with your personal API key. A date range in settings overrides the saved one for this pane only; nothing in PostHog changes."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each tile shows a trend's total and sparkline, or a funnel's overall conversion. Click a tile for the large view: every series as a line, or each step's count, conversion, drop-off and median time."
+    }
+  ]
+}

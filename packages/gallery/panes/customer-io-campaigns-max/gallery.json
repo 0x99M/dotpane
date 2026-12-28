@@ -1,0 +1,22 @@
+{
+  "order": 3613,
+  "plan": "max",
+  "extends": "customer-io-campaigns",
+  "summary": "Customer.io campaigns charted over 30 days, segment sizes, and API-triggered broadcasts you can send from the pane.",
+  "tags": ["customer-io", "email", "campaigns", "segments", "broadcasts", "automation"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Customer.io, with your App API key as a placeholder: campaigns, 30 days of email metrics for the one you picked, your segments with up to 8 member counts, and your broadcasts."
+    },
+    {
+      "head": "Chart.",
+      "text": "Campaigns draws emails sent per day in ink with opens in lime, plus the open, click and conversion numbers. Pick another running campaign above the chart."
+    },
+    {
+      "head": "Send.",
+      "text": "Broadcasts lists your API-triggered broadcasts. Send now triggers one to its default audience after a second click; Customer.io accepts one trigger every 10 seconds."
+    }
+  ]
+}

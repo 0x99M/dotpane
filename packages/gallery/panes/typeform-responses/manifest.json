@@ -1,0 +1,26 @@
+{
+  "name": "Typeform responses",
+  "description": "The latest responses to a Typeform form: how many there are in total and a short preview of each new one.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "form": {
+      "type": "string",
+      "label": "Form ID (empty for your most recently edited form)",
+      "default": ""
+    },
+    "host": {
+      "type": "select",
+      "label": "API host (accounts in the EU data center use an EU host)",
+      "options": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"],
+      "default": "api.typeform.com"
+    }
+  },
+  "secrets": {
+    "TYPEFORM_TOKEN": {
+      "label": "Typeform personal access token (forms and responses read)",
+      "hosts": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"],
+      "required": true
+    }
+  },
+  "network": ["api.typeform.com", "api.eu.typeform.com", "api.typeform.eu"]
+}

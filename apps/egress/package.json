@@ -1,0 +1,32 @@
+{
+  "name": "@dotpane/egress",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Signed outbound fetch service: verifies api requests and fetches public URLs on pinned addresses (TDD §9).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/main.js",
+    "dev": "node --conditions=@dotpane/source --watch src/main.ts"
+  },
+  "dependencies": {
+    "@dotpane/crypto": "workspace:*",
+    "@dotpane/net-guard": "workspace:*",
+    "@dotpane/shared": "workspace:*",
+    "fastify": "5.12.8",
+    "pino": "10.4.0",
+    "undici": "8.12.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@dotpane/mock-upstream": "workspace:*"
+  }
+}

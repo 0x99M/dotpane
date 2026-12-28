@@ -1,0 +1,40 @@
+{
+  "name": "Loan calculator",
+  "description": "Amount, interest rate and years: the monthly payment, the total you pay back and the interest in it.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "amount": { "type": "number", "label": "Amount to start with", "default": 25000, "min": 0 },
+    "rate": {
+      "type": "number",
+      "label": "Yearly interest % to start with",
+      "default": 6.5,
+      "min": 0,
+      "max": 100
+    },
+    "years": { "type": "number", "label": "Years to start with", "default": 5, "min": 1, "max": 50 }
+  },
+  "network": []
+}

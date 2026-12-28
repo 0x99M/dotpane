@@ -1,0 +1,7 @@
+{
+  "extends": "@dotpane/config/tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["scripts/**/*.ts", "tooling/vitest/**/*.ts", "vitest.config.ts"]
+}

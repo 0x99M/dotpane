@@ -1,0 +1,26 @@
+{
+  "order": 7,
+  "component": "PaneSynth",
+  "tag": "fun",
+  "name": "Pocket synth",
+  "summary": "Five notes and the Web Audio API.",
+  "intro": "A pane with five pads that each play a note through the Web Audio API, as a sine, square or saw wave.",
+  "description": "A pane with five pads that play notes through the Web Audio API, with a choice of sine, square or saw waves. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": null,
+  "demoNote": "Running here at a fixed octave; the real pane has an octave setting.",
+  "steps": [
+    {
+      "head": "Start.",
+      "text": "The first tap creates an AudioContext, because browsers start sound only after a click or a key press."
+    },
+    {
+      "head": "Play.",
+      "text": "Each pad starts an oscillator at its note’s frequency, moved up or down by the octave in the props."
+    },
+    {
+      "head": "Shape.",
+      "text": "A gain node swells the note in 20 milliseconds and fades it out within a second, so it does not click."
+    }
+  ],
+  "more": ["pixel-pad", "clock", "kanban-board"]
+}

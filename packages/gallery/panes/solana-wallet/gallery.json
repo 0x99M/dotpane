@@ -1,0 +1,22 @@
+{
+  "order": 4814,
+  "plan": "pro",
+  "summary": "A Solana address's SOL and token balances with their dollar value, from Helius with your own key.",
+  "note": "Helius’s Wallet API is in beta and may change. Each call uses 100 of your Helius credits.",
+  "tags": ["solana", "crypto", "wallet", "helius", "blockchain", "tokens"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks the Helius Wallet API for the address's balances, with your free Helius key as a placeholder the server fills in. Each call uses 100 of the free plan's 1M monthly credits."
+    },
+    {
+      "head": "Value.",
+      "text": "Helius prices the top 10,000 tokens once an hour. The big number adds up every priced holding; tokens without a price say so."
+    },
+    {
+      "head": "List.",
+      "text": "SOL comes first, then each token with its amount, price and value. Solscan opens the address on the explorer."
+    }
+  ]
+}

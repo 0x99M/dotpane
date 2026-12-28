@@ -1,0 +1,46 @@
+{
+  "name": "App charts",
+  "description": "The App Store's top 50 free, paid and grossing iPhone apps in a country, overall or in one of 25 categories, with each app's move since yesterday, new entries and a detail panel. From Apple's public chart feed; no key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, such as us, gb, de or jp",
+      "default": "us"
+    },
+    "category": {
+      "type": "select",
+      "label": "Category",
+      "options": [
+        "All apps",
+        "Books",
+        "Business",
+        "Developer Tools",
+        "Education",
+        "Entertainment",
+        "Finance",
+        "Food & Drink",
+        "Games",
+        "Graphics & Design",
+        "Health & Fitness",
+        "Lifestyle",
+        "Magazines & Newspapers",
+        "Medical",
+        "Music",
+        "Navigation",
+        "News",
+        "Photo & Video",
+        "Productivity",
+        "Reference",
+        "Shopping",
+        "Social Networking",
+        "Sports",
+        "Travel",
+        "Utilities",
+        "Weather"
+      ],
+      "default": "All apps"
+    }
+  },
+  "network": ["itunes.apple.com"]
+}

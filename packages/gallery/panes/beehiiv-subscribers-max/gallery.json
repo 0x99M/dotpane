@@ -1,0 +1,22 @@
+{
+  "order": 1419,
+  "plan": "max",
+  "extends": "beehiiv-subscribers",
+  "summary": "beehiiv sign-ups per day, subscriber growth and your latest posts with open and click rates.",
+  "tags": ["beehiiv", "newsletter", "email", "subscribers", "growth"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane makes three beehiiv calls with your API key as a placeholder: the publication's stats, the newest 100 subscriptions and the latest sent posts."
+    },
+    {
+      "head": "Add up.",
+      "text": "New subscriptions are counted per day and kept in the pane's storage, so after the first read only the new ones are added. Each day's active count is kept too."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each post shows when it went out, how many it reached and its open and click rates, with a bar so the strong ones stand out."
+    }
+  ]
+}

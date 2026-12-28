@@ -1,0 +1,39 @@
+<div class="pane">
+  <section class="coach" aria-label="Coach">
+    <div class="bar">
+      <select id="pattern" aria-label="Pattern"></select>
+      <select id="length" aria-label="Session length"></select>
+    </div>
+    <div id="custom" class="custom" hidden>
+      <label>In <input id="c-in" type="number" min="1" max="15" step="0.5" value="4" /></label>
+      <label>Hold <input id="c-hold" type="number" min="0" max="15" step="0.5" value="4" /></label>
+      <label>Out <input id="c-out" type="number" min="1" max="15" step="0.5" value="4" /></label>
+      <label>Hold <input id="c-rest" type="number" min="0" max="15" step="0.5" value="0" /></label>
+    </div>
+    <svg id="guide" viewBox="0 0 120 120" role="img" aria-label="Breathing guide">
+      <circle cx="60" cy="60" r="54" class="session-track"></circle>
+      <circle id="session" cx="60" cy="60" r="54" class="session" pathLength="100"></circle>
+      <circle cx="60" cy="60" r="46" class="phase-track"></circle>
+      <circle id="phase-ring" cx="60" cy="60" r="46" class="phase-ring" pathLength="100"></circle>
+      <circle id="lung" cx="60" cy="60" r="16" class="lung"></circle>
+      <text id="count" x="60" y="60" class="count"></text>
+    </svg>
+    <p id="phase" class="phase" aria-live="polite">Ready when you are</p>
+    <div class="bar center">
+      <button id="toggle" type="button" class="primary">Start</button>
+      <span id="clock" class="clock"></span>
+    </div>
+  </section>
+  <section class="log" aria-label="Practice log">
+    <div class="stats">
+      <div><b id="today">0</b><span>min today</span></div>
+      <div><b id="week">0</b><span>min in 7 days</span></div>
+      <div><b id="streak">0</b><span>day streak</span></div>
+    </div>
+    <h3>Last 14 days</h3>
+    <svg id="chart" class="chart" viewBox="0 0 280 70" preserveAspectRatio="none" role="img"></svg>
+    <h3>Sessions</h3>
+    <ol id="sessions" class="sessions"></ol>
+    <p id="no-sessions" class="empty">Sessions of 30 seconds or more are logged here.</p>
+  </section>
+</div>

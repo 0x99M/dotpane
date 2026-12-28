@@ -1,0 +1,12 @@
+{
+  "name": "Clock",
+  "description": "The current time, redrawn every second.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "timeZone": {
+      "type": "string",
+      "label": "Time zone, such as Europe/London (empty for your own)",
+      "default": ""
+    }
+  }
+}

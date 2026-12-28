@@ -1,0 +1,26 @@
+{
+  "order": 1003,
+  "plan": "max",
+  "extends": "weather",
+  "summary": "Five days of weather for several places: a temperature and rain-chance chart and a row per day.",
+  "tags": ["weather", "forecast", "openweathermap", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Places.",
+      "text": "Each place in the settings gets a tab with its temperature now. The pane geocodes each one once and keeps the coordinates in pane storage."
+    },
+    {
+      "head": "Forecast.",
+      "text": "Every 15 minutes it asks OpenWeatherMap for the five-day, three-hour forecast of every place, and the current weather of the open tab."
+    },
+    {
+      "head": "Chart.",
+      "text": "An SVG chart draws the temperature as a line over pale bars for the chance of rain, split by day, and a row per day gives the high, low and rain chance."
+    },
+    {
+      "head": "No alerts.",
+      "text": "OpenWeatherMap's free plan has no weather alerts (they need the separate One Call subscription), so this pane does not show them."
+    }
+  ]
+}

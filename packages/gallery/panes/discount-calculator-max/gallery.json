@@ -1,0 +1,26 @@
+{
+  "order": 3903,
+  "plan": "max",
+  "extends": "discount-calculator",
+  "summary": "A basket checked against several shop offers: which one is cheapest, with shipping and tax.",
+  "tags": ["finance", "money", "calculator", "shopping", "discount", "sale", "deals"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Fill.",
+      "text": "List what is in the basket with a price, a quantity and any discount that item already has. Add shipping and sales tax when the shop adds them."
+    },
+    {
+      "head": "Offers.",
+      "text": "Add the offers you can choose from: a % off or an amount off, each with an optional minimum spend, or buy N get M free, where the cheapest items in each group are free."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each offer shows what it takes off and what you pay, with the cheapest one highlighted. Offers do not stack, so the best one is used, and an offer with a minimum spend says how far short you are."
+    },
+    {
+      "head": "Keep.",
+      "text": "The basket and offers are kept in dash.storage, so they are still there next time. Nothing is sent anywhere."
+    }
+  ]
+}

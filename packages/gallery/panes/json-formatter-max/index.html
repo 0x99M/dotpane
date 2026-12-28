@@ -1,0 +1,74 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="edit">Edit</button>
+      <button type="button" role="tab" data-tab="tree">Tree</button>
+      <button type="button" role="tab" data-tab="diff">Diff</button>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </header>
+  <section data-panel="edit" class="panel">
+    <div class="bar">
+      <button id="format" type="button" class="primary">Format</button>
+      <button id="minify" type="button" class="quiet">Minify</button>
+      <button id="sort" type="button" class="quiet">Sort keys</button>
+      <select id="indent" aria-label="Indent">
+        <option>2 spaces</option>
+        <option>4 spaces</option>
+        <option>Tab</option>
+      </select>
+      <button id="copy" type="button" class="quiet">Copy</button>
+    </div>
+    <textarea
+      id="input"
+      data-dash-private
+      spellcheck="false"
+      aria-label="JSON"
+      placeholder="Paste JSON here"
+    ></textarea>
+    <pre id="where" data-dash-private class="where" title="Show in the text" hidden></pre>
+  </section>
+  <section data-panel="tree" class="panel">
+    <div class="bar">
+      <input
+        id="find"
+        type="search"
+        placeholder="Find keys or values"
+        aria-label="Find keys or values"
+      />
+      <button id="expand" type="button" class="quiet">Expand all</button>
+      <button id="collapse" type="button" class="quiet">Collapse</button>
+    </div>
+    <div id="tree" data-dash-private class="tree" role="tree" aria-label="JSON tree"></div>
+    <div class="pathbar">
+      <code id="path">$</code>
+      <code id="pointer" title="JSON Pointer">(whole document)</code>
+      <small id="kind"></small>
+      <button id="copy-path" type="button" class="quiet">Copy path</button>
+    </div>
+  </section>
+  <section data-panel="diff" class="panel">
+    <div class="sides">
+      <textarea
+        id="left"
+        data-dash-private
+        spellcheck="false"
+        aria-label="Left JSON"
+        placeholder="Left: the old JSON"
+      ></textarea>
+      <textarea
+        id="right"
+        data-dash-private
+        spellcheck="false"
+        aria-label="Right JSON"
+        placeholder="Right: the new JSON"
+      ></textarea>
+    </div>
+    <div class="bar">
+      <button id="use-doc" type="button" class="quiet">Left = Edit tab</button>
+      <button id="swap" type="button" class="quiet">Swap</button>
+      <span id="diff-sum" class="sum" aria-live="polite"></span>
+    </div>
+    <ul id="diff" data-dash-private class="diff" aria-label="Differences"></ul>
+  </section>
+</div>

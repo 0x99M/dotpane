@@ -1,0 +1,22 @@
+{
+  "name": "Market news",
+  "description": "The latest market headlines from Finnhub (general, forex, crypto or mergers), each linked to the article. Uses your own free Finnhub key.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "News category",
+      "options": ["general", "forex", "crypto", "merger"],
+      "default": "general"
+    },
+    "images": { "type": "boolean", "label": "Show thumbnails", "default": true }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

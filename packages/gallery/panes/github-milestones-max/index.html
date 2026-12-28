@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span id="repo" data-dash-private>Milestone burn-down</span>
+    <span id="count"></span>
+  </header>
+  <div class="body">
+    <ul id="milestones" class="milestones" aria-label="Milestones"></ul>
+    <section class="detail" aria-live="polite">
+      <h2 id="title" data-dash-private>Milestone</h2>
+      <p id="facts" class="facts"></p>
+      <div class="chart">
+        <div class="axis" aria-hidden="true"><span id="y-top"></span><span>0</span></div>
+        <svg
+          id="chart"
+          viewBox="0 0 300 120"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Burn-down not loaded yet"
+        >
+          <path id="area" class="area" d=""></path>
+          <line id="ideal" class="ideal" x1="0" y1="0" x2="0" y2="0"></line>
+          <line id="today" class="today" x1="0" y1="0" x2="0" y2="120"></line>
+          <polyline id="line" class="line" points=""></polyline>
+        </svg>
+      </div>
+      <p class="dates"><span id="d-start"></span><span id="d-end"></span></p>
+      <ol id="issues" class="issues" aria-label="Open issues"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

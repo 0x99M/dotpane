@@ -1,0 +1,35 @@
+<div class="pane">
+  <div class="bar">
+    <label class="sr" for="title">New card</label>
+    <input id="title" maxlength="120" autocomplete="off" placeholder="New card" />
+    <button id="add" type="button" class="primary">Add</button>
+    <label class="sr" for="find">Search cards</label>
+    <input id="find" type="search" autocomplete="off" placeholder="Search" />
+    <button id="archive-done" type="button">Archive done</button>
+    <button id="show-archive" type="button" aria-pressed="false">Archive</button>
+  </div>
+  <p id="stats" class="stats"></p>
+  <div id="board" class="board"></div>
+  <section id="archive" class="archive" hidden aria-label="Archive"></section>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form method="dialog" id="form">
+      <h2 id="editor-title">Card</h2>
+      <label>Title <input id="e-title" data-dash-private maxlength="120" required /></label>
+      <label
+        >Notes <textarea id="e-notes" data-dash-private rows="4" maxlength="2000"></textarea>
+      </label>
+      <div class="row">
+        <label
+          >Label
+          <select id="e-label"></select
+        ></label>
+        <label>Due <input id="e-due" type="date" /></label>
+      </div>
+      <div class="row end">
+        <button type="button" id="e-delete" class="danger">Delete</button>
+        <button type="button" id="e-cancel">Cancel</button>
+        <button type="submit" id="e-save" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+</div>

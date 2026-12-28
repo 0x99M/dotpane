@@ -1,0 +1,20 @@
+{
+  "order": 1312,
+  "summary": "Your Vultr instances with power state, region, plan, CPUs, memory, OS and main address.",
+  "tags": ["vultr", "servers", "cloud", "devops", "hosting"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks the Vultr API for your instances, with your API key as a placeholder. In the key's access control, allow all IPv4 addresses."
+    },
+    {
+      "head": "Show.",
+      "text": "Each instance has a dot: running, stopped, installing, booting or suspended, worked out from Vultr's power, server and billing states."
+    },
+    {
+      "head": "Detail.",
+      "text": "Under the label: plan, virtual CPUs, memory, operating system and main IPv4 address. The header counts running instances."
+    }
+  ]
+}

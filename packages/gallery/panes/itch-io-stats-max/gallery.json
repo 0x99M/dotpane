@@ -1,0 +1,22 @@
+{
+  "order": 2009,
+  "plan": "max",
+  "extends": "itch-io-stats",
+  "summary": "Each of your itch.io games side by side, what's new today, and 30 days of new views and downloads.",
+  "tags": ["itch-io", "gamedev", "indie", "sales", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks itch.io's server-side API for your projects, with your API key as a placeholder."
+    },
+    {
+      "head": "Keep.",
+      "text": "It keeps each day's totals for 60 days and every game's totals from the end of yesterday in the pane's storage. itch.io gives totals only, so the chart fills from the day you add the pane."
+    },
+    {
+      "head": "Compare.",
+      "text": "A table lists every game with views, downloads, buys, earnings and downloads per view, with what is new today. The chart shows new views, downloads or buys per day."
+    }
+  ]
+}

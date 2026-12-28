@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="week" aria-pressed="true">Week</button>
+      <button type="button" data-view="fair" aria-pressed="false">Fairness</button>
+    </div>
+    <div class="nav" id="nav">
+      <button type="button" id="prev" aria-label="Last week">‹</button>
+      <span id="when">This week</span>
+      <button type="button" id="next" aria-label="Next week">›</button>
+    </div>
+  </header>
+  <div class="body" id="v-week">
+    <ul id="list" class="list"></ul>
+    <aside id="score"></aside>
+  </div>
+  <div class="fair" id="v-fair" hidden>
+    <svg id="chart" role="img" aria-label="Points per person over eight weeks"></svg>
+    <div class="legend" id="legend"></div>
+    <ul id="totals" class="totals"></ul>
+  </div>
+  <p id="empty" hidden>Add people and chores in the pane settings.</p>
+</div>

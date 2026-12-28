@@ -1,0 +1,23 @@
+<div class="pane">
+  <form id="form">
+    <label for="doi" class="sr">DOI</label>
+    <input id="doi" type="text" placeholder="10.xxxx/… or a doi.org link" autocomplete="off" />
+    <button type="submit">Look up</button>
+  </form>
+  <article id="work" hidden>
+    <p class="kind" id="kind"></p>
+    <h2 id="title"></h2>
+    <p id="authors"></p>
+    <p id="venue"></p>
+    <div class="numbers">
+      <div><b id="cited"></b><span>citations</span></div>
+      <div><b id="refs"></b><span>references</span></div>
+      <div><b id="year"></b><span>published</span></div>
+    </div>
+    <p class="foot">
+      <span id="publisher"></span>
+      <button type="button" id="open">Open</button>
+    </p>
+  </article>
+  <p id="status" role="status"></p>
+</div>

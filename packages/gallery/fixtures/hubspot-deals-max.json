@@ -1,0 +1,217 @@
+{
+  "responses": [
+    {
+      "match": ["api.hubapi.com/crm/v3/pipelines/deals"],
+      "json": {
+        "results": [
+          {
+            "label": "Sales Pipeline",
+            "displayOrder": 0,
+            "id": "default",
+            "stages": [
+              {
+                "label": "Appointment Scheduled",
+                "displayOrder": 0,
+                "metadata": {
+                  "isClosed": "false",
+                  "probability": "0.2"
+                },
+                "id": "appointmentscheduled",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Qualified To Buy",
+                "displayOrder": 1,
+                "metadata": {
+                  "isClosed": "false",
+                  "probability": "0.4"
+                },
+                "id": "qualifiedtobuy",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Presentation Scheduled",
+                "displayOrder": 2,
+                "metadata": {
+                  "isClosed": "false",
+                  "probability": "0.6"
+                },
+                "id": "presentationscheduled",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Decision Maker Bought-In",
+                "displayOrder": 3,
+                "metadata": {
+                  "isClosed": "false",
+                  "probability": "0.8"
+                },
+                "id": "decisionmakerboughtin",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Contract Sent",
+                "displayOrder": 4,
+                "metadata": {
+                  "isClosed": "false",
+                  "probability": "0.9"
+                },
+                "id": "contractsent",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Closed Won",
+                "displayOrder": 5,
+                "metadata": {
+                  "isClosed": "true",
+                  "probability": "1.0"
+                },
+                "id": "closedwon",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              },
+              {
+                "label": "Closed Lost",
+                "displayOrder": 6,
+                "metadata": {
+                  "isClosed": "true",
+                  "probability": "0.0"
+                },
+                "id": "closedlost",
+                "createdAt": "2023-03-01T14:21:35.191Z",
+                "updatedAt": "2023-03-01T14:21:35.191Z",
+                "archived": false,
+                "writePermissions": "CRM_PERMISSIONS_ENFORCEMENT"
+              }
+            ],
+            "createdAt": "2023-03-01T14:21:35.191Z",
+            "updatedAt": "2023-03-01T14:21:35.191Z",
+            "archived": false
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.hubapi.com/crm/v3/objects/deals/search"],
+      "method": "POST",
+      "json": {
+        "total": 6,
+        "results": [
+          {
+            "id": "9500000001",
+            "properties": {
+              "amount": "24000",
+              "closedate": "__IN_6d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Acme Corp renewal",
+              "dealstage": "contractsent",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000001",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          },
+          {
+            "id": "9500000002",
+            "properties": {
+              "amount": "8500",
+              "closedate": "__IN_20d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Northwind Analytics onboarding",
+              "dealstage": "presentationscheduled",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000002",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          },
+          {
+            "id": "9500000003",
+            "properties": {
+              "amount": "15000",
+              "closedate": "__IN_45d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Harbor Supply Co. expansion",
+              "dealstage": "qualifiedtobuy",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000003",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          },
+          {
+            "id": "9500000004",
+            "properties": {
+              "amount": "3000",
+              "closedate": "__IN_12d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Lakeside Outfitters pilot",
+              "dealstage": "appointmentscheduled",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000004",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          },
+          {
+            "id": "9500000005",
+            "properties": {
+              "amount": "42000",
+              "closedate": "__IN_9d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Bluebird Logistics",
+              "dealstage": "decisionmakerboughtin",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000005",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          },
+          {
+            "id": "9500000006",
+            "properties": {
+              "amount": "12000",
+              "closedate": "__IN_70d__",
+              "createdate": "2026-08-14T09:13:51.441Z",
+              "dealname": "Acme Studio",
+              "dealstage": "qualifiedtobuy",
+              "hs_lastmodifieddate": "__AGO_1d__",
+              "hs_object_id": "9500000006",
+              "pipeline": "default"
+            },
+            "createdAt": "2026-08-14T09:13:51.441Z",
+            "updatedAt": "__AGO_1d__",
+            "archived": false
+          }
+        ]
+      }
+    }
+  ]
+}

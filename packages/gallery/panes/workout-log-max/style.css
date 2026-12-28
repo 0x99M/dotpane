@@ -1,0 +1,269 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(220px, 5fr) minmax(0, 6fr);
+  gap: 14px;
+  padding: 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+section {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+#day {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.muted {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+}
+
+.form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) minmax(0, 1.3fr) auto;
+  gap: 6px;
+  align-items: center;
+}
+
+#name {
+  grid-column: 1 / 6;
+}
+
+input,
+select {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.x {
+  color: var(--dash-muted, #555d6a);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary {
+  min-height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 2px 8px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.detail {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#tplList .detail {
+  grid-column: 1 / 4;
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.pb {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.remove {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dash-muted, #555d6a);
+  font-size: 16px;
+}
+
+.remove:hover {
+  background: var(--dash-bg, #f1f3f5);
+}
+
+#empty {
+  margin: auto;
+  color: var(--dash-muted, #555d6a);
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.tabs button {
+  min-height: 28px;
+  padding: 0 12px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+}
+
+.tabs button[aria-pressed='true'] {
+  border-color: #c9f24d;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+.view {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: auto;
+}
+
+.view[hidden] {
+  display: none;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.row label {
+  color: var(--dash-muted, #555d6a);
+}
+
+.row select,
+.row input {
+  flex: 1;
+}
+
+svg {
+  flex: 1;
+  min-height: 90px;
+  width: 100%;
+}
+
+.axis {
+  stroke: var(--dash-border, #d5d9df);
+}
+
+.bar {
+  fill: var(--dash-text, #17191c);
+  opacity: 0.75;
+}
+
+.bar.now {
+  fill: #c9f24d;
+  opacity: 1;
+  stroke: #3f5800;
+}
+
+.lbl {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+.mid {
+  text-anchor: middle;
+}
+
+.end {
+  text-anchor: end;
+}
+
+small {
+  display: block;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+ul:empty {
+  display: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+th,
+td {
+  padding: 5px 4px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  border-top: 0;
+  color: var(--dash-muted, #555d6a);
+  font-weight: 600;
+}
+
+tbody th {
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

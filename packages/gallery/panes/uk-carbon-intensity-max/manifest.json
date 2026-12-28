@@ -1,0 +1,39 @@
+{
+  "name": "UK grid carbon planner",
+  "description": "Great Britain's grid carbon intensity now and forecast for the next 48 hours, with the greenest three hours marked, every region compared, and the generation mix for the country or your region. From NESO's Carbon Intensity API; no key needed.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Your region",
+      "options": [
+        "North Scotland",
+        "South Scotland",
+        "North West England",
+        "North East England",
+        "Yorkshire",
+        "North Wales & Merseyside",
+        "South Wales",
+        "West Midlands",
+        "East Midlands",
+        "East England",
+        "South West England",
+        "South England",
+        "London",
+        "South East England",
+        "England",
+        "Scotland",
+        "Wales"
+      ],
+      "default": "London"
+    },
+    "windowHours": {
+      "type": "number",
+      "label": "Length of the greenest window (hours)",
+      "default": 3,
+      "min": 1,
+      "max": 12
+    }
+  },
+  "network": ["api.carbonintensity.org.uk"]
+}

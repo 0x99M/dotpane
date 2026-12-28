@@ -1,0 +1,21 @@
+{
+  "order": 4916,
+  "plan": "pro",
+  "summary": "A 10×10 picture logic puzzle with one solution, made in the pane, with fill and cross modes.",
+  "tags": ["fun", "games", "puzzle", "logic", "nonogram"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Make.",
+      "text": "The pane draws a random picture and keeps it only if the row and column numbers lead to it one line at a time, so there is exactly one answer and no guessing."
+    },
+    {
+      "head": "Fill.",
+      "text": "Each number is a run of filled squares, in order. Click or drag to fill; switch to × (or right-click) to cross out squares you know are empty. Keys: arrows, Space, X."
+    },
+    {
+      "head": "Check.",
+      "text": "Numbers grey out when their line matches. Check marks wrong squares. The puzzle in progress and your solved count are kept in dash.storage."
+    }
+  ]
+}

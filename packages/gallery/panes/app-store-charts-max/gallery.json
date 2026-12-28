@@ -1,0 +1,22 @@
+{
+  "order": 4705,
+  "plan": "max",
+  "extends": "app-store-charts",
+  "summary": "Top 50 free, paid and grossing apps by category, with each app's move since yesterday and details.",
+  "tags": ["app-store", "apple", "apps", "charts", "ios", "trends"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Switch between the free, paid and grossing charts and pick one of 25 categories. Each chart is one call to Apple's keyless iTunes feed, cached for an hour."
+    },
+    {
+      "head": "Compare.",
+      "text": "The pane keeps each day's order in its storage, so every app shows how far it moved since yesterday, which ones are new, and the biggest climber."
+    },
+    {
+      "head": "Read.",
+      "text": "Select an app for its icon, maker, category, price, release date and description, with a link to its App Store page."
+    }
+  ]
+}

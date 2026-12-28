@@ -1,0 +1,21 @@
+{
+  "order": 3714,
+  "plan": "pro",
+  "summary": "Your open Motion tasks in scheduled order, with priority, project and deadline.",
+  "tags": ["motion", "tasks", "calendar", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find you.",
+      "text": "The first time, the pane asks Motion's API who you are and keeps your user ID in the pane's storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks Motion for the open tasks assigned to you, with your API key as a placeholder; that stays far inside Motion's 12 calls a minute."
+    },
+    {
+      "head": "Show.",
+      "text": "Tasks follow the slots Motion scheduled, each with its time, priority, project, length and due date; tasks past due or that Motion cannot fit are marked."
+    }
+  ]
+}

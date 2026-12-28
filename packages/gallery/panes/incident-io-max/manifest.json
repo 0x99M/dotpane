@@ -1,0 +1,13 @@
+{
+  "name": "Incident room",
+  "description": "Every open incident in incident.io counted by severity, and for the one you pick: its summary, lead, timeline of updates with status and severity changes, and its follow-ups.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "INCIDENT_IO_KEY": {
+      "label": "incident.io API key (can view data)",
+      "hosts": ["api.incident.io"],
+      "required": true
+    }
+  },
+  "network": ["api.incident.io"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dots and boxes",
+  "description": "Join the dots on a 4 by 4 grid against the computer. Close a box to claim it and draw again; most boxes wins. The game in progress and your record are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

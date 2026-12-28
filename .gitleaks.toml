@@ -1,0 +1,23 @@
+# gitleaks config (TC-STA-002, SEC-20). Extends the default rules.
+# The allowlist holds ONLY the exact fake test constants from TEST-PLAN §6.5 and generated
+# directories. scripts/gitleaks.sec.test.ts fails if anything broader is added.
+title = "dotpane"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Exact fake test constants (TEST-PLAN §6.5)"
+regexTarget = "match"
+regexes = [
+  '''dp_test_secret_value_7f3a9c2e''',
+  '''dp_test_other_value_4b1d8e60''',
+]
+
+[[allowlists]]
+description = "Generated or vendored paths"
+paths = [
+  '''(^|/)node_modules/''',
+  '''(^|/)(dist|coverage|\.turbo|\.cache|\.vitest-reports|\.next|\.astro|test-results|playwright-report)/''',
+  '''(^|/)pnpm-lock\.yaml$''',
+]

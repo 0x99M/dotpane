@@ -1,0 +1,31 @@
+{
+  "name": "Sea battle command",
+  "description": "Sea battle with your own fleet layout: place and rotate every ship yourself, pick an 8, 10 or 12 square sea, play one shot a turn, a shot again after every hit, or full salvos, against a computer with three levels up to a probability hunter. Accuracy, best games and your record per level are kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard"],
+      "default": "Medium"
+    },
+    "size": {
+      "type": "select",
+      "label": "Size of the sea",
+      "options": ["8×8", "10×10", "12×12"],
+      "default": "10×10"
+    },
+    "rule": {
+      "type": "select",
+      "label": "Shots per turn",
+      "options": ["One shot each", "Hit shoots again", "Salvo"],
+      "default": "One shot each"
+    },
+    "touch": {
+      "type": "boolean",
+      "label": "Ships may touch each other",
+      "default": false
+    }
+  },
+  "network": []
+}

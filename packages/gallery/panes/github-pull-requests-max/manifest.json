@@ -1,0 +1,21 @@
+{
+  "name": "Review queue",
+  "description": "Pull requests waiting for your review and your own open ones, across repositories, with checks, review state and size.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Only these repositories (owner/repo), or empty for all you can see",
+      "default": []
+    },
+    "hideDrafts": { "type": "boolean", "label": "Hide drafts", "default": false }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Pull requests and Commit statuses read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

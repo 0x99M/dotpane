@@ -1,0 +1,62 @@
+<div class="pane">
+  <header>
+    <span id="title">Baremetrics metrics</span>
+    <span id="asof"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="mrr" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">ARR</span><span id="arr" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Customers</span
+      ><span id="customers" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">LTV</span><span id="ltv" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Metric">
+      <button type="button" role="tab" id="m-mrr" aria-selected="true">MRR</button>
+      <button type="button" role="tab" id="m-active_customers" aria-selected="false">
+        Customers
+      </button>
+      <button type="button" role="tab" id="m-user_churn" aria-selected="false">User churn</button>
+      <button type="button" role="tab" id="m-revenue_churn" aria-selected="false">
+        Revenue churn
+      </button>
+      <button type="button" role="tab" id="m-arpu" aria-selected="false">ARPU</button>
+    </div>
+    <div class="tabs" role="group" aria-label="Period">
+      <button type="button" id="r-30" aria-pressed="false">30 d</button>
+      <button type="button" id="r-90" aria-pressed="true">90 d</button>
+      <button type="button" id="r-365" aria-pressed="false">12 m</button>
+    </div>
+  </div>
+  <div class="split">
+    <section>
+      <h3 id="chart-title">MRR</h3>
+      <svg
+        id="chart"
+        data-dash-private
+        class="chart"
+        viewBox="0 0 300 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Metric over time"
+      ></svg>
+      <div class="axis">
+        <span id="from" data-dash-private></span><span id="range" data-dash-private></span
+        ><span id="to" data-dash-private></span>
+      </div>
+    </section>
+    <section>
+      <h3 id="move-title">Movement</h3>
+      <ul id="list" data-dash-private class="list" aria-labelledby="move-title"></ul>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

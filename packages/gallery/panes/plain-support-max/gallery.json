@@ -1,0 +1,26 @@
+{
+  "order": 3519,
+  "plan": "max",
+  "extends": "plain-support",
+  "summary": "Plain Todo threads by label and assignee, waiting times, and assigning threads from the pane.",
+  "tags": ["plain", "support", "helpdesk", "customers", "triage"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 5 minutes one GraphQL call to Plain fetches the 100 longest-waiting Todo threads, your assignable teammates and your labels."
+    },
+    {
+      "head": "Group.",
+      "text": "By label and By assignee count the threads in each group and show the longest wait, so you see where work piles up."
+    },
+    {
+      "head": "Filter.",
+      "text": "Threads lists the waiting threads, oldest first, with customer, labels and priority; filter them by label."
+    },
+    {
+      "head": "Assign.",
+      "text": "Pick a teammate on a thread and press Assign: Plain assigns it and the pane reloads."
+    }
+  ]
+}

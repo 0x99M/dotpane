@@ -1,0 +1,17 @@
+<div class="pane">
+  <header>
+    <div class="head">
+      <span id="title">F1 season</span>
+      <span id="next"></span>
+    </div>
+    <div class="tabs" role="tablist" aria-label="F1 season">
+      <button type="button" role="tab" id="tab-drivers" aria-selected="true">Drivers</button>
+      <button type="button" role="tab" id="tab-teams" aria-selected="false">Teams</button>
+      <button type="button" role="tab" id="tab-race" aria-selected="false">Race</button>
+    </div>
+  </header>
+  <div role="group" id="strip" class="strip" aria-label="Races of the season"></div>
+  <p id="race-head" class="race-head" hidden></p>
+  <ol id="list" role="tabpanel" aria-labelledby="tab-drivers"></ol>
+  <p id="note" class="note"></p>
+</div>

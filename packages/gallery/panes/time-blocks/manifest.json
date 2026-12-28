@@ -1,0 +1,27 @@
+{
+  "name": "Time blocks",
+  "description": "Plan today as blocks of time on a timeline (focus, meetings, admin, breaks), with a line for now and the block you are in. Kept in pane storage.",
+  "size": { "default": [4, 5], "min": [3, 4] },
+  "props": {
+    "dayStart": {
+      "type": "number",
+      "label": "Day starts at (hour)",
+      "min": 0,
+      "max": 22,
+      "default": 7
+    },
+    "dayEnd": {
+      "type": "number",
+      "label": "Day ends at (hour)",
+      "min": 2,
+      "max": 24,
+      "default": 21
+    },
+    "clock": {
+      "type": "select",
+      "label": "Clock",
+      "options": ["24-hour", "12-hour"],
+      "default": "24-hour"
+    }
+  }
+}

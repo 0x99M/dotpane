@@ -1,0 +1,15 @@
+{
+  "name": "Hash generator",
+  "description": "Type or paste text and get its SHA-1, SHA-256 or SHA-512 hash in hex as you type, worked out by your browser's Web Crypto. Nothing is saved or sent.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "algorithm": {
+      "type": "select",
+      "label": "Hash to open with",
+      "options": ["SHA-1", "SHA-256", "SHA-512"],
+      "default": "SHA-256"
+    },
+    "uppercase": { "type": "boolean", "label": "Upper-case hex", "default": false }
+  },
+  "network": []
+}

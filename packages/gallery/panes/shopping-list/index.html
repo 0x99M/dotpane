@@ -1,0 +1,19 @@
+<div class="pane">
+  <form class="add" id="add">
+    <label class="hide" for="text">Item</label>
+    <input
+      id="text"
+      data-dash-private
+      maxlength="60"
+      placeholder="Add an item, such as 2 milk"
+      autocomplete="off"
+    />
+    <button type="submit">Add</button>
+  </form>
+  <ul id="list" data-dash-private></ul>
+  <p id="empty" hidden>The list is empty.</p>
+  <footer>
+    <span id="left"></span>
+    <button type="button" id="clear">Clear ticked</button>
+  </footer>
+</div>

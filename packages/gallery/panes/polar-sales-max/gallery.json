@@ -1,0 +1,22 @@
+{
+  "order": 1409,
+  "plan": "max",
+  "extends": "polar-sales",
+  "summary": "Polar revenue, orders and MRR against the previous period, active subscriptions and revenue per product.",
+  "tags": ["polar", "payments", "revenue", "subscriptions", "mrr", "products"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes the pane asks Polar for daily metrics over two periods, the period's orders and your active subscriptions, with your organization token as a placeholder. Products are read every 6 hours."
+    },
+    {
+      "head": "Compare.",
+      "text": "Revenue, orders, MRR and subscribers are set against the period before. The chart draws this period's revenue per day as bars and the previous period as a dashed line."
+    },
+    {
+      "head": "Break down.",
+      "text": "Subscriptions lists who pays what and when they renew or cancel. Products ranks your products by revenue in the period, with their subscribers and MRR."
+    }
+  ]
+}

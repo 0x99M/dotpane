@@ -1,0 +1,26 @@
+{
+  "order": 4617,
+  "plan": "max",
+  "extends": "game-scoreboard",
+  "summary": "Round-by-round score sheets for many games, a race chart, and wins and averages per player.",
+  "tags": ["sports", "games", "score", "board-games", "family", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Start.",
+      "text": "Start a game, give it a name, pick who plays from your player list (new names join the list), and set a target score or lowest-wins if the game needs it."
+    },
+    {
+      "head": "Rounds.",
+      "text": "Type each player's points for the round and press Add round. The sheet keeps every round with running totals and highlights the leader; remove a round if it went wrong."
+    },
+    {
+      "head": "Race.",
+      "text": "The chart draws everyone's running total round by round, the leader in lime. Finish a game to record its winner."
+    },
+    {
+      "head": "Stats.",
+      "text": "Across finished games the pane counts games, wins, win rate, average total and best round for each player. Everything stays in pane storage."
+    }
+  ]
+}

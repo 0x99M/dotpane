@@ -1,0 +1,22 @@
+{
+  "order": 4509,
+  "plan": "max",
+  "extends": "ns-trains",
+  "summary": "Dutch train departures, the next trips to your destination with crowding, and live disruptions.",
+  "tags": ["transit", "netherlands", "ns", "trains", "travel", "commute", "trip-planner"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Departures.",
+      "text": "Every 3 minutes the pane asks the NS Reisinformatie API for your station's departures, with your free key added by the server."
+    },
+    {
+      "head": "Trip.",
+      "text": "Every 10 minutes it plans the next trips to your destination: times, transfers, each leg's train type on a timeline, crowding and punctuality."
+    },
+    {
+      "head": "Disruptions.",
+      "text": "Every 15 minutes it reads the active disruptions and works; those touching your stations are marked and listed first."
+    }
+  ]
+}

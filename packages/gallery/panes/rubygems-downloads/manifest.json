@@ -1,0 +1,9 @@
+{
+  "name": "Gem downloads",
+  "description": "A Ruby gem's downloads from RubyGems.org: all time, for the latest version, and how long ago that version came out. No key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "gem": { "type": "string", "label": "Gem name (such as rails)", "default": "rails" }
+  },
+  "network": ["rubygems.org"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Meteor showers",
+  "description": "The next meteor showers with their peak dates, how many meteors an hour to expect at best, and how bright the Moon will be on the peak night. Worked out in the browser, no API.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "hemisphere": {
+      "type": "select",
+      "label": "Hemisphere you watch from",
+      "options": ["Northern", "Southern"],
+      "default": "Northern"
+    },
+    "count": {
+      "type": "number",
+      "label": "Showers to list",
+      "min": 1,
+      "max": 10,
+      "default": 5
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,20 @@
+{
+  "order": 1408,
+  "summary": "Polar revenue and orders for 30 days with a bar per day, today's total and the latest orders.",
+  "tags": ["polar", "payments", "revenue", "sales", "orders"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane makes two Polar calls with your organization access token as a placeholder: daily metrics for the last 30 days and the 10 newest orders."
+    },
+    {
+      "head": "Draw.",
+      "text": "Polar's own revenue figure for each day becomes a bar, today's in lime, with the 30-day total and order count on top, in your time zone."
+    },
+    {
+      "head": "List.",
+      "text": "The newest orders show the customer, the product, the amount before tax and how long ago; refunds are marked."
+    }
+  ]
+}

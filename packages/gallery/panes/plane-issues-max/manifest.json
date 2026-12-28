@@ -1,0 +1,25 @@
+{
+  "name": "Plane cycles",
+  "description": "A Plane Cloud project's open work items with a state picker that saves to Plane, and the current cycle's progress, days left and open items.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace slug (app.plane.so/<slug>)",
+      "default": ""
+    },
+    "project": {
+      "type": "string",
+      "label": "Project identifier, e.g. WEB (empty: the first project)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "PLANE_KEY": {
+      "label": "Plane personal access token",
+      "hosts": ["api.plane.so"],
+      "required": true
+    }
+  },
+  "network": ["api.plane.so"]
+}

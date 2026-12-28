@@ -1,0 +1,19 @@
+{
+  "name": "Token inspector",
+  "description": "Decode a JSON Web Token and watch its lifetime count down to the second; read every claim in a table with what it means; check the signature with a shared secret, a PEM public key or a JWK set (HS, RS, PS, ES and EdDSA); and keep a history of the claims you decoded. The token, secret and key are never saved or sent.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Claims", "JSON", "Verify", "History"],
+      "default": "Claims"
+    },
+    "history": {
+      "type": "boolean",
+      "label": "Keep a history of decoded claims",
+      "default": true
+    }
+  },
+  "network": []
+}

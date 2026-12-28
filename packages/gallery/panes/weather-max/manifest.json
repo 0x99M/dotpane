@@ -1,0 +1,27 @@
+{
+  "name": "Weather planner",
+  "description": "Current weather and a five-day, three-hour forecast for several places: a temperature and rain-chance chart and a row per day. OpenWeatherMap with your own free API key.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "places": {
+      "type": "string[]",
+      "label": "Places, such as London or Paris,FR",
+      "default": ["London", "New York", "Tokyo"]
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["metric", "imperial"],
+      "default": "metric"
+    }
+  },
+  "secrets": {
+    "OPENWEATHER_API_KEY": {
+      "label": "OpenWeatherMap API key (free plan)",
+      "hosts": ["api.openweathermap.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.openweathermap.org"]
+}

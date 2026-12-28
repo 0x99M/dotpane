@@ -1,0 +1,28 @@
+{
+  "name": "Stock detail",
+  "description": "One stock in depth: the live Finnhub quote, a chart of up to 100 daily closes from Alpha Vantage, the company profile and the last week's news. Uses your own free Finnhub and Alpha Vantage keys.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "symbol": { "type": "string", "label": "Symbol, such as AAPL", "default": "AAPL" },
+    "range": {
+      "type": "select",
+      "label": "Chart range at start",
+      "options": ["1M", "3M", "100 d"],
+      "default": "3M"
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    },
+    "ALPHAVANTAGE_KEY": {
+      "label": "Alpha Vantage API key for the chart (free at alphavantage.co)",
+      "hosts": ["www.alphavantage.co"],
+      "required": false,
+      "in": "url"
+    }
+  },
+  "network": ["finnhub.io", "www.alphavantage.co"]
+}

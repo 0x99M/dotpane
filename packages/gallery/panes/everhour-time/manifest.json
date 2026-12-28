@@ -1,0 +1,16 @@
+{
+  "name": "Everhour today",
+  "description": "The time you tracked in Everhour today against a daily goal, the running timer, and the time per task.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "goal": { "type": "number", "label": "Daily goal (hours)", "default": 8, "min": 1, "max": 24 }
+  },
+  "secrets": {
+    "EVERHOUR_KEY": {
+      "label": "Everhour API key (bottom of your profile page)",
+      "hosts": ["api.everhour.com"],
+      "required": true
+    }
+  },
+  "network": ["api.everhour.com"]
+}

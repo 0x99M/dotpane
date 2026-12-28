@@ -1,0 +1,3 @@
+ALTER TABLE "referral_rewards" ADD COLUMN "bill_from" timestamp with time zone;--> statement-breakpoint
+ALTER TABLE "referral_rewards" ADD COLUMN "bill_to" timestamp with time zone;--> statement-breakpoint
+ALTER TABLE "referral_rewards" ADD CONSTRAINT "referral_rewards_bill_dates" CHECK (("referral_rewards"."bill_from" IS NULL) = ("referral_rewards"."bill_to" IS NULL) AND ("referral_rewards"."bill_to" IS NULL OR "referral_rewards"."bill_to" > "referral_rewards"."bill_from"));

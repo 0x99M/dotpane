@@ -1,0 +1,93 @@
+<div class="pane">
+  <form id="inputs" class="fields" aria-label="You and the loan">
+    <label
+      >Income a year <input id="income" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label
+      >Debts a month <input id="debts" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label
+      >Cash to buy with <input id="cash" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label>Rate % <input id="rate" type="number" min="0" max="30" step="0.05" /></label>
+    <label
+      >Term
+      <select id="years">
+        <option value="15">15 years</option>
+        <option value="20">20 years</option>
+        <option value="25">25 years</option>
+        <option value="30">30 years</option>
+      </select>
+    </label>
+    <label>Property tax % <input id="tax" type="number" min="0" max="5" step="0.05" /></label>
+    <label
+      >Insurance a year <input id="ins" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label>HOA a month <input id="hoa" data-dash-private type="text" inputmode="decimal" /></label>
+    <label>PMI % <input id="pmi" type="number" min="0" max="3" step="0.05" /></label>
+    <label>Closing costs % <input id="closing" type="number" min="0" max="10" step="0.1" /></label>
+  </form>
+  <p id="error" class="error" hidden></p>
+  <div class="cards">
+    <div><span>A home up to about</span><b id="max" data-dash-private></b></div>
+    <div><span>Loan</span><b id="loan" data-dash-private></b></div>
+    <div><span>Each month, all in</span><b id="monthly" data-dash-private></b></div>
+    <div><span>Down payment</span><b id="downpay" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="check">Check a price</button>
+    <button type="button" role="tab" data-tab="rates">Rates</button>
+    <button type="button" role="tab" data-tab="equity">Equity</button>
+  </div>
+  <section id="panel-check" class="panel">
+    <label class="inline"
+      >Home price <input id="price" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <div id="stack" class="stack" data-dash-private role="img"></div>
+    <p id="parts" class="legend" data-dash-private></p>
+    <div class="ratios">
+      <div>
+        <span id="front-label">Housing</span>
+        <div class="bar ratio"><i id="front-bar"></i><b id="front-mark"></b></div>
+        <span id="front-val" class="num" data-dash-private></span>
+      </div>
+      <div>
+        <span id="back-label">All debts</span>
+        <div class="bar ratio"><i id="back-bar"></i><b id="back-mark"></b></div>
+        <span id="back-val" class="num" data-dash-private></span>
+      </div>
+    </div>
+    <p id="verdict" class="verdict" data-dash-private></p>
+  </section>
+  <section id="panel-rates" class="panel" hidden>
+    <svg
+      id="rate-chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span>3%</span><span>6.5%</span><span>10%</span></div>
+    <p id="rate-note" class="muted" data-dash-private></p>
+  </section>
+  <section id="panel-equity" class="panel" hidden>
+    <label class="inline"
+      >Home value grows % a year <input id="grow" type="number" min="0" max="15" step="0.5"
+    /></label>
+    <svg
+      id="eq-chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span>Now</span><span id="eq-mid"></span><span id="eq-end"></span></div>
+    <p class="legend">
+      <span><i class="key lime"></i>Your equity</span>
+      <span><i class="key"></i>Loan balance</span>
+      <span id="eq-note" data-dash-private></span>
+    </p>
+  </section>
+</div>

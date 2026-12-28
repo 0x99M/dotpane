@@ -1,0 +1,21 @@
+{
+  "order": 4408,
+  "plan": "pro",
+  "summary": "How much of a US state is in drought this week, D0 to D4, from the US Drought Monitor.",
+  "tags": ["drought", "climate", "earth", "agriculture", "usa"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the US Drought Monitor's public data service for the last few weekly maps of the state in settings. No key is needed; the map comes out on Thursdays."
+    },
+    {
+      "head": "Split.",
+      "text": "Each week gives the share of the state's area in each category: none, abnormally dry (D0), and moderate (D1) to exceptional (D4) drought."
+    },
+    {
+      "head": "Show.",
+      "text": "A bar shows the split in the Drought Monitor's own colours, with the share in drought (D1 to D4) in large type and how it moved since the week before."
+    }
+  ]
+}

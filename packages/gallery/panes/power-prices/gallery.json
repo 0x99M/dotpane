@@ -1,0 +1,22 @@
+{
+  "order": 1908,
+  "plan": "pro",
+  "summary": "The day-ahead power price now, today's low and high, and tomorrow's curve, for a European zone.",
+  "note": "ENTSO-E gives API tokens on request by email, which can take a few days.",
+  "tags": ["energy", "electricity", "prices", "europe", "entso-e"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the ENTSO-E Transparency Platform for the day-ahead prices of today and tomorrow in your bidding zone, with your free security token as a placeholder."
+    },
+    {
+      "head": "Now.",
+      "text": "The price of the current slot is the big number, in cents per kWh and in euros per MWh, with today's lowest and highest price and when they fall."
+    },
+    {
+      "head": "Curve.",
+      "text": "A step chart shows today and, once the auction result is out (around 13:00 CET), tomorrow. The cheapest slot is marked in lime."
+    }
+  ]
+}

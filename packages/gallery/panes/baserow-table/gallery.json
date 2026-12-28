@@ -1,0 +1,21 @@
+{
+  "order": 3706,
+  "plan": "pro",
+  "summary": "The rows of a Baserow table, primary field first, with the next fields as labels.",
+  "tags": ["baserow", "database", "no-code", "table"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "When the pane starts or its settings change, it asks Baserow which tables the database token can read, and the fields of the table you chose (or the first)."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the first rows of that table from api.baserow.io, using the field names and your search, with the token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row shows its primary field as the title and the next four fields as labels; selects, links, files and people are shown by name."
+    }
+  ]
+}

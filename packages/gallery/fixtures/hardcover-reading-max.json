@@ -1,0 +1,97 @@
+{
+  "responses": [
+    {
+      "match": ["api.hardcover.app/v1/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "me": [
+            {
+              "username": "example_reader",
+              "goals": [
+                {
+                  "id": 81234,
+                  "goal": 24,
+                  "progress": 19,
+                  "metric": "book",
+                  "start_date": "2026-01-01",
+                  "end_date": "2026-12-31",
+                  "description": "2026 Reading Goal",
+                  "state": "active"
+                }
+              ],
+              "reading": [
+                {
+                  "id": 5523811,
+                  "book": {
+                    "title": "The Left Hand of Darkness",
+                    "pages": 304,
+                    "image": {
+                      "url": "https://assets.hardcover.app/edition/30437613/9f5b0c51a8b0f6a3a4d1c9d0e3b5c2a7.jpeg"
+                    },
+                    "contributions": [{ "author": { "name": "Ursula K. Le Guin" } }]
+                  },
+                  "user_book_reads": [
+                    {
+                      "id": 3391022,
+                      "progress_pages": 142,
+                      "started_at": "__TODAY__",
+                      "edition": { "pages": 304 }
+                    }
+                  ]
+                },
+                {
+                  "id": 5498120,
+                  "book": {
+                    "title": "Piranesi",
+                    "pages": 272,
+                    "image": null,
+                    "contributions": [{ "author": { "name": "Susanna Clarke" } }]
+                  },
+                  "user_book_reads": [
+                    {
+                      "id": 3388410,
+                      "progress_pages": 31,
+                      "started_at": "__TODAY__",
+                      "edition": null
+                    }
+                  ]
+                }
+              ],
+              "next": [
+                {
+                  "id": 5530001,
+                  "book": {
+                    "title": "A Memory Called Empire",
+                    "contributions": [{ "author": { "name": "Arkady Martine" } }]
+                  }
+                },
+                {
+                  "id": 5529874,
+                  "book": {
+                    "title": "The Fifth Season",
+                    "contributions": [{ "author": { "name": "N. K. Jemisin" } }]
+                  }
+                }
+              ],
+              "shelves": [
+                { "status_id": 1 },
+                { "status_id": 1 },
+                { "status_id": 1 },
+                { "status_id": 2 },
+                { "status_id": 2 },
+                { "status_id": 3 },
+                { "status_id": 3 },
+                { "status_id": 3 },
+                { "status_id": 3 },
+                { "status_id": 3 },
+                { "status_id": 4 },
+                { "status_id": 5 }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

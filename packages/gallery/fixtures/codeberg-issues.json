@@ -1,0 +1,684 @@
+{
+  "responses": [
+    {
+      "match": ["codeberg.org/api/v1/repos/forgejo/forgejo/issues"],
+      "headers": {
+        "x-total-count": "1644"
+      },
+      "json": [
+        {
+          "id": 8200012,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15295",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15295",
+          "number": 15295,
+          "user": {
+            "id": 1000,
+            "login": "riverstone",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1000"
+          },
+          "title": "bug: Project API allows deleting another owner's project through the caller's own URL",
+          "body": "",
+          "labels": [
+            {
+              "id": 201022,
+              "name": "bug/new-report",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "e11d21",
+              "description": "bug has just been reported and need triage (default label on issue creation)",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/201022"
+            },
+            {
+              "id": 181598,
+              "name": "code/api",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "API",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/181598"
+            },
+            {
+              "id": 79184,
+              "name": "forgejo/security",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "Security  (please disclose responsibly)",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/79184"
+            }
+          ],
+          "milestone": {
+            "id": 145608,
+            "title": "Forgejo v18.0.0",
+            "description": "",
+            "state": "open",
+            "open_issues": 14,
+            "closed_issues": 246,
+            "created_at": "2026-09-24T20:39:14+02:00",
+            "updated_at": "__AGO_2h__",
+            "closed_at": null,
+            "due_on": "__IN_58d__"
+          },
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 2,
+          "created_at": "__AGO_3h__",
+          "updated_at": "__AGO_3h__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8199919,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15294",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15294",
+          "number": 15294,
+          "user": {
+            "id": 1001,
+            "login": "m-ortega",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1001"
+          },
+          "title": "problem: Switch to Authorized Integrations makes reusing certain Actions workflows excessively onerous",
+          "body": "",
+          "labels": [
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_4h__",
+          "updated_at": "__AGO_4h__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8199583,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15287",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15287",
+          "number": 15287,
+          "user": {
+            "id": 1002,
+            "login": "tealfox",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1002"
+          },
+          "title": "problem: Current design of Authorized Integrations railroads users into giving far more permissions than necessary",
+          "body": "",
+          "labels": [
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_9h__",
+          "updated_at": "__AGO_9h__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8199472,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15286",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15286",
+          "number": 15286,
+          "user": {
+            "id": 1003,
+            "login": "quillwright",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1003"
+          },
+          "title": "problem: AIs are confusing",
+          "body": "",
+          "labels": [
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 7,
+          "created_at": "__AGO_14h__",
+          "updated_at": "__AGO_14h__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8194039,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15282",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15282",
+          "number": 15282,
+          "user": {
+            "id": 1004,
+            "login": "ada-k",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1004"
+          },
+          "title": "enh: visualize storage usage with a graph and a footprint metric",
+          "body": "",
+          "labels": [
+            {
+              "id": 78139,
+              "name": "enhancement/feature",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "207de5",
+              "description": "New feature",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/78139"
+            }
+          ],
+          "milestone": {
+            "id": 145608,
+            "title": "Forgejo v18.0.0",
+            "description": "",
+            "state": "open",
+            "open_issues": 14,
+            "closed_issues": 246,
+            "created_at": "2026-09-24T20:39:14+02:00",
+            "updated_at": "__AGO_2h__",
+            "closed_at": null,
+            "due_on": "__IN_58d__"
+          },
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 1,
+          "created_at": "__AGO_1d__",
+          "updated_at": "__AGO_1d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8188522,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15279",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15279",
+          "number": 15279,
+          "user": {
+            "id": 1005,
+            "login": "b-nakamura",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1005"
+          },
+          "title": "enh: Extra Issues permission to only see their own",
+          "body": "",
+          "labels": [
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 3,
+          "created_at": "__AGO_1d__",
+          "updated_at": "__AGO_1d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8181883,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15275",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15275",
+          "number": 15275,
+          "user": {
+            "id": 1006,
+            "login": "owlcode",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1006"
+          },
+          "title": "bug: pushing to a protected branch with the automatic Actions token fails with a 500, and the Actions user cannot be allowed to push",
+          "body": "",
+          "labels": [
+            {
+              "id": 201022,
+              "name": "bug/new-report",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "e11d21",
+              "description": "bug has just been reported and need triage (default label on issue creation)",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/201022"
+            },
+            {
+              "id": 96148,
+              "name": "code/actions",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "Forgejo Actions feature",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/96148"
+            }
+          ],
+          "milestone": {
+            "id": 156440,
+            "title": "Forgejo v17.0.2",
+            "description": "",
+            "state": "open",
+            "open_issues": 3,
+            "closed_issues": 15,
+            "created_at": "2026-10-26T20:36:47+01:00",
+            "updated_at": "__AGO_4h__",
+            "closed_at": null,
+            "due_on": null
+          },
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_2d__",
+          "updated_at": "__AGO_2d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8167678,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15268",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15268",
+          "number": 15268,
+          "user": {
+            "id": 1007,
+            "login": "juniper",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1007"
+          },
+          "title": "problem: API: incorrect response status codes for issue subscriptions",
+          "body": "",
+          "labels": [
+            {
+              "id": 181598,
+              "name": "code/api",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "API",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/181598"
+            },
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_2d__",
+          "updated_at": "__AGO_2d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8165524,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15267",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15267",
+          "number": 15267,
+          "user": {
+            "id": 1008,
+            "login": "pvn",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1008"
+          },
+          "title": "problem: allow matrix webhooks to not show link previews",
+          "body": "",
+          "labels": [
+            {
+              "id": 694393,
+              "name": "forgejo/interop",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "Interoperability with other services: Webhooks, bridges, integrations",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/694393"
+            },
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8164204,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15264",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15264",
+          "number": 15264,
+          "user": {
+            "id": 1009,
+            "login": "lindqvist",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1009"
+          },
+          "title": "problem: More details in commit status",
+          "body": "",
+          "labels": [
+            {
+              "id": 96148,
+              "name": "code/actions",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "Forgejo Actions feature",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/96148"
+            },
+            {
+              "id": 841833,
+              "name": "impact/unknown",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "545454",
+              "description": "Report was not yet triaged to assess impact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841833"
+            },
+            {
+              "id": 841206,
+              "name": "problem",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "fbca04",
+              "description": "A user report about a problem. Needs to be triaged to find potential solutions.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/841206"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 2,
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8160856,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15263",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15263",
+          "number": 15263,
+          "user": {
+            "id": 1010,
+            "login": "morrow",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1010"
+          },
+          "title": "bug: `commit-graph-chain.lock` can get left behind due to a git race and cause future git pushes to fail",
+          "body": "",
+          "labels": [
+            {
+              "id": 201022,
+              "name": "bug/new-report",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "e11d21",
+              "description": "bug has just been reported and need triage (default label on issue creation)",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/201022"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 0,
+          "created_at": "__AGO_4d__",
+          "updated_at": "__AGO_4d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        },
+        {
+          "id": 8159836,
+          "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/issues/15260",
+          "html_url": "https://codeberg.org/forgejo/forgejo/issues/15260",
+          "number": 15260,
+          "user": {
+            "id": 1011,
+            "login": "sato-k",
+            "full_name": "",
+            "avatar_url": "https://codeberg.org/avatars/1011"
+          },
+          "title": "bug: container registry rejects image names with __ or -- (NAME_INVALID), which OCI distribution-spec 1.1 allows",
+          "body": "",
+          "labels": [
+            {
+              "id": 201022,
+              "name": "bug/new-report",
+              "exclusive": true,
+              "is_archived": false,
+              "color": "e11d21",
+              "description": "bug has just been reported and need triage (default label on issue creation)",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/201022"
+            },
+            {
+              "id": 441003,
+              "name": "code/packages",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "eb6420",
+              "description": "Forgejo package and container registry",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/441003"
+            },
+            {
+              "id": 222666,
+              "name": "good first issue",
+              "exclusive": false,
+              "is_archived": false,
+              "color": "70c24a",
+              "description": "Optimal for first-timers! Make sure to look for further explanations and ask for help if needed. If you want, you can consider the person who added this label as a point of contact.",
+              "url": "https://codeberg.org/api/v1/repos/forgejo/forgejo/labels/222666"
+            }
+          ],
+          "milestone": null,
+          "assignee": null,
+          "assignees": null,
+          "state": "open",
+          "is_locked": false,
+          "comments": 1,
+          "created_at": "__AGO_4d__",
+          "updated_at": "__AGO_4d__",
+          "closed_at": null,
+          "due_date": null,
+          "pull_request": null,
+          "repository": {
+            "id": 73144,
+            "name": "forgejo",
+            "owner": "forgejo",
+            "full_name": "forgejo/forgejo"
+          }
+        }
+      ]
+    }
+  ]
+}

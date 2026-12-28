@@ -1,0 +1,13 @@
+{
+  "name": "MailerLite subscribers",
+  "description": "Your MailerLite list: active subscribers, how many joined in the last 30 days and how many have unsubscribed.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "secrets": {
+    "MAILERLITE_KEY": {
+      "label": "MailerLite API token",
+      "hosts": ["connect.mailerlite.com"],
+      "required": true
+    }
+  },
+  "network": ["connect.mailerlite.com"]
+}

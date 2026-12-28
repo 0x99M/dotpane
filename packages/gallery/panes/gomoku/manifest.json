@@ -1,0 +1,14 @@
+{
+  "name": "Gomoku",
+  "description": "Five in a row on a 15 by 15 board against the computer. Your stones are lime, the computer's are ink, and the game in progress and your record are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "MBTA board",
+  "description": "Live departures from several MBTA stops at once, the service alerts that affect them, and where the trains and buses heading to them are now. Uses your free MBTA V3 API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "stops": {
+      "type": "string[]",
+      "label": "MBTA stop or station IDs (up to 5, such as place-pktrm)",
+      "default": ["place-pktrm", "place-sstat", "place-north"]
+    },
+    "perStop": {
+      "type": "number",
+      "label": "Rows per stop",
+      "default": 4,
+      "min": 1,
+      "max": 10
+    }
+  },
+  "secrets": {
+    "MBTA_KEY": {
+      "label": "MBTA V3 API key (free at api-v3.mbta.com)",
+      "hosts": ["api-v3.mbta.com"],
+      "required": true
+    }
+  },
+  "network": ["api-v3.mbta.com"]
+}

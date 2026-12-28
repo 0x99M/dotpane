@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <div class="date">
+      <button type="button" id="prev" aria-label="Previous day">‹</button>
+      <span class="brand" id="day">On this day</span>
+      <button type="button" id="next" aria-label="Next day">›</button>
+      <button type="button" id="today">Today</button>
+    </div>
+    <input type="search" id="filter" placeholder="Filter" aria-label="Filter the list" />
+  </header>
+  <div class="tabs" role="tablist" aria-label="Kind">
+    <button type="button" role="tab" data-tab="Selected">Selected</button>
+    <button type="button" role="tab" data-tab="Events">Events</button>
+    <button type="button" role="tab" data-tab="Births">Births</button>
+    <button type="button" role="tab" data-tab="Deaths">Deaths</button>
+    <button type="button" role="tab" data-tab="Holidays">Holidays</button>
+  </div>
+  <ol id="list"></ol>
+  <footer>
+    <a id="credit">From Wikipedia, CC BY-SA</a>
+    <span id="status">Loading…</span>
+  </footer>
+</div>

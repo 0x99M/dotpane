@@ -1,0 +1,23 @@
+{
+  "name": "@dotpane/net-guard",
+  "version": "0.0.0",
+  "private": true,
+  "description": "SSRF protection: URL, host and IP validation (T-04).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dotpane/shared": "workspace:*",
+    "ipaddr.js": "2.5.0",
+    "tldts": "7.4.19"
+  }
+}

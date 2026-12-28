@@ -1,0 +1,20 @@
+{
+  "name": "Latest releases",
+  "description": "The latest release of up to five GitHub repositories: the version, its name and when it came out.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (owner/repo, up to 5)",
+      "default": ["vercel/next.js", "nodejs/node", "microsoft/TypeScript"]
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (public repositories need no extra access)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

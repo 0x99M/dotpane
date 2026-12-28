@@ -1,0 +1,21 @@
+{
+  "order": 1204,
+  "plan": "pro",
+  "summary": "The latest GitLab CI/CD pipelines of a project, with their status and duration.",
+  "tags": ["gitlab", "devops", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one GitLab GraphQL call reads the 15 newest pipelines of the project in the settings, with your token as a placeholder."
+    },
+    {
+      "head": "Mark.",
+      "text": "Each pipeline gets a mark: passed, failed, running, waiting or cancelled."
+    },
+    {
+      "head": "Time.",
+      "text": "Rows show the branch or merge request, the commit, who started it, when, and how long it ran."
+    }
+  ]
+}

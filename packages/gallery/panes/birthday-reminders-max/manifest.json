@@ -1,0 +1,13 @@
+{
+  "name": "Birthday book",
+  "description": "Birthdays sorted into groups, with gift ideas for each person you can tick off once bought, the next birthdays with days left and ages, and a month view. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "groups": {
+      "type": "string[]",
+      "label": "Groups",
+      "default": ["Family", "Friends", "Work"]
+    }
+  },
+  "network": []
+}

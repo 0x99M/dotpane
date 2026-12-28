@@ -1,0 +1,22 @@
+{
+  "order": 1217,
+  "plan": "max",
+  "extends": "github-gists",
+  "summary": "Your GitHub gists with a preview of each file, and new gists created from the pane.",
+  "tags": ["github", "snippets", "code"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "List.",
+      "text": "Every 15 minutes the pane asks GitHub for your most recently updated gists, with your token as a placeholder."
+    },
+    {
+      "head": "Preview.",
+      "text": "Pick a gist to read its files: one more call fetches their contents, and tabs switch between files. Very large files are cut short."
+    },
+    {
+      "head": "Create.",
+      "text": "New gist opens a form for a description, a file name and its text, public or secret. Create sends it to GitHub, which needs a token that can write gists."
+    }
+  ]
+}

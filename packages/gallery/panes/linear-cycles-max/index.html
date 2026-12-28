@@ -1,0 +1,17 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-tab="burn" aria-selected="true">Burn-up</button>
+      <button type="button" role="tab" data-tab="people" aria-selected="false">People</button>
+      <button type="button" role="tab" data-tab="next" aria-selected="false">
+        Next &amp; velocity
+      </button>
+    </div>
+    <label class="sr" for="team">Team</label>
+    <select id="team"></select>
+  </header>
+  <div id="view-burn" class="cycle"></div>
+  <div id="view-people" class="cycle list" hidden></div>
+  <div id="view-next" class="cycle list" hidden></div>
+  <p id="msg" class="msg" hidden></p>
+</div>

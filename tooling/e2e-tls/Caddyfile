@@ -1,0 +1,22 @@
+# TLS in front of the E2E stack (OQ-16, OQ-74). WebKit drops `Secure` cookies set over plain-HTTP
+# localhost (SEC-12 never drops `Secure`) and blocks an http frame inside an https page as mixed
+# content, so browsers reach the app and the pane runtime over HTTPS with certificates from Caddy's
+# internal CA (the tests ignore that CA; nothing else trusts it).
+{
+	local_certs
+	skip_install_trust
+	auto_https disable_redirects
+	admin off
+	# Clients send no SNI for an IP address; this picks the usercontent certificate.
+	default_sni 127.0.0.1
+}
+
+https://localhost:3443 {
+	tls internal
+	reverse_proxy web:3000
+}
+
+https://127.0.0.1:4443 {
+	tls internal
+	reverse_proxy usercontent:4100
+}

@@ -1,0 +1,20 @@
+{
+  "order": 1412,
+  "summary": "Open Intercom conversations, the longest waiting first, with who wrote and for how long.",
+  "tags": ["intercom", "support", "inbox", "customers"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Every 5 minutes the pane searches your Intercom workspace for open conversations, with your access token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Sort.",
+      "text": "Conversations where the customer spoke last come first, the longest waiting at the top; the ones you already answered follow."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the customer's name or email, the first words of the message, how long they have waited and an Unassigned tag when no one has it."
+    }
+  ]
+}

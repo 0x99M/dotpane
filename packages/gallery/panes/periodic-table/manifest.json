@@ -1,0 +1,12 @@
+{
+  "name": "Element facts",
+  "description": "One chemical element at a time: symbol, atomic number and weight, family, electron configuration, state, melting and boiling points, density and the year it was found. A new element every day, or step and search through all 118. Data from PubChem, built in; works offline.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "element": {
+      "type": "string",
+      "label": "Element to show (name, symbol or number; empty for one a day)",
+      "default": ""
+    }
+  }
+}

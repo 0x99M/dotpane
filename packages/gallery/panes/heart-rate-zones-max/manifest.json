@@ -1,0 +1,28 @@
+{
+  "name": "Heart rate training",
+  "description": "Five heart rate zones by percent of maximum or by heart rate reserve (Karvonen, with your resting heart rate), and a log of your sessions: minutes in each zone, or an average heart rate and a duration. See this week's minutes per zone and the last 8 weeks as a chart. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "age": { "type": "number", "label": "Age in years", "default": 35, "min": 10, "max": 100 },
+    "maxHr": {
+      "type": "number",
+      "label": "Maximum heart rate in bpm (0 = estimate from age)",
+      "default": 0,
+      "min": 0,
+      "max": 230
+    },
+    "restingHr": {
+      "type": "number",
+      "label": "Resting heart rate in bpm",
+      "default": 60,
+      "min": 30,
+      "max": 120
+    },
+    "method": {
+      "type": "select",
+      "label": "Zones from",
+      "options": ["Heart rate reserve (Karvonen)", "Percent of maximum"],
+      "default": "Heart rate reserve (Karvonen)"
+    }
+  }
+}

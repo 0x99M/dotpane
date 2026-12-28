@@ -1,0 +1,63 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-translate" aria-selected="true">Translate</button>
+      <button type="button" role="tab" id="tab-history" aria-selected="false">History</button>
+      <button type="button" role="tab" id="tab-glossary" aria-selected="false">New glossary</button>
+    </div>
+    <span id="usage" class="usage muted"></span>
+  </div>
+
+  <section id="view-translate" class="desk">
+    <div class="input">
+      <div class="row">
+        <label
+          >From
+          <select id="source" aria-label="Source language"></select>
+        </label>
+        <label class="grow"
+          >Glossary
+          <select id="glossary" aria-label="Glossary"></select>
+        </label>
+      </div>
+      <textarea
+        id="text"
+        maxlength="5000"
+        placeholder="Type or paste text (Ctrl+Enter translates)"
+        aria-label="Text to translate"
+      ></textarea>
+      <div class="row">
+        <span id="count" class="muted grow">0 characters</span>
+        <button id="go" type="button" class="primary">Translate</button>
+      </div>
+    </div>
+    <ol id="results" class="results" data-dash-private aria-live="polite"></ol>
+  </section>
+
+  <section id="view-history" class="scroll" hidden>
+    <ol id="history" class="history" data-dash-private></ol>
+  </section>
+
+  <section id="view-glossary" class="scroll" hidden>
+    <form id="gform" class="gform">
+      <label>Name <input id="gname" maxlength="60" required placeholder="Product terms" /></label>
+      <div class="row">
+        <label class="grow"
+          >From
+          <select id="gsource" aria-label="Glossary source"></select
+        ></label>
+        <label class="grow"
+          >Into
+          <select id="gtarget" aria-label="Glossary target"></select
+        ></label>
+      </div>
+      <label
+        >Terms, one per line as <i>term = translation</i>
+        <textarea id="gentries" rows="4" placeholder="dashboard = Dashboard"></textarea>
+      </label>
+      <button type="submit" class="primary">Create glossary</button>
+    </form>
+  </section>
+
+  <p id="status" class="status">Uses your DeepL API key from the settings.</p>
+</div>

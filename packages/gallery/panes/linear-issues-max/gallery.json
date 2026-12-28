@@ -1,0 +1,26 @@
+{
+  "order": 515,
+  "plan": "max",
+  "extends": "linear-issues",
+  "summary": "Your Linear issues by priority with a state picker on each, and your teams' cycle progress.",
+  "tags": ["linear", "issues", "productivity", "project-management", "sprints", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GraphQL call with your API key reads your open assigned issues, your teams' workflow states and their active cycles."
+    },
+    {
+      "head": "Group.",
+      "text": "Issues are grouped Urgent, High, Medium, Low and No priority, with a count and share for each group."
+    },
+    {
+      "head": "Move.",
+      "text": "Each issue has its team's states in a menu. Pick one and the pane sends Linear's issueUpdate mutation, then refreshes."
+    },
+    {
+      "head": "Cycles.",
+      "text": "The Cycles tab shows each team's active cycle: progress, days left, how many of your issues are in it and a burn-up of scope against completed work."
+    }
+  ]
+}

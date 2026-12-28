@@ -1,0 +1,22 @@
+{
+  "order": 3419,
+  "plan": "max",
+  "extends": "bitrise-builds",
+  "summary": "Bitrise builds per app and workflow with success rate and build times, plus Rebuild and Abort.",
+  "tags": ["bitrise", "ci", "mobile", "builds", "devops", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Bitrise apps and the last 30 builds of the app you pick. Its workflows are read once an hour and become filter tabs."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show how long each finished build took, failed ones in red and the latest in lime, with the average and the share that succeeded."
+    },
+    {
+      "head": "Act.",
+      "text": "Rebuild the latest finished build with the same settings, or abort a running one. Both ask for a second click first."
+    }
+  ]
+}

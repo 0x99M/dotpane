@@ -1,0 +1,90 @@
+{
+  "responses": [
+    {
+      "match": ["gitlab.com/api/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "project": {
+            "pipelines": {
+              "nodes": [
+                {
+                  "iid": "17766",
+                  "status": "RUNNING",
+                  "ref": "refs/merge-requests/4399/merge",
+                  "sha": "d8d1e57e25ebb64693232614d7e90f0462ca0a19",
+                  "duration": null,
+                  "createdAt": "__AGO_4m__",
+                  "source": "schedule",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "iid": "17765",
+                  "status": "FAILED",
+                  "ref": "main",
+                  "sha": "d8d1e57e25ebb64693232614d7e90f0462ca0a19",
+                  "duration": 963,
+                  "createdAt": "__AGO_35m__",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "iid": "17755",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "f35e58c39aacb9db11145ea66c5f66a51bc43b03",
+                  "duration": 980,
+                  "createdAt": "__AGO_2h__",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "iid": "17748",
+                  "status": "CANCELED",
+                  "ref": "refs/merge-requests/4390/merge",
+                  "sha": "f582917c18d7854366adbe4f18a70ef8364631c0",
+                  "duration": 908,
+                  "createdAt": "__AGO_5h__",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "iid": "17726",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 49,
+                  "createdAt": "__AGO_1d__",
+                  "source": "security_orchestration_policy",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "iid": "17725",
+                  "status": "SUCCESS",
+                  "ref": "v1.80.0",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 921,
+                  "createdAt": "__AGO_2d__",
+                  "source": "schedule",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

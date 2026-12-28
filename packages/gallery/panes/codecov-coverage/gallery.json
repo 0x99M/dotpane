@@ -1,0 +1,17 @@
+{
+  "order": 1210,
+  "plan": "pro",
+  "summary": "The test coverage of a repository on Codecov, with covered, partial and missed lines.",
+  "tags": ["codecov", "testing", "devops"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Codecov for the coverage totals of the repository (or of one branch's latest commit), with your token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the share of lines covered by tests. The bar splits the lines into covered, partly covered and missed."
+    }
+  ]
+}

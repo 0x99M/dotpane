@@ -1,0 +1,37 @@
+<div class="pane">
+  <header>
+    <span id="place">Air quality</span>
+    <span id="updated"></span>
+  </header>
+  <main>
+    <section class="now">
+      <div class="head">
+        <span id="aqi">–</span>
+        <span class="unit">US AQI</span>
+        <span id="level" class="level">Loading…</span>
+      </div>
+      <p id="station" class="muted"></p>
+      <table>
+        <caption class="sr">
+          Latest readings
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Pollutant</th>
+            <th scope="col">Now</th>
+            <th scope="col">Updated</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+    <section class="week">
+      <h3>PM2.5, daily average <span class="muted">· last 7 days</span></h3>
+      <svg id="chart" viewBox="0 0 320 140" role="img" aria-label="PM2.5 chart"></svg>
+    </section>
+    <section class="near">
+      <h3>Stations nearby</h3>
+      <ul id="stations"></ul>
+    </section>
+  </main>
+</div>

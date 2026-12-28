@@ -1,0 +1,139 @@
+{
+  "responses": [
+    {
+      "match": ["api.etherscan.io/v2/api", "action=balancemulti"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": [
+          {
+            "account": "0xde0B295669a9FD93d5F28D9Ec85E40f4cb697BAe",
+            "balance": "172774397764084972158218"
+          },
+          {
+            "account": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+            "balance": "55413078045000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=gasoracle"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": {
+          "LastBlock": "23467872",
+          "SafeGasPrice": "0.496839934",
+          "ProposeGasPrice": "0.496840168",
+          "FastGasPrice": "0.55411917",
+          "suggestBaseFee": "0.496839934",
+          "gasUsedRatio": "0.405942555555556,0.784013777777778,0.502624148542588,0.719479644444444,0.45673524947105"
+        }
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=txlist"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": [
+          {
+            "blockNumber": "23467053",
+            "blockHash": "0xf5646226f819fbdd6b2f1cb99de6e5d17da3d876ec166e69f4e9736c8ebf7ab4",
+            "timeStamp": "__UNIX_AGO_3h__",
+            "hash": "0xf9db905d77704596d3600816bc70201586cfeec13bcf576320e2f38d6ca851a0",
+            "nonce": "8",
+            "transactionIndex": "184",
+            "from": "0x2449ecef5012f0a0e153b278ef4fcc9625bc4c78",
+            "to": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "value": "250000000000000000",
+            "gas": "21000",
+            "gasPrice": "238744402",
+            "input": "0x",
+            "methodId": "0x",
+            "functionName": "",
+            "contractAddress": "",
+            "cumulativeGasUsed": "22498564",
+            "txreceipt_status": "1",
+            "gasUsed": "21000",
+            "confirmations": "589",
+            "isError": "0"
+          },
+          {
+            "blockNumber": "23466120",
+            "blockHash": "0x0a4e1f2d5d1c6c3a3c0e7d2b9c8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c2d1e0f",
+            "timeStamp": "__UNIX_AGO_1d__",
+            "hash": "0x5c19a95c0000000000000000000000002449ecef5012f0a0e153b278ef4fcc96",
+            "nonce": "412",
+            "transactionIndex": "61",
+            "from": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "to": "0xc5102fe9359fd9a28f877a67e36b0f050d81a3cc",
+            "value": "1500000000000000000",
+            "gas": "73271",
+            "gasPrice": "412044402",
+            "input": "0x5c19a95c0000000000000000000000002449ecef5012f0a0e153b278ef4fcc9625bc4c78",
+            "methodId": "0x5c19a95c",
+            "functionName": "delegate(address to)",
+            "contractAddress": "",
+            "cumulativeGasUsed": "12498564",
+            "txreceipt_status": "1",
+            "gasUsed": "48847",
+            "confirmations": "1522",
+            "isError": "0"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=ethprice"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": {
+          "ethbtc": "0.0368322132423383",
+          "ethbtc_timestamp": "1759139509",
+          "ethusd": "4129.30651044757",
+          "ethusd_timestamp": "1759139509"
+        }
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=tokentx"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": [
+          {
+            "blockNumber": "4730207",
+            "timeStamp": "__UNIX_AGO_2d__",
+            "hash": "0xe8c208398bd5ae8e4c237658580db56a2a94dfa0ca382c99b776fa6e7d31d5b4",
+            "nonce": "406",
+            "blockHash": "0x022c5e6a3d2487a8ccf8946a2ffb74938bf8e5c8a3f6d91b41c56378a96b5c37",
+            "from": "0x642ae78fafbb8032da552d619ad43f1d81e4dd7c",
+            "contractAddress": "0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2",
+            "to": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "value": "5901522149285533025181",
+            "tokenName": "Maker",
+            "tokenSymbol": "MKR",
+            "tokenDecimal": "18",
+            "statusRep": "1",
+            "transactionIndex": "81",
+            "gas": "940000",
+            "gasPrice": "32010000000",
+            "gasUsed": "77759",
+            "cumulativeGasUsed": "2523379",
+            "input": "deprecated",
+            "methodId": "0xbe040fb0",
+            "functionName": "redeem()",
+            "confirmations": "18737452"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=tokenbalance"],
+      "json": { "status": "1", "message": "OK", "result": "5901522149285533025181" }
+    }
+  ]
+}

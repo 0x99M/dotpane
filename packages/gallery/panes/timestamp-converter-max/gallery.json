@@ -1,0 +1,26 @@
+{
+  "order": 1611,
+  "plan": "max",
+  "extends": "timestamp-converter",
+  "summary": "Timestamps in every zone, ISO weeks, batch conversion to CSV and durations in business days.",
+  "tags": ["developer", "time", "unix", "timestamp", "time-zones", "iso-week", "csv", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Convert.",
+      "text": "One timestamp or date in seconds, milliseconds, ISO 8601, UTC and your time, with its ISO week, day of the year and quarter, and the time in up to eight zones."
+    },
+    {
+      "head": "Batch.",
+      "text": "Paste a list, one timestamp or date a line, and get a table of Unix seconds, ISO 8601 and the time in a zone you pick. Copy it all as CSV."
+    },
+    {
+      "head": "Duration.",
+      "text": "The time between two dates in years, months and days, in total hours and minutes, and in business days from Monday to Friday."
+    },
+    {
+      "head": "Keep.",
+      "text": "Everything runs in your browser. Your inputs and the open tab are kept in dash.storage."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Bluesky posts",
+  "description": "The latest posts and reposts of one Bluesky account, with replies, reposts and likes, from Bluesky's public API. No key needed.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "props": {
+    "handle": { "type": "string", "label": "Bluesky handle", "default": "bsky.app" },
+    "replies": { "type": "boolean", "label": "Include replies", "default": false }
+  },
+  "network": ["public.api.bsky.app"]
+}

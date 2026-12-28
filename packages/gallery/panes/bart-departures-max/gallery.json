@@ -1,0 +1,22 @@
+{
+  "order": 4503,
+  "plan": "max",
+  "extends": "bart-departures",
+  "summary": "Departures from several BART stations side by side, with a line filter, advisories and elevator outages.",
+  "tags": ["transit", "bart", "bay-area", "travel", "commute", "trains", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 3 minutes one BART API call brings the departures for the whole system, and the pane picks out your stations. Your free key is added by the server."
+    },
+    {
+      "head": "Filter.",
+      "text": "Each station gets a card with the next trains per destination. Tap a line's chip to hide or show its trains on every card."
+    },
+    {
+      "head": "Advisories.",
+      "text": "Every 15 minutes the pane also reads BART's service advisories and elevator outages, with the ones at your stations marked and listed first."
+    }
+  ]
+}

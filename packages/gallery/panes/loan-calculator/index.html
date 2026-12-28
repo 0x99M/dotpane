@@ -1,0 +1,29 @@
+<div class="pane">
+  <div class="inputs">
+    <label class="wide"
+      >Amount <input id="amount" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label>Rate % a year <input id="rate" type="number" min="0" max="100" step="0.05" /></label>
+    <label>Years <input id="years" type="number" min="1" max="50" step="1" /></label>
+  </div>
+  <div class="result">
+    <span>Monthly payment</span>
+    <b id="monthly" data-dash-private></b>
+  </div>
+  <div class="split" aria-hidden="true"><i id="bar"></i></div>
+  <dl>
+    <div>
+      <dt><i class="key principal"></i>Borrowed</dt>
+      <dd id="principal" data-dash-private></dd>
+    </div>
+    <div>
+      <dt><i class="key interest"></i>Interest</dt>
+      <dd id="interest" data-dash-private></dd>
+    </div>
+    <div>
+      <dt>Total paid</dt>
+      <dd id="total" data-dash-private></dd>
+    </div>
+  </dl>
+  <p id="error" class="error" hidden></p>
+</div>

@@ -1,0 +1,20 @@
+{
+  "name": "Bitbucket pull requests",
+  "description": "The open pull requests of a Bitbucket Cloud repository, the longest waiting first, with author, branches, approvals, comments and draft marks.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (workspace/repository)",
+      "default": "atlassian/atlassian-connect-express"
+    }
+  },
+  "secrets": {
+    "BITBUCKET_TOKEN": {
+      "label": "Bitbucket repository access token with Pull requests read",
+      "hosts": ["api.bitbucket.org"],
+      "required": true
+    }
+  },
+  "network": ["api.bitbucket.org"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "UV day planner",
+  "description": "Today's hourly UV index forecast for up to six US ZIP codes from the EPA and the National Weather Service: an hourly chart in the EPA's category colours, and every place side by side with its peak, its hours at 3 or more and at 6 or more, and any EPA UV Alert. No key needed.",
+  "size": { "default": [7, 4], "min": [5, 4] },
+  "props": {
+    "zips": {
+      "type": "string[]",
+      "label": "US ZIP codes (up to six)",
+      "default": ["10001", "33101", "85004", "90012"]
+    }
+  },
+  "network": ["data.epa.gov"]
+}

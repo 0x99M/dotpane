@@ -1,0 +1,52 @@
+{
+  "responses": [
+    {
+      "match": ["api.resend.com/emails?limit=20"],
+      "json": {
+        "object": "list",
+        "has_more": true,
+        "data": [
+          {
+            "id": "4ef9a417-02e9-4d39-ad75-9611e0fcc33c",
+            "message_id": "<111-222-333@email.example.com>",
+            "to": ["delivered@example.com"],
+            "from": "Acme <onboarding@example.com>",
+            "created_at": "2026-11-16 22:13:42.674981+00",
+            "subject": "Hello World",
+            "bcc": null,
+            "cc": null,
+            "reply_to": null,
+            "last_event": "delivered",
+            "scheduled_at": null
+          },
+          {
+            "id": "3a9f8c2b-1e5d-4f8a-9c7b-2d6e5f8a9c7b",
+            "message_id": "<444-555-666@email.example.com>",
+            "to": ["user@example.com"],
+            "from": "Acme <onboarding@example.com>",
+            "created_at": "2026-11-16 21:45:12.345678+00",
+            "subject": "Welcome to Acme",
+            "bcc": null,
+            "cc": null,
+            "reply_to": null,
+            "last_event": "opened",
+            "scheduled_at": null
+          },
+          {
+            "id": "9b2e7d41-6c3a-4f0e-8d15-7a4c2e9b1f30",
+            "message_id": "<777-888-999@email.example.com>",
+            "to": ["nobody@example.org"],
+            "from": "Acme <billing@example.com>",
+            "created_at": "2026-11-15 08:02:51.120034+00",
+            "subject": "Your receipt #1042",
+            "bcc": null,
+            "cc": null,
+            "reply_to": null,
+            "last_event": "bounced",
+            "scheduled_at": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Asana my tasks",
+  "description": "Your incomplete Asana tasks, the soonest due first, with their projects.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: your first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "ASANA_TOKEN": {
+      "label": "Asana personal access token",
+      "hosts": ["app.asana.com"],
+      "required": true
+    }
+  },
+  "network": ["app.asana.com"]
+}

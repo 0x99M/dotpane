@@ -1,0 +1,32 @@
+{
+  "name": "News desk",
+  "description": "A market news desk from Finnhub: general, forex, crypto and merger headlines plus the last three days of news for your watchlist, with a keyword and source filter, summaries and read marks. Uses your own free Finnhub key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "symbols": {
+      "type": "string[]",
+      "label": "Watchlist symbols",
+      "default": ["AAPL", "MSFT", "NVDA", "TSLA"]
+    },
+    "category": {
+      "type": "select",
+      "label": "Market category at start",
+      "options": ["general", "forex", "crypto", "merger"],
+      "default": "general"
+    },
+    "tab": {
+      "type": "select",
+      "label": "Tab at start",
+      "options": ["Market", "Watchlist"],
+      "default": "Market"
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

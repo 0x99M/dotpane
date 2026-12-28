@@ -1,0 +1,9 @@
+{
+  "name": "Dice tower",
+  "description": "Roll any dice notation, such as 2d6+3, 4d6kh3 or 2d20kl1, see the chance of every total in a chart, and keep a history of your rolls in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "notation": { "type": "string", "label": "Dice to open with", "default": "2d6+3" }
+  },
+  "network": []
+}

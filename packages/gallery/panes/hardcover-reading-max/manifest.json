@@ -1,0 +1,14 @@
+{
+  "name": "Reading desk",
+  "description": "Your Hardcover reading at a glance: the books you are reading with a page box to log progress, your reading goal and whether you are on pace, your shelves and what is up next.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {},
+  "secrets": {
+    "HARDCOVER_TOKEN": {
+      "label": "Hardcover token, no Bearer (read:me, read:library, read:goals, write:library)",
+      "hosts": ["api.hardcover.app"],
+      "required": true
+    }
+  },
+  "network": ["api.hardcover.app"]
+}

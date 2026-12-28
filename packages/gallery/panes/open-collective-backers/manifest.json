@@ -1,0 +1,20 @@
+{
+  "name": "Open Collective backers",
+  "description": "The latest contributions to an Open Collective, with who gave and how much, the collective's balance and its number of financial contributors.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "collective": {
+      "type": "string",
+      "label": "Collective (the slug in opencollective.com/…)",
+      "default": "babel"
+    }
+  },
+  "secrets": {
+    "OPENCOLLECTIVE_TOKEN": {
+      "label": "Open Collective personal token",
+      "hosts": ["api.opencollective.com"],
+      "required": true
+    }
+  },
+  "network": ["api.opencollective.com"]
+}

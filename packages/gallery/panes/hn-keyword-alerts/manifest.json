@@ -1,0 +1,13 @@
+{
+  "name": "HN keyword alerts",
+  "description": "The newest Hacker News stories that mention a keyword, with a count of how many arrived in the last day.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "keyword": {
+      "type": "string",
+      "label": "Keyword or phrase",
+      "default": "postgres"
+    }
+  },
+  "network": ["hn.algolia.com"]
+}

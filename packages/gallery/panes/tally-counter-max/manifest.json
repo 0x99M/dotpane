@@ -1,0 +1,12 @@
+{
+  "name": "Tally board",
+  "description": "Up to eight counters side by side, each with its daily totals for the last 90 days and a 30-day chart. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "counters": {
+      "type": "string[]",
+      "label": "Counters to start with (only used while the pane is empty)",
+      "default": ["Coffee", "Glasses of water", "Push-ups"]
+    }
+  }
+}

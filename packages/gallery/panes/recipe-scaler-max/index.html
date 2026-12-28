@@ -1,0 +1,58 @@
+<div class="pane">
+  <header>
+    <label class="hide" for="q">Search recipes</label>
+    <input id="q" type="search" maxlength="40" placeholder="Search recipes" />
+    <button type="button" id="new" class="go">+ Recipe</button>
+    <div class="units" role="group" aria-label="Units">
+      <button type="button" data-units="as" aria-pressed="true">As written</button>
+      <button type="button" data-units="metric" aria-pressed="false">Metric</button>
+      <button type="button" data-units="us" aria-pressed="false">US</button>
+    </div>
+  </header>
+  <div class="body">
+    <ul id="list" data-dash-private class="list"></ul>
+    <section id="view" class="view">
+      <div class="top">
+        <h2 id="title" data-dash-private></h2>
+        <button type="button" id="edit">Edit</button>
+      </div>
+      <div class="serves">
+        <span id="base"></span>
+        <div class="step" role="group" aria-label="Cooking for">
+          <button type="button" id="less" aria-label="One person fewer">−</button>
+          <output id="to" aria-live="polite"></output>
+          <button type="button" id="more" aria-label="One person more">+</button>
+        </div>
+        <span id="factor"></span>
+      </div>
+      <div class="cols">
+        <ul id="ingr" data-dash-private class="ingr"></ul>
+        <div class="side">
+          <p id="cost" data-dash-private class="cost"></p>
+          <p id="notes" data-dash-private class="notes"></p>
+        </div>
+      </div>
+    </section>
+    <form id="form" class="editor" hidden>
+      <div class="two">
+        <div>
+          <label for="name">Recipe</label>
+          <input id="name" data-dash-private maxlength="40" required />
+        </div>
+        <div>
+          <label for="serves">Serves</label>
+          <input id="serves" type="number" min="1" max="100" value="4" required />
+        </div>
+      </div>
+      <label for="text">Ingredients, one per line, amount first; add @ 1.20 for a price</label>
+      <textarea id="text" data-dash-private maxlength="2000"></textarea>
+      <label for="method">Method</label>
+      <textarea id="method" data-dash-private maxlength="1500" class="short"></textarea>
+      <div class="row">
+        <button type="submit" class="go">Save</button>
+        <button type="button" id="cancel">Cancel</button>
+        <button type="button" id="del" class="quiet" hidden>Delete</button>
+      </div>
+    </form>
+  </div>
+</div>

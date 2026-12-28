@@ -1,0 +1,52 @@
+<div class="pane">
+  <header>
+    <label class="pick"
+      ><span class="sr">Tournament</span>
+      <select id="which"></select>
+    </label>
+    <button id="add" type="button">New</button>
+    <span id="progress" class="muted"></span>
+  </header>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button id="tab-play" type="button" role="tab">Bracket</button>
+    <button id="tab-table" type="button" role="tab">Placings</button>
+    <button id="tab-setup" type="button" role="tab">Setup</button>
+  </div>
+  <p id="hero" data-dash-private class="hero"></p>
+  <section id="play" class="panel" role="tabpanel" aria-labelledby="tab-play"></section>
+  <section id="table" class="panel" role="tabpanel" aria-labelledby="tab-table" hidden></section>
+  <section id="setup" class="panel setup" role="tabpanel" aria-labelledby="tab-setup" hidden>
+    <div class="fields">
+      <label>Name <input id="name" type="text" maxlength="60" /></label>
+      <label
+        >Format
+        <select id="format">
+          <option value="single">Single elimination</option>
+          <option value="double">Double elimination</option>
+          <option value="robin">Round robin</option>
+        </select>
+      </label>
+      <label id="third-wrap" class="check"
+        ><input id="third" type="checkbox" /> Third-place match</label
+      >
+      <label id="legs-wrap"
+        >Each pair meets
+        <select id="legs">
+          <option value="1">Once</option>
+          <option value="2">Twice</option>
+        </select>
+      </label>
+    </div>
+    <label class="grow"
+      >Entrants, one per line, best seed first
+      <textarea id="names" rows="5" spellcheck="false"></textarea>
+    </label>
+    <p id="error" class="error" hidden></p>
+    <p class="muted">Changing the format or the number of entrants clears the results.</p>
+    <div class="row">
+      <button id="shuffle" type="button">Shuffle</button>
+      <button id="delete" type="button">Delete tournament</button>
+      <button id="apply" type="button" class="primary">Save and play</button>
+    </div>
+  </section>
+</div>

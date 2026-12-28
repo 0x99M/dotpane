@@ -1,0 +1,17 @@
+{
+  "order": 2006,
+  "plan": "pro",
+  "summary": "The books on your Hardcover Currently Reading shelf and how far along you are.",
+  "tags": ["hardcover", "books", "reading"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane sends one GraphQL query to Hardcover's API with your token as a placeholder, asking for the books you are reading."
+    },
+    {
+      "head": "Show.",
+      "text": "Each book gets its cover, title, author and a lime bar with the page you are on out of the pages in your edition."
+    }
+  ]
+}

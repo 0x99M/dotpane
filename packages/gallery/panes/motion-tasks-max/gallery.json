@@ -1,0 +1,22 @@
+{
+  "order": 3715,
+  "plan": "max",
+  "extends": "motion-tasks",
+  "summary": "Your Motion schedule as a daily agenda, planned hours per project, and one-click done.",
+  "tags": ["motion", "tasks", "calendar", "projects", "productivity"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Motion's API for the open tasks assigned to you, with your API key as a placeholder."
+    },
+    {
+      "head": "Plan.",
+      "text": "The Agenda groups tasks by the day Motion scheduled them with the hours each day holds. Projects charts planned hours per project and flags tasks at risk."
+    },
+    {
+      "head": "Finish.",
+      "text": "Press Done, then Sure? to move a task to its workspace's done status in Motion; it leaves the list straight away."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >Sea
+        <select id="size"></select
+      ></label>
+      <label
+        >Shots
+        <select id="rule"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Place your fleet</p>
+      <div class="actions">
+        <button id="rotate" type="button" aria-keyshortcuts="R">Rotate</button>
+        <button id="random" type="button">Random</button>
+        <button id="start" type="button" class="go">Start</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="arena">
+      <div class="boards">
+        <section class="sea">
+          <h2>Enemy waters</h2>
+          <div id="enemy" class="board enemy" role="group" aria-label="Enemy waters"></div>
+          <p role="group" id="enemy-fleet" class="fleet" aria-label="Enemy ships"></p>
+        </section>
+        <section class="sea">
+          <h2>Your fleet</h2>
+          <div id="mine" class="board mine" role="group" aria-label="Your fleet"></div>
+          <p role="group" id="my-fleet" class="fleet" aria-label="Your ships"></p>
+        </section>
+      </div>
+    </div>
+    <p id="aim" class="aim">No shots yet.</p>
+  </section>
+  <aside class="side" aria-label="Your record">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Accuracy">Aim</th>
+          <th scope="col" title="Fewest shots to win">Best</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Recent games</h2>
+    <ol id="games" class="games"></ol>
+    <p id="no-games" class="muted">No games yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

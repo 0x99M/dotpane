@@ -1,0 +1,26 @@
+{
+  "name": "Sydney departures",
+  "description": "Real-time departures from a Sydney or NSW stop or station — trains, metro, light rail, buses and ferries — with line, destination, platform and delays, counted down in minutes. Uses your free Transport for NSW Open Data API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "stop": {
+      "type": "string",
+      "label": "TfNSW stop ID (200060 is Central Station)",
+      "default": "200060"
+    },
+    "mode": {
+      "type": "select",
+      "label": "Only",
+      "options": ["All", "Trains", "Metro", "Light rail", "Buses", "Ferries"],
+      "default": "All"
+    }
+  },
+  "secrets": {
+    "TFNSW_KEY": {
+      "label": "Transport for NSW API key (free at opendata.transport.nsw.gov.au)",
+      "hosts": ["api.transport.nsw.gov.au"],
+      "required": true
+    }
+  },
+  "network": ["api.transport.nsw.gov.au"]
+}

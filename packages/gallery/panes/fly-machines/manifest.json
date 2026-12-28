@@ -1,0 +1,21 @@
+{
+  "name": "Fly.io machines",
+  "description": "The Machines of one Fly.io app: whether each is started, stopped or suspended, its region, CPU and memory, image, failing health checks and when it last changed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "App name (blank: the first app of the organization)",
+      "default": ""
+    },
+    "org": { "type": "string", "label": "Organization slug", "default": "personal" }
+  },
+  "secrets": {
+    "FLY_TOKEN": {
+      "label": "Fly.io API token (fly tokens create readonly), pasted whole",
+      "hosts": ["api.machines.dev"],
+      "required": true
+    }
+  },
+  "network": ["api.machines.dev"]
+}

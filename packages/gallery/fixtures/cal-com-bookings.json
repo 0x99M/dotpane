@@ -1,0 +1,196 @@
+{
+  "responses": [
+    {
+      "match": ["api.cal.com/v2/bookings", "status=upcoming"],
+      "json": {
+        "status": "success",
+        "data": [
+          {
+            "id": 101,
+            "uid": "booking_uid_001",
+            "title": "30 Min Meeting between Jordan and Maya",
+            "description": "",
+            "hosts": [
+              {
+                "id": 1,
+                "uuid": "0199b5d2-7c1e-7f3a-9b4d-000000000001",
+                "name": "Jordan Example",
+                "email": "jordan@example.com",
+                "displayEmail": "jordan@example.com",
+                "username": "jordan",
+                "timeZone": "Europe/London"
+              }
+            ],
+            "status": "accepted",
+            "cancellationReason": null,
+            "cancelledByEmail": null,
+            "reschedulingReason": null,
+            "rescheduledByEmail": null,
+            "rescheduledFromUid": null,
+            "rescheduledToUid": null,
+            "start": "__IN_35m__",
+            "end": "__IN_65m__",
+            "duration": 30,
+            "eventTypeId": 50,
+            "eventType": {
+              "id": 50,
+              "slug": "30min"
+            },
+            "eventUuid": "0199b5d2-7c1e-7f3a-9b4d-2e6f8a1c3d01",
+            "meetingUrl": "https://app.cal.com/video/booking_uid_1",
+            "location": "https://app.cal.com/video/booking_uid_1",
+            "absentHost": false,
+            "createdAt": "__AGO_5d__",
+            "updatedAt": "__AGO_2d__",
+            "metadata": {},
+            "rating": null,
+            "icsUid": "ics_uid_001",
+            "attendees": [
+              {
+                "name": "Maya Patel",
+                "email": "maya@example.com",
+                "displayEmail": "maya@example.com",
+                "timeZone": "America/New_York",
+                "language": "en",
+                "absent": false,
+                "phoneNumber": null
+              }
+            ],
+            "guests": [],
+            "bookingFieldsResponses": {
+              "name": "Maya Patel",
+              "email": "maya@example.com"
+            }
+          },
+          {
+            "id": 102,
+            "uid": "booking_uid_002",
+            "title": "Intro call",
+            "description": "",
+            "hosts": [
+              {
+                "id": 1,
+                "uuid": "0199b5d2-7c1e-7f3a-9b4d-000000000001",
+                "name": "Jordan Example",
+                "email": "jordan@example.com",
+                "displayEmail": "jordan@example.com",
+                "username": "jordan",
+                "timeZone": "Europe/London"
+              }
+            ],
+            "status": "accepted",
+            "cancellationReason": null,
+            "cancelledByEmail": null,
+            "reschedulingReason": null,
+            "rescheduledByEmail": null,
+            "rescheduledFromUid": null,
+            "rescheduledToUid": null,
+            "start": "__IN_1d__",
+            "end": "__IN_1455m__",
+            "duration": 15,
+            "eventTypeId": 51,
+            "eventType": {
+              "id": 51,
+              "slug": "intro"
+            },
+            "eventUuid": "0199b5d2-7c1e-7f3a-9b4d-2e6f8a1c3d02",
+            "meetingUrl": "https://meet.google.com/abc-defg-hij",
+            "location": "https://meet.google.com/abc-defg-hij",
+            "absentHost": false,
+            "createdAt": "__AGO_5d__",
+            "updatedAt": "__AGO_2d__",
+            "metadata": {},
+            "rating": null,
+            "icsUid": "ics_uid_002",
+            "attendees": [
+              {
+                "name": "Ben Ortiz",
+                "email": "ben@example.org",
+                "displayEmail": "ben@example.org",
+                "timeZone": "America/New_York",
+                "language": "en",
+                "absent": false,
+                "phoneNumber": null
+              }
+            ],
+            "guests": [],
+            "bookingFieldsResponses": {
+              "name": "Ben Ortiz",
+              "email": "ben@example.org"
+            }
+          },
+          {
+            "id": 103,
+            "uid": "booking_uid_003",
+            "title": "Project kickoff",
+            "description": "",
+            "hosts": [
+              {
+                "id": 1,
+                "uuid": "0199b5d2-7c1e-7f3a-9b4d-000000000001",
+                "name": "Jordan Example",
+                "email": "jordan@example.com",
+                "displayEmail": "jordan@example.com",
+                "username": "jordan",
+                "timeZone": "Europe/London"
+              }
+            ],
+            "status": "pending",
+            "cancellationReason": null,
+            "cancelledByEmail": null,
+            "reschedulingReason": null,
+            "rescheduledByEmail": null,
+            "rescheduledFromUid": null,
+            "rescheduledToUid": null,
+            "start": "__IN_3d__",
+            "end": "__IN_4380m__",
+            "duration": 60,
+            "eventTypeId": 52,
+            "eventType": {
+              "id": 52,
+              "slug": "kickoff"
+            },
+            "eventUuid": "0199b5d2-7c1e-7f3a-9b4d-2e6f8a1c3d03",
+            "meetingUrl": "https://example.zoom.us/j/123456789",
+            "location": "https://example.zoom.us/j/123456789",
+            "absentHost": false,
+            "createdAt": "__AGO_5d__",
+            "updatedAt": "__AGO_2d__",
+            "metadata": {},
+            "rating": null,
+            "icsUid": "ics_uid_003",
+            "attendees": [
+              {
+                "name": "Cleo",
+                "email": "cleo@example.com",
+                "displayEmail": "cleo@example.com",
+                "timeZone": "America/New_York",
+                "language": "en",
+                "absent": false,
+                "phoneNumber": null
+              },
+              {
+                "name": "Dev",
+                "email": "dev@example.com",
+                "displayEmail": "dev@example.com",
+                "timeZone": "America/New_York",
+                "language": "en",
+                "absent": false,
+                "phoneNumber": null
+              }
+            ],
+            "guests": [],
+            "bookingFieldsResponses": {
+              "name": "Cleo",
+              "email": "cleo@example.com"
+            }
+          }
+        ],
+        "pagination": {
+          "nextCursor": null,
+          "hasMore": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 4003,
+  "plan": "max",
+  "extends": "car-maintenance",
+  "summary": "A service book for several cars: what is due, every service with its cost, and a year of spending.",
+  "tags": ["car", "maintenance", "home", "costs", "history", "service"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Cars.",
+      "text": "Keep up to five cars, each with its own schedule of services by distance, by months, or both, and its own odometer readings."
+    },
+    {
+      "head": "Due.",
+      "text": "Due shows how much of each interval is used. From your readings the pane works out how far you drive a day and guesses the date a distance-based service falls due."
+    },
+    {
+      "head": "Book.",
+      "text": "Log a service with its date, reading, cost and a note. The book lists them newest first, and the last one of each kind starts its count again. Export the book as CSV."
+    },
+    {
+      "head": "Costs.",
+      "text": "Costs charts the last 12 months of spending, splits it by service, and divides it by the distance driven. Kept in dash.storage."
+    }
+  ]
+}

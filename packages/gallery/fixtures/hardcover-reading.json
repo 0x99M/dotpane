@@ -1,0 +1,49 @@
+{
+  "responses": [
+    {
+      "match": ["api.hardcover.app/v1/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "me": [
+            {
+              "username": "example_reader",
+              "user_books": [
+                {
+                  "id": 5523811,
+                  "book": {
+                    "title": "The Left Hand of Darkness",
+                    "pages": 304,
+                    "image": {
+                      "url": "https://assets.hardcover.app/edition/30437613/9f5b0c51a8b0f6a3a4d1c9d0e3b5c2a7.jpeg"
+                    },
+                    "contributions": [{ "author": { "name": "Ursula K. Le Guin" } }]
+                  },
+                  "user_book_reads": [
+                    {
+                      "progress_pages": 142,
+                      "started_at": "__TODAY__",
+                      "edition": { "pages": 304 }
+                    }
+                  ]
+                },
+                {
+                  "id": 5498120,
+                  "book": {
+                    "title": "Piranesi",
+                    "pages": 272,
+                    "image": null,
+                    "contributions": [{ "author": { "name": "Susanna Clarke" } }]
+                  },
+                  "user_book_reads": [
+                    { "progress_pages": 0, "started_at": "__TODAY__", "edition": null }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

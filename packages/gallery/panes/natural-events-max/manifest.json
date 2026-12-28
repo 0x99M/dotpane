@@ -1,0 +1,15 @@
+{
+  "name": "Natural events tracker",
+  "description": "NASA EONET's open natural events and those closed in the past 30 days, on a world map with category filters and counts, and a detail view with coordinates, dates, size history and sources. No key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "days": {
+      "type": "number",
+      "label": "Open events seen in the past (days)",
+      "default": 60,
+      "min": 7,
+      "max": 120
+    }
+  },
+  "network": ["eonet.gsfc.nasa.gov"]
+}

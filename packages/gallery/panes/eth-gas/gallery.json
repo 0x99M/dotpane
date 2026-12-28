@@ -1,0 +1,21 @@
+{
+  "order": 4812,
+  "plan": "pro",
+  "summary": "Ethereum gas prices in gwei, slow to fast, with the base fee and how busy the network is.",
+  "tags": ["ethereum", "crypto", "gas", "etherscan", "blockchain", "fees"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Etherscan's gas oracle for Ethereum mainnet, with your free Etherscan key as a placeholder the server fills in."
+    },
+    {
+      "head": "Show.",
+      "text": "Slow, standard and fast are the prices Etherscan suggests for low, normal and high priority, in gwei; the base fee is what every transaction in the next block pays."
+    },
+    {
+      "head": "Busy.",
+      "text": "The bar shows how full the last blocks were. Above half full the base fee goes up block by block, below half it goes down."
+    }
+  ]
+}

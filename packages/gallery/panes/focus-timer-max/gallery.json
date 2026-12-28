@@ -1,0 +1,26 @@
+{
+  "order": 109,
+  "plan": "max",
+  "extends": "focus-timer",
+  "summary": "A pomodoro timer with tasks, long breaks, a session log and 7 days of focus hours.",
+  "tags": ["time", "timer", "pomodoro", "focus", "productivity", "log"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Name it.",
+      "text": "Write what you are working on and press Start. Every 4th session is followed by a long break."
+    },
+    {
+      "head": "Log it.",
+      "text": "Each finished session, and the minutes of a skipped one, goes into a log in dash.storage with its task and start time."
+    },
+    {
+      "head": "See it.",
+      "text": "A bar chart shows your focus hours for the last 7 days against your daily goal, and the list shows today's sessions."
+    },
+    {
+      "head": "Keep going.",
+      "text": "The running timer is saved too, so a reload picks it up where it was."
+    }
+  ]
+}

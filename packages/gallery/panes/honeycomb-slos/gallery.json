@@ -1,0 +1,21 @@
+{
+  "order": 3304,
+  "summary": "Honeycomb SLOs with the error budget each has left, the ones nearest to running out first.",
+  "note": "SLOs are on Honeycomb’s Pro and Enterprise plans.",
+  "tags": ["honeycomb", "slo", "error-budget", "observability", "sre", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane lists your SLOs on Honeycomb's US or EU API host, then reads their latest reported compliance and budget, with your configuration key as a placeholder."
+    },
+    {
+      "head": "Order.",
+      "text": "The SLO with the least error budget left comes first. A bar shows the budget; it turns amber under 25% and red once the budget is spent."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the SLO name, its target and period, and its compliance. SLOs need a Honeycomb Pro or Enterprise plan and a key with Manage SLOs."
+    }
+  ]
+}

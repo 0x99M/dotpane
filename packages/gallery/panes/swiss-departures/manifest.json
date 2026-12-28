@@ -1,0 +1,19 @@
+{
+  "name": "Swiss departures",
+  "description": "The departure board of any Swiss train station or tram, bus or boat stop: line, destination, time, delay and platform, from the free Swiss public transport API (transport.opendata.ch). No key needed.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "Stop or station (such as Zürich HB or Bern, Bahnhof)",
+      "default": "Zürich HB"
+    },
+    "mode": {
+      "type": "select",
+      "label": "Only",
+      "options": ["All", "Train", "Tram", "Bus", "Boat", "Cableway"],
+      "default": "All"
+    }
+  },
+  "network": ["transport.opendata.ch"]
+}

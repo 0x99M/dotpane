@@ -1,0 +1,837 @@
+---
+// SITE-P04: one page per written docs page. The layout is the one drawn for OQ-152
+// (docs/design/site/DOCS-REDESIGN.md): a bar with the docs' groups that stays at the top, a side
+// list of the current group with this page's own sections under it, the text, and, where the
+// page has one, its code card kept in view beside the text. The lists hold only written pages
+// (SITE-13).
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+
+import DocsBody from '../../components/DocsBody.astro';
+import ReadingAids from '../../components/ReadingAids.astro';
+import CodeCopy from '../../components/CodeCopy.astro';
+import Base from '../../layouts/Base.astro';
+import { groupDocs, neighbours, orderDocs } from '../../lib/content.ts';
+import { breadcrumbs, techArticle } from '../../lib/schema.ts';
+import { DOCS_HOME, formatDate, isoDay } from '../../lib/site.ts';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('docs');
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+interface Props {
+  entry: CollectionEntry<'docs'>;
+}
+
+const { entry } = Astro.props;
+const all = await getCollection('docs');
+const items = all.map((e) => ({
+  path: `/docs/${e.id}`,
+  label: e.data.heading,
+  group: e.data.group,
+  order: e.data.order,
+  code: e.data.code,
+}));
+const path = `/docs/${entry.id}`;
+const groups = groupDocs(items);
+const flat = orderDocs(items);
+const { previous, next } = neighbours(items, path);
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2);
+const d = entry.data;
+const group = groups.find((g) => g.title === d.group);
+/** A small mark beside each entry of the side list, by what kind of page it is. */
+const kindOf = (p: { group: string; code: boolean }) => (p.code ? 'fn' : p.group === 'Reference' ? 'ref' : 'guide');
+const schema = [
+  techArticle({ path, title: d.title, description: d.description, published: d.date, updated: d.updated }),
+  breadcrumbs([
+    { name: 'Docs', path: DOCS_HOME },
+    { name: d.heading, path },
+  ]),
+];
+---
+
+<Base path={path} title={d.title} description={d.description} schema={schema} section="docs" ogType="article" gap={32} phoneGap={28}>
+  <div class="sd">
+    <nav class="sd-bar" aria-label="Docs sections">
+      <span class="sd-bar-label" aria-hidden="true">Docs</span>
+      {
+        groups.map((g) => (
+          <a href={g.pages[0]?.path ?? DOCS_HOME} aria-current={g.title === d.group ? 'true' : undefined}>
+            {g.title}
+          </a>
+        ))
+      }
+    </nav>
+
+    <div class="sd-wrap">
+      <nav class="sd-side" aria-label="Docs">
+        <div class="sd-label">{d.group}</div>
+        {
+          (group?.pages ?? []).map((p) => (
+            <>
+              <a href={p.path} aria-current={p.path === path ? 'page' : undefined} class:list={['sd-row', { on: p.path === path, mono: p.code }]}>
+                <span class="sd-kind" aria-hidden="true" data-kind={kindOf(p)}>
+                  {kindOf(p) === 'fn' ? (
+                    'ƒ'
+                  ) : kindOf(p) === 'ref' ? (
+                    '{}'
+                  ) : (
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 5.5A1.5 1.5 0 0 1 6.5 4H19v14H6.5A1.5 1.5 0 0 0 5 19.5z" />
+                      <path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19" />
+                    </svg>
+                  )}
+                </span>
+                <span class="sd-row-label">{p.label}</span>
+              </a>
+              {p.path === path && toc.length > 0 && (
+                <div class="sd-subs" role="group" aria-label="On this page">
+                  {toc.map((h) => (
+                    <a href={`#${h.slug}`} data-spy={h.slug}>
+                      {h.text}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </>
+          ))
+        }
+      </nav>
+
+      <main id="main" class="sd-main">
+        <details class="sd-more">
+          <summary>
+            Docs menu<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+          </summary>
+          <div class="sd-more-list">
+            {
+              flat.map((p) => (
+                <a href={p.path} aria-current={p.path === path ? 'page' : undefined} class:list={{ on: p.path === path }}>
+                  {p.label}
+                </a>
+              ))
+            }
+          </div>
+        </details>
+
+        <header class="sd-head">
+          <nav aria-label="Breadcrumb" class="crumbs">
+            <a href={DOCS_HOME}>Docs</a> <span aria-hidden="true">/</span>
+            {d.group} <span aria-hidden="true">/</span>
+            <span aria-current="page">{d.heading}</span>
+          </nav>
+          <h1 class:list={{ mono: d.code }}>{d.heading}</h1>
+          <p class="dates">
+            Published <time datetime={isoDay(d.date)}>{formatDate(d.date)}</time>
+            {
+              d.updated !== undefined && (
+                <>
+                  {' · Updated '}
+                  <time datetime={isoDay(d.updated)}>{formatDate(d.updated)}</time>
+                </>
+              )
+            }
+          </p>
+        </header>
+
+        {
+          toc.length > 0 && (
+            <nav class="sd-chips" aria-label="On this page">
+              {toc.map((h) => (
+                <a href={`#${h.slug}`} data-spy={h.slug}>
+                  {h.text}
+                </a>
+              ))}
+            </nav>
+          )
+        }
+
+        <div class="sd-body" data-copy>
+          <DocsBody><Content /></DocsBody>
+        </div>
+
+        {
+          (previous !== undefined || next !== undefined) && (
+            <nav aria-label="Next and previous" class="sd-pn">
+              {previous !== undefined && (
+                <a href={previous.path}>
+                  <span class="pn-k">Previous</span>
+                  <span class:list={['pn-v', { mono: previous.code }]}>{previous.label}</span>
+                </a>
+              )}
+              {next !== undefined && (
+                <a href={next.path} class="pn-next">
+                  <span class="pn-k">Next</span>
+                  <span class:list={['pn-v', { mono: next.code }]}>{next.label}</span>
+                </a>
+              )}
+            </nav>
+          )
+        }
+      </main>
+    </div>
+  </div>
+  <CodeCopy />
+  <ReadingAids />
+</Base>
+
+<style>
+  /* The docs are wider than the 1200px column the rest of the site keeps: three columns need
+     the room. The header and footer stay where they are on every page. */
+  .sd {
+    --sd-bar: 60px;
+    width: min(1400px, 100cqi - 48px);
+    margin-inline: calc((100% - min(1400px, 100cqi - 48px)) / 2);
+    line-height: 1.55;
+  }
+  .mono {
+    font-family: var(--mono);
+  }
+
+  /* The bar: the docs' groups. It stays at the top while the page scrolls. */
+  .sd-bar {
+    position: sticky;
+    top: 8px;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 56px;
+    padding: 6px 10px 6px 20px;
+    border-radius: 999px;
+    background: rgb(var(--card-rgb) / 0.88);
+    backdrop-filter: blur(14px);
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.05),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    font-size: 14.5px;
+  }
+  .sd-bar-label {
+    margin-right: 10px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .sd-bar a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 999px;
+    color: var(--muted);
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+      color 0.15s,
+      background-color 0.15s;
+  }
+  .sd-bar a:hover {
+    color: var(--ink);
+    background: var(--wash);
+  }
+  .sd-bar a[aria-current] {
+    color: var(--ink);
+  }
+  .sd-bar a[aria-current]::after {
+    content: '';
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 6px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--lime);
+  }
+
+  .sd-wrap {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    column-gap: 36px;
+    align-items: start;
+    margin-top: 24px;
+  }
+
+  /* The side list: the current group, with this page's sections under the page itself. */
+  .sd-side {
+    position: sticky;
+    top: calc(var(--sd-bar) + 28px);
+    max-height: calc(100vh - var(--sd-bar) - 48px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 2px 6px 16px 2px;
+    font-size: 14.5px;
+  }
+  .sd-label {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .sd-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    color: var(--muted);
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      background-color 0.15s,
+      color 0.15s,
+      padding-left 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .sd-row.mono {
+    font-size: 13.5px;
+  }
+  .sd-row:hover {
+    padding-left: 16px;
+    background: rgb(var(--card-rgb) / 0.8);
+    color: var(--ink);
+  }
+  .sd-row.on {
+    padding-left: 12px;
+    background: var(--card);
+    color: var(--ink);
+    font-weight: 700;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.05),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .sd-kind {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    background: var(--wash);
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    transition:
+      background-color 0.15s,
+      color 0.15s;
+  }
+  .sd-kind svg {
+    width: 13px;
+    height: 13px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .sd-row:hover .sd-kind,
+  .sd-row.on .sd-kind {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .sd-row-label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .sd-subs {
+    display: flex;
+    flex-direction: column;
+    margin: 4px 0 8px 22px;
+    border-left: 2px solid var(--line);
+  }
+  .sd-subs a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    margin-left: -2px;
+    padding: 4px 10px 4px 22px;
+    border-left: 2px solid transparent;
+    border-radius: 0 10px 10px 0;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      color 0.15s,
+      background-color 0.15s,
+      border-color 0.2s;
+  }
+  .sd-subs a:hover {
+    color: var(--ink);
+    background: rgb(var(--card-rgb) / 0.7);
+  }
+  .sd-subs a[aria-current] {
+    border-left-color: var(--ink);
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .sd-subs a[aria-current]::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    margin-top: -3.5px;
+    border-radius: 50%;
+    background: var(--lime);
+    box-shadow: 0 0 0 1px rgb(var(--ink-rgb) / 0.3);
+  }
+
+  /* The text, and beside it the page's code card where it has one (src/lib/docs-html.ts). The
+     Markdown's own elements are laid out by this grid (`.sd-body` has no box of its own), so the
+     card can start level with the heading. Rows have no gap: the card spans them all. */
+  .sd-main {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 36px;
+    align-content: start;
+  }
+  .sd-main > *,
+  .sd-body > :global(*) {
+    grid-column: 1;
+    min-width: 0;
+  }
+  .sd-body {
+    display: contents;
+    color: var(--secondary);
+  }
+  .sd-main:has(:global(pre[data-card])) {
+    grid-template-columns: minmax(0, 1fr) 420px;
+  }
+  .sd-body > :global(pre[data-card]),
+  .sd-body > :global(.code-card) {
+    grid-column: 2;
+    grid-row: 1 / span 400;
+    align-self: start;
+    position: sticky;
+    top: calc(var(--sd-bar) + 28px);
+    margin: 0;
+  }
+  .sd-body > :global(pre[data-card]),
+  .sd-body > :global(.code-card > pre) {
+    max-height: calc(100vh - var(--sd-bar) - 56px);
+    overflow: auto;
+    border-radius: 24px;
+    box-shadow:
+      0 2px 4px rgb(var(--shadow-rgb) / 0.06),
+      0 18px 44px rgb(var(--shadow-rgb) / 0.13);
+  }
+  .sd-body > :global(.code-card > pre) {
+    padding-top: 58px;
+    /* The copy button is in the card's bar, not beside the first line. */
+    padding-right: 20px !important;
+  }
+  /* Beside the text the card is narrow, so its long lines wrap instead of running off. */
+  .sd-body > :global(pre[data-card]),
+  .sd-body > :global(.code-card > pre) {
+    padding-inline: 20px;
+    font-size: 12.5px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .sd-body > :global(pre[data-card] code),
+  .sd-body > :global(.code-card > pre code) {
+    font-size: 12.5px;
+  }
+  /* The card's bar: what the code is written in, and the copy button beside it. */
+  .sd-body > :global(.code-card::before) {
+    content: attr(data-lang);
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .sd-more {
+    display: none;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    background: var(--card);
+  }
+  .sd-more summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 52px;
+    padding: 0 18px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+  }
+  .sd-more summary::-webkit-details-marker {
+    display: none;
+  }
+  .sd-more svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: rotate 0.2s;
+  }
+  .sd-more[open] svg {
+    rotate: 180deg;
+  }
+  .sd-more-list {
+    display: flex;
+    flex-direction: column;
+    padding: 0 8px 10px;
+  }
+  .sd-more-list a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sd-more-list a.on {
+    background: var(--page);
+  }
+  .sd-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 6px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(32px, 4.6cqi, 52px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+  }
+  h1.mono {
+    font-weight: 500;
+  }
+  .dates {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  /* The page's sections as a row of chips, where the side list is folded away. */
+  .sd-chips {
+    display: none;
+    gap: 8px;
+    margin-top: 18px;
+    padding-bottom: 4px;
+    overflow-x: auto;
+  }
+  .sd-chips a {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .sd-chips a[aria-current] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+
+  .sd-body > :global(*) {
+    margin: 12px 0 0;
+  }
+  .sd-body > :global(:first-child) {
+    margin-top: 28px;
+  }
+  .sd-body > :global(p:first-child) {
+    max-width: 680px;
+    font-size: 18px;
+  }
+  .sd-body > :global(p),
+  .sd-body > :global(ul),
+  .sd-body > :global(ol) {
+    max-width: 720px;
+  }
+  .sd-body > :global(pre:nth-child(2)),
+  .sd-body > :global(.code-wrap:nth-child(2)) {
+    margin-top: 20px;
+  }
+  .sd-body :global(h2) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 36px 0 0;
+    color: var(--ink);
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    scroll-margin-top: calc(var(--sd-bar) + 24px);
+  }
+  .sd-body :global(h3) {
+    margin: 20px 0 0;
+    color: var(--ink);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    scroll-margin-top: calc(var(--sd-bar) + 24px);
+  }
+  /* A heading's link to itself: there for the keyboard and on hover. */
+  .sd-body :global(h2 .hash) {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: -8px 0;
+    border-radius: 12px;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    opacity: 0;
+    translate: -4px 0;
+    transition:
+      opacity 0.15s,
+      translate 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+      background-color 0.15s,
+      color 0.15s;
+  }
+  .sd-body :global(h2:hover .hash),
+  .sd-body :global(h2 .hash:focus-visible) {
+    opacity: 1;
+    translate: none;
+  }
+  .sd-body :global(h2 .hash:hover) {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .sd-body :global(.code-wrap > pre) {
+    margin: 0;
+  }
+  .sd-body :global(pre) {
+    padding: 18px 22px;
+    border-radius: 20px;
+    background: var(--code-bg);
+    color: var(--on-dark-1);
+    font-size: 13.5px;
+    line-height: 22px;
+    overflow-x: auto;
+  }
+  .sd-body :global(code) {
+    font-family: var(--mono);
+    font-size: 13.5px;
+  }
+  .sd-body :global(blockquote) {
+    max-width: 720px;
+    padding: 16px 20px;
+    border-radius: 18px;
+    background: var(--lime-tint);
+    color: var(--lime-ink);
+    font-size: 15px;
+  }
+  .sd-body :global(blockquote p) {
+    margin: 0;
+  }
+  .sd-body :global(ul),
+  .sd-body :global(ol) {
+    padding: 0 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  /* Options, response members and error codes: a table, drawn as rows on a card. */
+  .sd-body :global(table) {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.05),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    text-align: left;
+    font-size: 15px;
+  }
+  .sd-body :global(th) {
+    padding: 14px 20px 10px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+  }
+  .sd-body :global(td) {
+    padding: 15px 20px;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+    transition: background-color 0.15s;
+  }
+  .sd-body :global(tbody tr:hover td) {
+    background: var(--wash);
+  }
+  .sd-body :global(td:first-child) {
+    color: var(--ink);
+    box-shadow: inset 3px 0 0 transparent;
+    transition:
+      background-color 0.15s,
+      box-shadow 0.2s;
+  }
+  .sd-body :global(tbody tr:hover td:first-child) {
+    box-shadow: inset 3px 0 0 var(--lime);
+  }
+  .sd-body :global(td:first-child code) {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  /* Error codes carry <wbr> after each underscore, so they break only there. */
+  .sd-body :global(td:first-child code.code-name) {
+    white-space: normal;
+    color: var(--lime-text);
+  }
+  .sd-body :global(td:not(:first-child) code) {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--wash);
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .sd-body :global(tbody tr:hover td:not(:first-child) code) {
+    background: var(--card);
+  }
+  .sd-pn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 48px;
+  }
+  .sd-pn a {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    padding: 18px 22px;
+    border-radius: 22px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.05),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .sd-pn a.pn-next {
+    align-items: flex-end;
+  }
+  .pn-k {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .pn-v {
+    font-weight: 700;
+  }
+  .pn-v.mono {
+    font-weight: 500;
+  }
+
+  /* Narrower: the code card goes back to its place in the text. */
+  @container (max-width: 1240px) {
+    .sd-wrap {
+      grid-template-columns: 220px minmax(0, 1fr);
+      column-gap: 28px;
+    }
+    .sd-main:has(:global(pre[data-card])) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .sd-body > :global(pre[data-card]),
+    .sd-body > :global(.code-card) {
+      grid-column: 1;
+      grid-row: auto;
+      position: relative;
+      top: auto;
+      margin: 12px 0 0;
+    }
+    .sd-body > :global(pre[data-card]),
+    .sd-body > :global(.code-card > pre) {
+      max-height: none;
+      padding-inline: 22px !important;
+      font-size: 13.5px;
+      white-space: pre;
+      overflow-wrap: normal;
+    }
+    .sd-body > :global(pre[data-card] code),
+    .sd-body > :global(.code-card > pre code) {
+      font-size: 13.5px;
+    }
+  }
+  /* Narrower still: the side list folds into "Docs menu", and the sections become chips. */
+  @container (max-width: 860px) {
+    .sd {
+      width: 100%;
+      margin-inline: 0;
+    }
+    .sd-wrap {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .sd-side {
+      display: none;
+    }
+    .sd-more {
+      display: block;
+    }
+    .sd-chips {
+      display: flex;
+    }
+    .sd-body :global(h2 .hash) {
+      opacity: 1;
+      translate: none;
+    }
+  }
+  @container (max-width: 560px) {
+    .sd-bar {
+      padding-left: 16px;
+    }
+    .sd-body :global(th),
+    .sd-body :global(td) {
+      padding: 12px 12px;
+    }
+    .sd-body :global(td:first-child code) {
+      font-size: 12.5px;
+    }
+  }
+</style>

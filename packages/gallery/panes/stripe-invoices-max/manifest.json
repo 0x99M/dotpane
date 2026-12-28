@@ -1,0 +1,13 @@
+{
+  "name": "Stripe receivables",
+  "description": "Everything your customers owe on Stripe invoices: ageing buckets, totals per customer, what was collected in the last 30 days, and a reminder button that emails an invoice again.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Invoices write access (write only to send reminders)",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

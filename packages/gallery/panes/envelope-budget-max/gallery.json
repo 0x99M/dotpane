@@ -1,0 +1,26 @@
+{
+  "order": 4805,
+  "plan": "max",
+  "extends": "envelope-budget",
+  "summary": "Envelope budgeting with monthly rollover, moves, a 12-month chart per envelope, goals and CSV.",
+  "tags": ["finance", "budget", "envelopes", "money", "zero-based", "goals", "charts", "csv"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Fill.",
+      "text": "Log income, fill envelopes from Ready to fill (or press Fill to plan), spend from them and move money between envelopes or back. Any date works, so past months can be filled in too."
+    },
+    {
+      "head": "Roll over.",
+      "text": "At month end leftovers carry into the next month. Overspending either carries too or comes out of Ready to fill, or every envelope empties back into it: your choice in the settings."
+    },
+    {
+      "head": "Look back.",
+      "text": "History draws filled and spent for an envelope over 12 months, with what was left at each month end. Goals show how much to fill each month to reach a target by a date."
+    },
+    {
+      "head": "Keep.",
+      "text": "Entries stay in dash.storage, a key per month, for 3 years; older months fold into opening balances. The CSV links show one month or all of them as text to copy, made in your browser."
+    }
+  ]
+}

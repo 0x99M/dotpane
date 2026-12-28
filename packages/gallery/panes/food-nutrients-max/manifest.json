@@ -1,0 +1,34 @@
+{
+  "name": "Nutrient compare",
+  "description": "Compare up to four foods side by side, nutrient by nutrient, and keep a food diary for today with totals against your energy target and a 7-day chart. Data from USDA FoodData Central with your own free api.data.gov key; the diary is kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "foods": {
+      "type": "string[]",
+      "label": "Foods to compare (up to 4)",
+      "default": ["banana raw", "apple raw", "oats", "almonds"]
+    },
+    "grams": {
+      "type": "number",
+      "label": "Amount to compare, in grams",
+      "min": 1,
+      "max": 2000,
+      "default": 100
+    },
+    "kcalTarget": {
+      "type": "number",
+      "label": "Daily energy target in kcal, for the Today tab",
+      "min": 500,
+      "max": 10000,
+      "default": 2000
+    }
+  },
+  "secrets": {
+    "FDC_API_KEY": {
+      "label": "api.data.gov API key (free, for FoodData Central)",
+      "hosts": ["api.nal.usda.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.nal.usda.gov"]
+}

@@ -1,0 +1,35 @@
+<div class="pane">
+  <form id="search" class="search" role="search">
+    <input
+      id="q"
+      type="search"
+      placeholder="Search the Met, e.g. sunflowers"
+      aria-label="Search words"
+    />
+    <select id="dept" aria-label="Department"></select>
+    <button type="submit">Search</button>
+  </form>
+  <div class="body">
+    <div class="frame">
+      <img id="img" alt="" hidden />
+      <p id="msg" class="msg">Loading…</p>
+    </div>
+    <aside>
+      <p id="count" class="small"></p>
+      <h2 id="title">–</h2>
+      <p id="artist"></p>
+      <p id="bio" class="small"></p>
+      <dl id="facts"></dl>
+      <div class="nav">
+        <button id="prev" type="button" aria-label="Previous artwork">‹</button>
+        <button id="fav" type="button" aria-pressed="false">♡ Keep</button>
+        <button id="next" type="button" aria-label="Next artwork">›</button>
+      </div>
+      <a id="link" target="_blank" rel="noopener noreferrer">View at The Met</a>
+    </aside>
+  </div>
+  <section class="favs">
+    <h3 id="favs-title">Favourites</h3>
+    <ul id="favs"></ul>
+  </section>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 408,
+  "plan": "pro",
+  "summary": "The latest release of up to five GitHub repositories, newest first.",
+  "tags": ["github", "devops", "releases"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks GitHub for the latest release of each repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "The newest release comes first. Releases out in the last 3 days are marked New."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the repository, the version tag, the release name and how long ago it was published."
+    }
+  ]
+}

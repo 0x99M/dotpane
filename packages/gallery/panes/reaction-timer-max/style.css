@@ -1,0 +1,278 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 12px;
+  padding: 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.left,
+.right {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.right {
+  overflow: auto;
+}
+
+.pad {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.shape {
+  position: absolute;
+  inset: 12% 12%;
+  width: 76%;
+  height: 76%;
+  fill: currentColor;
+  opacity: 0;
+}
+
+.shape.on {
+  opacity: 1;
+}
+
+.big,
+.small {
+  position: relative;
+  max-width: 100%;
+  text-align: center;
+}
+
+.big {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.small {
+  font-size: 12px;
+}
+
+.shape.on ~ .big,
+.shape.on ~ .small {
+  visibility: hidden;
+}
+
+.idle,
+.done {
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-text, #17191c);
+}
+
+.wait {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.go {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.early {
+  background: #e3f7a8;
+  color: #3f5800;
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid #3f5800;
+  outline-offset: 2px;
+}
+
+.opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.opts label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--dash-muted, #555d6a);
+}
+
+select {
+  min-width: 0;
+  min-height: 28px;
+  padding: 0 4px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.tiles p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+  min-width: 0;
+}
+
+.tiles span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.tiles b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 2px 0 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+.muted {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  min-height: 48px;
+  overflow: visible;
+}
+
+.chart text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+.chart .bar {
+  fill: var(--dash-text, #1a1c1f);
+}
+
+.chart .bar.top {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+  stroke-width: 1;
+}
+
+.chart .slot {
+  fill: var(--dash-bg, #f1f3f5);
+}
+
+.chart .mean {
+  stroke: #3f5800;
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.chart .axis {
+  stroke: var(--dash-border, #d5d9df);
+}
+
+.chart .line {
+  fill: none;
+  stroke: var(--dash-text, #1a1c1f);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.chart .dot {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+  stroke-width: 1;
+}
+
+.legend {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.key {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 3px 0 8px;
+  vertical-align: -1px;
+}
+
+.key.avg {
+  height: 2px;
+  margin-left: 0;
+  vertical-align: 3px;
+  background: var(--dash-text, #1a1c1f);
+}
+
+.key.bst {
+  border: 1px solid #1a1c1f;
+  border-radius: 50%;
+  background: #c9f24d;
+  box-sizing: border-box;
+}
+
+.link {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--dash-muted, #555d6a);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

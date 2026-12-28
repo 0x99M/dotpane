@@ -1,0 +1,37 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Kind">
+      <button type="button" role="tab" id="tab-models" data-kind="models" aria-selected="true">
+        Models
+      </button>
+      <button type="button" role="tab" id="tab-datasets" data-kind="datasets" aria-selected="false">
+        Datasets
+      </button>
+      <button type="button" role="tab" id="tab-spaces" data-kind="spaces" aria-selected="false">
+        Spaces
+      </button>
+    </div>
+    <span id="author"></span>
+  </header>
+  <section class="trend">
+    <div class="big">
+      <strong id="total" data-dash-private>–</strong>
+      <span id="total-label"></span>
+      <span id="delta" class="delta" data-dash-private></span>
+    </div>
+    <svg
+      id="chart"
+      data-dash-private
+      viewBox="0 0 300 50"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="No history yet"
+    >
+      <path id="area" class="area" d=""></path>
+      <polyline id="line" class="line" points=""></polyline>
+    </svg>
+    <p id="since" class="since"></p>
+  </section>
+  <ol id="list" role="tabpanel" aria-labelledby="tab-models"></ol>
+  <p id="note" role="status"></p>
+</div>

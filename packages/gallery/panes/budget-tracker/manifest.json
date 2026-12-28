@@ -1,0 +1,23 @@
+{
+  "name": "Budget",
+  "description": "A monthly budget: add what you spend with a category and see what is left for the month and per day. Kept in pane storage; no network.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "budget": {
+      "type": "number",
+      "label": "Monthly budget",
+      "default": 2000,
+      "min": 0
+    },
+    "currency": {
+      "type": "string",
+      "label": "Currency (ISO code, such as USD)",
+      "default": "USD"
+    },
+    "categories": {
+      "type": "string[]",
+      "label": "Categories",
+      "default": ["Groceries", "Rent", "Transport", "Eating out", "Shopping", "Fun", "Other"]
+    }
+  }
+}

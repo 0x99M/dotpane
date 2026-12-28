@@ -1,0 +1,26 @@
+{
+  "order": 21,
+  "plan": "max",
+  "extends": "pixel-pad",
+  "summary": "Bigger grids, 16 colours, a fill bucket, mirror drawing, undo and up to 12 drawings.",
+  "tags": ["fun", "drawing", "pixel-art"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "The pane reads its list of drawings from dash.storage, then each drawing: its size and a string with a character for each cell."
+    },
+    {
+      "head": "Draw.",
+      "text": "Pen, fill and eraser work with a pointer, or with the arrow keys and Space. Mirror paints the other half too, and Ctrl+Z and Ctrl+Y undo and redo."
+    },
+    {
+      "head": "Switch.",
+      "text": "Each drawing has its own size, 16, 24 or 32 cells square, and its own undo history while the pane is open. Pick one from the strip below the grid."
+    },
+    {
+      "head": "Save.",
+      "text": "Changes are saved a second after the last one and never more than once in three seconds, well under 60 writes a minute and 256 KB."
+    }
+  ]
+}

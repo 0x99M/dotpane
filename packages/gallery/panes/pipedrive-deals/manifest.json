@@ -1,0 +1,20 @@
+{
+  "name": "Pipedrive deals",
+  "description": "The open deals in a Pipedrive pipeline, stage by stage: how many deals each stage holds and what they are worth.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline name or ID (empty for your first pipeline)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "PIPEDRIVE_TOKEN": {
+      "label": "Pipedrive personal API token",
+      "hosts": ["api.pipedrive.com"],
+      "required": true
+    }
+  },
+  "network": ["api.pipedrive.com"]
+}

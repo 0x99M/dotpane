@@ -1,0 +1,23 @@
+{
+  "name": "Cloudflare week",
+  "description": "Seven days of a Cloudflare zone: requests, visitors and threats per day as charts, the cache hit ratio, bandwidth, and the top countries with the threats from each.",
+  "size": {
+    "default": [7, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "zone": {
+      "type": "string",
+      "label": "Domain, such as example.com (empty: your first zone)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CLOUDFLARE_TOKEN": {
+      "label": "Cloudflare API token with Zone Read and Analytics Read",
+      "hosts": ["api.cloudflare.com"],
+      "required": true
+    }
+  },
+  "network": ["api.cloudflare.com"]
+}

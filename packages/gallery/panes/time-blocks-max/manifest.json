@@ -1,0 +1,32 @@
+{
+  "name": "Time block studio",
+  "description": "Time blocking for any day: a timeline with a now line, blocks you can edit, your own kinds, saved day templates you apply in one press, and hours by kind for the day and the week. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "kinds": {
+      "type": "string[]",
+      "label": "Kinds of block (up to 8)",
+      "default": ["Focus", "Meeting", "Admin", "Break", "Personal"]
+    },
+    "dayStart": {
+      "type": "number",
+      "label": "Day starts at (hour)",
+      "min": 0,
+      "max": 22,
+      "default": 7
+    },
+    "dayEnd": {
+      "type": "number",
+      "label": "Day ends at (hour)",
+      "min": 2,
+      "max": 24,
+      "default": 21
+    },
+    "clock": {
+      "type": "select",
+      "label": "Clock",
+      "options": ["24-hour", "12-hour"],
+      "default": "24-hour"
+    }
+  }
+}

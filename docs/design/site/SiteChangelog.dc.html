@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Changelog page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+@container (max-width: 700px){
+.sc-entry{flex-direction:column!important;gap:10px!important}
+.sc-when{flex:none!important;position:static!important}
+}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:48px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 64px">
+<dc-import name="SiteNav" hint-size="100%,88px"></dc-import>
+
+<main style="display: flex; flex-direction: column; gap: 40px; max-width: 920px">
+<header><h1 style="margin: 0; font-size: clamp(36px, 5.6cqi, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.02">Changelog</h1><p style="margin: 10px 0 0; max-width: 560px; font-size: 18px; color: #3d434d">What changed in Dotpane, newest first.</p></header>
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<sc-for list="{{entries}}" as="e" hint-placeholder-count="3"><article class="sc-entry" style="display: flex; align-items: flex-start; gap: 32px">
+<div class="sc-when" style="flex: 0 0 170px; position: sticky; top: 20px; padding-top: 26px"><div style="font-size: 22px; font-weight: 800; letter-spacing: -0.02em">{{e.version}}</div><time style="font-size: 14.5px; color: #5b6270">{{e.date}}</time></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 26px 30px; border-radius: 28px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h2 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15">{{e.title}}</h2>
+<p style="margin: 0; color: #3d434d">{{e.text}}</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{e.items}}" as="i" hint-placeholder-count="4"><li style="display: flex; align-items: baseline; gap: 12px"><span style="flex: 0 0 76px; padding: 2px 0; border-radius: 999px; background: {{i.bg}}; font-size: 12px; font-weight: 700; text-align: center">{{i.kind}}</span><span>{{i.text}}</span></li></sc-for>
+</ul>
+</div>
+</article></sc-for>
+</div>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const bg = { Added: '#e3f7a8', Changed: '#d5e3ff', Fixed: '#eceef1' };
+    const entry = (version, date, title, text, items) => ({
+      version: version, date: date, title: title, text: text,
+      items: items.map((i) => ({ kind: i[0], bg: bg[i[0]], text: i[1] })),
+    });
+    return {
+      entries: [
+        entry('1.0', '12 January 2027', 'Open to everyone, with a 14-day trial', 'Dotpane no longer needs an invite. Everyone starts with a 14-day free trial.', [
+          ['Added', 'A 14-day free trial, with no card needed.'],
+          ['Added', 'Sign up without an invite.'],
+          ['Added', 'The Pro plan, with monthly and yearly billing.'],
+          ['Added', 'A Billing section in Account to change or cancel the plan.'],
+          ['Changed', 'The Usage page shows your plan’s limits.'],
+        ]),
+        entry('0.9', '8 December 2026', 'A new look', 'The whole app moved to the grey, white and lime design, and works on a phone.', [
+          ['Changed', 'Canvas, editor, secrets and usage screens redrawn.'],
+          ['Added', 'Canvases stack into one column on small screens.'],
+          ['Fixed', 'Long pane names no longer push the edit button off screen.'],
+        ]),
+        entry('0.8', '11 November 2026', 'Private beta', 'The first version people outside the project could use.', [
+          ['Added', 'Canvases with a 12-column dotted grid.'],
+          ['Added', 'The pane editor with a live preview and a console.'],
+          ['Added', 'The secrets vault, and secrets bound to panes.'],
+          ['Added', 'The Usage page with this month’s API calls.'],
+        ]),
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

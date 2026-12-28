@@ -1,0 +1,152 @@
+{
+  "responses": [
+    {
+      "match": ["api.northflank.com/v1/projects/shop/services"],
+      "json": {
+        "data": {
+          "services": [
+            {
+              "id": "api",
+              "uid": "68f0aa1b9c4e2d7f11a3c401",
+              "appId": "/acme/shop/api",
+              "projectId": "shop",
+              "stageId": "",
+              "name": "api",
+              "description": "Public REST API",
+              "tags": ["backend"],
+              "serviceType": "combined",
+              "disabledCI": false,
+              "disabledCD": false,
+              "status": {
+                "build": {
+                  "status": "SUCCESS",
+                  "lastTransitionTime": "__AGO_2h__"
+                },
+                "deployment": {
+                  "status": "COMPLETED",
+                  "lastTransitionTime": "__AGO_2h__"
+                }
+              }
+            },
+            {
+              "id": "worker",
+              "uid": "68f0aa1b9c4e2d7f11a3c402",
+              "appId": "/acme/shop/worker",
+              "projectId": "shop",
+              "stageId": "",
+              "name": "worker",
+              "description": "",
+              "tags": ["backend"],
+              "serviceType": "combined",
+              "disabledCI": false,
+              "disabledCD": false,
+              "status": {
+                "build": {
+                  "status": "FAILURE",
+                  "lastTransitionTime": "__AGO_25m__"
+                },
+                "deployment": {
+                  "status": "COMPLETED",
+                  "lastTransitionTime": "__AGO_1d__"
+                }
+              }
+            },
+            {
+              "id": "web",
+              "uid": "68f0aa1b9c4e2d7f11a3c403",
+              "appId": "/acme/shop/web",
+              "projectId": "shop",
+              "stageId": "",
+              "name": "web",
+              "description": "",
+              "tags": ["frontend"],
+              "serviceType": "combined",
+              "disabledCI": false,
+              "disabledCD": false,
+              "status": {
+                "build": {
+                  "status": "BUILDING",
+                  "lastTransitionTime": "__AGO_3m__"
+                },
+                "deployment": {
+                  "status": "COMPLETED",
+                  "lastTransitionTime": "__AGO_6h__"
+                }
+              }
+            },
+            {
+              "id": "redis-proxy",
+              "uid": "68f0aa1b9c4e2d7f11a3c404",
+              "appId": "/acme/shop/redis-proxy",
+              "projectId": "shop",
+              "stageId": "",
+              "name": "redis-proxy",
+              "description": "",
+              "tags": [],
+              "serviceType": "deployment",
+              "disabledCI": false,
+              "disabledCD": false,
+              "status": {
+                "deployment": {
+                  "status": "IN_PROGRESS",
+                  "lastTransitionTime": "__AGO_1m__",
+                  "reason": "SCALING"
+                }
+              }
+            },
+            {
+              "id": "image-builder",
+              "uid": "68f0aa1b9c4e2d7f11a3c405",
+              "appId": "/acme/shop/image-builder",
+              "projectId": "shop",
+              "stageId": "",
+              "name": "image-builder",
+              "description": "",
+              "tags": [],
+              "serviceType": "build",
+              "disabledCI": true,
+              "disabledCD": false,
+              "status": {
+                "build": {
+                  "status": "SUCCESS",
+                  "lastTransitionTime": "__AGO_3d__"
+                }
+              }
+            }
+          ]
+        },
+        "pagination": {
+          "hasNextPage": false,
+          "count": 5
+        }
+      }
+    },
+    {
+      "match": ["api.northflank.com/v1/projects?per_page=100"],
+      "json": {
+        "data": {
+          "projects": [
+            {
+              "id": "shop",
+              "uid": "68f0aa1b9c4e2d7f11a3b402",
+              "lifecycleStatus": "active",
+              "name": "Shop",
+              "description": "Store front and API"
+            },
+            {
+              "id": "internal-tools",
+              "uid": "68f0aa1b9c4e2d7f11a3b403",
+              "lifecycleStatus": "active",
+              "name": "Internal tools",
+              "description": ""
+            }
+          ]
+        },
+        "pagination": {
+          "hasNextPage": false,
+          "count": 2
+        }
+      }
+    }
+  ]
+}

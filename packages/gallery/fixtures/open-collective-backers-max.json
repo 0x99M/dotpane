@@ -1,0 +1,239 @@
+{
+  "props": {
+    "view": "Income"
+  },
+  "responses": [
+    {
+      "match": ["api.opencollective.com/graphql/v2"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "account": {
+            "name": "Babel",
+            "slug": "babel",
+            "imageUrl": "https://images.opencollective.com/babel/3787879/logo.png",
+            "currency": "USD",
+            "totalFinancialContributors": 1262,
+            "tiers": {
+              "nodes": [
+                {
+                  "id": "3k3z8arx-veymko60-kmpgl5nb-j9w704dv",
+                  "name": "Backers",
+                  "amount": {
+                    "valueInCents": 500,
+                    "currency": "USD"
+                  },
+                  "frequency": "MONTHLY"
+                },
+                {
+                  "id": "rdgm9bnk-80437xqr-7mpvzeol-jdayw5re",
+                  "name": "Bronze Sponsors",
+                  "amount": {
+                    "valueInCents": 10000,
+                    "currency": "USD"
+                  },
+                  "frequency": "MONTHLY"
+                },
+                {
+                  "id": "bvrgbk35-7l4x96en-vk6omewa-0jdyzn83",
+                  "name": "Silver Sponsors",
+                  "amount": {
+                    "valueInCents": 50000,
+                    "currency": "USD"
+                  },
+                  "frequency": "MONTHLY"
+                },
+                {
+                  "id": "53kzxy4v-07wlr6me-lmqmj9no-8agdbe57",
+                  "name": "Base Support Sponsor",
+                  "amount": {
+                    "valueInCents": 2400000,
+                    "currency": "USD"
+                  },
+                  "frequency": "YEARLY"
+                }
+              ]
+            },
+            "stats": {
+              "balance": {
+                "valueInCents": 19435749,
+                "currency": "USD"
+              },
+              "totalAmountReceived": {
+                "valueInCents": 22003922,
+                "currency": "USD"
+              },
+              "totalAmountSpent": {
+                "valueInCents": -10593420,
+                "currency": "USD"
+              },
+              "totalAmountReceivedTimeSeries": {
+                "nodes": [
+                  {
+                    "date": "__AGO_0d__",
+                    "amount": {
+                      "valueInCents": 218715,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_32d__",
+                    "amount": {
+                      "valueInCents": 700100,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_62d__",
+                    "amount": {
+                      "valueInCents": 249700,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_92d__",
+                    "amount": {
+                      "valueInCents": 437607,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_122d__",
+                    "amount": {
+                      "valueInCents": 2616800,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_152d__",
+                    "amount": {
+                      "valueInCents": 1804568,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_182d__",
+                    "amount": {
+                      "valueInCents": 286780,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_212d__",
+                    "amount": {
+                      "valueInCents": 4970227,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_242d__",
+                    "amount": {
+                      "valueInCents": 277343,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_272d__",
+                    "amount": {
+                      "valueInCents": 2670969,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_302d__",
+                    "amount": {
+                      "valueInCents": 3098493,
+                      "currency": "USD"
+                    }
+                  },
+                  {
+                    "date": "__AGO_332d__",
+                    "amount": {
+                      "valueInCents": 4672620,
+                      "currency": "USD"
+                    }
+                  }
+                ]
+              }
+            },
+            "members": {
+              "totalCount": 1308,
+              "nodes": [
+                {
+                  "since": "__AGO_3h__",
+                  "tier": null,
+                  "totalDonations": {
+                    "valueInCents": 500,
+                    "currency": "USD"
+                  },
+                  "account": {
+                    "name": "Robin Lane",
+                    "slug": "guest-f6d3b741",
+                    "imageUrl": "https://images.opencollective.com/guest-f6d3b741/avatar.png"
+                  }
+                },
+                {
+                  "since": "__AGO_11d__",
+                  "tier": {
+                    "name": "Bronze Sponsors"
+                  },
+                  "totalDonations": {
+                    "valueInCents": 120000,
+                    "currency": "USD"
+                  },
+                  "account": {
+                    "name": "Example Corp",
+                    "slug": "example-corp",
+                    "imageUrl": "https://images.opencollective.com/example-corp/logo.png"
+                  }
+                },
+                {
+                  "since": "__AGO_40d__",
+                  "tier": {
+                    "name": "Backers"
+                  },
+                  "totalDonations": {
+                    "valueInCents": 6000,
+                    "currency": "USD"
+                  },
+                  "account": {
+                    "name": "Sam Park",
+                    "slug": "sam-park",
+                    "imageUrl": null
+                  }
+                }
+              ]
+            }
+          },
+          "expenses": {
+            "totalCount": 297,
+            "nodes": [
+              {
+                "id": "ex_kI2i4QY68myCpi7HNy15p",
+                "description": "Development and support (October)",
+                "createdAt": "__AGO_14d__",
+                "status": "PENDING",
+                "amount": 660000,
+                "currency": "USD",
+                "payee": {
+                  "name": "Robin Lane"
+                }
+              },
+              {
+                "id": "ex_QJQMeZzVbZjhAX2V1aghg",
+                "description": "Engineering support (September)",
+                "createdAt": "__AGO_38d__",
+                "status": "PAID",
+                "amount": 235000,
+                "currency": "USD",
+                "payee": {
+                  "name": "Sam Park"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

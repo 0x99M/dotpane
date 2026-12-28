@@ -1,0 +1,76 @@
+<div class="pane">
+  <form id="inputs" class="inputs" aria-label="Loan">
+    <label>Amount <input id="amount" data-dash-private type="text" inputmode="decimal" /></label>
+    <label>Rate % a year <input id="rate" type="number" min="0" max="100" step="0.05" /></label>
+    <label>Years <input id="years" type="number" min="1" max="50" step="1" /></label>
+    <label
+      >Extra each month <input id="extra" data-dash-private type="text" inputmode="decimal"
+    /></label>
+  </form>
+  <p id="error" class="error" hidden></p>
+  <div class="cards">
+    <div><span>Monthly payment</span><b id="monthly" data-dash-private></b></div>
+    <div><span>Total interest</span><b id="interest" data-dash-private></b></div>
+    <div><span>Paid off</span><b id="payoff" data-dash-private></b></div>
+    <div class="save"><span>Extra payments save</span><b id="saving" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="chart">Balance</button>
+    <button type="button" role="tab" data-tab="table">Schedule</button>
+    <button type="button" role="tab" data-tab="compare">Compare</button>
+  </div>
+  <section id="panel-chart" class="panel">
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span>Now</span><span id="axis-mid"></span><span id="axis-end"></span></div>
+    <p class="legend">
+      <span><i class="key base"></i>Balance</span>
+      <span><i class="key fast"></i>With extra payments</span>
+    </p>
+  </section>
+  <section id="panel-table" class="panel" hidden>
+    <label class="by"><input id="monthly-rows" type="checkbox" /> Show every month</label>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th id="period-head">Year</th>
+            <th>Interest</th>
+            <th>Principal</th>
+            <th>Balance</th>
+          </tr>
+        </thead>
+        <tbody id="rows" data-dash-private></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="panel-compare" class="panel" hidden>
+    <form id="b-inputs" class="inputs" aria-label="Second loan">
+      <label
+        >Loan B amount <input id="b-amount" data-dash-private type="text" inputmode="decimal"
+      /></label>
+      <label>Rate % <input id="b-rate" type="number" min="0" max="100" step="0.05" /></label>
+      <label>Years <input id="b-years" type="number" min="1" max="50" step="1" /></label>
+    </form>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Loan A</th>
+            <th>Loan B</th>
+            <th>B − A</th>
+          </tr>
+        </thead>
+        <tbody id="compare" data-dash-private></tbody>
+      </table>
+    </div>
+    <p id="verdict" class="verdict" data-dash-private></p>
+  </section>
+</div>

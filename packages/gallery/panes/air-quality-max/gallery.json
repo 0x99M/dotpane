@@ -1,0 +1,26 @@
+{
+  "order": 1007,
+  "plan": "max",
+  "extends": "air-quality",
+  "summary": "Every pollutant at a station near you, a 7-day PM2.5 chart and the nearby stations to switch between.",
+  "tags": ["air-quality", "weather", "health", "environment", "openaq", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Once a day the pane asks OpenAQ for the stations within the radius of your latitude and longitude, nearest first, with your free OpenAQ key."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes it reads the chosen station's latest values for every pollutant it measures, and rates PM2.5 on the US EPA air quality index."
+    },
+    {
+      "head": "Chart.",
+      "text": "OpenAQ's daily averages draw the last 7 days of PM2.5 as bars in their index colour, with each day's low-to-high range and the 9 µg/m³ line."
+    },
+    {
+      "head": "Switch.",
+      "text": "Click any station in the list to watch it instead; the choice is kept in pane storage."
+    }
+  ]
+}

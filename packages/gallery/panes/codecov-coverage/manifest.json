@@ -1,0 +1,31 @@
+{
+  "name": "Code coverage",
+  "description": "The test coverage of a repository on Codecov: the percentage, how many lines are covered, partly covered and missed, and when it last changed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "service": {
+      "type": "select",
+      "label": "Code host",
+      "options": ["github", "gitlab", "bitbucket"],
+      "default": "github"
+    },
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repo)",
+      "default": "pandas-dev/pandas"
+    },
+    "branch": {
+      "type": "string",
+      "label": "Branch (empty for the default branch)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CODECOV_TOKEN": {
+      "label": "Codecov API access token (Settings → Access)",
+      "hosts": ["api.codecov.io"],
+      "required": true
+    }
+  },
+  "network": ["api.codecov.io"]
+}

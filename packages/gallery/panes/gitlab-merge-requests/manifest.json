@@ -1,0 +1,20 @@
+{
+  "name": "Merge requests",
+  "description": "The open merge requests of a GitLab.com project, the longest waiting first, with their author, target branch and whether they are drafts or have conflicts.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project path (group/project) or ID",
+      "default": "gitlab-org/cli"
+    }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the read_api scope",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

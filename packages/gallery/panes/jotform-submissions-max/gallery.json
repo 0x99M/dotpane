@@ -1,0 +1,26 @@
+{
+  "order": 3513,
+  "plan": "max",
+  "extends": "jotform-submissions",
+  "summary": "Every Jotform form at once: unread counts, a 30-day chart, and an inbox to mark read or flag.",
+  "tags": ["jotform", "forms", "submissions", "analytics"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane makes two calls: your form list with its unread counts, and up to 1,000 submissions from the last 30 days."
+    },
+    {
+      "head": "Rank.",
+      "text": "Forms ranks your forms by submissions in the last 30 days, with their totals, unread counts and last submission."
+    },
+    {
+      "head": "Chart.",
+      "text": "30 days draws submissions per day across all forms and names the busiest day."
+    },
+    {
+      "head": "Triage.",
+      "text": "Inbox lists the 40 newest submissions; Mark read and Flag change them in Jotform straight away."
+    }
+  ]
+}

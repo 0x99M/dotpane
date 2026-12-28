@@ -1,0 +1,14 @@
+{
+  "name": "Poem of the day",
+  "description": "A new public-domain poem every day from PoetryDB: a short one or a sonnet, with its poet. No key needed.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "props": {
+    "length": {
+      "type": "select",
+      "label": "Poem length",
+      "options": ["Short (4 to 24 lines)", "Sonnet (14 lines)"],
+      "default": "Short (4 to 24 lines)"
+    }
+  },
+  "network": ["poetrydb.org"]
+}

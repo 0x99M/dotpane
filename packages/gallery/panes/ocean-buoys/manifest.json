@@ -1,0 +1,24 @@
+{
+  "name": "Ocean buoy",
+  "description": "The latest waves and wind at a NOAA National Data Buoy Center station: wave height, period and direction, wind speed, gusts and direction, and the water temperature. No key needed.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "NDBC station ID (find it on ndbc.noaa.gov)",
+      "default": "46026"
+    },
+    "name": {
+      "type": "string",
+      "label": "Name to show (optional)",
+      "default": "San Francisco"
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["US (ft, kt, °F)", "Metric (m, m/s, °C)"],
+      "default": "US (ft, kt, °F)"
+    }
+  },
+  "network": ["www.ndbc.noaa.gov"]
+}

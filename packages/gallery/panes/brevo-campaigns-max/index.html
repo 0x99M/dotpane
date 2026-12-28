@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <span>Brevo audience</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Contacts</span
+      ><span id="contacts" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">New · 30 days</span
+      ><span id="new30" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg open · 20 sent</span
+      ><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg click · 20 sent</span
+      ><span id="click" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Campaigns" aria-selected="true">Campaigns</button>
+    <button type="button" role="tab" id="tab-Lists" aria-selected="false">Lists</button>
+    <button type="button" role="tab" id="tab-Growth" aria-selected="false">Growth</button>
+  </div>
+  <section id="growth" class="view growth" hidden>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="New contacts"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div id="glabels" class="glabels"></div>
+  </section>
+  <ul id="list" data-dash-private class="list view"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,26 @@
+{
+  "order": 1903,
+  "plan": "max",
+  "extends": "river-levels",
+  "summary": "Several river gauges with flood categories and a 7-day chart marked with flood stages.",
+  "tags": ["rivers", "water", "floods", "usgs", "noaa", "science"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes one call to the USGS Water Data API brings the latest gauge height and flow of all your sites, with your free key as a placeholder."
+    },
+    {
+      "head": "Flood marks.",
+      "text": "For each site the pane reads the action, minor, moderate and major flood stages from the National Weather Service's public gauge data once, and colours each site by where its river stands."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a site to see 7 days of gauge height with the flood stages drawn across, or switch the chart to flow."
+    },
+    {
+      "head": "Keep.",
+      "text": "The chosen site and chart are kept in the pane's storage."
+    }
+  ]
+}

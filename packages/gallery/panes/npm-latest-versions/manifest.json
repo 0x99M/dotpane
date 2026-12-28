@@ -1,0 +1,13 @@
+{
+  "name": "npm release watch",
+  "description": "The latest published version of each npm package on your list, how long ago it came out, and a New mark on every package that released since you last looked. Uses npm's public registry; no key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "packages": {
+      "type": "string[]",
+      "label": "npm packages (up to 10)",
+      "default": ["react", "typescript", "vite", "next", "eslint", "@types/node"]
+    }
+  },
+  "network": ["registry.npmjs.org"]
+}

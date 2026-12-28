@@ -1,0 +1,14 @@
+{
+  "name": "Memory match",
+  "description": "Flip cards two at a time and find all eight pairs on a 4 × 4 board in as few moves as you can. Your best score is kept.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "deck": {
+      "type": "select",
+      "label": "Card pictures",
+      "options": ["Fruit", "Animals", "Space"],
+      "default": "Fruit"
+    }
+  },
+  "network": []
+}

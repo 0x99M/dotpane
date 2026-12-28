@@ -1,0 +1,22 @@
+{
+  "order": 4521,
+  "plan": "max",
+  "extends": "bike-share-docks",
+  "summary": "Your bike-share stations with a 24-hour history, the nearest alternatives and a dot map around them.",
+  "tags": ["bike-share", "cycling", "gbfs", "citi-bike", "travel", "commute", "map"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the live station status from your system's open GBFS feed. No key needed."
+    },
+    {
+      "head": "Remember.",
+      "text": "Each refresh adds your stations' bikes and docks to a 24-hour history kept in the pane, drawn as a small line under each one."
+    },
+    {
+      "head": "Alternatives.",
+      "text": "When a station runs low on bikes or docks, the pane names the nearest one that has some, and the map shows every station around, coloured by bikes."
+    }
+  ]
+}

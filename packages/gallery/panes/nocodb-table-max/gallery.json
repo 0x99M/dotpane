@@ -1,0 +1,22 @@
+{
+  "order": 3709,
+  "plan": "max",
+  "extends": "nocodb-table",
+  "summary": "A NocoDB Cloud table with a view switcher, search and paging, plus a form to add records.",
+  "tags": ["nocodb", "database", "no-code", "table", "forms"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Columns.",
+      "text": "When the pane starts or its settings change, it reads the table's columns and views from NocoDB Cloud's API, with your API token as a placeholder."
+    },
+    {
+      "head": "Browse.",
+      "text": "Pick any grid, kanban, gallery or calendar view; the pane shows 50 records at a time through that view's filters and sorts, refreshed every 10 minutes."
+    },
+    {
+      "head": "Add.",
+      "text": "The Add record tab builds a form from the text, number, date, checkbox and single select columns and creates the record in NocoDB."
+    }
+  ]
+}

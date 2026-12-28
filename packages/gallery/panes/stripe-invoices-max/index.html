@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <span>Stripe receivables</span>
+    <span id="mode"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Owed</span><span id="owed" data-dash-private class="value">–</span>
+      <span id="owed-n" data-dash-private class="label"></span>
+    </div>
+    <div id="late-tile" class="tile">
+      <span class="label">Overdue</span><span id="late" data-dash-private class="value">–</span>
+      <span id="late-n" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Collected · 30 days</span
+      ><span id="paid" data-dash-private class="value">–</span>
+      <span id="paid-n" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Days to get paid</span
+      ><span id="dso" data-dash-private class="value">–</span>
+      <span class="label">average, last 30 days</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-ageing" aria-selected="true">Ageing</button>
+    <button type="button" role="tab" id="tab-customers" aria-selected="false">Customers</button>
+    <button type="button" role="tab" id="tab-invoices" aria-selected="false">Invoices</button>
+  </div>
+  <ol id="list" class="list" role="tabpanel" aria-labelledby="tab-ageing"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

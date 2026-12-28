@@ -1,0 +1,12 @@
+{
+  "name": "Mood calendar",
+  "description": "A 90-day mood calendar with tags and notes on each day, the average mood by weekday, and how your mood goes with each tag. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "tags": {
+      "type": "string[]",
+      "label": "Tags to put on a day (up to 12)",
+      "default": ["work", "exercise", "friends", "family", "slept well", "stress", "outdoors"]
+    }
+  }
+}

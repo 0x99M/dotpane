@@ -1,0 +1,20 @@
+{
+  "order": 4308,
+  "summary": "Look up a DOI in Crossref: title, authors, journal, date and citation count.",
+  "tags": ["science", "research", "doi", "crossref", "citations"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Type or paste a DOI, or a doi.org link, in the box. The last one you looked up is kept in the pane's storage; the DOI in settings is the starting one."
+    },
+    {
+      "head": "Ask.",
+      "text": "The pane asks Crossref's free REST API for the work's record, and again every 6 hours so the citation count stays current. No key is needed."
+    },
+    {
+      "head": "Show.",
+      "text": "You see the title, authors, journal, volume and pages, date, publisher, citations and reference count. Open takes you to the work through doi.org."
+    }
+  ]
+}

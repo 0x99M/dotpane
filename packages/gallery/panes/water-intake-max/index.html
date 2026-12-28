@@ -1,0 +1,27 @@
+<div class="pane">
+  <section class="today" aria-label="Today">
+    <div class="total" aria-live="polite">
+      <span id="total">0 L</span>
+      <span id="goal">of 2 L</span>
+    </div>
+    <div
+      class="bar"
+      role="progressbar"
+      aria-label="Today against the goal"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <span id="fill"></span>
+    </div>
+    <p id="next" class="next"></p>
+    <div id="cups" class="cups"></div>
+    <ol id="log" class="log" aria-label="Today's drinks"></ol>
+  </section>
+  <section class="history" aria-label="Last 30 days">
+    <header>
+      <span>Last 30 days</span>
+      <span id="summary"></span>
+    </header>
+    <svg id="chart" role="img" aria-label="Water per day"></svg>
+  </section>
+</div>

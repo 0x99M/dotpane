@@ -1,0 +1,21 @@
+{
+  "order": 2016,
+  "plan": "pro",
+  "summary": "A new open-access highlight from The Met every day, with artist, date and medium.",
+  "tags": ["art", "museum", "met", "culture", "daily"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Once a day the pane asks The Met's collection API for highlights with images, at a place in the list picked by the date. No key is needed."
+    },
+    {
+      "head": "Check.",
+      "text": "It shows the first one in the public domain (Open Access, CC0) and keeps the pick in the pane's storage until tomorrow."
+    },
+    {
+      "head": "Show.",
+      "text": "The picture with its title, artist, date and medium, and a link to the object's page at The Met."
+    }
+  ]
+}

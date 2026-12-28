@@ -1,0 +1,22 @@
+{
+  "order": 2118,
+  "plan": "pro",
+  "summary": "This month's Lunch Money spending by category, with each one's share of the total.",
+  "note": "Lunch Money allows 100 calls a minute from one address, shared by every Dotpane user of these panes.",
+  "tags": ["lunch-money", "budget", "personal-finance", "spending", "money"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Lunch Money's v2 API for this month's summary, with your access token as a placeholder the server fills in."
+    },
+    {
+      "head": "Name.",
+      "text": "Category names and your primary currency are read once a day and kept in dash.storage, so most refreshes are a single call."
+    },
+    {
+      "head": "Rank.",
+      "text": "Spending per category (one-off plus recurring) is ranked with a bar for its share; income and categories excluded from totals are left out."
+    }
+  ]
+}

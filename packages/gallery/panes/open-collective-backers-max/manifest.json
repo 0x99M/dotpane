@@ -1,0 +1,26 @@
+{
+  "name": "Open Collective funds",
+  "description": "An Open Collective's money in depth: income per month for a year, balance, received and spent, the newest backers with their tier and lifetime giving, the tiers on offer and the latest expenses.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "collective": {
+      "type": "string",
+      "label": "Collective (the slug in opencollective.com/…)",
+      "default": "babel"
+    },
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Income", "Backers", "Tiers", "Expenses"],
+      "default": "Income"
+    }
+  },
+  "secrets": {
+    "OPENCOLLECTIVE_TOKEN": {
+      "label": "Open Collective personal token",
+      "hosts": ["api.opencollective.com"],
+      "required": true
+    }
+  },
+  "network": ["api.opencollective.com"]
+}

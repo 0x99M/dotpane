@@ -1,0 +1,22 @@
+{
+  "name": "Volcano alerts",
+  "description": "US volcanoes above normal right now, from the USGS Volcano Hazards Program: aviation colour code, alert level, observatory and when the last notice went out. No key needed.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "observatory": {
+      "type": "select",
+      "label": "Observatory",
+      "options": [
+        "All",
+        "Alaska (AVO)",
+        "Hawaii (HVO)",
+        "Cascades (CVO)",
+        "California (CalVO)",
+        "Yellowstone (YVO)",
+        "Northern Mariana Islands"
+      ],
+      "default": "All"
+    }
+  },
+  "network": ["volcanoes.usgs.gov"]
+}

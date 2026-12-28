@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <span>Postmark · last 30 days</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Sent</span><span id="sent" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Bounce rate</span
+      ><span id="bounce" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Spam rate</span><span id="spam" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Hard · soft bounces</span
+      ><span id="hardsoft" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Streams" aria-selected="true">Streams</button>
+    <button type="button" role="tab" id="tab-Daily" aria-selected="false">Daily</button>
+    <button type="button" role="tab" id="tab-Bounces" aria-selected="false">Bounces</button>
+  </div>
+  <section id="daily" class="view chart" hidden>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Emails sent per day"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div class="labels">
+      <span id="from"></span><span id="peak" data-dash-private></span><span>Today</span>
+    </div>
+  </section>
+  <ul id="list" data-dash-private class="list view"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

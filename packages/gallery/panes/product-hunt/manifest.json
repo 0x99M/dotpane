@@ -1,0 +1,22 @@
+{
+  "name": "Product Hunt today",
+  "description": "Today's top products on Product Hunt, ranked, with votes and comments, using your own Product Hunt developer token.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": {
+      "type": "number",
+      "label": "Number of products (5 to 20)",
+      "default": 10,
+      "min": 5,
+      "max": 20
+    }
+  },
+  "secrets": {
+    "PRODUCT_HUNT_TOKEN": {
+      "label": "Product Hunt developer token (api.producthunt.com/v2/oauth/applications)",
+      "hosts": ["api.producthunt.com"],
+      "required": true
+    }
+  },
+  "network": ["api.producthunt.com"]
+}

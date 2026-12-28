@@ -1,0 +1,20 @@
+{
+  "order": 1110,
+  "summary": "A Chess.com player's ratings in rapid, blitz, bullet and daily, with records.",
+  "tags": ["chess", "games", "fun"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Chess.com's public API for the player's profile and stats, one call after the other. No key is needed, and answers are cached for 30 minutes."
+    },
+    {
+      "head": "Show.",
+      "text": "Each time control gets its current rating, the best rating ever, and the wins, losses and draws."
+    },
+    {
+      "head": "Extras.",
+      "text": "The puzzle high score and FIDE rating are shown when the player has them."
+    }
+  ]
+}

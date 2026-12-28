@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <div class="head">
+      <p id="area" class="area">Euro area</p>
+      <p class="figures">
+        <span id="rate" class="big">–</span>
+        <span id="month" class="muted">Loading Eurostat…</span>
+      </p>
+      <p id="core" class="muted"></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-view="trend" aria-selected="true">Trend</button>
+      <button type="button" role="tab" data-view="countries" aria-selected="false">
+        Countries
+      </button>
+      <button type="button" role="tab" data-view="categories" aria-selected="false">
+        Categories
+      </button>
+    </div>
+  </header>
+  <section id="trend" class="view" role="tabpanel" aria-label="Trend">
+    <p class="legend">
+      <span class="key headline"></span> Headline <span class="key core"></span> Core
+      <span class="key target"></span> 2 % <span id="stats" class="muted"></span>
+    </p>
+    <div id="plot" class="plot">
+      <svg id="chart" role="img" aria-label="Annual inflation over time"></svg>
+    </div>
+  </section>
+  <section id="countries" class="view" role="tabpanel" aria-label="Countries" hidden>
+    <p class="muted">Newest annual rate per country. Pick one to see its trend.</p>
+    <ul id="ranking" class="bars"></ul>
+  </section>
+  <section id="categories" class="view" role="tabpanel" aria-label="Categories" hidden>
+    <p id="catnote" class="muted">Annual rate by spending category.</p>
+    <ul id="cats" class="bars"></ul>
+  </section>
+  <footer id="note">Source: Eurostat</footer>
+</div>

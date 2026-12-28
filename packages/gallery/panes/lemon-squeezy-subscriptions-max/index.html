@@ -1,0 +1,57 @@
+<div class="pane">
+  <header>
+    <span>Lemon Squeezy subscription health</span>
+    <span id="mode"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="mrr" data-dash-private class="value">–</span>
+      <span id="mrr-change" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Active</span><span id="active" data-dash-private class="value">–</span>
+      <span id="arpu" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Churned · 30 days</span
+      ><span id="churned" data-dash-private class="value">–</span>
+      <span id="churn-rate" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Cancelling</span
+      ><span id="leaving" data-dash-private class="value">–</span>
+      <span id="leaving-mrr" data-dash-private class="label"></span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-trend" aria-selected="true">Trend</button>
+    <button type="button" role="tab" id="tab-variants" aria-selected="false">Variants</button>
+    <button type="button" role="tab" id="tab-statuses" aria-selected="false">Statuses</button>
+    <button type="button" role="tab" id="tab-churn" aria-selected="false">Churn</button>
+  </div>
+  <section id="view-trend" class="view" role="tabpanel" aria-labelledby="tab-trend">
+    <svg
+      id="line"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="MRR at the end of each month"
+    ></svg>
+    <svg
+      id="moves"
+      data-dash-private
+      class="chart small"
+      viewBox="0 0 600 60"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="New and churned subscriptions per month"
+    ></svg>
+    <div class="axis">
+      <span id="first-month"></span><span id="legend" data-dash-private></span><span>Now</span>
+    </div>
+  </section>
+  <ol id="list" class="list" role="tabpanel" hidden></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>Baserow</span>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="rows" aria-selected="true">Rows</button>
+      <button type="button" role="tab" data-view="add" aria-selected="false">Add row</button>
+    </div>
+    <span id="count"></span>
+  </header>
+  <form id="tools">
+    <input id="search" type="search" placeholder="Search" aria-label="Search rows" />
+    <select id="field" aria-label="Filter field"></select>
+    <select id="op" aria-label="Filter rule"></select>
+    <input id="value" type="text" placeholder="Value" aria-label="Filter value" />
+    <select id="sort" aria-label="Sort"></select>
+    <button type="submit">Apply</button>
+  </form>
+  <div id="body"></div>
+  <p id="message" hidden></p>
+</div>

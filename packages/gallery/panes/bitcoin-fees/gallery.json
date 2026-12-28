@@ -1,0 +1,21 @@
+{
+  "order": 814,
+  "plan": "pro",
+  "summary": "Recommended Bitcoin fee rates, next block to economy, and the block height.",
+  "tags": ["bitcoin", "crypto", "fees", "mempool", "blockchain"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks mempool.space's public API, which needs no key, for its recommended fees and the height of the newest block."
+    },
+    {
+      "head": "Show.",
+      "text": "Four tiles give the rate in sat/vB to get into the next block, within 30 minutes, within an hour, or at the economy rate."
+    },
+    {
+      "head": "Cache.",
+      "text": "Answers are cached for 5 minutes on the Dotpane proxy, so a reload does not ask again."
+    }
+  ]
+}

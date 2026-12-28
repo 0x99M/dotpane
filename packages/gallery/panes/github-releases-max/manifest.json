@@ -1,0 +1,21 @@
+{
+  "name": "Release notes",
+  "description": "The recent releases of up to five GitHub repositories on a timeline, with each release's notes as plain text and the download count of each of its files.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (owner/repo, up to 5)",
+      "default": ["vercel/next.js", "nodejs/node", "microsoft/TypeScript"]
+    },
+    "prereleases": { "type": "boolean", "label": "Show pre-releases", "default": true }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (public repositories need no extra access)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

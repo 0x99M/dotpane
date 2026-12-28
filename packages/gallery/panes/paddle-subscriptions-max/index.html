@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <span>Paddle subscriptions</span>
+    <span id="currency"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="mrr" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Active</span><span id="active" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Renewing in 30 days</span
+      ><span id="renewing" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Churned this month</span
+      ><span id="churned" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-plans" aria-selected="true">By plan</button>
+    <button type="button" role="tab" id="tab-due" aria-selected="false">Past due</button>
+    <button type="button" role="tab" id="tab-next" aria-selected="false">Renewals</button>
+    <button type="button" role="tab" id="tab-churn" aria-selected="false">Churned</button>
+  </div>
+  <ol id="list" class="list" data-dash-private role="tabpanel"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

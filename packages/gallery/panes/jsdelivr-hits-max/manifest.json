@@ -1,0 +1,25 @@
+{
+  "name": "jsDelivr breakdown",
+  "description": "A package's jsDelivr CDN traffic in detail: hits or bandwidth for each day of the period, the change on the period before, its top versions and the most requested files of each version. From jsDelivr's free public stats API; no key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "npm package, or owner/repo for GitHub",
+      "default": "jquery"
+    },
+    "source": {
+      "type": "select",
+      "label": "Where the files come from",
+      "options": ["npm", "GitHub"],
+      "default": "npm"
+    },
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["Last week", "Last month", "Last quarter", "Last year"],
+      "default": "Last month"
+    }
+  },
+  "network": ["data.jsdelivr.com"]
+}

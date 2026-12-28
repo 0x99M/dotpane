@@ -1,0 +1,14 @@
+{
+  "name": "My issues",
+  "description": "The open GitHub issues assigned to you, across every repository your token can see, the most recently updated first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Issues read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

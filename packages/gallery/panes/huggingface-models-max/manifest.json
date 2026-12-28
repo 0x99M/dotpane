@@ -1,0 +1,20 @@
+{
+  "name": "Hugging Face hub",
+  "description": "Your models, datasets and Spaces on the Hugging Face Hub in three tabs: downloads and likes with a trend the pane keeps day by day, the change on a week ago, and each Space's runtime status and hardware.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "author": {
+      "type": "string",
+      "label": "Account or organization (empty for the token's own account)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "HF_TOKEN": {
+      "label": "Hugging Face access token (read)",
+      "hosts": ["huggingface.co"],
+      "required": true
+    }
+  },
+  "network": ["huggingface.co"]
+}

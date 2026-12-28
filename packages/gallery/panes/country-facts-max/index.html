@@ -1,0 +1,54 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-compare" aria-selected="true">Compare</button>
+      <button type="button" role="tab" id="tab-quiz" aria-selected="false">Quiz</button>
+    </div>
+    <span id="note">Data: World Bank</span>
+  </header>
+
+  <section id="compare" class="view">
+    <div class="pickers">
+      <label
+        ><span class="sr">First country</span
+        ><select id="pickA"></select
+      ></label>
+      <span class="vs">vs</span>
+      <label
+        ><span class="sr">Second country</span
+        ><select id="pickB"></select
+      ></label>
+    </div>
+    <div class="heads">
+      <div class="head a">
+        <img id="flagA" alt="" width="48" height="32" />
+        <div><strong id="nameA"></strong><span id="metaA"></span></div>
+      </div>
+      <div class="head b">
+        <img id="flagB" alt="" width="48" height="32" />
+        <div><strong id="nameB"></strong><span id="metaB"></span></div>
+      </div>
+    </div>
+    <div id="rows" class="rows"></div>
+  </section>
+
+  <section id="quiz" class="view" hidden>
+    <div class="modes">
+      <button type="button" id="mode-flag" aria-pressed="true">Flags</button>
+      <button type="button" id="mode-capital" aria-pressed="false">Capitals</button>
+      <span id="score" class="score"></span>
+    </div>
+    <div class="question">
+      <img id="qflag" alt="A flag" hidden />
+      <p id="qtext"></p>
+    </div>
+    <div id="options" class="options"></div>
+    <div class="after">
+      <span id="feedback" aria-live="polite"></span>
+      <button type="button" id="next">Next question</button>
+      <button type="button" id="reset" class="quiet">Reset score</button>
+    </div>
+  </section>
+
+  <p id="status" class="status" hidden></p>
+</div>

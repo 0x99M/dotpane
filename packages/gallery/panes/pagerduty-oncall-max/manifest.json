@@ -1,0 +1,25 @@
+{
+  "name": "On-call desk",
+  "description": "Open PagerDuty incidents with an Acknowledge button, and who is on call for each escalation policy over the next 7 days as a timeline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "email": {
+      "type": "string",
+      "label": "Your PagerDuty login email (needed to acknowledge)",
+      "default": ""
+    },
+    "allLevels": {
+      "type": "boolean",
+      "label": "Show every escalation level in the week view",
+      "default": false
+    }
+  },
+  "secrets": {
+    "PAGERDUTY_KEY": {
+      "label": "PagerDuty REST API key (full access to acknowledge)",
+      "hosts": ["api.pagerduty.com"],
+      "required": true
+    }
+  },
+  "network": ["api.pagerduty.com"]
+}

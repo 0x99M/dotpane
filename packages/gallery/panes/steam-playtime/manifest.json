@@ -1,0 +1,21 @@
+{
+  "name": "Steam playtime",
+  "description": "The games a Steam player has played in the last two weeks, with hours played then and in all.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "steamId": {
+      "type": "string",
+      "label": "SteamID64 (17 digits) or custom profile name",
+      "default": "76561197960287930"
+    }
+  },
+  "secrets": {
+    "STEAM_API_KEY": {
+      "label": "Steam Web API key",
+      "hosts": ["api.steampowered.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.steampowered.com"]
+}

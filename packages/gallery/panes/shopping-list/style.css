@@ -1,0 +1,140 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.add {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+}
+
+input,
+button {
+  box-sizing: border-box;
+  min-height: 30px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.add input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 8px;
+}
+
+button {
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.add button {
+  border-color: #c9f24d;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 800;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 4px 2px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.tick {
+  width: 26px;
+  min-height: 26px;
+  height: 26px;
+  padding: 0;
+  border-width: 2px;
+  color: #1a1c1f;
+  font-weight: 800;
+}
+
+li.done .tick {
+  border-color: #c9f24d;
+  background: #c9f24d;
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+li.done .name {
+  color: var(--dash-muted, #555d6a);
+  text-decoration: line-through;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.qty button {
+  width: 24px;
+  min-height: 24px;
+  height: 24px;
+  padding: 0;
+  border-color: transparent;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.qty span {
+  min-width: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+#empty {
+  margin: auto;
+  color: var(--dash-muted, #555d6a);
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+}
+
+footer button[disabled] {
+  opacity: 0.5;
+  cursor: default;
+}

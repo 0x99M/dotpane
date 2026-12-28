@@ -1,0 +1,26 @@
+{
+  "order": 2107,
+  "plan": "max",
+  "extends": "bitcoin-address",
+  "summary": "Several Bitcoin addresses with a total, a received/sent chart and confirmations per transaction.",
+  "tags": ["bitcoin", "crypto", "wallet", "mempool", "blockchain", "chart"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks mempool.space's keyless API for each address's totals and the newest block height. Answers are cached for 5 minutes."
+    },
+    {
+      "head": "Only when new.",
+      "text": "The transactions of the address you pick are fetched only when its transaction count changed or one was still pending; they are kept in dash.storage in between. More loads 25 older ones."
+    },
+    {
+      "head": "Chart.",
+      "text": "Money in and out of the picked address is added up per month and drawn as bars above and below the line, for the transactions loaded."
+    },
+    {
+      "head": "Confirm.",
+      "text": "Each transaction shows its confirmations, counted from the newest block, or Pending while it waits in the mempool."
+    }
+  ]
+}

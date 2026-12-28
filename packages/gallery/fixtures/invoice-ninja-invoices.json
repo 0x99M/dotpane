@@ -1,0 +1,89 @@
+{
+  "responses": [
+    {
+      "match": ["invoicing.co/api/v1/invoices?client_status=unpaid"],
+      "json": {
+        "data": [
+          {
+            "id": "Opnel5aKBz",
+            "user_id": "Ua6Rw4pVbS",
+            "assigned_user_id": "",
+            "client_id": "Wpmbk5ezJn",
+            "status_id": "2",
+            "number": "INV-0101",
+            "po_number": "PO-1234",
+            "amount": 1250,
+            "balance": 1250,
+            "paid_to_date": 0,
+            "discount": 0,
+            "partial": 0,
+            "is_amount_discount": false,
+            "is_deleted": false,
+            "uses_inclusive_taxes": false,
+            "date": "2026-09-15",
+            "last_sent_date": "2026-09-15",
+            "next_send_date": null,
+            "partial_due_date": "",
+            "due_date": "2026-10-15",
+            "last_viewed": 1760000000,
+            "updated_at": 1760000000,
+            "archived_at": 0,
+            "client": {
+              "id": "Wpmbk5ezJn",
+              "name": "Northwind Analytics",
+              "display_name": "Northwind Analytics",
+              "website": "https://northwind.example.com",
+              "balance": 1250,
+              "paid_to_date": 9800,
+              "is_deleted": false
+            }
+          },
+          {
+            "id": "Kz7mQ2bXyP",
+            "user_id": "Ua6Rw4pVbS",
+            "assigned_user_id": "",
+            "client_id": "Vq3xR8nLtD",
+            "status_id": "3",
+            "number": "INV-0107",
+            "po_number": "",
+            "amount": 4200,
+            "balance": 2100,
+            "paid_to_date": 2100,
+            "discount": 0,
+            "partial": 0,
+            "is_amount_discount": false,
+            "is_deleted": false,
+            "uses_inclusive_taxes": false,
+            "date": "2026-11-01",
+            "last_sent_date": "2026-11-01",
+            "next_send_date": null,
+            "partial_due_date": "",
+            "due_date": "2030-12-01",
+            "last_viewed": 1762000000,
+            "updated_at": 1762000000,
+            "archived_at": 0,
+            "client": {
+              "id": "Vq3xR8nLtD",
+              "name": "Harbor Supply Co.",
+              "display_name": "Harbor Supply Co.",
+              "website": "",
+              "balance": 2100,
+              "paid_to_date": 2100,
+              "is_deleted": false
+            }
+          }
+        ],
+        "meta": {
+          "pagination": {
+            "total": 2,
+            "count": 2,
+            "per_page": 200,
+            "current_page": 1,
+            "total_pages": 1,
+            "links": []
+          }
+        }
+      }
+    }
+  ]
+}

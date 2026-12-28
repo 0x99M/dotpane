@@ -1,0 +1,57 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Mode">
+      <button type="button" role="tab" id="tab-explore" aria-selected="true">Explore</button>
+      <button type="button" role="tab" id="tab-quiz" aria-selected="false">Quiz</button>
+    </div>
+    <input
+      id="search"
+      type="search"
+      maxlength="20"
+      placeholder="Search"
+      aria-label="Search elements"
+    />
+  </div>
+  <div class="layout">
+    <div id="table" class="table" role="group" aria-label="Periodic table"></div>
+    <aside class="side">
+      <div id="details">
+        <div class="card">
+          <div id="d-tile" class="tile">
+            <span id="d-z" class="z"></span>
+            <b id="d-symbol" class="symbol"></b>
+            <span id="d-weight" class="weight"></span>
+          </div>
+          <div class="who">
+            <h2 id="d-name"></h2>
+            <span id="d-family" class="chip"></span>
+            <span id="d-place" class="muted"></span>
+          </div>
+        </div>
+        <dl id="d-facts" class="facts"></dl>
+      </div>
+      <div id="quiz" class="quiz" hidden>
+        <select id="kind" aria-label="Question type">
+          <option value="name">Symbol → name</option>
+          <option value="symbol">Name → symbol</option>
+          <option value="find">Find it on the table</option>
+        </select>
+        <p id="ask" class="ask"></p>
+        <div id="choices" class="choices"></div>
+        <form id="typed" class="typed" hidden>
+          <input
+            id="guess"
+            maxlength="3"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Symbol"
+          />
+          <button type="submit" class="primary">Check</button>
+        </form>
+        <p id="score" class="muted"></p>
+      </div>
+    </aside>
+  </div>
+  <div role="group" id="legend" class="legend" aria-label="Families"></div>
+  <p id="status" class="status"></p>
+</div>

@@ -1,0 +1,52 @@
+{
+  "responses": [
+    {
+      "match": ["readwise.io/api/v2/highlights/", "page_size=1"],
+      "json": {
+        "count": 412,
+        "next": "https://readwise.io/api/v2/highlights?page=2&page_size=1",
+        "previous": null,
+        "results": [
+          {
+            "id": 59758950,
+            "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+            "note": "Come back to this on busy days.",
+            "location": 120,
+            "location_type": "location",
+            "highlighted_at": "2026-10-02T19:12:00Z",
+            "created_at": "2026-10-02T19:15:00Z",
+            "updated": "2026-10-02T19:15:00Z",
+            "url": null,
+            "color": "yellow",
+            "book_id": 1776868,
+            "external_id": null,
+            "end_location": null,
+            "tags": [],
+            "is_favorite": false,
+            "is_discard": false,
+            "readwise_url": "https://readwise.io/open/59758950"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["readwise.io/api/v2/books/1776868/"],
+      "json": {
+        "id": 1776868,
+        "title": "Meditations",
+        "author": "Marcus Aurelius",
+        "category": "books",
+        "source": "kindle",
+        "num_highlights": 33,
+        "last_highlight_at": "2026-10-02T19:12:00Z",
+        "updated": "2026-10-02T19:15:00Z",
+        "cover_image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+        "highlights_url": "https://readwise.io/bookreview/1776868",
+        "source_url": null,
+        "asin": null,
+        "tags": [],
+        "document_note": ""
+      }
+    }
+  ]
+}

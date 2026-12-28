@@ -1,0 +1,141 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 10px 8px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 2px;
+  white-space: nowrap;
+}
+
+#title {
+  overflow: hidden;
+  font-weight: 800;
+  text-overflow: ellipsis;
+}
+
+#score {
+  color: var(--dash-muted, #555d6a);
+}
+
+.hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.add {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+}
+
+.add input {
+  flex: 1;
+  min-width: 0;
+  min-height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.add button {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 2px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+li input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #3f5800;
+  cursor: pointer;
+}
+
+li label {
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+li.done label {
+  color: var(--dash-muted, #555d6a);
+  text-decoration: line-through;
+}
+
+.del {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dash-muted, #555d6a);
+  font: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.del:hover,
+.del:focus-visible {
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+}
+
+#empty {
+  margin: auto;
+  color: var(--dash-muted, #555d6a);
+}
+
+#clear {
+  align-self: flex-end;
+  padding: 2px 6px;
+  border: 0;
+  background: transparent;
+  color: var(--dash-muted, #555d6a);
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}

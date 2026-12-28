@@ -1,0 +1,21 @@
+{
+  "name": "Game of Life",
+  "description": "Conway's Game of Life on a 40 by 30 board whose edges wrap around. Draw cells, add a random soup, then play, pause or step one generation at a time. The board is kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "speed": {
+      "type": "select",
+      "label": "Speed",
+      "options": ["Slow", "Normal", "Fast"],
+      "default": "Normal"
+    },
+    "density": {
+      "type": "number",
+      "label": "Share of live cells in a random board (%)",
+      "default": 25,
+      "min": 5,
+      "max": 60
+    }
+  },
+  "network": []
+}

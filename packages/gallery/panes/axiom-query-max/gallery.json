@@ -1,0 +1,22 @@
+{
+  "order": 3307,
+  "plan": "max",
+  "extends": "axiom-query",
+  "summary": "Up to four APL queries as cards with sparklines, plus a bigger chart split by group or a table of rows.",
+  "tags": ["axiom", "logs", "apl", "observability", "devops", "chart", "table"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane runs each of your APL queries (up to four) on your Axiom edge region's query endpoint, with your API token as a placeholder. Write each as Label: APL in settings."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each query gets a card: the total for counts and sums, the latest value for averages and percentiles, and a sparkline. Switch between 1 h, 6 h, 24 h and 7 days at the top."
+    },
+    {
+      "head": "Open.",
+      "text": "Click a card for a bigger chart. A query grouped by time and another column, such as status, draws one line per value. Table shows any result as rows, including queries without a time column."
+    }
+  ]
+}

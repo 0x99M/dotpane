@@ -1,0 +1,16 @@
+{
+  "name": "Invoice Ninja receivables",
+  "description": "Your Invoice Ninja receivables (hosted at invoicing.co): what is owed by age and by client, every unpaid invoice with how late it is, and your drafts, which you can mark as sent from the pane.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": { "type": "string", "label": "Currency code for amounts", "default": "USD" }
+  },
+  "secrets": {
+    "INVOICE_NINJA_TOKEN": {
+      "label": "Invoice Ninja API token (invoicing.co)",
+      "hosts": ["invoicing.co"],
+      "required": true
+    }
+  },
+  "network": ["invoicing.co"]
+}

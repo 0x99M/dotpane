@@ -1,0 +1,30 @@
+{
+  "name": "Earthquake map",
+  "description": "Earthquakes of the past day or week on a world map, sized by magnitude, with filters, a list linked to the map, and a mode for quakes within a radius of a place you choose.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "placeName": { "type": "string", "label": "Name of your place", "default": "Tokyo" },
+    "latitude": {
+      "type": "number",
+      "label": "Place latitude",
+      "default": 35.6762,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Place longitude",
+      "default": 139.6503,
+      "min": -180,
+      "max": 180
+    },
+    "radiusKm": {
+      "type": "number",
+      "label": "Radius around the place (km)",
+      "default": 500,
+      "min": 50,
+      "max": 2000
+    }
+  },
+  "network": ["earthquake.usgs.gov"]
+}

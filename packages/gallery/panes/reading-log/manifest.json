@@ -1,0 +1,15 @@
+{
+  "name": "Reading log",
+  "description": "The book you are reading now: the page you are on, pages read today and a progress bar. Kept in pane storage.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "title": { "type": "string", "label": "Book title", "default": "The Hobbit" },
+    "pages": {
+      "type": "number",
+      "label": "Pages in the book",
+      "default": 310,
+      "min": 1,
+      "max": 5000
+    }
+  }
+}

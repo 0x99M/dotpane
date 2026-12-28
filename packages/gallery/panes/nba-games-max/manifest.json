@@ -1,0 +1,52 @@
+{
+  "name": "NBA season tracker",
+  "description": "The NBA from balldontlie: a scoreboard you can step back and forward through by day, and your team's season with its record, home and road splits, streak, a margin chart and the games ahead. Conference standings show too when your plan includes them.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "team": {
+      "type": "select",
+      "label": "Your team",
+      "options": [
+        "Atlanta Hawks",
+        "Boston Celtics",
+        "Brooklyn Nets",
+        "Charlotte Hornets",
+        "Chicago Bulls",
+        "Cleveland Cavaliers",
+        "Dallas Mavericks",
+        "Denver Nuggets",
+        "Detroit Pistons",
+        "Golden State Warriors",
+        "Houston Rockets",
+        "Indiana Pacers",
+        "LA Clippers",
+        "Los Angeles Lakers",
+        "Memphis Grizzlies",
+        "Miami Heat",
+        "Milwaukee Bucks",
+        "Minnesota Timberwolves",
+        "New Orleans Pelicans",
+        "New York Knicks",
+        "Oklahoma City Thunder",
+        "Orlando Magic",
+        "Philadelphia 76ers",
+        "Phoenix Suns",
+        "Portland Trail Blazers",
+        "Sacramento Kings",
+        "San Antonio Spurs",
+        "Toronto Raptors",
+        "Utah Jazz",
+        "Washington Wizards"
+      ],
+      "default": "Boston Celtics"
+    }
+  },
+  "secrets": {
+    "BALLDONTLIE_KEY": {
+      "label": "balldontlie API key (the free plan is enough; standings need the GOAT plan)",
+      "hosts": ["api.balldontlie.io"],
+      "required": true
+    }
+  },
+  "network": ["api.balldontlie.io"]
+}

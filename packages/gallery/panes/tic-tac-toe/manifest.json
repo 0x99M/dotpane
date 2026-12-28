@@ -1,0 +1,14 @@
+{
+  "name": "Tic-tac-toe",
+  "description": "Three in a row against the computer, on a 3 × 3 board, with a running score of wins, draws and losses.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "first": {
+      "type": "select",
+      "label": "Who goes first",
+      "options": ["Take turns", "You", "Computer"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

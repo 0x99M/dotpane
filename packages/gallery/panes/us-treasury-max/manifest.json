@@ -1,0 +1,20 @@
+{
+  "name": "Treasury debt board",
+  "description": "US federal debt in depth, from the Treasury's Fiscal Data API with no key: debt to the penny charted over up to 20 years, the debt by type of security with each month's change, and average interest rates by security type over five years.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "Tab at start",
+      "options": ["Debt", "By type", "Rates"],
+      "default": "Debt"
+    },
+    "range": {
+      "type": "select",
+      "label": "Debt chart range at start",
+      "options": ["1Y", "5Y", "10Y", "20Y"],
+      "default": "10Y"
+    }
+  },
+  "network": ["api.fiscaldata.treasury.gov"]
+}

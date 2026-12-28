@@ -1,0 +1,13 @@
+{
+  "name": "Contrast lab",
+  "description": "WCAG contrast for a whole palette: a matrix of every text and background pair with AA and AAA marks, the nearest lighter or darker colour that passes, and how a pair and the palette look with protanopia, deuteranopia, tritanopia and no colour vision.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "palette": {
+      "type": "string[]",
+      "label": "Palette colours in hex (up to 8)",
+      "default": ["#1a1c1f", "#ffffff", "#c9f24d", "#3f5800", "#2456d3", "#b42318"]
+    }
+  },
+  "network": []
+}

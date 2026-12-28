@@ -1,0 +1,28 @@
+<div class="pane">
+  <div id="tabs" class="tabs" role="tablist" aria-label="Tide stations"></div>
+  <div class="body">
+    <figure class="chart">
+      <svg id="chart" role="img" aria-label="Tide curve"></svg>
+    </figure>
+    <aside>
+      <div class="tile">
+        <span class="label">Water</span>
+        <strong id="water">–</strong>
+        <span id="waterAt" class="sub"></span>
+      </div>
+      <div class="tile">
+        <span class="label">Next high</span>
+        <strong id="nextHigh">–</strong>
+        <span id="nextHighSub" class="sub"></span>
+      </div>
+      <div class="tile">
+        <span class="label">Next low</span>
+        <strong id="nextLow">–</strong>
+        <span id="nextLowSub" class="sub"></span>
+      </div>
+      <ol id="list"></ol>
+    </aside>
+  </div>
+  <p id="status" class="status" hidden></p>
+  <footer>Your time zone · NOAA predictions above MLLW</footer>
+</div>

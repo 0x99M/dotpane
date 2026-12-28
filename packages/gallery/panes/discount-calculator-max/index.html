@@ -1,0 +1,33 @@
+<div class="pane">
+  <div class="cards">
+    <div><span>You pay</span><b id="total" data-dash-private></b></div>
+    <div class="good"><span>You save</span><b id="saved" data-dash-private></b></div>
+    <div><span>Best offer</span><b id="best"></b></div>
+    <div><span>Real discount</span><b id="real"></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="basket">Basket</button>
+    <button type="button" role="tab" data-tab="offers">Offers</button>
+  </div>
+  <section id="panel-basket" class="panel">
+    <div class="head row">
+      <span>Item</span><span>Price</span><span>Qty</span><span>% off</span><span></span>
+    </div>
+    <ul id="items" class="rows" data-dash-private aria-label="Basket"></ul>
+    <div class="add">
+      <button type="button" id="add-item">Add item</button>
+      <label class="inline">Shipping <input id="ship" type="text" inputmode="decimal" /></label>
+      <label class="inline"
+        >Tax % <input id="tax" type="number" min="0" max="50" step="0.25"
+      /></label>
+    </div>
+  </section>
+  <section id="panel-offers" class="panel" hidden>
+    <ul id="offers" class="rows offers" aria-label="Offers"></ul>
+    <div class="add">
+      <button type="button" id="add-offer">Add offer</button>
+      <span id="plain" class="muted"></span>
+    </div>
+  </section>
+  <p id="note" class="muted"></p>
+</div>

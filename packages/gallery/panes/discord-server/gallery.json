@@ -1,0 +1,20 @@
+{
+  "order": 3616,
+  "summary": "Your Discord server's member and online counts, boosts and channels, read by your own bot.",
+  "tags": ["discord", "community", "chat", "members"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Create an application in the Discord Developer Portal, add a bot, invite it to your server and save its token. Leave the server ID empty to use the bot's first server."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Discord for the server, with approximate member and online counts, and its channels, using your bot token as a placeholder Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Online and total members sit in the tiles; below are the channels the bot can see, grouped by category, with text, voice, forum and announcement channels marked."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<div class="pane">
+  <div class="controls">
+    <label
+      ><span class="sr">Region</span>
+      <select id="region">
+        <option value="globe">World</option>
+        <option value="nhem">Northern Hemisphere</option>
+        <option value="shem">Southern Hemisphere</option>
+      </select></label
+    >
+    <label
+      ><span class="sr">Surface</span>
+      <select id="surface">
+        <option value="land_ocean">Land and ocean</option>
+        <option value="land">Land</option>
+        <option value="ocean">Ocean</option>
+      </select></label
+    >
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-view="years" aria-selected="true">Years</button>
+      <button type="button" role="tab" data-view="stripes" aria-selected="false">Stripes</button>
+      <button type="button" role="tab" data-view="months" aria-selected="false">Months</button>
+    </div>
+  </div>
+  <div class="tiles" id="tiles"></div>
+  <svg id="chart" role="img" aria-label="Temperature anomalies"></svg>
+  <p id="legend"></p>
+  <p id="status" role="status"></p>
+</div>

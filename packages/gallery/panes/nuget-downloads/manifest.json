@@ -1,0 +1,13 @@
+{
+  "name": "NuGet downloads",
+  "description": "Total downloads of a .NET package on nuget.org, its latest version and that version's downloads, and its most downloaded versions, from NuGet's public search API. No key needed.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "NuGet package ID (such as Newtonsoft.Json)",
+      "default": "Newtonsoft.Json"
+    }
+  },
+  "network": ["azuresearch-usnc.nuget.org", "azuresearch-ussc.nuget.org"]
+}

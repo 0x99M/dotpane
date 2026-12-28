@@ -1,0 +1,22 @@
+{
+  "order": 4708,
+  "plan": "pro",
+  "summary": "The most anticipated games coming out in the next weeks, by release date, with platforms.",
+  "note": "RAWG’s free tier has conditions on commercial use; check RAWG’s terms against how you use it.",
+  "tags": ["games", "gaming", "rawg", "releases", "calendar"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Get a free API key at rawg.io/apidocs and add it in the pane settings. The proxy adds it to each request; the pane never sees it."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks RAWG for the 20 games most people follow that come out in the chosen window, on all platforms or one."
+    },
+    {
+      "head": "Show.",
+      "text": "They are listed by release date with their platforms and follower count. Releases in the next week are highlighted; a name links to the game on RAWG."
+    }
+  ]
+}

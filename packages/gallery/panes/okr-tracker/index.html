@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong id="quarter">This quarter</strong>
+    <span id="score" class="score"></span>
+    <button id="edit" type="button" aria-pressed="false">Edit</button>
+  </header>
+  <div id="list" class="list" data-dash-private></div>
+  <p id="empty" class="empty" hidden>No objectives yet. Add one below.</p>
+  <form id="add" class="add" hidden>
+    <label class="sr" for="title">New objective</label>
+    <input
+      id="title"
+      data-dash-private
+      maxlength="80"
+      autocomplete="off"
+      placeholder="New objective"
+    />
+    <button type="submit">Add</button>
+  </form>
+</div>

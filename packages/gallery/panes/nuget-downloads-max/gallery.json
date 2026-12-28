@@ -1,0 +1,22 @@
+{
+  "order": 3111,
+  "plan": "max",
+  "extends": "nuget-downloads",
+  "summary": "Several .NET packages compared, with the newest versions, dates and downloads of the one you pick.",
+  "tags": ["dotnet", "nuget", "csharp", "stats", "devops", "releases"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks NuGet's search API for all your packages in one call, then NuGet's registration API for the versions of the one you pick. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each row shows total downloads as a bar, the latest version, how many versions there are, and a red mark if nuget.org lists known vulnerabilities for the latest."
+    },
+    {
+      "head": "Versions.",
+      "text": "Pick a row for its newest versions: when each was published, its downloads, and marks for unlisted or deprecated versions."
+    }
+  ]
+}

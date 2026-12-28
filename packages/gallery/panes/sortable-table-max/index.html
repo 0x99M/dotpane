@@ -1,0 +1,60 @@
+<div class="pane">
+  <header>
+    <span id="where" data-dash-private></span>
+    <span id="note" class="muted"></span>
+  </header>
+  <div class="top">
+    <dl class="kpis">
+      <div>
+        <dt>Success rate</dt>
+        <dd id="rate">–</dd>
+      </div>
+      <div>
+        <dt>Median time</dt>
+        <dd id="median">–</dd>
+      </div>
+      <div>
+        <dt>Failed</dt>
+        <dd id="failed">–</dd>
+      </div>
+    </dl>
+    <div class="filters">
+      <label>
+        <span>Branch</span>
+        <select id="branch">
+          <option value="">All branches</option>
+        </select>
+      </label>
+      <label>
+        <span>Status</span>
+        <select id="status">
+          <option value="">All</option>
+          <option value="success">Succeeded</option>
+          <option value="failure">Failed</option>
+          <option value="running">Running</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <svg id="bars" viewBox="0 0 500 60" preserveAspectRatio="none" role="img" aria-label="Run times">
+    <g id="bar-g"></g>
+    <line id="median-line" x1="0" x2="500" visibility="hidden"></line>
+  </svg>
+  <p id="msg" class="msg" role="status" hidden></p>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr>
+          <th data-key="number" aria-sort="none"><button type="button">Run</button></th>
+          <th data-key="branch" aria-sort="none"><button type="button">Branch</button></th>
+          <th data-key="status" aria-sort="none"><button type="button">Status</button></th>
+          <th data-key="took" aria-sort="none"><button type="button">Took</button></th>
+          <th data-key="started" aria-sort="descending"><button type="button">Started</button></th>
+          <th><span class="sr">Actions</span></th>
+        </tr>
+      </thead>
+      <tbody id="rows" data-dash-private></tbody>
+    </table>
+  </div>
+</div>

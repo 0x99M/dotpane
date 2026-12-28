@@ -1,0 +1,21 @@
+{
+  "order": 2106,
+  "plan": "pro",
+  "summary": "A Bitcoin address's balance and latest transactions, from mempool.space without a key.",
+  "tags": ["bitcoin", "crypto", "wallet", "mempool", "blockchain"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks mempool.space's public API, which needs no key, for the address's totals and its latest transactions. Answers are cached for 5 minutes."
+    },
+    {
+      "head": "Add up.",
+      "text": "The balance is everything the address received minus everything it spent, confirmed or still waiting in the mempool."
+    },
+    {
+      "head": "List.",
+      "text": "Each transaction shows what it did to this address, in or out, and when it was confirmed; unconfirmed ones say Pending. A click opens it on mempool.space."
+    }
+  ]
+}

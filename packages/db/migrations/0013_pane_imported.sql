@@ -1,0 +1,1 @@
+ALTER TABLE "panes" ADD COLUMN "imported" boolean DEFAULT false NOT NULL;

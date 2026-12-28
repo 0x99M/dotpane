@@ -1,0 +1,21 @@
+{
+  "order": 4612,
+  "plan": "pro",
+  "summary": "The next esports matches for one game: teams, start time, league and format.",
+  "tags": ["esports", "sports", "games", "schedule", "pandascore"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks PandaScore for the upcoming matches of the game you picked, with your access token as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Matches are listed by start time in your own time zone. Turn on the tier setting to keep only S and A tier tournaments."
+    },
+    {
+      "head": "Read.",
+      "text": "Each row shows both teams with their logos, the start time, the league and stage, and the format, such as best of 3."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<div class="pane">
+  <nav aria-label="Views">
+    <button id="tab-guide" type="button" aria-pressed="true">Schedule</button>
+    <button id="tab-mine" type="button" aria-pressed="false">My shows</button>
+    <span id="status" class="small"></span>
+  </nav>
+
+  <section id="guide" class="view">
+    <div class="bar">
+      <select id="day" aria-label="Day"></select>
+      <select id="source" aria-label="Source">
+        <option value="tv">TV channels</option>
+        <option value="web">Streaming</option>
+      </select>
+      <select id="genre" aria-label="Genre"></select>
+      <input id="filter" type="search" placeholder="Filter shows" aria-label="Filter shows" />
+    </div>
+    <ul id="list" class="list" aria-label="Schedule"></ul>
+  </section>
+
+  <section id="mine" class="view" hidden>
+    <form id="search" class="bar" role="search">
+      <input id="q" type="search" placeholder="Find a show to follow" aria-label="Show name" />
+      <button type="submit">Search</button>
+    </form>
+    <ul id="found" class="list found" aria-label="Search results" hidden></ul>
+    <ul id="shows" class="list" aria-label="Followed shows"></ul>
+  </section>
+
+  <section id="episodes" class="view" hidden>
+    <div class="bar">
+      <button id="back" type="button">‹ My shows</button>
+      <strong id="ep-title" class="grow"></strong>
+      <select id="season" aria-label="Season"></select>
+    </div>
+    <p id="ep-progress" class="small"></p>
+    <ul id="eps" class="list" aria-label="Episodes"></ul>
+  </section>
+
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <span id="note">Times in your time zone</span>
+    <a href="https://www.tvmaze.com/" target="_blank" rel="noopener noreferrer">Data: TVmaze</a>
+  </footer>
+</div>

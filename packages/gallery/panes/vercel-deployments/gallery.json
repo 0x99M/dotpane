@@ -1,0 +1,21 @@
+{
+  "order": 418,
+  "plan": "pro",
+  "summary": "The latest Vercel deployments with their state, project, branch and commit.",
+  "tags": ["vercel", "devops", "deploys", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Vercel's REST API for the 15 newest deployments, of one team or project if its settings name them, with your token as a placeholder."
+    },
+    {
+      "head": "Mark.",
+      "text": "Each deployment gets a mark for its state: ready, building, queued, error or cancelled. Production deployments are labelled."
+    },
+    {
+      "head": "Show.",
+      "text": "Rows show the project, the commit message, the branch, how long ago it started and how long the build took."
+    }
+  ]
+}

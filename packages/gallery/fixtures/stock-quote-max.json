@@ -1,0 +1,366 @@
+{
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/quote?symbol=AAPL"],
+      "json": {
+        "c": 272.41,
+        "d": 2.97,
+        "dp": 1.1023,
+        "h": 273.18,
+        "l": 268.9,
+        "o": 269.35,
+        "pc": 269.44,
+        "t": 1794603600
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/stock/profile2?symbol=AAPL"],
+      "json": {
+        "country": "US",
+        "currency": "USD",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo": "1980-12-12",
+        "marketCapitalization": 4025310.5,
+        "name": "Apple Inc",
+        "phone": "14089961010",
+        "shareOutstanding": 14776.35,
+        "ticker": "AAPL",
+        "weburl": "https://www.apple.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAPL.png",
+        "finnhubIndustry": "Technology"
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/company-news?symbol=AAPL"],
+      "json": [
+        {
+          "category": "company",
+          "datetime": 1794690000,
+          "headline": "Apple suppliers ramp up production ahead of holiday quarter",
+          "id": 137210551,
+          "image": "",
+          "related": "AAPL",
+          "source": "Example Wire",
+          "summary": "Assembly partners are adding shifts as orders for the newest phones hold up.",
+          "url": "https://www.example.com/news/apple-suppliers-ramp-up"
+        },
+        {
+          "category": "company",
+          "datetime": 1794603600,
+          "headline": "What analysts expect from Apple's services business next year",
+          "id": 137198402,
+          "image": "",
+          "related": "AAPL",
+          "source": "Example Markets",
+          "summary": "Subscriptions and the App Store are expected to keep growing faster than hardware.",
+          "url": "https://www.example.com/news/apple-services-outlook"
+        },
+        {
+          "category": "company",
+          "datetime": 1794430800,
+          "headline": "Apple shares edge higher as tech stocks recover",
+          "id": 137170033,
+          "image": "",
+          "related": "AAPL",
+          "source": "Example Daily",
+          "summary": "Large technology stocks gained in afternoon trading.",
+          "url": "https://www.example.com/news/tech-stocks-recover"
+        }
+      ]
+    },
+    {
+      "match": ["TIME_SERIES_DAILY", "symbol=AAPL&"],
+      "json": {
+        "Meta Data": {
+          "1. Information": "Daily Prices (open, high, low, close) and Volumes",
+          "2. Symbol": "AAPL",
+          "3. Last Refreshed": "2026-11-13",
+          "4. Output Size": "Compact",
+          "5. Time Zone": "US/Eastern"
+        },
+        "Time Series (Daily)": {
+          "2026-11-13": {
+            "1. open": "271.8589",
+            "2. high": "273.2037",
+            "3. low": "269.8747",
+            "4. close": "272.4100",
+            "5. volume": "2669242"
+          },
+          "2026-11-12": {
+            "1. open": "273.6997",
+            "2. high": "274.2178",
+            "3. low": "269.3677",
+            "4. close": "269.6984",
+            "5. volume": "2816978"
+          },
+          "2026-11-11": {
+            "1. open": "269.7535",
+            "2. high": "274.8130",
+            "3. low": "267.7252",
+            "4. close": "273.6115",
+            "5. volume": "3465688"
+          },
+          "2026-11-10": {
+            "1. open": "269.3787",
+            "2. high": "271.1644",
+            "3. low": "267.5268",
+            "4. close": "269.5440",
+            "5. volume": "2971839"
+          },
+          "2026-11-09": {
+            "1. open": "271.1644",
+            "2. high": "274.2619",
+            "3. low": "270.2778",
+            "4. close": "271.2857",
+            "5. volume": "4629816"
+          },
+          "2026-11-06": {
+            "1. open": "267.7693",
+            "2. high": "271.5392",
+            "3. low": "264.9364",
+            "4. close": "270.0621",
+            "5. volume": "3494073"
+          },
+          "2026-11-05": {
+            "1. open": "282.0992",
+            "2. high": "282.3803",
+            "3. low": "270.8558",
+            "4. close": "272.3880",
+            "5. volume": "5339546"
+          },
+          "2026-11-04": {
+            "1. open": "281.0851",
+            "2. high": "285.0422",
+            "3. low": "279.4426",
+            "4. close": "280.3355",
+            "5. volume": "3762287"
+          },
+          "2026-11-03": {
+            "1. open": "275.0886",
+            "2. high": "276.6208",
+            "3. low": "269.6322",
+            "4. close": "275.6177",
+            "5. volume": "3451160"
+          },
+          "2026-11-02": {
+            "1. open": "284.5242",
+            "2. high": "286.4532",
+            "3. low": "278.1750",
+            "4. close": "278.3403",
+            "5. volume": "5592891"
+          },
+          "2026-10-30": {
+            "1. open": "284.7006",
+            "2. high": "286.1446",
+            "3. low": "280.7659",
+            "4. close": "284.1825",
+            "5. volume": "5741772"
+          },
+          "2026-10-29": {
+            "1. open": "274.7689",
+            "2. high": "284.7557",
+            "3. low": "273.1486",
+            "4. close": "284.7006",
+            "5. volume": "3934452"
+          },
+          "2026-10-28": {
+            "1. open": "273.9091",
+            "2. high": "279.8174",
+            "3. low": "273.0052",
+            "4. close": "279.1230",
+            "5. volume": "3706461"
+          },
+          "2026-10-27": {
+            "1. open": "277.7038",
+            "2. high": "279.0789",
+            "3. low": "274.6091",
+            "4. close": "275.8492",
+            "5. volume": "3658471"
+          },
+          "2026-10-26": {
+            "1. open": "278.8915",
+            "2. high": "282.1874",
+            "3. low": "276.4554",
+            "4. close": "279.3655",
+            "5. volume": "3748844"
+          },
+          "2026-10-23": {
+            "1. open": "275.2760",
+            "2. high": "280.7654",
+            "3. low": "272.2998",
+            "4. close": "279.4978",
+            "5. volume": "5890190"
+          },
+          "2026-10-22": {
+            "1. open": "265.9230",
+            "2. high": "282.5180",
+            "3. low": "264.5506",
+            "4. close": "277.8994",
+            "5. volume": "11626340"
+          },
+          "2026-10-21": {
+            "1. open": "266.6615",
+            "2. high": "277.5026",
+            "3. low": "265.2341",
+            "4. close": "277.1829",
+            "5. volume": "10027803"
+          },
+          "2026-10-20": {
+            "1. open": "260.2296",
+            "2. high": "267.3339",
+            "3. low": "260.1415",
+            "4. close": "266.6670",
+            "5. volume": "5753438"
+          },
+          "2026-10-19": {
+            "1. open": "254.2773",
+            "2. high": "262.7649",
+            "3. low": "252.7522",
+            "4. close": "260.5714",
+            "5. volume": "4908740"
+          },
+          "2026-10-16": {
+            "1. open": "260.1966",
+            "2. high": "261.2217",
+            "3. low": "253.8033",
+            "4. close": "255.8866",
+            "5. volume": "6955831"
+          },
+          "2026-10-15": {
+            "1. open": "249.5153",
+            "2. high": "258.0912",
+            "3. low": "249.1295",
+            "4. close": "258.0692",
+            "5. volume": "5595507"
+          },
+          "2026-10-14": {
+            "1. open": "254.7733",
+            "2. high": "256.9889",
+            "3. low": "250.7609",
+            "4. close": "251.1908",
+            "5. volume": "4049335"
+          },
+          "2026-10-13": {
+            "1. open": "251.5601",
+            "2. high": "257.3857",
+            "3. low": "250.5262",
+            "4. close": "254.3875",
+            "5. volume": "5120806"
+          },
+          "2026-10-12": {
+            "1. open": "251.6648",
+            "2. high": "252.7396",
+            "3. low": "247.7627",
+            "4. close": "250.2429",
+            "5. volume": "2764896"
+          },
+          "2026-10-09": {
+            "1. open": "248.9752",
+            "2. high": "252.1609",
+            "3. low": "246.9692",
+            "4. close": "250.3641",
+            "5. volume": "3352852"
+          },
+          "2026-10-08": {
+            "1. open": "242.6701",
+            "2. high": "250.5570",
+            "3. low": "240.0742",
+            "4. close": "249.7909",
+            "5. volume": "8929853"
+          },
+          "2026-10-07": {
+            "1. open": "244.5991",
+            "2. high": "245.1613",
+            "3. low": "241.1710",
+            "4. close": "243.0669",
+            "5. volume": "3895497"
+          },
+          "2026-10-06": {
+            "1. open": "245.4920",
+            "2. high": "247.4761",
+            "3. low": "243.6070",
+            "4. close": "243.9267",
+            "5. volume": "3938659"
+          },
+          "2026-10-05": {
+            "1. open": "245.0400",
+            "2. high": "245.6794",
+            "3. low": "242.8354",
+            "4. close": "244.2464",
+            "5. volume": "6318079"
+          },
+          "2026-10-02": {
+            "1. open": "248.5784",
+            "2. high": "249.0248",
+            "3. low": "244.3015",
+            "4. close": "245.4148",
+            "5. volume": "7756783"
+          },
+          "2026-10-01": {
+            "1. open": "254.3654",
+            "2. high": "258.2345",
+            "3. low": "247.4651",
+            "4. close": "248.6996",
+            "5. volume": "8884106"
+          },
+          "2026-09-30": {
+            "1. open": "243.2764",
+            "2. high": "245.0731",
+            "3. low": "240.9615",
+            "4. close": "242.4276",
+            "5. volume": "4569780"
+          },
+          "2026-09-29": {
+            "1. open": "243.4582",
+            "2. high": "245.9439",
+            "3. low": "242.4055",
+            "4. close": "242.4937",
+            "5. volume": "3766484"
+          },
+          "2026-09-28": {
+            "1. open": "245.2605",
+            "2. high": "245.9611",
+            "3. low": "241.6560",
+            "4. close": "243.2433",
+            "5. volume": "5291533"
+          },
+          "2026-09-25": {
+            "1. open": "249.2839",
+            "2. high": "252.4144",
+            "3. low": "248.2257",
+            "4. close": "248.5784",
+            "5. volume": "4147449"
+          },
+          "2026-09-24": {
+            "1. open": "255.7323",
+            "2. high": "256.4122",
+            "3. low": "249.1295",
+            "4. close": "250.2870",
+            "5. volume": "4149575"
+          },
+          "2026-09-23": {
+            "1. open": "257.3527",
+            "2. high": "262.1917",
+            "3. low": "256.3165",
+            "4. close": "256.5700",
+            "5. volume": "4539608"
+          },
+          "2026-09-22": {
+            "1. open": "258.4550",
+            "2. high": "260.3619",
+            "3. low": "253.6159",
+            "4. close": "255.0489",
+            "5. volume": "4808838"
+          },
+          "2026-09-21": {
+            "1. open": "255.7213",
+            "2. high": "258.7085",
+            "3. low": "251.7089",
+            "4. close": "255.6551",
+            "5. volume": "8200086"
+          }
+        }
+      }
+    }
+  ]
+}

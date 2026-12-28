@@ -1,0 +1,167 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.row[hidden] {
+  display: none;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+input,
+select {
+  box-sizing: border-box;
+  min-width: 0;
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+#q {
+  flex: 1;
+}
+
+#grams {
+  width: 64px;
+  text-align: right;
+}
+
+.go {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid #c9f24d;
+  border-radius: 999px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.g {
+  color: var(--dash-muted, #555d6a);
+}
+
+select {
+  width: 100%;
+  text-overflow: ellipsis;
+}
+
+#energy {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+
+#kcal {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#per {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#bar {
+  display: flex;
+  flex: none;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.p {
+  background: #3f5800;
+}
+
+.c {
+  background: #c9f24d;
+}
+
+.f {
+  background: var(--dash-text, #1a1c1f);
+}
+
+dl {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  overflow: auto;
+}
+
+dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 3px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+dl div.sub dt {
+  padding-left: 14px;
+}
+
+dt {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+dd {
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#msg {
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+footer {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

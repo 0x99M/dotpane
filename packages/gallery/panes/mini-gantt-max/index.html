@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <strong id="range">Timeline</strong>
+    <span id="summary" class="summary"></span>
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button type="button" data-zoom="Days">Days</button>
+      <button type="button" data-zoom="Weeks">Weeks</button>
+      <button type="button" data-zoom="Months">Months</button>
+    </div>
+    <button id="prev" type="button" aria-label="Earlier">‹</button>
+    <button id="today" type="button">Today</button>
+    <button id="next" type="button" aria-label="Later">›</button>
+  </header>
+  <div class="scroller">
+    <div class="chart">
+      <ol id="names" class="names" data-dash-private></ol>
+      <div id="lanes" class="lanes" data-dash-private></div>
+    </div>
+    <p id="empty" class="empty" hidden>No tasks yet. Add a task or a milestone.</p>
+  </div>
+  <form id="editor" class="editor" hidden>
+    <label
+      >Name <input id="e-name" data-dash-private maxlength="60" autocomplete="off" required
+    /></label>
+    <label>Start <input id="e-start" type="date" required /></label>
+    <label id="e-days-label">Days <input id="e-days" type="number" min="1" max="365" /></label>
+    <label id="e-progress-label"
+      >Done <input id="e-progress" type="range" min="0" max="100" step="5" />
+      <output id="e-progress-out">0%</output></label
+    >
+    <label
+      >After
+      <select id="e-dep" data-dash-private></select
+    ></label>
+    <label class="check"><input id="e-ms" type="checkbox" /> Milestone</label>
+    <div class="actions">
+      <button id="e-delete" type="button" class="danger">Delete</button>
+      <button id="e-close" type="button">Close</button>
+    </div>
+  </form>
+  <div class="bar">
+    <button id="add-task" type="button" class="primary">+ Task</button>
+    <button id="add-ms" type="button">+ Milestone</button>
+    <span id="note" class="note"></span>
+  </div>
+</div>

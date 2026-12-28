@@ -1,0 +1,20 @@
+{
+  "name": "Grid carbon",
+  "description": "How much carbon a power grid emits right now, in grams of CO₂-equivalent per kilowatt hour, with the last 24 hours as a sparkline and where now sits between the day's low and high. From Electricity Maps with your own API key; works for any zone your key covers.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "zone": {
+      "type": "string",
+      "label": "Electricity Maps zone, such as DE, FR, GB or US-CAL-CISO",
+      "default": "DE"
+    }
+  },
+  "secrets": {
+    "ELECTRICITY_MAPS_TOKEN": {
+      "label": "Electricity Maps API token (the free tier works for your own use)",
+      "hosts": ["api.electricitymap.org"],
+      "required": true
+    }
+  },
+  "network": ["api.electricitymap.org"]
+}

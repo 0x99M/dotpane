@@ -1,0 +1,23 @@
+{
+  "order": 3305,
+  "plan": "max",
+  "extends": "honeycomb-slos",
+  "summary": "Honeycomb SLOs with a burn chart each, when the budget runs out at today's pace, and your triggers.",
+  "note": "SLOs are on Honeycomb’s Pro and Enterprise plans.",
+  "tags": ["honeycomb", "slo", "error-budget", "observability", "sre", "triggers", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane lists your SLOs and triggers on Honeycomb's US or EU host; every 30 minutes it reads the SLO history for the chart range. Your configuration key is a placeholder."
+    },
+    {
+      "head": "Burn.",
+      "text": "Pick an SLO on the left to see its error budget over the range, with a red line at zero. The pane works out how much budget went in the last 24 hours and when it runs out at that pace."
+    },
+    {
+      "head": "Triggers.",
+      "text": "The Triggers tab lists the dataset's triggers, the firing ones first, with their threshold, how often they run and where they alert. Disabled triggers are marked."
+    }
+  ]
+}

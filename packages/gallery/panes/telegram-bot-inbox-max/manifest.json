@@ -1,0 +1,14 @@
+{
+  "name": "Telegram bot desk",
+  "description": "Answer people who message your Telegram bot: chats with unread counts on one side, the conversation on the other, and a box to reply as the bot, quoting a message if you like.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "secrets": {
+    "TELEGRAM_BOT_TOKEN": {
+      "label": "Telegram bot token (from @BotFather)",
+      "hosts": ["api.telegram.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.telegram.org"]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 3620,
+  "summary": "The latest contributions to an Open Collective, with backers, amounts, the balance and the contributor count.",
+  "tags": ["open-collective", "community", "donations", "sponsors", "open-source"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Create a personal token in your Open Collective settings (no scopes are needed for public data) and set the collective's slug, the part after opencollective.com/."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane sends one GraphQL query to Open Collective, with your token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "The tiles give the collective's balance and its number of financial contributors; below are the 10 latest contributions with who gave, how much and when."
+    }
+  ]
+}

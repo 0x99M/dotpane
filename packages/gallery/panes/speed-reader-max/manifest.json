@@ -1,0 +1,28 @@
+{
+  "name": "Reading coach",
+  "description": "Speed-reading practice with a library: keep up to ten texts with your place in each, read them one, two or three words at a time, and let training mode raise the speed step by step towards your goal. Pausing shows the sentence around the word, and a chart tracks your reading speed across sessions. Kept in the pane, works offline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "wpm": {
+      "type": "number",
+      "label": "Starting speed (words per minute)",
+      "default": 300,
+      "min": 100,
+      "max": 1000
+    },
+    "goal": {
+      "type": "number",
+      "label": "Training goal (words per minute)",
+      "default": 450,
+      "min": 150,
+      "max": 1200
+    },
+    "train": { "type": "boolean", "label": "Training mode: speed up as you read", "default": true },
+    "chunk": {
+      "type": "select",
+      "label": "Words at a time",
+      "options": ["1", "2", "3"],
+      "default": "1"
+    }
+  }
+}

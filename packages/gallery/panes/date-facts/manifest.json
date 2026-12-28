@@ -1,0 +1,13 @@
+{
+  "name": "Date facts",
+  "description": "Today's date with the day of the year, the ISO week, the quarter, the days to the weekend and the days left in the year.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "weekend": {
+      "type": "select",
+      "label": "Your weekend",
+      "options": ["Saturday and Sunday", "Friday and Saturday", "Sunday"],
+      "default": "Saturday and Sunday"
+    }
+  }
+}

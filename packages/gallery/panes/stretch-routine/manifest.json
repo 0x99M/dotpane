@@ -1,0 +1,20 @@
+{
+  "name": "Stretch break",
+  "description": "A guided stretch break at your desk: each step has a short how-to and its own countdown, with start, pause, back and skip. Set the steps and their seconds in the settings.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "steps": {
+      "type": "string[]",
+      "label": "Steps, each a name and its seconds (such as Neck tilt 30)",
+      "default": [
+        "Neck tilt 30",
+        "Shoulder rolls 30",
+        "Chest opener 30",
+        "Seated twist 40",
+        "Side reach 40",
+        "Wrist stretch 30"
+      ]
+    }
+  },
+  "network": []
+}

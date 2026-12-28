@@ -1,0 +1,13 @@
+{
+  "name": "Workout log",
+  "description": "Log today's exercises as sets × reps, with an optional weight, and see what you did last time. Kept in pane storage for two weeks.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "unit": { "type": "select", "label": "Weight unit", "options": ["kg", "lb"], "default": "kg" },
+    "exercises": {
+      "type": "string[]",
+      "label": "Exercises to suggest",
+      "default": ["Squat", "Bench press", "Deadlift", "Push-up", "Pull-up", "Plank"]
+    }
+  }
+}

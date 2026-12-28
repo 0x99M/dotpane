@@ -1,0 +1,26 @@
+{
+  "order": 4021,
+  "plan": "max",
+  "extends": "medication-schedule",
+  "summary": "Your own medicine log: ticks with a 30-day history grid, counts left, refill dates and CSV export.",
+  "tags": ["medication", "reminders", "health", "refills", "history", "personal"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Your list.",
+      "text": "Add each medicine as your prescriber gave it: name, the dose in your own words, the times of day, how many you take each time and how many you have."
+    },
+    {
+      "head": "Tick.",
+      "text": "Tick each dose as you take it. Step back up to a week to add a tick you forgot. Each tick takes the count left down."
+    },
+    {
+      "head": "History.",
+      "text": "A grid shows the last 14 or 30 days for each medicine, with the share of doses ticked. Show the log as CSV text to copy."
+    },
+    {
+      "head": "Refills.",
+      "text": "From the count left and the doses a day, the pane shows the day you run out and marks refill soon. Ticks are kept in dash.storage for 60 days."
+    }
+  ]
+}

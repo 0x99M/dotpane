@@ -1,0 +1,20 @@
+{
+  "name": "Codeberg issue desk",
+  "description": "The open issues of a Codeberg repository with label filters and open milestones with their progress, and buttons to comment on an issue or close it.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repository)",
+      "default": "forgejo/forgejo"
+    }
+  },
+  "secrets": {
+    "CODEBERG_TOKEN": {
+      "label": "Codeberg access token with the write:issue scope",
+      "hosts": ["codeberg.org"],
+      "required": true
+    }
+  },
+  "network": ["codeberg.org"]
+}

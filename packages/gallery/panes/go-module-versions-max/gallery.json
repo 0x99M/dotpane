@@ -1,0 +1,22 @@
+{
+  "order": 3103,
+  "plan": "max",
+  "extends": "go-module-versions",
+  "summary": "Several Go modules on one release timeline, with how often each ships and its latest releases.",
+  "tags": ["go", "golang", "modules", "releases", "devops", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the Go module proxy (proxy.golang.org) for each module's latest version, and deps.dev for every version with its publish date. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Plot.",
+      "text": "Each module gets a row on a shared timeline: a short mark for each patch, a tall one for each minor or major release, and the latest in lime. Untagged commits are left out."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each row counts the releases in the window. Pick a row to see its last releases, the days between them and how often it ships on average."
+    }
+  ]
+}

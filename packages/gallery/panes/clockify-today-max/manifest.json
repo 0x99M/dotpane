@@ -1,0 +1,36 @@
+{
+  "name": "Clockify timer",
+  "description": "Start and stop your Clockify timer from the canvas, with today's and this week's totals and a week chart by project.",
+  "size": {
+    "default": [6, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Where your Clockify workspace's data is kept",
+      "options": ["Global", "EU (Germany)", "USA", "UK", "Australia"],
+      "default": "Global"
+    }
+  },
+  "secrets": {
+    "CLOCKIFY_KEY": {
+      "label": "Clockify API key (Profile settings → API)",
+      "hosts": [
+        "api.clockify.me",
+        "euc1.clockify.me",
+        "use2.clockify.me",
+        "euw2.clockify.me",
+        "apse2.clockify.me"
+      ],
+      "required": true
+    }
+  },
+  "network": [
+    "api.clockify.me",
+    "euc1.clockify.me",
+    "use2.clockify.me",
+    "euw2.clockify.me",
+    "apse2.clockify.me"
+  ]
+}

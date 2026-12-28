@@ -1,0 +1,25 @@
+{
+  "name": "monday.com board",
+  "description": "The items of a monday.com board grouped by their status, with a bar showing how the board splits. Leave the board empty to list your boards and their IDs.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "boardId": {
+      "type": "string",
+      "label": "Board ID (the number in the board URL)",
+      "default": ""
+    },
+    "statusColumn": {
+      "type": "string",
+      "label": "Status column ID (empty: the first status column)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "MONDAY_TOKEN": {
+      "label": "monday.com personal API token (Avatar, Developers, My access tokens)",
+      "hosts": ["api.monday.com"],
+      "required": true
+    }
+  },
+  "network": ["api.monday.com"]
+}

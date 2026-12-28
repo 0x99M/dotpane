@@ -1,0 +1,23 @@
+{
+  "name": "Space weather desk",
+  "description": "A 3-day Kp chart with NOAA's forecast, solar wind speed and magnetic field with a trend line, the NOAA R, S and G scales for today and the next days, and the latest alerts and watches from the Space Weather Prediction Center.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "place": { "type": "string", "label": "Place name, for the label", "default": "Oslo" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude of the place",
+      "default": 59.91,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude of the place",
+      "default": 10.75,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "network": ["services.swpc.noaa.gov"]
+}

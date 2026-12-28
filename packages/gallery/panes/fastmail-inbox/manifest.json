@@ -1,0 +1,16 @@
+{
+  "name": "Fastmail inbox",
+  "description": "How many unread messages wait in your Fastmail Inbox, and the newest of them with sender, subject and a preview.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "unreadOnly": { "type": "boolean", "label": "List only unread messages", "default": true }
+  },
+  "secrets": {
+    "FASTMAIL_TOKEN": {
+      "label": "Fastmail API token with Mail read access (Settings, Privacy & Security)",
+      "hosts": ["api.fastmail.com"],
+      "required": true
+    }
+  },
+  "network": ["api.fastmail.com"]
+}

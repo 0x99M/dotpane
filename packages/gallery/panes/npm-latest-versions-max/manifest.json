@@ -1,0 +1,18 @@
+{
+  "name": "npm release history",
+  "description": "Your npm packages with their latest versions, and for the one you pick its release history: releases per month over two years, the latest releases with deprecation notes, its dist-tags and a year of weekly downloads. Uses npm's public APIs and deps.dev; no key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "packages": {
+      "type": "string[]",
+      "label": "npm packages (up to 10)",
+      "default": ["react", "typescript", "vite", "next", "eslint", "@types/node"]
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "List prereleases (beta, rc, canary)",
+      "default": false
+    }
+  },
+  "network": ["registry.npmjs.org", "api.npmjs.org", "api.deps.dev"]
+}

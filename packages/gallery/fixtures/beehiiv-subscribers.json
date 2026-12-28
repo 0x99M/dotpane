@@ -1,0 +1,37 @@
+{
+  "props": {
+    "publicationId": "pub_ad76629e-4a39-43ad-8055-0ee89dc6db15"
+  },
+  "storage": {
+    "counts": {
+      "publication": "pub_ad76629e-4a39-43ad-8055-0ee89dc6db15",
+      "days": {
+        "2020-01-01": 12790
+      }
+    }
+  },
+  "responses": [
+    {
+      "match": ["api.beehiiv.com/v2/publications/pub_ad76629e-4a39-43ad-8055-0ee89dc6db15?expand"],
+      "json": {
+        "data": {
+          "id": "pub_ad76629e-4a39-43ad-8055-0ee89dc6db15",
+          "name": "Bee Informed",
+          "organization_name": "Example Media",
+          "referral_program_enabled": true,
+          "created": 1715698529,
+          "stats": {
+            "active_subscriptions": 12840,
+            "active_premium_subscriptions": 412,
+            "active_free_subscriptions": 12428,
+            "average_open_rate": 47.3,
+            "average_click_rate": 6.1,
+            "total_sent": 384210,
+            "total_unique_opened": 181731,
+            "total_clicked": 23437
+          }
+        }
+      }
+    }
+  ]
+}

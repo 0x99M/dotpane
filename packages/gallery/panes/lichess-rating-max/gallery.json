@@ -1,0 +1,22 @@
+{
+  "order": 1113,
+  "plan": "max",
+  "extends": "lichess-rating",
+  "summary": "A year of Lichess rating history, the current or last game, and puzzle records.",
+  "tags": ["chess", "lichess", "games", "charts", "puzzles"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Lichess's public API for the profile and the current or last game, one request at a time. The rating history is asked once an hour. All answers are cached."
+    },
+    {
+      "head": "Chart.",
+      "text": "The rating you pick is drawn over the last 12 months, with the highest and lowest marked and the change since a year ago."
+    },
+    {
+      "head": "Play.",
+      "text": "Beside it: the game in progress or the last one, with opponent, ratings, opening and result, and the puzzle rating with best Storm, Streak and Racer scores."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lichess stats",
+  "description": "A Lichess player's rating history over a year as a chart, the game they are playing now or played last, and their puzzle rating with Storm, Streak and Racer records.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "username": { "type": "string", "label": "Lichess username", "default": "thibault" },
+    "perf": {
+      "type": "select",
+      "label": "Rating to chart",
+      "options": ["bullet", "blitz", "rapid", "classical", "correspondence", "puzzle"],
+      "default": "blitz"
+    }
+  },
+  "network": ["lichess.org"]
+}

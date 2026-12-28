@@ -1,0 +1,20 @@
+{
+  "name": "JSON workbench",
+  "description": "Check, format, minify and sort JSON with the exact line and column of any mistake; browse it as a collapsible tree with search and the path of every value; and compare two documents to see what was added, removed or changed. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Tree", "Edit", "Diff"],
+      "default": "Tree"
+    },
+    "indent": {
+      "type": "select",
+      "label": "Indent",
+      "options": ["2 spaces", "4 spaces", "Tab"],
+      "default": "2 spaces"
+    }
+  },
+  "network": []
+}

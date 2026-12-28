@@ -1,0 +1,32 @@
+{
+  "name": "Search Console clicks",
+  "description": "A site's clicks from Google Search over the last 7, 28 or 90 days, with impressions, click rate and average position, a daily chart, and the top queries or pages.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Property (https://www.example.com/ or sc-domain:example.com)",
+      "default": ""
+    },
+    "days": {
+      "type": "select",
+      "label": "Days",
+      "options": ["7", "28", "90"],
+      "default": "28"
+    },
+    "list": {
+      "type": "select",
+      "label": "List",
+      "options": ["Queries", "Pages"],
+      "default": "Queries"
+    }
+  },
+  "secrets": {
+    "GSC_KEY": {
+      "label": "Google Search Console service account key file (the JSON from Google Cloud)",
+      "hosts": ["www.googleapis.com"],
+      "required": true
+    }
+  },
+  "network": ["www.googleapis.com"]
+}

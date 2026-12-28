@@ -1,0 +1,21 @@
+{
+  "order": 2108,
+  "plan": "pro",
+  "summary": "An Ethereum address's ETH balance, its dollar value and the latest transactions.",
+  "tags": ["ethereum", "crypto", "wallet", "etherscan", "blockchain"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Etherscan for the address's balance and its 10 newest transactions, with your free Etherscan key as a placeholder the server fills in."
+    },
+    {
+      "head": "Price.",
+      "text": "Once an hour it also asks Etherscan for the ETH price in dollars, so the balance shows its value too."
+    },
+    {
+      "head": "List.",
+      "text": "Each transaction shows whether ETH came in or went out, how much, the other address, how long ago and whether it failed."
+    }
+  ]
+}

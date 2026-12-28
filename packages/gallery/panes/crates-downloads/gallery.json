@@ -1,0 +1,21 @@
+{
+  "order": 3106,
+  "plan": "pro",
+  "summary": "Downloads of a Rust crate from crates.io in the last 90 days and in all, with its latest version.",
+  "tags": ["rust", "crates", "cargo", "stats", "devops"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the crates.io API for the crate in its settings and its default version. No key is needed; the answer is cached for an hour."
+    },
+    {
+      "head": "Why slowly.",
+      "text": "crates.io counts downloads once a day and asks API users to keep their calls light, so the pane asks rarely."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the last 90 days' downloads, with the all-time total, the latest version, when it came out and its license."
+    }
+  ]
+}

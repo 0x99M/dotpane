@@ -1,0 +1,241 @@
+{
+  "responses": [
+    {
+      "match": ["api.opsgenie.com/v2/alerts?", "query=status"],
+      "json": {
+        "data": [
+          {
+            "id": "70413a06-38d6-4c85-92b8-5ebc900d42e2",
+            "tinyId": "1791",
+            "alias": "event_573",
+            "message": "Checkout API error rate above 5%",
+            "status": "open",
+            "acknowledged": false,
+            "isSeen": true,
+            "tags": ["Critical", "checkout"],
+            "snoozed": false,
+            "count": 4,
+            "lastOccurredAt": "__AGO_3m__",
+            "createdAt": "__AGO_25m__",
+            "updatedAt": "__AGO_3m__",
+            "source": "Datadog",
+            "owner": "",
+            "priority": "P1",
+            "responders": [{ "id": "4513b7ea-3b91-438f-b7e4-e3e54af9147c", "type": "team" }],
+            "integration": {
+              "id": "4513b7ea-3b91-438f-b7e4-e3e54af9147c",
+              "name": "Datadog",
+              "type": "Datadog"
+            },
+            "report": {}
+          },
+          {
+            "id": "9a1f7c22-5e0b-4d8a-8a45-0c3b4f6e2b11",
+            "tinyId": "1790",
+            "alias": "disk-db-2",
+            "message": "Disk usage 91% on db-2",
+            "status": "open",
+            "acknowledged": true,
+            "isSeen": true,
+            "tags": ["database"],
+            "snoozed": false,
+            "count": 1,
+            "lastOccurredAt": "__AGO_2h__",
+            "createdAt": "__AGO_2h__",
+            "updatedAt": "__AGO_90m__",
+            "source": "Prometheus",
+            "owner": "ana@example.com",
+            "priority": "P3",
+            "responders": [{ "id": "bb4d9938-c3c2-455d-aaab-727aa701c0d8", "type": "user" }],
+            "integration": {
+              "id": "aee8a0de-c80f-4515-a232-501c0bc9d715",
+              "name": "Prometheus",
+              "type": "Prometheus"
+            },
+            "report": { "ackTime": 1802000, "acknowledgedBy": "ana@example.com" }
+          },
+          {
+            "id": "c3f2d0b9-7f6e-4b3c-9d2a-1e8f5a4b6c70",
+            "tinyId": "1786",
+            "alias": "cert-expiry-www",
+            "message": "TLS certificate for www.example.com expires in 14 days",
+            "status": "open",
+            "acknowledged": false,
+            "isSeen": false,
+            "tags": ["tls"],
+            "snoozed": true,
+            "snoozedUntil": "__IN_1d__",
+            "count": 1,
+            "lastOccurredAt": "__AGO_2d__",
+            "createdAt": "__AGO_2d__",
+            "updatedAt": "__AGO_1d__",
+            "source": "Zion",
+            "owner": "",
+            "priority": "P5",
+            "responders": [],
+            "integration": {
+              "id": "80564037-1984-4f38-b98e-8a1f662df552",
+              "name": "Default API",
+              "type": "API"
+            },
+            "report": {}
+          }
+        ],
+        "paging": {
+          "first": "https://api.opsgenie.com/v2/alerts?query=status%3A%20open&offset=0&limit=100&sort=createdAt&order=desc",
+          "last": "https://api.opsgenie.com/v2/alerts?query=status%3A%20open&offset=0&limit=100&sort=createdAt&order=desc"
+        },
+        "took": 0.605,
+        "requestId": "9ae63dd7-ed00-4c81-86f0-c4ffd33142c9"
+      }
+    },
+    {
+      "match": ["api.opsgenie.com/v2/alerts?", "query=createdAt"],
+      "json": {
+        "data": [
+          {
+            "id": "70413a06-38d6-4c85-92b8-5ebc900d42e2",
+            "tinyId": "1791",
+            "message": "Checkout API error rate above 5%",
+            "status": "open",
+            "acknowledged": false,
+            "count": 4,
+            "createdAt": "__AGO_25m__",
+            "source": "Datadog",
+            "priority": "P1",
+            "report": {}
+          },
+          {
+            "id": "9a1f7c22-5e0b-4d8a-8a45-0c3b4f6e2b11",
+            "tinyId": "1790",
+            "message": "Disk usage 91% on db-2",
+            "status": "open",
+            "acknowledged": true,
+            "count": 1,
+            "createdAt": "__AGO_2h__",
+            "source": "Prometheus",
+            "priority": "P3",
+            "report": { "ackTime": 1802000, "acknowledgedBy": "ana@example.com" }
+          },
+          {
+            "id": "5d0c7e1a-2b3f-4c8d-9e6a-7f1b2c3d4e51",
+            "tinyId": "1789",
+            "message": "Checkout API p99 latency above 2 s",
+            "status": "closed",
+            "acknowledged": true,
+            "count": 2,
+            "createdAt": "__AGO_1d__",
+            "source": "Datadog",
+            "priority": "P2",
+            "report": {
+              "ackTime": 240000,
+              "closeTime": 2700000,
+              "acknowledgedBy": "sam@example.com",
+              "closedBy": "sam@example.com"
+            }
+          },
+          {
+            "id": "c3f2d0b9-7f6e-4b3c-9d2a-1e8f5a4b6c70",
+            "tinyId": "1786",
+            "message": "TLS certificate for www.example.com expires in 14 days",
+            "status": "open",
+            "acknowledged": false,
+            "count": 1,
+            "createdAt": "__AGO_2d__",
+            "source": "Zion",
+            "priority": "P5",
+            "report": {}
+          },
+          {
+            "id": "e8a7b6c5-d4e3-4f2a-b1c0-9d8e7f6a5b42",
+            "tinyId": "1782",
+            "message": "Queue depth above 10k on jobs-worker",
+            "status": "closed",
+            "acknowledged": true,
+            "count": 7,
+            "createdAt": "__AGO_4d__",
+            "source": "Prometheus",
+            "priority": "P3",
+            "report": {
+              "ackTime": 600000,
+              "closeTime": 5400000,
+              "acknowledgedBy": "ana@example.com",
+              "closedBy": "ana@example.com"
+            }
+          },
+          {
+            "id": "f1e2d3c4-b5a6-4978-8a6b-5c4d3e2f1a03",
+            "tinyId": "1779",
+            "message": "Checkout API error rate above 5%",
+            "status": "closed",
+            "acknowledged": true,
+            "count": 1,
+            "createdAt": "__AGO_5d__",
+            "source": "Datadog",
+            "priority": "P1",
+            "report": {
+              "ackTime": 95000,
+              "closeTime": 1500000,
+              "acknowledgedBy": "sam@example.com",
+              "closedBy": "sam@example.com"
+            }
+          }
+        ],
+        "paging": {
+          "first": "https://api.opsgenie.com/v2/alerts?offset=0&limit=100&sort=createdAt&order=desc"
+        },
+        "took": 0.412,
+        "requestId": "0c4f1a2b-3d5e-4f60-8172-93a4b5c6d7e8"
+      }
+    },
+    {
+      "match": ["api.opsgenie.com/v2/schedules/", "/on-calls"],
+      "json": {
+        "data": {
+          "_parent": {
+            "id": "d875e654-9b4e-4219-a3c3-0c26936d18de",
+            "name": "Platform primary",
+            "enabled": true
+          },
+          "onCallRecipients": ["ana@example.com"]
+        },
+        "took": 0.104,
+        "requestId": "c94cd1f6-ad4a-4b9e-a4a7-5d3f1c0f7a35"
+      }
+    },
+    {
+      "match": ["api.opsgenie.com/v2/schedules"],
+      "json": {
+        "data": [
+          {
+            "id": "d875e654-9b4e-4219-a3c3-0c26936d18de",
+            "name": "Platform primary",
+            "description": "Weekly rotation for the platform team",
+            "timezone": "Europe/London",
+            "enabled": true,
+            "ownerTeam": {
+              "id": "6c7be998-fad9-4491-a9a7-d99a1b4c0ae5",
+              "name": "platform"
+            },
+            "rotations": []
+          },
+          {
+            "id": "4a9e4b7c-b5d2-4ecb-b82c-e3b52a1c829c",
+            "name": "Payments",
+            "description": "",
+            "timezone": "America/New_York",
+            "enabled": true,
+            "ownerTeam": {
+              "id": "8b2a7c51-3f0d-4c8e-9a1b-2c3d4e5f6a7b",
+              "name": "payments"
+            },
+            "rotations": []
+          }
+        ],
+        "expandable": ["rotation"],
+        "took": 0.096,
+        "requestId": "7f3a2b1c-0d9e-4f8a-b7c6-5d4e3f2a1b0c"
+      }
+    }
+  ]
+}

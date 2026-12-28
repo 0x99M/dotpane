@@ -1,0 +1,40 @@
+{
+  "responses": [
+    {
+      "match": ["api.linear.app/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "teams": {
+            "nodes": [
+              {
+                "id": "00000000-0000-0006-2e2a-c13ef8e9090c",
+                "key": "DES",
+                "name": "Design",
+                "activeCycle": null
+              },
+              {
+                "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                "key": "ENG",
+                "name": "Engineering",
+                "activeCycle": {
+                  "id": "00000000-0000-000c-5c55-827df1d1e1dd",
+                  "number": 42,
+                  "name": null,
+                  "startsAt": "__AGO_6d__",
+                  "endsAt": "__IN_8d__",
+                  "progress": 0.41,
+                  "scopeHistory": [30, 31, 31, 34, 34, 35, 36],
+                  "completedScopeHistory": [0, 2, 5, 7, 9, 12, 14],
+                  "inProgressScopeHistory": [4, 6, 8, 9, 10, 9, 8],
+                  "issueCountHistory": [14, 15, 15, 16, 16, 17, 18],
+                  "completedIssueCountHistory": [0, 1, 2, 3, 4, 6, 7]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

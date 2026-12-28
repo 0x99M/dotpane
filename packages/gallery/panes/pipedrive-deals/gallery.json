@@ -1,0 +1,20 @@
+{
+  "order": 1416,
+  "summary": "Open Pipedrive deals per stage of a pipeline, with the count and value in each.",
+  "tags": ["pipedrive", "crm", "sales", "deals", "pipeline"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Once an hour the pane reads your Pipedrive pipelines and their stages, with your API token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the open deals in the pipeline named in settings, or your first one, up to 1,500."
+    },
+    {
+      "head": "Add up.",
+      "text": "Deals are counted per stage in pipeline order and their values added up in the currency most of them use; a bar shows where the money sits."
+    }
+  ]
+}

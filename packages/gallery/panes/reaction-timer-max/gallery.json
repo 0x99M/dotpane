@@ -1,0 +1,26 @@
+{
+  "order": 1817,
+  "plan": "max",
+  "extends": "reaction-timer",
+  "summary": "Sessions of 5 or 10 rounds with average, median and best, colour or shape cues, and your history.",
+  "tags": ["fun", "games", "reflexes", "timer", "stats", "accessibility"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Session.",
+      "text": "Press Start, the pad or Space. Each round waits a random 1.5 to 4.5 seconds, then cues you; the next round follows by itself until the session ends. Escape stops it."
+    },
+    {
+      "head": "Cue.",
+      "text": "Choose a colour change, a large shape that appears, or both, so the test works without telling colours apart. There is no sound, so it's fine in a quiet room."
+    },
+    {
+      "head": "Score.",
+      "text": "Each attempt is timed with performance.now(). Early presses are counted as false starts and the round runs again. You get the average, median and best, and a bar per attempt."
+    },
+    {
+      "head": "History.",
+      "text": "The last 60 sessions are kept in dash.storage, charted by average and best, with your all-time best on top."
+    }
+  ]
+}

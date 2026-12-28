@@ -1,0 +1,68 @@
+{
+  "props": { "accountId": "1234567" },
+  "responses": [
+    {
+      "match": ["api.newrelic.com/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "actor": {
+            "account": {
+              "name": "Example Production",
+              "aiIssues": {
+                "issues": {
+                  "issues": [
+                    {
+                      "acknowledgedAt": null,
+                      "acknowledgedBy": null,
+                      "activatedAt": 1794922000000,
+                      "createdAt": 1794921880000,
+                      "entityNames": ["checkout-service (production)"],
+                      "issueId": "1a3a0581-aefc-4027-91a0-a941072101c0",
+                      "priority": "CRITICAL",
+                      "state": "ACTIVATED",
+                      "title": [
+                        "Metric query result is > 0.69 for 5 minutes on 'Latency in Production'"
+                      ],
+                      "totalIncidents": 1
+                    },
+                    {
+                      "acknowledgedAt": 1794893000000,
+                      "acknowledgedBy": "ops@example.com",
+                      "activatedAt": 1794890000000,
+                      "createdAt": 1794889880000,
+                      "entityNames": [
+                        "hour-timeslice-writer (eu-production)",
+                        "metric-timeslice-service (eu-production)"
+                      ],
+                      "issueId": "fd5fda9e-6bfe-469a-8cf7-822986401033",
+                      "priority": "HIGH",
+                      "state": "ACTIVATED",
+                      "title": [
+                        "'Custom/CassandraClient/hour_timeslice_cluster_main/percentile/95th' > 0.5 for at least 5 minutes on 'hour-timeslice-writer (eu-production)'",
+                        "'Custom/CassandraClient/hour_timeslice_cluster_main/percentile/95th' > 0.5 for at least 5 minutes on 'metric-timeslice-service (eu-production)'"
+                      ],
+                      "totalIncidents": 2
+                    },
+                    {
+                      "acknowledgedAt": null,
+                      "acknowledgedBy": null,
+                      "activatedAt": null,
+                      "createdAt": 1794924500000,
+                      "entityNames": ["RB PV"],
+                      "issueId": "e506476f-d804-4e5c-92b5-da8db622f10d",
+                      "priority": "MEDIUM",
+                      "state": "CREATED",
+                      "title": ["PageView query result is > 1.3 for 2 minutes on 'RB PV '"],
+                      "totalIncidents": 1
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "HN keyword watch",
+  "description": "Watches Hacker News stories and comments for up to four keywords and counts what is new since your last visit.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "keywords": {
+      "type": "string[]",
+      "label": "Keywords or phrases (the first four are watched)",
+      "default": ["postgres", "rust", "sqlite"]
+    },
+    "comments": {
+      "type": "boolean",
+      "label": "Include comments",
+      "default": true
+    }
+  },
+  "network": ["hn.algolia.com"]
+}

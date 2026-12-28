@@ -1,0 +1,23 @@
+{
+  "name": "Cricket scores",
+  "description": "Current cricket matches around the world from CricketData.org: live ones first, with each side's runs, wickets and overs and the latest status. Uses your free CricketData API key.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "format": {
+      "type": "select",
+      "label": "Format",
+      "options": ["All", "Test", "ODI", "T20"],
+      "default": "All"
+    },
+    "hideFinished": { "type": "boolean", "label": "Hide finished matches", "default": false }
+  },
+  "secrets": {
+    "CRICAPI_KEY": {
+      "label": "CricketData.org API key (free plan: 100 calls a day)",
+      "hosts": ["api.cricapi.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.cricapi.com"]
+}

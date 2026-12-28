@@ -1,0 +1,22 @@
+{
+  "order": 2003,
+  "plan": "max",
+  "extends": "discogs-collection",
+  "summary": "Your Discogs collection's value, genres, decades and formats, latest wants and a random record.",
+  "tags": ["discogs", "music", "vinyl", "collection", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Discogs for your collection size, its value estimate (lowest, median, highest) and your latest wants, with your token as a placeholder."
+    },
+    {
+      "head": "Count.",
+      "text": "It reads your whole collection 500 records per run and keeps the counts by genre, decade and format in the pane's storage. Once a week it counts again."
+    },
+    {
+      "head": "Show.",
+      "text": "Switch the chart between genre, decade and format. Another record picks a random one from your shelves to play next."
+    }
+  ]
+}

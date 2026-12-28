@@ -1,0 +1,22 @@
+{
+  "order": 107,
+  "plan": "max",
+  "extends": "days-since",
+  "summary": "Several day counters with reset buttons, a history of resets and the longest streak.",
+  "tags": ["time", "dates", "counter", "streak", "habits"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "Name a counter and, if it started earlier, its first day. Counters are saved in dash.storage."
+    },
+    {
+      "head": "Reset.",
+      "text": "Reset asks once more before it acts. The streak that ended goes into the counter's history."
+    },
+    {
+      "head": "Look back.",
+      "text": "History draws every streak as a bar, the current one in lime, lists each reset and names the longest streak."
+    }
+  ]
+}

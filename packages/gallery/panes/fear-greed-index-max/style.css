@@ -1,0 +1,156 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+header a,
+footer,
+.ends,
+dt,
+#summary,
+#message {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+header a {
+  color: var(--dash-muted, #555d6a);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(130px, 1fr) minmax(0, 2fr);
+  gap: 14px;
+}
+
+section {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#gauge {
+  width: 100%;
+  max-height: 110px;
+}
+
+#arcs path {
+  fill: none;
+  stroke-width: 12;
+}
+
+#needle {
+  stroke: #1a1c1f;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform-origin: 60px 62px;
+}
+
+#gauge circle {
+  fill: #1a1c1f;
+}
+
+.now {
+  text-align: center;
+}
+
+#value {
+  font-size: 26px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+#label {
+  font-weight: 700;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 2px 8px;
+  margin: 6px 0 0;
+  overflow: auto;
+}
+
+dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar button {
+  padding: 2px 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.bar button[aria-pressed='true'] {
+  border-color: #1a1c1f;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+#chart {
+  flex: 1;
+  min-height: 60px;
+  width: 100%;
+  margin-top: 6px;
+}
+
+#chart line {
+  stroke: var(--dash-border, #d5d9df);
+  stroke-dasharray: 3 3;
+  vector-effect: non-scaling-stroke;
+}
+
+#area {
+  fill: #e3f7a8;
+}
+
+#line {
+  fill: none;
+  stroke: #1a1c1f;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.ends {
+  display: flex;
+  justify-content: space-between;
+}
+
+#message {
+  margin: 0;
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Chore chart",
+  "description": "A weekly chore rota with points per chore: tick what is done, swap a chore to someone else or skip it this week, and a chart of the last eight weeks that shows whether the work is shared fairly. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "people": {
+      "type": "string[]",
+      "label": "People",
+      "default": ["Alex", "Sam", "Jo"]
+    },
+    "chores": {
+      "type": "string[]",
+      "label": "Chores with points, such as Bathroom=3 (1 point when left out)",
+      "default": ["Dishes=3", "Bins=1", "Vacuum=2", "Bathroom=3", "Laundry=2", "Plants=1"]
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <span id="project" data-dash-private>CircleCI insights</span>
+    <span id="summary"></span>
+  </header>
+  <div class="body">
+    <section class="insights">
+      <div class="cols" aria-hidden="true">
+        <span>Workflow</span><span>Passed</span><span>Runs</span><span>Median</span><span>p95</span>
+      </div>
+      <ul id="flows" data-dash-private aria-label="Workflows"></ul>
+      <h2 id="chart-title">Recent runs</h2>
+      <div id="bars" class="bars" role="img" aria-label="No runs yet"></div>
+      <p id="legend" class="legend"></p>
+    </section>
+    <section class="recent">
+      <h2>Latest pipelines</h2>
+      <ol id="pipelines"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

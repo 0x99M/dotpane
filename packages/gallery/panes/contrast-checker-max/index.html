@@ -1,0 +1,53 @@
+<div class="pane">
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="matrix">Matrix</button>
+    <button type="button" role="tab" data-tab="pair">Pair &amp; fixes</button>
+    <button type="button" role="tab" data-tab="vision">Vision</button>
+  </div>
+
+  <section data-panel="matrix" class="panel">
+    <div class="palette">
+      <div id="chips" class="chips"></div>
+      <button id="add" type="button" class="quiet">+ Add</button>
+      <button id="reset" type="button" class="quiet">Reset</button>
+    </div>
+    <p id="summary" class="note"></p>
+    <div class="grid-wrap"><table id="matrix" class="matrix"></table></div>
+  </section>
+
+  <section data-panel="pair" class="panel">
+    <div class="inputs">
+      <div class="pick">
+        <label for="fg">Text</label>
+        <input id="fg-pick" type="color" aria-label="Pick the text colour" />
+        <input id="fg" type="text" spellcheck="false" autocomplete="off" maxlength="7" />
+      </div>
+      <button id="swap" type="button" class="quiet" aria-label="Swap the two colours">⇄</button>
+      <div class="pick">
+        <label for="bg">Background</label>
+        <input id="bg-pick" type="color" aria-label="Pick the background colour" />
+        <input id="bg" type="text" spellcheck="false" autocomplete="off" maxlength="7" />
+      </div>
+      <div class="ratio">
+        <strong id="ratio">-</strong>
+        <span id="verdict"></span>
+      </div>
+    </div>
+    <div class="pair-body">
+      <div id="sample" class="sample">
+        <b>Large text, 24 px</b>
+        <span>Normal text at 14 px, as most body copy is set.</span>
+        <ul id="checks" class="checks"></ul>
+      </div>
+      <div class="fixes">
+        <h3>Nearest colours that pass</h3>
+        <ul id="fixes"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section data-panel="vision" class="panel">
+    <p class="note">The current pair and the palette as each kind of colour vision sees them.</p>
+    <ul id="vision" class="vision"></ul>
+  </section>
+</div>

@@ -1,0 +1,17 @@
+{
+  "name": "Word of the day",
+  "description": "Wordnik's word of the day with its definitions, an example and the note on where it comes from.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "examples": { "type": "boolean", "label": "Show an example sentence", "default": true }
+  },
+  "secrets": {
+    "WORDNIK_API_KEY": {
+      "label": "Wordnik API key",
+      "hosts": ["api.wordnik.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.wordnik.com"]
+}

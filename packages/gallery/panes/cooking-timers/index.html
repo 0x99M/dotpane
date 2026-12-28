@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong>Timers</strong>
+    <span id="status"></span>
+  </header>
+  <ul id="grid" aria-label="Timers"></ul>
+  <p id="empty" hidden>No timers yet. Add one below.</p>
+  <form id="form">
+    <input id="name" maxlength="24" placeholder="Name" aria-label="Timer name" required />
+    <input
+      id="time"
+      maxlength="6"
+      placeholder="9 or 4:30"
+      aria-label="Minutes, or minutes:seconds"
+      required
+    />
+    <button type="submit" class="go">Add</button>
+  </form>
+  <p id="err" role="alert"></p>
+</div>

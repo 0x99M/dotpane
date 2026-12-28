@@ -1,0 +1,40 @@
+{
+  "name": "Salary converter",
+  "description": "Type pay for an hour, a day, a week, a month or a year and see it for all the others, from the hours and weeks you work. Before tax.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "hours": { "type": "number", "label": "Hours a week", "default": 40, "min": 1, "max": 100 },
+    "days": { "type": "number", "label": "Days a week", "default": 5, "min": 1, "max": 7 },
+    "weeks": {
+      "type": "number",
+      "label": "Paid weeks a year",
+      "default": 52,
+      "min": 1,
+      "max": 53
+    }
+  },
+  "network": []
+}

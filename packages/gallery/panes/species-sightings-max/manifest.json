@@ -1,0 +1,30 @@
+{
+  "name": "Species explorer",
+  "description": "What lives near a place you choose, from GBIF's open biodiversity records: the most recorded species of the last 12 months, sightings by month, and the latest sightings with photos where their licence allows. Click a species to see its own latest sightings. Only CC0 and CC BY records are shown. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "placeName": { "type": "string", "label": "Name of the place", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "radiusKm": {
+      "type": "number",
+      "label": "Radius (km)",
+      "default": 10,
+      "min": 1,
+      "max": 100
+    }
+  },
+  "network": ["api.gbif.org"]
+}

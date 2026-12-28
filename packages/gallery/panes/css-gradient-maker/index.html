@@ -1,0 +1,32 @@
+<div class="pane">
+  <div id="preview" class="preview" role="img" aria-label="Gradient preview">
+    <button id="swap" type="button" class="chip" title="Swap the colours">⇄ Swap</button>
+    <button id="random" type="button" class="chip" title="Random colours">Random</button>
+  </div>
+  <div class="row">
+    <div class="color">
+      <input id="from" type="color" aria-label="Start colour" />
+      <input
+        id="from-hex"
+        class="hex"
+        maxlength="7"
+        spellcheck="false"
+        aria-label="Start colour hex"
+      />
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="color">
+      <input id="to" type="color" aria-label="End colour" />
+      <input id="to-hex" class="hex" maxlength="7" spellcheck="false" aria-label="End colour hex" />
+    </div>
+  </div>
+  <div class="row">
+    <label for="angle" class="label">Angle</label>
+    <input id="angle" type="range" min="0" max="359" step="1" />
+    <output id="angle-value" for="angle" class="value"></output>
+  </div>
+  <div class="code-row">
+    <code id="css" class="code"></code>
+    <button id="copy" type="button" class="primary">Copy</button>
+  </div>
+</div>

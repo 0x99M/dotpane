@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <span id="title">Hockey</span>
+    <div class="tabs" role="tablist" aria-label="Hockey league">
+      <button type="button" role="tab" id="tab-games" aria-selected="true" aria-controls="games">
+        Games
+      </button>
+      <button type="button" role="tab" id="tab-table" aria-selected="false" aria-controls="table">
+        Standings
+      </button>
+    </div>
+  </header>
+  <section id="games" role="tabpanel" aria-labelledby="tab-games">
+    <div class="bar">
+      <button type="button" id="prev" aria-label="Previous day">‹</button>
+      <span id="day"></span>
+      <button type="button" id="next" aria-label="Next day">›</button>
+      <button type="button" id="today" class="link" hidden>Today</button>
+    </div>
+    <ul id="list" aria-label="Games"></ul>
+  </section>
+  <section id="table" role="tabpanel" aria-labelledby="tab-table" hidden>
+    <div class="bar">
+      <label class="pick"
+        >Group
+        <select id="group"></select
+      ></label>
+    </div>
+    <div class="grid" id="standings" role="table" aria-label="Standings"></div>
+  </section>
+  <p id="note" class="note"></p>
+</div>

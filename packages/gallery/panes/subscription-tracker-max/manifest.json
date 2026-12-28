@@ -1,0 +1,41 @@
+{
+  "name": "Subscription costs",
+  "description": "Subscriptions in any currency with categories: yearly totals by category as a chart, a calendar of upcoming renewals, and the monthly and yearly cost in your main currency from rates you set. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Main currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "rates": {
+      "type": "string[]",
+      "label": "Rates as CODE=rate, such as EUR=1.08 (one EUR in the main currency)",
+      "default": ["EUR=1.08", "GBP=1.27"]
+    },
+    "categories": {
+      "type": "string[]",
+      "label": "Categories",
+      "default": ["Streaming", "Music", "Software", "Cloud storage", "News", "Fitness", "Other"]
+    }
+  },
+  "network": []
+}

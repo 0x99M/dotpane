@@ -1,0 +1,21 @@
+{
+  "order": 420,
+  "plan": "pro",
+  "summary": "The unresolved issues of a Sentry project, with their event and user counts.",
+  "tags": ["sentry", "devops", "errors", "monitoring"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Sentry's API for the unresolved issues of the project in its settings, with your auth token as a placeholder."
+    },
+    {
+      "head": "Region.",
+      "text": "Sentry keeps EU organizations on de.sentry.io; pick the region your organization is in. The pane only ever calls Sentry's own hosts."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the level, the error, where it happened, how many events and users it has, and when it was last seen."
+    }
+  ]
+}

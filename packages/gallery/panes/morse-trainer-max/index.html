@@ -1,0 +1,73 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-listen" aria-selected="true">Listen</button>
+      <button type="button" role="tab" id="tab-send" aria-selected="false">Send</button>
+      <button type="button" role="tab" id="tab-text" aria-selected="false">Text to Morse</button>
+    </div>
+    <span id="speed" class="muted"></span>
+  </div>
+
+  <section id="view-listen" class="view">
+    <div class="bar">
+      <span class="lesson">
+        <button id="down" type="button" class="small" aria-label="Previous lesson">−</button>
+        <b id="lesson"></b>
+        <button id="up" type="button" class="small" aria-label="Next lesson">+</button>
+      </span>
+      <span id="progress" class="muted"></span>
+    </div>
+    <div role="group" id="set" class="set" aria-label="Characters in this lesson"></div>
+    <div class="row">
+      <button id="play" type="button" class="primary">Play a group</button>
+      <button id="replay" type="button" disabled>Replay</button>
+    </div>
+    <form id="copy" class="row">
+      <input
+        id="heard"
+        maxlength="12"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        placeholder="Type what you heard"
+        aria-label="What you heard"
+      />
+      <button type="submit">Check</button>
+    </form>
+    <div id="marks" class="marks" aria-live="polite"></div>
+    <div id="weak" class="muted small-text"></div>
+  </section>
+
+  <section id="view-send" class="view" hidden>
+    <p class="muted small-text">
+      Key the character shown: hold the button (or the space bar) briefly for a dot, longer for a
+      dash. A pause ends the character.
+    </p>
+    <div class="target">
+      <b id="target"></b>
+      <span id="target-code" class="code"></span>
+    </div>
+    <button id="key" type="button" class="key" aria-label="Morse key">Key</button>
+    <div class="keyed">
+      <span id="keyed" class="code" aria-live="polite"></span>
+      <span id="decoded" class="decoded"></span>
+    </div>
+    <p id="send-status" class="status"></p>
+  </section>
+
+  <section id="view-text" class="view" hidden>
+    <textarea
+      id="text"
+      rows="3"
+      maxlength="200"
+      placeholder="Type text to hear it in Morse"
+      aria-label="Text"
+    ></textarea>
+    <div class="row">
+      <button id="speak" type="button" class="primary">Play</button>
+      <button id="stop" type="button">Stop</button>
+    </div>
+    <p id="morse" class="morse"></p>
+  </section>
+  <p id="status" class="status"></p>
+</div>

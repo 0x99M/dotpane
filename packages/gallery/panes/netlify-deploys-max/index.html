@@ -1,0 +1,35 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-tab="site" aria-selected="true">This site</button>
+      <button type="button" role="tab" data-tab="sites" aria-selected="false">All sites</button>
+    </div>
+    <strong id="site" data-dash-private>Netlify</strong>
+  </header>
+  <section id="view-site" class="detail">
+    <dl class="stats">
+      <div>
+        <dt>Succeeded</dt>
+        <dd id="success">–</dd>
+      </div>
+      <div>
+        <dt>Median build</dt>
+        <dd id="median">–</dd>
+      </div>
+      <div>
+        <dt>Last publish</dt>
+        <dd id="published">–</dd>
+      </div>
+      <div>
+        <dt>Building now</dt>
+        <dd id="building">–</dd>
+      </div>
+    </dl>
+    <h3 id="chart-label">Build time per deploy</h3>
+    <svg id="chart" class="chart" role="img" aria-label="Build time chart"></svg>
+    <h3>Recent failures</h3>
+    <ul id="failures" data-dash-private class="events"></ul>
+  </section>
+  <ul id="view-sites" data-dash-private class="list" hidden></ul>
+  <p id="msg" class="msg" hidden></p>
+</div>

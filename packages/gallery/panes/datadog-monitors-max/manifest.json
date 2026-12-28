@@ -1,0 +1,71 @@
+{
+  "name": "Datadog alerts",
+  "description": "Your Datadog monitors by state, filtered by a tag you set or click, which are muted and until when, the last 24 hours of monitor events, and buttons to mute a monitor for an hour or unmute it.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "site": {
+      "type": "select",
+      "label": "Datadog site",
+      "options": [
+        "US1 (datadoghq.com)",
+        "US3 (us3.datadoghq.com)",
+        "US5 (us5.datadoghq.com)",
+        "EU1 (datadoghq.eu)",
+        "AP1 (ap1.datadoghq.com)",
+        "AP2 (ap2.datadoghq.com)",
+        "UK1 (uk1.datadoghq.com)",
+        "US1-FED (ddog-gov.com)",
+        "US2-FED (us2.ddog-gov.com)"
+      ],
+      "default": "US1 (datadoghq.com)"
+    },
+    "tag": {
+      "type": "string",
+      "label": "Only monitors with this tag (e.g. env:prod; blank for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "DD_API_KEY": {
+      "label": "Datadog API key",
+      "hosts": [
+        "api.datadoghq.com",
+        "api.us3.datadoghq.com",
+        "api.us5.datadoghq.com",
+        "api.datadoghq.eu",
+        "api.ap1.datadoghq.com",
+        "api.ap2.datadoghq.com",
+        "api.uk1.datadoghq.com",
+        "api.ddog-gov.com",
+        "api.us2.ddog-gov.com"
+      ],
+      "required": true
+    },
+    "DD_APP_KEY": {
+      "label": "Datadog application key (monitors read, downtimes write, events read)",
+      "hosts": [
+        "api.datadoghq.com",
+        "api.us3.datadoghq.com",
+        "api.us5.datadoghq.com",
+        "api.datadoghq.eu",
+        "api.ap1.datadoghq.com",
+        "api.ap2.datadoghq.com",
+        "api.uk1.datadoghq.com",
+        "api.ddog-gov.com",
+        "api.us2.ddog-gov.com"
+      ],
+      "required": true
+    }
+  },
+  "network": [
+    "api.datadoghq.com",
+    "api.us3.datadoghq.com",
+    "api.us5.datadoghq.com",
+    "api.datadoghq.eu",
+    "api.ap1.datadoghq.com",
+    "api.ap2.datadoghq.com",
+    "api.uk1.datadoghq.com",
+    "api.ddog-gov.com",
+    "api.us2.ddog-gov.com"
+  ]
+}

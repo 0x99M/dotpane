@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Example panes page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:48px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+<div aria-hidden="true" style="position: absolute; right: -240px; top: -80px; width: 760px; height: 760px; background: radial-gradient(closest-side, rgba(183, 156, 255, 0.5), rgba(183, 156, 255, 0))"></div>
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 64px">
+<dc-import name="SiteNav" current="panes" hint-size="100%,88px"></dc-import>
+
+<main style="display: flex; flex-direction: column; gap: 36px">
+<header style="display: flex; flex-direction: column; gap: 18px">
+<h1 style="margin: 0; max-width: 860px; font-size: clamp(36px, 5.6cqi, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.02; text-wrap: balance">Example panes, with their code.</h1>
+<p style="margin: 0; max-width: 620px; font-size: 18px; color: #3d434d">Every pane here is running on this page. Each one is plain HTML, CSS and JS that you can read, copy and change.</p>
+<div role="group" aria-label="Filter examples" style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="4"><button aria-pressed="{{f.on}}" onClick="{{f.pick}}" style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: {{f.bg}}; color: {{f.fg}}; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">{{f.label}}</button></sc-for>
+</div>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<sc-if value="{{show.stream}}" hint-placeholder-val="{{true}}"><article style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneStream" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Live requests chart</h2><p style="margin: 2px 0 8px; color: #3d434d">Polls a metrics API and draws the last minute as a line.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.donut}}" hint-placeholder-val="{{true}}"><article style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneDonut" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Traffic by source</h2><p style="margin: 2px 0 8px; color: #3d434d">Shares of a total, drawn in SVG.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.table}}" hint-placeholder-val="{{true}}"><article style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneTable" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Sortable table</h2><p style="margin: 2px 0 8px; color: #3d434d">Recent deploys, sorted by any column.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.terminal}}" hint-placeholder-val="{{true}}"><article style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneTerminal" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Deploy log</h2><p style="margin: 2px 0 8px; color: #3d434d">The latest lines from a build, as they arrive.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.kanban}}" hint-placeholder-val="{{true}}"><article style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneKanban" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Kanban board</h2><p style="margin: 2px 0 8px; color: #3d434d">Cards you can move between columns.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.clock}}" hint-placeholder-val="{{true}}"><article style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneClock" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Clock</h2><p style="margin: 2px 0 8px; color: #3d434d">The current time, redrawn every second.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.synth}}" hint-placeholder-val="{{true}}"><article style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PaneSynth" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Pocket synth</h2><p style="margin: 2px 0 8px; color: #3d434d">Five notes and the Web Audio API.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+<sc-if value="{{show.pixels}}" hint-placeholder-val="{{true}}"><article style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 12px 12px 22px; border-radius: 30px; background: rgba(255, 255, 255, 0.6)">
+<div style="height: 250px; display: grid; grid-template-columns: minmax(0, 1fr)"><dc-import name="PanePixels" hint-size="100%,250px"></dc-import></div>
+<div style="padding: 0 10px"><h2 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Pixel pad</h2><p style="margin: 2px 0 8px; color: #3d434d">A small drawing grid with four inks.</p><a href="SitePane.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">See the code</a></div>
+</article></sc-if>
+
+</div>
+
+<section style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: clamp(28px, 5cqi, 52px); border-radius: 36px; background: #1a1c1f; color: #ffffff">
+<div><h2 style="margin: 0; font-size: clamp(26px, 3.6cqi, 42px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05">Write your own.</h2><p style="margin: 6px 0 0; max-width: 440px; color: #c9ced6">A pane is a manifest and three files. The docs take about ten minutes.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="SiteDocs.dc.html" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-weight: 700; text-decoration: none">Read the docs</a><a href="SignIn.dc.html" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 999px; background: #26292e; color: #ffffff; font-weight: 700; text-decoration: none">Start free trial</a></div>
+</section>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const filter = (this.state && this.state.filter) || 'all';
+    const tags = { stream: 'data', donut: 'data', table: 'data', terminal: 'data', kanban: 'tools', clock: 'tools', synth: 'fun', pixels: 'fun' };
+    const show = {};
+    Object.keys(tags).forEach((k) => {
+      show[k] = filter === 'all' || tags[k] === filter;
+    });
+    return {
+      show: show,
+      filters: [['all', 'All'], ['data', 'Data'], ['tools', 'Tools'], ['fun', 'Fun']].map((f) => ({
+        label: f[1],
+        on: f[0] === filter,
+        bg: f[0] === filter ? '#1a1c1f' : '#ffffff',
+        fg: f[0] === filter ? '#ffffff' : '#1a1c1f',
+        pick: () => this.setState({ filter: f[0] }),
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

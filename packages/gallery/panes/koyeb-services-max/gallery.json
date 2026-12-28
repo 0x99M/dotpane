@@ -1,0 +1,22 @@
+{
+  "order": 3405,
+  "plan": "max",
+  "extends": "koyeb-services",
+  "summary": "Koyeb deployment history per service with times to go live, plus Redeploy, Pause and Resume.",
+  "tags": ["koyeb", "serverless", "deploys", "hosting", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Koyeb services and the last 20 deployments of the service you pick. Other services load when you click them."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show how long each deployment took to go live, oldest on the left, the latest in lime. The list gives status, commit, author and time; the header shows region, instance and source."
+    },
+    {
+      "head": "Act.",
+      "text": "Redeploy the service, or pause and resume it. Every button asks for a second click first."
+    }
+  ]
+}

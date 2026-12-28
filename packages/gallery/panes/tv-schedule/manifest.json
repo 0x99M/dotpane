@@ -1,0 +1,19 @@
+{
+  "name": "TV tonight",
+  "description": "Tonight's TV schedule for a country from TVmaze: what airs when, on which channel, with the season and episode. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, such as US, GB, CA or AU",
+      "default": "US"
+    },
+    "from": {
+      "type": "select",
+      "label": "Show",
+      "options": ["Whole day", "From 6 pm", "From 8 pm"],
+      "default": "From 6 pm"
+    }
+  },
+  "network": ["api.tvmaze.com"]
+}

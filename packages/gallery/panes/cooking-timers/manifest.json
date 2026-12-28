@@ -1,0 +1,13 @@
+{
+  "name": "Cooking timers",
+  "description": "Several named kitchen timers side by side: pasta, eggs, the oven. Start, pause and reset each one; a finished timer flashes and beeps. Timers keep running across a reload. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "sound": {
+      "type": "boolean",
+      "label": "Beep when a timer ends",
+      "default": true
+    }
+  },
+  "network": []
+}

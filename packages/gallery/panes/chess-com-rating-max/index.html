@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <div class="who">
+      <p id="name" class="name">Chess.com</p>
+      <p id="now" class="muted"></p>
+    </div>
+    <div class="seg" role="group" aria-label="Time control">
+      <button type="button" data-class="rapid">Rapid</button>
+      <button type="button" data-class="blitz">Blitz</button>
+      <button type="button" data-class="bullet">Bullet</button>
+      <button type="button" data-class="daily">Daily</button>
+    </div>
+  </header>
+  <div class="body">
+    <section>
+      <h2>Rating, last six months</h2>
+      <svg id="chart" role="img" aria-label="Rating history"></svg>
+      <h2>Results by colour</h2>
+      <div id="colours" class="colours"></div>
+    </section>
+    <section>
+      <h2>Recent games</h2>
+      <ol id="games"></ol>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>Data from Chess.com</footer>
+</div>

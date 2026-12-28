@@ -1,0 +1,20 @@
+{
+  "name": "Tally form summary",
+  "description": "A per-question summary of a Tally form's last 30 days: bars for every choice, averages for ratings and scales, recent text answers, a daily chart, completion rate and the newest submissions. Switch forms in the pane.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "form": {
+      "type": "string",
+      "label": "Form ID to open first (empty for your most recently edited form)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TALLY_KEY": {
+      "label": "Tally API key",
+      "hosts": ["api.tally.so"],
+      "required": true
+    }
+  },
+  "network": ["api.tally.so"]
+}

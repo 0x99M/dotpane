@@ -1,0 +1,26 @@
+{
+  "order": 3217,
+  "plan": "max",
+  "extends": "semver-checker",
+  "summary": "Sort versions and filter them by a range, preview every version bump, and compare two versions.",
+  "tags": ["semver", "developer", "tools", "npm", "versions", "release"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Match.",
+      "text": "Paste versions and a range: they are sorted by semver precedence, matches are marked, and each miss says which bound it fails. The highest and lowest match are named."
+    },
+    {
+      "head": "Explain.",
+      "text": "The range is spelled out as comparators and in plain words, with which prereleases it lets in. Tick Prereleases to include them all, like --include-prerelease."
+    },
+    {
+      "head": "Bump.",
+      "text": "See what major, minor, patch and the pre- bumps give from any version, with your prerelease id, and copy a result with one click."
+    },
+    {
+      "head": "Compare.",
+      "text": "Order two versions, name the kind of change between them, and see the rule that decided it. Everything you type is kept in dash.storage."
+    }
+  ]
+}

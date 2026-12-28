@@ -1,0 +1,22 @@
+{
+  "order": 4602,
+  "plan": "pro",
+  "summary": "The league table of a football competition, with form and your team marked.",
+  "note": "football-data.org’s free plan covers a fixed set of top competitions.",
+  "tags": ["sports", "football", "soccer", "league-table", "standings"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks football-data.org for the competition's standings, with your free API token as a placeholder. One call each time."
+    },
+    {
+      "head": "Rank.",
+      "text": "Each row shows the position, the club, games played, goal difference and points. When the pane is wide enough, wins, draws, losses and the last five results appear too."
+    },
+    {
+      "head": "Mark.",
+      "text": "Type your team's name or three-letter code in the settings and its row is highlighted and scrolled into view. Cup competitions show one table per group."
+    }
+  ]
+}

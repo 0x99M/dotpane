@@ -1,0 +1,93 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 14px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.who {
+  min-width: 0;
+}
+
+.who p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.muted,
+dt {
+  color: var(--dash-muted, #555d6a);
+}
+
+dl {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  align-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+dl div {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+dl div:first-child {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+dl div:first-child dt {
+  color: #3f5800;
+}
+
+dt {
+  font-size: 12px;
+}
+
+dd {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.msg {
+  flex: 1;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--dash-muted, #555d6a);
+}

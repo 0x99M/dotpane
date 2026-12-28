@@ -1,0 +1,22 @@
+{
+  "order": 1213,
+  "plan": "max",
+  "extends": "github-dependabot-alerts",
+  "summary": "Dependabot alerts across repositories with filters, fix versions and dismiss with a reason.",
+  "tags": ["github", "security", "dependencies"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks GitHub for the open Dependabot alerts of each repository in its settings, one call per repository, with your token as a placeholder."
+    },
+    {
+      "head": "Filter.",
+      "text": "Severity buttons, an ecosystem menu and repository chips narrow the list. It is sorted most severe first, then oldest first, and counts how many alerts already have a fix."
+    },
+    {
+      "head": "Dismiss.",
+      "text": "Dismiss opens a short form: pick GitHub's reason (fix started, inaccurate, no bandwidth, not used or tolerable risk), add a comment if you like, and confirm. It needs write access to Dependabot alerts."
+    }
+  ]
+}

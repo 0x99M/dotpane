@@ -1,0 +1,26 @@
+{
+  "order": 909,
+  "plan": "max",
+  "extends": "wikipedia-on-this-day",
+  "summary": "Events, births, deaths and holidays on any date, with pictures, from Wikipedia in 12 languages.",
+  "tags": ["wikipedia", "history", "reading", "daily"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick a tab.",
+      "text": "Selected, Events, Births, Deaths and Holidays each come from Wikipedia's public REST feed. Only the open tab is fetched, once an hour. No key is needed."
+    },
+    {
+      "head": "Any date.",
+      "text": "Step back or forward a day at a time, or jump to today, and filter the list by a word or a year."
+    },
+    {
+      "head": "Your language.",
+      "text": "Choose one of 12 Wikipedia editions in the settings, from English and Deutsch to العربية and 中文."
+    },
+    {
+      "head": "Read on.",
+      "text": "Each entry shows its year, a picture of its main article and a link to it. The text comes from Wikipedia under CC BY-SA."
+    }
+  ]
+}

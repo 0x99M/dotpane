@@ -1,0 +1,42 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Show">
+      <button type="button" role="tab" data-tab="today">Today</button>
+      <button type="button" role="tab" data-tab="review">Review <span id="due"></span></button>
+      <button type="button" role="tab" data-tab="cards">Cards <span id="count"></span></button>
+    </div>
+  </header>
+  <section id="today" class="view">
+    <h1><a id="word" target="_blank" rel="noopener noreferrer">…</a></h1>
+    <ol id="defs"></ol>
+    <blockquote id="example" hidden></blockquote>
+    <p id="note" class="muted"></p>
+    <button type="button" id="keep" class="primary" hidden>Add to my cards</button>
+  </section>
+  <section id="review" class="view" hidden>
+    <div id="flash" class="flash">
+      <p id="qword" class="qword"></p>
+      <p id="answer" class="answer" hidden></p>
+    </div>
+    <div class="actions">
+      <button type="button" id="show" class="primary">Show answer</button>
+      <button type="button" data-grade="again" hidden>Again</button>
+      <button type="button" data-grade="hard" hidden>Hard</button>
+      <button type="button" data-grade="good" class="primary" hidden>Good</button>
+    </div>
+  </section>
+  <section id="cards" class="view" hidden>
+    <form id="add" class="add">
+      <label for="newword" class="muted">New word</label>
+      <input id="newword" autocomplete="off" maxlength="40" />
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ol id="list" class="list"></ol>
+  </section>
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <a href="https://www.wordnik.com/" target="_blank" rel="noopener noreferrer"
+      >Powered by Wordnik</a
+    >
+  </footer>
+</div>

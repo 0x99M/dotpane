@@ -1,0 +1,25 @@
+{
+  "name": "Discord channels",
+  "description": "Your Discord server with its member and online counts and channels, the latest 30 messages of any text channel, and a box to post as your bot. Uses a bot token from your own Discord app.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "guild": {
+      "type": "string",
+      "label": "Server ID (empty: the bot's first server)",
+      "default": ""
+    },
+    "channel": {
+      "type": "string",
+      "label": "Channel to open (name or ID; empty: general or the first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "DISCORD_BOT_TOKEN": {
+      "label": "Discord bot token",
+      "hosts": ["discord.com"],
+      "required": true
+    }
+  },
+  "network": ["discord.com"]
+}

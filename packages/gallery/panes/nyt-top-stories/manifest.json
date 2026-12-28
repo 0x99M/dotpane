@@ -1,0 +1,52 @@
+{
+  "name": "NYT top stories",
+  "description": "The New York Times top stories for one section, with abstracts and bylines, using your own NYT API key.",
+  "size": {
+    "default": [4, 4],
+    "min": [3, 3]
+  },
+  "props": {
+    "section": {
+      "type": "select",
+      "label": "Section",
+      "options": [
+        "home",
+        "world",
+        "us",
+        "politics",
+        "nyregion",
+        "business",
+        "technology",
+        "science",
+        "health",
+        "sports",
+        "arts",
+        "books/review",
+        "movies",
+        "theater",
+        "fashion",
+        "food",
+        "travel",
+        "magazine",
+        "t-magazine",
+        "realestate",
+        "automobiles",
+        "opinion",
+        "upshot",
+        "obituaries",
+        "insider",
+        "sundayreview"
+      ],
+      "default": "home"
+    }
+  },
+  "secrets": {
+    "NYT_API_KEY": {
+      "label": "NYT API key (developer.nytimes.com, Top Stories API enabled)",
+      "hosts": ["api.nytimes.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.nytimes.com"]
+}

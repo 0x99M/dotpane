@@ -1,0 +1,21 @@
+{
+  "order": 4504,
+  "plan": "pro",
+  "summary": "Live Chicago 'L' arrivals at one CTA station, by line and destination, in minutes.",
+  "tags": ["transit", "chicago", "cta", "travel", "commute", "trains"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks CTA Train Tracker for the arrivals at your station, with your free key added by the server."
+    },
+    {
+      "head": "Group.",
+      "text": "One row per line and destination shows the next three trains in the line's colour, with delayed and scheduled-only trains marked."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and trains that have arrived drop off the list."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 1820,
+  "plan": "pro",
+  "summary": "Conway's Game of Life: draw cells or roll a random soup, then play, pause or step.",
+  "tags": ["fun", "games", "simulation", "cellular-automaton"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Draw.",
+      "text": "Click or drag on the board to bring cells to life or clear them, or press Random for a fresh soup. With the board focused, the arrow keys move a cursor and Enter flips a cell."
+    },
+    {
+      "head": "Run.",
+      "text": "Press Play or Space. Each generation a live cell with two or three live neighbours survives and an empty cell with exactly three is born. N or the right arrow steps once."
+    },
+    {
+      "head": "Keep.",
+      "text": "The edges wrap around. The pane pauses when everything dies or stops changing, and keeps the board in dash.storage whenever you pause or draw."
+    }
+  ]
+}

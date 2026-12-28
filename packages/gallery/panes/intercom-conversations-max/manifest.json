@@ -1,0 +1,13 @@
+{
+  "name": "Intercom team inbox",
+  "description": "Your Intercom inbox in depth: open, waiting, unassigned and snoozed conversations, counts per teammate and team, how long customers have waited, and buttons to snooze or close a conversation.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "INTERCOM_TOKEN": {
+      "label": "Intercom access token with Read and Write conversations and Read admins access",
+      "hosts": ["api.intercom.io"],
+      "required": true
+    }
+  },
+  "network": ["api.intercom.io"]
+}

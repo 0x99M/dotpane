@@ -1,0 +1,40 @@
+{
+  "name": "Top podcasts",
+  "description": "The 25 most popular shows on Apple Podcasts in a country, overall or in one genre, from Apple's public chart feed. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, such as us, gb, de or au",
+      "default": "us"
+    },
+    "genre": {
+      "type": "select",
+      "label": "Genre",
+      "options": [
+        "All podcasts",
+        "Arts",
+        "Business",
+        "Comedy",
+        "Education",
+        "Fiction",
+        "Government",
+        "Health & Fitness",
+        "History",
+        "Kids & Family",
+        "Leisure",
+        "Music",
+        "News",
+        "Religion & Spirituality",
+        "Science",
+        "Society & Culture",
+        "Sports",
+        "Technology",
+        "True Crime",
+        "TV & Film"
+      ],
+      "default": "All podcasts"
+    }
+  },
+  "network": ["itunes.apple.com"]
+}

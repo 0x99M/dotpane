@@ -1,0 +1,26 @@
+{
+  "order": 1205,
+  "plan": "max",
+  "extends": "gitlab-pipelines",
+  "summary": "30 GitLab pipelines on a duration chart, the jobs of each stage, and retry for failed ones.",
+  "tags": ["gitlab", "devops", "ci", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GitLab GraphQL call reads the 30 newest pipelines of the project, and the stages and jobs of the newest one, with your token as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "A bar per pipeline, oldest to newest: its height is how long it ran, its colour whether it passed or failed. The success rate and median time sit above it."
+    },
+    {
+      "head": "Drill in.",
+      "text": "Pick a bar to see that pipeline's stages and every job with its result and duration; that takes one more call."
+    },
+    {
+      "head": "Retry.",
+      "text": "A failed or cancelled pipeline gets a Retry button. After you confirm, GitLab runs its failed jobs again. This needs a token with the api scope."
+    }
+  ]
+}

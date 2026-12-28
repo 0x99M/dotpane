@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <span id="title">Jotform overview</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Unread</span><span id="unread" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Today</span><span id="today" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Last 7 days</span><span id="week" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Last 30 days</span
+      ><span id="month" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-inbox" aria-selected="true">Inbox</button>
+    <button type="button" role="tab" id="tab-forms" aria-selected="false">Forms</button>
+    <button type="button" role="tab" id="tab-days" aria-selected="false">30 days</button>
+  </div>
+  <div id="days" class="panel" role="tabpanel" aria-labelledby="tab-days" hidden>
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Submissions per day for the last 30 days"
+    ></svg>
+    <div class="axis"><span id="from"></span><span id="best"></span><span>Today</span></div>
+  </div>
+  <ul id="list" class="list" role="tabpanel" aria-labelledby="tab-inbox"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,13 @@
+{
+  "name": "TV guide",
+  "description": "A week of TV and streaming schedules from TVmaze with genre and text filters, plus your own shows: next and last episode of each, and a season-by-season episode list you can tick off. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, such as US, GB, CA or AU",
+      "default": "US"
+    }
+  },
+  "network": ["api.tvmaze.com"]
+}

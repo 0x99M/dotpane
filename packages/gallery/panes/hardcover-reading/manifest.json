@@ -1,0 +1,14 @@
+{
+  "name": "Currently reading",
+  "description": "The books on your Hardcover Currently Reading shelf, with cover, author and how far along you are.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "HARDCOVER_TOKEN": {
+      "label": "Hardcover API token (without the word Bearer), read:me and read:library",
+      "hosts": ["api.hardcover.app"],
+      "required": true
+    }
+  },
+  "network": ["api.hardcover.app"]
+}

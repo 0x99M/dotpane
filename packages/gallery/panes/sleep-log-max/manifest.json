@@ -1,0 +1,19 @@
+{
+  "name": "Sleep trends",
+  "description": "Log bedtime and wake time for any night, and see 30 nights as a chart with your average, a consistency score and how your bedtime compares with a target bedtime. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "targetHours": {
+      "type": "number",
+      "label": "Hours of sleep you aim for",
+      "default": 8,
+      "min": 4,
+      "max": 12
+    },
+    "targetBedtime": {
+      "type": "string",
+      "label": "Target bedtime, such as 22:30 (empty to work it out from your wake time)",
+      "default": ""
+    }
+  }
+}

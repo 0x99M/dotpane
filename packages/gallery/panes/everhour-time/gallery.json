@@ -1,0 +1,21 @@
+{
+  "order": 3712,
+  "plan": "pro",
+  "summary": "Your Everhour time today against a daily goal, with the running timer and time per task.",
+  "tags": ["everhour", "time-tracking", "timer", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find you.",
+      "text": "The first time, the pane asks Everhour's API who you are and keeps only your user ID in the pane's storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it reads today's time records and your running timer, with your API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "The total and the goal bar count the timer too, which ticks every second in the pane; below, today's time is added up per task."
+    }
+  ]
+}

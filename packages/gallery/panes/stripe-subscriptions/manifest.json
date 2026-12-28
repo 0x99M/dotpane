@@ -1,0 +1,13 @@
+{
+  "name": "Stripe subscriptions",
+  "description": "Monthly recurring revenue from your Stripe subscriptions, how many are active, trialing and past due, and the newest ones.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Subscriptions read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

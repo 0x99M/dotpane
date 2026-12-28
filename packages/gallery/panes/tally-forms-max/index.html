@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <select id="form" data-dash-private aria-label="Form"></select>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Completed, 30 days</span
+      ><span id="done" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Partial, 30 days</span
+      ><span id="partial" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Completion rate</span
+      ><span id="rate" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">All time</span><span id="ever" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-questions" aria-selected="true">Questions</button>
+    <button type="button" role="tab" id="tab-trend" aria-selected="false">Trend</button>
+    <button type="button" role="tab" id="tab-latest" aria-selected="false">Latest</button>
+  </div>
+  <div id="trend" class="panel" role="tabpanel" aria-labelledby="tab-trend" hidden>
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Completed submissions per day for the last 30 days"
+    ></svg>
+    <div class="axis">
+      <span id="from"></span><span id="best" data-dash-private></span><span>Today</span>
+    </div>
+  </div>
+  <ul id="list" class="list" role="tabpanel" aria-labelledby="tab-questions"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,142 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+#name {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+p {
+  margin: 0;
+}
+
+.big {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.sub {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.up {
+  color: #3f5800;
+  font-weight: 700;
+}
+
+.down {
+  color: #b42318;
+  font-weight: 700;
+}
+
+#chart {
+  flex: 1;
+  min-height: 50px;
+  width: 100%;
+  border-bottom: 1px solid var(--dash-border, #d5d9df);
+}
+
+.day {
+  fill: var(--dash-border, #d5d9df);
+}
+
+.avg {
+  fill: none;
+  stroke: #1a1c1f;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 6px 16px;
+  max-height: 45%;
+  overflow: auto;
+}
+
+h2 {
+  margin: 0 0 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) 40px;
+  gap: 8px;
+  align-items: center;
+  padding: 1px 0;
+  font-size: 12px;
+}
+
+.label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--dash-text, #1a1c1f);
+}
+
+li:first-child .fill {
+  background: #c9f24d;
+  box-shadow: inset 0 0 0 1px #3f5800;
+}
+
+.pct {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#note {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}

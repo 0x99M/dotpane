@@ -1,0 +1,9 @@
+{
+  "name": "Repositories",
+  "description": "A GitHub organisation's public repositories, sortable by stars, forks and last push.",
+  "size": { "default": [6, 4], "min": [4, 3] },
+  "props": {
+    "org": { "type": "string", "label": "GitHub organisation", "default": "vercel" }
+  },
+  "network": ["api.github.com"]
+}

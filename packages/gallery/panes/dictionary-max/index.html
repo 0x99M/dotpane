@@ -1,0 +1,32 @@
+<div class="pane">
+  <form id="form" class="search" role="search">
+    <button id="back" type="button" class="icon" aria-label="Back" disabled>←</button>
+    <input
+      id="q"
+      type="search"
+      maxlength="60"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Look up a word"
+      aria-label="Word"
+    />
+    <button type="submit" class="primary">Look up</button>
+  </form>
+  <div class="bar">
+    <h2 class="word">
+      <span id="word"></span>
+      <button id="star" type="button" class="icon" aria-pressed="false" aria-label="Save word">
+        ☆
+      </button>
+    </h2>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-meanings" aria-selected="true">Meanings</button>
+      <button type="button" role="tab" id="tab-saved" aria-selected="false">Saved</button>
+      <button type="button" role="tab" id="tab-history" aria-selected="false">History</button>
+    </div>
+  </div>
+  <div id="view-meanings" class="scroll" aria-live="polite"></div>
+  <div id="view-saved" class="scroll" data-dash-private hidden></div>
+  <div id="view-history" class="scroll" data-dash-private hidden></div>
+  <p id="status" class="status">Definitions from Wiktionary (CC BY-SA).</p>
+</div>

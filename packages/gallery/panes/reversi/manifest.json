@@ -1,0 +1,13 @@
+{
+  "name": "Reversi",
+  "description": "The classic disc-flipping game on an 8×8 board against the computer. Legal moves are marked, passes are handled for you, and your game and record are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "showMoves": {
+      "type": "boolean",
+      "label": "Mark the squares you can play",
+      "default": true
+    }
+  },
+  "network": []
+}

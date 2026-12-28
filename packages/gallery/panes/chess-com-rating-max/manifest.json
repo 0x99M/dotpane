@@ -1,0 +1,15 @@
+{
+  "name": "Chess.com games",
+  "description": "A Chess.com player's recent games, rating history over six months from the monthly archives, and wins, draws and losses with white and with black.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "username": { "type": "string", "label": "Chess.com username", "default": "erik" },
+    "timeClass": {
+      "type": "select",
+      "label": "Time control",
+      "options": ["rapid", "blitz", "bullet", "daily"],
+      "default": "daily"
+    }
+  },
+  "network": ["api.chess.com"]
+}

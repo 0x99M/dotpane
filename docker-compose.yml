@@ -1,0 +1,328 @@
+# Local and CI dependencies (TDD §15, TEST-PLAN §6.1). All ports bind to 127.0.0.1 only.
+# Profile `e2e` (T-18) adds the apps, built from each app's Dockerfile (apps/*/Dockerfile):
+#   pnpm e2e:up   (build, migrate + seed, start)   pnpm test:e2e   pnpm e2e:down
+# Networks: `default` (web, api, postgres, redis, mailpit, mock-upstream) and `egress-net`, which
+# is internal: egress has no route to the internet and reaches only mock-upstream (TEST-PLAN §6.1).
+# The api publishes no port (TC-HDR-006). Browsers use https://localhost:3443 (web) and
+# https://127.0.0.1:4443 (usercontent) through the `tls` proxy (OQ-16). Every secret below is a
+# throwaway test value.
+name: dotpane
+
+services:
+  postgres:
+    image: postgres:18.6-alpine@sha256:123b17998ccaf47e53b502e8c6a1e79afd8f579c6f3eec83c563da026f957395
+    environment:
+      POSTGRES_USER: dotpane
+      POSTGRES_PASSWORD: dotpane
+      POSTGRES_DB: dotpane
+    ports: ['127.0.0.1:5432:5432']
+    volumes: [pgdata:/var/lib/postgresql] # Postgres 18 images keep data under a versioned subdirectory
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U dotpane -d dotpane']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  redis:
+    image: redis:8.8.4-alpine@sha256:c027ae0f677dcf73d74038256f5b88c9ba7b11ccbfae97e96a9f091208d36125
+    command: ['redis-server', '--save', '', '--appendonly', 'no']
+    ports: ['127.0.0.1:6379:6379']
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  mailpit:
+    image: axllent/mailpit:v1.33.0@sha256:9b3a463be15354c0f0eba91697d80e3e0d8a5623ef0e627cacc836bc17fd5231
+    ports: ['127.0.0.1:1025:1025', '127.0.0.1:8025:8025']
+    healthcheck:
+      test: ['CMD', '/mailpit', 'readyz']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  mock-upstream:
+    build:
+      context: .
+      dockerfile: tooling/mock-upstream/Dockerfile
+    # Listen on 443 as a non-root user (OQ-15: test URLs are plain https://host/ on 443).
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: '0'
+    volumes: [mock-tls:/tls]
+    ports: ['127.0.0.1:8443:443']
+    networks:
+      default:
+        aliases:
+          - upstream.mock.dotpane.com
+          - other.mock.dotpane.com
+          - attacker.mock.dotpane.com
+          - preview.mock.dotpane.com
+          - a.wild.mock.dotpane.com
+      egress-net:
+        ipv4_address: 172.30.99.10
+        aliases:
+          - upstream.mock.dotpane.com
+          - other.mock.dotpane.com
+          - attacker.mock.dotpane.com
+          - preview.mock.dotpane.com
+          - a.wild.mock.dotpane.com
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "require('https').get({host:'127.0.0.1',port:443,path:'/healthz',rejectUnauthorized:false},r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  # --- E2E stack (profile e2e, T-18) ----------------------------------------------------------
+  migrate:
+    profiles: [e2e]
+    image: dotpane-api:e2e
+    pull_policy: never
+    # Forward-only migrations, then the idempotent e2e seed (TEST-PLAN §6.3).
+    command:
+      ['sh', '-c', 'node packages/db/dist/bin/migrate.js && node packages/db/dist/bin/seed.js']
+    environment:
+      NODE_ENV: test
+      DATABASE_URL: postgres://dotpane:dotpane@postgres:5432/dotpane
+      LOCAL_KEK: cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  api:
+    profiles: [e2e]
+    image: dotpane-api:e2e
+    build: { context: ., dockerfile: apps/api/Dockerfile }
+    environment:
+      NODE_ENV: test
+      DEPLOY_ENV: ci
+      PORT: '4000'
+      LOG_LEVEL: warn
+      APP_ORIGIN: https://localhost:3443
+      USERCONTENT_ORIGIN: https://127.0.0.1:4443
+      DATABASE_URL: postgres://dotpane:dotpane@postgres:5432/dotpane
+      REDIS_URL: redis://redis:6379/0
+      EGRESS_URL: http://egress:4200
+      EGRESS_SHARED_SECRET: abababababababababababababababababababababababababababababababab
+      AUTH_COOKIE_SECRET: efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef
+      KMS_PROVIDER: local
+      LOCAL_KEK: cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd
+      GITHUB_CLIENT_ID: e2e-github-client
+      GITHUB_CLIENT_SECRET: e2e-github-client-secret
+      EMAIL_FROM: Dotpane <login@e2e.dotpane.test>
+      SMTP_URL: smtp://mailpit:1025
+      SIGNUP_MODE: invite
+      # Two hops in front of the api here: the TLS proxy, then web's rewrite.
+      TRUSTED_PROXY_HOPS: '2'
+      # Fast refreshes for the refresh and hostile-pane journeys (TEST-PLAN §7 R-14).
+      MIN_REFRESH_SECONDS: '1'
+      # Every browser comes from one address, and every pane calls the one mock upstream: the
+      # shared limits (SEC-19, SEC-28) are checked by TC-RL-010 and TC-PX-063, not here.
+      LIMIT_API_PER_MINUTE_PER_IP: '1000000'
+      LIMIT_API_PER_MINUTE: '100000'
+      LIMIT_PROXY_PER_HOST_PER_MINUTE: '1000000'
+      # The operator desk (SEC-36, TC-DK-014): an operator for each browser, since a code works
+      # once for an account. A test value, the same as the tests': not a secret of anything.
+      OPERATORS: >-
+        e2e-operator-chromium@e2e.dotpane.test:JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP,
+        e2e-operator-firefox@e2e.dotpane.test:JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP,
+        e2e-operator-webkit@e2e.dotpane.test:JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP
+    networks: [default, egress-net]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      mailpit: { condition: service_healthy }
+      egress: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:4000/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  egress:
+    profiles: [e2e]
+    image: dotpane-egress:e2e
+    build: { context: ., dockerfile: apps/egress/Dockerfile }
+    environment:
+      NODE_ENV: test
+      PORT: '4200'
+      LOG_LEVEL: warn
+      EGRESS_SHARED_SECRET: abababababababababababababababababababababababababababababababab
+      # Test-only (SEC-10 boot guard): the mock hostnames resolve to mock-upstream on egress-net.
+      EGRESS_TEST_ALLOW_HOSTS: upstream.mock.dotpane.com=172.30.99.10:443,other.mock.dotpane.com=172.30.99.10:443,attacker.mock.dotpane.com=172.30.99.10:443,preview.mock.dotpane.com=172.30.99.10:443,a.wild.mock.dotpane.com=172.30.99.10:443
+      EGRESS_TEST_CA_FILE: /tls/ca.pem
+    volumes: ['mock-tls:/tls:ro']
+    networks: [egress-net]
+    depends_on:
+      mock-upstream: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:4200/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  usercontent:
+    profiles: [e2e]
+    image: dotpane-usercontent:e2e
+    build: { context: ., dockerfile: apps/usercontent/Dockerfile }
+    environment:
+      # Not production: the same-site guard (SEC-08) refuses localhost origins.
+      NODE_ENV: test
+      PORT: '4100'
+      LOG_LEVEL: warn
+      APP_ORIGIN: https://localhost:3443
+      USERCONTENT_ORIGIN: https://127.0.0.1:4443
+      # OQ-147: a made-up public site, which the tests answer themselves (TC-E2E-068).
+      SITE_ORIGIN: https://site.dotpane.test
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:4100/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  web:
+    profiles: [e2e]
+    image: dotpane-web:e2e
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      # The test hook window.__dpTestEvents (TEST-PLAN §6.7); production images never set this.
+      args: { NEXT_PUBLIC_DP_TEST: '1' }
+    environment:
+      APP_ORIGIN: https://localhost:3443
+      USERCONTENT_ORIGIN: https://127.0.0.1:4443
+      API_INTERNAL_URL: http://api:4000
+      # OQ-147: the wall window, framed by the made-up site, from the first public pane on.
+      SITE_ORIGIN: https://site.dotpane.test
+      WALL_WINDOW_MIN_PANES: '1'
+    depends_on:
+      api: { condition: service_healthy }
+      usercontent: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  # Browsers reach web and usercontent over HTTPS only (OQ-16, OQ-74): WebKit drops `Secure`
+  # cookies set over plain-HTTP localhost, and blocks an http frame in an https page as mixed
+  # content (it doesn't treat 127.0.0.1 as trustworthy).
+  tls:
+    profiles: [e2e]
+    image: caddy:2.11.9-alpine@sha256:0bbb055bda6793c999bde78b1b5ce3e89f829fb031af2cf50056ea1246559fee
+    user: '65534:65534'
+    command: ['caddy', 'run', '--config', '/etc/caddy/Caddyfile', '--adapter', 'caddyfile']
+    volumes: ['./tooling/e2e-tls/Caddyfile:/etc/caddy/Caddyfile:ro']
+    tmpfs: ['/data:uid=65534,gid=65534', '/config:uid=65534,gid=65534']
+    ports: ['127.0.0.1:3443:3443', '127.0.0.1:4443:4443']
+    depends_on:
+      web: { condition: service_healthy }
+      usercontent: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'wget',
+          '-q',
+          '--no-check-certificate',
+          '-O',
+          '/dev/null',
+          'https://localhost:3443/sign-in',
+        ]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+  jobs:
+    profiles: [e2e]
+    image: dotpane-jobs:e2e
+    build: { context: ., dockerfile: apps/jobs/Dockerfile }
+    environment:
+      NODE_ENV: test
+      DATABASE_URL: postgres://dotpane:dotpane@postgres:5432/dotpane
+      REDIS_URL: redis://redis:6379/0
+    # One-shot: `docker compose --profile e2e run --rm jobs` (cleanup), or with
+    # `node apps/jobs/dist/bin/rollup.js` for the rollup.
+    restart: 'no'
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  # --- KMS contract tests (G5). Setup is proven in the T-05 spike (docs/INFISICAL-SETUP.md). ---
+  infisical:
+    profiles: [kms]
+    image: infisical/infisical:v0.167.6@sha256:ca5cbd14b2f170feaaca3fbe5b001b7594c8b9c0c62a491409910f10b05dbb2c
+    depends_on:
+      infisical-postgres: { condition: service_healthy }
+      infisical-redis: { condition: service_healthy }
+    environment:
+      # Local, throwaway values only. Production values are sealed Railway variables (T-19).
+      # Quoted: unquoted, YAML reads this as the integer 0 and Infisical gets a 1-char key.
+      ENCRYPTION_KEY: '0000000000000000000000000000000a' # 32 chars, as Infisical requires
+      AUTH_SECRET: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA= # base64 of 32 zero bytes
+      DB_CONNECTION_URI: postgres://infisical:infisical@infisical-postgres:5432/infisical
+      REDIS_URL: redis://infisical-redis:6379
+      SITE_URL: http://localhost:8080
+      TELEMETRY_ENABLED: 'false'
+    ports: ['127.0.0.1:8080:8080']
+
+  infisical-postgres:
+    profiles: [kms]
+    image: postgres:18.6-alpine@sha256:123b17998ccaf47e53b502e8c6a1e79afd8f579c6f3eec83c563da026f957395
+    environment:
+      POSTGRES_USER: infisical
+      POSTGRES_PASSWORD: infisical
+      POSTGRES_DB: infisical
+    volumes: [infisical-pgdata:/var/lib/postgresql]
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U infisical -d infisical']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  infisical-redis:
+    profiles: [kms]
+    image: redis:8.8.4-alpine@sha256:c027ae0f677dcf73d74038256f5b88c9ba7b11ccbfae97e96a9f091208d36125
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+networks:
+  egress-net:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.99.0/24
+
+volumes:
+  pgdata:
+  mock-tls:
+  infisical-pgdata:

@@ -1,0 +1,28 @@
+// Areas whose TEST-PLAN cases must all exist as tests (TEST-PLAN §4.5 rule 6).
+// The task that implements an area adds it here (NG in T-04, CR in T-05, ...).
+export const IMPLEMENTED_AREAS: readonly string[] = [
+  'NG',
+  'AU',
+  'IDOR',
+  'CV',
+  'LY',
+  'PN',
+  'IN',
+  'STO',
+  'SC',
+  'EG',
+  'PX',
+  'RT',
+  'US',
+  'JOB',
+  'E2E',
+  'HP',
+  'A11Y',
+  'HL',
+  'SITE',
+  'BIL',
+  'GL',
+  'RF',
+  'EXT',
+  'DK',
+];

@@ -1,0 +1,13 @@
+{
+  "name": "Docker Hub images",
+  "description": "Several public Docker Hub images side by side: pulls, stars, how many pulls each gained since the pane first saw it with a daily chart, and the latest tags with their size and push date.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "images": {
+      "type": "string[]",
+      "label": "Images, up to 5, such as nginx or grafana/grafana",
+      "default": ["library/nginx", "library/redis", "library/postgres"]
+    }
+  },
+  "network": ["hub.docker.com"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Droplet monitor",
+  "description": "Your DigitalOcean droplets with 6-hour CPU and public bandwidth charts for the one you pick, the account's month-to-date balance, and a power cycle button.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "DO_TOKEN": {
+      "label": "DigitalOcean token: droplet read/update, monitoring and billing read",
+      "hosts": ["api.digitalocean.com"],
+      "required": true
+    }
+  },
+  "network": ["api.digitalocean.com"]
+}

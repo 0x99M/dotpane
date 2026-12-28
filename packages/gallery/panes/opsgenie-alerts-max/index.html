@@ -1,0 +1,17 @@
+<div class="pane">
+  <header>
+    <strong>Opsgenie on-call</strong>
+    <span id="summary"></span>
+  </header>
+  <div role="group" id="counts" class="counts" aria-label="Filter alerts by priority"></div>
+  <div class="tabs" role="tablist">
+    <button id="alerts-tab" type="button" role="tab" data-tab="alerts" aria-selected="true">
+      Alerts
+    </button>
+    <button type="button" role="tab" data-tab="oncall" aria-selected="false">On call</button>
+    <button type="button" role="tab" data-tab="week" aria-selected="false">7 days</button>
+  </div>
+  <div id="panel" class="panel" data-dash-private role="tabpanel"></div>
+  <p id="note" class="msg" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

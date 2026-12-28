@@ -1,0 +1,22 @@
+{
+  "order": 1107,
+  "plan": "max",
+  "extends": "steam-playtime",
+  "summary": "Your Steam library by hours played, achievement progress for a game, and friends online.",
+  "tags": ["games", "steam", "achievements", "charts", "fun"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Library.",
+      "text": "Once an hour the pane asks the Steam Web API for the owned games, with your key as a placeholder, and charts the 12 most played."
+    },
+    {
+      "head": "Achievements.",
+      "text": "For the game in its settings, or your most played game with achievements, it shows how many are unlocked and the latest ones. You can pick another game in the pane."
+    },
+    {
+      "head": "Friends.",
+      "text": "Every 15 minutes it asks which friends are online, and what they are playing, online friends first."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Checkly runs",
+  "description": "Your Checkly checks by state with a filter per state and tag, and for the check you pick: a chart of its last 100 runs with failures marked, pass rate, average and p95 response time, results per location, recent failures, and a Run now button.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "account_id": {
+      "type": "string",
+      "label": "Checkly account ID (Account settings, General)",
+      "default": ""
+    },
+    "tag": {
+      "type": "string",
+      "label": "Only checks with this tag (blank for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CHECKLY_API_KEY": {
+      "label": "Checkly API key",
+      "hosts": ["api.checklyhq.com"],
+      "required": true
+    }
+  },
+  "network": ["api.checklyhq.com"]
+}

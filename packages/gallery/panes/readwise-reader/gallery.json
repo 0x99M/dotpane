@@ -1,0 +1,21 @@
+{
+  "order": 1512,
+  "plan": "pro",
+  "summary": "How much waits in your Reader Inbox and Later, with the newest Inbox documents.",
+  "tags": ["readwise", "reader", "reading", "read-later", "productivity"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane makes two calls to Readwise Reader's API v3 with your access token: the Inbox and the Later list."
+    },
+    {
+      "head": "Count.",
+      "text": "Two tiles show how many documents wait in each place, so you see the pile grow or shrink."
+    },
+    {
+      "head": "List.",
+      "text": "The newest Inbox documents follow with their site, type, reading time and how far you got. Highlights stay in the Readwise highlight pane."
+    }
+  ]
+}

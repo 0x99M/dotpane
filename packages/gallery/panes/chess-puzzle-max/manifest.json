@@ -1,0 +1,9 @@
+{
+  "name": "Puzzle trainer",
+  "description": "Play Lichess's puzzle of the day on the board: each move is checked against the solution and the reply is played for you, with hints, the full solution, and a 30-day record of the days you solved it.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "coordinates": { "type": "boolean", "label": "Show board coordinates", "default": true }
+  },
+  "network": ["lichess.org"]
+}

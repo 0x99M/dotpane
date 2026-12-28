@@ -1,0 +1,90 @@
+---
+// Adds a "Copy" button to every code block inside an element marked `data-copy`. The only
+// script on docs pages and posts (SITE.md §5). Without JavaScript the code is still selectable.
+---
+
+<script>
+  function label(button: HTMLButtonElement, text: string): void {
+    button.textContent = text;
+    window.setTimeout(() => {
+      button.textContent = 'Copy';
+    }, 2000);
+  }
+
+  for (const pre of document.querySelectorAll<HTMLPreElement>('[data-copy] pre')) {
+    const wrap = document.createElement('div');
+    // The page's code card (src/lib/docs-html.ts): the wrapper takes its place beside the text.
+    wrap.className = pre.hasAttribute('data-card') ? 'code-wrap code-card' : 'code-wrap';
+    if (pre.dataset['lang'] !== undefined) wrap.dataset['lang'] = pre.dataset['lang'];
+    pre.replaceWith(wrap);
+    wrap.append(pre);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'code-copy';
+    button.textContent = 'Copy';
+    button.setAttribute('aria-label', 'Copy code');
+    button.addEventListener('click', () => {
+      navigator.clipboard.writeText(pre.innerText).then(
+        () => {
+          label(button, 'Copied');
+        },
+        () => {
+          const range = document.createRange();
+          range.selectNodeContents(pre);
+          const selection = window.getSelection();
+          selection?.removeAllRanges();
+          selection?.addRange(range);
+          label(button, 'Selected');
+        },
+      );
+    });
+    wrap.append(button);
+  }
+</script>
+
+<style is:global>
+  .code-wrap {
+    position: relative;
+  }
+  .code-wrap > pre {
+    padding-right: 96px !important;
+  }
+  .code-copy {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    min-height: 44px;
+    min-width: 76px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 999px;
+    background: rgb(var(--on-dark-rgb) / 0.12);
+    color: var(--on-dark-1);
+    font: 700 13px/1 var(--sans);
+    cursor: pointer;
+  }
+  .code-copy:hover {
+    background: rgb(var(--on-dark-rgb) / 0.2);
+  }
+  /* On a phone the button would cover the first line: it moves under the block. */
+  @container (max-width: 560px) {
+    .code-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .code-wrap > pre {
+      align-self: stretch;
+      padding-right: 22px !important;
+    }
+    .code-copy {
+      position: static;
+      background: var(--ink-bg);
+      color: var(--on-dark);
+    }
+    .code-copy:hover {
+      background: var(--dark-3);
+    }
+  }
+</style>

@@ -1,0 +1,52 @@
+{
+  "name": "Home affordability",
+  "description": "Your income, monthly debts, down payment and mortgage rate: the home price you could afford under the common 28% and 36% debt-to-income rules, the loan and the monthly payment with property tax and insurance. A rough guide, not a lender's offer.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "front": {
+      "type": "number",
+      "label": "Housing limit, % of gross income",
+      "default": 28,
+      "min": 10,
+      "max": 60
+    },
+    "back": {
+      "type": "number",
+      "label": "All debts limit, % of gross income",
+      "default": 36,
+      "min": 10,
+      "max": 60
+    },
+    "taxes": {
+      "type": "number",
+      "label": "Property tax and insurance, % of price a year",
+      "default": 1.5,
+      "min": 0,
+      "max": 5
+    }
+  },
+  "network": []
+}

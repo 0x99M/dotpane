@@ -1,0 +1,42 @@
+<div class="pane">
+  <section class="facts" aria-label="Today">
+    <header id="date">Today</header>
+    <div id="tiles" class="tiles"></div>
+    <ol id="week" class="week" aria-label="This week"></ol>
+  </section>
+  <section class="calc" aria-label="Date calculator">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-controls="tdiff">
+        Between dates
+      </button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="tadd">
+        Add or subtract
+      </button>
+    </div>
+    <div id="tdiff" role="tabpanel" class="panel">
+      <div class="row">
+        <label>From <input id="from" type="date" /></label>
+        <label>To <input id="to" type="date" /></label>
+      </div>
+      <label class="check"><input id="inclusive" type="checkbox" /> Count the end date too</label>
+      <output id="diffout" class="out" for="from to"></output>
+    </div>
+    <div id="tadd" role="tabpanel" class="panel" hidden>
+      <div class="row">
+        <label>Start <input id="start" type="date" /></label>
+        <label>Plus <input id="n" type="number" value="30" step="1" /></label>
+        <label
+          >Unit
+          <select id="unit">
+            <option value="days">days</option>
+            <option value="workdays">working days</option>
+            <option value="weeks">weeks</option>
+            <option value="months">months</option>
+          </select>
+        </label>
+      </div>
+      <p class="hint">Use a minus number to go back.</p>
+      <output id="addout" class="out" for="start n unit"></output>
+    </div>
+  </section>
+</div>

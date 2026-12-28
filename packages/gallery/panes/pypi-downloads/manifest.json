@@ -1,0 +1,13 @@
+{
+  "name": "PyPI downloads",
+  "description": "Downloads of a Python package from PyPI in the last day, week and month, from the free PyPI Stats service (pypistats.org). No key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "PyPI package (such as requests)",
+      "default": "requests"
+    }
+  },
+  "network": ["pypistats.org"]
+}

@@ -1,0 +1,27 @@
+{
+  "order": 2119,
+  "plan": "max",
+  "extends": "lunch-money",
+  "summary": "Lunch Money budgets vs actual, recurring items paid and due, and net worth over time.",
+  "note": "Lunch Money allows 100 calls a minute from one address, shared by every Dotpane user of these panes.",
+  "tags": ["lunch-money", "budget", "personal-finance", "net-worth", "recurring", "chart"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Budgets.",
+      "text": "Every 15 minutes the pane asks Lunch Money's v2 API for this month's summary with the three months before, and draws budgeted against spent per category; over-budget ones turn red."
+    },
+    {
+      "head": "Recurring.",
+      "text": "Hourly it reads this month's recurring items and splits them into paid, matched to a transaction, and still expected, with dates and amounts."
+    },
+    {
+      "head": "Net worth.",
+      "text": "Hourly it reads your manual and linked accounts: assets minus credit cards, loans and other liabilities. One point a day is kept in dash.storage and drawn as a line."
+    },
+    {
+      "head": "Gently.",
+      "text": "Lunch Money limits calls per address and every Dotpane user shares one, so the pane stays at about 8 calls an hour; names and currency are read once a day."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "storage": {
+    "recipes": [
+      {
+        "id": 1,
+        "name": "Pasta",
+        "steps": [
+          { "name": "Boil water", "secs": 600 },
+          { "name": "Cook pasta", "secs": 540 },
+          { "name": "Toss in the sauce", "secs": 120 }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Roast chicken",
+        "steps": [
+          { "name": "Heat the oven", "secs": 900 },
+          { "name": "Roast", "secs": 4500 },
+          { "name": "Rest", "secs": 900 }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Rice",
+        "steps": [
+          { "name": "Rinse and soak", "secs": 1200 },
+          { "name": "Simmer", "secs": 720 },
+          { "name": "Steam off the heat", "secs": 600 }
+        ]
+      }
+    ],
+    "runs": [
+      {
+        "id": 1,
+        "name": "Roast chicken",
+        "steps": [
+          { "name": "Heat the oven", "secs": 900 },
+          { "name": "Roast", "secs": 4500 },
+          { "name": "Rest", "secs": 900 }
+        ],
+        "i": 1,
+        "state": "run",
+        "ends": "__IN_52m__",
+        "left": 4500
+      },
+      {
+        "id": 2,
+        "name": "Pasta",
+        "steps": [
+          { "name": "Boil water", "secs": 600 },
+          { "name": "Cook pasta", "secs": 540 },
+          { "name": "Toss in the sauce", "secs": 120 }
+        ],
+        "i": 0,
+        "state": "run",
+        "ends": "__IN_3m__",
+        "left": 600
+      },
+      {
+        "id": 3,
+        "name": "Garlic bread",
+        "steps": [{ "name": "Garlic bread", "secs": 480 }],
+        "i": 0,
+        "state": "pause",
+        "ends": "",
+        "left": 312
+      }
+    ]
+  }
+}

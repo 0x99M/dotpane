@@ -1,0 +1,217 @@
+{
+  "responses": [
+    {
+      "match": ["api2.frontapp.com/inboxes/inb_55c8c149/conversations"],
+      "json": {
+        "_pagination": {
+          "next": null
+        },
+        "_links": {
+          "self": "https://api2.frontapp.com/inboxes/inb_55c8c149/conversations"
+        },
+        "_results": [
+          {
+            "_links": {
+              "self": "https://api2.frontapp.com/conversations/cnv_yo1kg5q",
+              "related": {
+                "events": "https://api2.frontapp.com/conversations/cnv_yo1kg5q/events",
+                "messages": "https://api2.frontapp.com/conversations/cnv_yo1kg5q/messages",
+                "last_message": "https://api2.frontapp.com/messages/msg_1q15qmtq?referer=conversation"
+              }
+            },
+            "id": "cnv_yo1kg5q",
+            "type": "email",
+            "subject": "Order arrived damaged",
+            "status": "unassigned",
+            "assignee": null,
+            "recipient": {
+              "_links": {
+                "related": {
+                  "contact": "https://api2.frontapp.com/contacts/crd_2njtoem"
+                }
+              },
+              "name": "Priya Shah",
+              "handle": "priya@example.com",
+              "role": "from"
+            },
+            "tags": [
+              {
+                "_links": {
+                  "self": "https://api2.frontapp.com/tags/tag_2oxhvy"
+                },
+                "id": "tag_2oxhvy",
+                "name": "Shipping",
+                "description": null,
+                "highlight": "orange",
+                "is_private": false,
+                "is_visible_in_conversation_lists": true,
+                "created_at": 1682538996.583,
+                "updated_at": 1699575875.186
+              }
+            ],
+            "links": [],
+            "custom_fields": {},
+            "created_at": "__UNIX_AGO_6h__",
+            "updated_at": "__UNIX_AGO_5h__",
+            "waiting_since": "__UNIX_AGO_5h__",
+            "is_private": false,
+            "scheduled_reminders": [],
+            "metadata": {}
+          },
+          {
+            "_links": {
+              "self": "https://api2.frontapp.com/conversations/cnv_yo1kh7r"
+            },
+            "id": "cnv_yo1kh7r",
+            "type": "email",
+            "subject": "Question about bulk pricing",
+            "status": "assigned",
+            "assignee": {
+              "_links": {
+                "self": "https://api2.frontapp.com/teammates/tea_6r55a"
+              },
+              "id": "tea_6r55a",
+              "email": "maria@example.com",
+              "username": "maria",
+              "first_name": "Maria",
+              "last_name": "Lopez",
+              "is_admin": false,
+              "is_available": true,
+              "is_blocked": false,
+              "type": "user",
+              "custom_fields": {}
+            },
+            "recipient": {
+              "_links": {
+                "related": {
+                  "contact": "https://api2.frontapp.com/contacts/crd_2njtp1x"
+                }
+              },
+              "name": "",
+              "handle": "orders@example.org",
+              "role": "from"
+            },
+            "tags": [],
+            "links": [],
+            "custom_fields": {},
+            "created_at": "__UNIX_AGO_1d__",
+            "updated_at": "__UNIX_AGO_45m__",
+            "waiting_since": "__UNIX_AGO_45m__",
+            "is_private": false,
+            "scheduled_reminders": [],
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api2.frontapp.com/inboxes/inb_55c8c150/conversations"],
+      "json": {
+        "_pagination": {
+          "next": null
+        },
+        "_links": {
+          "self": "https://api2.frontapp.com/inboxes/inb_55c8c150/conversations"
+        },
+        "_results": [
+          {
+            "_links": {
+              "self": "https://api2.frontapp.com/conversations/cnv_yo1km2s"
+            },
+            "id": "cnv_yo1km2s",
+            "type": "email",
+            "subject": "Demo request for 40 seats",
+            "status": "assigned",
+            "assignee": {
+              "_links": {
+                "self": "https://api2.frontapp.com/teammates/tea_6r55a"
+              },
+              "id": "tea_6r55a",
+              "email": "maria@example.com",
+              "username": "maria",
+              "first_name": "Maria",
+              "last_name": "Lopez",
+              "is_admin": false,
+              "is_available": true,
+              "is_blocked": false,
+              "type": "user",
+              "custom_fields": {}
+            },
+            "recipient": {
+              "_links": {
+                "related": {
+                  "contact": "https://api2.frontapp.com/contacts/crd_2njtp1x"
+                }
+              },
+              "name": "Tom Becker",
+              "handle": "tom@example.net",
+              "role": "from"
+            },
+            "tags": [
+              {
+                "_links": {
+                  "self": "https://api2.frontapp.com/tags/tag_2oxj01"
+                },
+                "id": "tag_2oxj01",
+                "name": "Lead",
+                "description": null,
+                "highlight": "green",
+                "is_private": false,
+                "is_visible_in_conversation_lists": true,
+                "created_at": 1682538996.583,
+                "updated_at": 1699575875.186
+              }
+            ],
+            "links": [],
+            "custom_fields": {},
+            "created_at": "__UNIX_AGO_3d__",
+            "updated_at": "__UNIX_AGO_45m__",
+            "waiting_since": "__UNIX_AGO_2d__",
+            "is_private": false,
+            "scheduled_reminders": [],
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api2.frontapp.com/inboxes"],
+      "json": {
+        "_pagination": {
+          "next": null
+        },
+        "_links": {
+          "self": "https://api2.frontapp.com/inboxes"
+        },
+        "_results": [
+          {
+            "_links": {
+              "self": "https://api2.frontapp.com/inboxes/inb_55c8c149",
+              "related": {
+                "teammates": "https://api2.frontapp.com/inboxes/inb_55c8c149/teammates",
+                "conversations": "https://api2.frontapp.com/inboxes/inb_55c8c149/conversations",
+                "channels": "https://api2.frontapp.com/inboxes/inb_55c8c149/channels",
+                "owner": "https://api2.frontapp.com/teams/tim_k30"
+              }
+            },
+            "id": "inb_55c8c149",
+            "name": "Support",
+            "is_private": false,
+            "is_public": true,
+            "custom_fields": {}
+          },
+          {
+            "_links": {
+              "self": "https://api2.frontapp.com/inboxes/inb_55c8c150"
+            },
+            "id": "inb_55c8c150",
+            "name": "Sales",
+            "is_private": false,
+            "is_public": true,
+            "custom_fields": {}
+          }
+        ]
+      }
+    }
+  ]
+}

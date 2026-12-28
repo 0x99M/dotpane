@@ -1,0 +1,20 @@
+{
+  "name": "Neon usage",
+  "description": "Your Neon projects with the compute hours, storage, written data and transfer of the one you pick this billing period, its branches by size, its computes and whether each is active, and a log of recent operations.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization ID (blank: your first organization)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NEON_KEY": {
+      "label": "Neon API key",
+      "hosts": ["console.neon.tech"],
+      "required": true
+    }
+  },
+  "network": ["console.neon.tech"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Vercel overview",
+  "description": "Your Vercel projects at a glance: the latest production and preview state of each project, a chart of build times, failed deployments with their error, and each deployment's URL.",
+  "size": { "default": [8, 5], "min": [5, 5] },
+  "props": {
+    "team": {
+      "type": "string",
+      "label": "Team ID or slug (empty for your personal account)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "VERCEL_TOKEN": {
+      "label": "Vercel access token",
+      "hosts": ["api.vercel.com"],
+      "required": true
+    }
+  },
+  "network": ["api.vercel.com"]
+}

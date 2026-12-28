@@ -1,0 +1,26 @@
+{
+  "order": 611,
+  "plan": "max",
+  "extends": "kit-subscribers",
+  "summary": "Kit growth per day, latest broadcasts with open and click rates, and subscribers per tag.",
+  "tags": ["kit", "convertkit", "newsletter", "email", "growth"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 30 minutes the pane reads your subscriber count and 30-day growth stats from Kit's V4 API, with your API key as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "It reads who signed up in the last 30 days, 1,000 a page, and draws a bar for each day; today's bar is lime."
+    },
+    {
+      "head": "Broadcasts.",
+      "text": "One call gets the stats of your recent broadcasts: recipients, open rate and click rate, drawn as two bars each."
+    },
+    {
+      "head": "Tags.",
+      "text": "One more call lists your tags with their subscriber counts, biggest first."
+    }
+  ]
+}

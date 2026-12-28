@@ -1,0 +1,26 @@
+{
+  "order": 1715,
+  "plan": "max",
+  "extends": "packing-list",
+  "summary": "Packing lists built from trip type, nights and weather, split across bags with progress for each.",
+  "tags": ["travel", "packing", "trips", "checklist", "weather", "home"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Trip.",
+      "text": "Give the trip a kind, a number of nights, the weather you expect and whether you fly. Create list builds it, with amounts such as socks for each night."
+    },
+    {
+      "head": "Bags.",
+      "text": "Items go into the bags from the pane settings: documents and chargers in the first, clothes in the second. Move any item to another bag; each bag shows its own progress."
+    },
+    {
+      "head": "Notes.",
+      "text": "Each trip has notes for the forecast or anything to remember. Change the nights or weather and press Update to add what is missing."
+    },
+    {
+      "head": "Save.",
+      "text": "Keep up to six trips. Each is its own dash.storage value, saved a second after the last change."
+    }
+  ]
+}

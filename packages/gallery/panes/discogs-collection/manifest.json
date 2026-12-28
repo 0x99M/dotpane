@@ -1,0 +1,14 @@
+{
+  "name": "Discogs collection",
+  "description": "How many records are in your Discogs collection, and one of them picked at random to put on next.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "DISCOGS_TOKEN": {
+      "label": "Discogs personal access token",
+      "hosts": ["api.discogs.com"],
+      "required": true
+    }
+  },
+  "network": ["api.discogs.com"]
+}

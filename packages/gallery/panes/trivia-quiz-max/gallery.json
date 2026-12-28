@@ -1,0 +1,26 @@
+{
+  "order": 4921,
+  "plan": "max",
+  "extends": "trivia-quiz",
+  "summary": "Trivia rounds by category and difficulty, with a timer, speed points, players taking turns and your best scores.",
+  "tags": ["fun", "games", "trivia", "quiz", "open-trivia-db", "stats"],
+  "refresh": "When a round needs questions",
+  "steps": [
+    {
+      "head": "Set the round.",
+      "text": "Pick one of 24 categories, a difficulty, multiple choice or true or false, 5 to 20 questions and a timer. The pane fetches 50 matching questions from the keyless Open Trivia Database and keeps them for the next rounds."
+    },
+    {
+      "head": "Beat the clock.",
+      "text": "A right answer is worth 100 points, plus 5 for every second left on the timer. Skip moves on without points. Keys 1 to 4 answer, Enter goes on."
+    },
+    {
+      "head": "Play together.",
+      "text": "Add player names in the settings and the questions go round in turn, with a live score for each player and the winner at the end."
+    },
+    {
+      "head": "Look back.",
+      "text": "Best rounds, accuracy by category and difficulty, and the last 20 rounds are kept in dash.storage. Questions are from opentdb.com under CC BY-SA 4.0."
+    }
+  ]
+}

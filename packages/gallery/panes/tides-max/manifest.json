@@ -1,0 +1,19 @@
+{
+  "name": "Tide chart",
+  "description": "A 48-hour tide curve for each of your NOAA tide stations, with the highs and lows marked, the water temperature where the station measures it, and the next tide at every station.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "NOAA tide station IDs",
+      "default": ["9414290", "8518750", "9410230"]
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["feet and °F", "metres and °C"],
+      "default": "feet and °F"
+    }
+  },
+  "network": ["api.tidesandcurrents.noaa.gov"]
+}

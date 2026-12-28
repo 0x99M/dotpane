@@ -1,0 +1,22 @@
+{
+  "order": 105,
+  "plan": "max",
+  "extends": "countdown",
+  "summary": "Several countdowns on a timeline, with yearly repeats for birthdays and count-ups for past events.",
+  "tags": ["time", "dates", "countdown", "events", "birthdays"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "Add events with a date, an optional time, and Every year for birthdays and anniversaries. They are saved in dash.storage."
+    },
+    {
+      "head": "Line up.",
+      "text": "The timeline places the coming events across the next year, and the list sorts them by what comes first."
+    },
+    {
+      "head": "Count.",
+      "text": "Each row counts down to the second. A yearly event rolls on to next year; a one-off event counts up once it has passed."
+    }
+  ]
+}

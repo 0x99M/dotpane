@@ -1,0 +1,19 @@
+{
+  "name": "Habitica today",
+  "description": "Your Habitica dailies due today, ticked or not, with their streaks, and your open to-dos with due dates.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "HABITICA_USER_ID": {
+      "label": "Habitica User ID (Settings, Site Data)",
+      "hosts": ["habitica.com"],
+      "required": true
+    },
+    "HABITICA_API_TOKEN": {
+      "label": "Habitica API Token (Settings, Site Data)",
+      "hosts": ["habitica.com"],
+      "required": true
+    }
+  },
+  "network": ["habitica.com"]
+}

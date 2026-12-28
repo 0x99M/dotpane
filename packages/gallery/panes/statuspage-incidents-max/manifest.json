@@ -1,0 +1,25 @@
+{
+  "name": "Statuspage desk",
+  "description": "Run your Atlassian Statuspage page from the canvas: open incidents with their update timeline and a form to post the next update, change status and affected components; components with 90-day uptime; and a 12-week incident history chart.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "page_id": {
+      "type": "string",
+      "label": "Page ID (blank for the first page of your account)",
+      "default": ""
+    },
+    "notify": {
+      "type": "boolean",
+      "label": "Notify subscribers by default when posting an update",
+      "default": true
+    }
+  },
+  "secrets": {
+    "STATUSPAGE_API_KEY": {
+      "label": "Statuspage API key",
+      "hosts": ["api.statuspage.io"],
+      "required": true
+    }
+  },
+  "network": ["api.statuspage.io"]
+}

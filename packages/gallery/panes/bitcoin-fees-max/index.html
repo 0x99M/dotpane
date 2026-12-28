@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <strong>Mempool watch</strong>
+    <span id="height"></span>
+  </header>
+  <ul class="fees">
+    <li><span>Next block</span><b id="fastestFee">–</b></li>
+    <li><span>30 min</span><b id="halfHourFee">–</b></li>
+    <li><span>1 hour</span><b id="hourFee">–</b></li>
+    <li><span>Economy</span><b id="economyFee">–</b></li>
+  </ul>
+  <div class="cols">
+    <section>
+      <h2>Next blocks (projected)</h2>
+      <ol id="projected" aria-label="Projected blocks, median fee as bar height"></ol>
+      <h2>Your transaction</h2>
+      <p id="tx" class="tx">Add a transaction id in settings to follow its confirmations.</p>
+    </section>
+    <section>
+      <h2>Latest blocks</h2>
+      <ol id="blocks"></ol>
+    </section>
+  </div>
+  <p id="message" hidden></p>
+  <footer>
+    <span>Fee rates in sat/vB</span>
+    <a href="https://mempool.space" target="_blank" rel="noopener noreferrer"
+      >Data from mempool.space</a
+    >
+  </footer>
+</div>

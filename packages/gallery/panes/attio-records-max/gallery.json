@@ -1,0 +1,22 @@
+{
+  "order": 3503,
+  "plan": "max",
+  "extends": "attio-records",
+  "summary": "Attio deals by stage, open deals by value, recent wins, win rate, and notes added from the pane.",
+  "tags": ["attio", "crm", "sales", "pipeline", "notes"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane reads up to 1,000 records of your deals object from Attio; the stages are read once an hour, in the order you set in Attio."
+    },
+    {
+      "head": "Sum.",
+      "text": "Each stage shows how many deals it holds and their value. Stages with a celebration count as won, stages named lost as lost; the rest are open."
+    },
+    {
+      "head": "Note.",
+      "text": "In Open deals or Won, press Add note on a deal, write it and save: the note lands on the deal's record in Attio."
+    }
+  ]
+}

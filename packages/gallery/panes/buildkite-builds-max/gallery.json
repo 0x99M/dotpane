@@ -1,0 +1,26 @@
+{
+  "order": 1209,
+  "plan": "max",
+  "extends": "buildkite-builds",
+  "summary": "Pass rate, build times and a bar per build for each Buildkite pipeline, and rebuild failures.",
+  "tags": ["buildkite", "devops", "ci", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one call reads the 100 newest builds of your organization, without their jobs, with your token as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "Builds are grouped by pipeline (or only the pipelines in the settings). Each gets its pass rate over finished builds, its median build time and a bar per build."
+    },
+    {
+      "head": "Bars.",
+      "text": "A bar's height is how long the build took; failed builds are red, running ones amber, cancelled and blocked ones grey."
+    },
+    {
+      "head": "Rebuild.",
+      "text": "Failed builds are listed with a Rebuild button. After you confirm, Buildkite starts a new build of the same commit. It needs the write_builds scope."
+    }
+  ]
+}

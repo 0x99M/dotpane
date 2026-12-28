@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <span class="title">Dart packages</span>
+    <span>pub.dev</span>
+  </header>
+  <div class="body">
+    <section>
+      <ul id="pkgs" aria-label="Packages"></ul>
+    </section>
+    <section class="detail">
+      <p class="head"><strong id="pick">–</strong> <span id="pick-sub"></span></p>
+      <div class="chart">
+        <div class="axis" aria-hidden="true"><span id="y-high"></span><span id="y-low"></span></div>
+        <svg
+          id="chart"
+          viewBox="0 0 300 100"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Downloads history not loaded yet"
+        >
+          <path id="area" class="area" d=""></path>
+          <polyline id="line" class="line" points=""></polyline>
+        </svg>
+      </div>
+      <p id="range" class="range"></p>
+      <div class="lower">
+        <ol id="years" class="years" aria-label="Releases per year"></ol>
+        <ol id="recent" class="recent" aria-label="Latest releases"></ol>
+      </div>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

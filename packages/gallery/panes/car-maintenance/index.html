@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <strong id="car" data-dash-private>My car</strong>
+    <span id="due"></span>
+  </header>
+  <form id="odoform" class="odo">
+    <label for="odo">Odometer</label>
+    <input id="odo" type="number" min="0" max="9999999" step="1" inputmode="numeric" required />
+    <span class="unit">km</span>
+    <button type="submit">Save</button>
+  </form>
+  <ul id="list"></ul>
+  <p id="empty" hidden>No services yet.</p>
+  <button type="button" id="open" class="go">+ Add service</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Service</label>
+    <input id="name" maxlength="40" placeholder="Service, such as Oil change" required />
+    <div class="two">
+      <label
+        >Every <input id="km" type="number" min="0" max="500000" step="500" />
+        <span class="unit">km</span></label
+      >
+      <label>or <input id="months" type="number" min="0" max="120" /> mo</label>
+    </div>
+    <div class="row">
+      <button type="submit" class="go">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+</div>

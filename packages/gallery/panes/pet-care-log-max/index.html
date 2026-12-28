@@ -1,0 +1,55 @@
+<div class="pane">
+  <header>
+    <div id="pets" class="pets" data-dash-private role="group" aria-label="Pet"></div>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="today" aria-pressed="true">Today</button>
+      <button type="button" data-view="week" aria-pressed="false">Week</button>
+      <button type="button" data-view="weight" aria-pressed="false">Weight</button>
+      <button type="button" data-view="dates" aria-pressed="false">Dates</button>
+    </div>
+  </header>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <h2 id="ptitle" data-dash-private>Pet</h2>
+      <div class="taps">
+        <button type="button" class="tap" data-k="feed">Fed</button>
+        <button type="button" class="tap" data-k="walk">Walk</button>
+        <button type="button" class="tap" data-k="meds">Medicine</button>
+        <button type="button" class="tap" data-k="groom">Groomed</button>
+      </div>
+      <div class="two">
+        <div>
+          <label for="mins">Walk minutes</label>
+          <input id="mins" type="number" min="1" max="600" value="30" />
+        </div>
+        <div>
+          <label for="lognote">Note</label>
+          <input id="lognote" data-dash-private maxlength="60" placeholder="Optional" />
+        </div>
+      </div>
+      <details>
+        <summary>Pet settings</summary>
+        <form id="petform">
+          <div class="two">
+            <div>
+              <label for="pname">Name</label>
+              <input id="pname" data-dash-private maxlength="24" required />
+            </div>
+            <div>
+              <label for="pkind">Kind</label>
+              <input id="pkind" data-dash-private maxlength="20" placeholder="Dog" />
+            </div>
+          </div>
+          <label for="pmeals">Meals a day</label>
+          <input id="pmeals" type="number" min="1" max="6" value="2" />
+          <div class="row">
+            <button type="submit" class="go">Save</button>
+            <button type="button" id="addpet">+ New pet</button>
+            <button type="button" id="delpet" class="quiet">Delete</button>
+          </div>
+        </form>
+      </details>
+    </aside>
+  </div>
+</div>

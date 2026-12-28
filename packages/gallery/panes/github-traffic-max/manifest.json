@@ -1,0 +1,32 @@
+{
+  "name": "Traffic history",
+  "description": "Views and clones of up to five GitHub repositories kept beyond GitHub's 14 days: the pane saves each day and charts up to a year. With the top referring sites and popular pages of the repository you pick. Needs push or admin access.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (owner/repo), up to 5",
+      "default": []
+    },
+    "period": {
+      "type": "select",
+      "label": "Chart period",
+      "options": ["14 days", "30 days", "90 days", "365 days"],
+      "default": "90 days"
+    },
+    "metric": {
+      "type": "select",
+      "label": "Chart",
+      "options": ["Views", "Clones"],
+      "default": "Views"
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Administration read access to the repositories",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

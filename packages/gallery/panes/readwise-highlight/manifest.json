@@ -1,0 +1,14 @@
+{
+  "name": "Readwise highlight",
+  "description": "A random highlight from your Readwise library, a new one each day, with the book it came from.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {},
+  "secrets": {
+    "READWISE_TOKEN": {
+      "label": "Readwise access token (readwise.io/access_token)",
+      "hosts": ["readwise.io"],
+      "required": true
+    }
+  },
+  "network": ["readwise.io"]
+}

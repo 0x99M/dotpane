@@ -1,0 +1,49 @@
+<div class="pane">
+  <div class="top">
+    <input
+      id="expr"
+      type="text"
+      spellcheck="false"
+      autocomplete="off"
+      aria-label="Cron expression"
+      aria-describedby="what"
+    />
+    <select id="examples" aria-label="Examples">
+      <option value="">Examples…</option>
+      <option value="*/5 * * * *">Every 5 minutes</option>
+      <option value="0 * * * *">Every hour</option>
+      <option value="0 9 * * 1-5">Weekdays at 09:00</option>
+      <option value="*/15 9-17 * * 1-5">Every 15 min, office hours</option>
+      <option value="0 9,21 * * *">Twice a day</option>
+      <option value="30 8 * * MON">Mondays at 08:30</option>
+      <option value="0 0 1 * *">First of the month</option>
+      <option value="0 0 1 1,4,7,10 *">Every quarter</option>
+      <option value="0 3 * * 0">Sundays at 03:00</option>
+    </select>
+    <button id="save" type="button" class="primary">Save</button>
+  </div>
+  <p id="what" class="what" aria-live="polite"></p>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="runs">Next runs</button>
+    <button type="button" role="tab" data-tab="week">Week</button>
+    <button type="button" role="tab" data-tab="build">Builder</button>
+    <button type="button" role="tab" data-tab="saved">Saved</button>
+  </div>
+  <div class="view" data-panel="runs">
+    <p id="zone-note" class="note"></p>
+    <div class="scroll"><table id="runs"></table></div>
+  </div>
+  <div class="view" data-panel="week">
+    <p id="week-note" class="note"></p>
+    <svg
+      id="week"
+      viewBox="0 0 640 196"
+      role="img"
+      aria-label="Runs over the next seven days"
+    ></svg>
+  </div>
+  <div class="view build" data-panel="build" id="build"></div>
+  <div class="view" data-panel="saved">
+    <ul id="saved" class="saved"></ul>
+  </div>
+</div>

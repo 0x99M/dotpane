@@ -1,0 +1,220 @@
+---
+// Header (docs/design/site/SiteNav.dc.html). Under 1020px of page width the links fold into a
+// <details> menu, so it works without JavaScript (SITE-01). (860px until the public canvas's
+// link made the row longer, OQ-147; 980px until the theme switch joined it, OQ-152.)
+import { APP_URL, CLOSED, MODE, SOURCE_URL, headerLinks, type Section } from '../lib/site.ts';
+import Logo from './Logo.astro';
+import ThemeSwitch from './ThemeSwitch.astro';
+
+interface Props {
+  current?: Section;
+}
+const { current = '' } = Astro.props;
+// A link with no section (the public canvas, a page of the app) is never the current page.
+const links = headerLinks(MODE).map((l) => ({ ...l, active: l.section !== '' && l.section === current }));
+const live = MODE === 'live';
+---
+
+<header class="sn">
+  <div class="sn-row">
+    <a href="/" class="sn-home">
+      <Logo size={28} label="Dotpane" />
+      <span class="sn-word">dotpane</span>
+    </a>
+    <nav class="sn-links" aria-label="Site">
+      {
+        links.map((l) => (
+          <a href={l.href} aria-current={l.active ? 'page' : undefined} class:list={['sn-link', { on: l.active }]}>
+            {l.label}
+          </a>
+        ))
+      }
+    </nav>
+    <ThemeSwitch variant="menu" />
+    {
+      live ? (
+        <>
+          <a href={APP_URL} class="sn-signin sn-link">
+            Sign in
+          </a>
+          <a href={APP_URL} class="sn-cta">
+            Start free
+          </a>
+        </>
+      ) : CLOSED ? (
+        <a href={SOURCE_URL} class="sn-cta">
+          Source code
+        </a>
+      ) : (
+        <span class="sn-cta">
+          <span aria-hidden="true" class="sn-dot" />
+          Coming soon
+        </span>
+      )
+    }
+    <details class="sn-more">
+      <summary aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+      </summary>
+      <nav aria-label="Site, all pages" class="sn-menu">
+        {
+          links.map((l) => (
+            <a href={l.href} aria-current={l.active ? 'page' : undefined} class:list={['sn-row-link', { on: l.active }]}>
+              {l.label}
+            </a>
+          ))
+        }
+        {
+          live && (
+            <a href={APP_URL} class="sn-row-link">
+              Sign in
+            </a>
+          )
+        }
+        <ThemeSwitch variant="row" />
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .sn {
+    position: relative;
+    /* Above every bar a page keeps at its top (the docs' bar is 40), so the theme list and the
+       menu of all pages open over it; under the back-to-top button and the reading line. */
+    z-index: 45;
+    container-type: inline-size;
+    container-name: sn;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .sn-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding-top: 20px;
+  }
+  .sn-home {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin-right: auto;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sn-word {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .sn-links {
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: rgb(var(--card-rgb) / 0.75);
+  }
+  .sn-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sn-link:hover {
+    background: rgb(var(--ink-rgb) / 0.06);
+  }
+  .sn-link.on {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .sn-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  /* The link to the app is the page's main button; the "Coming soon" label keeps the ink fill. */
+  a.sn-cta {
+    background: var(--cta-bg);
+    color: var(--cta-text);
+  }
+  .sn-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .sn-more {
+    display: none;
+  }
+  .sn-more summary {
+    list-style: none;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--card);
+    cursor: pointer;
+  }
+  .sn-more summary::-webkit-details-marker {
+    display: none;
+  }
+  .sn-more svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+  }
+  .sn-menu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    border-radius: 24px;
+    background: var(--card);
+    box-shadow: 0 20px 50px rgb(var(--shadow-rgb) / 0.18);
+    font-size: 16px;
+  }
+  .sn-row-link {
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+    padding: 0 16px;
+    border-radius: 16px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sn-row-link.on {
+    background: var(--wash);
+  }
+  @container sn (max-width: 1020px) {
+    .sn-links,
+    .sn-signin {
+      display: none;
+    }
+    .sn-more {
+      display: block;
+    }
+  }
+</style>

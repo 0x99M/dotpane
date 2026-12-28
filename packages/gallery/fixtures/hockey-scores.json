@@ -1,0 +1,270 @@
+{
+  "responses": [
+    {
+      "match": ["v1.hockey.api-sports.io/games?", "league=57", "season="],
+      "json": {
+        "get": "games",
+        "parameters": {
+          "league": "57",
+          "season": "2026",
+          "date": "2026-11-17",
+          "timezone": "America/Toronto"
+        },
+        "errors": [],
+        "results": 5,
+        "response": [
+          {
+            "id": 401201,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794963600,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Finished",
+              "short": "FT"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 673,
+                "name": "Boston Bruins",
+                "logo": "https://media.api-sports.io/hockey/teams/673.png"
+              },
+              "away": {
+                "id": 685,
+                "name": "Montreal Canadiens",
+                "logo": "https://media.api-sports.io/hockey/teams/685.png"
+              }
+            },
+            "scores": {
+              "home": 4,
+              "away": 2
+            },
+            "periods": {
+              "first": "1-0",
+              "second": "2-1",
+              "third": "1-1",
+              "overtime": null,
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401202,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794963600,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "After Over Time",
+              "short": "AOT"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 699,
+                "name": "Toronto Maple Leafs",
+                "logo": "https://media.api-sports.io/hockey/teams/699.png"
+              },
+              "away": {
+                "id": 681,
+                "name": "Florida Panthers",
+                "logo": "https://media.api-sports.io/hockey/teams/681.png"
+              }
+            },
+            "scores": {
+              "home": 3,
+              "away": 2
+            },
+            "periods": {
+              "first": "1-1",
+              "second": "0-1",
+              "third": "1-0",
+              "overtime": "1-0",
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401203,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794965400,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": "12",
+            "status": {
+              "long": "Second Period",
+              "short": "P2"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 677,
+                "name": "Carolina Hurricanes",
+                "logo": "https://media.api-sports.io/hockey/teams/677.png"
+              },
+              "away": {
+                "id": 691,
+                "name": "New York Rangers",
+                "logo": "https://media.api-sports.io/hockey/teams/691.png"
+              }
+            },
+            "scores": {
+              "home": 1,
+              "away": 1
+            },
+            "periods": {
+              "first": "1-0",
+              "second": "0-1",
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401204,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794967200,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Not Started",
+              "short": "NS"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 682,
+                "name": "Edmonton Oilers",
+                "logo": "https://media.api-sports.io/hockey/teams/682.png"
+              },
+              "away": {
+                "id": 700,
+                "name": "Vancouver Canucks",
+                "logo": "https://media.api-sports.io/hockey/teams/700.png"
+              }
+            },
+            "scores": {
+              "home": null,
+              "away": null
+            },
+            "periods": {
+              "first": null,
+              "second": null,
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": false
+          },
+          {
+            "id": 401205,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794970800,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Not Started",
+              "short": "NS"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 697,
+                "name": "Tampa Bay Lightning",
+                "logo": "https://media.api-sports.io/hockey/teams/697.png"
+              },
+              "away": {
+                "id": 680,
+                "name": "Detroit Red Wings",
+                "logo": "https://media.api-sports.io/hockey/teams/680.png"
+              }
+            },
+            "scores": {
+              "home": null,
+              "away": null
+            },
+            "periods": {
+              "first": null,
+              "second": null,
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": false
+          }
+        ]
+      }
+    }
+  ]
+}

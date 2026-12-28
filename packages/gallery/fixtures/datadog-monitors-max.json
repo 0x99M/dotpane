@@ -1,0 +1,450 @@
+{
+  "responses": [
+    {
+      "match": ["api.datadoghq.com/api/v1/monitor/search"],
+      "json": {
+        "counts": {
+          "muted": [
+            {
+              "count": 1,
+              "name": true
+            },
+            {
+              "count": 5,
+              "name": false
+            }
+          ],
+          "status": [
+            {
+              "count": 3,
+              "name": "OK"
+            },
+            {
+              "count": 1,
+              "name": "Alert"
+            },
+            {
+              "count": 1,
+              "name": "Warn"
+            },
+            {
+              "count": 1,
+              "name": "No Data"
+            }
+          ],
+          "tag": [
+            {
+              "count": 5,
+              "name": "env:prod"
+            },
+            {
+              "count": 4,
+              "name": "team:platform"
+            },
+            {
+              "count": 1,
+              "name": "env:staging"
+            },
+            {
+              "count": 1,
+              "name": "service:checkout"
+            },
+            {
+              "count": 1,
+              "name": "team:payments"
+            },
+            {
+              "count": 1,
+              "name": "team:data"
+            }
+          ],
+          "type": [
+            {
+              "count": 4,
+              "name": "metric"
+            },
+            {
+              "count": 2,
+              "name": "apm"
+            }
+          ]
+        },
+        "metadata": {
+          "page": 0,
+          "page_count": 1,
+          "per_page": 100,
+          "total_count": 6
+        },
+        "monitors": [
+          {
+            "classification": "apm",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234561,
+            "last_triggered_ts": "__UNIX_AGO_14m__",
+            "metrics": ["trace.http.request.errors", "trace.http.request.hits"],
+            "name": "[checkout] 5xx error rate above 2%",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "sum(last_5m):sum:trace.http.request.errors{service:checkout,env:prod}.as_count() / sum:trace.http.request.hits{service:checkout,env:prod}.as_count() > 0.02",
+            "scopes": ["env:prod"],
+            "status": "Alert",
+            "tags": ["env:prod", "service:checkout", "team:payments"],
+            "type": "query alert"
+          },
+          {
+            "classification": "metric",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234562,
+            "last_triggered_ts": "__UNIX_AGO_2h__",
+            "metrics": ["system.disk.in_use"],
+            "name": "Disk usage above 85% on {{host.name}}",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "avg(last_10m):avg:system.disk.in_use{env:prod} by {host} > 0.9",
+            "scopes": ["env:prod"],
+            "status": "Warn",
+            "tags": ["env:prod", "team:platform"],
+            "type": "metric alert"
+          },
+          {
+            "classification": "metric",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234563,
+            "last_triggered_ts": "__UNIX_AGO_9h__",
+            "metrics": ["etl.rows_loaded"],
+            "name": "Nightly ETL heartbeat missing",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "sum(last_1h):sum:etl.rows_loaded{env:prod}.as_count() < 1",
+            "scopes": ["env:prod"],
+            "status": "No Data",
+            "tags": ["env:prod", "team:data"],
+            "type": "metric alert"
+          },
+          {
+            "classification": "apm",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234564,
+            "last_triggered_ts": "__UNIX_AGO_3d__",
+            "metrics": ["trace.http.request"],
+            "name": "API p95 latency above 800 ms",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "percentile(last_5m):p95:trace.http.request{service:api,env:prod} > 0.8",
+            "scopes": ["env:prod"],
+            "status": "OK",
+            "tags": ["env:prod", "service:api", "team:platform"],
+            "type": "query alert"
+          },
+          {
+            "classification": "metric",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234565,
+            "last_triggered_ts": "__UNIX_AGO_12d__",
+            "metrics": ["postgresql.replication_delay"],
+            "name": "Postgres replication lag",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "max(last_5m):max:postgresql.replication_delay{env:prod} > 30",
+            "scopes": ["env:prod"],
+            "status": "OK",
+            "tags": ["env:prod", "team:platform"],
+            "type": "metric alert"
+          },
+          {
+            "classification": "metric",
+            "creator": {
+              "email": "jane@example.com",
+              "handle": "jane@example.com",
+              "name": "Jane Example"
+            },
+            "id": 10234566,
+            "last_triggered_ts": null,
+            "metrics": ["kubernetes.containers.restarts"],
+            "name": "Staging pods crash looping",
+            "notifications": [
+              {
+                "handle": "slack-ops-alerts",
+                "name": "#ops-alerts"
+              }
+            ],
+            "org_id": 1234567,
+            "quality_issues": [],
+            "query": "change(max(last_5m),last_5m):sum:kubernetes.containers.restarts{env:staging} by {pod_name} > 3",
+            "scopes": ["env:staging"],
+            "status": "OK",
+            "tags": ["env:staging", "team:platform"],
+            "type": "query alert"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.datadoghq.com/api/v2/downtime?"],
+      "json": {
+        "data": [
+          {
+            "attributes": {
+              "canceled": null,
+              "created": "__AGO_20m__",
+              "display_timezone": "UTC",
+              "message": "Muted from Dotpane",
+              "modified": "__AGO_20m__",
+              "monitor_identifier": {
+                "monitor_id": 10234563
+              },
+              "mute_first_recovery_notification": false,
+              "notify_end_states": ["alert", "no data", "warn"],
+              "notify_end_types": ["expired"],
+              "schedule": {
+                "current_downtime": {
+                  "end": "__IN_40m__",
+                  "start": "__AGO_20m__"
+                },
+                "end": "__IN_40m__",
+                "start": "__AGO_20m__"
+              },
+              "scope": "*",
+              "status": "active"
+            },
+            "id": "00000000-0000-1234-0000-000000000000",
+            "relationships": {
+              "created_by": {
+                "data": {
+                  "id": "00000000-0000-1234-0000-000000000000",
+                  "type": "users"
+                }
+              },
+              "monitor": {
+                "data": {
+                  "id": "10234563",
+                  "type": "monitors"
+                }
+              }
+            },
+            "type": "downtime"
+          }
+        ],
+        "meta": {
+          "page": {
+            "total_filtered_count": 1
+          }
+        }
+      }
+    },
+    {
+      "match": ["api.datadoghq.com/api/v2/events?"],
+      "json": {
+        "data": [
+          {
+            "attributes": {
+              "attributes": {
+                "aggregation_key": "monitor-10234561",
+                "evt": {
+                  "id": "MUFBQUJnYm1S",
+                  "source_id": 36,
+                  "type": "query_alert_monitor"
+                },
+                "monitor_id": 10234561,
+                "priority": "normal",
+                "source_type_name": "Monitor Alert",
+                "status": "error",
+                "title": "[Triggered] [checkout] 5xx error rate above 2%",
+                "timestamp": "__UNIX_AGO_14m__"
+              },
+              "message": "%%%\n@slack-ops-alerts\n%%%",
+              "tags": ["env:prod", "service:checkout", "monitor"],
+              "timestamp": "__AGO_14m__"
+            },
+            "id": "AAAAAZM2xYz1Q0pQZQAAAABBWk0yeFl6MUFBQUJnYm1S",
+            "type": "event"
+          },
+          {
+            "attributes": {
+              "attributes": {
+                "aggregation_key": "monitor-10234562",
+                "evt": {
+                  "id": "MkFBQUJnYm1T",
+                  "source_id": 36,
+                  "type": "query_alert_monitor"
+                },
+                "monitor_id": 10234562,
+                "priority": "normal",
+                "source_type_name": "Monitor Alert",
+                "status": "warning",
+                "title": "[Warn] Disk usage above 85% on web-3",
+                "timestamp": "__UNIX_AGO_2h__"
+              },
+              "message": "%%%\n@slack-ops-alerts\n%%%",
+              "tags": ["env:prod", "host:web-3", "monitor"],
+              "timestamp": "__AGO_2h__"
+            },
+            "id": "AAAAAZM2pXk2Q0pQZQAAAABBWk0ycFhrMkFBQUJnYm1T",
+            "type": "event"
+          },
+          {
+            "attributes": {
+              "attributes": {
+                "aggregation_key": "monitor-10234564",
+                "evt": {
+                  "id": "M0FBQUJnYm1U",
+                  "source_id": 36,
+                  "type": "query_alert_monitor"
+                },
+                "monitor_id": 10234564,
+                "priority": "normal",
+                "source_type_name": "Monitor Alert",
+                "status": "success",
+                "title": "[Recovered] API p95 latency above 800 ms",
+                "timestamp": "__UNIX_AGO_5h__"
+              },
+              "message": "%%%\n@slack-ops-alerts\n%%%",
+              "tags": ["env:prod", "service:api", "monitor"],
+              "timestamp": "__AGO_5h__"
+            },
+            "id": "AAAAAZM2kQw3Q0pQZQAAAABBWk0ya1F3M0FBQUJnYm1U",
+            "type": "event"
+          },
+          {
+            "attributes": {
+              "attributes": {
+                "aggregation_key": "monitor-10234563",
+                "evt": {
+                  "id": "NEFBQUJnYm1V",
+                  "source_id": 36,
+                  "type": "query_alert_monitor"
+                },
+                "monitor_id": 10234563,
+                "priority": "normal",
+                "source_type_name": "Monitor Alert",
+                "status": "warning",
+                "title": "[No Data] Nightly ETL heartbeat missing",
+                "timestamp": "__UNIX_AGO_9h__"
+              },
+              "message": "%%%\n@slack-ops-alerts\n%%%",
+              "tags": ["env:prod", "monitor"],
+              "timestamp": "__AGO_9h__"
+            },
+            "id": "AAAAAZM2gHv4Q0pQZQAAAABBWk0yZ0h2NEFBQUJnYm1V",
+            "type": "event"
+          }
+        ],
+        "links": {
+          "next": ""
+        },
+        "meta": {
+          "elapsed": 120,
+          "page": {
+            "after": ""
+          },
+          "request_id": "pddv1ChZ0ZXN0",
+          "status": "done",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "match": ["api.datadoghq.com/api/v2/downtime"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "attributes": {
+            "canceled": null,
+            "created": "__AGO_20m__",
+            "display_timezone": "UTC",
+            "message": "Muted from Dotpane",
+            "modified": "__AGO_20m__",
+            "monitor_identifier": {
+              "monitor_id": 10234563
+            },
+            "mute_first_recovery_notification": false,
+            "notify_end_states": ["alert", "no data", "warn"],
+            "notify_end_types": ["expired"],
+            "schedule": {
+              "current_downtime": {
+                "end": "__IN_40m__",
+                "start": "__AGO_20m__"
+              },
+              "end": "__IN_40m__",
+              "start": "__AGO_20m__"
+            },
+            "scope": "*",
+            "status": "active"
+          },
+          "id": "00000000-0000-1234-0000-000000000000",
+          "relationships": {
+            "created_by": {
+              "data": {
+                "id": "00000000-0000-1234-0000-000000000000",
+                "type": "users"
+              }
+            },
+            "monitor": {
+              "data": {
+                "id": "10234563",
+                "type": "monitors"
+              }
+            }
+          },
+          "type": "downtime"
+        }
+      }
+    },
+    {
+      "match": ["api.datadoghq.com/api/v2/downtime/"],
+      "method": "DELETE",
+      "status": 204,
+      "text": ""
+    }
+  ]
+}

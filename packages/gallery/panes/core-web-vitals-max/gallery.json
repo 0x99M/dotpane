@@ -1,0 +1,27 @@
+{
+  "order": 3121,
+  "plan": "max",
+  "extends": "core-web-vitals",
+  "summary": "Core Web Vitals for phones and desktops, with up to 40 weeks of history for each metric.",
+  "note": "The Chrome UX Report has data only for sites and pages with enough Chrome visitors.",
+  "tags": ["web-performance", "core-web-vitals", "google", "seo", "devops", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Use the same free Google API key as the Core Web Vitals pane, with the Chrome UX Report API turned on. Google allows 150 calls a minute per project at no cost."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane makes three calls with your key as a placeholder: today's numbers for phones, for desktops, and the weekly history from the Chrome UX Report History API."
+    },
+    {
+      "head": "Compare.",
+      "text": "Phones and desktops sit side by side with LCP, INP and CLS rated and a pass or fail for each."
+    },
+    {
+      "head": "Trend.",
+      "text": "Pick a metric to chart its 75th percentile week by week against Google's good and poor lines, with the share of good visits now and at the start."
+    }
+  ]
+}

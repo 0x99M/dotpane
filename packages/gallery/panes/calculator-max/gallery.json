@@ -1,0 +1,22 @@
+{
+  "order": 305,
+  "plan": "max",
+  "extends": "calculator",
+  "summary": "Trigonometry, logs, powers and factorials, with a memory and a history tape that stays.",
+  "tags": ["tools", "calculator", "math", "scientific"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Work it out.",
+      "text": "sin, cos, tan and their inverses in degrees or radians, ln, log, roots, powers, factorials, π, e and Ans. 2π and 3(4+1) multiply without a ×."
+    },
+    {
+      "head": "Parse.",
+      "text": "A small parser in the pane reads the sum with the usual order of operations, powers before signs. Nothing is run with eval."
+    },
+    {
+      "head": "Keep.",
+      "text": "Each finished sum goes on the tape; click one to reuse its answer. MC, MR, M+ and M− keep a number. Both are kept in dash.storage."
+    }
+  ]
+}

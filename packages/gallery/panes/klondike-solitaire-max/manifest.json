@@ -1,0 +1,14 @@
+{
+  "name": "Solitaire table",
+  "description": "Klondike patience with draw one or draw three, standard scoring, a timer, unlimited undo and hints. Your record for each draw mode, with best time, fewest moves, best score and win streaks, is kept in pane storage.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "draw": {
+      "type": "select",
+      "label": "Cards turned from the stock at a time",
+      "options": ["One card", "Three cards"],
+      "default": "One card"
+    }
+  },
+  "network": []
+}

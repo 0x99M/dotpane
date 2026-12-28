@@ -1,0 +1,50 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="next" aria-pressed="true">Upcoming</button>
+      <button type="button" data-view="month" aria-pressed="false">Month</button>
+    </div>
+    <div class="chips" id="groups" role="group" aria-label="Group"></div>
+    <button type="button" id="add" class="go">+ Person</button>
+  </header>
+  <div class="body">
+    <main>
+      <ul id="list" class="list"></ul>
+      <section id="month" hidden>
+        <div class="calnav">
+          <button type="button" id="prev" aria-label="Last month">‹</button>
+          <strong id="mname"></strong>
+          <button type="button" id="next" aria-label="Next month">›</button>
+        </div>
+        <div class="cal" id="cal"></div>
+      </section>
+      <p id="empty" class="note" hidden>No birthdays yet. Add a person.</p>
+    </main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle" data-dash-private>Add a person</h2>
+        <p id="fsub" class="note"></p>
+        <label for="name">Name</label>
+        <input id="name" maxlength="40" required />
+        <label for="date">Date of birth</label>
+        <input id="date" type="date" required />
+        <label class="check"><input type="checkbox" id="noyear" /> Year unknown</label>
+        <label for="group">Group</label>
+        <select id="group"></select>
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+      <section id="gifts" hidden>
+        <h2>Gift ideas</h2>
+        <ul id="glist" class="glist"></ul>
+        <form id="gform" class="row">
+          <label class="hide" for="gtext">Gift idea</label>
+          <input id="gtext" maxlength="60" placeholder="Add an idea" />
+          <button type="submit" aria-label="Add idea">+</button>
+        </form>
+      </section>
+    </aside>
+  </div>
+</div>

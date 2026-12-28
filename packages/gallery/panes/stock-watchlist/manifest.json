@@ -1,0 +1,20 @@
+{
+  "name": "Stock watchlist",
+  "description": "Up to six stocks with their price and today's change, from Finnhub with your free API key.",
+  "size": { "default": [3, 4], "min": [3, 2] },
+  "props": {
+    "tickers": {
+      "type": "string[]",
+      "label": "Symbols (up to 6)",
+      "default": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL"]
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

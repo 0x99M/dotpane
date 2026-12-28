@@ -1,0 +1,26 @@
+{
+  "order": 8,
+  "component": "PanePixels",
+  "tag": "fun",
+  "name": "Pixel pad",
+  "summary": "A small drawing grid with four inks.",
+  "intro": "A pane with a 13 by 8 grid you draw on in four inks, with a pointer or the keyboard, kept in dash.storage.",
+  "description": "A pane with a 13 by 8 pixel grid and four inks, drawn with a pointer or the keyboard and kept in dash.storage. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": null,
+  "demoNote": "Running here without storage, so the drawing is lost when you reload the page.",
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "When it starts, the pane reads the drawing from dash.storage: one string with a character for each cell."
+    },
+    {
+      "head": "Draw.",
+      "text": "A drag paints the chosen ink, or erases when it starts on a cell of that ink; the arrow keys and Space do the same."
+    },
+    {
+      "head": "Save.",
+      "text": "The drawing is saved one second after the last change, so a long stroke is a single write."
+    }
+  ],
+  "more": ["pocket-synth", "kanban-board", "clock"]
+}

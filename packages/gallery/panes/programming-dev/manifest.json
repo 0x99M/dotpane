@@ -1,0 +1,15 @@
+{
+  "name": "programming.dev",
+  "description": "The hot posts on programming.dev, a Lemmy community for programmers, with score, comments and community.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": {
+      "type": "number",
+      "label": "Number of posts (5 to 30)",
+      "default": 15,
+      "min": 5,
+      "max": 30
+    }
+  },
+  "network": ["programming.dev"]
+}

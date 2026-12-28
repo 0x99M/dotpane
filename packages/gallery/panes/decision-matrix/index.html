@@ -1,0 +1,21 @@
+<div class="pane">
+  <header>
+    <label class="sr" for="title">Decision</label>
+    <input
+      data-dash-private
+      id="title"
+      maxlength="60"
+      autocomplete="off"
+      placeholder="What are you deciding?"
+    />
+  </header>
+  <p id="best" class="best" data-dash-private></p>
+  <div class="scroll">
+    <table id="matrix" data-dash-private></table>
+  </div>
+  <div class="buttons">
+    <button id="add-option" type="button">+ Option</button>
+    <button id="add-criterion" type="button">+ Criterion</button>
+    <button id="clear" type="button" class="quiet">Clear</button>
+  </div>
+</div>

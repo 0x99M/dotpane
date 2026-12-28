@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>First canvas, for a new account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+.fr-row:hover{background:#f1f3f5}
+.fr-row:focus-visible,.fr-btn:focus-visible,.fr-kind:focus-within{outline:2px solid #1a1c1f;outline-offset:2px}
+.fr-lime:hover{background:#b9e535}
+.fr-grey:hover{background:#e4e7eb}
+.fr-input:focus{outline:2px solid #1a1c1f;outline-offset:-2px}
+.fr-input::placeholder{color:#5b6270}
+</style>
+</helmet>
+<div style="position: relative; display: flex; flex-direction: {{rootDir}}; min-height: {{rootMinH}}; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+
+<sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+<div style="box-sizing: border-box; flex: none; display: flex; width: 296px; padding: 16px 0 16px 16px">
+<nav aria-label="Main" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; width: 280px; padding: 12px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div style="display: flex; align-items: center; justify-content: space-between; height: 44px; padding-left: 10px; margin-bottom: 8px">
+<a href="#main" style="display: flex; align-items: center; gap: 10px; color: #1a1c1f; text-decoration: none; font-size: 19px; font-weight: 800; letter-spacing: -0.02em">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+Dotpane
+</a>
+<button type="button" class="fr-row" aria-label="Collapse the side menu" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 12px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"></rect><path d="M9.5 4.5v15"></path></svg>
+</button>
+</div>
+<button type="button" class="fr-row" style="display: flex; align-items: center; gap: 12px; width: 100%; height: 44px; padding: 0 10px; border: 0; border-radius: 12px; background: transparent; color: #1a1c1f; font: inherit; font-weight: 700; text-align: left; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin-left: -4px; border-radius: 9999px; background: #c9f24d"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+New canvas
+</button>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"></rect><path d="M4 9.5h16"></path></svg>
+My panes
+</a>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"></rect></svg>
+Gallery
+</a>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"></path><path d="M9 8V7a3 3 0 0 1 6 0v1"></path></svg>
+Marketplace
+</a>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4"></circle><path d="M11 12.5l8.5-8.5M16.5 7l2.5 2.5M14 9.5l2 2"></path></svg>
+Keys
+</a>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5V5a1 1 0 0 1 1-1h6.5l8.5 8.5-7.5 7.5L4 11.5z"></path><circle cx="8.5" cy="8.5" r="1.3"></circle></svg>
+Seller studio
+<span style="margin-left: auto; padding: 2px 8px; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font-size: 11px; font-weight: 700">Ultra</span>
+</a>
+<h2 style="margin: 16px 0 4px; padding: 0 10px; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Canvases</h2>
+<p style="flex: 1; margin: 0; padding: 0 10px; color: #5b6270; font-size: 12px">No canvases yet.</p>
+<button type="button" class="fr-row" aria-haspopup="menu" style="display: flex; align-items: center; gap: 10px; width: 100%; height: 56px; padding: 0 8px; border: 0; border-radius: 16px; background: transparent; color: #1a1c1f; font: inherit; text-align: left; cursor: pointer">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 36px; height: 36px; border-radius: 9999px; background: #c9f24d; font-size: 14px; font-weight: 800">Y</span>
+<span style="display: flex; flex-direction: column; min-width: 0; flex: 1">
+<span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600">you@example.com</span>
+<span style="color: #5b6270; font-size: 12px">Free plan</span>
+</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10l4-4 4 4M8 14l4 4 4-4"></path></svg>
+</button>
+</nav>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPhone }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; gap: 8px; height: 56px; margin: 12px 12px 0; padding: 0 8px; background: #ffffff; border-radius: 9999px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<button type="button" class="fr-row" aria-label="Open the side menu" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; cursor: pointer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5"></rect><path d="M9.5 4.5v15"></path></svg>
+</button>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="#1a1c1f" aria-hidden="true"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">Dotpane</span>
+</div>
+</sc-if>
+
+<sc-if value="{{ isA }}" hint-placeholder-val="{{ true }}">
+<main id="main" style="box-sizing: border-box; display: flex; flex: 1; min-width: 0; padding: {{mainPad}}">
+<div style="display: grid; grid-template-columns: {{cardCols}}; flex: 1; min-width: 0; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: {{formPad}}">
+<h1 style="margin: 0; font-size: {{h1Size}}; line-height: 1.15; font-weight: 800; letter-spacing: -0.035em">Create your first canvas</h1>
+<p style="margin: 10px 0 0; color: #5b6270; font-size: 15px">A canvas is a grid where you place panes. Give it a name and pick a kind; you add the panes next.</p>
+
+<form style="display: flex; flex-direction: column; gap: 18px; margin: 26px 0 0">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="fr-name" style="font-size: 13px; font-weight: 700">Name</label>
+<input id="fr-name" class="fr-input" type="text" value="{{name}}" onChange="{{setName}}" maxlength="80" placeholder="For example, Home" style="box-sizing: border-box; width: 100%; height: 48px; padding: 0 16px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit">
+</div>
+
+<fieldset style="display: flex; flex-direction: column; gap: 6px; min-width: 0; margin: 0; padding: 0; border: 0">
+<legend style="margin-bottom: 6px; padding: 0; font-size: 13px; font-weight: 700">Kind</legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<label class="fr-kind" style="display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 2px solid {{dashBorder}}; border-radius: 16px; cursor: pointer">
+<svg viewBox="0 0 120 48" aria-hidden="true" style="display: block; width: 100%; height: 48px; margin-bottom: 4px; border-radius: 12px; background: #f1f3f5"><rect x="4" y="4" width="34" height="18" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="42" y="4" width="34" height="18" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="80" y="4" width="36" height="18" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="4" y="26" width="72" height="18" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="80" y="26" width="36" height="18" rx="3" fill="#ffffff" stroke="#8d94a0"></rect></svg>
+<span style="display: flex; align-items: center; gap: 8px; font-weight: 800"><input type="radio" name="fr-kind" checked="{{isDashboard}}" onChange="{{pickDashboard}}" style="width: 16px; height: 16px; margin: 0; accent-color: #1a1c1f">Dashboard</span>
+<span style="color: #5b6270; font-size: 12px">A grid that fits your screen. Panes line up in columns and stack on a phone.</span>
+</label>
+<label class="fr-kind" style="display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 2px solid {{boardBorder}}; border-radius: 16px; cursor: pointer">
+<svg viewBox="0 0 120 48" aria-hidden="true" style="display: block; width: 100%; height: 48px; margin-bottom: 4px; border-radius: 12px; background: #f1f3f5"><rect x="8" y="6" width="26" height="14" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="52" y="2" width="22" height="12" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="86" y="14" width="28" height="16" rx="3" fill="#ffffff" stroke="#8d94a0"></rect><rect x="30" y="28" width="30" height="14" rx="3" fill="#ffffff" stroke="#8d94a0"></rect></svg>
+<span style="display: flex; align-items: center; gap: 8px; font-weight: 800"><input type="radio" name="fr-kind" checked="{{isBoard}}" onChange="{{pickBoard}}" style="width: 16px; height: 16px; margin: 0; accent-color: #1a1c1f">Board</span>
+<span style="color: #5b6270; font-size: 12px">An endless dotted canvas. Put panes anywhere, group them in sections, zoom out to see everything.</span>
+</label>
+</div>
+</fieldset>
+
+<button type="button" class="fr-btn fr-lime" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; border: 0; border-radius: 16px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 800; cursor: pointer">
+Create canvas
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</button>
+</form>
+
+<div style="margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid #e4e7eb">
+<h2 style="margin: 0 0 6px; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Or start from a pane</h2>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; min-height: 56px; margin: 0 -10px; padding: 4px 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 36px; height: 36px; border-radius: 12px; background: #f1f3f5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"></rect></svg></span>
+<span style="display: flex; flex-direction: column; min-width: 0; flex: 1"><span style="font-weight: 700">Browse the Gallery</span><span style="color: #5b6270; font-size: 13px">More than 400 ready-made panes</span></span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+</a>
+<a href="#main" class="fr-row" style="display: flex; align-items: center; gap: 12px; min-height: 56px; margin: 0 -10px; padding: 4px 10px; border-radius: 12px; color: #1a1c1f; text-decoration: none">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 36px; height: 36px; border-radius: 12px; background: #f1f3f5"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8l-4 4 4 4M15.5 8l4 4-4 4M13.5 6l-3 12"></path></svg></span>
+<span style="display: flex; flex-direction: column; min-width: 0; flex: 1"><span style="font-weight: 700">Write your own pane</span><span style="color: #5b6270; font-size: 13px">HTML, CSS and JavaScript, with a live preview</span></span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+</a>
+</div>
+</div>
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 16px; min-width: 0; margin: {{stageMargin}}; padding: {{stagePad}}; overflow: hidden; border-radius: 16px; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 24px 24px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: {{stageNameColor}}; font-size: 20px; font-weight: 800; letter-spacing: -0.03em">{{stageName}}</span>
+<span style="flex: none; padding: 6px 12px; border-radius: 9999px; background: #ffffff; font-size: 12px; font-weight: 700">{{kindLabel}}</span>
+</div>
+
+<sc-if value="{{ isDashboard }}" hint-placeholder-val="{{ true }}">
+<div role="img" aria-label="A sample dashboard: a clock, today's tasks, a focus timer, a kanban board, notes, habits and a calendar, lined up in columns, with room for one more pane" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 10px; align-items: start">
+<img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="grid-column: span 6; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/d055d4d5b9c19f89ca94dad0b4ed86ce" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<span style="grid-column: span 4; align-self: stretch; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px dashed #8d94a0; border-radius: 10px; color: #5b6270"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+</div>
+</sc-if>
+
+<sc-if value="{{ isBoard }}" hint-placeholder-val="{{ false }}">
+<div role="img" aria-label="A sample board: panes placed freely on dots, two of them grouped in a section named This week, zoomed out to 60%" style="position: relative; width: 100%; aspect-ratio: 6 / 5">
+<span style="position: absolute; left: 2%; top: 3%; box-sizing: border-box; width: 72%; height: 38%; border: 1.5px solid #c9f24d; border-radius: 14px; background: rgba(201,242,77,0.14)"></span>
+<span style="position: absolute; left: 4%; top: 5%; padding: 3px 9px; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font-size: 11px; font-weight: 700">This week</span>
+<img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="" style="position: absolute; left: 5%; top: 14%; display: block; width: 26%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="position: absolute; left: 33.5%; top: 14%; display: block; width: 38%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="" style="position: absolute; left: 80%; top: 6%; display: block; width: 28%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="" style="position: absolute; left: 8%; top: 48%; display: block; width: 30%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="position: absolute; left: 44%; top: 46%; display: block; width: 21%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="" style="position: absolute; left: 70%; top: 50%; display: block; width: 24%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<img src="/_blob/d055d4d5b9c19f89ca94dad0b4ed86ce" alt="" style="position: absolute; left: 24%; top: 77%; display: block; width: 20%; height: auto; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,24,32,0.06), 0 8px 20px rgba(20,24,32,0.08)">
+<span style="position: absolute; right: 0; bottom: 0; display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 14px; border-radius: 9999px; background: #ffffff; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); font-size: 12px; font-weight: 700">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+60%
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+</span>
+</div>
+</sc-if>
+
+<p style="margin: 0; color: #5b6270; font-size: 13px">{{stageLine}}</p>
+</div>
+
+</div>
+</main>
+</sc-if>
+
+<sc-if value="{{ isB }}" hint-placeholder-val="{{ false }}">
+<main id="main" style="box-sizing: border-box; display: flex; flex-direction: column; flex: 1; min-width: 0; padding: {{bPad}}">
+<h1 style="margin: 0; font-size: {{h1Size}}; line-height: 1.15; font-weight: 800; letter-spacing: -0.035em">Start your first canvas</h1>
+<p style="max-width: 560px; margin: 10px 0 0; color: #5b6270; font-size: 15px">A canvas is a grid where you place panes. Pick how you want to begin; you can make more canvases later.</p>
+
+<div style="display: grid; grid-template-columns: {{bCols}}; gap: 16px; margin: 28px 0 0">
+
+<section aria-labelledby="fr-b-dash" style="display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 16px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div aria-hidden="true" style="box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; height: 236px; padding: 16px; overflow: hidden; border-radius: 16px; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 20px 20px">
+<div style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; align-items: start">
+<img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="grid-column: span 6; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; flex: 1; padding: 0 4px">
+<h2 id="fr-b-dash" style="margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em">Dashboard</h2>
+<p style="margin: 0; color: #5b6270">A grid that fits your screen. Panes line up in columns and stack on a phone.</p>
+</div>
+<button type="button" class="fr-btn fr-lime" style="height: 48px; border: 0; border-radius: 16px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 800; cursor: pointer">New dashboard</button>
+</section>
+
+<section aria-labelledby="fr-b-board" style="display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 16px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div aria-hidden="true" style="position: relative; box-sizing: border-box; height: 236px; overflow: hidden; border-radius: 16px; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 20px 20px">
+<span style="position: absolute; left: 4%; top: 7%; box-sizing: border-box; width: 68%; height: 44%; border: 1.5px solid #c9f24d; border-radius: 12px; background: rgba(201,242,77,0.14)"></span>
+<span style="position: absolute; left: 6%; top: 10%; padding: 2px 8px; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font-size: 10px; font-weight: 700">This week</span>
+<img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="" style="position: absolute; left: 7%; top: 23%; display: block; width: 25%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="" style="position: absolute; left: 34%; top: 23%; display: block; width: 36%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="" style="position: absolute; left: 80%; top: 10%; display: block; width: 27%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="" style="position: absolute; left: 12%; top: 60%; display: block; width: 28%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="position: absolute; left: 48%; top: 58%; display: block; width: 20%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; flex: 1; padding: 0 4px">
+<h2 id="fr-b-board" style="margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em">Board</h2>
+<p style="margin: 0; color: #5b6270">An endless dotted canvas. Put panes anywhere, group them in sections, zoom out to see everything.</p>
+</div>
+<button type="button" class="fr-btn fr-grey" style="height: 48px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 800; cursor: pointer">New board</button>
+</section>
+
+<section aria-labelledby="fr-b-gallery" style="display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 16px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div aria-hidden="true" style="box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; height: 236px; padding: 16px; overflow: hidden; border-radius: 16px; background: #f1f3f5">
+<div style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; align-items: start">
+<img src="/_blob/d055d4d5b9c19f89ca94dad0b4ed86ce" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="" style="grid-column: span 4; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="grid-column: span 3; display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(20,24,32,0.08)">
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; flex: 1; padding: 0 4px">
+<h2 id="fr-b-gallery" style="margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em">Start from the Gallery</h2>
+<p style="margin: 0; color: #5b6270">More than 400 ready-made panes: clocks, tasks, calendars, notes. Pick one and put it on a canvas.</p>
+</div>
+<a href="#main" class="fr-btn fr-grey" style="display: flex; align-items: center; justify-content: center; height: 48px; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font-size: 15px; font-weight: 800; text-decoration: none">Browse the Gallery</a>
+</section>
+
+</div>
+
+<p style="margin: 20px 0 0; color: #5b6270">Prefer to write code? <a href="#main" style="color: #1a1c1f; font-weight: 700">Write your own pane</a> in the editor.</p>
+</main>
+</sc-if>
+
+<sc-if value="{{ isToday }}" hint-placeholder-val="{{ false }}">
+<main id="main" style="display: flex; flex-direction: column; flex: 1; min-width: 0">
+<header style="display: flex; align-items: center; min-height: 64px; padding: 24px 24px 0">
+<h1 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.035em">Dotpane</h1>
+</header>
+<div style="padding: 24px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 56px 24px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); text-align: center">
+<h2 style="margin: 0; font-size: 20px; font-weight: 700">No canvases yet</h2>
+<p style="max-width: 448px; margin: 0; color: #5b6270; font-size: 15px">A canvas is a grid where you place panes. Create one to get started.</p>
+<button type="button" class="fr-btn fr-lime" style="height: 44px; margin-top: 12px; padding: 0 18px; border: 0; border-radius: 16px; background: #c9f24d; color: #1a1c1f; font: inherit; font-weight: 700; cursor: pointer">New canvas</button>
+</div>
+</div>
+</main>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"variant":{"editor":"select","options":["a","b","today"],"default":"a"},"phone":{"editor":"boolean","default":false},"startKind":{"editor":"select","options":["dashboard","board"],"default":"dashboard"},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const p = this.props || {};
+const phone = p.phone ?? false;
+const variant = p.variant ?? 'a';
+const kind = s.kind ?? p.startKind ?? 'dashboard';
+const name = s.name ?? '';
+const typed = name.trim();
+const board = kind === 'board';
+return {
+isA: variant === 'a',
+isB: variant === 'b',
+isToday: variant === 'today',
+isPhone: phone,
+isDesktop: !phone,
+isDashboard: !board,
+isBoard: board,
+name: name,
+stageName: typed === '' ? 'Your canvas' : typed,
+stageNameColor: typed === '' ? '#5b6270' : '#1a1c1f',
+kindLabel: board ? 'Board' : 'Dashboard',
+stageLine: board
+? 'A sample board. Yours starts empty: you place the panes where you like.'
+: 'A sample dashboard. Yours starts empty: you add the panes.',
+dashBorder: board ? '#e4e7eb' : '#1a1c1f',
+boardBorder: board ? '#1a1c1f' : '#e4e7eb',
+rootDir: phone ? 'column' : 'row',
+rootMinH: phone ? '1360px' : '900px',
+mainPad: phone ? '12px' : '16px',
+cardCols: phone ? 'minmax(0, 1fr)' : 'minmax(0, 448px) minmax(0, 1fr)',
+formPad: phone ? '28px 20px 24px' : '40px 44px',
+h1Size: phone ? '28px' : '34px',
+stageMargin: phone ? '0 8px 8px' : '12px 12px 12px 0',
+stagePad: phone ? '16px' : '28px',
+bPad: phone ? '24px 16px' : '48px 32px',
+bCols: phone ? 'minmax(0, 1fr)' : 'repeat(3, minmax(0, 1fr))',
+setName: (e) => this.setState({ name: e.target.value }),
+pickDashboard: () => this.setState({ kind: 'dashboard' }),
+pickBoard: () => this.setState({ kind: 'board' }),
+};
+}
+}
+</script>
+</body>
+</html>

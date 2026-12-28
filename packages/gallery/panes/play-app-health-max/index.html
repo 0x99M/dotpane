@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <span class="title">App health by version</span>
+    <span id="app" data-dash-private></span>
+  </header>
+  <dl>
+    <div>
+      <dt>Crash rate</dt>
+      <dd id="crash" data-dash-private>–</dd>
+      <dd id="crash-28" data-dash-private class="u"></dd>
+    </div>
+    <div>
+      <dt>Not responding</dt>
+      <dd id="anr" data-dash-private>–</dd>
+      <dd id="anr-28" data-dash-private class="u"></dd>
+    </div>
+  </dl>
+  <svg
+    id="chart"
+    data-dash-private
+    viewBox="0 0 280 100"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Daily rates not loaded yet"
+  ></svg>
+  <div class="scroll">
+    <table data-dash-private>
+      <thead>
+        <tr>
+          <th scope="col">Version</th>
+          <th scope="col">Crashes</th>
+          <th scope="col">Not resp.</th>
+          <th scope="col">Users</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="note" role="status"></p>
+</div>

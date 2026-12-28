@@ -1,0 +1,20 @@
+{
+  "name": "Northflank services",
+  "description": "The services of a Northflank project with their build and deployment status: running, building, deploying or failed, failing ones first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project ID (empty: your first project)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NORTHFLANK_TOKEN": {
+      "label": "Northflank API token",
+      "hosts": ["api.northflank.com"],
+      "required": true
+    }
+  },
+  "network": ["api.northflank.com"]
+}

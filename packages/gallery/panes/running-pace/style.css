@@ -1,0 +1,127 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: auto;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+header strong {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  text-overflow: ellipsis;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.find {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 2px;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.find button {
+  min-width: 0;
+  min-height: 26px;
+  overflow: hidden;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--dash-muted, #555d6a);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.find button[aria-pressed='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 10px;
+  align-items: center;
+}
+
+label {
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+input:read-only {
+  border-color: #c9f24d;
+  background: #e3f7a8;
+  color: #1a1c1f;
+  font-weight: 800;
+}
+
+.races {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.races button {
+  min-height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font-size: 12px;
+}
+
+.result {
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+#big {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+#sub {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}

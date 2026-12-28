@@ -1,0 +1,37 @@
+{
+  "name": "Coverage trends",
+  "description": "Codecov coverage of a repository over 30, 90 or 180 days on a chart, with the change over that time, and where the missed lines are: coverage per folder you can drill into, and per flag.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "service": {
+      "type": "select",
+      "label": "Code host",
+      "options": ["github", "gitlab", "bitbucket"],
+      "default": "github"
+    },
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repo)",
+      "default": "pandas-dev/pandas"
+    },
+    "branch": {
+      "type": "string",
+      "label": "Branch (empty for the default branch)",
+      "default": ""
+    },
+    "days": {
+      "type": "select",
+      "label": "Chart period",
+      "options": ["30 days", "90 days", "180 days"],
+      "default": "90 days"
+    }
+  },
+  "secrets": {
+    "CODECOV_TOKEN": {
+      "label": "Codecov API access token (Settings → Access)",
+      "hosts": ["api.codecov.io"],
+      "required": true
+    }
+  },
+  "network": ["api.codecov.io"]
+}

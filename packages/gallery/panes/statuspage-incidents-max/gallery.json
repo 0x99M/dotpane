@@ -1,0 +1,30 @@
+{
+  "order": 3315,
+  "plan": "max",
+  "extends": "statuspage-incidents",
+  "summary": "Post incident updates to your Statuspage, with component uptime and a 12-week incident history chart.",
+  "tags": [
+    "statuspage",
+    "incidents",
+    "status-page",
+    "observability",
+    "on-call",
+    "uptime",
+    "devops"
+  ],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane reads your open incidents; every 10 minutes the components; every 30 minutes the last 100 incidents; every 6 hours the 90-day uptime of up to 8 components. All with your API key as a placeholder."
+    },
+    {
+      "head": "Post updates.",
+      "text": "Post update on an open incident opens a form: the new status, a message, new statuses for its components and whether to notify subscribers. Post asks for a second click, because the update goes public."
+    },
+    {
+      "head": "Look back.",
+      "text": "Components shows each one's status and 90-day uptime. History charts incidents per week for 12 weeks, darker for major and critical ones, and lists them with how long each lasted."
+    }
+  ]
+}

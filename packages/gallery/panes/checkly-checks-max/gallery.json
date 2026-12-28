@@ -1,0 +1,22 @@
+{
+  "order": 3317,
+  "plan": "max",
+  "extends": "checkly-checks",
+  "summary": "Checkly checks by state, a run chart with pass rate and p95 for any check, and a Run now button.",
+  "tags": ["checkly", "monitoring", "synthetic", "uptime", "observability", "devops", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane reads all check statuses; every 30 minutes the check list; every 10 minutes the last 100 runs of the check you picked. Your API key is a placeholder; the account ID goes in a header."
+    },
+    {
+      "head": "Pick.",
+      "text": "Click a state chip to show only failing, degraded, passing or paused checks. Click a check to see its run chart, pass rate, average and p95 response time, each location's results and the latest failures."
+    },
+    {
+      "head": "Run now.",
+      "text": "Run now starts a check session on Checkly, like Schedule now in the app, after a second click. About a minute later the pane reads the status and runs again."
+    }
+  ]
+}

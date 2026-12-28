@@ -1,0 +1,21 @@
+{
+  "order": 1906,
+  "plan": "pro",
+  "summary": "Great Britain's grid carbon intensity right now, with its index from very low to very high.",
+  "tags": ["energy", "carbon", "electricity", "uk", "climate", "science"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the public Carbon Intensity API from NESO for the current half hour. No key is needed."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is grams of CO₂ per kilowatt hour: the measured value once it is in, the forecast until then, with the index as a coloured mark."
+    },
+    {
+      "head": "Credit.",
+      "text": "The data is licensed CC BY 4.0, so the pane names its source at the bottom."
+    }
+  ]
+}

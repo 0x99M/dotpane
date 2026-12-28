@@ -1,0 +1,20 @@
+{
+  "order": 1014,
+  "summary": "The next public holidays in a country, with how many days are left until each one.",
+  "tags": ["holidays", "calendar", "dates", "travel"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the free Nager.Date API for the next public holidays of the country code in its settings. No key is needed."
+    },
+    {
+      "head": "Count.",
+      "text": "Each holiday is read as a calendar day in your time zone, and the pane counts the days from today to it."
+    },
+    {
+      "head": "Show.",
+      "text": "Rows show the date, the English and local names, the weekday and the days left; the next holiday is marked in lime."
+    }
+  ]
+}

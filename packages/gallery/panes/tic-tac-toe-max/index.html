@@ -1,0 +1,41 @@
+<div class="pane">
+  <div class="main">
+    <div class="wrap">
+      <div id="board" class="board" role="grid" aria-label="Board"></div>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </div>
+  <aside class="side">
+    <div class="opts">
+      <label
+        >Board
+        <select id="size"></select
+      ></label>
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >First
+        <select id="first"></select
+      ></label>
+    </div>
+    <div class="actions">
+      <button id="new" type="button" class="primary">New game</button>
+      <button id="undo" type="button">Undo</button>
+      <button id="hint" type="button">Hint</button>
+    </div>
+    <section class="stats" aria-labelledby="stats-title">
+      <h2 id="stats-title">Score</h2>
+      <svg id="chart" viewBox="0 0 220 66" role="img" aria-label="Score per level"></svg>
+      <p class="legend">
+        <span class="key w"></span>won <span class="key d"></span>drawn
+        <span class="key l"></span>lost
+      </p>
+      <h2>Last games</h2>
+      <div id="recent" class="recent"></div>
+      <p id="none" class="muted">No games yet.</p>
+      <button id="reset" type="button" class="link">Reset scores</button>
+    </section>
+  </aside>
+</div>

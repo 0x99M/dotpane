@@ -1,0 +1,22 @@
+{
+  "order": 3609,
+  "plan": "max",
+  "extends": "brevo-campaigns",
+  "summary": "Brevo's last 20 campaigns with open and click rates, your lists by size and contacts gained in 7, 30 and 90 days.",
+  "tags": ["brevo", "email", "newsletter", "campaigns", "contacts", "growth"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane makes six Brevo calls with your API key as a placeholder: sent campaigns with stats, your lists, the contact total and contacts created in the last 7, 30 and 90 days."
+    },
+    {
+      "head": "Compare.",
+      "text": "Campaigns ranks your last 20 sends with open, click, bounce and unsubscribe numbers and a bar for the open rate. Lists sorts your lists by unique subscribers."
+    },
+    {
+      "head": "Grow.",
+      "text": "Growth puts the new contacts of the last 7, 30 and 90 days side by side, so you can see whether sign-ups are speeding up or slowing down."
+    }
+  ]
+}

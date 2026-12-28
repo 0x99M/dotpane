@@ -1,0 +1,16 @@
+<div class="pane">
+  <form id="form">
+    <button type="button" id="back" hidden aria-label="Back to the previous work">←</button>
+    <label for="q" class="sr">DOI or title words</label>
+    <input id="q" type="text" placeholder="DOI, doi.org link or title words" autocomplete="off" />
+    <button type="submit" class="primary">Find</button>
+  </form>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="work" aria-selected="true">Work</button>
+    <button type="button" role="tab" data-tab="refs" aria-selected="false">References</button>
+    <button type="button" role="tab" data-tab="cite" aria-selected="false">Cite</button>
+    <button type="button" role="tab" data-tab="list" aria-selected="false">My list</button>
+  </div>
+  <section id="view"></section>
+  <p id="status" role="status"></p>
+</div>

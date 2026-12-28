@@ -1,0 +1,27 @@
+{
+  "name": "Product Hunt day",
+  "description": "Product Hunt's launches with how their votes grew over the day, a topic filter and the last week of days, using your own developer token.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "topic": {
+      "type": "string",
+      "label": "Topic slug to filter by, such as developer-tools (empty for all)",
+      "default": ""
+    },
+    "count": {
+      "type": "number",
+      "label": "Number of products (5 to 20)",
+      "default": 15,
+      "min": 5,
+      "max": 20
+    }
+  },
+  "secrets": {
+    "PRODUCT_HUNT_TOKEN": {
+      "label": "Product Hunt developer token (api.producthunt.com/v2/oauth/applications)",
+      "hosts": ["api.producthunt.com"],
+      "required": true
+    }
+  },
+  "network": ["api.producthunt.com"]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Charger finder",
+  "description": "Up to 60 EV charging locations around a place from Open Charge Map with your own free API key, on a map and in a list you can filter by power and connector, with every connector's type, power, count and status, the operator, access, cost and when it was last checked.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "distance": {
+      "type": "number",
+      "label": "Search radius in km",
+      "default": 5,
+      "min": 1,
+      "max": 50
+    }
+  },
+  "secrets": {
+    "OCM_API_KEY": {
+      "label": "Open Charge Map API key (free under My Apps on openchargemap.org)",
+      "hosts": ["api.openchargemap.io"],
+      "required": true
+    }
+  },
+  "network": ["api.openchargemap.io"]
+}

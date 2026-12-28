@@ -1,0 +1,21 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="trips" aria-selected="true">Connections</button>
+      <button type="button" role="tab" data-tab="board" aria-selected="false">Board</button>
+    </div>
+    <span id="updated"></span>
+  </header>
+  <div id="trips" class="view">
+    <h3 id="trip-title" class="subhead">Connections</h3>
+    <ul id="trip-rows" class="list-rows"></ul>
+    <div class="actions">
+      <button type="button" id="later">Later connections</button>
+    </div>
+  </div>
+  <div id="board" class="view" hidden>
+    <h3 id="board-title" class="subhead">Departures</h3>
+    <ul id="rows" class="list-rows"></ul>
+  </div>
+  <p id="note">Loading connections…</p>
+</div>

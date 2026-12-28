@@ -1,0 +1,22 @@
+{
+  "order": 711,
+  "plan": "max",
+  "extends": "asana-my-tasks",
+  "summary": "Your Asana tasks by section, a chart of what is due this week, and one-click completion.",
+  "tags": ["asana", "tasks", "productivity", "todo", "chart"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Asana for your incomplete tasks with their projects and My Tasks section, with your token as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "The Sections tab follows My Tasks (Recently assigned, Do today and so on). This week draws a bar per day, Monday to Sunday, after a bar for late tasks."
+    },
+    {
+      "head": "Complete.",
+      "text": "The round button marks a task complete in Asana right away; if Asana refuses, the task comes back with the reason."
+    }
+  ]
+}

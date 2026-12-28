@@ -1,0 +1,26 @@
+{
+  "order": 3211,
+  "plan": "max",
+  "extends": "yaml-json-converter",
+  "summary": "YAML or JSON in, JSON, YAML, TOML or CSV out, with every mistake pointed at and YAML 1.1 traps flagged.",
+  "tags": ["yaml", "json", "toml", "csv", "developer", "tools", "converter"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "A YAML 1.2 reader in the pane takes YAML or JSON: maps, lists, block text, anchors, << merges and several --- documents, each of which you can pick."
+    },
+    {
+      "head": "Convert.",
+      "text": "The tabs write JSON (indented or minified), clean YAML, TOML with [tables], or CSV from a list of maps with nested keys as a.b columns. Sort keys if you like."
+    },
+    {
+      "head": "Check.",
+      "text": "A mistake shows its line, column and a caret; click it to jump there. Notes flag yes/no and 0755, which YAML 1.1 read differently, and values a format can't hold."
+    },
+    {
+      "head": "Keep going.",
+      "text": "Copy the result, or press Edit this to make it the new input. The text is kept in dash.storage."
+    }
+  ]
+}

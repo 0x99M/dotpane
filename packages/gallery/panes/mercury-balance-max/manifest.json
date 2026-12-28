@@ -1,0 +1,26 @@
+{
+  "name": "Mercury cash flow",
+  "description": "Your Mercury business banking at a glance: balances, money in and out per week over 30 or 90 days with the net, monthly burn and runway, where the money went by payee, and a searchable list of transactions with pending ones marked. Uses a read-only Mercury API token from your own account.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "days": {
+      "type": "select",
+      "label": "Days in the chart",
+      "options": ["30 days", "90 days"],
+      "default": "90 days"
+    },
+    "account": {
+      "type": "string",
+      "label": "Account name or last 4 digits (empty for all, up to 4 accounts)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "MERCURY_TOKEN": {
+      "label": "Mercury read-only API token (starts with secret-token:)",
+      "hosts": ["api.mercury.com"],
+      "required": true
+    }
+  },
+  "network": ["api.mercury.com"]
+}

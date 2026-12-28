@@ -1,0 +1,13 @@
+{
+  "name": "Kit subscribers",
+  "description": "Your Kit (ConvertKit) subscriber count, with new, cancelled and net growth over the last 30 days.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "secrets": {
+    "KIT_KEY": {
+      "label": "Kit V4 API key",
+      "hosts": ["api.kit.com"],
+      "required": true
+    }
+  },
+  "network": ["api.kit.com"]
+}

@@ -1,0 +1,47 @@
+<div class="pane">
+  <div class="tabs" id="tabs" role="group" aria-label="Lift"></div>
+  <section class="entry" aria-label="Set">
+    <div id="form" class="inputs">
+      <label>
+        <span id="weightLabel">Weight</span>
+        <input id="weight" type="number" inputmode="decimal" min="1" max="2000" step="any" />
+      </label>
+      <label>
+        <span>Reps</span>
+        <input id="reps" type="number" inputmode="numeric" min="1" max="12" step="1" />
+      </label>
+      <label>
+        <span>Date</span>
+        <input id="date" type="date" />
+      </label>
+      <button id="save" type="button">Save set</button>
+    </div>
+    <div class="avg">
+      <span class="small">Average estimate</span>
+      <strong id="avg">--</strong>
+    </div>
+    <dl id="formulas"></dl>
+  </section>
+  <section class="table" aria-label="Loading table">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">%</th>
+          <th scope="col" id="loadHead">Load</th>
+          <th scope="col">≈ reps</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+  <section class="history" aria-label="History">
+    <div class="histhead">
+      <span id="best"></span>
+      <span class="actions">
+        <span id="last"></span>
+        <button id="undo" type="button" hidden>Remove last</button>
+      </span>
+    </div>
+    <svg id="chart" role="img" aria-label="Estimated one-rep max over time"></svg>
+  </section>
+</div>

@@ -1,0 +1,20 @@
+{
+  "name": "Lemon Squeezy sales",
+  "description": "Orders and revenue today and this month from Lemon Squeezy, with the latest orders below.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "storeId": {
+      "type": "string",
+      "label": "Store ID (empty for all your stores)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "LEMON_SQUEEZY_KEY": {
+      "label": "Lemon Squeezy API key",
+      "hosts": ["api.lemonsqueezy.com"],
+      "required": true
+    }
+  },
+  "network": ["api.lemonsqueezy.com"]
+}

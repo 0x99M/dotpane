@@ -1,0 +1,33 @@
+---
+// OQ-169: above the header of every page of the closed site. The docs, the posts and the Gallery
+// still describe the app as it was, so each says first that it is off.
+import { CLOSED_ON, SOURCE_URL, formatDate } from '../lib/site.ts';
+
+const day = formatDate(new Date(`${CLOSED_ON}T00:00:00Z`));
+---
+
+<aside class="cn" aria-label="Dotpane has closed" data-closed-notice>
+  <p>
+    <b>The Dotpane app closed on {day}.</b> These pages describe it as it was. <a href={SOURCE_URL}>Its code is on GitHub</a>.
+  </p>
+</aside>
+
+<style>
+  .cn {
+    margin-top: 16px;
+    padding: 12px 20px;
+    border-radius: 18px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .cn p {
+    margin: 0;
+  }
+  .cn a {
+    color: var(--on-dark);
+    font-weight: 700;
+  }
+</style>

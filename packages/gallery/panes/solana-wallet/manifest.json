@@ -1,0 +1,22 @@
+{
+  "name": "Solana wallet",
+  "description": "One Solana address: its SOL balance, the tokens it holds and what they are worth in US dollars, from the Helius Wallet API with your own free Helius API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "address": {
+      "type": "string",
+      "label": "Solana address",
+      "default": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY"
+    },
+    "label": { "type": "string", "label": "Name to show (optional)", "default": "" }
+  },
+  "secrets": {
+    "HELIUS_KEY": {
+      "label": "Helius API key (free at helius.dev)",
+      "hosts": ["api.helius.xyz"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.helius.xyz"]
+}

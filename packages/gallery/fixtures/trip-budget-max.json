@@ -1,0 +1,74 @@
+{
+  "storage": {
+    "trip": {
+      "name": "Japan",
+      "budget": 3200,
+      "start": "__AGO_4d__",
+      "end": "__IN_5d__",
+      "people": 2
+    },
+    "cats": { "Stay": 1400, "Food": 700, "Transport": 500, "Activities": 350 },
+    "rates": [{ "code": "JPY", "rate": 0.0066 }],
+    "spend": [
+      {
+        "id": "s1",
+        "d": "__AGO_4d__",
+        "a": 1260,
+        "cur": "USD",
+        "c": "Stay",
+        "n": "Hotels, all nights"
+      },
+      {
+        "id": "s2",
+        "d": "__AGO_4d__",
+        "a": 3200,
+        "cur": "JPY",
+        "c": "Transport",
+        "n": "Airport express"
+      },
+      {
+        "id": "s3",
+        "d": "__AGO_4d__",
+        "a": 6800,
+        "cur": "JPY",
+        "c": "Food",
+        "n": "Ramen and snacks"
+      },
+      {
+        "id": "s4",
+        "d": "__AGO_3d__",
+        "a": 50000,
+        "cur": "JPY",
+        "c": "Transport",
+        "n": "Rail pass"
+      },
+      { "id": "s5", "d": "__AGO_3d__", "a": 9400, "cur": "JPY", "c": "Food", "n": "Dinner" },
+      {
+        "id": "s6",
+        "d": "__AGO_2d__",
+        "a": 4000,
+        "cur": "JPY",
+        "c": "Activities",
+        "n": "Temple and garden tickets"
+      },
+      {
+        "id": "s7",
+        "d": "__AGO_2d__",
+        "a": 7200,
+        "cur": "JPY",
+        "c": "Food",
+        "n": "Market lunch and dinner"
+      },
+      { "id": "s8", "d": "__AGO_1d__", "a": 18500, "cur": "JPY", "c": "Shopping", "n": "Ceramics" },
+      { "id": "s9", "d": "__AGO_1d__", "a": 8100, "cur": "JPY", "c": "Food", "n": "Izakaya" },
+      {
+        "id": "s10",
+        "d": "__TODAY__",
+        "a": 1900,
+        "cur": "JPY",
+        "c": "Food",
+        "n": "Coffee and breakfast"
+      }
+    ]
+  }
+}

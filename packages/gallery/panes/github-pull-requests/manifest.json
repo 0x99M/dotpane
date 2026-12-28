@@ -1,0 +1,16 @@
+{
+  "name": "Pull requests",
+  "description": "The open pull requests in a GitHub repository, the longest waiting first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "owner/repo" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Pull requests read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

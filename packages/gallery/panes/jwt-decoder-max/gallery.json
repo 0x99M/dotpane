@@ -1,0 +1,26 @@
+{
+  "order": 3203,
+  "plan": "max",
+  "extends": "jwt-decoder",
+  "summary": "Decode JWTs with a live expiry countdown, a claim table, signature checks and a history of claims.",
+  "tags": ["jwt", "developer", "tools", "auth", "decoder", "signature"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Count down.",
+      "text": "The pane decodes the token in your browser and counts down to its expiry every second, with a bar for how much of its lifetime is used."
+    },
+    {
+      "head": "Explain.",
+      "text": "Every header field and claim is listed with what it means, like iss, aud, azp or auth_time, and times are shown as dates and as “in 2 h”."
+    },
+    {
+      "head": "Verify.",
+      "text": "Check the signature with Web Crypto: a shared secret for HS256–HS512, or a PEM public key or JWK set for RS, PS, ES and EdDSA tokens."
+    },
+    {
+      "head": "Remember.",
+      "text": "The claims of tokens you paste are kept in dash.storage, the last 20. The token itself, its signature, secrets and keys are never stored."
+    }
+  ]
+}

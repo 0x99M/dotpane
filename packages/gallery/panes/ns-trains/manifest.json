@@ -1,0 +1,20 @@
+{
+  "name": "NS departures",
+  "description": "Departures from a Dutch railway station from NS: time, delay, train type, destination and track, with track changes, cancellations and travel notices marked. Uses your free NS API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "NS station code (such as UT, ASD or RTD)",
+      "default": "UT"
+    }
+  },
+  "secrets": {
+    "NS_KEY": {
+      "label": "NS API subscription key (free at apiportal.ns.nl)",
+      "hosts": ["gateway.apiportal.ns.nl"],
+      "required": true
+    }
+  },
+  "network": ["gateway.apiportal.ns.nl"]
+}

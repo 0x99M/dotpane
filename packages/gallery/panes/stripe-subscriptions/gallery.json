@@ -1,0 +1,20 @@
+{
+  "order": 1402,
+  "summary": "Stripe MRR and ARR, with active, trialing and past-due subscriptions and the newest ones.",
+  "tags": ["stripe", "subscriptions", "mrr", "saas", "revenue"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your subscriptions that are not cancelled, 100 a page, with your restricted Stripe key as a placeholder."
+    },
+    {
+      "head": "Add up.",
+      "text": "Each active or past-due subscription's prices become a monthly amount (yearly ÷ 12, weekly × 52 ÷ 12) before discounts. That sum is your MRR; ARR is twelve times it."
+    },
+    {
+      "head": "Show.",
+      "text": "Active, trialing and past-due counts sit below, then the five newest subscriptions with their price and status."
+    }
+  ]
+}

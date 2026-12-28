@@ -1,0 +1,189 @@
+{
+  "responses": [
+    {
+      "match": ["api.openalex.org/authors?search="],
+      "json": {
+        "meta": {
+          "count": 3,
+          "db_response_time_ms": 44,
+          "page": 1,
+          "per_page": 1,
+          "groups_count": null
+        },
+        "results": [
+          {
+            "id": "https://openalex.org/A5067184382",
+            "display_name": "Jennifer A. Doudna"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.openalex.org/authors/A5067184382"],
+      "json": {
+        "display_name": "Jennifer A. Doudna",
+        "works_count": 707,
+        "cited_by_count": 131956,
+        "summary_stats": {
+          "2yr_mean_citedness": 20.216666666666665,
+          "h_index": 157,
+          "i10_index": 394
+        },
+        "last_known_institutions": [
+          {
+            "id": "https://openalex.org/I103922791",
+            "display_name": "QB3",
+            "country_code": "US",
+            "type": "nonprofit"
+          },
+          {
+            "id": "https://openalex.org/I1321430492",
+            "display_name": "Gladstone Institutes",
+            "country_code": "US",
+            "type": "nonprofit"
+          },
+          {
+            "id": "https://openalex.org/I1344073410",
+            "display_name": "Howard Hughes Medical Institute",
+            "country_code": "US",
+            "type": "facility"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.openalex.org/works?filter=author.id:"],
+      "json": {
+        "meta": {
+          "count": 626,
+          "db_response_time_ms": 39,
+          "page": 1,
+          "per_page": 15,
+          "groups_count": null
+        },
+        "results": [
+          {
+            "id": "https://openalex.org/W7225749854",
+            "doi": "https://doi.org/10.5281/zenodo.22834211",
+            "display_name": "tRNA-derived second messengers confer bacterial immunity",
+            "publication_date": "2026-11-09",
+            "cited_by_count": 0,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.22834211",
+              "source": {
+                "id": "https://openalex.org/S4306400562",
+                "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                "type": "repository"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W7222818586",
+            "doi": "https://doi.org/10.64898/2026.10.15.759431",
+            "display_name": "Competition among viral elements for VIPR RNA-directed genome silencing",
+            "publication_date": "2026-10-16",
+            "cited_by_count": 0,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.64898/2026.10.15.759431",
+              "source": {
+                "id": "https://openalex.org/S4306402567",
+                "display_name": "bioRxiv (Cold Spring Harbor Laboratory)",
+                "type": "repository"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W7221067405",
+            "doi": "https://doi.org/10.64898/2026.10.06.756102",
+            "display_name": "tRNA-derived second messengers confer bacterial immunity",
+            "publication_date": "2026-10-09",
+            "cited_by_count": 0,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.64898/2026.10.06.756102",
+              "source": {
+                "id": "https://openalex.org/S4306402567",
+                "display_name": "bioRxiv (Cold Spring Harbor Laboratory)",
+                "type": "repository"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W7213444707",
+            "doi": "https://doi.org/10.1126/science.aei0498",
+            "display_name": "A noncontiguous code for RNA-guided DNA recognition at the origin of CRISPR-Cas",
+            "publication_date": "2026-09-17",
+            "cited_by_count": 9,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.1126/science.aei0498",
+              "source": {
+                "id": "https://openalex.org/S3880285",
+                "display_name": "Science",
+                "type": "journal"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W7213466398",
+            "doi": "https://doi.org/10.1126/science.aei3472",
+            "display_name": "VIPR RNA-guided DNA recognition by noncontiguous geometric triplex formation",
+            "publication_date": "2026-09-17",
+            "cited_by_count": 4,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.1126/science.aei3472",
+              "source": {
+                "id": "https://openalex.org/S3880285",
+                "display_name": "Science",
+                "type": "journal"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W7212315027",
+            "doi": "https://doi.org/10.1038/s44319-026-00907-0",
+            "display_name": "Circulating cholesterol fuels SARS-CoV-2 replication via ORF3a",
+            "publication_date": "2026-09-11",
+            "cited_by_count": 0,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.1038/s44319-026-00907-0",
+              "source": {
+                "id": "https://openalex.org/S57252141",
+                "display_name": "EMBO Reports",
+                "type": "journal"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W4410074781",
+            "doi": "https://doi.org/10.1261/rna.081259.126",
+            "display_name": "Improving RNA secondary structure prediction through expanded training data",
+            "publication_date": "2026-09-01",
+            "cited_by_count": 5,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.1261/rna.081259.126",
+              "source": {
+                "id": "https://openalex.org/S187657468",
+                "display_name": "RNA",
+                "type": "journal"
+              }
+            }
+          },
+          {
+            "id": "https://openalex.org/W4417310329",
+            "doi": "https://doi.org/10.1038/s41587-026-03258-2",
+            "display_name": "Virus-like particles enable targeted gene engineering and pooled CRISPR screening in primary human myeloid cells",
+            "publication_date": "2026-08-17",
+            "cited_by_count": 7,
+            "primary_location": {
+              "landing_page_url": "https://doi.org/10.1038/s41587-026-03258-2",
+              "source": {
+                "id": "https://openalex.org/S106963461",
+                "display_name": "Nature Biotechnology",
+                "type": "journal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

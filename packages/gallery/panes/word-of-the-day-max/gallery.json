@@ -1,0 +1,23 @@
+{
+  "order": 1115,
+  "plan": "max",
+  "extends": "word-of-the-day",
+  "summary": "Word of the day plus your own word list as flashcards with spaced repetition.",
+  "note": "Wordnik's free Basic API plan is for non-commercial use only. For other uses, see Wordnik's paid plans.",
+  "tags": ["words", "language", "learning", "flashcards", "study"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Collect.",
+      "text": "Add the word of the day, or type any word: the pane asks Wordnik for its definition with your API key as a placeholder and makes a card."
+    },
+    {
+      "head": "Review.",
+      "text": "Cards that are due come up one by one. Say Again, Hard or Good, and the card moves between boxes that wait 1, 2, 4, 8, 16 or 32 days."
+    },
+    {
+      "head": "Keep.",
+      "text": "Cards and their boxes are kept in the pane's storage, up to 300 cards, so your list and progress survive reloads."
+    }
+  ]
+}

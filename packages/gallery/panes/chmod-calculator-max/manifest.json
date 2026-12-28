@@ -1,0 +1,24 @@
+{
+  "name": "Permissions lab",
+  "description": "Unix permissions in full: read, write and run boxes plus setuid, setgid and sticky; type a mode as octal (0755), as ls shows it (drwxr-sr-x) or as a chmod change (u+x,g-w,o=) and see the result; plain-language meaning for files and folders with warnings; octal, symbolic and find commands to copy; and a umask calculator for the modes new files and folders get. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "mode": {
+      "type": "string",
+      "label": "Starting mode (octal)",
+      "default": "0755"
+    },
+    "type": {
+      "type": "select",
+      "label": "Applies to",
+      "options": ["File", "Directory"],
+      "default": "Directory"
+    },
+    "path": {
+      "type": "string",
+      "label": "Path in the commands",
+      "default": "./site"
+    }
+  },
+  "network": []
+}

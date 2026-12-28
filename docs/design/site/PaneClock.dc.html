@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clock pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Clock" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06); overflow: hidden; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4">
+<div style="align-self: stretch; padding: 13px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270; text-align: left">Local time</div>
+<svg viewBox="0 0 120 120" role="img" aria-label="{{timeLabel}}" style="width: 128px; height: 128px; margin: auto 0 0; fill: none; stroke-linecap: round">
+<circle cx="60" cy="60" r="56" style="fill: #f1f3f5"></circle>
+<circle cx="60" cy="60" r="48" style="stroke: #1a1c1f; stroke-width: 3; stroke-dasharray: 0.1 25.03"></circle>
+<line x1="60" y1="60" x2="60" y2="34" style="stroke: #1a1c1f; stroke-width: 5; transform-origin: 60px 60px; transform: {{hourRot}}"></line>
+<line x1="60" y1="60" x2="60" y2="20" style="stroke: #1a1c1f; stroke-width: 3.5; transform-origin: 60px 60px; transform: {{minRot}}"></line>
+<line x1="60" y1="68" x2="60" y2="16" style="stroke: #7a9a12; stroke-width: 2; transform-origin: 60px 60px; transform: {{secRot}}"></line>
+<circle cx="60" cy="60" r="4" style="fill: #1a1c1f"></circle>
+</svg>
+<div style="margin: 8px 0 auto; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">{{time}}</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":190,"height":244}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    this.timer = setInterval(() => this.forceUpdate(), 1000);
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+  }
+  renderVals() {
+    const now = new Date();
+    const h = now.getHours(), m = now.getMinutes(), s = now.getSeconds();
+    const two = (n) => (n < 10 ? '0' : '') + n;
+    const time = two(h) + ':' + two(m) + ':' + two(s);
+    return {
+      time: time,
+      timeLabel: 'Analog clock showing ' + time,
+      hourRot: 'rotate(' + ((h % 12) * 30 + m * 0.5) + 'deg)',
+      minRot: 'rotate(' + (m * 6 + s * 0.1) + 'deg)',
+      secRot: 'rotate(' + s * 6 + 'deg)',
+    };
+  }
+}
+</script>
+</body>
+</html>

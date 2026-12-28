@@ -1,0 +1,33 @@
+<div class="pane" data-mode="focus">
+  <section class="timer" aria-label="Timer">
+    <label class="sr" for="task">Task for this session</label>
+    <input id="task" maxlength="60" autocomplete="off" placeholder="What are you working on?" />
+    <header>
+      <strong id="mode">Focus</strong>
+      <span id="cycle"></span>
+    </header>
+    <div class="dial" role="timer">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="track" cx="60" cy="60" r="52"></circle>
+        <circle id="ring" class="ring" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <span id="time">25:00</span>
+    </div>
+    <div class="buttons">
+      <button id="start" type="button" class="primary">Start</button>
+      <button id="reset" type="button">Reset</button>
+      <button id="skip" type="button">Skip</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+  <section class="stats" aria-label="Focus history">
+    <div class="totals">
+      <div><span>Today</span><b id="today">0 min</b></div>
+      <div><span>7 days</span><b id="week">0 min</b></div>
+    </div>
+    <svg id="chart" role="img" aria-label="Focus per day"></svg>
+    <h2>Today's sessions</h2>
+    <ol id="log" data-dash-private></ol>
+    <p id="nolog">No sessions yet today.</p>
+  </section>
+</div>

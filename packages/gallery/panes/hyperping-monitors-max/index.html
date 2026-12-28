@@ -1,0 +1,54 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-tab="monitors" aria-selected="true">Monitors</button>
+      <button type="button" role="tab" data-tab="outages" aria-selected="false">Outages</button>
+    </div>
+    <span id="counts"></span>
+  </header>
+  <div id="view-monitors" class="split">
+    <ul id="picker" class="picker" aria-label="Monitors"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="where" class="msg" data-dash-private></p>
+      <dl class="stats">
+        <div>
+          <dt>SLA</dt>
+          <dd id="sla">–</dd>
+        </div>
+        <div>
+          <dt>Downtime</dt>
+          <dd id="downtime">–</dd>
+        </div>
+        <div>
+          <dt>Outages</dt>
+          <dd id="count">–</dd>
+        </div>
+        <div>
+          <dt>MTTR</dt>
+          <dd id="mttr">–</dd>
+        </div>
+      </dl>
+      <h3 id="chart-title">Downtime</h3>
+      <svg
+        id="chart"
+        class="chart"
+        viewBox="0 0 1000 30"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Downtime timeline"
+      ></svg>
+      <div class="axis"><span id="axis-from"></span><span>now</span></div>
+      <ul id="events" class="events" aria-label="Outages of this monitor"></ul>
+      <div class="actions">
+        <button id="toggle" type="button" class="act" hidden>Pause</button>
+        <span id="act-msg" class="msg"></span>
+      </div>
+    </section>
+  </div>
+  <ul id="view-outages" class="list" aria-label="Outages" hidden></ul>
+  <p id="msg" class="msg" hidden></p>
+</div>

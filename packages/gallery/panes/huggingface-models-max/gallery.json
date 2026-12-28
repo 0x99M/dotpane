@@ -1,0 +1,22 @@
+{
+  "order": 1221,
+  "plan": "max",
+  "extends": "huggingface-models",
+  "summary": "Your Hugging Face models, datasets and Spaces with daily trends and Space status.",
+  "tags": ["huggingface", "ai", "machine-learning", "stats", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the Hub for the account's models, datasets and Spaces (three calls, 30 of each), with your token as a placeholder."
+    },
+    {
+      "head": "Keep.",
+      "text": "The Hub only says how many downloads the last 30 days had, so the pane writes each day's numbers to its own storage and keeps 30 days. The lines and the change on a week ago come from there."
+    },
+    {
+      "head": "Spaces.",
+      "text": "Each Space shows whether it is running, sleeping, building or broken, and the hardware it runs on."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "responses": [
+    {
+      "match": ["api.machines.dev/v1/apps?org_slug=personal"],
+      "json": {
+        "total_apps": 2,
+        "apps": [
+          {
+            "id": "682kqp6pdno9d543",
+            "name": "my-app-1",
+            "machine_count": 3,
+            "volume_count": 1,
+            "network": "default"
+          },
+          {
+            "id": "7q3dvn81p0lwk2xz",
+            "name": "my-worker",
+            "machine_count": 1,
+            "volume_count": 0,
+            "network": "default"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.machines.dev/v1/apps/my-app-1/machines"],
+      "json": [
+        {
+          "id": "a5c5de9ce64ca12",
+          "name": "aged-wind-2649",
+          "state": "started",
+          "region": "ord",
+          "image_ref": {
+            "registry": "registry.fly.io",
+            "repository": "my-app-1",
+            "tag": "deployment-01JC4T6Q3M",
+            "digest": "sha256:2a7b0e1d3c4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+            "labels": {}
+          },
+          "instance_id": "01JC4T7Z3M5K95DK9IVP4XHTTP",
+          "private_ip": "fdaa:0:18:a7b:196:e274:9ce1:2",
+          "created_at": "__AGO_20d__",
+          "updated_at": "__AGO_3h__",
+          "config": {
+            "image": "registry.fly.io/my-app-1:deployment-01JC4T6Q3M",
+            "guest": { "cpu_kind": "shared", "cpus": 1, "memory_mb": 512 }
+          },
+          "checks": [
+            {
+              "name": "servicecheck-00-http-8080",
+              "status": "passing",
+              "output": "[✓] 200 OK",
+              "updated_at": "__AGO_2m__"
+            }
+          ],
+          "events": [
+            { "type": "start", "status": "started", "source": "flyd", "timestamp": 1794729600000 },
+            { "type": "launch", "status": "created", "source": "user", "timestamp": 1794729590000 }
+          ]
+        },
+        {
+          "id": "3d8d9e1fb44187",
+          "name": "summer-snow-4021",
+          "state": "started",
+          "region": "ams",
+          "image_ref": {
+            "registry": "registry.fly.io",
+            "repository": "my-app-1",
+            "tag": "deployment-01JC4T6Q3M",
+            "digest": "sha256:2a7b0e1d3c4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+            "labels": {}
+          },
+          "instance_id": "01JC4T80AXQ4D3VQ8MZ5G6N1RE",
+          "private_ip": "fdaa:0:18:a7b:1a2:b3c4:d5e6:2",
+          "created_at": "__AGO_20d__",
+          "updated_at": "__AGO_3h__",
+          "config": {
+            "image": "registry.fly.io/my-app-1:deployment-01JC4T6Q3M",
+            "guest": { "cpu_kind": "shared", "cpus": 1, "memory_mb": 512 }
+          },
+          "checks": [
+            {
+              "name": "servicecheck-00-http-8080",
+              "status": "critical",
+              "output": "connect: connection refused",
+              "updated_at": "__AGO_1m__"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "9080e6f3a4e587",
+          "name": "quiet-river-117",
+          "state": "stopped",
+          "region": "ord",
+          "image_ref": {
+            "registry": "registry.fly.io",
+            "repository": "my-app-1",
+            "tag": "deployment-01JC4T6Q3M",
+            "digest": "sha256:2a7b0e1d3c4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+            "labels": {}
+          },
+          "instance_id": "01JC4T82B6NZ7Q2W3E4R5T6Y7U",
+          "private_ip": "fdaa:0:18:a7b:2b3:c4d5:e6f7:2",
+          "created_at": "__AGO_20d__",
+          "updated_at": "__AGO_1d__",
+          "config": {
+            "image": "registry.fly.io/my-app-1:deployment-01JC4T6Q3M",
+            "guest": { "cpu_kind": "performance", "cpus": 2, "memory_mb": 4096 }
+          },
+          "events": []
+        }
+      ]
+    }
+  ]
+}

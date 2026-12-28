@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <div class="stat">
+      <span class="muted">Owed to you</span>
+      <strong id="owed" class="pos" data-dash-private>–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">You owe</span>
+      <strong id="owe" class="neg" data-dash-private>–</strong>
+    </div>
+  </header>
+  <form id="form" autocomplete="off">
+    <input id="who" list="names" placeholder="Name" aria-label="Name" maxlength="40" required />
+    <datalist id="names"></datalist>
+    <input
+      id="amount"
+      type="number"
+      inputmode="decimal"
+      min="0.01"
+      step="0.01"
+      placeholder="Amount"
+      aria-label="Amount"
+      required
+    />
+    <select id="dir" aria-label="Direction">
+      <option value="1">owes me</option>
+      <option value="-1">I owe</option>
+    </select>
+    <input id="memo" placeholder="Note (optional)" aria-label="Note" maxlength="60" />
+    <button type="submit">Add</button>
+  </form>
+  <ul id="people" aria-label="Balances"></ul>
+  <p id="note" class="note"></p>
+</div>

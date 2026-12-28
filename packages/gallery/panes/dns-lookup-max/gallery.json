@@ -1,0 +1,22 @@
+{
+  "order": 3119,
+  "plan": "max",
+  "extends": "dns-lookup",
+  "summary": "Several domains with every common DNS record, their email setup and changes since the last look.",
+  "tags": ["dns", "domains", "network", "devops", "email"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Cloudflare's public DNS-over-HTTPS resolver for each domain's address, and for every common record type of the domain you pick, plus its _dmarc record. No key is needed; answers are cached for 10 minutes."
+    },
+    {
+      "head": "Read.",
+      "text": "Records are grouped by type with their TTLs. An Email row sums up the mail servers, the SPF rule and the DMARC policy, and a DNSSEC mark shows signed answers."
+    },
+    {
+      "head": "Notice.",
+      "text": "The pane keeps a fingerprint of each domain's CNAME, MX, NS, TXT, CAA and DMARC records in its own storage and marks the types that changed in the last week, with when. Addresses are left out, as CDNs rotate them."
+    }
+  ]
+}

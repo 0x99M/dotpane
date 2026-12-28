@@ -1,0 +1,48 @@
+<div class="pane">
+  <header>
+    <span class="title">UK grid carbon · next 48 hours</span>
+    <span id="updated"></span>
+  </header>
+  <div class="body">
+    <section class="main">
+      <div class="now">
+        <p>
+          <span class="label">Great Britain now</span>
+          <span id="gb-value" class="big">–</span>
+          <span class="unit">gCO₂/kWh</span>
+          <span id="gb-index" class="index"></span>
+        </p>
+        <p id="mine" class="mine"></p>
+      </div>
+      <div class="chart">
+        <span id="ymax" class="ymax" aria-hidden="true"></span>
+        <svg
+          id="chart"
+          viewBox="0 0 960 200"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Carbon intensity forecast for the next 48 hours"
+        ></svg>
+        <div id="axis" class="axis" aria-hidden="true"></div>
+      </div>
+      <p id="window" class="window">Loading the forecast…</p>
+    </section>
+    <section class="side">
+      <div class="tabs" role="group" aria-label="View">
+        <button type="button" data-tab="mix" aria-pressed="true">Mix</button>
+        <button type="button" data-tab="regions" aria-pressed="false">Regions</button>
+      </div>
+      <div id="mix-view" class="view">
+        <div class="tabs small" role="group" aria-label="Mix for">
+          <button type="button" data-scope="gb" aria-pressed="true">Great Britain</button>
+          <button type="button" data-scope="region" aria-pressed="false" id="scope-region">
+            London
+          </button>
+        </div>
+        <ol id="mix" class="mix"></ol>
+      </div>
+      <ol id="regions" class="regions view" hidden></ol>
+    </section>
+  </div>
+  <footer>Carbon Intensity API · NESO · CC BY 4.0</footer>
+</div>

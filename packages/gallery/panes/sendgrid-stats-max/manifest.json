@@ -1,0 +1,27 @@
+{
+  "name": "SendGrid 30 days",
+  "description": "SendGrid over 30 days: a daily chart of deliveries, opens, clicks or bounces, rates for the month, your top categories and the latest bounced addresses.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Trend", "Categories", "Bounces"],
+      "default": "Trend"
+    },
+    "metric": {
+      "type": "select",
+      "label": "Chart shows",
+      "options": ["Delivered", "Opens", "Clicks", "Bounces"],
+      "default": "Delivered"
+    }
+  },
+  "secrets": {
+    "SENDGRID_KEY": {
+      "label": "SendGrid API key (Stats and Suppressions read access)",
+      "hosts": ["api.sendgrid.com"],
+      "required": true
+    }
+  },
+  "network": ["api.sendgrid.com"]
+}

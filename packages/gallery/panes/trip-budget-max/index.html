@@ -1,0 +1,91 @@
+<div class="pane">
+  <header>
+    <div class="title">
+      <b id="name" data-dash-private></b>
+      <span id="dates" class="muted"></span>
+    </div>
+    <button type="button" id="edit" class="x" aria-expanded="false">Edit trip</button>
+  </header>
+  <form id="trip" class="fields" hidden>
+    <label>Trip <input id="t-name" type="text" maxlength="40" required /></label>
+    <label>Budget <input id="t-budget" type="text" inputmode="decimal" required /></label>
+    <label>From <input id="t-start" type="date" required /></label>
+    <label>To <input id="t-end" type="date" required /></label>
+    <label>People <input id="t-people" type="number" min="1" max="20" step="1" required /></label>
+    <button type="submit" class="primary">Save trip</button>
+  </form>
+  <div class="cards">
+    <div>
+      <span id="left-label" data-dash-private>Left</span><b id="left" data-dash-private></b>
+    </div>
+    <div><span>Spent</span><b id="spent" data-dash-private></b></div>
+    <div class="good"><span>A day from now</span><b id="per-day" data-dash-private></b></div>
+    <div><span>Each person</span><b id="per-person" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="spend">Spend</button>
+    <button type="button" role="tab" data-tab="days">Days</button>
+    <button type="button" role="tab" data-tab="cats">Categories</button>
+    <button type="button" role="tab" data-tab="money">Currencies</button>
+  </div>
+  <section id="panel-spend" class="panel">
+    <form id="add" class="add">
+      <input id="a-date" type="date" aria-label="Date" required />
+      <input
+        id="a-amount"
+        type="text"
+        inputmode="decimal"
+        placeholder="Amount"
+        aria-label="Amount"
+        required
+      />
+      <select id="a-cur" aria-label="Currency"></select>
+      <select id="a-cat" aria-label="Category"></select>
+      <input id="a-note" type="text" maxlength="40" placeholder="What for" aria-label="What for" />
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ul id="list" class="rows" aria-label="Spending"></ul>
+  </section>
+  <section id="panel-days" class="panel" hidden>
+    <svg
+      id="days"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span id="d0"></span><span id="d1"></span></div>
+    <p id="days-note" data-dash-private class="legend"></p>
+  </section>
+  <section id="panel-cats" class="panel" hidden>
+    <ul id="cats" class="rows cats" aria-label="Categories"></ul>
+    <p id="cats-note" data-dash-private class="muted"></p>
+  </section>
+  <section id="panel-money" class="panel" hidden>
+    <p class="muted">
+      Type the rate you get; nothing is looked up. Amounts are kept in the currency you paid in.
+    </p>
+    <ul id="rates" class="rows" aria-label="Exchange rates"></ul>
+    <form id="add-cur" class="add">
+      <input
+        id="c-code"
+        type="text"
+        maxlength="3"
+        placeholder="Code, e.g. EUR"
+        aria-label="Currency code"
+        required
+      />
+      <input
+        id="c-rate"
+        type="text"
+        inputmode="decimal"
+        placeholder="Worth in your currency"
+        aria-label="Worth of one unit in your currency"
+        required
+      />
+      <button type="submit">Add currency</button>
+    </form>
+  </section>
+  <p id="error" class="error" hidden></p>
+</div>

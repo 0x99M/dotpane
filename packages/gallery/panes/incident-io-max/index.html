@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <strong>Incident room</strong>
+    <span id="summary"></span>
+  </header>
+  <div
+    role="group"
+    id="severities"
+    class="severities"
+    aria-label="Open incidents by severity"
+  ></div>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Open incidents"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="meta" class="msg" data-dash-private></p>
+      <p id="about" class="about" data-dash-private></p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="timeline" aria-selected="true">Timeline</button>
+        <button id="fu-tab" type="button" role="tab" data-tab="follow" aria-selected="false">
+          Follow-ups
+        </button>
+      </div>
+      <ul id="rows" class="events" role="tabpanel"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

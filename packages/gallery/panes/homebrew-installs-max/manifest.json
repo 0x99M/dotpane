@@ -1,0 +1,13 @@
+{
+  "name": "Homebrew compare",
+  "description": "Several Homebrew formulae and casks side by side: installs over 30, 90 or 365 days, whether they are rising or falling against their year's average, how many installs were asked for directly, and for the one you pick its version, license, dependencies and recent build errors. From formulae.brew.sh; no key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "names": {
+      "type": "string[]",
+      "label": "Formulae, or cask:name for casks (up to 10)",
+      "default": ["wget", "node", "ffmpeg", "jq", "cask:visual-studio-code", "cask:firefox"]
+    }
+  },
+  "network": ["formulae.brew.sh"]
+}

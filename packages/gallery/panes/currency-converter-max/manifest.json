@@ -1,0 +1,19 @@
+{
+  "name": "Currency desk",
+  "description": "Convert one amount into all your favourite currencies at once, today or on any day since 1999, with how much each rate moved since then. Star currencies to keep them. Daily rates from Frankfurter; no key needed.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "amount": { "type": "number", "label": "Amount", "default": 100, "min": 0 },
+    "from": {
+      "type": "string",
+      "label": "From currency (ISO code, such as USD)",
+      "default": "USD"
+    },
+    "favourites": {
+      "type": "string[]",
+      "label": "Favourite currencies to start with (ISO codes)",
+      "default": ["EUR", "GBP", "JPY", "CHF", "CAD", "AUD", "CNY", "INR"]
+    }
+  },
+  "network": ["api.frankfurter.dev"]
+}

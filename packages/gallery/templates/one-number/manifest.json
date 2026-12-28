@@ -1,0 +1,15 @@
+{
+  "name": "Bitcoin price",
+  "description": "One number with its change over 24 hours.",
+  "size": { "default": [3, 2], "min": [2, 2] },
+  "props": {
+    "coin": { "type": "string", "label": "CoinGecko coin id", "default": "bitcoin" },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": ["usd", "eur", "gbp"],
+      "default": "usd"
+    }
+  },
+  "network": ["api.coingecko.com"]
+}

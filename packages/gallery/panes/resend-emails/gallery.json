@@ -1,0 +1,16 @@
+{
+  "order": 3606,
+  "summary": "Your latest emails sent through Resend, with recipient, subject and whether each was delivered, opened or bounced.",
+  "tags": ["resend", "email", "transactional", "deliverability"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Resend for your 20 latest emails, with your API key as a placeholder that Dotpane fills in on the server. Listing emails needs a full-access key; a sending-only key gets 401."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the subject, the recipients, when it was sent and a chip for the last event: lime for delivered, opened or clicked, dark for bounced, complained or failed."
+    }
+  ]
+}

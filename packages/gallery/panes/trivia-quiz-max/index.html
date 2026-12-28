@@ -1,0 +1,61 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Category
+        <select id="category"></select
+      ></label>
+      <label
+        >Level
+        <select id="difficulty"></select
+      ></label>
+      <label
+        >Type
+        <select id="type"></select
+      ></label>
+      <label
+        >Questions
+        <select id="length"></select
+      ></label>
+      <label
+        >Timer
+        <select id="timer"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <span id="progress" class="progress">Trivia night</span>
+      <span id="points" class="points"></span>
+      <button id="new" type="button" class="new">New round</button>
+    </div>
+    <div id="clock" class="clock" hidden><span id="clock-fill"></span></div>
+    <ol id="players" class="players" aria-label="Players" hidden></ol>
+    <div class="body">
+      <p id="meta" class="meta"></p>
+      <p id="question" class="question" aria-live="polite">Fetching questions…</p>
+      <div id="answers" class="answers" role="group" aria-label="Answers"></div>
+      <div id="done" class="done" hidden>
+        <p id="result" class="result"></p>
+        <p id="result-note" class="muted"></p>
+      </div>
+    </div>
+    <div class="foot">
+      <a href="https://opentdb.com/" target="_blank" rel="noopener noreferrer" class="credit"
+        >Open Trivia DB · CC BY-SA 4.0</a
+      >
+      <button id="skip" type="button" hidden>Skip</button>
+      <button id="next" type="button" class="new" hidden>Next</button>
+    </div>
+  </section>
+  <aside class="side" aria-label="Your record">
+    <p id="summary" class="summary"></p>
+    <h2>Best rounds</h2>
+    <ol id="best" class="list"></ol>
+    <h2>By category</h2>
+    <div id="cats" class="cats"></div>
+    <h2>By difficulty</h2>
+    <div id="diffs" class="cats"></div>
+    <h2>Recent rounds</h2>
+    <ol id="recent" class="list"></ol>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

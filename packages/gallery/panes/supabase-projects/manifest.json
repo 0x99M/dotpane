@@ -1,0 +1,13 @@
+{
+  "name": "Supabase projects",
+  "description": "Your Supabase projects: whether each is healthy, paused, coming up or failing, its region, Postgres version and organization.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "SUPABASE_TOKEN": {
+      "label": "Supabase personal access token",
+      "hosts": ["api.supabase.com"],
+      "required": true
+    }
+  },
+  "network": ["api.supabase.com"]
+}

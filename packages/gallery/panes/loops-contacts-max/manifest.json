@@ -1,0 +1,26 @@
+{
+  "name": "Loops audience",
+  "description": "Loops in depth: look up and watch contacts, subscribe or unsubscribe them and change their mailing lists, add new contacts, see your lists, and your latest campaigns with open and click rates.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "emails": {
+      "type": "string[]",
+      "label": "Contacts to watch (emails, up to 10)",
+      "default": []
+    },
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Contacts", "Add", "Lists", "Campaigns"],
+      "default": "Contacts"
+    }
+  },
+  "secrets": {
+    "LOOPS_KEY": {
+      "label": "Loops API key",
+      "hosts": ["app.loops.so"],
+      "required": true
+    }
+  },
+  "network": ["app.loops.so"]
+}

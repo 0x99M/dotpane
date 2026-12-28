@@ -1,0 +1,16 @@
+{
+  "order": 3608,
+  "summary": "Your latest sent Brevo campaign with open and click rates, plus the four campaigns before it.",
+  "tags": ["brevo", "email", "newsletter", "campaigns"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Brevo for your five latest sent email campaigns with their stats, using your API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "The newest campaign gets the tiles: unique opens and clicks as a share of delivered emails. The four before it follow as rows. Brevo keeps these stats for six months."
+    }
+  ]
+}

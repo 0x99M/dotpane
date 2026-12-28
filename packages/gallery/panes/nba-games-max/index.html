@@ -1,0 +1,75 @@
+<div class="pane">
+  <section class="board" aria-label="Scoreboard">
+    <div class="bar">
+      <button type="button" id="prev" class="step" aria-label="Previous day">‹</button>
+      <button type="button" id="today" class="day">Today</button>
+      <button type="button" id="next" class="step" aria-label="Next day">›</button>
+    </div>
+    <ul id="games" class="games"></ul>
+    <p id="board-note" class="note">Loading games…</p>
+  </section>
+  <section class="side">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-team" data-tab="team" aria-selected="true">
+        Your team
+      </button>
+      <button
+        type="button"
+        role="tab"
+        id="tab-standings"
+        data-tab="standings"
+        aria-selected="false"
+      >
+        Standings
+      </button>
+    </div>
+    <div id="view-team" role="tabpanel" aria-labelledby="tab-team" class="view">
+      <div class="headline">
+        <div>
+          <b id="team-name">Your team</b>
+          <span id="team-sub" class="muted"></span>
+        </div>
+        <p class="record"><span id="record">–</span></p>
+      </div>
+      <dl class="stats">
+        <div>
+          <dt>Home</dt>
+          <dd id="home">–</dd>
+        </div>
+        <div>
+          <dt>Road</dt>
+          <dd id="road">–</dd>
+        </div>
+        <div>
+          <dt>Last 10</dt>
+          <dd id="last10">–</dd>
+        </div>
+        <div>
+          <dt>Streak</dt>
+          <dd id="streak">–</dd>
+        </div>
+        <div>
+          <dt>Pts for</dt>
+          <dd id="ppg">–</dd>
+        </div>
+        <div>
+          <dt>Pts against</dt>
+          <dd id="opp">–</dd>
+        </div>
+      </dl>
+      <svg
+        id="chart"
+        viewBox="0 0 400 80"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Winning and losing margin of each game this season"
+      ></svg>
+      <p class="label">Next games</p>
+      <ul id="upcoming" class="upcoming"></ul>
+    </div>
+    <div id="view-standings" role="tabpanel" aria-labelledby="tab-standings" class="view" hidden>
+      <div id="standings" class="standings"></div>
+    </div>
+    <p id="side-note" class="note"></p>
+  </section>
+</div>

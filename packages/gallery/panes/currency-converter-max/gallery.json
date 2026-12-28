@@ -1,0 +1,26 @@
+{
+  "order": 805,
+  "plan": "max",
+  "extends": "currency-converter",
+  "summary": "One amount in all your favourite currencies, today or on any past day, with the change.",
+  "tags": ["finance", "currency", "converter", "forex", "money", "travel", "history"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks the free Frankfurter API for today's rates from the euro, in one call. Every pair is worked out from them in your browser. No key is needed."
+    },
+    {
+      "head": "Convert.",
+      "text": "Your amount is shown in every favourite currency at once. Click a code to convert from it instead, star or unstar a currency, or add one from the list."
+    },
+    {
+      "head": "Go back.",
+      "text": "Pick a past date and the pane fetches that day's rates too, then shows the amount then and now, and how much each rate moved."
+    },
+    {
+      "head": "Remember.",
+      "text": "The amount, the currency, the date and your favourites are kept in pane storage."
+    }
+  ]
+}

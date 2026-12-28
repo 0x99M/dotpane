@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <div class="who">
+      <p id="name" class="name">Lichess</p>
+      <p id="sub" class="muted"></p>
+    </div>
+    <div class="seg" role="group" aria-label="Rating to chart">
+      <button type="button" data-perf="bullet">Bullet</button>
+      <button type="button" data-perf="blitz">Blitz</button>
+      <button type="button" data-perf="rapid">Rapid</button>
+      <button type="button" data-perf="classical">Classical</button>
+      <button type="button" data-perf="correspondence">Corr.</button>
+      <button type="button" data-perf="puzzle">Puzzles</button>
+    </div>
+  </header>
+  <div class="body">
+    <section class="history">
+      <h2 id="charthead">Rating, last 12 months</h2>
+      <svg id="chart" role="img" aria-label="Rating history"></svg>
+      <p id="delta" class="muted"></p>
+    </section>
+    <section class="side">
+      <h2 id="gamehead">Last game</h2>
+      <div id="game" class="game"></div>
+      <h2>Puzzles</h2>
+      <dl id="puzzles" class="puzzles"></dl>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>Data from lichess.org</footer>
+</div>

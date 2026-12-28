@@ -1,0 +1,38 @@
+{
+  "name": "Cleveland visit planner",
+  "description": "Search the Cleveland Museum of Art's open-access collection by word and department, see what is on view and where, read each work's facts and description, and build a visit list sorted by gallery. No key needed.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "department": {
+      "type": "select",
+      "label": "Department",
+      "options": [
+        "Any department",
+        "African Art",
+        "American Painting and Sculpture",
+        "Art of the Americas",
+        "Chinese Art",
+        "Contemporary Art",
+        "Decorative Art and Design",
+        "Drawings",
+        "Egyptian and Ancient Near Eastern Art",
+        "European Painting and Sculpture",
+        "Greek and Roman Art",
+        "Indian and South East Asian Art",
+        "Islamic Art",
+        "Japanese Art",
+        "Korean Art",
+        "Medieval Art",
+        "Modern European Painting and Sculpture",
+        "Oceania",
+        "Performing Arts, Music, & Film",
+        "Photography",
+        "Prints",
+        "Textiles"
+      ],
+      "default": "Any department"
+    },
+    "onView": { "type": "boolean", "label": "Only works on view now", "default": true }
+  },
+  "network": ["openaccess-api.clevelandart.org"]
+}

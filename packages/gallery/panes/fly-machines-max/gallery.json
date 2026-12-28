@@ -1,0 +1,22 @@
+{
+  "order": 1303,
+  "plan": "max",
+  "extends": "fly-machines",
+  "summary": "All apps of a Fly.io org, their Machines by region with checks and events, and Start and Stop.",
+  "tags": ["fly-io", "servers", "cloud", "devops", "hosting", "regions"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the apps of your organization and the Machines of the app you pick. Other apps load when you click them."
+    },
+    {
+      "head": "Group.",
+      "text": "Chips count started Machines per region. Each Machine shows its size, image, passing checks, the output of a failing check and its last event."
+    },
+    {
+      "head": "Act.",
+      "text": "Start or Stop a Machine with two clicks; the list reloads a few seconds later. A read-only token can look but not act."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<div class="pane">
+  <div class="bar">
+    <select id="harmony" aria-label="Harmony"></select>
+    <label class="base" title="Base colour">
+      <input id="base" type="color" value="#7aa32c" aria-label="Base colour" />
+    </label>
+    <button id="generate" type="button" class="primary">Generate</button>
+    <button id="save" type="button" class="quiet">Save</button>
+    <button id="css" type="button" class="quiet">Copy CSS</button>
+  </div>
+  <ol id="swatches" class="swatches" aria-label="Palette"></ol>
+  <div class="lower">
+    <section class="contrast" aria-label="Contrast">
+      <h3>Contrast <span class="note">text (row) on background (column)</span></h3>
+      <div id="matrix" class="matrix" role="table" aria-label="Contrast ratio of every pair"></div>
+      <p class="legend">AAA ≥ 7 · AA ≥ 4.5 for body text · AA large ≥ 3 for 18pt or bold 14pt</p>
+    </section>
+    <section class="saved" aria-label="Saved palettes">
+      <h3>Saved</h3>
+      <ul id="saved" class="saved-list"></ul>
+      <p id="no-saved" class="empty">Palettes you save appear here.</p>
+    </section>
+  </div>
+</div>

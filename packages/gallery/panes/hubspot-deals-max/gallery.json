@@ -1,0 +1,26 @@
+{
+  "order": 615,
+  "plan": "max",
+  "extends": "hubspot-deals",
+  "summary": "HubSpot weighted pipeline, deals closing this month, and moving a deal to another stage.",
+  "tags": ["hubspot", "crm", "sales", "pipeline", "forecast"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane searches the open deals in your pipeline with HubSpot's CRM API; the stages and their win probabilities are read once an hour."
+    },
+    {
+      "head": "Weigh.",
+      "text": "Each deal's amount is multiplied by its stage's probability to give the weighted pipeline, shown per stage beside the full amount."
+    },
+    {
+      "head": "This month.",
+      "text": "Deals whose close date falls in this month are listed with their stage and amount."
+    },
+    {
+      "head": "Move.",
+      "text": "In All deals, pick a new stage for a deal and press Move: the pane updates the deal's stage in HubSpot and reloads."
+    }
+  ]
+}

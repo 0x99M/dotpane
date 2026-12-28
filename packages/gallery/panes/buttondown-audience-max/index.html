@@ -1,0 +1,48 @@
+<div class="pane">
+  <header>
+    <span>Newsletter · last 30 days</span>
+    <span id="updated"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Subscribers</span
+      ><span id="total" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">New</span><span id="new" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg open rate</span><span id="open" class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg click rate</span><span id="click" class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-growth" aria-selected="true">Growth</button>
+    <button type="button" role="tab" id="tab-emails" aria-selected="false">Emails</button>
+  </div>
+  <div id="view-growth" class="view" role="tabpanel" aria-labelledby="tab-growth">
+    <svg
+      id="growth"
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Loading"
+    ></svg>
+  </div>
+  <div id="view-emails" class="view" role="tabpanel" aria-labelledby="tab-emails" hidden>
+    <div class="legend"><span>Open rate</span><span class="click">Click rate</span></div>
+    <svg
+      id="rates"
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Loading"
+    ></svg>
+    <ol id="emails" class="list"></ol>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

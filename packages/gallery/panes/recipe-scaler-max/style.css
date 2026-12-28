@@ -1,0 +1,291 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#q {
+  width: 30%;
+}
+
+.units {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+button,
+input,
+textarea {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.go,
+.units button[aria-pressed='true'] {
+  border-color: #c9f24d;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 800;
+}
+
+.quiet {
+  color: var(--dash-muted, #555d6a);
+}
+
+input::placeholder {
+  color: var(--dash-muted, #555d6a);
+  opacity: 0.7;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(120px, 26%) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.list {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.list button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 4px;
+  padding: 4px 8px;
+  border-color: transparent;
+  background: var(--dash-bg, #f1f3f5);
+  text-align: left;
+}
+
+.list button[aria-current='true'] {
+  background: #e3f7a8;
+}
+
+.list b {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.list small,
+.list .note {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.view,
+.editor {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.serves {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.step button {
+  width: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 800;
+}
+
+.step output {
+  min-width: 26px;
+  font-weight: 800;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+#factor {
+  color: #3f5800;
+  font-weight: 800;
+}
+
+.cols {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(130px, 2fr);
+  gap: 12px;
+}
+
+.ingr {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.ingr li {
+  display: grid;
+  grid-template-columns: minmax(70px, auto) minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 3px 2px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.ingr .amt {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ingr .price {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ingr li.plain {
+  grid-template-columns: 1fr;
+  color: var(--dash-muted, #555d6a);
+}
+
+.ingr li.head {
+  grid-template-columns: 1fr;
+  border-top: 0;
+  font-weight: 800;
+}
+
+.side {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: auto;
+}
+
+.cost {
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #e3f7a8;
+  color: #1a1c1f;
+  font-size: 12px;
+}
+
+.cost b {
+  display: block;
+  font-size: 15px;
+}
+
+.notes {
+  margin: 0;
+  color: var(--dash-text, #17191c);
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.editor label {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 80px;
+  gap: 8px;
+}
+
+.two input {
+  width: 100%;
+}
+
+textarea {
+  flex: 2;
+  min-height: 50px;
+  padding: 6px;
+  resize: none;
+}
+
+textarea.short {
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}

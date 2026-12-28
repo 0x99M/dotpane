@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live editor demo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 30px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05); color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; text-align: left">
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<div role="tablist" aria-label="Example panes" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #f1f3f5">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button></sc-for>
+</div>
+<span style="margin-left: auto; padding-right: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #5b6270">component.js</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 3 1 380px; min-width: 0; min-height: 336px; box-sizing: border-box; padding: 16px 0; border-radius: 20px; background: #1a1c1f; color: #e8eaed; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; line-height: 22px; overflow-x: auto">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="11"><div style="display: flex; white-space: pre; background: {{l.bg}}"><span aria-hidden="true" style="flex: none; width: 42px; padding-right: 14px; box-sizing: border-box; text-align: right; color: #9aa1ab">{{l.n}}</span><span><sc-for list="{{l.segs}}" as="s" hint-placeholder-count="2"><span style="color: {{s.c}}">{{s.t}}</span></sc-for></span></div></sc-for>
+</div>
+
+<div style="flex: 2 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1; min-height: 196px; display: grid; place-items: center; padding: 16px; border-radius: 20px; background-color: #eceef1; background-size: 48px 48px; background-image: radial-gradient(circle at 0 0, #aab0ba 1.5px, transparent 2.2px), radial-gradient(circle at 100% 0, #aab0ba 1.5px, transparent 2.2px), radial-gradient(circle at 0 100%, #aab0ba 1.5px, transparent 2.2px), radial-gradient(circle at 100% 100%, #aab0ba 1.5px, transparent 2.2px)">
+<article aria-label="Live preview" aria-live="polite" style="width: 100%; max-width: 270px; height: 164px; box-sizing: border-box; display: flex; flex-direction: column; padding: 14px 18px 16px; background: #ffffff; border-radius: 20px; box-shadow: 0 8px 24px rgba(20, 24, 32, 0.08); overflow: hidden">
+<div style="font-size: 12.5px; font-weight: 600; color: #5b6270; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{label}}</div>
+<sc-if value="{{isCounter}}" hint-placeholder-val="{{true}}">
+<div style="margin-top: auto; display: flex; align-items: center; gap: 8px">
+<span style="flex: 1; font-size: 50px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums">{{count}}</span>
+<button aria-label="Subtract" onClick="{{minus}}" style="width: 44px; height: 44px; border: 0; border-radius: 14px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 22px; font-weight: 700; cursor: pointer">−</button>
+<button aria-label="Add" onClick="{{plus}}" style="width: 44px; height: 44px; border: 0; border-radius: 14px; background: {{accent}}; color: #1a1c1f; font: inherit; font-size: 22px; font-weight: 700; cursor: pointer">+</button>
+</div>
+</sc-if>
+<sc-if value="{{isClock}}" hint-placeholder-val="{{false}}">
+<div style="margin-top: auto; font-size: 44px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums">{{time}}</div>
+<div aria-hidden="true" style="width: 56px; height: 8px; margin-top: 10px; border-radius: 999px; background: {{accent}}"></div>
+</sc-if>
+<sc-if value="{{isChart}}" hint-placeholder-val="{{false}}">
+<div role="img" aria-label="A bar chart with the chosen number of bars" style="margin-top: auto; height: 96px; display: flex; align-items: flex-end; font-size: 0; line-height: 0; white-space: nowrap">
+<sc-for list="{{barList}}" as="b" hint-placeholder-count="8"><span style="display: inline-block; vertical-align: bottom; width: {{b.w}}; height: {{b.h}}; margin-right: 4px; border-radius: 4px; background: {{b.bg}}"></span></sc-for>
+</div>
+</sc-if>
+</article>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 14px 16px 16px; border-radius: 20px; background: #f1f3f5">
+<div style="font-size: 12.5px; font-weight: 700">Props for this canvas</div>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; color: #5b6270">Label<input value="{{label}}" onChange="{{setLabel}}" maxlength="24" style="flex: 1; min-width: 0; height: 44px; box-sizing: border-box; padding: 0 12px; border: 0; border-radius: 12px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 600"></label>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px">
+<span style="font-size: 12px; font-weight: 600; color: #5b6270">Accent</span>
+<sc-for list="{{swatches}}" as="w" hint-placeholder-count="3"><button aria-label="{{w.name}}" aria-pressed="{{w.on}}" onClick="{{w.pick}}" style="width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: transparent; cursor: pointer"><span style="width: 28px; height: 28px; border-radius: 50%; background: {{w.color}}; box-shadow: {{w.ring}}"></span></button></sc-for>
+<sc-if value="{{isCounter}}" hint-placeholder-val="{{true}}">
+<label style="flex: 1 1 150px; display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; color: #5b6270">Step<input type="range" min="1" max="10" value="{{step}}" onChange="{{setStep}}" style="flex: 1; min-width: 0; height: 44px; accent-color: #1a1c1f"><span style="width: 18px; color: #1a1c1f; font-variant-numeric: tabular-nums">{{step}}</span></label>
+</sc-if>
+<sc-if value="{{isClock}}" hint-placeholder-val="{{false}}">
+<label style="flex: 1 1 150px; display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 13px; font-weight: 600; cursor: pointer"><input type="checkbox" checked="{{seconds}}" onChange="{{toggleSeconds}}" style="width: 18px; height: 18px; margin: 0; accent-color: #1a1c1f">Show seconds</label>
+</sc-if>
+<sc-if value="{{isChart}}" hint-placeholder-val="{{false}}">
+<label style="flex: 1 1 150px; display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; color: #5b6270">Bars<input type="range" min="4" max="12" value="{{bars}}" onChange="{{setBars}}" style="flex: 1; min-width: 0; height: 44px; accent-color: #1a1c1f"><span style="width: 18px; color: #1a1c1f; font-variant-numeric: tabular-nums">{{bars}}</span></label>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1152,"height":480}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    this.timer = setInterval(() => this.forceUpdate(), 1000);
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+  }
+  g(key, fallback) {
+    return this.state && this.state[key] !== undefined ? this.state[key] : fallback;
+  }
+  renderVals() {
+    const tab = this.g('tab', 'counter');
+    const labels = this.g('labels', { counter: 'Coffees today', clock: 'Lisbon', chart: 'Signups' });
+    const label = labels[tab];
+    const accent = this.g('accent', '#c9f24d');
+    const step = Number(this.g('step', 1));
+    const bars = Number(this.g('bars', 8));
+    const seconds = this.g('seconds', true);
+    const count = this.g('count', 3);
+
+    const K = (t) => ({ t: t, c: '#b79cff' });
+    const S = (t) => ({ t: t, c: '#c9f24d' });
+    const F = (t) => ({ t: t, c: '#8fb4ff' });
+    const N = (t) => ({ t: t, c: '#ffb86b' });
+    const C = (t) => ({ t: t, c: '#9aa1ab' });
+    const T = (t) => ({ t: t, c: '#e8eaed' });
+    const live = (name, value) => [C('// label: '), S('"' + label + '"'), C(' · ' + name + ': '), S(String(value))];
+    const code = {
+      counter: [
+        live('step', step),
+        [K('const'), T(' { label, step } = dash.props;')],
+        [K('let'), T(' n = ('), K('await'), T(' dash.storage.'), F('get'), T('('), S("'n'"), T(')) ?? '), N('0'), T(';')],
+        [T(' ')],
+        [T('plus.onclick = () => '), F('save'), T('(n + step);')],
+        [T('minus.onclick = () => '), F('save'), T('(n - step);')],
+        [T(' ')],
+        [K('function'), T(' '), F('save'), T('(v) {')],
+        [T('  out.textContent = n = v;')],
+        [T('  dash.storage.'), F('set'), T('('), S("'n'"), T(', n);')],
+        [T('}')],
+      ],
+      clock: [
+        live('seconds', seconds),
+        [K('const'), T(' { label, seconds } = dash.props;')],
+        [T(' ')],
+        [K('function'), T(' '), F('tick'), T('() {')],
+        [T('  '), K('const'), T(' t = '), K('new'), T(' '), F('Date'), T('().'), F('toLocaleTimeString'), T('('), S("'en-GB'"), T(');')],
+        [T('  out.textContent = seconds ? t : t.'), F('slice'), T('('), N('0'), T(', '), N('5'), T(');')],
+        [T('}')],
+        [T(' ')],
+        [F('setInterval'), T('(tick, '), N('1000'), T(');')],
+        [F('tick'), T('();')],
+      ],
+      chart: [
+        live('bars', bars),
+        [K('const'), T(' { bars } = dash.props;')],
+        [T(' ')],
+        [K('async function'), T(' '), F('load'), T('() {')],
+        [T('  '), K('const'), T(' res = '), K('await'), T(' dash.'), F('fetch'), T('(')],
+        [T('    '), S("'https://api.example.com/signups?days='"), T(' + bars')],
+        [T('  );')],
+        [T('  '), F('draw'), T('('), K('await'), T(' res.'), F('json'), T('());')],
+        [T('}')],
+        [T(' ')],
+        [T('dash.'), F('refresh'), T('('), N('60'), T(', load);')],
+        [T('dash.'), F('onResize'), T('(load);')],
+      ],
+    };
+    const lines = code[tab].map((segs, i) => ({ n: i + 1, segs: segs, bg: i === 0 ? '#2a2d33' : 'transparent' }));
+
+    const now = new Date();
+    const two = (n) => (n < 10 ? '0' : '') + n;
+    const time = two(now.getHours()) + ':' + two(now.getMinutes()) + (seconds ? ':' + two(now.getSeconds()) : '');
+    const heights = [40, 65, 30, 80, 55, 45, 90, 60, 35, 70, 50, 85];
+    const barList = heights.slice(0, bars).map((h, i) => ({
+      w: 'calc(' + (100 / bars).toFixed(3) + '% - 4px)',
+      h: h + '%',
+      bg: i === bars - 1 ? '#1a1c1f' : accent,
+    }));
+
+    return {
+      tabs: [['counter', 'Counter'], ['clock', 'Clock'], ['chart', 'Chart']].map((t) => ({
+        label: t[1],
+        on: t[0] === tab,
+        bg: t[0] === tab ? '#1a1c1f' : 'transparent',
+        fg: t[0] === tab ? '#ffffff' : '#5b6270',
+        pick: () => this.setState({ tab: t[0] }),
+      })),
+      lines: lines,
+      label: label,
+      setLabel: (e) => {
+        const next = Object.assign({}, labels);
+        next[tab] = e.target.value;
+        this.setState({ labels: next });
+      },
+      accent: accent,
+      swatches: [['Lime', '#c9f24d'], ['Blue', '#8fb4ff'], ['Violet', '#b79cff']].map((w) => ({
+        name: w[0] + ' accent',
+        color: w[1],
+        on: w[1] === accent,
+        ring: w[1] === accent ? '0 0 0 3px #f1f3f5, 0 0 0 5px #1a1c1f' : 'none',
+        pick: () => this.setState({ accent: w[1] }),
+      })),
+      isCounter: tab === 'counter',
+      isClock: tab === 'clock',
+      isChart: tab === 'chart',
+      count: count,
+      plus: () => this.setState({ count: count + step }),
+      minus: () => this.setState({ count: count - step }),
+      step: step,
+      setStep: (e) => this.setState({ step: Number(e.target.value) }),
+      time: time,
+      seconds: seconds,
+      toggleSeconds: () => this.setState({ seconds: !seconds }),
+      bars: bars,
+      setBars: (e) => this.setState({ bars: Number(e.target.value) }),
+      barList: barList,
+    };
+  }
+}
+</script>
+</body>
+</html>

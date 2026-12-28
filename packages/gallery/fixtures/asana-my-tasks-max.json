@@ -1,0 +1,139 @@
+{
+  "responses": [
+    {
+      "match": ["app.asana.com/api/1.0/users/me"],
+      "json": {
+        "data": {
+          "gid": "1201234567890123",
+          "email": "avery@example.com",
+          "name": "Avery Example",
+          "resource_type": "user",
+          "workspaces": [
+            {
+              "gid": "1200987654321098",
+              "name": "Example Inc",
+              "resource_type": "workspace"
+            },
+            {
+              "gid": "1200987654321099",
+              "name": "Personal Projects",
+              "resource_type": "workspace"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["app.asana.com/api/1.0/tasks?", "assignee=me"],
+      "json": {
+        "data": [
+          {
+            "gid": "1206660000000001",
+            "name": "Review the homepage copy",
+            "resource_type": "task",
+            "resource_subtype": "default_task",
+            "completed": false,
+            "due_on": "2026-11-12",
+            "due_at": null,
+            "projects": [
+              {
+                "gid": "1204440000000001",
+                "name": "Website relaunch",
+                "resource_type": "project"
+              }
+            ],
+            "assignee_section": {
+              "gid": "1205550000000002",
+              "name": "Do today",
+              "resource_type": "section"
+            },
+            "permalink_url": "https://app.asana.com/1/1200987654321098/project/0/task/1206660000000001"
+          },
+          {
+            "gid": "1206660000000002",
+            "name": "Send offer letter",
+            "resource_type": "task",
+            "resource_subtype": "default_task",
+            "completed": false,
+            "due_on": "__TODAY__",
+            "due_at": null,
+            "projects": [
+              {
+                "gid": "1204440000000002",
+                "name": "Hiring",
+                "resource_type": "project"
+              }
+            ],
+            "assignee_section": {
+              "gid": "1205550000000002",
+              "name": "Do today",
+              "resource_type": "section"
+            },
+            "permalink_url": "https://app.asana.com/1/1200987654321098/project/0/task/1206660000000002"
+          },
+          {
+            "gid": "1206660000000003",
+            "name": "Sync with design",
+            "resource_type": "task",
+            "resource_subtype": "default_task",
+            "completed": false,
+            "due_on": "__TODAY__",
+            "due_at": "__IN_3h__",
+            "projects": [
+              {
+                "gid": "1204440000000001",
+                "name": "Website relaunch",
+                "resource_type": "project"
+              }
+            ],
+            "assignee_section": {
+              "gid": "1205550000000001",
+              "name": "Recently assigned",
+              "resource_type": "section"
+            },
+            "permalink_url": "https://app.asana.com/1/1200987654321098/project/0/task/1206660000000003"
+          },
+          {
+            "gid": "1206660000000004",
+            "name": "Prepare interview questions",
+            "resource_type": "task",
+            "resource_subtype": "default_task",
+            "completed": false,
+            "due_on": null,
+            "due_at": "__IN_2d__",
+            "projects": [
+              {
+                "gid": "1204440000000002",
+                "name": "Hiring",
+                "resource_type": "project"
+              }
+            ],
+            "assignee_section": {
+              "gid": "1205550000000003",
+              "name": "Do next week",
+              "resource_type": "section"
+            },
+            "permalink_url": "https://app.asana.com/1/1200987654321098/project/0/task/1206660000000004"
+          },
+          {
+            "gid": "1206660000000005",
+            "name": "Book a team lunch",
+            "resource_type": "task",
+            "resource_subtype": "default_task",
+            "completed": false,
+            "due_on": null,
+            "due_at": null,
+            "projects": [],
+            "assignee_section": {
+              "gid": "1205550000000004",
+              "name": "Do later",
+              "resource_type": "section"
+            },
+            "permalink_url": "https://app.asana.com/1/1200987654321098/project/0/task/1206660000000005"
+          }
+        ],
+        "next_page": null
+      }
+    }
+  ]
+}

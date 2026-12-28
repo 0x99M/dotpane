@@ -1,0 +1,26 @@
+{
+  "order": 4609,
+  "plan": "max",
+  "extends": "sports-fixtures",
+  "summary": "Several teams at once: coming matches by day, recent results with W/D/L, and each team's form.",
+  "tags": ["sports", "football", "fixtures", "results", "schedule", "thesportsdb"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Teams.",
+      "text": "List up to six TheSportsDB team IDs in the settings, from any sports: football, basketball, hockey, rugby and more."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks TheSportsDB for each team's next and last matches, two calls per team, with your API key as a placeholder."
+    },
+    {
+      "head": "Upcoming.",
+      "text": "All coming matches merge into one list grouped by day, in your time zone, with a countdown. Tap a team chip to show only that team."
+    },
+    {
+      "head": "Results and form.",
+      "text": "Results show the score and a win, draw or loss for your team; the Teams tab gives each team its form strip and next match."
+    }
+  ]
+}

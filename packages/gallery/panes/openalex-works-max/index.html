@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <div class="who">
+      <strong id="who">Research impact</strong>
+      <span id="where"></span>
+    </div>
+    <button type="button" id="back" hidden>Back</button>
+  </header>
+  <div class="tiles" id="tiles"></div>
+  <div class="chart">
+    <div class="chart-head">
+      <span id="chart-title">Per year</span>
+      <div class="toggle" id="toggle" role="group" aria-label="Chart shows">
+        <button type="button" data-measure="cites" aria-pressed="true">Citations</button>
+        <button type="button" data-measure="works" aria-pressed="false">Works</button>
+      </div>
+    </div>
+    <svg id="chart" role="img" aria-label="Per year"></svg>
+  </div>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="new" aria-selected="true">Newest</button>
+    <button type="button" role="tab" data-tab="top" aria-selected="false">Most cited</button>
+    <button type="button" role="tab" data-tab="people" aria-selected="false">Co-authors</button>
+  </div>
+  <ol id="list"></ol>
+  <p id="status" role="status"></p>
+</div>

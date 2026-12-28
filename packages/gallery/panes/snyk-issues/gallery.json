@@ -1,0 +1,22 @@
+{
+  "order": 3014,
+  "plan": "pro",
+  "summary": "Open Snyk issues of an organization by severity, the worst first, with fixable marks.",
+  "note": "Snyk’s API is only on its Enterprise plan, so this pane needs a Snyk Enterprise account.",
+  "tags": ["snyk", "security", "devops"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Snyk's REST API, in your region, for up to 100 open issues of the organization, with your token as a placeholder. Without an organization set it uses the first one the token can see."
+    },
+    {
+      "head": "Count.",
+      "text": "Tiles count the open issues by severity, critical to low."
+    },
+    {
+      "head": "List.",
+      "text": "Critical issues come first, each with its kind (open source, code, licence, infrastructure, secrets), how long it has been open, and a Fixable mark when Snyk can upgrade or patch it."
+    }
+  ]
+}

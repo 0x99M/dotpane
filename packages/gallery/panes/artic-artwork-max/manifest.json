@@ -1,0 +1,13 @@
+{
+  "name": "Chicago colour wall",
+  "description": "Search the Art Institute of Chicago's public-domain collection and see up to 40 works as a wall of thumbnails you can sort by colour, date or relevance. Filter by kind or works on view, open any work for full details, and keep favourites. No key needed.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "query": {
+      "type": "string",
+      "label": "Search words (empty for a different selection each day)",
+      "default": ""
+    }
+  },
+  "network": ["api.artic.edu"]
+}

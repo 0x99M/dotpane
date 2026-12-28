@@ -1,0 +1,43 @@
+{
+  "responses": [
+    {
+      "match": ["lichess.org/api/puzzle/daily"],
+      "json": {
+        "game": {
+          "id": "MXA7g31a",
+          "perf": {
+            "key": "rapid",
+            "name": "Rapid"
+          },
+          "rated": true,
+          "players": [
+            {
+              "name": "example_white",
+              "id": "example_white",
+              "color": "white",
+              "rating": 1799
+            },
+            {
+              "name": "example_black",
+              "id": "example_black",
+              "color": "black",
+              "rating": 1604
+            }
+          ],
+          "pgn": "d4 d5 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 Nf6 Bg5 O-O cxd5 exd5 Nf3 h6 Bh4 Qd6 h3 Ne4 Qc1 Bf5 Nd2 Nd7 Nxe4 dxe4 e3 c5 Be2 Rac8 Qb2 b6 Rd1 Qg6 g4 Be6 d5 Ne5 dxe6 fxe6 Bg3 Nf3+ Bxf3 exf3 c4 Rcd8 Be5 Rxd1+ Kxd1 Qd3+ Qd2 Qb1+ Qc1 Rd8+ Bd4 Qxc1+ Kxc1 cxd4 exd4 Rxd4 Re1 Kf7 Re3 Rf4 Kb2 Rxc4 Rxf3+ Ke7 Kb3 Rc1 Ka4 Rc5 Kb4 e5 a4 a6 Re3 a5+ Kb3 Ke6 f4 g6 fxe5 Rxe5 Rxe5+",
+          "clock": "10+0"
+        },
+        "puzzle": {
+          "id": "Lw4qG",
+          "rating": 1857,
+          "plays": 105101,
+          "solution": ["e6e5", "b3c4", "e5d6", "c4b5", "d6c7"],
+          "themes": ["endgame", "defensiveMove", "crushing", "long"],
+          "fen": "8/8/1p2k1pp/p3R3/P5P1/1K5P/8/8 b - - 0 1",
+          "lastMove": "e3e5",
+          "initialPly": 84
+        }
+      }
+    }
+  ]
+}

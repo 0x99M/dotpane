@@ -1,0 +1,20 @@
+{
+  "name": "DC Metro trains",
+  "description": "The next Metrorail trains at a Washington DC station, one row per line and destination with train length and the next three arrivals, counted down in minutes. Uses your free WMATA API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "Station code(s), comma-separated (A01,C01 is Metro Center)",
+      "default": "A01,C01"
+    }
+  },
+  "secrets": {
+    "WMATA_KEY": {
+      "label": "WMATA API key (free at developer.wmata.com)",
+      "hosts": ["api.wmata.com"],
+      "required": true
+    }
+  },
+  "network": ["api.wmata.com"]
+}

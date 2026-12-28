@@ -1,0 +1,22 @@
+{
+  "order": 14,
+  "plan": "max",
+  "extends": "kanban-board",
+  "summary": "A fuller kanban board: labels, due dates, limits per column, a card editor, search and an archive.",
+  "tags": ["productivity", "tasks", "projects"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "The pane reads its cards and archive from dash.storage, and the columns, limits and labels from its settings."
+    },
+    {
+      "head": "Work.",
+      "text": "Open a card to change its title, notes, label and due date, or move it with the arrows or the keyboard. A column over its limit turns red."
+    },
+    {
+      "head": "Keep.",
+      "text": "Done cards go to the archive, which you can search and restore from. Changes are saved a second after the last one, well under 60 writes a minute."
+    }
+  ]
+}

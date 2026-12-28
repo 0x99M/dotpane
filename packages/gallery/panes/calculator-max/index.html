@@ -1,0 +1,69 @@
+<div class="pane">
+  <div class="calc">
+    <div class="display">
+      <div class="line">
+        <span id="mode" class="badge"></span>
+        <span id="mem" class="badge" hidden>M</span>
+        <span id="expr" class="expr"></span>
+        <button id="back" type="button" class="back" aria-label="Delete the last part">⌫</button>
+      </div>
+      <output id="result" class="result" aria-live="polite">0</output>
+    </div>
+    <div class="pads">
+      <div id="sci" class="keys sci">
+        <button type="button" data-k="sin(">sin</button>
+        <button type="button" data-k="cos(">cos</button>
+        <button type="button" data-k="tan(">tan</button>
+        <button type="button" data-k="DRG" class="fn" id="drg">Deg</button>
+        <button type="button" data-k="asin(">sin⁻¹</button>
+        <button type="button" data-k="acos(">cos⁻¹</button>
+        <button type="button" data-k="atan(">tan⁻¹</button>
+        <button type="button" data-k="π" aria-label="Pi">π</button>
+        <button type="button" data-k="ln(">ln</button>
+        <button type="button" data-k="log(">log</button>
+        <button type="button" data-k="√(" aria-label="Square root">√</button>
+        <button type="button" data-k="e" aria-label="Euler's number">e</button>
+        <button type="button" data-k="^2" aria-label="Square">x²</button>
+        <button type="button" data-k="^" aria-label="Power">xʸ</button>
+        <button type="button" data-k="!" aria-label="Factorial">n!</button>
+        <button type="button" data-k="Ans" aria-label="Last answer">Ans</button>
+        <button type="button" data-k="MC" class="mem" aria-label="Memory clear">MC</button>
+        <button type="button" data-k="MR" class="mem" aria-label="Memory recall">MR</button>
+        <button type="button" data-k="M+" class="mem" aria-label="Memory add">M+</button>
+        <button type="button" data-k="M−" class="mem" aria-label="Memory subtract">M−</button>
+      </div>
+      <div id="keys" class="keys">
+        <button type="button" data-k="C" class="fn" aria-label="Clear">AC</button>
+        <button type="button" data-k="(" class="fn">(</button>
+        <button type="button" data-k=")" class="fn">)</button>
+        <button type="button" data-k="÷" class="op" aria-label="Divide">÷</button>
+        <button type="button" data-k="7">7</button>
+        <button type="button" data-k="8">8</button>
+        <button type="button" data-k="9">9</button>
+        <button type="button" data-k="×" class="op" aria-label="Multiply">×</button>
+        <button type="button" data-k="4">4</button>
+        <button type="button" data-k="5">5</button>
+        <button type="button" data-k="6">6</button>
+        <button type="button" data-k="−" class="op" aria-label="Minus">−</button>
+        <button type="button" data-k="1">1</button>
+        <button type="button" data-k="2">2</button>
+        <button type="button" data-k="3">3</button>
+        <button type="button" data-k="+" class="op" aria-label="Plus">+</button>
+        <button type="button" data-k="%" class="fn" aria-label="Percent">%</button>
+        <button type="button" data-k="0">0</button>
+        <button type="button" data-k=".">.</button>
+        <button type="button" data-k="=" class="eq" aria-label="Equals">=</button>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <h3>
+      Tape
+      <button id="clear-tape" type="button" class="link">Clear</button>
+    </h3>
+    <ol id="tape" class="tape"></ol>
+    <p id="no-tape" class="empty">
+      Each sum you finish with = is written here. Click one to use its answer.
+    </p>
+  </aside>
+</div>

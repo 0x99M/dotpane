@@ -1,0 +1,22 @@
+{
+  "order": 521,
+  "plan": "max",
+  "extends": "pagerduty-oncall",
+  "summary": "Open PagerDuty incidents you can acknowledge, and the on-call rota for the coming week.",
+  "tags": ["pagerduty", "on-call", "incidents", "devops", "sre", "schedule"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks PagerDuty for triggered and acknowledged incidents; every hour, for the on-call shifts of the next 7 days. Your key is a placeholder."
+    },
+    {
+      "head": "Act.",
+      "text": "A triggered incident has an Acknowledge button. Click twice; the pane sends the update with your email in the From header, as PagerDuty requires."
+    },
+    {
+      "head": "Plan.",
+      "text": "This week draws each escalation policy as a 7-day bar, split into shifts with the name of whoever is on call."
+    }
+  ]
+}

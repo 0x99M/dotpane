@@ -1,0 +1,19 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Sort">
+      <button type="button" role="tab" data-sort="Hot">Hot</button>
+      <button type="button" role="tab" data-sort="New">New</button>
+      <button type="button" role="tab" data-sort="Top today">Top today</button>
+    </div>
+    <div class="tools">
+      <label><input type="checkbox" id="hide-read" /> Hide read</label>
+      <button type="button" id="mark-all">Mark all read</button>
+    </div>
+  </header>
+  <div class="chips" id="chips" role="group" aria-label="Community"></div>
+  <ol id="list"></ol>
+  <footer>
+    <span id="summary"></span>
+    <span id="status">Loading…</span>
+  </footer>
+</div>

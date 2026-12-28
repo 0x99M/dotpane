@@ -1,0 +1,26 @@
+{
+  "order": 1703,
+  "plan": "max",
+  "extends": "meal-planner",
+  "summary": "A week of meals from your recipe library, with the shopping list worked out and weeks you can repeat.",
+  "tags": ["meals", "food", "recipes", "shopping", "planning", "home"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Recipes.",
+      "text": "Keep up to 40 recipes, each with its ingredients one per line, such as 200 g pasta. Recipe names are offered as you type in the week."
+    },
+    {
+      "head": "Week.",
+      "text": "Fill each meal of each day. A meal that matches a recipe gets a dot, and its ingredients go on the shopping list."
+    },
+    {
+      "head": "Shopping.",
+      "text": "The shopping list adds up the same ingredient across recipes, such as 400 g pasta from two meals. Tick items off as you shop."
+    },
+    {
+      "head": "Repeat.",
+      "text": "Copy last week into this one, or save a week under a name and apply it again later. Everything is kept in dash.storage."
+    }
+  ]
+}

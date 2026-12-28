@@ -1,0 +1,46 @@
+{
+  "responses": [
+    {
+      "match": ["api.mercury.com/api/v1/accounts"],
+      "json": {
+        "accounts": [
+          {
+            "id": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "accountNumber": "202212345678",
+            "routingNumber": "091311229",
+            "name": "Mercury Checking ••5678",
+            "nickname": "Operating",
+            "status": "active",
+            "type": "mercury",
+            "createdAt": "2023-02-14T16:20:11Z",
+            "availableBalance": 248310.42,
+            "currentBalance": 251090.42,
+            "kind": "checking",
+            "canSendRealTimePayments": true,
+            "canReceiveTransactions": true,
+            "legalBusinessName": "Example Labs, Inc.",
+            "dashboardLink": "https://app.mercury.com/accounts/4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f"
+          },
+          {
+            "id": "7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d",
+            "accountNumber": "202287654321",
+            "routingNumber": "091311229",
+            "name": "Mercury Savings ••4321",
+            "nickname": null,
+            "status": "active",
+            "type": "mercury",
+            "createdAt": "2023-02-14T16:22:40Z",
+            "availableBalance": 1200000,
+            "currentBalance": 1200000,
+            "kind": "savings",
+            "canSendRealTimePayments": false,
+            "canReceiveTransactions": true,
+            "legalBusinessName": "Example Labs, Inc.",
+            "dashboardLink": "https://app.mercury.com/accounts/7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d"
+          }
+        ],
+        "page": { "nextPage": null, "previousPage": null }
+      }
+    }
+  ]
+}

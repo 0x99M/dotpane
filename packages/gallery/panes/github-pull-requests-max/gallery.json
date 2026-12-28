@@ -1,0 +1,22 @@
+{
+  "order": 13,
+  "plan": "max",
+  "extends": "github-pull-requests",
+  "summary": "Pull requests waiting on you and your own, across repositories, with checks and reviews.",
+  "tags": ["github", "devops", "code-review"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GitHub GraphQL call searches the open pull requests that ask for your review and the ones you opened, with your token as a placeholder."
+    },
+    {
+      "head": "Read.",
+      "text": "For each it reads the review decision, the state of the latest commit's checks, the size of the change and how long it has waited."
+    },
+    {
+      "head": "Sort.",
+      "text": "Two tabs, Waiting on you and Yours, oldest first; failing checks and requested changes are counted at the top."
+    }
+  ]
+}

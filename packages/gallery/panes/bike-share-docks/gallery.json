@@ -1,0 +1,21 @@
+{
+  "order": 4520,
+  "plan": "pro",
+  "summary": "Bikes, e-bikes and free docks at your bike-share stations, from the system's open feed.",
+  "tags": ["bike-share", "cycling", "gbfs", "citi-bike", "travel", "commute"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane reads the station list of your bike-share system's open GBFS feed and keeps the stations whose name contains your text. No key needed."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the live station status from the same feed."
+    },
+    {
+      "head": "Show.",
+      "text": "Each station shows classic bikes, e-bikes and free docks, with a bar of how full it is and closed stations marked."
+    }
+  ]
+}

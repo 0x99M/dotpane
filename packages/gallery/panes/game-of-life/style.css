@@ -1,0 +1,74 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bar button {
+  min-height: 30px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bar .play {
+  min-width: 62px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font-weight: 800;
+}
+
+.bar .play[aria-pressed='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.bar button:focus-visible,
+canvas:focus-visible {
+  outline: 2px solid var(--dash-text, #17191c);
+  outline-offset: 2px;
+}
+
+.wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-text, #17191c);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.stats {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+}

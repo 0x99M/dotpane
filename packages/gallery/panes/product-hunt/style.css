@@ -1,0 +1,122 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 8px 6px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 0 10px 6px;
+  color: var(--dash-muted, #555d6a);
+}
+
+.brand {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#updated {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+ol {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 20px 36px minmax(0, 1fr) auto;
+  gap: 0 8px;
+  align-items: center;
+  padding: 7px 10px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.rank {
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.name {
+  overflow: hidden;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+a.name:hover,
+a.name:focus-visible {
+  text-decoration: underline;
+}
+
+.tagline {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.votes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 44px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #e3f7a8;
+  color: #1a1c1f;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.votes small {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+#status {
+  margin: 6px 10px 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#status:empty {
+  display: none;
+}

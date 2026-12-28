@@ -1,0 +1,94 @@
+{
+  "responses": [
+    {
+      "match": ["api.discogs.com/oauth/identity"],
+      "json": {
+        "id": 1,
+        "username": "example_collector",
+        "resource_url": "https://api.discogs.com/users/example_collector",
+        "consumer_name": "Example Consumer"
+      }
+    },
+    {
+      "match": ["/users/example_collector/collection/folders/0/releases", "per_page=1"],
+      "json": {
+        "pagination": {
+          "page": 12,
+          "pages": 412,
+          "per_page": 1,
+          "items": 412,
+          "urls": {
+            "next": "https://api.discogs.com/users/example_collector/collection/folders/0/releases?page=13&per_page=1"
+          }
+        },
+        "releases": [
+          {
+            "id": 256889,
+            "instance_id": 2204436122,
+            "date_added": "2026-11-14T06:49:54-08:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 256889,
+              "master_id": 16216,
+              "master_url": "https://api.discogs.com/masters/16216",
+              "resource_url": "https://api.discogs.com/releases/256889",
+              "thumb": "https://i.discogs.com/am5vLJTtOSgnW7pgfQ7n8dxdCcO-DfImdV-3E6BeWEQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njg4/OS0xMzMzODczMjc4/LmpwZWc.jpeg",
+              "cover_image": "https://i.discogs.com/kRLrjuJ0uRCgfh3r8C4R_qwTFh7bYGfDBRTkdlToAsw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njg4/OS0xMzMzODczMjc4/LmpwZWc.jpeg",
+              "title": "(Not Just) Knee Deep / One Nation Under A Groove",
+              "year": 1979,
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "45 RPM", "Single", "Limited Edition"]
+                }
+              ],
+              "labels": [
+                {
+                  "name": "Warner Bros. Records",
+                  "catno": "K 17494(T)",
+                  "entity_type": "1",
+                  "entity_type_name": "Label",
+                  "id": 1000,
+                  "resource_url": "https://api.discogs.com/labels/1000"
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Funkadelic",
+                  "anv": "",
+                  "join": "",
+                  "role": "",
+                  "tracks": "",
+                  "id": 29923,
+                  "resource_url": "https://api.discogs.com/artists/29923"
+                }
+              ],
+              "genres": ["Funk / Soul"],
+              "styles": ["Funk", "P.Funk"]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/users/example_collector/collection/folders"],
+      "json": {
+        "folders": [
+          {
+            "id": 0,
+            "name": "All",
+            "count": 412,
+            "resource_url": "https://api.discogs.com/users/example_collector/collection/folders/0"
+          },
+          {
+            "id": 1,
+            "name": "Uncategorized",
+            "count": 412,
+            "resource_url": "https://api.discogs.com/users/example_collector/collection/folders/1"
+          }
+        ]
+      }
+    }
+  ]
+}

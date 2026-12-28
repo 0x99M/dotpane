@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <span class="title">Volcano watch</span>
+    <span id="counts" class="counts"></span>
+  </header>
+  <div class="body">
+    <section class="left">
+      <svg
+        id="map"
+        viewBox="0 0 600 300"
+        role="img"
+        aria-label="Map of monitored US volcanoes"
+      ></svg>
+      <p id="detail" class="detail">Pick a volcano on the map.</p>
+    </section>
+    <section class="right">
+      <div class="tabs" role="group" aria-label="View">
+        <button type="button" data-tab="notices" aria-pressed="true">Notices</button>
+        <button type="button" data-tab="volcanoes" aria-pressed="false">Volcanoes</button>
+        <button type="button" id="clear" class="clear" hidden>Show all</button>
+      </div>
+      <ol id="notices" class="list"></ol>
+      <ol id="volcanoes" class="list" hidden></ol>
+    </section>
+  </div>
+  <footer id="foot">USGS Volcano Hazards Program</footer>
+</div>

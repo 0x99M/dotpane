@@ -1,0 +1,312 @@
+{
+  "props": {
+    "repo": "acme/web"
+  },
+  "responses": [
+    {
+      "match": ["api.github.com/repos/acme/web/dependabot/alerts"],
+      "json": [
+        {
+          "number": 14,
+          "state": "open",
+          "dependency": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "next"
+            },
+            "manifest_path": "package-lock.json",
+            "scope": "runtime",
+            "relationship": "direct"
+          },
+          "security_advisory": {
+            "ghsa_id": "GHSA-f82v-jwr5-mffw",
+            "cve_id": "CVE-2025-29927",
+            "summary": "Authorization bypass in Next.js middleware",
+            "description": "Authorization bypass in Next.js middleware.",
+            "vulnerabilities": [
+              {
+                "package": {
+                  "ecosystem": "npm",
+                  "name": "next"
+                },
+                "severity": "critical",
+                "vulnerable_version_range": ">= 15.0.0, < 15.2.3",
+                "first_patched_version": {
+                  "identifier": "15.2.3"
+                }
+              }
+            ],
+            "severity": "critical",
+            "cvss": {
+              "vector_string": null,
+              "score": 0.0
+            },
+            "cwes": [],
+            "identifiers": [
+              {
+                "value": "GHSA-f82v-jwr5-mffw",
+                "type": "GHSA"
+              },
+              {
+                "value": "CVE-2025-29927",
+                "type": "CVE"
+              }
+            ],
+            "references": [
+              {
+                "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw"
+              }
+            ],
+            "published_at": "__AGO_40d__",
+            "updated_at": "__AGO_20d__",
+            "withdrawn_at": null
+          },
+          "security_vulnerability": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "next"
+            },
+            "severity": "critical",
+            "vulnerable_version_range": ">= 15.0.0, < 15.2.3",
+            "first_patched_version": {
+              "identifier": "15.2.3"
+            }
+          },
+          "url": "https://api.github.com/repos/acme/web/dependabot/alerts/14",
+          "html_url": "https://github.com/acme/web/security/dependabot/14",
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "dismissed_at": null,
+          "dismissed_by": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "fixed_at": null,
+          "auto_dismissed_at": null
+        },
+        {
+          "number": 12,
+          "state": "open",
+          "dependency": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "undici"
+            },
+            "manifest_path": "package-lock.json",
+            "scope": "runtime",
+            "relationship": "direct"
+          },
+          "security_advisory": {
+            "ghsa_id": "GHSA-c76h-2ccp-4975",
+            "cve_id": "CVE-2025-22150",
+            "summary": "Use of insufficiently random values in undici",
+            "description": "Use of insufficiently random values in undici.",
+            "vulnerabilities": [
+              {
+                "package": {
+                  "ecosystem": "npm",
+                  "name": "undici"
+                },
+                "severity": "medium",
+                "vulnerable_version_range": ">= 6.0.0, < 6.21.1",
+                "first_patched_version": {
+                  "identifier": "6.21.1"
+                }
+              }
+            ],
+            "severity": "medium",
+            "cvss": {
+              "vector_string": null,
+              "score": 0.0
+            },
+            "cwes": [],
+            "identifiers": [
+              {
+                "value": "GHSA-c76h-2ccp-4975",
+                "type": "GHSA"
+              },
+              {
+                "value": "CVE-2025-22150",
+                "type": "CVE"
+              }
+            ],
+            "references": [
+              {
+                "url": "https://github.com/advisories/GHSA-c76h-2ccp-4975"
+              }
+            ],
+            "published_at": "__AGO_40d__",
+            "updated_at": "__AGO_20d__",
+            "withdrawn_at": null
+          },
+          "security_vulnerability": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "undici"
+            },
+            "severity": "medium",
+            "vulnerable_version_range": ">= 6.0.0, < 6.21.1",
+            "first_patched_version": {
+              "identifier": "6.21.1"
+            }
+          },
+          "url": "https://api.github.com/repos/acme/web/dependabot/alerts/12",
+          "html_url": "https://github.com/acme/web/security/dependabot/12",
+          "created_at": "__AGO_12d__",
+          "updated_at": "__AGO_12d__",
+          "dismissed_at": null,
+          "dismissed_by": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "fixed_at": null,
+          "auto_dismissed_at": null
+        },
+        {
+          "number": 9,
+          "state": "open",
+          "dependency": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "cookie"
+            },
+            "manifest_path": "package-lock.json",
+            "scope": "runtime",
+            "relationship": "direct"
+          },
+          "security_advisory": {
+            "ghsa_id": "GHSA-pxg6-pf52-xh8x",
+            "cve_id": "CVE-2024-47764",
+            "summary": "cookie accepts cookie name, path, and domain with out of bounds characters",
+            "description": "cookie accepts cookie name, path, and domain with out of bounds characters.",
+            "vulnerabilities": [
+              {
+                "package": {
+                  "ecosystem": "npm",
+                  "name": "cookie"
+                },
+                "severity": "low",
+                "vulnerable_version_range": "< 0.7.0",
+                "first_patched_version": {
+                  "identifier": "0.7.0"
+                }
+              }
+            ],
+            "severity": "low",
+            "cvss": {
+              "vector_string": null,
+              "score": 0.0
+            },
+            "cwes": [],
+            "identifiers": [
+              {
+                "value": "GHSA-pxg6-pf52-xh8x",
+                "type": "GHSA"
+              },
+              {
+                "value": "CVE-2024-47764",
+                "type": "CVE"
+              }
+            ],
+            "references": [
+              {
+                "url": "https://github.com/advisories/GHSA-pxg6-pf52-xh8x"
+              }
+            ],
+            "published_at": "__AGO_40d__",
+            "updated_at": "__AGO_20d__",
+            "withdrawn_at": null
+          },
+          "security_vulnerability": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "cookie"
+            },
+            "severity": "low",
+            "vulnerable_version_range": "< 0.7.0",
+            "first_patched_version": {
+              "identifier": "0.7.0"
+            }
+          },
+          "url": "https://api.github.com/repos/acme/web/dependabot/alerts/9",
+          "html_url": "https://github.com/acme/web/security/dependabot/9",
+          "created_at": "__AGO_30d__",
+          "updated_at": "__AGO_30d__",
+          "dismissed_at": null,
+          "dismissed_by": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "fixed_at": null,
+          "auto_dismissed_at": null
+        },
+        {
+          "number": 15,
+          "state": "open",
+          "dependency": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "example-markdown"
+            },
+            "manifest_path": "package-lock.json",
+            "scope": "runtime",
+            "relationship": "direct"
+          },
+          "security_advisory": {
+            "ghsa_id": "GHSA-7r4p-xm2q-9v3c",
+            "cve_id": null,
+            "summary": "Cross-site scripting in link rendering",
+            "description": "Cross-site scripting in link rendering.",
+            "vulnerabilities": [
+              {
+                "package": {
+                  "ecosystem": "npm",
+                  "name": "example-markdown"
+                },
+                "severity": "high",
+                "vulnerable_version_range": "<= 2.4.1",
+                "first_patched_version": null
+              }
+            ],
+            "severity": "high",
+            "cvss": {
+              "vector_string": null,
+              "score": 0.0
+            },
+            "cwes": [],
+            "identifiers": [
+              {
+                "value": "GHSA-7r4p-xm2q-9v3c",
+                "type": "GHSA"
+              }
+            ],
+            "references": [
+              {
+                "url": "https://github.com/advisories/GHSA-7r4p-xm2q-9v3c"
+              }
+            ],
+            "published_at": "__AGO_40d__",
+            "updated_at": "__AGO_20d__",
+            "withdrawn_at": null
+          },
+          "security_vulnerability": {
+            "package": {
+              "ecosystem": "npm",
+              "name": "example-markdown"
+            },
+            "severity": "high",
+            "vulnerable_version_range": "<= 2.4.1",
+            "first_patched_version": null
+          },
+          "url": "https://api.github.com/repos/acme/web/dependabot/alerts/15",
+          "html_url": "https://github.com/acme/web/security/dependabot/15",
+          "created_at": "__AGO_1d__",
+          "updated_at": "__AGO_1d__",
+          "dismissed_at": null,
+          "dismissed_by": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "fixed_at": null,
+          "auto_dismissed_at": null
+        }
+      ]
+    }
+  ]
+}

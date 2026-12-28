@@ -1,0 +1,26 @@
+{
+  "name": "Rollbar triage",
+  "description": "One Rollbar project's error occurrences per hour over the last day, the items that fired most in that time with a sparkline each, every active item, and Resolve and Mute buttons to triage them from the canvas.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Levels",
+      "options": ["All levels", "Warning and up", "Error and up", "Critical only"],
+      "default": "Warning and up"
+    },
+    "environment": {
+      "type": "string",
+      "label": "Environment (e.g. production; blank for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "ROLLBAR_TOKEN": {
+      "label": "Rollbar project access token (read, plus write to resolve or mute)",
+      "hosts": ["api.rollbar.com"],
+      "required": true
+    }
+  },
+  "network": ["api.rollbar.com"]
+}

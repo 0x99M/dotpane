@@ -1,0 +1,21 @@
+{
+  "order": 404,
+  "plan": "pro",
+  "summary": "The open GitHub issues assigned to you, across all your repositories.",
+  "tags": ["github", "devops", "issues", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub for the open issues assigned to you, with your token as a placeholder."
+    },
+    {
+      "head": "Filter.",
+      "text": "GitHub returns pull requests in the same list; the pane leaves them out."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the repository, the issue number and title, and when it was last updated, newest first."
+    }
+  ]
+}

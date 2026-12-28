@@ -1,0 +1,37 @@
+{
+  "name": "Fuel book",
+  "description": "A fuel log for up to six vehicles: fill-ups with odometer, fuel, price and whether the tank was filled. Consumption per tank charted over time, monthly fuel spending, cost per km or mile, average fuel price, every vehicle side by side and a CSV. Kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["km and litres", "miles and US gallons", "miles and UK gallons"],
+      "default": "km and litres"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "EUR"
+    }
+  },
+  "network": []
+}

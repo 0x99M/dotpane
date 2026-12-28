@@ -1,0 +1,14 @@
+{
+  "name": "Sticky note",
+  "description": "One note you can type into, saved in pane storage as you write.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "title": { "type": "string", "label": "Title (empty for none)", "default": "Note" },
+    "colour": {
+      "type": "select",
+      "label": "Colour",
+      "options": ["Yellow", "Lime", "Blue", "Pink", "Grey"],
+      "default": "Yellow"
+    }
+  }
+}

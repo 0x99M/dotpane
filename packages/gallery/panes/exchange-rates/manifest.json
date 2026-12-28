@@ -1,0 +1,18 @@
+{
+  "name": "Exchange rates",
+  "description": "Today's exchange rates for a base currency, with the change since the day before. Daily rates from Frankfurter, which blends central bank data; no key needed.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "base": {
+      "type": "string",
+      "label": "Base currency (ISO code, such as EUR)",
+      "default": "EUR"
+    },
+    "quotes": {
+      "type": "string[]",
+      "label": "Currencies to show (up to 20 ISO codes)",
+      "default": ["USD", "GBP", "JPY", "CHF", "CAD", "AUD"]
+    }
+  },
+  "network": ["api.frankfurter.dev"]
+}

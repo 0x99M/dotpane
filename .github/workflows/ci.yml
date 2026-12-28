@@ -1,0 +1,291 @@
+# G1–G4 on every push (TEST-PLAN §5.2), plus a compose smoke check (T-02, OQ-55).
+# G5 (kms): on main, on full calls (deploy, nightly) and when crypto/KMS paths change.
+# G6 (e2e + a11y, and TC-LD-003): on main, on full calls and when web/runtime/e2e paths change.
+# G7 (load, k6): on main, on full calls and when proxy paths change.
+# Branch protection on main requires: static, unit, integration, security, coverage.
+name: ci
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  # deploy.yml and nightly.yml call this with full: true, which forces G5–G7 on. (In a called
+  # workflow github.event_name is the caller's event, so it can't tell a call apart.)
+  workflow_call:
+    inputs:
+      full:
+        description: Run every gate (KMS, E2E, load) regardless of changed paths
+        type: boolean
+        default: true
+      load:
+        description: With full, also run the k6 load job (deploy.yml runs its own before production)
+        type: boolean
+        default: true
+
+concurrency:
+  # Calls from deploy/nightly get their own group, so they never queue behind the push run.
+  group: ci-${{ github.ref }}-${{ inputs.full && 'full' || 'push' }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+permissions:
+  contents: read
+
+env:
+  TURBO_CACHE_DIR: .turbo
+  FORCE_COLOR: '1'
+
+jobs:
+  static:
+    name: static (G1)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # gitleaks scans full history
+      - uses: ./.github/actions/setup
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm check:trace
+      - run: pnpm check:deps
+      - run: pnpm check:workflows
+      - run: pnpm check:migrations
+      - run: pnpm audit --prod --audit-level high
+      - run: node scripts/gitleaks.ts
+
+  unit:
+    name: unit (G2)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - run: pnpm test
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vitest-blob-unit
+          path: .vitest-reports/
+          include-hidden-files: true
+          retention-days: 3
+
+  integration:
+    name: integration + contract (G3)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - run: pnpm test:integration
+      - run: pnpm test:contract
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vitest-blob-integration
+          path: .vitest-reports/
+          include-hidden-files: true
+          retention-days: 3
+
+  security:
+    name: security (G4)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+      - run: pnpm test:security
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vitest-blob-security
+          path: .vitest-reports/
+          include-hidden-files: true
+          retention-days: 3
+      # sec-e2e (TEST-PLAN §5.4, OQ-52): the hostile-pane suite on Chromium, every push.
+      - name: Playwright browser (Chromium)
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Build and start the e2e stack
+        run: pnpm e2e:up
+      - name: Hostile-pane suite (Chromium)
+        run: pnpm test:e2e:security
+        env:
+          CI: 'true'
+      - name: Stack logs on failure
+        if: failure()
+        run: pnpm e2e:logs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: playwright-report-security
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
+  coverage:
+    name: coverage thresholds (G2)
+    needs: [unit, integration, security]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: vitest-blob-*
+          path: .vitest-reports/
+          merge-multiple: true
+      - run: pnpm coverage
+
+  compose:
+    name: compose services start (T-02)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate compose file (all profiles)
+        run: docker compose --profile kms config --quiet
+      - name: Start default services (what `pnpm dev` starts)
+        run: docker compose up --detach --wait --wait-timeout 300
+      - name: mock-upstream serves TLS signed by its test CA, for the test hostnames
+        run: |
+          docker compose cp mock-upstream:/tls/ca.pem ./mock-ca.pem
+          curl --fail --silent --show-error --cacert ./mock-ca.pem \
+            --resolve upstream.mock.dotpane.com:8443:127.0.0.1 \
+            https://upstream.mock.dotpane.com:8443/json
+      - name: Postgres, Redis and Mailpit answer
+        run: |
+          docker compose exec -T postgres pg_isready -U dotpane -d dotpane
+          docker compose exec -T redis redis-cli ping
+          curl --fail --silent --show-error http://127.0.0.1:8025/api/v1/info
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs --no-color
+
+  changes:
+    name: changed paths
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      kms: ${{ steps.filter.outputs.kms }}
+      proxy: ${{ steps.filter.outputs.proxy }}
+      e2e: ${{ steps.filter.outputs.e2e }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: filter
+        uses: dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d # v4.0.3
+        with:
+          base: main
+          filters: |
+            kms:
+              - 'packages/crypto/**'
+              - 'packages/db/src/repositories/data-keys.ts'
+              - 'apps/api/src/cli/rewrap*'
+              - 'scripts/kms-test.ts'
+              - 'docker-compose.yml'
+              - '.github/workflows/ci.yml'
+            proxy:
+              - 'apps/api/src/proxy/**'
+              - 'apps/api/src/egress/**'
+              - 'apps/api/src/bin/load-test.ts'
+              - 'apps/egress/**'
+              - 'packages/net-guard/**'
+              - 'tests/load/**'
+              - '.github/workflows/ci.yml'
+            e2e:
+              - 'apps/**'
+              - 'packages/**'
+              - 'tests/e2e/**'
+              - 'tests/fixtures/**'
+              - 'tooling/e2e-tls/**'
+              - 'docker-compose.yml'
+              - 'scripts/e2e-stack.ts'
+              - 'pnpm-lock.yaml'
+              - '.github/workflows/ci.yml'
+
+  kms:
+    name: KMS contract (G5)
+    needs: changes
+    if: >-
+      inputs.full || github.ref == 'refs/heads/main' || needs.changes.outputs.kms == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Start a fresh, throwaway Infisical (compose kms profile)
+        run: docker compose --profile kms up --detach --wait --wait-timeout 300 infisical-postgres infisical-redis infisical
+      - name: KMS contract tests (TC-CR-013…017, 019, 020)
+        run: pnpm test:kms
+        env:
+          INFISICAL_URL: http://localhost:8080
+      - name: Infisical logs on failure
+        if: failure()
+        run: docker compose --profile kms logs --no-color infisical
+
+  load:
+    name: load (G7, TC-LD-001/002)
+    needs: changes
+    if: >-
+      (inputs.full && inputs.load) || (!inputs.full && (github.ref == 'refs/heads/main' ||
+      needs.changes.outputs.proxy == 'true'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Install k6 v1.8.2 (checksum-pinned)
+        run: |
+          # GitHub's release CDN sometimes answers 5xx for minutes; retry before failing the gate.
+          curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors -o k6.tgz https://github.com/grafana/k6/releases/download/v1.8.2/k6-v1.8.2-linux-amd64.tar.gz
+          echo "37620781d35406ebf402397a6c5cf4adb62d175cb052ff45325ae0b860527063  k6.tgz" | sha256sum -c -
+          tar xzf k6.tgz
+          echo "K6_BIN=$PWD/k6-v1.8.2-linux-amd64/k6" >> "$GITHUB_ENV"
+      - name: Postgres and Redis (compose)
+        run: docker compose up --detach --wait --wait-timeout 300 postgres redis
+      - name: Proxy load test (api, egress and mock-upstream as separate processes)
+        run: pnpm test:load
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: load-summary
+          path: load-summary.md
+          if-no-files-found: ignore
+          retention-days: 30
+
+  e2e:
+    name: e2e + a11y (G6, ${{ matrix.browser }})
+    needs: changes
+    if: >-
+      inputs.full || github.ref == 'refs/heads/main' || needs.changes.outputs.e2e == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Playwright browser (${{ matrix.browser }})
+        run: pnpm exec playwright install --with-deps ${{ matrix.browser }}
+      - name: Build and start the e2e stack (TEST-PLAN §6.1)
+        run: pnpm e2e:up
+      - name: E2E, hostile-pane and accessibility suites (no retries, no skips)
+        run: pnpm test:e2e --project=${{ matrix.browser }}
+        env:
+          CI: 'true'
+      - name: TC-LD-003 canvas time to interactive (G7)
+        if: matrix.browser == 'chromium'
+        run: pnpm test:e2e:perf
+      - name: Stack logs on failure
+        if: failure()
+        run: pnpm e2e:logs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: playwright-report-${{ matrix.browser }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

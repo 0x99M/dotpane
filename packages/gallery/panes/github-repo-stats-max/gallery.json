@@ -1,0 +1,26 @@
+{
+  "order": 403,
+  "plan": "max",
+  "extends": "github-repo-stats",
+  "summary": "A repository's stars over 30 days, its views and clones, and its top contributors.",
+  "tags": ["github", "devops", "stats", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 10 minutes the pane reads the repository's stars, forks, open issues and watchers from GitHub, with your token as a placeholder."
+    },
+    {
+      "head": "Trace stars.",
+      "text": "Once an hour it reads the newest stargazers with the time each star was given, and draws the stars of the last 30 days. Stars taken back are not counted."
+    },
+    {
+      "head": "Traffic.",
+      "text": "It reads the views and clones of the last 14 days. GitHub shows these, and the stargazers, only to people who can push to the repository."
+    },
+    {
+      "head": "People.",
+      "text": "The top contributors are listed by their number of commits."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Sentry triage",
+  "description": "The unresolved issues of a Sentry project with an event sparkline each and buttons to resolve or ignore them, plus the crash-free rate of the latest releases.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "organization": { "type": "string", "label": "Organization slug", "default": "" },
+    "project": { "type": "string", "label": "Project slug", "default": "" },
+    "region": {
+      "type": "select",
+      "label": "Data region",
+      "options": ["US (sentry.io)", "US (us.sentry.io)", "EU (de.sentry.io)"],
+      "default": "US (sentry.io)"
+    },
+    "period": {
+      "type": "select",
+      "label": "Sparkline period",
+      "options": ["24 hours", "14 days"],
+      "default": "24 hours"
+    }
+  },
+  "secrets": {
+    "SENTRY_TOKEN": {
+      "label": "Sentry auth token with event:read, event:write and org:read",
+      "hosts": ["sentry.io", "us.sentry.io", "de.sentry.io"],
+      "required": true
+    }
+  },
+  "network": ["sentry.io", "us.sentry.io", "de.sentry.io"]
+}

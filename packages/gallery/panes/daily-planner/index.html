@@ -1,0 +1,18 @@
+<div class="pane">
+  <header>
+    <strong id="day">Today</strong>
+    <span id="score"></span>
+  </header>
+  <h2>Top three</h2>
+  <ol id="top" class="top" data-dash-private></ol>
+  <h2>Schedule</h2>
+  <ul id="items" class="items" data-dash-private></ul>
+  <p id="empty" class="empty">Nothing scheduled yet.</p>
+  <form id="add" class="add">
+    <label class="sr" for="time">Time</label>
+    <input id="time" type="time" value="09:00" required />
+    <label class="sr" for="what">What</label>
+    <input id="what" maxlength="80" autocomplete="off" placeholder="Add to schedule" />
+    <button type="submit">Add</button>
+  </form>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 4718,
+  "plan": "pro",
+  "summary": "A well-known Bible verse each day, in a public-domain translation you choose.",
+  "tags": ["bible", "verse", "faith", "daily", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "The day of the year picks one of about a hundred well-known verses, so it changes every day and repeats only after months."
+    },
+    {
+      "head": "Ask.",
+      "text": "Once a day the pane asks bible-api.com for the verse in the translation set in its settings. No key is needed; every translation offered is in the public domain."
+    },
+    {
+      "head": "Show.",
+      "text": "The verse with its reference and translation. It stays in the pane's storage until tomorrow."
+    }
+  ]
+}

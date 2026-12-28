@@ -1,0 +1,16 @@
+{
+  "order": 3602,
+  "summary": "Today's SendGrid deliveries, unique opens, bounces and spam reports, each next to yesterday's.",
+  "tags": ["sendgrid", "email", "deliverability", "stats"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks SendGrid's Stats API for yesterday and today (UTC), with your API key as a placeholder that Dotpane fills in on the server. A key with Stats read access is enough."
+    },
+    {
+      "head": "Show.",
+      "text": "Delivered today is the big number with the share opened; the tiles show unique opens, bounces and spam reports, each with yesterday's count underneath."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <span class="label">Debt-free</span>
+    <strong id="free">–</strong>
+    <span id="sum" data-dash-private></span>
+  </header>
+  <p id="warn" class="warn" hidden></p>
+  <ol id="list" data-dash-private></ol>
+  <p id="empty" hidden>No debts yet.</p>
+  <button type="button" id="open" class="go">+ Add debt</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Name</label>
+    <input id="name" maxlength="30" placeholder="Name, such as Credit card" required />
+    <div class="three">
+      <label>Left <input id="balance" type="number" min="0" step="0.01" required /></label>
+      <label>Rate % <input id="rate" type="number" min="0" max="100" step="0.01" required /></label>
+      <label>Min/mo <input id="min" type="number" min="0" step="0.01" required /></label>
+    </div>
+    <div class="row">
+      <button type="submit" class="go" id="submit">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+      <button type="button" id="del" class="quiet" hidden>Delete</button>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,42 @@
+{
+  "name": "Power price planner",
+  "description": "Day-ahead electricity prices for a European bidding zone from the ENTSO-E Transparency Platform: a chart of the past week and tomorrow, a finder for the cheapest upcoming hours, and the generation mix of the past 24 hours.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "zone": {
+      "type": "select",
+      "label": "Bidding zone",
+      "options": [
+        "Germany and Luxembourg (DE-LU)",
+        "Austria (AT)",
+        "Belgium (BE)",
+        "Czechia (CZ)",
+        "Denmark West (DK1)",
+        "Denmark East (DK2)",
+        "Finland (FI)",
+        "France (FR)",
+        "Hungary (HU)",
+        "Italy North (IT-North)",
+        "Netherlands (NL)",
+        "Norway Oslo (NO1)",
+        "Norway South West (NO2)",
+        "Poland (PL)",
+        "Portugal (PT)",
+        "Spain (ES)",
+        "Sweden Stockholm (SE3)",
+        "Sweden Malmö (SE4)",
+        "Switzerland (CH)"
+      ],
+      "default": "Germany and Luxembourg (DE-LU)"
+    }
+  },
+  "secrets": {
+    "ENTSOE_TOKEN": {
+      "label": "ENTSO-E Transparency Platform security token",
+      "hosts": ["web-api.tp.entsoe.eu"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["web-api.tp.entsoe.eu"]
+}

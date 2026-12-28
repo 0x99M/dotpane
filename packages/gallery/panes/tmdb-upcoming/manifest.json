@@ -1,0 +1,21 @@
+{
+  "name": "Upcoming movies",
+  "description": "Movies coming to cinemas soon in your country, with posters, from The Movie Database (TMDB).",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "string",
+      "label": "Country code for release dates, such as US or GB",
+      "default": "US"
+    },
+    "language": { "type": "string", "label": "Language, such as en-US", "default": "en-US" }
+  },
+  "secrets": {
+    "TMDB_READ_TOKEN": {
+      "label": "TMDB API read access token",
+      "hosts": ["api.themoviedb.org"],
+      "required": true
+    }
+  },
+  "network": ["api.themoviedb.org"]
+}

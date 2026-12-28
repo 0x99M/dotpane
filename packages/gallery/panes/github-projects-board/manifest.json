@@ -1,0 +1,27 @@
+{
+  "name": "Project board",
+  "description": "A GitHub project (Projects v2) as a board: one column per status, each item with its title, repository and number, and who it is assigned to.",
+  "size": { "default": [5, 4], "min": [3, 3] },
+  "props": {
+    "owner": {
+      "type": "string",
+      "label": "Owner (user or organization; empty for your own projects)",
+      "default": ""
+    },
+    "number": {
+      "type": "number",
+      "label": "Project number (0 for the most recently updated)",
+      "default": 0,
+      "min": 0
+    },
+    "field": { "type": "string", "label": "Column field", "default": "Status" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with read:project (and repo for private issues)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

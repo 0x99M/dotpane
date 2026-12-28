@@ -1,0 +1,77 @@
+<div class="pane">
+  <section class="today" aria-label="Today">
+    <header>
+      <span id="day">Today</span>
+      <span id="total"></span>
+    </header>
+    <div class="form">
+      <input
+        id="name"
+        list="names"
+        maxlength="40"
+        autocomplete="off"
+        placeholder="Exercise"
+        aria-label="Exercise"
+      />
+      <datalist id="names"></datalist>
+      <input id="sets" type="number" min="1" max="99" value="3" aria-label="Sets" />
+      <span class="x">×</span>
+      <input id="reps" type="number" min="1" max="999" value="10" aria-label="Reps" />
+      <input
+        id="weight"
+        type="number"
+        min="0"
+        max="2000"
+        step="0.5"
+        placeholder="kg"
+        aria-label="Weight"
+      />
+      <button id="add" class="primary" type="button">Add</button>
+    </div>
+    <ul id="list"></ul>
+    <p id="empty">Nothing logged today yet.</p>
+  </section>
+  <section class="more">
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="volume" aria-pressed="true">Volume</button>
+      <button type="button" data-view="bests" aria-pressed="false">Bests</button>
+      <button type="button" data-view="templates" aria-pressed="false">Templates</button>
+    </div>
+    <div id="volume" class="view">
+      <div class="row">
+        <label for="pick">Exercise</label>
+        <select id="pick"></select>
+      </div>
+      <p id="volText" class="muted"></p>
+      <svg id="chart" viewBox="0 0 360 150" role="img" aria-label="Weekly volume"></svg>
+    </div>
+    <div id="bests" class="view" hidden>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Exercise</th>
+            <th scope="col">Heaviest</th>
+            <th scope="col">Most reps</th>
+            <th scope="col">Best week</th>
+          </tr>
+        </thead>
+        <tbody id="bestRows"></tbody>
+      </table>
+      <p id="noBests" class="muted">Log a workout to see your bests.</p>
+    </div>
+    <div id="templates" class="view" hidden>
+      <div class="row">
+        <input
+          id="tplName"
+          maxlength="30"
+          autocomplete="off"
+          placeholder="Template name"
+          aria-label="Template name"
+        />
+        <button id="saveTpl" class="primary" type="button">Save today</button>
+      </div>
+      <ul id="tplList"></ul>
+      <p id="noTpl" class="muted">Log today's exercises, name them and save them as a template.</p>
+    </div>
+  </section>
+</div>

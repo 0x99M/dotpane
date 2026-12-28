@@ -1,0 +1,14 @@
+{
+  "name": "Tube status",
+  "description": "The status of every London Underground line from Transport for London, problems first, with the reason a click away. Uses your free TfL API key.",
+  "size": { "default": [3, 5], "min": [3, 3] },
+  "secrets": {
+    "TFL_APP_KEY": {
+      "label": "TfL API app key (free at api-portal.tfl.gov.uk)",
+      "hosts": ["api.tfl.gov.uk"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.tfl.gov.uk"]
+}

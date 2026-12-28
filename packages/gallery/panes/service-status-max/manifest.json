@@ -1,0 +1,37 @@
+{
+  "name": "Status board",
+  "description": "Up to 6 services side by side from their public status pages, with every component, open incidents and their updates, and scheduled maintenance. Names: GitHub, Cloudflare, Vercel, OpenAI, Claude, Netlify, DigitalOcean, npm, Discord, Bitbucket, Twilio, Supabase, Sentry, Dropbox, Figma, Zoom, Fly.io, Render, CircleCI, Docker.",
+  "size": {
+    "default": [7, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "services": {
+      "type": "string[]",
+      "label": "Services, up to 6 (names as listed in the description)",
+      "default": ["GitHub", "Cloudflare", "Vercel", "OpenAI"]
+    }
+  },
+  "network": [
+    "www.githubstatus.com",
+    "www.cloudflarestatus.com",
+    "www.vercel-status.com",
+    "status.openai.com",
+    "status.claude.com",
+    "www.netlifystatus.com",
+    "status.digitalocean.com",
+    "status.npmjs.org",
+    "discordstatus.com",
+    "bitbucket.status.atlassian.com",
+    "status.twilio.com",
+    "status.supabase.com",
+    "status.sentry.io",
+    "status.dropbox.com",
+    "status.figma.com",
+    "www.zoomstatus.com",
+    "status.flyio.net",
+    "status.render.com",
+    "status.circleci.com",
+    "www.dockerstatus.com"
+  ]
+}

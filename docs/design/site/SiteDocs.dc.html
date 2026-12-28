@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Docs page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.sd-more summary{list-style:none}
+.sd-more summary::-webkit-details-marker{display:none}
+@container (max-width: 1040px){
+.sd-rail{display:none!important}
+}
+@container (max-width: 780px){
+.sd-side{display:none!important}
+.sd-more{display:block!important}
+}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:40px!important}
+.sd-table th,.sd-table td{padding:12px 12px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.55">
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 48px">
+<dc-import name="SiteNav" current="docs" hint-size="100%,88px"></dc-import>
+
+<div style="display: flex; align-items: flex-start; gap: 40px">
+
+<nav class="sd-side" aria-label="Docs" style="flex: 0 0 220px; position: sticky; top: 20px; display: flex; flex-direction: column; gap: 18px; padding: 18px 12px; border-radius: 24px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05); font-size: 14.5px">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="3"><div style="display: flex; flex-direction: column"><div style="padding: 0 12px 4px; font-size: 12.5px; font-weight: 700; color: #5b6270">{{g.title}}</div><sc-for list="{{g.pages}}" as="p" hint-placeholder-count="5"><a href="SiteDocs.dc.html" aria-current="{{p.current}}" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 12px; background: {{p.bg}}; color: #1a1c1f; font-family: {{p.font}}; font-size: {{p.size}}; font-weight: {{p.weight}}; text-decoration: none">{{p.label}}</a></sc-for></div></sc-for>
+</nav>
+
+<main style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+
+<details class="sd-more" style="display: none; border-radius: 20px; background: #ffffff">
+<summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 0 18px; font-weight: 700; cursor: pointer">Docs menu<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: none; stroke: #1a1c1f; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div style="display: flex; flex-direction: column; padding: 0 8px 10px"><sc-for list="{{flat}}" as="p" hint-placeholder-count="14"><a href="SiteDocs.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; background: {{p.bg}}; color: #1a1c1f; text-decoration: none">{{p.label}}</a></sc-for></div>
+</details>
+
+<header style="display: flex; flex-direction: column; gap: 12px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5b6270"><a href="SiteDocs.dc.html" style="color: #5b6270">Docs</a> <span aria-hidden="true">/</span> <a href="SiteDocs.dc.html" style="color: #5b6270">SDK</a> <span aria-hidden="true">/</span> dash.fetch</nav>
+<h1 style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: clamp(32px, 4.6cqi, 52px); font-weight: 500; letter-spacing: -0.04em; line-height: 1.05">dash.fetch</h1>
+<p style="margin: 0; max-width: 680px; font-size: 18px; color: #3d434d">Make an HTTP request from a pane. Dotpane’s servers send it, so the browser’s CORS rules do not apply, and the request can carry a secret that the pane never sees.</p>
+</header>
+
+<pre aria-label="Signature" style="margin: 0; padding: 18px 22px; border-radius: 20px; background: #1a1c1f; color: #e8eaed; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px; line-height: 22px; overflow-x: auto">{{signature}}</pre>
+
+<section id="example" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Example</h2>
+<p style="margin: 0; color: #3d434d">Load the signed-in user from GitHub. The token is a secret called GITHUB_TOKEN, bound to the pane.</p>
+<pre style="margin: 0; padding: 18px 22px; border-radius: 20px; background: #1a1c1f; color: #e8eaed; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px; line-height: 22px; overflow-x: auto">{{example}}</pre>
+<p style="margin: 0; padding: 16px 20px; border-radius: 18px; background: #e3f7a8; color: #2a3300; font-size: 15px">The placeholder is replaced on the server. The host must be listed under <code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px">network</code> in the pane’s manifest and in the secret’s allowed hosts, or the call is refused.</p>
+</section>
+
+<section id="options" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Options</h2>
+<div style="border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04); overflow-x: auto">
+<table class="sd-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 15px">
+<thead><tr><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Option</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Type</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">What it does</th></tr></thead>
+<tbody><sc-for list="{{options}}" as="o" hint-placeholder-count="4"><tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px; font-weight: 500">{{o.name}}</th><td style="padding: 14px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: #5b6270">{{o.type}}</td><td style="padding: 14px 20px; color: #3d434d">{{o.text}}</td></tr></sc-for></tbody>
+</table>
+</div>
+</section>
+
+<section id="response" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">The response</h2>
+<div style="border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04); overflow-x: auto">
+<table class="sd-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 15px">
+<thead><tr><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Member</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">What it holds</th></tr></thead>
+<tbody><sc-for list="{{members}}" as="m" hint-placeholder-count="6"><tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px; font-weight: 500; white-space: nowrap">{{m.name}}</th><td style="padding: 14px 20px; color: #3d434d">{{m.text}}</td></tr></sc-for></tbody>
+</table>
+</div>
+</section>
+
+<section id="errors" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Errors</h2>
+<p style="margin: 0; color: #3d434d">An answer from the API with a 4xx or 5xx status is not an error: the promise resolves with <code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px">ok: false</code>. The promise rejects with a DashError only when Dotpane itself stops the call. Read its <code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px">code</code>.</p>
+<div style="border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04); overflow-x: auto">
+<table class="sd-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 15px">
+<thead><tr><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Code</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Why</th></tr></thead>
+<tbody><sc-for list="{{errors}}" as="e" hint-placeholder-count="9"><tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 500; overflow-wrap: anywhere">{{e.code}}</th><td style="padding: 14px 20px; color: #3d434d">{{e.text}}</td></tr></sc-for></tbody>
+</table>
+</div>
+</section>
+
+<section id="limits" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Limits</h2>
+<ul style="margin: 0; padding: 0 0 0 20px; color: #3d434d; display: flex; flex-direction: column; gap: 6px"><li>A call times out after 10 seconds.</li><li>A response can be up to 2 MB.</li><li>A request can be up to 300 KB once encoded, so binary bodies fit up to about 220 KB.</li><li>An account can make 60 calls a minute, with 10 in flight at once.</li></ul>
+</section>
+
+<nav aria-label="Next and previous" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="SiteDocs.dc.html" style="flex: 1 1 220px; display: flex; flex-direction: column; padding: 18px 22px; border-radius: 20px; background: #ffffff; color: #1a1c1f; text-decoration: none"><span style="font-size: 13px; color: #5b6270">Previous</span><span style="font-weight: 700">Secrets</span></a>
+<a href="SiteDocs.dc.html" style="flex: 1 1 220px; display: flex; flex-direction: column; align-items: flex-end; padding: 18px 22px; border-radius: 20px; background: #ffffff; color: #1a1c1f; text-decoration: none"><span style="font-size: 13px; color: #5b6270">Next</span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 500">dash.refresh</span></a>
+</nav>
+</main>
+
+<nav class="sd-rail" aria-label="On this page" style="flex: 0 0 170px; position: sticky; top: 20px; display: flex; flex-direction: column; font-size: 14px">
+<div style="padding-bottom: 6px; font-size: 12.5px; font-weight: 700; color: #5b6270">On this page</div>
+<a href="#example" style="display: flex; align-items: center; min-height: 36px; color: #1a1c1f; text-decoration: none">Example</a>
+<a href="#options" style="display: flex; align-items: center; min-height: 36px; color: #1a1c1f; text-decoration: none">Options</a>
+<a href="#response" style="display: flex; align-items: center; min-height: 36px; color: #1a1c1f; text-decoration: none">The response</a>
+<a href="#errors" style="display: flex; align-items: center; min-height: 36px; color: #1a1c1f; text-decoration: none">Errors</a>
+<a href="#limits" style="display: flex; align-items: center; min-height: 36px; color: #1a1c1f; text-decoration: none">Limits</a>
+</nav>
+
+</div>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const mono = "'JetBrains Mono', ui-monospace, monospace";
+    const page = (label, code) => ({
+      label: label,
+      current: label === 'dash.fetch' ? 'page' : 'false',
+      bg: label === 'dash.fetch' ? '#eceef1' : 'transparent',
+      weight: label === 'dash.fetch' ? 700 : 500,
+      font: code ? mono : 'inherit',
+      size: code ? '13.5px' : 'inherit',
+    });
+    const groups = [
+      { title: 'Start', pages: ['Quickstart', 'Your first pane', 'Secrets'].map((l) => page(l, false)) },
+      { title: 'SDK', pages: ['dash.fetch', 'dash.refresh', 'dash.storage', 'dash.props', 'dash.onResize', 'dash.on and dash.emit', 'dash.theme', 'dash.log'].map((l) => page(l, true)) },
+      { title: 'Reference', pages: ['Manifest', 'Limits', 'Error codes'].map((l) => page(l, false)) },
+    ];
+    const placeholder = '{' + '{secrets.GITHUB_TOKEN}}';
+    return {
+      groups: groups,
+      flat: groups.reduce((all, g) => all.concat(g.pages), []),
+      signature: 'dash.fetch(url: string, init?: DashFetchInit): Promise<DashResponse>',
+      example: [
+        "const res = await dash.fetch('https://api.github.com/user', {",
+        "  headers: { authorization: 'Bearer " + placeholder + "' },",
+        '  cache: 60,',
+        '});',
+        '',
+        'if (!res.ok) throw new Error(res.status + \' \' + res.statusText);',
+        'const user = await res.json();',
+        'name.textContent = user.login;',
+      ].join('\n'),
+      options: [
+        ['method', 'string', 'GET, POST, PUT, PATCH, DELETE or HEAD. The default is GET.'],
+        ['headers', 'Record<string, string>', 'Request headers. Put a secret placeholder where the key belongs and it is filled in on the server.'],
+        ['body', 'string | ArrayBuffer', 'Text or binary. The whole request must fit in 300 KB once encoded.'],
+        ['cache', 'number', 'Keep the response for this many seconds, from 0 to 3600. GET only.'],
+      ].map((o) => ({ name: o[0], type: o[1], text: o[2] })),
+      members: [
+        ['ok', 'True when the status is 200 to 299.'],
+        ['status, statusText', 'The status the API answered with.'],
+        ['headers', 'The response headers, with lower-case names.'],
+        ['fromCache', 'True when the answer came from the cache.'],
+        ['text()', 'The body as a string.'],
+        ['json()', 'The body parsed as JSON. Rejects with a SyntaxError if it is not JSON.'],
+        ['arrayBuffer()', 'The body as bytes.'],
+      ].map((m) => ({ name: m[0], text: m[1] })),
+      errors: [
+        ['PROXY_HOST_NOT_ALLOWED', 'The host is not listed under network in the pane’s manifest.'],
+        ['PROXY_SECRET_NOT_BOUND', 'The placeholder names a secret slot that has no secret bound to it on this pane.'],
+        ['PROXY_SECRET_HOST_MISMATCH', 'The secret is not allowed to go to this host.'],
+        ['PROXY_BLOCKED_ADDRESS', 'The host resolves to a private or internal address.'],
+        ['PROXY_TIMEOUT', 'The API did not answer within 10 seconds.'],
+        ['PROXY_RESPONSE_TOO_LARGE', 'The response is larger than 2 MB.'],
+        ['PROXY_REQUEST_TOO_LARGE', 'The request is larger than 300 KB once encoded.'],
+        ['RATE_LIMITED', 'More than 60 calls in a minute, or more than 10 at once.'],
+        ['QUOTA_EXCEEDED', 'The account has used its API calls for the month, or for the trial.'],
+      ].map((e) => ({ code: e[0], text: e[1] })),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "order": 4111,
+  "plan": "max",
+  "extends": "fasting-timer",
+  "summary": "A fasting timer with a log of every fast, a 14-fast chart against your goal, and streaks.",
+  "tags": ["fasting", "timer", "health", "personal", "tracking", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Fast.",
+      "text": "Start now, or pick an earlier start time if you forgot to press the button. While you fast you can still move the start time."
+    },
+    {
+      "head": "Log.",
+      "text": "Each finished fast is saved in dash.storage with the goal it had, up to the last 90. Remove one from the list with two clicks."
+    },
+    {
+      "head": "Chart.",
+      "text": "The last 14 fasts are bars against your goal line; bars that reached their goal are filled. Change the goal in the pane at any time."
+    },
+    {
+      "head": "Count.",
+      "text": "The pane works out your average over the last 14 fasts, the goals met this week and this month, and how many fasts in a row reached their goal."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<div class="pane">
+  <header>
+    <label for="cat">Convert</label>
+    <select id="cat"></select>
+  </header>
+  <div class="row">
+    <input id="value" type="text" inputmode="decimal" value="1" aria-label="Value" />
+    <select id="from" aria-label="From unit"></select>
+  </div>
+  <button id="swap" type="button" aria-label="Swap the units">⇅ Swap</button>
+  <div class="row out">
+    <output id="result" for="value from to" aria-live="polite"></output>
+    <select id="to" aria-label="To unit"></select>
+  </div>
+  <p id="rate"></p>
+</div>

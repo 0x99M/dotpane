@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pricing plan cards</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#f4f5f7}
+a{color:#1a1c1f}a:hover{color:#3d434d}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;column-gap:16px;row-gap:0}
+.card{display:grid;grid-row:span 9;grid-template-rows:subgrid;row-gap:0}
+.btn:focus-visible,.seg:focus-visible{outline:3px solid #1a1c1f;outline-offset:3px}
+@media (max-width:1100px){.plans{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+@media (max-width:640px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<main style="font-family: Manrope, system-ui, sans-serif; color: #24272c; background: #f4f5f7; padding: 72px 24px 80px; box-sizing: border-box">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+
+  <header style="display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+    <h1 style="margin: 0; font-size: clamp(34px, 4.4vw, 52px); font-weight: 800; letter-spacing: -0.045em; line-height: 1.05; color: #1a1c1f">Start free. Pay when you build your own.</h1>
+    <div role="group" aria-label="Billing period" style="display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: #ffffff; border: 1px solid #e3e6ea">
+      <button type="button" class="seg" aria-pressed="{{monthlyPressed}}" onClick="{{pickMonthly}}" style="{{monthlyStyle}}">Monthly</button>
+      <button type="button" class="seg" aria-pressed="{{yearlyPressed}}" onClick="{{pickYearly}}" style="{{yearlyStyle}}">Yearly <span style="margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #e3f7a8; color: #2a3300; font-size: 12px; font-weight: 700">2 months free</span></button>
+    </div>
+  </header>
+
+  <section aria-label="The plans" class="plans">
+    <sc-for list="{{plans}}" as="p" hint-placeholder-count="4">
+      <article class="card" style="{{p.cardStyle}}">
+        <div style="padding: 28px 28px 0; display: flex; align-items: center; gap: 12px">
+          <svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34">
+            <sc-for list="{{p.dots}}" as="d" hint-placeholder-count="4"><circle cx="{{d.x}}" cy="{{d.y}}" r="3.4" fill="{{d.fill}}"></circle></sc-for>
+          </svg>
+          <h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em; color: #1a1c1f">{{p.name}}</h2>
+          <sc-if value="{{p.tag}}" hint-placeholder-val="{{false}}"><span style="{{p.tagStyle}}">{{p.tagText}}</span></sc-if>
+        </div>
+        <p style="margin: 8px 0 0; padding: 0 28px; font-size: 15px; line-height: 1.45; color: #5b6270">{{p.tagline}}</p>
+        <div style="padding: 24px 28px 0; display: flex; align-items: baseline; gap: 8px">
+          <span style="font-size: 44px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #1a1c1f">{{p.amount}}</span>
+        </div>
+        <p style="margin: 8px 0 0; padding: 0 28px; font-size: 13px; line-height: 1.45; color: #5b6270">{{p.per}}</p>
+        <div style="padding: 20px 28px 0">
+          <sc-if value="{{live}}" hint-placeholder-val="{{false}}">
+            <a href="#" class="btn" style="{{p.btnStyle}}">{{p.cta}}</a>
+          </sc-if>
+          <sc-if value="{{soon}}" hint-placeholder-val="{{true}}">
+            <span style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; border-radius: 12px; background: #f1f3f5; color: #3d434d; font-size: 15px; font-weight: 700"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 999px; background: #8fb62a"></span>Opening soon</span>
+          </sc-if>
+        </div>
+        <div style="padding: 10px 28px 0; min-height: 20px; font-size: 13px; text-align: center">
+          <sc-if value="{{p.hasSub}}" hint-placeholder-val="{{false}}"><a href="#" style="color: #3d434d">{{p.sub}}</a></sc-if>
+        </div>
+        <div style="margin: 22px 28px 0; border-top: 1px solid #e8eaee"></div>
+        <p style="margin: 20px 0 0; padding: 0 28px; font-size: 14px; font-weight: 700; color: #1a1c1f">{{p.lead}}</p>
+        <ul style="margin: 12px 0 0; padding: 0 28px 30px; list-style: none; display: flex; flex-direction: column; gap: 12px">
+          <sc-for list="{{p.items}}" as="it" hint-placeholder-count="6">
+            <li style="display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.45; color: #3d434d">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1c1f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+              <span><b style="font-weight: 700; color: #1a1c1f">{{it.b}}</b>{{it.t}}</span>
+            </li>
+          </sc-for>
+        </ul>
+      </article>
+    </sc-for>
+  </section>
+
+  <p style="margin: 0; text-align: center; font-size: 14px; color: #5b6270">Prices in US dollars. Switch plans or cancel any time from Account; payments are handled by Paddle.</p>
+</div>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"mode":{"editor":"enum","options":["coming-soon","live"],"default":"coming-soon"},"$preview":{"width":1440,"height":1260}}'>
+const DOT = { grey: '#c3c8d0', ink: '#1a1c1f', lime: '#a6cf2e', violet: '#9b7dff' };
+// Each plan's mark: a few more dots each step up, from the dotted grid.
+function dots(n, color) {
+  const out = [];
+  const cells = [[17, 17], [9, 9], [25, 9], [9, 25], [25, 25], [17, 9], [17, 25], [9, 17], [25, 17]];
+  for (let i = 0; i < cells.length; i++)
+    out.push({ x: cells[i][0], y: cells[i][1], fill: i < n ? color : '#e3e6ea' });
+  return out;
+}
+const PLANS = [
+  {
+    id: 'free', name: 'Free', tagline: 'Gallery panes on one canvas. No card.',
+    monthly: '$0', yearly: '$0', perM: 'Free for as long as you like', perY: 'Free for as long as you like',
+    dots: dots(1, DOT.grey), cta: 'Start free', sub: '', lead: 'To get going:',
+    items: [
+      ['One canvas', ' with up to six panes'],
+      ['Ready-made panes', ' from the Gallery, with their settings'],
+      ['Two secrets', ' for panes that use your own key'],
+      ['3,000 API calls', ' a month'],
+      ['', 'Panes refresh every five minutes or slower'],
+      ['', 'Sandboxed panes on their own domain'],
+    ],
+  },
+  {
+    id: 'pro', name: 'Pro', tagline: 'Make your own panes, for one person.',
+    monthly: '$9', yearly: '$7.50', perM: 'Per month', perY: 'Per month, billed $90 a year',
+    dots: dots(4, DOT.ink), cta: 'Start free, then subscribe', sub: 'Already on Free? Subscribe now', lead: 'Everything in Free, plus:',
+    items: [
+      ['Make and change your own panes', ', with live preview'],
+      ['20 canvases', ' and 100 panes'],
+      ['50 secrets', ' in the encrypted vault'],
+      ['100,000 API calls', ' a month'],
+      ['', 'Panes refresh as often as every 15 seconds'],
+      ['', 'A usage page with every call your panes make'],
+    ],
+  },
+  {
+    id: 'max', name: 'Max', tagline: 'Pro, with Max panes, AI agents and the Gallery’s code.',
+    monthly: '$19', yearly: '$15.83', perM: 'Per month', perY: 'Per month, billed $190 a year',
+    dots: dots(6, DOT.lime), cta: 'Start free, then subscribe', sub: 'Already on Free? Subscribe to Max', lead: 'Everything in Pro, plus:',
+    items: [
+      ['More room:', ' 50 canvases, 300 panes, 100 secrets'],
+      ['300,000 API calls', ' a month, 120 a minute'],
+      ['A Max version', ' of every Gallery pane'],
+      ['AI agents', ' build canvases and panes through MCP'],
+      ['Export and import', ' panes as files'],
+      ['The Gallery’s code', ', to open in the editor and change'],
+    ],
+  },
+  {
+    id: 'ultra', name: 'Ultra', tagline: 'Max, plus your own shop on the Marketplace.',
+    monthly: '$39', yearly: '$32.50', perM: 'Per month', perY: 'Per month, billed $390 a year',
+    dots: dots(9, DOT.violet), cta: 'Start free, then subscribe', sub: 'Already on Free? Subscribe to Ultra', lead: 'Everything in Max, plus:',
+    items: [
+      ['About twice the room:', ' 100 canvases, 600 panes, 200 secrets'],
+      ['600,000 API calls', ' a month, 240 a minute'],
+      ['', 'Panes that refresh every 5 seconds'],
+      ['Sell on the Marketplace', ', free or paid, and keep 100% of every sale'],
+      ['License keys', ' for your store, or your Gumroad and Lemon Squeezy keys'],
+      ['', 'A seller profile, updates for buyers and redemption stats'],
+    ],
+  },
+];
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { yearly: false };
+  }
+  renderVals() {
+    const yearly = this.state.yearly;
+    const live = (this.props.mode ?? 'coming-soon') === 'live';
+    const seg = (on) => `min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; font: 700 14px Manrope, system-ui, sans-serif; cursor: pointer; display: inline-flex; align-items: center; ${on ? 'background: #1a1c1f; color: #ffffff' : 'background: transparent; color: #3d434d'}`;
+    const plans = PLANS.map((p) => {
+      const featured = p.id === 'max';
+      return {
+        name: p.name,
+        tagline: p.tagline,
+        amount: yearly ? p.yearly : p.monthly,
+        per: yearly ? p.perY : p.perM,
+        dots: p.dots,
+        cta: p.cta,
+        sub: p.sub,
+        hasSub: live && p.sub !== '',
+        lead: p.lead,
+        items: p.items.map(([b, t]) => ({ b, t })),
+        tag: false,
+        tagText: '',
+        tagStyle: '',
+        cardStyle: `background: #ffffff; border: 1px solid ${featured ? '#c9d2dd' : '#e3e6ea'}; border-radius: 24px; box-shadow: ${featured ? '0 10px 30px rgba(20,24,32,.06)' : 'none'}`,
+        btnStyle: `display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; font-size: 15px; font-weight: 700; text-decoration: none; ${p.id === 'free' ? 'background: #ffffff; color: #1a1c1f; border: 1px solid #c9d2dd' : 'background: #1a1c1f; color: #ffffff; border: 1px solid #1a1c1f'}`,
+      };
+    });
+    return {
+      plans,
+      live,
+      soon: !live,
+      monthlyPressed: yearly ? 'false' : 'true',
+      yearlyPressed: yearly ? 'true' : 'false',
+      monthlyStyle: seg(!yearly),
+      yearlyStyle: seg(yearly),
+      pickMonthly: () => this.setState({ yearly: false }),
+      pickYearly: () => this.setState({ yearly: true }),
+    };
+  }
+}
+</script>
+</body>
+</html>

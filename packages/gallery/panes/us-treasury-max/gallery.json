@@ -1,0 +1,26 @@
+{
+  "order": 2115,
+  "plan": "max",
+  "extends": "us-treasury",
+  "summary": "US debt charted over 20 years, broken down by security type, with average interest rates by type.",
+  "tags": ["finance", "economy", "government", "treasury", "debt", "interest-rates", "chart"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Latest.",
+      "text": "Every hour the pane asks the Treasury's keyless Fiscal Data API for the last year of Debt to the Penny reports, cached for an hour, so the newest total and the 1-year chart stay current."
+    },
+    {
+      "head": "History.",
+      "text": "Once a day it reads 20 years of reports and keeps one point a week in dash.storage for the 5, 10 and 20-year charts."
+    },
+    {
+      "head": "By type.",
+      "text": "Once a day the Monthly Statement of the Public Debt gives bills, notes, bonds, TIPS, savings bonds and the rest, each with its share and change since the month before."
+    },
+    {
+      "head": "Rates.",
+      "text": "Once a day five years of average interest rates are read and drawn per security type, with the latest month's rate beside each line."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Kit growth",
+  "description": "Kit (ConvertKit) in depth: subscriber growth per day for 30 days, your latest broadcasts with open and click rates, and subscribers per tag.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "KIT_KEY": {
+      "label": "Kit V4 API key",
+      "hosts": ["api.kit.com"],
+      "required": true
+    }
+  },
+  "network": ["api.kit.com"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Baserow table",
+  "description": "The rows of a Baserow table, with the primary field as the title and the next fields as labels, and an optional search.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "tableId": {
+      "type": "string",
+      "label": "Table ID (empty: the token's first table)",
+      "default": ""
+    },
+    "search": { "type": "string", "label": "Only rows matching", "default": "" },
+    "rows": { "type": "number", "label": "Rows to show", "default": 25, "min": 5, "max": 200 }
+  },
+  "secrets": {
+    "BASEROW_TOKEN": {
+      "label": "Baserow database token",
+      "hosts": ["api.baserow.io"],
+      "required": true
+    }
+  },
+  "network": ["api.baserow.io"]
+}

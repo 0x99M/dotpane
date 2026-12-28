@@ -1,0 +1,15 @@
+{
+  "name": "Box breathing",
+  "description": "A guided box-breathing animation: breathe in, hold, breathe out, hold, four seconds each.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "seconds": {
+      "type": "number",
+      "label": "Seconds for each side of the box",
+      "default": 4,
+      "min": 2,
+      "max": 10
+    }
+  },
+  "network": []
+}

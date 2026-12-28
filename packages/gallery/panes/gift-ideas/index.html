@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <span id="title">Gift ideas</span>
+    <span id="score"></span>
+  </header>
+  <div id="list" class="list" data-dash-private></div>
+  <p id="empty" hidden>No ideas yet. Add one below.</p>
+  <form id="form">
+    <label class="sr" for="idea">Idea</label>
+    <input id="idea" maxlength="60" placeholder="Gift idea" required />
+    <label class="sr" for="person">For</label>
+    <input id="person" maxlength="30" placeholder="For" list="people" required />
+    <label class="sr" for="occasion">Occasion</label>
+    <input id="occasion" maxlength="30" placeholder="Occasion" list="occasions" />
+    <button type="submit" class="go">Add</button>
+    <datalist id="people"></datalist>
+    <datalist id="occasions">
+      <option value="Birthday"></option>
+      <option value="Holidays"></option>
+      <option value="Anniversary"></option>
+      <option value="Thank you"></option>
+    </datalist>
+  </form>
+</div>

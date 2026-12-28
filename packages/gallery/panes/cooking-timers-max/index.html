@@ -1,0 +1,49 @@
+<div class="pane">
+  <header>
+    <strong>Cooking now</strong>
+    <span id="status"></span>
+    <button type="button" id="test" class="quiet">Test sound</button>
+  </header>
+  <div class="body">
+    <main>
+      <ul id="runs" aria-label="Running timers"></ul>
+      <p id="idle" class="note" hidden>Nothing cooking. Start a recipe or a quick timer.</p>
+    </main>
+    <aside>
+      <form id="quick" class="quick">
+        <h2>Quick timer</h2>
+        <div class="qrow">
+          <input id="qname" maxlength="24" placeholder="Name" aria-label="Timer name" />
+          <input
+            id="qtime"
+            maxlength="6"
+            placeholder="9 or 4:30"
+            aria-label="Minutes, or minutes:seconds"
+            required
+          />
+          <button type="submit" class="go">Start</button>
+        </div>
+      </form>
+      <h2>Recipes</h2>
+      <ul id="recipes" aria-label="Recipes"></ul>
+      <form id="form">
+        <h2 id="ftitle">New recipe</h2>
+        <label for="rname">Name</label>
+        <input id="rname" maxlength="30" required />
+        <label for="steps">Steps, one per line: time then what</label>
+        <textarea
+          id="steps"
+          rows="4"
+          placeholder="10:00 Boil water&#10;9 Cook pasta"
+          required
+        ></textarea>
+        <div class="row">
+          <button type="submit" class="go" id="submit">Save</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+        <p id="err" role="alert"></p>
+      </form>
+    </aside>
+  </div>
+</div>

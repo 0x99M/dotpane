@@ -1,0 +1,30 @@
+{
+  "order": 1,
+  "component": "PaneStream",
+  "tag": "data",
+  "name": "Live requests chart",
+  "summary": "Polls a metrics API and draws the last ten minutes as a line.",
+  "intro": "A pane that asks a metrics API for the current requests per second every 15 seconds and draws the last ten minutes as a line.",
+  "description": "A pane that polls a metrics API every 15 seconds and draws the last ten minutes as a line. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": "Every 15 seconds",
+  "demoNote": "Running here on sample data, updating faster than the real pane does.",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 seconds the pane calls the metrics API with dash.fetch. The token is a placeholder; Dotpane adds the real one on the server."
+    },
+    {
+      "head": "Keep.",
+      "text": "It keeps the last 40 values, which is ten minutes of history, and starts again when the service prop changes."
+    },
+    {
+      "head": "Draw.",
+      "text": "It turns the values into one SVG path, scaled to the largest value and stretched to the width of the pane."
+    },
+    {
+      "head": "Pause.",
+      "text": "While the pane is hidden, the refresh stops. It catches up once when the pane is shown again."
+    }
+  ],
+  "more": ["sortable-table", "traffic-by-source", "deploy-log"]
+}

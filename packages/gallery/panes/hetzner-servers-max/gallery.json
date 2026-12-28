@@ -1,0 +1,22 @@
+{
+  "order": 1311,
+  "plan": "max",
+  "extends": "hetzner-servers",
+  "summary": "Hetzner servers with CPU and network charts, monthly traffic and power on, off and reboot.",
+  "tags": ["hetzner", "servers", "cloud", "devops", "monitoring", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your servers; every 20 minutes the picked server's CPU and public network metrics for 6 hours, a day or a week."
+    },
+    {
+      "head": "Chart.",
+      "text": "CPU is shown as a share of all the server's cores. Network shows incoming traffic as the lime area and outgoing as the line. A bar shows outgoing traffic against the monthly allowance."
+    },
+    {
+      "head": "Act.",
+      "text": "Reboot or shut down gracefully, cut the power, or power on a server that is off. Every button asks for a second click; the token needs write access."
+    }
+  ]
+}

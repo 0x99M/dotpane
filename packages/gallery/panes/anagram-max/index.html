@@ -1,0 +1,82 @@
+<div class="pane">
+  <section id="lobby" class="lobby">
+    <div class="settings">
+      <label
+        >Round
+        <select id="duration">
+          <option value="60">1 minute</option>
+          <option value="90">90 seconds</option>
+          <option value="120">2 minutes</option>
+          <option value="180">3 minutes</option>
+        </select>
+      </label>
+      <label
+        >Words
+        <select id="length">
+          <option value="Mixed">Mixed</option>
+          <option value="4–5 letters">4–5 letters</option>
+          <option value="6 letters">6 letters</option>
+          <option value="7–8 letters">7–8 letters</option>
+        </select>
+      </label>
+      <button id="start" type="button" class="start">Start round</button>
+    </div>
+    <div id="result" class="result" hidden>
+      <p id="result-head" class="result-head"></p>
+      <ul id="result-words" class="words"></ul>
+    </div>
+    <dl class="stats">
+      <div>
+        <dt>Best here</dt>
+        <dd id="best">–</dd>
+      </div>
+      <div>
+        <dt>Best streak</dt>
+        <dd id="best-streak">0</dd>
+      </div>
+      <div>
+        <dt>Rounds</dt>
+        <dd id="rounds">0</dd>
+      </div>
+      <div>
+        <dt>Words solved</dt>
+        <dd id="words">0</dd>
+      </div>
+    </dl>
+    <figure class="chart">
+      <svg id="chart" viewBox="0 0 240 60" preserveAspectRatio="none" role="img"></svg>
+      <figcaption id="chart-note" class="muted">Your recent rounds show here.</figcaption>
+    </figure>
+  </section>
+
+  <section id="play" class="play" hidden>
+    <div class="hud">
+      <b id="clock" class="clock">1:30</b>
+      <span class="meter"><i id="timebar"></i></span>
+      <span>Score <b id="score">0</b></span>
+      <span>Streak <b id="streak">0</b></span>
+    </div>
+    <div id="tiles" class="tiles" role="group" aria-label="Letters"></div>
+    <form id="form" class="form">
+      <input
+        id="guess"
+        type="text"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        maxlength="12"
+        aria-label="Your answer"
+        placeholder="Type or click the letters"
+      />
+      <button type="submit" class="enter">Enter</button>
+    </form>
+    <p id="status" class="status" aria-live="polite"></p>
+    <div class="actions">
+      <button id="hint" type="button">Hint</button>
+      <button id="shuffle" type="button">Shuffle</button>
+      <button id="clear" type="button">Clear</button>
+      <button id="skip" type="button">Skip</button>
+      <button id="stop" type="button">End</button>
+    </div>
+  </section>
+</div>

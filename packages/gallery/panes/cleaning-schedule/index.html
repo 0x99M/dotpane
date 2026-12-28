@@ -1,0 +1,21 @@
+<div class="pane">
+  <header>
+    <strong>Cleaning</strong>
+    <span id="due"></span>
+  </header>
+  <ul id="list" aria-label="Cleaning tasks"></ul>
+  <p id="empty" hidden>No tasks yet. Add one below.</p>
+  <details>
+    <summary>Add a task</summary>
+    <form id="form">
+      <input id="name" maxlength="40" placeholder="Task" aria-label="Task" required />
+      <input id="room" maxlength="24" placeholder="Room" aria-label="Room" />
+      <label class="every">
+        Every
+        <input id="every" type="number" min="1" max="365" value="7" required />
+        days
+      </label>
+      <button type="submit" class="go">Add</button>
+    </form>
+  </details>
+</div>

@@ -1,0 +1,14 @@
+{
+  "name": "Motion schedule",
+  "description": "Your open Motion tasks as a day-by-day agenda of Motion's schedule, planned hours and at-risk tasks per project, and a button to mark a task done.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "MOTION_KEY": {
+      "label": "Motion API key (Settings > API)",
+      "hosts": ["api.usemotion.com"],
+      "required": true
+    }
+  },
+  "network": ["api.usemotion.com"]
+}

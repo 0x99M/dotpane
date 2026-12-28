@@ -1,0 +1,13 @@
+{
+  "name": "PyPI breakdown",
+  "description": "Downloads of a Python package over 180 days, and the last 30 days split by Python version and by operating system, from the free PyPI Stats service (pypistats.org). No key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "PyPI package (such as requests)",
+      "default": "requests"
+    }
+  },
+  "network": ["pypistats.org"]
+}

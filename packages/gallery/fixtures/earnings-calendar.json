@@ -1,0 +1,98 @@
+{
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=NVDA"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2026-11-19",
+            "epsActual": null,
+            "epsEstimate": 1.2496,
+            "hour": "amc",
+            "quarter": 3,
+            "revenueActual": null,
+            "revenueEstimate": 54912330000,
+            "symbol": "NVDA",
+            "year": 2027
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=AAPL"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-01-28",
+            "epsActual": null,
+            "epsEstimate": 2.6731,
+            "hour": "amc",
+            "quarter": 1,
+            "revenueActual": null,
+            "revenueEstimate": 138242000000,
+            "symbol": "AAPL",
+            "year": 2027
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=MSFT"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-01-27",
+            "epsActual": null,
+            "epsEstimate": 3.9214,
+            "hour": "amc",
+            "quarter": 2,
+            "revenueActual": null,
+            "revenueEstimate": 80391500000,
+            "symbol": "MSFT",
+            "year": 2027
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=AMZN"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-02-04",
+            "epsActual": null,
+            "epsEstimate": 1.9542,
+            "hour": "amc",
+            "quarter": 4,
+            "revenueActual": null,
+            "revenueEstimate": 211780000000,
+            "symbol": "AMZN",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=GOOGL"],
+      "json": {
+        "earningsCalendar": [
+          {
+            "date": "2027-02-02",
+            "epsActual": null,
+            "epsEstimate": 2.6105,
+            "hour": "amc",
+            "quarter": 4,
+            "revenueActual": null,
+            "revenueEstimate": 111920000000,
+            "symbol": "GOOGL",
+            "year": 2026
+          }
+        ]
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/earnings", "symbol=META"],
+      "json": { "earningsCalendar": [] }
+    }
+  ]
+}

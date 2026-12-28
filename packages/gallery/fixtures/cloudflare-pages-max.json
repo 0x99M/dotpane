@@ -1,0 +1,1385 @@
+{
+  "responses": [
+    {
+      "match": ["/pages/projects/docs-site/deployments?per_page=20"],
+      "json": {
+        "errors": [],
+        "messages": [],
+        "success": true,
+        "result": [
+          {
+            "id": "9e3779b1-fccd-4d4a-a28a-cb84f88f6001",
+            "short_id": "9e3779b1",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "preview",
+            "url": "https://9e3779b1.docs-site.pages.dev",
+            "created_on": "__AGO_18m__",
+            "modified_on": "__AGO_18m__",
+            "aliases": ["https://new-nav.docs-site.pages.dev"],
+            "latest_stage": {
+              "name": "build",
+              "started_on": "__AGO_1080s__",
+              "ended_on": null,
+              "status": "active"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_1080s__",
+                "ended_on": "__AGO_1080s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_1080s__",
+                "ended_on": "__AGO_1080s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_1080s__",
+                "ended_on": "__AGO_1080s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_1080s__",
+                "ended_on": null,
+                "status": "active"
+              },
+              {
+                "name": "deploy",
+                "started_on": null,
+                "ended_on": null,
+                "status": "idle"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "new-nav",
+                "commit_hash": "1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e",
+                "commit_message": "Try the new navigation",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          },
+          {
+            "id": "3c6ef362-fccd-4d4a-a28a-cb84f88f6002",
+            "short_id": "3c6ef362",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "production",
+            "url": "https://3c6ef362.docs-site.pages.dev",
+            "created_on": "__AGO_125m__",
+            "modified_on": "__AGO_125m__",
+            "aliases": null,
+            "latest_stage": {
+              "name": "deploy",
+              "started_on": "__AGO_7423s__",
+              "ended_on": "__AGO_7404s__",
+              "status": "success"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_7500s__",
+                "ended_on": "__AGO_7480s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_7480s__",
+                "ended_on": "__AGO_7461s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_7461s__",
+                "ended_on": "__AGO_7442s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_7442s__",
+                "ended_on": "__AGO_7423s__",
+                "status": "success"
+              },
+              {
+                "name": "deploy",
+                "started_on": "__AGO_7423s__",
+                "ended_on": "__AGO_7404s__",
+                "status": "success"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "main",
+                "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+                "commit_message": "Fix broken links in the API guide",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          },
+          {
+            "id": "daa66d13-fccd-4d4a-a28a-cb84f88f6003",
+            "short_id": "daa66d13",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "preview",
+            "url": "https://daa66d13.docs-site.pages.dev",
+            "created_on": "__AGO_300m__",
+            "modified_on": "__AGO_300m__",
+            "aliases": ["https://search.docs-site.pages.dev"],
+            "latest_stage": {
+              "name": "build",
+              "started_on": "__AGO_17963s__",
+              "ended_on": "__AGO_17951s__",
+              "status": "failure"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_18000s__",
+                "ended_on": "__AGO_17987s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_17987s__",
+                "ended_on": "__AGO_17975s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_17975s__",
+                "ended_on": "__AGO_17963s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_17963s__",
+                "ended_on": "__AGO_17951s__",
+                "status": "failure"
+              },
+              {
+                "name": "deploy",
+                "started_on": null,
+                "ended_on": null,
+                "status": "idle"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "search",
+                "commit_hash": "7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b",
+                "commit_message": "Add search index",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          },
+          {
+            "id": "78dde6c4-fccd-4d4a-a28a-cb84f88f6004",
+            "short_id": "78dde6c4",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "production",
+            "url": "https://78dde6c4.docs-site.pages.dev",
+            "created_on": "__AGO_1500m__",
+            "modified_on": "__AGO_1500m__",
+            "aliases": null,
+            "latest_stage": {
+              "name": "deploy",
+              "started_on": "__AGO_89916s__",
+              "ended_on": "__AGO_89896s__",
+              "status": "success"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_90000s__",
+                "ended_on": "__AGO_89979s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_89979s__",
+                "ended_on": "__AGO_89958s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_89958s__",
+                "ended_on": "__AGO_89937s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_89937s__",
+                "ended_on": "__AGO_89916s__",
+                "status": "success"
+              },
+              {
+                "name": "deploy",
+                "started_on": "__AGO_89916s__",
+                "ended_on": "__AGO_89896s__",
+                "status": "success"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "main",
+                "commit_hash": "5e4d3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d",
+                "commit_message": "Document the v2 endpoints",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          },
+          {
+            "id": "17156075-fccd-4d4a-a28a-cb84f88f6005",
+            "short_id": "17156075",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "production",
+            "url": "https://17156075.docs-site.pages.dev",
+            "created_on": "__AGO_4400m__",
+            "modified_on": "__AGO_4400m__",
+            "aliases": null,
+            "latest_stage": {
+              "name": "deploy",
+              "started_on": "__AGO_263929s__",
+              "ended_on": "__AGO_263912s__",
+              "status": "success"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_264000s__",
+                "ended_on": "__AGO_263982s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_263982s__",
+                "ended_on": "__AGO_263964s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_263964s__",
+                "ended_on": "__AGO_263947s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_263947s__",
+                "ended_on": "__AGO_263929s__",
+                "status": "success"
+              },
+              {
+                "name": "deploy",
+                "started_on": "__AGO_263929s__",
+                "ended_on": "__AGO_263912s__",
+                "status": "success"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "main",
+                "commit_hash": "3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b",
+                "commit_message": "Typo fixes",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          },
+          {
+            "id": "b54cda26-fccd-4d4a-a28a-cb84f88f6006",
+            "short_id": "b54cda26",
+            "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "project_name": "docs-site",
+            "environment": "preview",
+            "url": "https://b54cda26.docs-site.pages.dev",
+            "created_on": "__AGO_5900m__",
+            "modified_on": "__AGO_5900m__",
+            "aliases": ["https://dark-mode.docs-site.pages.dev"],
+            "latest_stage": {
+              "name": "deploy",
+              "started_on": "__AGO_353926s__",
+              "ended_on": "__AGO_353908s__",
+              "status": "success"
+            },
+            "stages": [
+              {
+                "name": "queued",
+                "started_on": "__AGO_354000s__",
+                "ended_on": "__AGO_353981s__",
+                "status": "success"
+              },
+              {
+                "name": "initialize",
+                "started_on": "__AGO_353981s__",
+                "ended_on": "__AGO_353963s__",
+                "status": "success"
+              },
+              {
+                "name": "clone_repo",
+                "started_on": "__AGO_353963s__",
+                "ended_on": "__AGO_353944s__",
+                "status": "success"
+              },
+              {
+                "name": "build",
+                "started_on": "__AGO_353944s__",
+                "ended_on": "__AGO_353926s__",
+                "status": "success"
+              },
+              {
+                "name": "deploy",
+                "started_on": "__AGO_353926s__",
+                "ended_on": "__AGO_353908s__",
+                "status": "success"
+              }
+            ],
+            "env_vars": {},
+            "deployment_trigger": {
+              "type": "github:push",
+              "metadata": {
+                "branch": "dark-mode",
+                "commit_hash": "0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e",
+                "commit_message": "Dark mode",
+                "commit_dirty": false
+              }
+            },
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "is_skipped": false,
+            "uses_functions": false
+          }
+        ],
+        "result_info": {
+          "count": 6,
+          "page": 1,
+          "per_page": 20,
+          "total_count": 6,
+          "total_pages": 1
+        }
+      }
+    },
+    {
+      "match": ["/deployments/", "/retry"],
+      "method": "POST",
+      "json": {
+        "errors": [],
+        "messages": [],
+        "success": true,
+        "result": {
+          "id": "2e2ac0ea-fccd-4d4a-a28a-cb84f88f6010",
+          "short_id": "2e2ac0ea",
+          "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+          "project_name": "docs-site",
+          "environment": "preview",
+          "url": "https://2e2ac0ea.docs-site.pages.dev",
+          "created_on": "__AGO_0m__",
+          "modified_on": "__AGO_0m__",
+          "aliases": ["https://new-nav.docs-site.pages.dev"],
+          "latest_stage": {
+            "name": "queued",
+            "started_on": "__AGO_0s__",
+            "ended_on": null,
+            "status": "active"
+          },
+          "stages": [
+            {
+              "name": "queued",
+              "started_on": "__AGO_0s__",
+              "ended_on": null,
+              "status": "active"
+            },
+            {
+              "name": "initialize",
+              "started_on": null,
+              "ended_on": null,
+              "status": "idle"
+            },
+            {
+              "name": "clone_repo",
+              "started_on": null,
+              "ended_on": null,
+              "status": "idle"
+            },
+            {
+              "name": "build",
+              "started_on": null,
+              "ended_on": null,
+              "status": "idle"
+            },
+            {
+              "name": "deploy",
+              "started_on": null,
+              "ended_on": null,
+              "status": "idle"
+            }
+          ],
+          "env_vars": {},
+          "deployment_trigger": {
+            "type": "github:push",
+            "metadata": {
+              "branch": "new-nav",
+              "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "commit_message": "Try the new navigation",
+              "commit_dirty": false
+            }
+          },
+          "build_config": {
+            "build_caching": true,
+            "build_command": "npm run build",
+            "destination_dir": "dist",
+            "root_dir": "",
+            "web_analytics_tag": null,
+            "web_analytics_token": null
+          },
+          "source": {
+            "type": "github",
+            "config": {
+              "owner": "acme",
+              "repo_name": "docs-site",
+              "production_branch": "main",
+              "pr_comments_enabled": true,
+              "deployments_enabled": true,
+              "production_deployments_enabled": true,
+              "preview_deployment_setting": "all",
+              "preview_branch_includes": ["*"],
+              "preview_branch_excludes": [],
+              "path_includes": ["*"],
+              "path_excludes": []
+            }
+          },
+          "is_skipped": false,
+          "uses_functions": false
+        }
+      }
+    },
+    {
+      "match": ["/deployments/", "/rollback"],
+      "method": "POST",
+      "json": {
+        "errors": [],
+        "messages": [],
+        "success": true,
+        "result": {
+          "id": "78dde6c4-fccd-4d4a-a28a-cb84f88f6004",
+          "short_id": "78dde6c4",
+          "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+          "project_name": "docs-site",
+          "environment": "production",
+          "url": "https://78dde6c4.docs-site.pages.dev",
+          "created_on": "__AGO_1500m__",
+          "modified_on": "__AGO_1500m__",
+          "aliases": null,
+          "latest_stage": {
+            "name": "deploy",
+            "started_on": "__AGO_89916s__",
+            "ended_on": "__AGO_89896s__",
+            "status": "success"
+          },
+          "stages": [
+            {
+              "name": "queued",
+              "started_on": "__AGO_90000s__",
+              "ended_on": "__AGO_89979s__",
+              "status": "success"
+            },
+            {
+              "name": "initialize",
+              "started_on": "__AGO_89979s__",
+              "ended_on": "__AGO_89958s__",
+              "status": "success"
+            },
+            {
+              "name": "clone_repo",
+              "started_on": "__AGO_89958s__",
+              "ended_on": "__AGO_89937s__",
+              "status": "success"
+            },
+            {
+              "name": "build",
+              "started_on": "__AGO_89937s__",
+              "ended_on": "__AGO_89916s__",
+              "status": "success"
+            },
+            {
+              "name": "deploy",
+              "started_on": "__AGO_89916s__",
+              "ended_on": "__AGO_89896s__",
+              "status": "success"
+            }
+          ],
+          "env_vars": {},
+          "deployment_trigger": {
+            "type": "github:push",
+            "metadata": {
+              "branch": "main",
+              "commit_hash": "5e4d3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d",
+              "commit_message": "Document the v2 endpoints",
+              "commit_dirty": false
+            }
+          },
+          "build_config": {
+            "build_caching": true,
+            "build_command": "npm run build",
+            "destination_dir": "dist",
+            "root_dir": "",
+            "web_analytics_tag": null,
+            "web_analytics_token": null
+          },
+          "source": {
+            "type": "github",
+            "config": {
+              "owner": "acme",
+              "repo_name": "docs-site",
+              "production_branch": "main",
+              "pr_comments_enabled": true,
+              "deployments_enabled": true,
+              "production_deployments_enabled": true,
+              "preview_deployment_setting": "all",
+              "preview_branch_includes": ["*"],
+              "preview_branch_excludes": [],
+              "path_includes": ["*"],
+              "path_excludes": []
+            }
+          },
+          "is_skipped": false,
+          "uses_functions": false
+        }
+      }
+    },
+    {
+      "match": ["/accounts/023e105f4ecef8ad9ca31a8372d0c353/pages/projects"],
+      "json": {
+        "errors": [],
+        "messages": [],
+        "success": true,
+        "result": [
+          {
+            "id": "7b162ea7-7367-4d67-bcde-1160995d51",
+            "name": "docs-site",
+            "subdomain": "docs-site.pages.dev",
+            "domains": ["docs.example.com", "docs-site.pages.dev"],
+            "production_branch": "main",
+            "created_on": "__AGO_300d__",
+            "framework": "astro",
+            "framework_version": "",
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "docs-site",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "latest_deployment": {
+              "id": "9e3779b1-fccd-4d4a-a28a-cb84f88f6001",
+              "short_id": "9e3779b1",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+              "project_name": "docs-site",
+              "environment": "preview",
+              "url": "https://9e3779b1.docs-site.pages.dev",
+              "created_on": "__AGO_18m__",
+              "modified_on": "__AGO_18m__",
+              "aliases": ["https://new-nav.docs-site.pages.dev"],
+              "latest_stage": {
+                "name": "build",
+                "started_on": "__AGO_1080s__",
+                "ended_on": null,
+                "status": "active"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_1080s__",
+                  "ended_on": "__AGO_1080s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_1080s__",
+                  "ended_on": "__AGO_1080s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_1080s__",
+                  "ended_on": "__AGO_1080s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_1080s__",
+                  "ended_on": null,
+                  "status": "active"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": null,
+                  "ended_on": null,
+                  "status": "idle"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "new-nav",
+                  "commit_hash": "1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e",
+                  "commit_message": "Try the new navigation",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "docs-site",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "canonical_deployment": {
+              "id": "3c6ef362-fccd-4d4a-a28a-cb84f88f6002",
+              "short_id": "3c6ef362",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d51",
+              "project_name": "docs-site",
+              "environment": "production",
+              "url": "https://3c6ef362.docs-site.pages.dev",
+              "created_on": "__AGO_125m__",
+              "modified_on": "__AGO_125m__",
+              "aliases": null,
+              "latest_stage": {
+                "name": "deploy",
+                "started_on": "__AGO_7423s__",
+                "ended_on": "__AGO_7404s__",
+                "status": "success"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_7500s__",
+                  "ended_on": "__AGO_7480s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_7480s__",
+                  "ended_on": "__AGO_7461s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_7461s__",
+                  "ended_on": "__AGO_7442s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_7442s__",
+                  "ended_on": "__AGO_7423s__",
+                  "status": "success"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": "__AGO_7423s__",
+                  "ended_on": "__AGO_7404s__",
+                  "status": "success"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "main",
+                  "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+                  "commit_message": "Fix broken links in the API guide",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "docs-site",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "deployment_configs": {
+              "preview": {},
+              "production": {}
+            }
+          },
+          {
+            "id": "7b162ea7-7367-4d67-bcde-1160995d52",
+            "name": "shop-web",
+            "subdomain": "shop-web.pages.dev",
+            "domains": ["shop.example.com"],
+            "production_branch": "main",
+            "created_on": "__AGO_300d__",
+            "framework": "next",
+            "framework_version": "",
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "shop-web",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "latest_deployment": {
+              "id": "538453d7-fccd-4d4a-a28a-cb84f88f6007",
+              "short_id": "538453d7",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d52",
+              "project_name": "shop-web",
+              "environment": "production",
+              "url": "https://538453d7.shop-web.pages.dev",
+              "created_on": "__AGO_52m__",
+              "modified_on": "__AGO_52m__",
+              "aliases": null,
+              "latest_stage": {
+                "name": "build",
+                "started_on": "__AGO_3078s__",
+                "ended_on": "__AGO_3064s__",
+                "status": "failure"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_3120s__",
+                  "ended_on": "__AGO_3106s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_3106s__",
+                  "ended_on": "__AGO_3092s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_3092s__",
+                  "ended_on": "__AGO_3078s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_3078s__",
+                  "ended_on": "__AGO_3064s__",
+                  "status": "failure"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": null,
+                  "ended_on": null,
+                  "status": "idle"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "main",
+                  "commit_hash": "2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b7a6f5e4d3c",
+                  "commit_message": "Bump the image CDN",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "shop-web",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "canonical_deployment": {
+              "id": "f1bbcd88-fccd-4d4a-a28a-cb84f88f6008",
+              "short_id": "f1bbcd88",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d52",
+              "project_name": "shop-web",
+              "environment": "production",
+              "url": "https://f1bbcd88.shop-web.pages.dev",
+              "created_on": "__AGO_1700m__",
+              "modified_on": "__AGO_1700m__",
+              "aliases": null,
+              "latest_stage": {
+                "name": "deploy",
+                "started_on": "__AGO_101940s__",
+                "ended_on": "__AGO_101925s__",
+                "status": "success"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_102000s__",
+                  "ended_on": "__AGO_101985s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_101985s__",
+                  "ended_on": "__AGO_101970s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_101970s__",
+                  "ended_on": "__AGO_101955s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_101955s__",
+                  "ended_on": "__AGO_101940s__",
+                  "status": "success"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": "__AGO_101940s__",
+                  "ended_on": "__AGO_101925s__",
+                  "status": "success"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "main",
+                  "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+                  "commit_message": "Holiday banner",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "shop-web",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "deployment_configs": {
+              "preview": {},
+              "production": {}
+            }
+          },
+          {
+            "id": "7b162ea7-7367-4d67-bcde-1160995d53",
+            "name": "landing",
+            "subdomain": "landing.pages.dev",
+            "domains": ["example.com", "www.example.com"],
+            "production_branch": "main",
+            "created_on": "__AGO_300d__",
+            "framework": "",
+            "framework_version": "",
+            "build_config": {
+              "build_caching": true,
+              "build_command": "npm run build",
+              "destination_dir": "dist",
+              "root_dir": "",
+              "web_analytics_tag": null,
+              "web_analytics_token": null
+            },
+            "source": {
+              "type": "github",
+              "config": {
+                "owner": "acme",
+                "repo_name": "landing",
+                "production_branch": "main",
+                "pr_comments_enabled": true,
+                "deployments_enabled": true,
+                "production_deployments_enabled": true,
+                "preview_deployment_setting": "all",
+                "preview_branch_includes": ["*"],
+                "preview_branch_excludes": [],
+                "path_includes": ["*"],
+                "path_excludes": []
+              }
+            },
+            "latest_deployment": {
+              "id": "8ff34739-fccd-4d4a-a28a-cb84f88f6009",
+              "short_id": "8ff34739",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d53",
+              "project_name": "landing",
+              "environment": "production",
+              "url": "https://8ff34739.landing.pages.dev",
+              "created_on": "__AGO_13000m__",
+              "modified_on": "__AGO_13000m__",
+              "aliases": null,
+              "latest_stage": {
+                "name": "deploy",
+                "started_on": "__AGO_779968s__",
+                "ended_on": "__AGO_779960s__",
+                "status": "success"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_780000s__",
+                  "ended_on": "__AGO_779992s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_779992s__",
+                  "ended_on": "__AGO_779984s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_779984s__",
+                  "ended_on": "__AGO_779976s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_779976s__",
+                  "ended_on": "__AGO_779968s__",
+                  "status": "success"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": "__AGO_779968s__",
+                  "ended_on": "__AGO_779960s__",
+                  "status": "success"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "main",
+                  "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+                  "commit_message": "New pricing copy",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "landing",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "canonical_deployment": {
+              "id": "8ff34739-fccd-4d4a-a28a-cb84f88f6009",
+              "short_id": "8ff34739",
+              "project_id": "7b162ea7-7367-4d67-bcde-1160995d53",
+              "project_name": "landing",
+              "environment": "production",
+              "url": "https://8ff34739.landing.pages.dev",
+              "created_on": "__AGO_13000m__",
+              "modified_on": "__AGO_13000m__",
+              "aliases": null,
+              "latest_stage": {
+                "name": "deploy",
+                "started_on": "__AGO_779968s__",
+                "ended_on": "__AGO_779960s__",
+                "status": "success"
+              },
+              "stages": [
+                {
+                  "name": "queued",
+                  "started_on": "__AGO_780000s__",
+                  "ended_on": "__AGO_779992s__",
+                  "status": "success"
+                },
+                {
+                  "name": "initialize",
+                  "started_on": "__AGO_779992s__",
+                  "ended_on": "__AGO_779984s__",
+                  "status": "success"
+                },
+                {
+                  "name": "clone_repo",
+                  "started_on": "__AGO_779984s__",
+                  "ended_on": "__AGO_779976s__",
+                  "status": "success"
+                },
+                {
+                  "name": "build",
+                  "started_on": "__AGO_779976s__",
+                  "ended_on": "__AGO_779968s__",
+                  "status": "success"
+                },
+                {
+                  "name": "deploy",
+                  "started_on": "__AGO_779968s__",
+                  "ended_on": "__AGO_779960s__",
+                  "status": "success"
+                }
+              ],
+              "env_vars": {},
+              "deployment_trigger": {
+                "type": "github:push",
+                "metadata": {
+                  "branch": "main",
+                  "commit_hash": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+                  "commit_message": "New pricing copy",
+                  "commit_dirty": false
+                }
+              },
+              "build_config": {
+                "build_caching": true,
+                "build_command": "npm run build",
+                "destination_dir": "dist",
+                "root_dir": "",
+                "web_analytics_tag": null,
+                "web_analytics_token": null
+              },
+              "source": {
+                "type": "github",
+                "config": {
+                  "owner": "acme",
+                  "repo_name": "landing",
+                  "production_branch": "main",
+                  "pr_comments_enabled": true,
+                  "deployments_enabled": true,
+                  "production_deployments_enabled": true,
+                  "preview_deployment_setting": "all",
+                  "preview_branch_includes": ["*"],
+                  "preview_branch_excludes": [],
+                  "path_includes": ["*"],
+                  "path_excludes": []
+                }
+              },
+              "is_skipped": false,
+              "uses_functions": false
+            },
+            "deployment_configs": {
+              "preview": {},
+              "production": {}
+            }
+          }
+        ],
+        "result_info": {
+          "count": 3,
+          "page": 1,
+          "per_page": 10,
+          "total_count": 3,
+          "total_pages": 1
+        }
+      }
+    },
+    {
+      "match": ["api.cloudflare.com/client/v4/accounts?per_page=50"],
+      "json": {
+        "errors": [],
+        "messages": [],
+        "success": true,
+        "result": [
+          {
+            "id": "023e105f4ecef8ad9ca31a8372d0c353",
+            "name": "Acme",
+            "type": "standard",
+            "created_on": "__AGO_900d__",
+            "settings": {
+              "enforce_twofactor": false
+            }
+          }
+        ],
+        "result_info": {
+          "count": 1,
+          "page": 1,
+          "per_page": 50,
+          "total_count": 1
+        }
+      }
+    }
+  ]
+}

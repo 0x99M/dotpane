@@ -1,0 +1,16 @@
+{
+  "order": 3414,
+  "summary": "The ngrok endpoints online on your account, where each forwards to and how long it has been up.",
+  "tags": ["ngrok", "tunnels", "networking", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the ngrok API for your online endpoints, with your API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each endpoint shows its public URL, the local address it forwards to, whether it comes from an agent or is a cloud endpoint, its region and its uptime, newest first."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Text toolkit",
+  "description": "Paste text and count it in depth, change its case (UPPER, Title, camelCase, snake_case and more), encode and decode Base64 and URLs, format and check JSON, and find and replace with plain text or regular expressions.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "wpm": {
+      "type": "number",
+      "label": "Reading speed in words a minute",
+      "default": 238,
+      "min": 50,
+      "max": 1000
+    }
+  },
+  "network": []
+}

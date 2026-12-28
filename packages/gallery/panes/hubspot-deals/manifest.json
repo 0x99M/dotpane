@@ -1,0 +1,21 @@
+{
+  "name": "HubSpot deals",
+  "description": "Open HubSpot deals in one pipeline, by stage: how many and how much in each.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline name or ID (empty for your first pipeline)",
+      "default": ""
+    },
+    "currency": { "type": "string", "label": "Currency code for amounts", "default": "USD" }
+  },
+  "secrets": {
+    "HUBSPOT_TOKEN": {
+      "label": "HubSpot private app token with crm.objects.deals.read",
+      "hosts": ["api.hubapi.com"],
+      "required": true
+    }
+  },
+  "network": ["api.hubapi.com"]
+}

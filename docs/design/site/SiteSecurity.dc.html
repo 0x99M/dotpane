@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Security page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:56px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+<div aria-hidden="true" style="position: absolute; left: -260px; top: -160px; width: 800px; height: 800px; background: radial-gradient(closest-side, rgba(109, 155, 255, 0.4), rgba(109, 155, 255, 0))"></div>
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 72px">
+<dc-import name="SiteNav" current="security" hint-size="100%,88px"></dc-import>
+
+<main style="display: flex; flex-direction: column; gap: 72px">
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; max-width: 900px; font-size: clamp(36px, 5.6cqi, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.02; text-wrap: balance">Your API keys stay on the server.</h1>
+<p style="margin: 0; max-width: 640px; font-size: 18px; color: #3d434d; text-wrap: pretty">A pane is code, and Dotpane treats all pane code as untrusted, including your own. This page explains what a pane can reach, where your secrets are kept and what happens on every API call.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px; padding: clamp(24px, 4cqi, 44px); border-radius: 36px; background: #1a1c1f; color: #ffffff">
+<h2 style="margin: 0; font-size: clamp(24px, 3.2cqi, 36px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">The path of one API call</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 10px">
+<sc-for list="{{path}}" as="s" hint-placeholder-count="4"><li style="display: flex; flex-direction: column; gap: 8px; padding: 20px 22px; border-radius: 24px; background: #26292e"><span style="width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #c9f24d; color: #1a1c1f; font-size: 14px; font-weight: 800">{{s.n}}</span><h3 style="margin: 0; font-size: 18px; font-weight: 700">{{s.title}}</h3><p style="margin: 0; font-size: 14.5px; color: #c9ced6">{{s.text}}</p><p style="margin: auto 0 0; padding-top: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #c9f24d; overflow-wrap: anywhere">{{s.code}}</p></li></sc-for>
+</ol>
+</section>
+
+<sc-for list="{{topics}}" as="t" hint-placeholder-count="5"><section style="display: flex; flex-wrap: wrap; gap: 20px 56px">
+<div style="flex: 1 1 280px; min-width: 0"><h2 style="margin: 0 0 8px; font-size: clamp(24px, 3.2cqi, 36px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; text-wrap: balance">{{t.title}}</h2><p style="margin: 0; color: #3d434d">{{t.lead}}</p></div>
+<ul style="flex: 2 1 480px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{t.items}}" as="i" hint-placeholder-count="4"><li style="display: flex; gap: 14px; padding: 18px 22px; border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04)"><svg viewBox="0 0 24 24" aria-hidden="true" style="flex: none; width: 22px; height: 22px; margin-top: 2px; fill: #c9f24d; stroke: #1a1c1f; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 4.5-5" style="fill: none"></path></svg><div><strong style="font-weight: 700">{{i.head}}</strong> <span style="color: #3d434d">{{i.text}}</span></div></li></sc-for>
+</ul>
+</section></sc-for>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 28px 30px; border-radius: 28px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05)">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">What Dotpane is not</h2>
+<p style="margin: 0; color: #3d434d">Dotpane is not a general-purpose proxy, VPN or anonymiser. It only makes calls for the panes of the signed-in owner, to hosts that pane's manifest lists.</p>
+<a href="SiteAup.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">Read the Acceptable Use Policy</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 28px 30px; border-radius: 28px; background: #c9f24d">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Found a problem?</h2>
+<p style="margin: 0; color: #2a3300">Email a description and the steps to reproduce it. We read every report and reply to each one.</p>
+<a href="mailto:security@dotpane.com" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">security@dotpane.com</a>
+</div>
+</section>
+
+</main>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const topic = (title, lead, items) => ({ title: title, lead: lead, items: items.map((i) => ({ head: i[0], text: i[1] })) });
+    return {
+      path: [
+        ['1', 'The pane asks', 'Pane code calls dash.fetch with a placeholder where the key should go. It never holds the key.', 'PLACEHOLDER'],
+        ['2', 'Dotpane checks', 'The host must be in the pane’s manifest and on the secret’s list of allowed hosts. If either check fails, the call is refused.', 'PROXY_SECRET_HOST_MISMATCH'],
+        ['3', 'The key is added', 'The secret is decrypted on the server for this one call and put into the request.', 'authorization: Bearer ghp_••••a1f4'],
+        ['4', 'The answer returns', 'A separate service makes the request. The response is checked for the secret’s value before it goes back to the pane.', '200 OK · 184 ms'],
+      ].map((s) => ({ n: s[0], title: s[1], text: s[2], code: s[3] === 'PLACEHOLDER' ? 'Bearer {' + '{secrets.GITHUB_TOKEN}}' : s[3] })),
+      topics: [
+        topic('Where your secrets live', 'Secrets are stored encrypted and are only ever used on the server.', [
+          ['Encrypted with AES-256-GCM.', 'The key that protects your secrets is held by a separate key service, not in the database.'],
+          ['Bound to your account.', 'The encrypted value is tied to your account and its own record. Moved anywhere else, it cannot be decrypted.'],
+          ['Never shown again.', 'After you save a secret, no page and no API returns its value, only a hint of its first and last four characters. You can replace it or delete it.'],
+          ['Kept out of logs.', 'Secret values are not written to logs, error messages or caches.'],
+        ]),
+        topic('What a pane can do', 'Each pane runs in a locked-down frame, away from your session and from other panes.', [
+          ['A sandboxed frame.', 'Panes run with scripts allowed and nothing else: no access to the page around them, no pop-ups, no form posts.'],
+          ['A separate domain.', 'Panes are served from a different domain from the app, so they cannot read your session cookie.'],
+          ['No network of its own.', 'The frame’s content policy blocks direct connections. The only way out is dash.fetch.'],
+          ['Checked messages.', 'Every message a pane sends to the app is validated, size-limited and rate-limited before anything happens.'],
+        ]),
+        topic('Rules for outbound calls', 'A call leaves Dotpane only when every rule passes.', [
+          ['Only the hosts you allow.', 'A secret is sent only to a host that is in the pane’s manifest and on the secret’s own list.'],
+          ['Public addresses only.', 'Calls to private, local or internal addresses are refused. The address is checked once and the connection goes to that address.'],
+          ['No redirects.', 'Redirects are never followed, so a response cannot send your key somewhere else.'],
+          ['Hard limits.', 'Ten seconds per call, 2 MB per response and 60 calls a minute for each account.'],
+        ]),
+        topic('Your account', 'Sign in with an emailed link. There is no password to leak.', [
+          ['Short-lived links and codes.', 'A sign-in link, and the code in the same email, work once and expire after 15 minutes. A code allows five tries per address in 15 minutes.'],
+          ['Hashed sessions.', 'Session tokens are stored as hashes, in a cookie that scripts cannot read.'],
+          ['Your data only.', 'Every request is scoped to the signed-in account. Another account’s canvases, panes and secrets do not exist as far as yours can tell.'],
+        ]),
+        topic('What we log', 'Enough to show you your usage and to find faults.', [
+          ['For each API call:', 'the time, the pane, the method, the host, the status and how long it took.'],
+          ['Not the contents.', 'Request headers and bodies are not logged. Addresses are, query string included, with the placeholder, never the secret.'],
+          ['Tested before every release.', 'Each rule on this page has automated tests, and a release does not go out unless they pass.'],
+        ]),
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

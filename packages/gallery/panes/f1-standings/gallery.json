@@ -1,0 +1,22 @@
+{
+  "order": 4606,
+  "plan": "pro",
+  "summary": "The Formula 1 drivers' championship: points, wins and the gap to the leader.",
+  "note": "API-Sports’ free plan allows 100 calls a day for each sport and may not cover the current season.",
+  "tags": ["sports", "formula-1", "motorsport", "standings", "api-sports"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks API-Sports for the drivers' standings of the season, with your key as a placeholder. That is 24 of the free plan's 100 calls a day."
+    },
+    {
+      "head": "Rank.",
+      "text": "Each driver gets a row: position, name, team, wins and points, with a bar for how close they are to the leader."
+    },
+    {
+      "head": "Explain.",
+      "text": "If your plan does not cover the season, or the day's calls are used up, the pane shows API-Sports' own message instead."
+    }
+  ]
+}

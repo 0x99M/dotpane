@@ -1,0 +1,24 @@
+{
+  "name": "Maven release history",
+  "description": "Several Maven Central artifacts side by side, with their latest versions, how long ago they came out and how many releases each had in the last year; and for the one you pick, releases per month over two years, its newest releases, license, known advisories and source link. From Google's free Open Source Insights API (deps.dev); no key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "artifacts": {
+      "type": "string[]",
+      "label": "Artifacts as group:artifact (up to 10)",
+      "default": [
+        "com.google.guava:guava",
+        "org.springframework.boot:spring-boot",
+        "com.fasterxml.jackson.core:jackson-databind",
+        "org.junit.jupiter:junit-jupiter-api",
+        "org.slf4j:slf4j-api"
+      ]
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "Count prereleases (alpha, beta, RC, milestones)",
+      "default": false
+    }
+  },
+  "network": ["api.deps.dev"]
+}

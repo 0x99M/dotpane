@@ -1,0 +1,35 @@
+<div class="pane">
+  <form id="search" class="bar" role="search">
+    <input id="q" type="search" placeholder="Search, e.g. river" aria-label="Search words" />
+    <select id="kind" aria-label="Kind of work"></select>
+    <label class="check"><input id="onview" type="checkbox" /> On view</label>
+    <select id="sort" aria-label="Sort">
+      <option value="colour">By colour</option>
+      <option value="date">By date</option>
+      <option value="score">By relevance</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+  <div class="body">
+    <div class="wallbox">
+      <p id="count" class="small"></p>
+      <ul id="wall" class="wall" aria-label="Artworks"></ul>
+    </div>
+    <aside id="detail" aria-live="polite">
+      <div class="frame"><img id="d-img" alt="" hidden /></div>
+      <h2 id="d-title">–</h2>
+      <p id="d-artist" class="small"></p>
+      <dl id="d-facts"></dl>
+      <p id="d-desc" class="desc"></p>
+      <div class="actions">
+        <button id="fav" type="button" aria-pressed="false" hidden>♡ Keep</button>
+        <a id="d-link" target="_blank" rel="noopener noreferrer" hidden>artic.edu</a>
+      </div>
+    </aside>
+  </div>
+  <section class="favs">
+    <h3 id="favs-title">Favourites</h3>
+    <ul id="favs"></ul>
+  </section>
+  <p id="msg" class="msg" hidden></p>
+</div>

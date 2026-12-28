@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <span id="title">PandaDoc board</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Waiting to sign</span
+      ><span id="waiting" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Signed, 30 days</span
+      ><span id="signed" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Median days to sign</span
+      ><span id="speed" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Expire within 7 days</span
+      ><span id="expiring" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-board" aria-selected="true">Board</button>
+    <button type="button" role="tab" id="tab-waiting" aria-selected="false">
+      Waiting · remind
+    </button>
+  </div>
+  <div id="board" class="board" data-dash-private role="tabpanel" aria-labelledby="tab-board"></div>
+  <ul
+    id="list"
+    class="list"
+    data-dash-private
+    role="tabpanel"
+    aria-labelledby="tab-waiting"
+    hidden
+  ></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

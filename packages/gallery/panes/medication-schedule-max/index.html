@@ -1,0 +1,47 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="today" aria-pressed="true">Today</button>
+      <button type="button" data-view="history" aria-pressed="false">History</button>
+      <button type="button" data-view="refills" aria-pressed="false">Refills</button>
+    </div>
+    <span id="status"></span>
+  </header>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add a medicine</h2>
+        <label for="name">Medicine</label>
+        <input id="name" data-dash-private maxlength="40" required />
+        <label for="dose">Dose, in your words</label>
+        <input id="dose" data-dash-private maxlength="40" placeholder="1 tablet with food" />
+        <label for="times">Times of day</label>
+        <input id="times" data-dash-private maxlength="60" placeholder="08:00, 20:00" required />
+        <div class="two">
+          <div>
+            <label for="per">Each time</label>
+            <input id="per" type="number" min="1" max="20" value="1" required />
+          </div>
+          <div>
+            <label for="left">Count left</label>
+            <input
+              id="left"
+              data-dash-private
+              type="number"
+              min="0"
+              max="9999"
+              placeholder="not counted"
+            />
+          </div>
+        </div>
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+      <p class="foot">Your own list. Follow your prescriber's instructions.</p>
+    </aside>
+  </div>
+</div>

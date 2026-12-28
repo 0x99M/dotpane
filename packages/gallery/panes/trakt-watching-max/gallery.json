@@ -1,0 +1,22 @@
+{
+  "order": 2005,
+  "plan": "max",
+  "extends": "trakt-watching",
+  "summary": "A Trakt user's plays per week, lifetime stats, latest plays and the next episodes of their shows.",
+  "tags": ["trakt", "movies", "tv", "watching", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Trakt what is playing and for the plays of the last 12 weeks, with your app's Client ID as a placeholder. No sign-in: the profile must be public."
+    },
+    {
+      "head": "Draw.",
+      "text": "A bar per week shows how many movies and episodes were watched, this week in lime. The latest plays are listed beside it."
+    },
+    {
+      "head": "Look ahead.",
+      "text": "Every 6 hours it reads the lifetime stats and asks for the next episode of the three shows watched last, and lists the ones on their way."
+    }
+  ]
+}

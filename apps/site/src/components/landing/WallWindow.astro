@@ -1,0 +1,110 @@
+---
+// The wall window (OQ-147, docs/design/site/WallEntryWindow.dc.html): once enough panes are
+// public, the landing page shows today's public canvas in place of its demo. The wall is a page
+// of the app (`/wall/window`), the one thing on this site that comes from another host
+// (SITE-07), and only in `live` mode (SITE-08).
+//
+// The server sends an empty, hidden box. After the page has loaded, the script below puts the
+// app's page in it, out of sight, and waits to be told that a wall is there and running. Until
+// then, and for good if the app never says so, the demo stays: too few public panes, the app
+// unreachable, an older app, a visitor who asked for reduced motion (panes are other people's
+// code and may move) or one without JavaScript. Nothing is ever read from the frame but that one
+// message, checked for where it came from.
+import { WALL_WINDOW_FRAME } from '../../lib/site.ts';
+---
+
+<div
+  class="ww"
+  data-wall-window
+  data-src={WALL_WINDOW_FRAME.src}
+  data-origin={WALL_WINDOW_FRAME.origin}
+  data-message={WALL_WINDOW_FRAME.message}
+  data-min-height={WALL_WINDOW_FRAME.minHeight}
+  data-max-height={WALL_WINDOW_FRAME.maxHeight}
+>
+</div>
+
+<style>
+  /* Out of sight but laid out, at the demo's own size: the app's page needs a real width to draw
+     the wall, and its panes have to run before it is shown. */
+  .ww {
+    position: absolute;
+    inset: 0;
+    visibility: hidden;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .ww :global(iframe) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 28px;
+    background: var(--page);
+  }
+  /* Shown: in the demo's place, in the demo's frame. */
+  .ww[data-wall-window='shown'] {
+    position: static;
+    visibility: visible;
+    pointer-events: auto;
+    padding: 10px;
+    border-radius: 36px;
+    background: rgb(var(--card-rgb) / 0.55);
+    box-shadow:
+      0 2px 6px rgb(var(--shadow-rgb) / 0.04),
+      0 40px 100px rgb(var(--shadow-rgb) / 0.14);
+  }
+</style>
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-wall-window]');
+  const demo = box?.parentElement?.querySelector<HTMLElement>('[data-demo]') ?? null;
+
+  function start(box: HTMLElement, demo: HTMLElement): void {
+    const { src, origin, message } = box.dataset;
+    const min = Number(box.dataset['minHeight']);
+    const max = Number(box.dataset['maxHeight']);
+    if (src === undefined || origin === undefined || message === undefined) return;
+
+    const frame = document.createElement('iframe');
+    frame.title = 'Today’s public canvas, from the Dotpane app';
+    // The app's page may run its script and keep its own origin (it asks its own api), and a
+    // click in it may take the whole tab to the public canvas. Nothing else: no forms, no new
+    // windows, no moving this tab without a click.
+    frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-top-navigation-by-user-activation');
+    frame.referrerPolicy = 'no-referrer';
+    frame.setAttribute('scrolling', 'no');
+    frame.src = src;
+
+    window.addEventListener('message', (event: MessageEvent<unknown>) => {
+      // Only the app's page in this frame is heard, and only this one message of it.
+      if (event.origin !== origin || event.source !== frame.contentWindow) return;
+      const data = event.data;
+      if (typeof data !== 'object' || data === null) return;
+      const { type, show, height } = data as Record<string, unknown>;
+      if (type !== message || show !== true) return;
+      if (typeof height !== 'number' || !Number.isFinite(height) || height < min || height > max) return;
+      if (box.dataset['wallWindow'] !== 'shown') {
+        // A visitor who has scrolled past the demo, or taken it over, keeps the page as it is.
+        const state = demo.dataset['demoState'];
+        if (demo.getBoundingClientRect().bottom < 0 || state === 'visitor' || state === 'paused') return;
+        box.dataset['wallWindow'] = 'shown';
+        demo.hidden = true;
+      }
+      frame.style.height = `${String(Math.round(height))}px`;
+    });
+    box.append(frame);
+  }
+
+  if (box !== null && demo !== null && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (document.readyState === 'complete') start(box, demo);
+    else
+      window.addEventListener(
+        'load',
+        () => {
+          start(box, demo);
+        },
+        { once: true },
+      );
+  }
+</script>

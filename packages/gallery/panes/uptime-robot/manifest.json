@@ -1,0 +1,14 @@
+{
+  "name": "UptimeRobot monitors",
+  "description": "Your UptimeRobot monitors and whether each is up, down or paused, with the ones that are down first.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "UPTIMEROBOT_KEY": {
+      "label": "UptimeRobot read-only API key",
+      "hosts": ["api.uptimerobot.com"],
+      "required": true,
+      "in": "body"
+    }
+  },
+  "network": ["api.uptimerobot.com"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Typing trainer",
+  "description": "Typing practice with timed, word-count and passage tests, optional punctuation, a chart of your last 30 runs, a keyboard heat map of your accuracy on every key, and drills built from your weakest keys. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "mode": {
+      "type": "select",
+      "label": "Test to open with",
+      "options": ["Timed 30 s", "Timed 60 s", "25 words", "50 words", "Passage"],
+      "default": "Timed 30 s"
+    }
+  },
+  "network": []
+}

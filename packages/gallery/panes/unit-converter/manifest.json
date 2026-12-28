@@ -1,0 +1,14 @@
+{
+  "name": "Unit converter",
+  "description": "Converts length, weight, temperature and volume as you type. Runs in the pane; nothing is sent or saved.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Category to open with",
+      "options": ["Length", "Weight", "Temperature", "Volume"],
+      "default": "Length"
+    }
+  },
+  "network": []
+}

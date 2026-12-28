@@ -1,0 +1,42 @@
+<div class="pane">
+  <header>
+    <span>Stripe revenue</span>
+    <span id="mode"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="mrr" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Active subscriptions</span
+      ><span id="active" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">New this month</span
+      ><span id="new" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Cancelled this month</span
+      ><span id="lost" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="split">
+    <section>
+      <h3 id="chart-title">Revenue, last 12 months</h3>
+      <svg
+        id="chart"
+        data-dash-private
+        class="chart"
+        viewBox="0 0 360 120"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Loading"
+      ></svg>
+    </section>
+    <section>
+      <h3 id="failed-title">Failed payments this month</h3>
+      <ol id="failed" class="list"></ol>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

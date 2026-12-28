@@ -1,0 +1,58 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="table">Table</button>
+      <button type="button" role="tab" data-tab="paste">Paste</button>
+      <button type="button" role="tab" data-tab="export">Export</button>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </header>
+  <section data-panel="table" class="panel">
+    <div class="bar">
+      <button id="add-row" type="button" class="quiet">+ Row</button>
+      <button id="add-col" type="button" class="quiet">+ Column</button>
+      <button id="transpose" type="button" class="quiet" title="Swap rows and columns">
+        Transpose
+      </button>
+      <button id="undo" type="button" class="quiet">Undo</button>
+      <button id="clear" type="button" class="quiet">Clear</button>
+    </div>
+    <div class="grid-wrap">
+      <table id="grid" class="grid" data-dash-private aria-label="Table cells"></table>
+    </div>
+    <pre id="preview" class="out small" aria-label="Markdown preview"></pre>
+  </section>
+  <section data-panel="paste" class="panel">
+    <textarea
+      id="paste"
+      spellcheck="false"
+      aria-label="Table to import"
+      placeholder="Paste CSV, TSV (from a spreadsheet) or a Markdown table"
+    ></textarea>
+    <div class="bar">
+      <select id="kind" aria-label="Format">
+        <option value="auto">Detect format</option>
+        <option value="csv">CSV</option>
+        <option value="tsv">TSV</option>
+        <option value="md">Markdown</option>
+      </select>
+      <label class="check"
+        ><input id="has-header" type="checkbox" checked /> First row is the header</label
+      >
+      <button id="import" type="button" class="primary">Import</button>
+    </div>
+    <p id="found" class="note" aria-live="polite"></p>
+  </section>
+  <section data-panel="export" class="panel">
+    <div class="bar">
+      <select id="format" aria-label="Export as">
+        <option>Markdown</option>
+        <option>Markdown (compact)</option>
+        <option>HTML</option>
+        <option>CSV</option>
+      </select>
+      <button id="copy" type="button" class="primary">Copy</button>
+    </div>
+    <pre id="out" class="out" data-dash-private aria-label="Exported table"></pre>
+  </section>
+</div>

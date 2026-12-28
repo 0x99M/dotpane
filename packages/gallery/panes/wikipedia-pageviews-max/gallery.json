@@ -1,0 +1,26 @@
+{
+  "order": 4321,
+  "plan": "max",
+  "extends": "wikipedia-pageviews",
+  "summary": "Compare reads of up to five Wikipedia articles over up to two years, and see the most read articles.",
+  "tags": ["research", "wikipedia", "analytics", "chart", "compare"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the Wikimedia pageviews API for each article's views by people, one call per article: daily for 30 or 90 days, monthly for one or two years. No key is needed."
+    },
+    {
+      "head": "Compare.",
+      "text": "Lines share one chart, on a linear or log scale for articles of very different sizes. The table gives each article's total, daily average, busiest day or month and share of the views."
+    },
+    {
+      "head": "Edit.",
+      "text": "Add or remove articles right in the pane; your list is kept in the pane's storage until you change the settings."
+    },
+    {
+      "head": "Discover.",
+      "text": "The Most read tab lists the top articles of the latest full day, from one more call, and adds any of them to the comparison with one click."
+    }
+  ]
+}

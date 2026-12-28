@@ -1,0 +1,196 @@
+{
+  "responses": [
+    {
+      "match": ["api.weather.gov/alerts/active", "area=TX"],
+      "json": {
+        "@context": [
+          "https://geojson.org/geojson-ld/geojson-context.jsonld",
+          {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+          }
+        ],
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e98fa667dbddb33c715d8cc82aefe3f3184d0bd2.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e98fa667dbddb33c715d8cc82aefe3f3184d0bd2.001.1",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.e98fa667dbddb33c715d8cc82aefe3f3184d0bd2.001.1",
+              "areaDesc": "McMullen, TX",
+              "sent": "__AGO_8h__",
+              "effective": "__AGO_8h__",
+              "onset": "__AGO_8h__",
+              "expires": "__IN_7h__",
+              "ends": "__IN_42h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Severe",
+              "certainty": "Observed",
+              "urgency": "Immediate",
+              "event": "Flood Warning",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Corpus Christi TX",
+              "headline": "Flood Warning issued by NWS Corpus Christi TX",
+              "description": "...The Flood Warning continues for the following rivers in Texas...\n\nNueces River Near Tilden affecting McMullen County.\n\nFor the Nueces River...including Cotulla, Tilden, Three Rivers,\nMathis, Bluntzer, Calallen...Moderate flooding is forecast.\n\n* WHAT...Moderate flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Nueces River near Tilden.\n\n* WHEN...Until Tuesday evening.\n\n* IMPACTS...At 16.0 feet, Moderate lowland flooding occurs. Hunting\ncabins, oil field tanks and pumps are affected, and livestock\nbecome isolated.\n\n* ADDITIONAL DETAILS...\n- At 6:30 PM CST Sunday the stage was 16.4 feet.\n- Bankfull stage is 11.0 feet.\n- Forecast...The river is nearing its crest of 16.4 feet. It will\nthen fall below flood stage Tuesday morning.\n- Flood stage is 14.0 feet.\n- http://www.weather.gov/safety/flood",
+              "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nCaution is urged when walking near riverbanks.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov/crp.",
+              "response": "Avoid"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c61ba522289be80c2a6d99375595cb9f68206b5e.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c61ba522289be80c2a6d99375595cb9f68206b5e.001.1",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.c61ba522289be80c2a6d99375595cb9f68206b5e.001.1",
+              "areaDesc": "Cameron, TX",
+              "sent": "__AGO_1h__",
+              "effective": "__AGO_1h__",
+              "onset": "__AGO_1h__",
+              "expires": "__IN_1h__",
+              "ends": "__IN_1h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Minor",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Flood Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Brownsville TX",
+              "headline": "Flood Advisory issued by NWS Brownsville TX",
+              "description": "* WHAT...Flooding caused by excessive rainfall continues.\n\n* WHERE...Central Cameron County in deep south Texas...\n\n* WHEN...Until 1100 PM CST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\n\n* ADDITIONAL DETAILS...\n- At 931 PM CST, Doppler radar indicated heavy rain due to\nthunderstorms. Minor flooding is ongoing or expected to begin\nshortly in the advisory area. Between 0.5 and 2 inches of rain\nhave fallen.\n- Additional rainfall amounts up to 0.5 inches are expected over\nthe area. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nLaureles, Holly Beach, Palmer Laasko Elementary, Library Memorial\nMiddle School, Bayview and La Tina.\n- http://www.weather.gov/safety/flood",
+              "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+              "response": "Avoid"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4567150d757e47a77ad792e9e4281576c9679d0.001.2",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4567150d757e47a77ad792e9e4281576c9679d0.001.2",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.c4567150d757e47a77ad792e9e4281576c9679d0.001.2",
+              "areaDesc": "Matagorda Islands; Brazoria Islands; Galveston Island; Bolivar Peninsula",
+              "sent": "__AGO_11h__",
+              "effective": "__AGO_11h__",
+              "onset": "__AGO_11h__",
+              "expires": "__IN_4h__",
+              "ends": "__IN_9h__",
+              "status": "Actual",
+              "messageType": "Alert",
+              "category": "Met",
+              "severity": "Minor",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Coastal Flood Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Houston/Galveston TX",
+              "headline": "Coastal Flood Advisory issued by NWS Houston/Galveston TX",
+              "description": "* WHAT...Minor coastal flooding and high risk of rip currents.\n\n* WHERE...Gulf-facing beaches, including the Matagorda\nPeninsula, Brazoria County beaches, Galveston Island and the\nBolivar Peninsula.\n\n* WHEN...Until noon CST Monday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only isolated\nroad closures expected. Minor coastal flooding is expected along\nthe low lying areas from the Bolivar Peninsula to Surfside\naround high tide times today into Monday.",
+              "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.",
+              "response": "Monitor"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.857dcd9f40e5723d42e33270cd8808a4ac4cf6be.001.2",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.857dcd9f40e5723d42e33270cd8808a4ac4cf6be.001.2",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.857dcd9f40e5723d42e33270cd8808a4ac4cf6be.001.2",
+              "areaDesc": "Aransas Islands; Kleberg Islands; Nueces Islands; Calhoun Islands",
+              "sent": "__AGO_14h__",
+              "effective": "__AGO_14h__",
+              "onset": "__AGO_14h__",
+              "expires": "__IN_6h__",
+              "ends": "__IN_15h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Moderate",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Rip Current Statement",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Corpus Christi TX",
+              "headline": "Rip Current Statement issued by NWS Corpus Christi TX",
+              "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding.\nFor the High Rip Current Risk, dangerous rip currents expected.\n\n* WHERE...Aransas Islands, Kleberg Islands, Nueces Islands and\nCalhoun Islands Counties.\n\n* WHEN...For the Coastal Flood Advisory, until 9 AM CST Monday.\nFor the High Rip Current Risk, from 6 PM CST this evening\nthrough Monday afternoon.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected. Rip currents can sweep even\nthe most experienced swimmers away from shore into deeper\nwater. These rip currents can become life-threatening to\nanyone entering the surf.",
+              "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwim near a lifeguard. If caught in a rip current, relax and\nfloat. Don't swim against the current. If able, swim in a\ndirection following the shoreline. If unable to escape, face the\nshore and call or wave for help.",
+              "response": "Avoid"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.387c993230d7c26f9a21e0ad789a36ca7e38a9a5.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.387c993230d7c26f9a21e0ad789a36ca7e38a9a5.001.1",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.387c993230d7c26f9a21e0ad789a36ca7e38a9a5.001.1",
+              "areaDesc": "Chambers; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matagorda; Coastal Brazoria; Coastal Galveston",
+              "sent": "__AGO_16h__",
+              "effective": "__AGO_16h__",
+              "onset": "__AGO_16h__",
+              "expires": "__IN_4h__",
+              "ends": "__IN_9h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Moderate",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Wind Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Houston/Galveston TX",
+              "headline": "Wind Advisory issued by NWS Houston/Galveston TX",
+              "description": "* WHAT...East to northeast winds 20 to 25 mph with gusts up to 35 mph\nexpected.\n\n* WHERE...Coastal Jackson, Inland Jackson, Chambers, Coastal\nBrazoria, Coastal Galveston, Coastal Harris, Coastal Matagorda,\nInland Brazoria, Inland Galveston, and Inland Matagorda Counties.\n\n* WHEN...Until noon CST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+              "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+              "response": "Execute"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bedeb93d250cb048c128aed0ffba5eacebe1361.001.2",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bedeb93d250cb048c128aed0ffba5eacebe1361.001.2",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.3bedeb93d250cb048c128aed0ffba5eacebe1361.001.2",
+              "areaDesc": "Kenedy Island; Willacy Island; Cameron Island",
+              "sent": "__AGO_25h__",
+              "effective": "__AGO_25h__",
+              "onset": "__AGO_25h__",
+              "expires": "__IN_3h__",
+              "ends": "__IN_27h__",
+              "status": "Actual",
+              "messageType": "Alert",
+              "category": "Met",
+              "severity": "Minor",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "High Surf Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Brownsville TX",
+              "headline": "High Surf Advisory issued by NWS Brownsville TX",
+              "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding\nexpected. For the High Surf Advisory, large breaking waves of\n3 to 8 feet expected in the surf zone. For the High Rip\nCurrent Risk, dangerous rip currents expected.\n\n* WHERE...Kenedy Island, Willacy Island and Cameron Island\nCounties.\n\n* WHEN...For the Coastal Flood Advisory, from 6 PM this evening\nto 6 AM CST Tuesday. For the High Rip Current Risk, from this\nevening through late Monday night.\n\n* IMPACTS...Nuisance flooding is expected, with water reaching\nor pushing into the dunes on South Padre Island. Vehicles,\nexcept those with four wheel drive and high wheel bases, will\nbe unable to be driven on the beach. This includes locations\nnorth of Public Beach Access #3. Minor to moderate beach\nerosion is expected. Dangerous swimming and surfing conditions\nand localized beach erosion. Rip currents can sweep even the\nbest swimmers away from shore into deeper water.\n\n* ADDITIONAL DETAILS...Max inundation is expected near high tide\nat 1115 PM tonight and again at 1122 PM Monday night.",
+              "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nInexperienced swimmers should remain out of the water due to\ndangerous surf conditions.\n\nSwim near a lifeguard. If caught in a rip current, relax and\nfloat. Don't swim against the current. If able, swim in a\ndirection following the shoreline. If unable to escape, face the\nshore and call or wave for help.",
+              "response": "Avoid"
+            }
+          }
+        ],
+        "title": "Current watches, warnings, and advisories for Texas",
+        "updated": "__AGO_5m__"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Focus log",
+  "description": "A pomodoro timer with a task name per session, a long break after every 4th, a log of your sessions and a chart of focus hours for the last 7 days, kept in pane storage.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "focusMinutes": {
+      "type": "number",
+      "label": "Focus minutes",
+      "default": 25,
+      "min": 1,
+      "max": 180
+    },
+    "breakMinutes": {
+      "type": "number",
+      "label": "Break minutes",
+      "default": 5,
+      "min": 1,
+      "max": 60
+    },
+    "longBreakMinutes": {
+      "type": "number",
+      "label": "Long break minutes",
+      "default": 15,
+      "min": 1,
+      "max": 120
+    },
+    "longBreakEvery": {
+      "type": "number",
+      "label": "Long break after this many sessions",
+      "default": 4,
+      "min": 2,
+      "max": 12
+    },
+    "dailyGoalHours": {
+      "type": "number",
+      "label": "Daily focus goal in hours",
+      "default": 4,
+      "min": 0.5,
+      "max": 16
+    },
+    "autoStart": {
+      "type": "boolean",
+      "label": "Start the next phase on its own",
+      "default": false
+    }
+  }
+}

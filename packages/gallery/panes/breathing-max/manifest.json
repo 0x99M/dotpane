@@ -1,0 +1,21 @@
+{
+  "name": "Breathing coach",
+  "description": "Guided breathing in several patterns (box, 4-7-8, coherent, calm, triangle or your own), timed sessions, and a log of your practice with minutes per day and a streak, kept in pane storage.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "pattern": {
+      "type": "select",
+      "label": "Pattern to open with",
+      "options": ["Box 4-4-4-4", "Relax 4-7-8", "Coherent 5.5-5.5", "Calm 4-6", "Triangle 4-4-4"],
+      "default": "Box 4-4-4-4"
+    },
+    "minutes": {
+      "type": "number",
+      "label": "Session length in minutes (0 for no limit)",
+      "default": 3,
+      "min": 0,
+      "max": 60
+    }
+  },
+  "network": []
+}

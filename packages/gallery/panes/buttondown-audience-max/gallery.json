@@ -1,0 +1,22 @@
+{
+  "order": 613,
+  "plan": "max",
+  "extends": "buttondown-audience",
+  "summary": "Buttondown sign-ups per day and open and click rates for your last 12 emails.",
+  "tags": ["buttondown", "newsletter", "email", "audience", "growth"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 30 minutes the pane asks Buttondown's API for your regular subscribers and reads the ones who joined in the last 30 days, with your API key as a placeholder."
+    },
+    {
+      "head": "Growth.",
+      "text": "Each day's sign-ups become a bar; today's is lime."
+    },
+    {
+      "head": "Emails.",
+      "text": "One call reads your last 12 sent emails with their analytics; open and click rates (unique opens and clicks over deliveries) are drawn side by side and averaged at the top."
+    }
+  ]
+}

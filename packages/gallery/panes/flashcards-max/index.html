@@ -1,0 +1,60 @@
+<div class="pane" id="pane">
+  <div class="head">
+    <select data-dash-private id="deck" aria-label="Deck"></select>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="study">Study</button>
+      <button type="button" role="tab" data-tab="cards">Cards</button>
+      <button type="button" role="tab" data-tab="stats">Stats</button>
+    </div>
+    <span id="due" class="due"></span>
+  </div>
+
+  <section data-panel="study" class="panel">
+    <button id="card" type="button" class="card" aria-live="polite">
+      <small id="side">Question</small>
+      <span id="front" class="front" data-dash-private></span>
+      <span id="back" class="back" data-dash-private></span>
+    </button>
+    <div id="grades" class="grades">
+      <button type="button" data-grade="0" class="again">Again<small></small></button>
+      <button type="button" data-grade="1">Hard<small></small></button>
+      <button type="button" data-grade="2" class="good">Good<small></small></button>
+      <button type="button" data-grade="3">Easy<small></small></button>
+    </div>
+    <button id="flip" type="button" class="primary wide">Show answer</button>
+  </section>
+
+  <section data-panel="cards" class="panel">
+    <div class="row">
+      <input id="deck-name" type="text" maxlength="40" aria-label="Deck name" />
+      <button id="new-deck" type="button" class="quiet">New deck</button>
+      <button id="del-deck" type="button" class="quiet">Delete deck</button>
+    </div>
+    <form id="add" class="row">
+      <input id="add-front" type="text" maxlength="200" placeholder="Front" aria-label="Front" />
+      <input id="add-back" type="text" maxlength="200" placeholder="Back" aria-label="Back" />
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ul id="list" class="list" data-dash-private></ul>
+    <details>
+      <summary>Import or export as lines</summary>
+      <textarea
+        id="lines"
+        spellcheck="false"
+        placeholder="front | back, one card a line"
+        aria-label="Cards as lines"
+      ></textarea>
+      <div class="row">
+        <button id="import" type="button" class="primary">Add these lines</button>
+        <button id="export" type="button" class="quiet">Show this deck as lines</button>
+        <span id="io-note" class="note" aria-live="polite"></span>
+      </div>
+    </details>
+  </section>
+
+  <section data-panel="stats" class="panel">
+    <dl id="tiles" class="tiles"></dl>
+    <h3>Reviews, last 14 days (all decks)</h3>
+    <svg id="chart" viewBox="0 0 420 120" role="img" aria-label="Reviews per day"></svg>
+  </section>
+</div>

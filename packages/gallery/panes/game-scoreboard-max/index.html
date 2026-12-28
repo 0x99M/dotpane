@@ -1,0 +1,33 @@
+<div class="pane">
+  <div class="bar">
+    <select data-dash-private id="game" aria-label="Game"></select>
+    <button id="new" type="button">New game</button>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button id="tab-sheet" role="tab" type="button" aria-controls="view">Sheet</button>
+      <button id="tab-race" role="tab" type="button" aria-controls="view">Race</button>
+      <button id="tab-stats" role="tab" type="button" aria-controls="view">Stats</button>
+    </div>
+  </div>
+  <form id="setup" class="setup" hidden>
+    <label class="wide">Game name <input id="setup-name" type="text" maxlength="40" /></label>
+    <fieldset class="wide">
+      <legend>Who plays</legend>
+      <div id="setup-players" class="picks"></div>
+      <input
+        id="setup-extra"
+        type="text"
+        maxlength="60"
+        placeholder="New players, comma separated"
+        aria-label="New players"
+      />
+    </fieldset>
+    <label>Target score <input id="setup-target" type="number" min="0" step="1" value="0" /></label>
+    <label class="check"><input id="setup-low" type="checkbox" /> Lowest total wins</label>
+    <div class="actions wide">
+      <button type="submit" class="primary">Start game</button>
+      <button id="setup-cancel" type="button" class="quiet">Cancel</button>
+    </div>
+    <p id="setup-error" class="error wide" hidden></p>
+  </form>
+  <div id="view" role="tabpanel" data-dash-private></div>
+</div>

@@ -1,0 +1,31 @@
+{
+  "name": "Deal checker",
+  "description": "A basket of items, each with its own discount, checked against up to six shop offers: a % off, an amount off over a minimum spend, or buy N get M free. See which offer is cheapest, with shipping and tax, and how much more to spend to unlock one. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

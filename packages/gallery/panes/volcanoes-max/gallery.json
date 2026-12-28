@@ -1,0 +1,22 @@
+{
+  "order": 4403,
+  "plan": "max",
+  "extends": "volcanoes",
+  "summary": "All monitored US volcanoes on a map by colour code, with the latest observatory notices and synopses.",
+  "tags": ["volcanoes", "usgs", "science", "earth", "alerts", "map"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the USGS for the current level of every monitored volcano and the newest notices. Their positions come from the USGS volcano list, fetched once. No key is needed."
+    },
+    {
+      "head": "Map.",
+      "text": "Each volcano is a dot from the Mariana Islands to Yellowstone, coloured green, yellow, orange or red. Volcanoes above normal are bigger and named."
+    },
+    {
+      "head": "Read.",
+      "text": "The Notices tab lists daily, weekly and aviation notices with their synopsis. Pick a volcano on the map or in the Volcanoes tab to see only its notices."
+    }
+  ]
+}

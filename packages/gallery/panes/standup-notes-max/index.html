@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <button id="prev" type="button" class="nav" aria-label="Previous day">‹</button>
+    <strong id="day">Today</strong>
+    <button id="next" type="button" class="nav" aria-label="Next day">›</button>
+    <button id="to-today" type="button" hidden>Today</button>
+    <span id="summary" data-dash-private></span>
+    <button id="copy" type="button" class="primary">Copy as text</button>
+  </header>
+  <div class="copy" id="copy-box" hidden>
+    <div class="copy-head">
+      <span id="copy-msg"></span>
+      <button id="copy-close" type="button">Close</button>
+    </div>
+    <label class="sr" for="copy-text">Standup as text</label>
+    <textarea id="copy-text" data-dash-private readonly></textarea>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Show"></div>
+  <div class="body">
+    <section class="main" id="main" data-dash-private aria-live="off"></section>
+    <aside class="history">
+      <h2>History</h2>
+      <ul id="history" data-dash-private></ul>
+      <p id="no-history" class="muted">Earlier standups show here.</p>
+    </aside>
+  </div>
+</div>

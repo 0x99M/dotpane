@@ -1,0 +1,26 @@
+{
+  "order": 3921,
+  "plan": "max",
+  "extends": "fuel-log",
+  "summary": "Fuel logs for several vehicles: consumption and spending charts, cost per km and a CSV.",
+  "tags": ["money", "car", "fuel", "log", "mpg", "driving", "charts", "csv"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Pick a vehicle or add one, then log each fill-up with its date, odometer, fuel and price. Untick Full tank for a top-up: it is counted with the next full tank."
+    },
+    {
+      "head": "Consumption.",
+      "text": "Each full tank gives a reading in L/100 km or mpg. A chart shows the last 40 against your average, with the best and worst tank."
+    },
+    {
+      "head": "Spending.",
+      "text": "Bars show what you spent on fuel in each of the last 12 months. Cards show cost per km or mile, this month's spend and your average price per litre or gallon."
+    },
+    {
+      "head": "Compare.",
+      "text": "All vehicles lists distance, cost and consumption side by side. The CSV link shows a vehicle's log as text to copy. Everything is kept in dash.storage."
+    }
+  ]
+}

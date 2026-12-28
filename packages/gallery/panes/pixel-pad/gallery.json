@@ -1,0 +1,20 @@
+{
+  "order": 11,
+  "summary": "A small drawing grid with four inks.",
+  "tags": ["fun", "drawing"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "When it starts, the pane reads the drawing from dash.storage: one string with a character for each cell."
+    },
+    {
+      "head": "Draw.",
+      "text": "A drag paints the chosen ink, or erases when it starts on a cell of that ink; the arrow keys and Space do the same."
+    },
+    {
+      "head": "Save.",
+      "text": "The drawing is saved one second after the last change, so a long stroke is a single write."
+    }
+  ]
+}

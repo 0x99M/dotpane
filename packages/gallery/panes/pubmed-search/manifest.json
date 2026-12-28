@@ -1,0 +1,13 @@
+{
+  "name": "PubMed search",
+  "description": "The newest PubMed records for a search, with journal, date and first authors, from NCBI's free E-utilities. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "query": {
+      "type": "string",
+      "label": "PubMed search (any PubMed query)",
+      "default": "CRISPR gene therapy"
+    }
+  },
+  "network": ["eutils.ncbi.nlm.nih.gov"]
+}

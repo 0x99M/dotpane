@@ -1,0 +1,26 @@
+{
+  "order": 4311,
+  "plan": "max",
+  "extends": "exoplanets",
+  "summary": "Exoplanet discoveries by year and method, the newest finds, temperate small planets and nearby worlds.",
+  "tags": ["science", "space", "astronomy", "exoplanets", "nasa", "chart"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane sends four small ADQL queries to the NASA Exoplanet Archive's free TAP service: counts by year and method, recent discoveries, temperate small planets and planets within 10 parsecs. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "Stacked bars show how many planets each method found every year. Choose a method in the legend to pick it out in the chart and the lists."
+    },
+    {
+      "head": "Browse.",
+      "text": "Tabs list the newest planets, small planets with an equilibrium temperature between 175 and 320 K, and the planets of the nearest stars, with size, mass, orbit, temperature and distance."
+    },
+    {
+      "head": "Read more.",
+      "text": "Choose a planet and Dotpane offers to open its system's overview page on the archive."
+    }
+  ]
+}

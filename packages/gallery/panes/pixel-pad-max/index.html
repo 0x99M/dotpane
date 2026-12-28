@@ -1,0 +1,39 @@
+<div class="pane">
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Tool">
+      <button type="button" data-tool="pen" aria-pressed="true">Pen</button>
+      <button type="button" data-tool="fill" aria-pressed="false">Fill</button>
+      <button type="button" data-tool="erase" aria-pressed="false">Eraser</button>
+    </div>
+    <button id="mirror" type="button" aria-pressed="false">Mirror</button>
+    <button id="undo" type="button" disabled>Undo</button>
+    <button id="redo" type="button" disabled>Redo</button>
+    <label class="size">
+      Grid
+      <select id="size">
+        <option value="16">16 × 16</option>
+        <option value="24">24 × 24</option>
+        <option value="32">32 × 32</option>
+      </select>
+    </label>
+    <button id="clear" type="button">Clear</button>
+  </div>
+  <div class="main">
+    <div id="stage" class="stage">
+      <div
+        id="grid"
+        class="grid"
+        role="group"
+        tabindex="0"
+        aria-roledescription="drawing grid"
+        aria-label="Drawing grid. Draw with a pointer, or use the arrow keys and Space."
+      ></div>
+    </div>
+    <div id="palette" class="palette" role="group" aria-label="Colour"></div>
+  </div>
+  <div class="pages">
+    <div id="drawings" class="drawings" role="group" aria-label="Drawings"></div>
+    <button id="add" type="button">New</button>
+    <button id="remove" type="button">Delete</button>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+{
+  "order": 4926,
+  "plan": "max",
+  "extends": "search-console-clicks",
+  "summary": "A site's Google Search numbers against the period before, with a table of queries, pages, countries or devices.",
+  "note": "Needs a Google Cloud service account with the Search Console API on. Add its email as a user of the property in Search Console and store its JSON key file as the key. Google gets a token made from the file, never the file.",
+  "tags": ["google", "search-console", "seo", "analytics", "tables"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Sign.",
+      "text": "On Dotpane's server, your service account's key file signs a request for a read-only Search Console token that lasts an hour. The file never leaves Dotpane and never reaches the pane."
+    },
+    {
+      "head": "Compare.",
+      "text": "Every hour the pane asks for the period's totals and for the same number of days before it, and shows each number with how much clicks and impressions changed."
+    },
+    {
+      "head": "Explore.",
+      "text": "Tabs switch the table between queries, pages, countries and devices: the top 25 by clicks, each with impressions, click rate and average position. A tab is asked for when you open it."
+    }
+  ]
+}

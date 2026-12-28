@@ -1,0 +1,20 @@
+{
+  "name": "Cloudflare Pages",
+  "description": "The Cloudflare Pages projects of an account with their latest deployment: live, building or failed, production or preview, with branch, commit message and domain.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "account": {
+      "type": "string",
+      "label": "Account ID (empty: your first account)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CLOUDFLARE_TOKEN": {
+      "label": "Cloudflare API token with Cloudflare Pages Read",
+      "hosts": ["api.cloudflare.com"],
+      "required": true
+    }
+  },
+  "network": ["api.cloudflare.com"]
+}

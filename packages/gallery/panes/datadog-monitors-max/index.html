@@ -1,0 +1,17 @@
+<div class="pane">
+  <header>
+    <strong>Datadog alerts</strong>
+    <span id="summary"></span>
+  </header>
+  <div role="group" id="counts" class="counts" aria-label="Monitors by state"></div>
+  <div role="group" id="tags" class="tagbar" aria-label="Filter by tag"></div>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="monitors" aria-selected="true">Monitors</button>
+    <button id="events-tab" type="button" role="tab" data-tab="events" aria-selected="false">
+      Events, 24 h
+    </button>
+  </div>
+  <ul id="list" class="list" role="tabpanel"></ul>
+  <p id="note" class="msg" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

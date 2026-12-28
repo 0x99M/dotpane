@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <span>Lemon Squeezy · last 30 days</span>
+    <span id="mode"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Revenue</span><span id="revenue" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Orders</span><span id="orders" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Refunds</span><span id="refunds" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Active subscriptions</span
+      ><span id="subs" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="split">
+    <section>
+      <h3 id="chart-title">Revenue per day</h3>
+      <svg
+        id="chart"
+        data-dash-private
+        class="chart"
+        viewBox="0 0 300 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Loading"
+      ></svg>
+    </section>
+    <section>
+      <h3>Top products</h3>
+      <ol id="products" class="bars"></ol>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

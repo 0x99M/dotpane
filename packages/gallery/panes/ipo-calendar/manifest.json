@@ -1,0 +1,17 @@
+{
+  "name": "IPO calendar",
+  "description": "Upcoming US IPOs by date: company, symbol, exchange, price range, shares offered and deal size, with expected, priced and filed ones marked. From Finnhub with your free API key.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "days": { "type": "number", "label": "Days ahead", "default": 30, "min": 7, "max": 90 },
+    "showWithdrawn": { "type": "boolean", "label": "Show withdrawn IPOs", "default": false }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

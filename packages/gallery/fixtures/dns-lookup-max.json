@@ -1,0 +1,343 @@
+{
+  "storage": {
+    "snapshots": {
+      "wikipedia.org": {
+        "sig": {
+          "MX": "10 mx-old.example.org."
+        },
+        "changes": {}
+      }
+    }
+  },
+  "responses": [
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=_dmarc.wikipedia.org&type=TXT"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "_dmarc.wikipedia.org",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "_dmarc.wikipedia.org",
+            "type": 16,
+            "TTL": 585,
+            "data": "\"v=DMARC1; p=reject; rua=mailto:dmarc-rua@wikimedia.org;\""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=A"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 1
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 1,
+            "TTL": 81,
+            "data": "185.15.59.224"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=AAAA"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 28
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 28,
+            "TTL": 164,
+            "data": "2a02:ec80:300:ed1a::1"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=CNAME"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 5
+          }
+        ],
+        "Authority": [
+          {
+            "name": "wikipedia.org",
+            "type": 6,
+            "TTL": 3585,
+            "data": "ns0.wikimedia.org. hostmaster.wikimedia.org. 2026102315 43200 7200 1209600 3600"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=MX"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 15
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 15,
+            "TTL": 285,
+            "data": "10 mx-in1001.wikimedia.org."
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 15,
+            "TTL": 285,
+            "data": "10 mx-in2001.wikimedia.org."
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=NS"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 2
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 2,
+            "TTL": 172785,
+            "data": "ns0.wikimedia.org."
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 2,
+            "TTL": 172785,
+            "data": "ns1.wikimedia.org."
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 2,
+            "TTL": 172785,
+            "data": "ns2.wikimedia.org."
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=TXT"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 16,
+            "TTL": 600,
+            "data": "\"yandex-verification=example-site-check-0000\""
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 16,
+            "TTL": 600,
+            "data": "\"v=spf1 include:_cidrs.wikimedia.org ~all\""
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 16,
+            "TTL": 600,
+            "data": "\"google-site-verification=example-site-check-0000\""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=CAA"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 257
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 257,
+            "TTL": 585,
+            "data": "0 iodef \"mailto:dns-admin@wikimedia.org\""
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 257,
+            "TTL": 585,
+            "data": "0 issue \"letsencrypt.org\""
+          },
+          {
+            "name": "wikipedia.org",
+            "type": 257,
+            "TTL": 585,
+            "data": "0 issue \"pki.goog\""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=wikipedia.org&type=SOA"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "wikipedia.org",
+            "type": 6
+          }
+        ],
+        "Answer": [
+          {
+            "name": "wikipedia.org",
+            "type": 6,
+            "TTL": 3585,
+            "data": "ns0.wikimedia.org. hostmaster.wikimedia.org. 2026102315 43200 7200 1209600 3600"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=cloudflare.com&type=A"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": true,
+        "CD": false,
+        "Question": [
+          {
+            "name": "cloudflare.com",
+            "type": 1
+          }
+        ],
+        "Answer": [
+          {
+            "name": "cloudflare.com",
+            "type": 1,
+            "TTL": 247,
+            "data": "104.16.132.229"
+          },
+          {
+            "name": "cloudflare.com",
+            "type": 1,
+            "TTL": 247,
+            "data": "104.16.133.229"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["cloudflare-dns.com/dns-query?name=example.com&type=A"],
+      "json": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": true,
+        "CD": false,
+        "Question": [
+          {
+            "name": "example.com",
+            "type": 1
+          }
+        ],
+        "Answer": [
+          {
+            "name": "example.com",
+            "type": 1,
+            "TTL": 192,
+            "data": "172.66.147.243"
+          },
+          {
+            "name": "example.com",
+            "type": 1,
+            "TTL": 192,
+            "data": "104.20.23.154"
+          }
+        ]
+      }
+    }
+  ]
+}

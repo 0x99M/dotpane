@@ -1,0 +1,158 @@
+---
+// SITE-P08 (docs/design/site/SiteContact.dc.html).
+import Base from '../layouts/Base.astro';
+import { organization } from '../lib/schema.ts';
+import { CLOSED, DOCS_HOME, OPERATOR, PAGES, SECURITY_EMAIL, SUPPORT_EMAIL } from '../lib/site.ts';
+
+const meta = PAGES['/contact'];
+const cards = [
+  {
+    title: 'Support',
+    text: CLOSED
+      ? 'Questions about an old account or its data.'
+      : 'Questions about panes, the editor, keys or your account.',
+    email: SUPPORT_EMAIL,
+    bg: 'var(--card)',
+  },
+  {
+    title: 'Billing and refunds',
+    text: 'Include the order number from your Paddle receipt. Refunds are available for 14 days after a payment.',
+    email: SUPPORT_EMAIL,
+    bg: 'var(--card)',
+  },
+  {
+    title: 'Security reports',
+    text: 'Tell us what you found and how to reproduce it. Please do not test against other people’s accounts.',
+    email: SECURITY_EMAIL,
+    bg: 'var(--lime)',
+  },
+];
+---
+
+<Base path="/contact" title={meta.title} description={meta.description} schema={[organization()]} gap={64} phoneGap={48}>
+  <div slot="decor" aria-hidden="true" class="glow"></div>
+  <main id="main" class="ct">
+    <header>
+      <h1>Contact</h1>
+      <p class="lead">
+        Dotpane is a small product and email reaches the person who builds it. We reply to every email within one week.
+      </p>
+    </header>
+
+    <div class="cards">
+      {
+        cards.map((c) => (
+          <section class:list={['card', { 'on-accent': c.bg === 'var(--lime)' }]} style={`background: ${c.bg}`}>
+            <h2>{c.title}</h2>
+            <p>{c.text}</p>
+            <a href={`mailto:${c.email}`}>{c.email}</a>
+          </section>
+        ))
+      }
+    </div>
+
+    <section class="about">
+      <div>
+        <h2>Who runs Dotpane</h2>
+        <p>
+          Dotpane is operated by {OPERATOR}. Orders are sold by Paddle, our merchant of record, whose name appears on
+          your card statement.
+        </p>
+      </div>
+      <div>
+        <h2>Before you write</h2>
+        <p>
+          The <a href={DOCS_HOME}>docs</a> cover the SDK and every error code. {
+            CLOSED ? (
+              'Nothing is sold here any more.'
+            ) : (
+              <Fragment>The <a href="/pricing">pricing page</a> answers the common billing questions.</Fragment>
+            )
+          }
+        </p>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .glow {
+    position: absolute;
+    left: -260px;
+    top: -180px;
+    width: 780px;
+    height: 780px;
+    background: radial-gradient(closest-side, rgb(var(--violet-rgb) / 0.5), rgb(var(--violet-rgb) / 0));
+  }
+  .ct {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+  .lead {
+    margin: 10px 0 0;
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 16px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 28px 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .card p {
+    margin: 0;
+    color: var(--secondary);
+  }
+  .card a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    margin-top: auto;
+    font-size: 18px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+  .about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 56px;
+    padding: 28px 30px;
+    border-radius: 30px;
+    background: rgb(var(--card-rgb) / 0.7);
+  }
+  .about > div {
+    flex: 1 1 280px;
+    min-width: 0;
+  }
+  .about h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .about p {
+    margin: 0;
+    color: var(--secondary);
+  }
+</style>

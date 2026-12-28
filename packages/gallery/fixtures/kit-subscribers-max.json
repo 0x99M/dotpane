@@ -1,0 +1,210 @@
+{
+  "responses": [
+    {
+      "match": ["api.kit.com/v4/subscribers", "include_total_count"],
+      "json": {
+        "subscribers": [
+          {
+            "id": 204,
+            "state": "active",
+            "first_name": "Alice",
+            "email_address": "alice@example.com",
+            "created_at": "__AGO_2d__",
+            "fields": {
+              "category": "One"
+            }
+          }
+        ],
+        "pagination": {
+          "has_previous_page": false,
+          "has_next_page": true,
+          "start_cursor": "MjAyMy0wMS0yNyAxMTo0Mzo1NSBVVEM=",
+          "end_cursor": "MjAyMy0wMi0xMyAxMTo0Mzo1NSBVVEM=",
+          "per_page": 1,
+          "total_count": 1284
+        }
+      }
+    },
+    {
+      "match": ["api.kit.com/v4/subscribers", "created_after"],
+      "json": {
+        "subscribers": [
+          {
+            "id": 204,
+            "state": "active",
+            "first_name": "Alice",
+            "email_address": "alice@example.com",
+            "created_at": "__AGO_2d__",
+            "fields": {
+              "category": "One"
+            }
+          },
+          {
+            "id": 205,
+            "state": "active",
+            "first_name": "Benito",
+            "email_address": "benito@example.com",
+            "created_at": "__AGO_5d__",
+            "fields": {}
+          },
+          {
+            "id": 206,
+            "state": "active",
+            "first_name": "Camille",
+            "email_address": "camille@example.com",
+            "created_at": "__AGO_5d__",
+            "fields": {}
+          },
+          {
+            "id": 207,
+            "state": "active",
+            "first_name": "Elliot",
+            "email_address": "elliot@example.com",
+            "created_at": "__AGO_12d__",
+            "fields": {}
+          },
+          {
+            "id": 208,
+            "state": "cancelled",
+            "first_name": "Farah",
+            "email_address": "farah@example.com",
+            "created_at": "__AGO_20d__",
+            "fields": {}
+          },
+          {
+            "id": 209,
+            "state": "active",
+            "first_name": "Gus",
+            "email_address": "gus@example.com",
+            "created_at": "__AGO_27d__",
+            "fields": {}
+          }
+        ],
+        "pagination": {
+          "has_previous_page": false,
+          "has_next_page": false,
+          "start_cursor": "MjAyMy0wMS0yNyAxMTo0Mzo1NSBVVEM=",
+          "end_cursor": "MjAyMy0wMi0xMyAxMTo0Mzo1NSBVVEM=",
+          "per_page": 1000,
+          "total_count": 1284
+        }
+      }
+    },
+    {
+      "match": ["api.kit.com/v4/account/growth_stats"],
+      "json": {
+        "stats": {
+          "cancellations": 9,
+          "net_new_subscribers": 47,
+          "new_subscribers": 56,
+          "subscribers": 1284,
+          "starting": "2023-02-10T00:00:00-05:00",
+          "ending": "2023-02-24T23:59:59-05:00"
+        }
+      }
+    },
+    {
+      "match": ["api.kit.com/v4/broadcasts/stats"],
+      "json": {
+        "broadcasts": [
+          {
+            "id": 26,
+            "subject": "... or will you",
+            "send_at": "__AGO_3d__",
+            "stats": {
+              "recipients": 1250,
+              "open_rate": 43.2,
+              "emails_opened": 540,
+              "click_rate": 6.1,
+              "unsubscribe_rate": 0.2,
+              "unsubscribes": 2,
+              "total_clicks": 98,
+              "show_total_clicks": true,
+              "status": "completed",
+              "progress": 100,
+              "open_tracking_disabled": false,
+              "click_tracking_disabled": false
+            }
+          },
+          {
+            "id": 24,
+            "subject": "You'll never guess...",
+            "send_at": "__AGO_10d__",
+            "stats": {
+              "recipients": 1210,
+              "open_rate": 40.5,
+              "emails_opened": 490,
+              "click_rate": 4.8,
+              "unsubscribe_rate": 0.2,
+              "unsubscribes": 2,
+              "total_clicks": 71,
+              "show_total_clicks": true,
+              "status": "completed",
+              "progress": 100,
+              "open_tracking_disabled": false,
+              "click_tracking_disabled": false
+            }
+          },
+          {
+            "id": 22,
+            "subject": "November tips",
+            "send_at": "__AGO_17d__",
+            "stats": {
+              "recipients": 1190,
+              "open_rate": 43.03,
+              "emails_opened": 512,
+              "click_rate": 7.2,
+              "unsubscribe_rate": 0.2,
+              "unsubscribes": 2,
+              "total_clicks": 110,
+              "show_total_clicks": true,
+              "status": "completed",
+              "progress": 100,
+              "open_tracking_disabled": false,
+              "click_tracking_disabled": false
+            }
+          }
+        ],
+        "pagination": {
+          "has_previous_page": false,
+          "has_next_page": false,
+          "start_cursor": "WzI2XQ==",
+          "end_cursor": "WzIyXQ==",
+          "per_page": 100
+        }
+      }
+    },
+    {
+      "match": ["api.kit.com/v4/tags"],
+      "json": {
+        "tags": [
+          {
+            "id": 12,
+            "name": "Customers",
+            "created_at": "2023-02-17T11:43:55Z",
+            "subscriber_count": 214
+          },
+          {
+            "id": 11,
+            "name": "Webinar 2026",
+            "created_at": "2023-02-17T11:43:55Z",
+            "subscriber_count": 388
+          },
+          {
+            "id": 10,
+            "name": "Newsletter",
+            "created_at": "2023-02-17T11:43:55Z",
+            "subscriber_count": 1102
+          }
+        ],
+        "pagination": {
+          "has_previous_page": false,
+          "has_next_page": false,
+          "start_cursor": "MTI=",
+          "end_cursor": "MTA=",
+          "per_page": 1000
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Code quality trends",
+  "description": "Up to five SonarQube Cloud (SonarCloud) projects side by side, each with its quality gate and main measures, and a history chart of coverage, code smells, bugs, vulnerabilities or duplication for the project you pick, over 30 days to a year.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "projects": {
+      "type": "string[]",
+      "label": "Project keys, up to 5",
+      "default": ["SonarSource_echoes-react"]
+    },
+    "metric": {
+      "type": "select",
+      "label": "Chart",
+      "options": ["Coverage", "Code smells", "Bugs", "Vulnerabilities", "Duplication"],
+      "default": "Coverage"
+    },
+    "period": {
+      "type": "select",
+      "label": "Chart period",
+      "options": ["30 days", "90 days", "365 days"],
+      "default": "90 days"
+    }
+  },
+  "secrets": {
+    "SONAR_TOKEN": {
+      "label": "SonarQube Cloud token (My Account → Security)",
+      "hosts": ["sonarcloud.io"],
+      "required": true
+    }
+  },
+  "network": ["sonarcloud.io"]
+}

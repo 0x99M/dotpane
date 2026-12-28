@@ -1,0 +1,67 @@
+<div class="pane">
+  <section class="side" aria-label="Goals">
+    <header>
+      <span>Goals</span>
+      <span id="summary"></span>
+    </header>
+    <ul id="goals"></ul>
+    <details id="new">
+      <summary>New goal</summary>
+      <div class="newform">
+        <input id="gName" maxlength="40" autocomplete="off" placeholder="Goal" aria-label="Goal" />
+        <input id="gTarget" type="number" min="0" placeholder="Target" aria-label="Target" />
+        <input
+          id="gUnit"
+          maxlength="12"
+          autocomplete="off"
+          placeholder="Unit"
+          aria-label="Unit, such as km"
+        />
+        <label class="small">Deadline (optional) <input id="gDeadline" type="date" /></label>
+        <button id="gAdd" class="primary" type="button">Add goal</button>
+      </div>
+    </details>
+  </section>
+  <section class="main" id="main">
+    <p id="none" class="muted">Add a goal to start, such as Run 500 km by the end of the year.</p>
+    <div id="detail" hidden>
+      <div class="title">
+        <h2 id="title" data-dash-private></h2>
+        <span class="big"><span id="now"></span> <span id="of" class="muted"></span></span>
+      </div>
+      <div class="track" aria-hidden="true"><div id="fill" class="fill"></div></div>
+      <div class="update">
+        <input id="amount" type="number" placeholder="Amount" aria-label="Amount" />
+        <button id="plus" class="primary" type="button">Add</button>
+        <button id="set" class="ghost" type="button">Set to</button>
+      </div>
+      <dl class="stats" id="stats"></dl>
+      <div class="tabs" role="group" aria-label="View">
+        <button type="button" data-view="chart" aria-pressed="true">Chart</button>
+        <button type="button" data-view="milestones" aria-pressed="false">Milestones</button>
+        <button type="button" data-view="history" aria-pressed="false">History</button>
+        <button id="delete" class="ghost" type="button">Delete</button>
+      </div>
+      <div class="view" id="chartView">
+        <svg id="chart" viewBox="0 0 400 140" role="img" aria-label="Progress over time"></svg>
+      </div>
+      <div class="view" id="milestonesView" hidden>
+        <ul id="milestones" class="rows"></ul>
+        <div class="update">
+          <input id="mAt" type="number" placeholder="At" aria-label="Milestone value" />
+          <input
+            id="mLabel"
+            maxlength="30"
+            autocomplete="off"
+            placeholder="Label"
+            aria-label="Milestone label"
+          />
+          <button id="mAdd" class="ghost" type="button">Add milestone</button>
+        </div>
+      </div>
+      <div class="view" id="historyView" hidden>
+        <ul id="history" class="rows"></ul>
+      </div>
+    </div>
+  </section>
+</div>

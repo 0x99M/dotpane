@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <span id="name">jsDelivr</span>
+    <span class="switch" role="group" aria-label="Measure">
+      <button type="button" id="by-hits" aria-pressed="true">Hits</button>
+      <button type="button" id="by-bytes" aria-pressed="false">Bandwidth</button>
+    </span>
+  </header>
+  <p>
+    <span class="big" id="total" data-dash-private>–</span>
+    <span class="sub" id="change">in the last month</span>
+  </p>
+  <svg
+    id="chart"
+    data-dash-private
+    viewBox="0 0 300 100"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Hits per day"
+  ></svg>
+  <p class="axis"><span id="first"></span><span id="peak"></span><span id="last"></span></p>
+  <div class="split">
+    <section>
+      <h2>Top versions</h2>
+      <ol id="versions" data-dash-private></ol>
+    </section>
+    <section>
+      <h2 id="files-title">Top files</h2>
+      <ol id="files" data-dash-private></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

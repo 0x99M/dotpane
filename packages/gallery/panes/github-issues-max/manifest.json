@@ -1,0 +1,14 @@
+{
+  "name": "Issue desk",
+  "description": "Your open GitHub issues in three tabs (assigned to you, created by you, mentioning you), with coloured labels, counts per repository and a button to close an issue.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {},
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Issues read and write access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

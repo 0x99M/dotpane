@@ -1,0 +1,20 @@
+{
+  "order": 4120,
+  "summary": "Nutrition facts and ingredients of a packaged food from its barcode, via USDA FoodData Central.",
+  "tags": ["food", "nutrition", "barcode", "upc", "usda", "groceries"],
+  "refresh": "When you look up",
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Type the digits under a barcode, or set one in the settings. The pane tries the code with and without the leading zeros that UPC and EAN codes differ by."
+    },
+    {
+      "head": "Find.",
+      "text": "One search of FoodData Central's branded foods finds the product, with your api.data.gov key as a placeholder. Most products in it are sold in the US."
+    },
+    {
+      "head": "Read.",
+      "text": "The pane shows energy, fat, carbs, sugars, fibre, protein and sodium per serving and per 100 g, the serving size, the package and the ingredients."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 811,
+  "plan": "max",
+  "extends": "crypto-prices",
+  "summary": "Coins with 7-day charts, what your holdings are worth, and price alerts in the pane.",
+  "tags": ["crypto", "prices", "portfolio", "alerts", "charts", "coingecko", "finance"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes one call to CoinGecko's markets endpoint, with your Demo API key, returns each coin's price, 24-hour and 7-day change and a 7-day sparkline."
+    },
+    {
+      "head": "Chart.",
+      "text": "Each row draws the 7-day prices as a small SVG line next to the price and both changes."
+    },
+    {
+      "head": "Hold.",
+      "text": "Pick a coin to enter how much you hold and an alert above or below a price. They are kept in dash.storage; the header adds up what your holdings are worth and their 24-hour change."
+    },
+    {
+      "head": "Alert.",
+      "text": "When a price crosses one of your alerts, a highlighted line at the top of the pane says so until it is back on the other side."
+    }
+  ]
+}

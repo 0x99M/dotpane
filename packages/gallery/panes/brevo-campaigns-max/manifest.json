@@ -1,0 +1,21 @@
+{
+  "name": "Brevo audience",
+  "description": "Brevo in depth: your last 20 sent campaigns with open and click rates, your contact lists by size, and how many contacts you gained in the last 7, 30 and 90 days.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Campaigns", "Lists", "Growth"],
+      "default": "Campaigns"
+    }
+  },
+  "secrets": {
+    "BREVO_KEY": {
+      "label": "Brevo API key",
+      "hosts": ["api.brevo.com"],
+      "required": true
+    }
+  },
+  "network": ["api.brevo.com"]
+}

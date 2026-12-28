@@ -1,0 +1,16 @@
+{
+  "name": "Discussion desk",
+  "description": "A GitHub repository's discussions in two tabs, latest and unanswered questions, with category filters, comment and upvote counts, the answer rate and how many new questions still wait for an answer.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Discussions read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

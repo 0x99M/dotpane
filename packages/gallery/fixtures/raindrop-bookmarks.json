@@ -1,0 +1,98 @@
+{
+  "responses": [
+    {
+      "match": ["api.raindrop.io/rest/v1/raindrops/0"],
+      "json": {
+        "result": true,
+        "items": [
+          {
+            "_id": 712345678,
+            "link": "https://example.com/articles/container-queries",
+            "title": "A practical guide to container queries",
+            "excerpt": "Size components by their container, not the viewport.",
+            "note": "",
+            "type": "article",
+            "user": {
+              "$ref": "users",
+              "$id": 32
+            },
+            "cover": "https://example.com/images/cq.png",
+            "media": [],
+            "tags": ["css", "design"],
+            "important": true,
+            "removed": false,
+            "created": "__AGO_2h__",
+            "collection": {
+              "$ref": "collections",
+              "$id": 8492394,
+              "oid": 8492394
+            },
+            "highlights": [],
+            "lastUpdate": "__AGO_2h__",
+            "domain": "example.com",
+            "sort": 712345678,
+            "collectionId": 8492394
+          },
+          {
+            "_id": 712345601,
+            "link": "https://example.org/blog/typescript-erasable-syntax",
+            "title": "Erasable syntax only, explained",
+            "excerpt": "Why some TypeScript features can run directly in Node.",
+            "note": "",
+            "type": "article",
+            "user": {
+              "$ref": "users",
+              "$id": 32
+            },
+            "cover": "",
+            "media": [],
+            "tags": ["typescript"],
+            "important": false,
+            "removed": false,
+            "created": "__AGO_1d__",
+            "collection": {
+              "$ref": "collections",
+              "$id": 8492393,
+              "oid": 8492393
+            },
+            "highlights": [],
+            "lastUpdate": "__AGO_1d__",
+            "domain": "example.org",
+            "sort": 712345601,
+            "collectionId": 8492393
+          },
+          {
+            "_id": 712345500,
+            "link": "https://example.net/recipes/weeknight-dal",
+            "title": "Weeknight dal",
+            "excerpt": "",
+            "note": "",
+            "type": "link",
+            "user": {
+              "$ref": "users",
+              "$id": 32
+            },
+            "cover": "",
+            "media": [],
+            "tags": [],
+            "important": false,
+            "removed": false,
+            "created": "__AGO_4d__",
+            "collection": {
+              "$ref": "collections",
+              "$id": 8492395,
+              "oid": 8492395
+            },
+            "highlights": [],
+            "lastUpdate": "__AGO_4d__",
+            "domain": "example.net",
+            "sort": 712345500,
+            "collectionId": 8492395
+          }
+        ],
+        "count": 104,
+        "collectionId": 0
+      }
+    }
+  ]
+}

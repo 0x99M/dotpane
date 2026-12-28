@@ -1,0 +1,21 @@
+{
+  "order": 3016,
+  "plan": "pro",
+  "summary": "A SonarCloud project's quality gate, the failing conditions and its main measures.",
+  "tags": ["sonarcloud", "code-quality", "testing", "devops"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks SonarQube Cloud for the project's quality gate and its main measures: two calls, with your token as a placeholder."
+    },
+    {
+      "head": "Gate.",
+      "text": "The banner says whether the gate passed. When it failed, each failing condition is listed in plain words with the value and the limit it broke."
+    },
+    {
+      "head": "Measures.",
+      "text": "Tiles show bugs, vulnerabilities and code smells with their A to E ratings, security hotspots, coverage, duplication and lines of code."
+    }
+  ]
+}

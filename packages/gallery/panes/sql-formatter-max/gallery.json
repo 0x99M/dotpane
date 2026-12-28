@@ -1,0 +1,26 @@
+{
+  "order": 3209,
+  "plan": "max",
+  "extends": "sql-formatter",
+  "summary": "Format or minify SQL per dialect, with coloured output, keyword case, comma style and the tables it uses.",
+  "tags": ["sql", "developer", "tools", "formatter", "minify", "database"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a dialect.",
+      "text": "PostgreSQL dollar quotes, MySQL backticks and # comments, SQL Server [names] and @variables are read the way each database reads them."
+    },
+    {
+      "head": "Shape it.",
+      "text": "Format with keywords in UPPER, lower or as typed, 2 or 4 spaces or tabs, and trailing or leading commas. Minify puts each statement on one line."
+    },
+    {
+      "head": "Read it.",
+      "text": "The output beside your SQL is coloured as you type. Below it: each kind of statement, the tables it uses, sizes before and after, and any problem with its line."
+    },
+    {
+      "head": "Keep it.",
+      "text": "Copy the result or replace the input with it. The SQL and your choices are kept in dash.storage."
+    }
+  ]
+}

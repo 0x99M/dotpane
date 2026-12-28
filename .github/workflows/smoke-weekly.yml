@@ -1,0 +1,66 @@
+# Weekly read-only production smoke (TEST-PLAN §5.1, OQ-14): TC-SMK-001, 003, 004, 005. Using
+# the smoke session every week keeps it from expiring (30 days after last use). The
+# `production-smoke` environment holds only what this needs (no Railway token) and has no
+# required reviewer, so the schedule doesn't wait for an approval. A failure opens or updates an
+# issue.
+name: smoke-weekly
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: production smoke (read-only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: production-smoke
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Playwright browser (Chromium)
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Smoke (TC-SMK-001, 003, 004, 005)
+        run: pnpm test:smoke
+        env:
+          CI: 'true'
+          SMOKE_MODE: weekly
+          SMOKE_APP_URL: ${{ vars.SMOKE_APP_URL }}
+          SMOKE_USERCONTENT_URL: ${{ vars.SMOKE_USERCONTENT_URL }}
+          SMOKE_EGRESS_URL: ${{ vars.SMOKE_EGRESS_URL }}
+          SMOKE_EMAIL: ${{ vars.SMOKE_EMAIL }}
+          SMOKE_SESSION: ${{ secrets.SMOKE_SESSION }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: smoke-weekly
+          path: |
+            playwright-report-smoke/
+            test-results-smoke/
+          retention-days: 7
+
+  report:
+    name: open an issue on failure
+    needs: smoke
+    if: failure()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open or update the weekly-smoke issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Weekly production smoke failed"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "Failed again: $RUN_URL"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "Run: $RUN_URL"
+          fi

@@ -1,0 +1,13 @@
+{
+  "name": "Hetzner monitor",
+  "description": "Your Hetzner Cloud servers with CPU and public network charts for the one you pick over 6 hours, a day or a week, its traffic this month, and buttons to reboot, shut down, power off and power on.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "HCLOUD_TOKEN": {
+      "label": "Hetzner Cloud API token (read & write for the power buttons)",
+      "hosts": ["api.hetzner.cloud"],
+      "required": true
+    }
+  },
+  "network": ["api.hetzner.cloud"]
+}

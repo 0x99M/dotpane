@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <span id="place" class="title">Charger finder</span>
+    <span id="count"></span>
+  </header>
+  <div class="filters">
+    <div class="tabs" role="group" aria-label="Minimum power">
+      <button type="button" data-kw="0" aria-pressed="true">Any kW</button>
+      <button type="button" data-kw="7" aria-pressed="false">7+</button>
+      <button type="button" data-kw="22" aria-pressed="false">22+</button>
+      <button type="button" data-kw="50" aria-pressed="false">50+</button>
+      <button type="button" data-kw="150" aria-pressed="false">150+</button>
+    </div>
+    <div class="tabs" role="group" aria-label="Connector">
+      <button type="button" data-plug="" aria-pressed="true">Any plug</button>
+      <button type="button" data-plug="type 2" aria-pressed="false">Type 2</button>
+      <button type="button" data-plug="ccs" aria-pressed="false">CCS</button>
+      <button type="button" data-plug="chademo" aria-pressed="false">CHAdeMO</button>
+      <button type="button" data-plug="tesla" aria-pressed="false">Tesla</button>
+    </div>
+  </div>
+  <div class="body">
+    <svg id="map" viewBox="0 0 300 300" role="img" aria-label="Map of charging locations"></svg>
+    <ol id="list" class="list"></ol>
+    <section id="detail" class="detail">
+      <p class="muted">Pick a location.</p>
+    </section>
+  </div>
+  <footer>Open Charge Map · data from its providers</footer>
+</div>

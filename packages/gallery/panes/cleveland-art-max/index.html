@@ -1,0 +1,32 @@
+<div class="pane">
+  <form id="search" class="bar" role="search">
+    <input id="q" type="search" placeholder="Search, e.g. armor" aria-label="Search words" />
+    <select id="dept" aria-label="Department"></select>
+    <label class="check"><input id="onview" type="checkbox" /> On view</label>
+    <button type="submit">Search</button>
+  </form>
+  <div class="body">
+    <div class="left">
+      <div class="pills" role="group" aria-label="List">
+        <button id="tab-results" type="button" aria-pressed="true">Results</button>
+        <button id="tab-visit" type="button" aria-pressed="false">Visit list</button>
+      </div>
+      <p id="count" class="small"></p>
+      <ul id="list" class="list" aria-label="Artworks"></ul>
+    </div>
+    <aside id="detail" aria-live="polite">
+      <div class="frame"><img id="d-img" alt="" hidden /></div>
+      <h2 id="d-title">–</h2>
+      <p id="d-where" class="where"></p>
+      <dl id="d-facts"></dl>
+      <p id="d-fact" class="fact" hidden></p>
+      <p id="d-desc" class="desc"></p>
+      <div class="actions">
+        <button id="add" type="button" aria-pressed="false" hidden>+ Visit list</button>
+        <a id="d-link" target="_blank" rel="noopener noreferrer" hidden>clevelandart.org</a>
+      </div>
+    </aside>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>Cleveland Museum of Art Open Access · CC0</footer>
+</div>

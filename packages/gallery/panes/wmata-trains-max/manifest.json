@@ -1,0 +1,27 @@
+{
+  "name": "DC Metro board",
+  "description": "Metrorail predictions for up to five DC stations side by side, with a line filter, the current rail incidents and the elevator and escalator outages, the ones on your lines and stations first. Uses your free WMATA API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "Stations (up to 5; a transfer station's codes joined by commas, such as A01,C01)",
+      "default": ["A01,C01", "B01,F01", "D03,F03"]
+    },
+    "perStation": {
+      "type": "number",
+      "label": "Destinations per station",
+      "default": 4,
+      "min": 1,
+      "max": 10
+    }
+  },
+  "secrets": {
+    "WMATA_KEY": {
+      "label": "WMATA API key (free at developer.wmata.com)",
+      "hosts": ["api.wmata.com"],
+      "required": true
+    }
+  },
+  "network": ["api.wmata.com"]
+}

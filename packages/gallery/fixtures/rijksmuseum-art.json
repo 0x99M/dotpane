@@ -1,0 +1,92 @@
+{
+  "responses": [
+    {
+      "match": ["data.rijksmuseum.nl/search/collection", "type=painting"],
+      "json": {
+        "@context": "https://linked.art/ns/v1/search.json",
+        "id": "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true&creationDate=165%3F",
+        "type": "OrderedCollectionPage",
+        "partOf": {
+          "id": "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true&creationDate=165%3F",
+          "type": "OrderedCollection",
+          "totalItems": 119,
+          "first": {
+            "id": "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true&creationDate=165%3F",
+            "type": "OrderedCollectionPage"
+          },
+          "last": {
+            "id": "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true&creationDate=165%3F&pageToken=page-2",
+            "type": "OrderedCollectionPage"
+          }
+        },
+        "next": {
+          "id": "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true&creationDate=165%3F&pageToken=page-2",
+          "type": "OrderedCollectionPage"
+        },
+        "orderedItems": [
+          { "id": "https://id.rijksmuseum.nl/200107757", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200107888", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200107889", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200107966", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200107968", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108002", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108209", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108210", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108354", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108355", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108380", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108440", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108602", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108749", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109175", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109267", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109269", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109286", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109365", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200109386", "type": "HumanMadeObject" }
+        ]
+      }
+    },
+    {
+      "match": ["data.rijksmuseum.nl/", "_profile=dc"],
+      "json": {
+        "@context": { "@vocab": "http://purl.org/dc/terms/" },
+        "@id": "https://id.rijksmuseum.nl/200107888",
+        "@type": "PhysicalResource",
+        "type": {
+          "@id": "https://id.rijksmuseum.nl/2208",
+          "title": [
+            { "@language": "en", "@value": "painting" },
+            { "@language": "nl", "@value": "schilderij" }
+          ]
+        },
+        "creator": { "@id": "https://id.rijksmuseum.nl/2101268", "title": "Paulus Potter" },
+        "date": "1650",
+        "description": "De klassieke dichter Ovidius beschrijft hoe Orpheus de natuur betoverde met zijn prachtige lierspel. Het thema was geliefd bij 17de-eeuwse dierschilders, omdat het hun de kans bood veel verschillende diersoorten weer te geven. Potter laat hier zien dat zijn repertoire meer omvatte dan de gebruikelijke boerderijdieren. Hij schilderde tientallen inheemse en exotische beesten. In het midden staat Orpheus met zijn harp.",
+        "format": [
+          {
+            "@id": "https://id.rijksmuseum.nl/22010",
+            "title": [
+              { "@language": "en", "@value": "canvas" },
+              { "@language": "nl", "@value": "doek" }
+            ]
+          },
+          {
+            "@id": "https://id.rijksmuseum.nl/2209",
+            "title": [
+              { "@language": "en", "@value": "oil paint (paint)" },
+              { "@language": "nl", "@value": "olieverf" }
+            ]
+          }
+        ],
+        "identifier": "SK-A-317",
+        "relation": {
+          "@id": "https://iiif.micr.io/yovsf/full/max/0/default.jpg",
+          "type": { "@id": "http://purl.org/dc/dcmitype/Image" }
+        },
+        "rights": { "@id": "https://creativecommons.org/publicdomain/mark/1.0/" },
+        "title": "Orpheus en de dieren"
+      }
+    }
+  ]
+}

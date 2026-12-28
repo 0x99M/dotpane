@@ -1,0 +1,15 @@
+{
+  "name": "Pantry and freezer",
+  "description": "Stock in the fridge, freezer and cupboard with amounts, use-by dates and a low level for each item. A to-buy list builds itself from what is low or used up, and eight weeks of history show how much was eaten and how much thrown away. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "soonDays": {
+      "type": "number",
+      "label": "Mark as use soon this many days ahead",
+      "default": 3,
+      "min": 1,
+      "max": 30
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,106 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.moves {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.shuffle {
+  min-height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wrap {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.board {
+  box-sizing: border-box;
+  width: min(100cqw, 100cqh);
+  height: min(100cqw, 100cqh);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.tile {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: var(--dash-surface, #fff);
+  color: #1a1c1f;
+  box-shadow:
+    inset 0 0 0 1px var(--dash-border, #d5d9df),
+    inset 0 -3px 0 rgba(26, 28, 31, 0.12);
+  font: inherit;
+  font-size: clamp(12px, 7cqmin, 26px);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.tile.home {
+  background: #e3f7a8;
+}
+
+.tile:focus-visible,
+.shuffle:focus-visible {
+  outline: 2px solid #3f5800;
+  outline-offset: 2px;
+}
+
+.solved .tile {
+  background: #c9f24d;
+  box-shadow: inset 0 -3px 0 rgba(26, 28, 31, 0.18);
+}
+
+.status {
+  margin: 0;
+  min-height: 1.4em;
+  color: var(--dash-muted, #555d6a);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status.win {
+  color: #3f5800;
+  font-weight: 800;
+}

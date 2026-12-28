@@ -1,0 +1,10 @@
+{
+  "name": "Password generator",
+  "description": "Strong random passwords from the browser's cryptographic random generator, with a copy button. Nothing is saved or sent.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "length": { "type": "number", "label": "Length", "default": 16, "min": 6, "max": 64 },
+    "symbols": { "type": "boolean", "label": "Include symbols", "default": true }
+  },
+  "network": []
+}

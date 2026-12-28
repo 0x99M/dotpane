@@ -1,0 +1,9 @@
+{
+  "name": "Lichess ratings",
+  "description": "A Lichess player's ratings in bullet, blitz, rapid, classical, correspondence and puzzles, with the latest change and games played.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "username": { "type": "string", "label": "Lichess username", "default": "thibault" }
+  },
+  "network": ["lichess.org"]
+}

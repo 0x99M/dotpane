@@ -1,0 +1,21 @@
+{
+  "order": 2004,
+  "plan": "pro",
+  "summary": "What a Trakt user is watching now and the movies and episodes they watched last.",
+  "tags": ["trakt", "movies", "tv", "watching"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Trakt's API for the user's watching status and last ten plays, with your Trakt app's Client ID as a placeholder. No sign-in: the profile must be public."
+    },
+    {
+      "head": "Now.",
+      "text": "When something is playing, a lime card at the top shows the show and episode, or the movie."
+    },
+    {
+      "head": "History.",
+      "text": "Below, each play shows the title, the season and episode or the movie year, and how long ago it was watched."
+    }
+  ]
+}

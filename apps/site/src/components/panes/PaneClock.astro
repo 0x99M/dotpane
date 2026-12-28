@@ -1,0 +1,126 @@
+---
+// Example pane: an analogue clock with the visitor's local time (PaneClock.dc.html). The
+// server HTML shows 10:09:30 until the script sets the real time.
+const h = 10;
+const m = 9;
+const s = 30;
+---
+
+<article aria-label="Clock" class="pc" data-pane="clock">
+  <div class="pc-head">Local time</div>
+  <svg viewBox="0 0 120 120" role="img" aria-label="Analog clock" class="pc-face">
+    <circle cx="60" cy="60" r="56" class="pc-bg"></circle>
+    <circle cx="60" cy="60" r="48" class="pc-ticks"></circle>
+    <line x1="60" y1="60" x2="60" y2="34" class="pc-hand pc-h" style={`transform: rotate(${(h % 12) * 30 + m * 0.5}deg)`}></line>
+    <line x1="60" y1="60" x2="60" y2="20" class="pc-hand pc-m" style={`transform: rotate(${m * 6 + s * 0.1}deg)`}></line>
+    <line x1="60" y1="68" x2="60" y2="16" class="pc-hand pc-s" style={`transform: rotate(${s * 6}deg)`}></line>
+    <circle cx="60" cy="60" r="4" class="pc-pin"></circle>
+  </svg>
+  <div class="pc-time">10:09:30</div>
+</article>
+
+<style>
+  .pc {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+  .pc-head {
+    align-self: stretch;
+    padding: 13px 18px 0;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+    text-align: left;
+  }
+  .pc-face {
+    width: 128px;
+    height: 128px;
+    margin: auto 0 0;
+    fill: none;
+    stroke-linecap: round;
+  }
+  .pc-bg {
+    fill: var(--wash);
+  }
+  .pc-ticks {
+    stroke: var(--ink);
+    stroke-width: 3;
+    stroke-dasharray: 0.1 25.03;
+  }
+  .pc-hand {
+    transform-origin: 60px 60px;
+  }
+  .pc-h {
+    stroke: var(--ink);
+    stroke-width: 5;
+  }
+  .pc-m {
+    stroke: var(--ink);
+    stroke-width: 3.5;
+  }
+  .pc-s {
+    stroke: var(--lime-deep-4);
+    stroke-width: 2;
+  }
+  .pc-pin {
+    fill: var(--ink);
+  }
+  .pc-time {
+    margin: 8px 0 auto;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pc-s {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const two = (n: number): string => String(n).padStart(2, '0');
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="clock"]')) {
+    const face = pane.querySelector('.pc-face');
+    const time = pane.querySelector('.pc-time');
+    const hand = (cls: string): SVGElement | null => pane.querySelector<SVGElement>(cls);
+    const [hh, mm, ss] = [hand('.pc-h'), hand('.pc-m'), hand('.pc-s')];
+    let timer: ReturnType<typeof setInterval> | undefined;
+    const tick = (): void => {
+      const now = new Date();
+      const h = now.getHours();
+      const m = now.getMinutes();
+      const s = now.getSeconds();
+      const text = `${two(h)}:${two(m)}:${two(s)}`;
+      if (time) time.textContent = text;
+      face?.setAttribute('aria-label', `Analog clock showing ${two(h)}:${two(m)}`);
+      if (hh) hh.style.transform = `rotate(${(h % 12) * 30 + m * 0.5}deg)`;
+      if (mm) mm.style.transform = `rotate(${m * 6 + s * 0.1}deg)`;
+      if (ss) ss.style.transform = `rotate(${s * 6}deg)`;
+    };
+    tick();
+    // Tick only while the pane is on screen.
+    new IntersectionObserver(([entry]) => {
+      clearInterval(timer);
+      if (entry?.isIntersecting) {
+        tick();
+        timer = setInterval(tick, 1000);
+      }
+    }).observe(pane);
+  }
+</script>

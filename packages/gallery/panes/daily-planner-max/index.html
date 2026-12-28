@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <div class="nav">
+      <button id="prev" type="button" class="icon" aria-label="Previous week">‹</button>
+      <strong id="week">This week</strong>
+      <button id="next" type="button" class="icon" aria-label="Next week">›</button>
+      <button id="today" type="button">Today</button>
+    </div>
+    <span id="score"></span>
+  </header>
+  <div class="body">
+    <ul id="days" class="days" data-dash-private aria-label="Days of the week"></ul>
+    <section class="editor" aria-labelledby="sel">
+      <div class="head">
+        <h2 id="sel">Today</h2>
+        <button id="carry" type="button" hidden>Carry over</button>
+      </div>
+      <h3>Top three</h3>
+      <ol id="top" class="top" data-dash-private></ol>
+      <h3>Schedule</h3>
+      <ul id="items" class="items" data-dash-private></ul>
+      <p id="empty" class="empty">Nothing scheduled.</p>
+      <form id="add" class="add">
+        <label class="sr" for="time">Time</label>
+        <input id="time" type="time" value="09:00" required />
+        <label class="sr" for="what">What</label>
+        <input id="what" maxlength="80" autocomplete="off" placeholder="Add to schedule" />
+        <button type="submit">Add</button>
+      </form>
+      <label class="sr" for="notes">Notes</label>
+      <textarea id="notes" maxlength="600" rows="2" placeholder="Notes for the day"></textarea>
+    </section>
+  </div>
+</div>

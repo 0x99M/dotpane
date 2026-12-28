@@ -1,0 +1,20 @@
+{
+  "name": "Slide lab",
+  "description": "Sliding puzzles from 3 × 3 to 6 × 6, with numbers or a picture to rebuild, a move counter and timer, your best moves and time for every size, and a log of recent solves.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "size": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["3 × 3", "4 × 4", "5 × 5", "6 × 6"],
+      "default": "4 × 4"
+    },
+    "look": {
+      "type": "select",
+      "label": "Tiles",
+      "options": ["Numbers", "Picture"],
+      "default": "Numbers"
+    }
+  },
+  "network": []
+}

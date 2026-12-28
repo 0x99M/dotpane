@@ -1,0 +1,26 @@
+{
+  "order": 405,
+  "plan": "max",
+  "extends": "github-issues",
+  "summary": "Issues assigned to you, created by you and mentioning you, by repository, with a Close button.",
+  "tags": ["github", "devops", "issues", "productivity"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks GitHub for your open issues three ways: assigned to you, created by you and mentioning you. Pull requests are left out."
+    },
+    {
+      "head": "Sort.",
+      "text": "Each tab counts its issues per repository; pick a repository on the left to see only its issues."
+    },
+    {
+      "head": "Label.",
+      "text": "Labels keep the colours set on GitHub."
+    },
+    {
+      "head": "Close.",
+      "text": "Close asks once more, then sends a PATCH to GitHub that closes the issue as completed. It needs a token that can write issues."
+    }
+  ]
+}

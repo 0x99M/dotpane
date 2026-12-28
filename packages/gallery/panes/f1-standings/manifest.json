@@ -1,0 +1,22 @@
+{
+  "name": "F1 driver standings",
+  "description": "The Formula 1 drivers' championship for a season: position, driver, team, points and wins, with your own API-Sports key. API-Sports' free plan (100 calls a day) may not cover the current season; the pane then says so and you can pick an older one.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "season": {
+      "type": "number",
+      "label": "Season (year, or 0 for this year)",
+      "default": 0,
+      "min": 0,
+      "max": 2100
+    }
+  },
+  "secrets": {
+    "API_SPORTS_KEY": {
+      "label": "API-Sports key (dashboard.api-football.com)",
+      "hosts": ["v1.formula-1.api-sports.io"],
+      "required": true
+    }
+  },
+  "network": ["v1.formula-1.api-sports.io"]
+}

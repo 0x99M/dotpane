@@ -1,0 +1,268 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  container-type: inline-size;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+#logo {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: contain;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.who {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.who strong,
+#meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#meta {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-variant-numeric: tabular-nums;
+}
+
+#price {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+#change {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.up {
+  color: #1d7a3a;
+}
+
+.down {
+  color: #b3261e;
+}
+
+.body {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 14px;
+  min-height: 0;
+}
+
+@container (max-width: 480px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(120px, 1fr) minmax(0, 1fr);
+  }
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 0;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.tabs button {
+  padding: 2px 9px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tabs button[aria-pressed='true'] {
+  border-color: #1a1c1f;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+#perf {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.plot {
+  position: relative;
+  flex: 1;
+  min-height: 60px;
+}
+
+svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#area {
+  fill: #e3f7a8;
+  stroke: none;
+}
+
+#line {
+  fill: none;
+  stroke: #1a1c1f;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.axis {
+  position: absolute;
+  right: 0;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+#hi {
+  top: 0;
+}
+
+#lo {
+  bottom: 0;
+}
+
+.dates {
+  display: flex;
+  justify-content: space-between;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 10px;
+  margin: 0;
+  font-size: 12px;
+}
+
+dt {
+  color: var(--dash-muted, #555d6a);
+}
+
+dd {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+h3 {
+  margin: 10px 0 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  padding: 5px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+li a,
+li .headline {
+  display: -webkit-box;
+  overflow: hidden;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+li a:hover,
+li a:focus-visible {
+  text-decoration: underline;
+}
+
+li small {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+a {
+  color: inherit;
+}
+
+.note {
+  margin: 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note.error {
+  color: #b3261e;
+}

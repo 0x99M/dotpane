@@ -1,0 +1,26 @@
+{
+  "name": "Opsgenie alerts",
+  "description": "Your open Opsgenie alerts, highest priority first, with how long each has been open, whether someone acknowledged it, how often it fired and where it came from. Pick the US or EU instance and change the search query if you like.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Opsgenie instance",
+      "options": ["US (api.opsgenie.com)", "EU (api.eu.opsgenie.com)"],
+      "default": "US (api.opsgenie.com)"
+    },
+    "query": {
+      "type": "string",
+      "label": "Alert search query",
+      "default": "status: open"
+    }
+  },
+  "secrets": {
+    "OPSGENIE_API_KEY": {
+      "label": "Opsgenie API key (read access)",
+      "hosts": ["api.opsgenie.com", "api.eu.opsgenie.com"],
+      "required": true
+    }
+  },
+  "network": ["api.opsgenie.com", "api.eu.opsgenie.com"]
+}

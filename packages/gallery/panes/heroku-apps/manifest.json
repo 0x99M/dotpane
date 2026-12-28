@@ -1,0 +1,13 @@
+{
+  "name": "Heroku apps",
+  "description": "Your Heroku apps with region, stack and last release, and the state of the dynos of the most recently released ones: up, starting, crashed or asleep.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "HEROKU_TOKEN": {
+      "label": "Heroku API key or authorization token",
+      "hosts": ["api.heroku.com"],
+      "required": true
+    }
+  },
+  "network": ["api.heroku.com"]
+}

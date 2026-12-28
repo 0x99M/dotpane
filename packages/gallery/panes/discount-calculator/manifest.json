@@ -1,0 +1,38 @@
+{
+  "name": "Discount calculator",
+  "description": "A price, a percentage off, an optional extra percentage off on top and sales tax: see what you pay, what you save and the real discount when two are stacked.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "tax": {
+      "type": "number",
+      "label": "Sales tax % to start with (0 when prices include it)",
+      "default": 0,
+      "min": 0,
+      "max": 50
+    }
+  },
+  "network": []
+}

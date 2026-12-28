@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="review" aria-selected="true">Daily review</button>
+      <button type="button" role="tab" data-view="books" aria-selected="false">Books</button>
+    </div>
+    <span id="status"></span>
+  </header>
+  <section id="review">
+    <div class="card">
+      <blockquote id="text" data-dash-private></blockquote>
+      <p id="note" data-dash-private hidden></p>
+      <p id="source" data-dash-private></p>
+    </div>
+    <div class="nav">
+      <button id="prev" type="button" aria-label="Previous highlight">‹</button>
+      <span id="position"></span>
+      <button id="next" type="button" aria-label="Next highlight">›</button>
+      <button id="favorite" type="button" aria-pressed="false">☆ Favorite</button>
+    </div>
+  </section>
+  <section id="books" hidden>
+    <ol id="bookList" data-dash-private></ol>
+    <div id="bookHighlights" hidden>
+      <button id="back" type="button">‹ All books</button>
+      <h3 id="bookTitle" data-dash-private></h3>
+      <ol id="highlightList" data-dash-private></ol>
+    </div>
+  </section>
+  <p id="message" hidden></p>
+</div>

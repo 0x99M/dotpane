@@ -1,0 +1,22 @@
+{
+  "order": 609,
+  "plan": "max",
+  "extends": "paddle-subscriptions",
+  "summary": "Paddle MRR by plan, past-due customers, 30 days of renewals and this month's churn.",
+  "tags": ["paddle", "payments", "subscriptions", "saas", "mrr", "churn"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes the pane reads your active, past-due and cancelled Paddle subscriptions, 200 a page, with your API key as a placeholder."
+    },
+    {
+      "head": "Add up.",
+      "text": "Each subscription's recurring items become a monthly amount, grouped by plan; renewals due in the next 30 days are added up before tax."
+    },
+    {
+      "head": "Follow up.",
+      "text": "Past-due and churned customers are listed with their email, found with one more call, so you know whom to write to."
+    }
+  ]
+}

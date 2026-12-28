@@ -1,0 +1,27 @@
+{
+  "order": 913,
+  "plan": "max",
+  "extends": "dev-to",
+  "summary": "DEV articles for several tags and the week's top posts, with read marks and a saved list.",
+  "note": "DEV’s API terms allow personal use only.",
+  "tags": ["news", "dev-to", "programming", "reading"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Tabs.",
+      "text": "Each tag in the settings gets a tab, plus Top this week. Only the open tab is fetched, every 15 minutes, with your own DEV API key, since DEV's terms cover personal use."
+    },
+    {
+      "head": "Compare.",
+      "text": "A bar beside each article shows its reactions against the most-liked one in the list, next to the reading time and comments."
+    },
+    {
+      "head": "Keep track.",
+      "text": "Articles you open are marked read in the pane's storage, and you can hide them. The footer adds up the reading time left."
+    },
+    {
+      "head": "Save.",
+      "text": "Save keeps an article in the Saved tab, up to 50, even after it drops off DEV's lists."
+    }
+  ]
+}

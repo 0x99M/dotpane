@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <strong id="title" data-dash-private>Notion</strong>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="board" aria-selected="true">Board</button>
+      <button type="button" role="tab" data-view="list" aria-selected="false">List</button>
+    </div>
+    <label class="sr" for="search">Search</label>
+    <input id="search" data-dash-private type="search" placeholder="Search" autocomplete="off" />
+    <label class="sr" for="filter">Filter</label>
+    <select id="filter" data-dash-private></select>
+  </header>
+  <div id="board" data-dash-private></div>
+  <p id="message" hidden></p>
+  <form id="add">
+    <label class="sr" for="name">New row</label>
+    <input id="name" data-dash-private placeholder="New row" maxlength="2000" autocomplete="off" />
+    <label class="sr" for="group">Group</label>
+    <select id="group" data-dash-private></select>
+    <button type="submit">Add</button>
+  </form>
+</div>

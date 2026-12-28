@@ -1,0 +1,22 @@
+{
+  "order": 411,
+  "plan": "max",
+  "extends": "github-notifications",
+  "summary": "Unread GitHub notifications by repository, with filters and Mark as read buttons.",
+  "tags": ["github", "devops", "notifications", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub for your unread notifications, with a classic token with the notifications scope as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "Notifications are grouped by repository, the busiest first. Two menus narrow them to one reason (mentioned, review requested…) or one repository."
+    },
+    {
+      "head": "Read.",
+      "text": "Mark read marks one notification as read with a PATCH to GitHub. Mark all read marks a whole repository read, when no reason filter is set."
+    }
+  ]
+}

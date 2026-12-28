@@ -1,0 +1,53 @@
+<div class="pane">
+  <section class="main">
+    <div class="bar">
+      <label class="size"
+        >Size
+        <select id="size"></select
+      ></label>
+      <div class="modes" role="group" aria-label="What a click does">
+        <button id="fill" type="button" aria-pressed="true" title="Fill squares">■</button>
+        <button id="cross" type="button" aria-pressed="false" title="Cross out squares">×</button>
+      </div>
+      <span id="meta" class="meta">0:00</span>
+    </div>
+    <div class="bar">
+      <span id="status" class="status" aria-live="polite">Making a puzzle…</span>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="check" type="button">Check</button>
+        <button id="new" type="button" class="new">New</button>
+      </div>
+    </div>
+    <div id="wrap" class="wrap">
+      <div id="board" class="board" role="group" aria-label="Picture grid"></div>
+    </div>
+  </section>
+  <aside class="side" aria-label="Preview and record">
+    <h2>Preview</h2>
+    <svg
+      id="preview"
+      class="preview"
+      viewBox="0 0 10 10"
+      role="img"
+      aria-label="The picture so far"
+    >
+      <rect id="preview-bg" width="10" height="10" fill="#e3f7a8" />
+      <path id="preview-ink" d="" fill="#1a1c1f" />
+    </svg>
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Size</th>
+          <th scope="col">Solved</th>
+          <th scope="col" title="Best time without hints">Best</th>
+          <th scope="col" title="Average time">Avg</th>
+        </tr>
+      </thead>
+      <tbody id="stats"></tbody>
+    </table>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

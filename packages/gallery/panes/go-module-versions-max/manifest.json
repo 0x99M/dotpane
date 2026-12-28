@@ -1,0 +1,30 @@
+{
+  "name": "Go release timeline",
+  "description": "Several Go modules side by side: the latest version of each from the Go module proxy, and every tagged release over the last years on one timeline from deps.dev, with how often each module ships and its latest releases. No key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "modules": {
+      "type": "string[]",
+      "label": "Go module paths (up to 10)",
+      "default": [
+        "golang.org/x/text",
+        "golang.org/x/net",
+        "github.com/spf13/cobra",
+        "google.golang.org/grpc",
+        "github.com/stretchr/testify"
+      ]
+    },
+    "years": {
+      "type": "select",
+      "label": "Timeline length",
+      "options": ["1 year", "2 years", "3 years", "5 years"],
+      "default": "2 years"
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "Show prereleases (beta, rc)",
+      "default": false
+    }
+  },
+  "network": ["proxy.golang.org", "api.deps.dev"]
+}

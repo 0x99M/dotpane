@@ -1,0 +1,45 @@
+<div class="pane">
+  <header>
+    <span id="state" class="title">Drought history</span>
+    <div class="tabs" role="group" aria-label="Period">
+      <button type="button" data-years="1" aria-pressed="false">1 y</button>
+      <button type="button" data-years="2" aria-pressed="false">2 y</button>
+      <button type="button" data-years="5" aria-pressed="true">5 y</button>
+      <button type="button" data-years="10" aria-pressed="false">10 y</button>
+    </div>
+  </header>
+  <p id="readout" class="readout">Loading…</p>
+  <div class="chart">
+    <svg
+      id="chart"
+      viewBox="0 0 600 200"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Weekly drought categories over time"
+    ></svg>
+    <div id="axis" class="axis" aria-hidden="true"></div>
+  </div>
+  <div class="bottom">
+    <ul class="legend">
+      <li><i class="c-d0"></i>D0+</li>
+      <li><i class="c-d1"></i>D1+</li>
+      <li><i class="c-d2"></i>D2+</li>
+      <li><i class="c-d3"></i>D3+</li>
+      <li><i class="c-d4"></i>D4</li>
+      <li><i class="us"></i>US D1+</li>
+    </ul>
+    <table id="table" class="table">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Now</th>
+          <th>4 wk</th>
+          <th>13 wk</th>
+          <th>52 wk</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <footer>US Drought Monitor · NDMC, USDA, NOAA</footer>
+</div>

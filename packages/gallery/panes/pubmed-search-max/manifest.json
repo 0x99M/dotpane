@@ -1,0 +1,13 @@
+{
+  "name": "PubMed watch",
+  "description": "Several PubMed searches in tabs with what is new since you last looked, filters for reviews, trials and free full text, abstracts in place and a saved list. NCBI's free E-utilities, no key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "queries": {
+      "type": "string[]",
+      "label": "PubMed searches (up to 4)",
+      "default": ["CRISPR gene therapy", "long COVID", "gut microbiome depression"]
+    }
+  },
+  "network": ["eutils.ncbi.nlm.nih.gov"]
+}

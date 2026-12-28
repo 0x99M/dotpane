@@ -1,0 +1,22 @@
+{
+  "order": 719,
+  "plan": "max",
+  "extends": "readwise-highlight",
+  "summary": "Your Readwise daily review one highlight at a time, your books, and favorites in one click.",
+  "tags": ["readwise", "reading", "books", "quotes", "review"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Review.",
+      "text": "Every hour the pane asks Readwise for today's daily review, with your access token as a placeholder, and lets you step through its highlights."
+    },
+    {
+      "head": "Browse.",
+      "text": "The Books tab lists your books by number of highlights, fetched when you open it. Pick one to read all its highlights."
+    },
+    {
+      "head": "Favorite.",
+      "text": "The star adds Readwise's \"favorite\" tag to a highlight, since the API has no favorite switch, and the pane remembers which ones you starred."
+    }
+  ]
+}

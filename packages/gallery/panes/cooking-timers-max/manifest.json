@@ -1,0 +1,19 @@
+{
+  "name": "Recipe timers",
+  "description": "Recipes as timer sequences: boil the water, cook the pasta, toss in the sauce. Each step starts when the last one ends, several recipes run at once, quick one-off timers too, a choice of sounds, and a ready-at time for each dish. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "sound": {
+      "type": "select",
+      "label": "Sound",
+      "options": ["Bell", "Beep", "Chime", "Silent"],
+      "default": "Bell"
+    },
+    "autoNext": {
+      "type": "boolean",
+      "label": "Start the next step on its own",
+      "default": true
+    }
+  },
+  "network": []
+}

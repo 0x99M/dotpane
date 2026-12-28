@@ -1,0 +1,138 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+#phase {
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-text, #17191c);
+}
+
+[data-kind='work'] #phase {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+[data-kind='rest'] #phase {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.face {
+  flex: 1;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+[data-kind='work'] .face {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+#time {
+  font-size: clamp(34px, 18vmin, 72px);
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+#fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: #3f5800;
+}
+
+.rounds {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rounds li {
+  flex: 1;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--dash-bg, #f1f3f5);
+  border: 1px solid var(--dash-border, #d5d9df);
+}
+
+.rounds li.done {
+  border-color: #3f5800;
+  background: #3f5800;
+}
+
+.rounds li.now {
+  border-color: #1a1c1f;
+  background: #c9f24d;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4px;
+}
+
+button {
+  min-width: 0;
+  min-height: 30px;
+  overflow: hidden;
+  padding: 0 6px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+button.primary {
+  border-color: #c9f24d;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+#total {
+  margin: 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

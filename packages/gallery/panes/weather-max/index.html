@@ -1,0 +1,38 @@
+<div class="pane">
+  <nav id="tabs" aria-label="Places"></nav>
+  <section id="now">
+    <div class="head">
+      <img id="icon" alt="" width="56" height="56" hidden />
+      <div>
+        <div id="temp">--</div>
+        <div id="desc"></div>
+      </div>
+    </div>
+    <dl>
+      <div>
+        <dt>Feels like</dt>
+        <dd id="feels">–</dd>
+      </div>
+      <div>
+        <dt>Humidity</dt>
+        <dd id="humidity">–</dd>
+      </div>
+      <div>
+        <dt>Wind</dt>
+        <dd id="wind">–</dd>
+      </div>
+      <div>
+        <dt>Local time</dt>
+        <dd id="asof">–</dd>
+      </div>
+    </dl>
+  </section>
+  <figure>
+    <svg id="chart" role="img" aria-label="Five-day forecast chart"></svg>
+    <figcaption>
+      <span class="key line"></span>Temperature <span class="key bar"></span>Chance of rain
+    </figcaption>
+  </figure>
+  <ol id="days"></ol>
+  <p id="msg" hidden></p>
+</div>

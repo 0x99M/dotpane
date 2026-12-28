@@ -1,0 +1,27 @@
+{
+  "name": "Food nutrients",
+  "description": "Calories, protein, carbs, fat, fibre and key minerals for a food, from USDA FoodData Central with your own free api.data.gov key. Search in the pane and set the amount in grams.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "food": {
+      "type": "string",
+      "label": "Food to look up, such as banana raw",
+      "default": "banana raw"
+    },
+    "grams": {
+      "type": "number",
+      "label": "Amount in grams",
+      "min": 1,
+      "max": 2000,
+      "default": 100
+    }
+  },
+  "secrets": {
+    "FDC_API_KEY": {
+      "label": "api.data.gov API key (free, for FoodData Central)",
+      "hosts": ["api.nal.usda.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.nal.usda.gov"]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Milestone burn-down",
+  "description": "The open milestones of a GitHub repository with progress and overdue marks, and for the one you pick a burn-down chart built from when its issues were opened and closed, an ideal line to the due date, and its open issues.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repo)",
+      "default": "microsoft/vscode"
+    },
+    "datedOnly": {
+      "type": "boolean",
+      "label": "Only milestones with a due date",
+      "default": true
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Issues read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

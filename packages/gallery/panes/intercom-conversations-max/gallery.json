@@ -1,0 +1,22 @@
+{
+  "order": 1413,
+  "plan": "max",
+  "extends": "intercom-conversations",
+  "summary": "Open and snoozed Intercom conversations by teammate and team, wait times, and snooze or close in place.",
+  "tags": ["intercom", "support", "inbox", "customers", "team"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Every 5 minutes the pane searches Intercom for open and snoozed conversations, 150 at a time, with your access token as a placeholder. Teammate and team names are read once an hour."
+    },
+    {
+      "head": "Group.",
+      "text": "Tiles count open, waiting, unassigned and snoozed conversations. Tabs split the open ones by teammate and team and sort waiting customers into wait-time buckets."
+    },
+    {
+      "head": "Act.",
+      "text": "In the queue, snooze a conversation for an hour, four hours, till tomorrow or Monday at 9:00, or close it; closing asks for a second click first."
+    }
+  ]
+}

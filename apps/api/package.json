@@ -1,0 +1,46 @@
+{
+  "name": "@dotpane/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Auth, canvases, panes, secrets, proxy (NestJS + Fastify).",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/main.js",
+    "invite": "node --conditions=@dotpane/source src/cli/invite.ts",
+    "plan": "node --conditions=@dotpane/source src/cli/plan.ts",
+    "account": "node --conditions=@dotpane/source src/cli/account.ts",
+    "billing": "node --conditions=@dotpane/source src/cli/billing.ts",
+    "market": "node --conditions=@dotpane/source src/cli/market.ts",
+    "wall": "node --conditions=@dotpane/source src/cli/wall.ts",
+    "operator": "node --conditions=@dotpane/source src/cli/operator.ts",
+    "secrets:rewrap": "node --conditions=@dotpane/source src/cli/rewrap.ts",
+    "referrals": "node --conditions=@dotpane/source src/bin/referrals.ts"
+  },
+  "dependencies": {
+    "@dotpane/crypto": "workspace:*",
+    "@dotpane/db": "workspace:*",
+    "@dotpane/gallery": "workspace:*",
+    "@dotpane/net-guard": "workspace:*",
+    "@dotpane/shared": "workspace:*",
+    "@nestjs/common": "12.4.0",
+    "@nestjs/core": "12.4.0",
+    "@nestjs/platform-fastify": "12.4.0",
+    "fastify": "5.12.8",
+    "ioredis": "6.0.0",
+    "nodemailer": "10.3.1",
+    "pino": "10.4.0",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "uuidv7": "1.2.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@dotpane/egress": "workspace:*",
+    "@dotpane/mock-upstream": "workspace:*",
+    "@types/nodemailer": "8.0.2",
+    "drizzle-orm": "0.45.4",
+    "testcontainers": "12.2.1"
+  }
+}

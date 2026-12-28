@@ -1,0 +1,20 @@
+{
+  "name": "Raindrop library",
+  "description": "Your Raindrop.io library in a pane: switch collections, search with Raindrop's own search, filter by your most used tags, and save a new bookmark with tags.",
+  "size": { "default": [6, 6], "min": [4, 4] },
+  "props": {
+    "collection": {
+      "type": "string",
+      "label": "Start in collection (0 all, -1 unsorted, or its ID)",
+      "default": "0"
+    }
+  },
+  "secrets": {
+    "RAINDROP_TOKEN": {
+      "label": "Raindrop.io test token (Settings, Integrations, your app)",
+      "hosts": ["api.raindrop.io"],
+      "required": true
+    }
+  },
+  "network": ["api.raindrop.io"]
+}

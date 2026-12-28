@@ -1,0 +1,72 @@
+{
+  "responses": [
+    {
+      "match": ["formulae.brew.sh/api/formula/wget.json"],
+      "json": {
+        "name": "wget",
+        "full_name": "wget",
+        "tap": "homebrew/core",
+        "oldnames": [],
+        "aliases": [],
+        "desc": "Internet file retriever",
+        "license": "GPL-3.0-or-later",
+        "homepage": "https://www.gnu.org/software/wget/",
+        "versions": {
+          "stable": "1.25.0",
+          "head": "HEAD",
+          "bottle": true
+        },
+        "revision": 2,
+        "keg_only": false,
+        "build_dependencies": ["pkgconf"],
+        "dependencies": ["libidn2", "libpsl", "openssl@4", "gettext", "libunistring"],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "wget": 30308,
+              "wget --HEAD": 50
+            },
+            "90d": {
+              "wget": 96929,
+              "wget --HEAD": 199
+            },
+            "365d": {
+              "wget": 323163,
+              "wget --HEAD": 611
+            }
+          },
+          "install_on_request": {
+            "30d": {
+              "wget": 30054,
+              "wget --HEAD": 50
+            },
+            "90d": {
+              "wget": 96176,
+              "wget --HEAD": 199
+            },
+            "365d": {
+              "wget": 319222,
+              "wget --HEAD": 611
+            }
+          },
+          "build_error": {
+            "30d": {
+              "wget --HEAD": 11,
+              "wget": 4
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    }
+  ]
+}

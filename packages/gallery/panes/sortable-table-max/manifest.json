@@ -1,0 +1,25 @@
+{
+  "name": "Workflow runs",
+  "description": "The last 50 runs of a GitHub Actions workflow: success rate, median time, a duration chart, filters by branch and status, a sortable table, and a button to re-run the failed jobs of a run.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repo)",
+      "default": "vercel/next.js"
+    },
+    "workflow": {
+      "type": "string",
+      "label": "Workflow file, or empty for every workflow",
+      "default": "build_and_deploy.yml"
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Actions read and write access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

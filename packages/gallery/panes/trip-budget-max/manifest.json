@@ -1,0 +1,31 @@
+{
+  "name": "Trip money",
+  "description": "A trip budget with dates and travellers. Log spending in any currency at the rates you type, by category with its own budget, see each day against the daily budget, what is left per day from now and the share per person. Kept in pane storage; no rates are fetched.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Your home currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

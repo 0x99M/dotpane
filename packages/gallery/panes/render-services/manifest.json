@@ -1,0 +1,13 @@
+{
+  "name": "Render services",
+  "description": "Your Render services with their type, region and plan, and the state of the latest deploy of the most recently changed ones: live, building, failed or suspended.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "RENDER_TOKEN": {
+      "label": "Render API key",
+      "hosts": ["api.render.com"],
+      "required": true
+    }
+  },
+  "network": ["api.render.com"]
+}

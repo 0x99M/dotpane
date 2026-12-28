@@ -1,0 +1,13 @@
+{
+  "name": "Date calculator",
+  "description": "Today's date facts plus a date calculator: the days, weeks, months and working days between two dates, and a date plus or minus days, working days, weeks or months.",
+  "size": { "default": [7, 5], "min": [4, 5] },
+  "props": {
+    "weekend": {
+      "type": "select",
+      "label": "Your weekend (for working days)",
+      "options": ["Saturday and Sunday", "Friday and Saturday", "Sunday"],
+      "default": "Saturday and Sunday"
+    }
+  }
+}

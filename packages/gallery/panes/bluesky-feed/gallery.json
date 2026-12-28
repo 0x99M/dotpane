@@ -1,0 +1,17 @@
+{
+  "order": 2010,
+  "plan": "pro",
+  "summary": "The latest posts of a Bluesky account with replies, reposts and likes. No key needed.",
+  "tags": ["bluesky", "social", "feed"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Bluesky's public API for the account's latest 20 posts. No key is needed, and answers are cached for 5 minutes."
+    },
+    {
+      "head": "Show.",
+      "text": "Each post shows its text, how long ago it was posted and its replies, reposts and likes. Reposts say whose post it was; the time opens the post on Bluesky."
+    }
+  ]
+}

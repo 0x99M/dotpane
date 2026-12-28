@@ -1,0 +1,28 @@
+{
+  "name": "Google Calendar",
+  "description": "Your upcoming Google Calendar events, read from the calendar's secret iCal address, day by day.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "calendarId": {
+      "type": "string",
+      "label": "Calendar ID (Settings → Integrate calendar), e.g. you@gmail.com",
+      "default": ""
+    },
+    "days": {
+      "type": "number",
+      "label": "Days ahead",
+      "default": 7,
+      "min": 1,
+      "max": 31
+    }
+  },
+  "secrets": {
+    "ICAL_PATH": {
+      "label": "From the secret address in iCal format: the private-… part",
+      "hosts": ["calendar.google.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["calendar.google.com"]
+}

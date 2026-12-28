@@ -1,0 +1,21 @@
+{
+  "order": 4420,
+  "plan": "pro",
+  "summary": "The cheapest open petrol stations near a place in Germany for E5, E10 or diesel, via Tankerkönig.",
+  "tags": ["fuel", "petrol", "germany", "cars", "prices"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Tankerkönig for the stations within your radius, sorted by the price of the fuel in settings, with your API key as a placeholder. The prices come from the Federal Cartel Office's MTS-K."
+    },
+    {
+      "head": "Pick.",
+      "text": "Stations that are closed or have no price for the fuel are left out. The cheapest one is shown large, in euros per litre."
+    },
+    {
+      "head": "List.",
+      "text": "Below come the next cheapest, each with its brand, street and distance. The data is CC BY 4.0 and credited at the bottom."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <span id="title">Fasting timer</span>
+    <span id="goal"></span>
+  </header>
+  <div class="ring">
+    <svg id="ring" viewBox="0 0 120 120" role="img" aria-label="Fasting progress">
+      <circle class="track" cx="60" cy="60" r="52" />
+      <circle id="arc" class="arc" cx="60" cy="60" r="52" />
+    </svg>
+    <div class="mid">
+      <div id="elapsed">0:00:00</div>
+      <div id="state">Not fasting</div>
+    </div>
+  </div>
+  <dl>
+    <div>
+      <dt id="leftLabel">Left</dt>
+      <dd id="left">–</dd>
+    </div>
+    <div>
+      <dt>Ends at</dt>
+      <dd id="ends">–</dd>
+    </div>
+  </dl>
+  <button type="button" id="toggle">Start fast</button>
+</div>

@@ -1,0 +1,33 @@
+{
+  "name": "Harvest week",
+  "description": "Your Harvest week: hours per day against a daily target, totals per project with the billable part, today's entries with stop and restart buttons, and a form to start a new timer.",
+  "size": { "default": [6, 6], "min": [4, 5] },
+  "props": {
+    "targetHours": {
+      "type": "number",
+      "label": "Daily target (hours)",
+      "default": 8,
+      "min": 0.5,
+      "max": 24
+    },
+    "weekStart": {
+      "type": "select",
+      "label": "Week starts on",
+      "options": ["Monday", "Sunday"],
+      "default": "Monday"
+    }
+  },
+  "secrets": {
+    "HARVEST_TOKEN": {
+      "label": "Harvest personal access token (id.getharvest.com/developers)",
+      "hosts": ["api.harvestapp.com"],
+      "required": true
+    },
+    "HARVEST_ACCOUNT_ID": {
+      "label": "Harvest account ID (shown next to the token)",
+      "hosts": ["api.harvestapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api.harvestapp.com"]
+}

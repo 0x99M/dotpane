@@ -1,0 +1,20 @@
+{
+  "order": 620,
+  "summary": "Visitors on your site right now from Plausible, with today's totals.",
+  "tags": ["plausible", "analytics", "realtime", "traffic"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Now.",
+      "text": "Every 3 minutes the pane asks Plausible's Stats API v2 for unique visitors in the last 5 minutes, which is what Plausible calls current visitors, with your API key as a placeholder."
+    },
+    {
+      "head": "Today.",
+      "text": "Every 15 minutes a second query adds today's visitors and pageviews, in your site's time zone."
+    },
+    {
+      "head": "Budget.",
+      "text": "Open all day, that is about 17,000 calls a month, inside the Stats API's hourly limit."
+    }
+  ]
+}

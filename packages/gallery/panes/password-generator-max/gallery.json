@@ -1,0 +1,22 @@
+{
+  "order": 307,
+  "plan": "max",
+  "extends": "password-generator",
+  "summary": "Passwords or memorable passphrases, several at once, each rated in bits with a time to guess.",
+  "tags": ["tools", "security", "password", "passphrase", "generator"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "Passwords from the character sets you tick, or passphrases from a built-in list of 594 short words, with a separator, capitals and a digit if you like."
+    },
+    {
+      "head": "Rate.",
+      "text": "Strength is the entropy of how it was made, in bits, with the time to guess it at ten billion tries a second."
+    },
+    {
+      "head": "Copy.",
+      "text": "Up to ten at once, each with its own Copy button, or Copy all. They are drawn with crypto.getRandomValues and never saved or sent."
+    }
+  ]
+}

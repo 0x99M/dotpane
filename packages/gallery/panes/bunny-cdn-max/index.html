@@ -1,0 +1,61 @@
+<div class="pane">
+  <header>
+    <strong>bunny.net zone stats</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Pull zones"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" class="msg"></p>
+      <dl class="stats" aria-label="Last 30 days">
+        <div>
+          <dt>Bandwidth</dt>
+          <dd id="z-bandwidth" data-dash-private>–</dd>
+        </div>
+        <div>
+          <dt>Requests</dt>
+          <dd id="z-requests" data-dash-private>–</dd>
+        </div>
+        <div>
+          <dt>Cache hit</dt>
+          <dd id="z-hit">–</dd>
+        </div>
+        <div>
+          <dt>Origin time</dt>
+          <dd id="z-origin">–</dd>
+        </div>
+        <div>
+          <dt>4xx</dt>
+          <dd id="z-4xx" data-dash-private>–</dd>
+        </div>
+        <div>
+          <dt>5xx</dt>
+          <dd id="z-5xx" data-dash-private>–</dd>
+        </div>
+      </dl>
+      <p id="zone-note" class="msg"></p>
+      <p id="tabs" class="tabs" role="tablist" aria-label="Chart">
+        <button type="button" role="tab" data-metric="bandwidth" aria-selected="true">
+          Bandwidth
+        </button>
+        <button type="button" role="tab" data-metric="requests" aria-selected="false">
+          Requests
+        </button>
+        <button type="button" role="tab" data-metric="errors" aria-selected="false">
+          5xx errors
+        </button>
+      </p>
+      <h3 id="chart-label">Bandwidth per day</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Bandwidth per day"></svg>
+      <p class="actions">
+        <button id="purge" type="button" class="act">Purge cache</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

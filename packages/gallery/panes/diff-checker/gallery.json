@@ -1,0 +1,21 @@
+{
+  "order": 3206,
+  "plan": "pro",
+  "summary": "Compare two texts line by line: what was added, what was removed, and where.",
+  "tags": ["diff", "developer", "tools", "text", "compare"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Put the old text on the left and the new text on the right. Both are kept in dash.storage, so they are still there next time."
+    },
+    {
+      "head": "Compare.",
+      "text": "The pane finds the fewest lines to add and remove to turn one into the other (Myers' diff), as you type. Nothing leaves your browser."
+    },
+    {
+      "head": "Read.",
+      "text": "Removed lines are red, added lines green, each with its old and new line number. Long unchanged stretches fold into one row; click it to open them."
+    }
+  ]
+}

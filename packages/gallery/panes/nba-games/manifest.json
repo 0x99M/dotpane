@@ -1,0 +1,20 @@
+{
+  "name": "NBA games today",
+  "description": "Today's NBA games from balldontlie: tip-off times in your time zone, live scores with the quarter and clock, and final results.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "team": {
+      "type": "string",
+      "label": "Team to put first and mark (three-letter code, optional)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "BALLDONTLIE_KEY": {
+      "label": "balldontlie API key (the free plan is enough)",
+      "hosts": ["api.balldontlie.io"],
+      "required": true
+    }
+  },
+  "network": ["api.balldontlie.io"]
+}

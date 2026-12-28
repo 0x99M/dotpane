@@ -1,0 +1,13 @@
+{
+  "name": "US weather desk",
+  "description": "Several US places from the National Weather Service: a 48-hour temperature and rain chart, the seven-day forecast and the active watches and warnings for each place. No key needed.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "places": {
+      "type": "string[]",
+      "label": "Places as latitude,longitude, such as 40.7128,-74.0060",
+      "default": ["40.7128,-74.0060", "41.8781,-87.6298", "34.0522,-118.2437"]
+    }
+  },
+  "network": ["api.weather.gov"]
+}

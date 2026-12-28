@@ -1,0 +1,18 @@
+{
+  "name": "arXiv watch",
+  "description": "The newest papers across several arXiv categories in one list, with a keyword filter, abstracts you can open in place and a saved papers list.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "categories": {
+      "type": "string[]",
+      "label": "Categories, such as cs.AI or quant-ph (up to 8)",
+      "default": ["cs.AI", "cs.LG", "cs.CL"]
+    },
+    "keywords": {
+      "type": "string",
+      "label": "Starting keyword filter (words separated by spaces)",
+      "default": ""
+    }
+  },
+  "network": ["export.arxiv.org"]
+}

@@ -1,0 +1,27 @@
+{
+  "order": 4203,
+  "plan": "max",
+  "extends": "deepl-translate",
+  "summary": "Translate into several languages at once, with glossaries, formality, usage and history.",
+  "note": "DeepL’s free API plan allows 500,000 characters a month.",
+  "tags": ["language", "translation", "deepl", "glossary", "learning"],
+  "refresh": "Usage on open; translations on demand",
+  "steps": [
+    {
+      "head": "Translate.",
+      "text": "One click sends a POST to DeepL's /v2/translate for each target language in the settings (up to six), with the source language and formality you chose."
+    },
+    {
+      "head": "Glossary.",
+      "text": "Pick one of your DeepL glossaries; it is applied to each language it has a dictionary for. The New glossary tab creates one from term = translation lines."
+    },
+    {
+      "head": "Usage.",
+      "text": "When it opens and after each translation the pane reads /v2/usage and shows how many characters of this period's allowance you have used."
+    },
+    {
+      "head": "History.",
+      "text": "The last 25 translations stay in the pane's storage. Click one to see it again without another call."
+    }
+  ]
+}

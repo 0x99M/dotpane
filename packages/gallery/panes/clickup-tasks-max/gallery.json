@@ -1,0 +1,22 @@
+{
+  "order": 713,
+  "plan": "max",
+  "extends": "clickup-tasks",
+  "summary": "Your open ClickUp tasks with time tracked this week, a breakdown by list, and status changes.",
+  "tags": ["clickup", "tasks", "productivity", "time-tracking", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks ClickUp for your open tasks and your time entries since Monday, with your personal token as a placeholder."
+    },
+    {
+      "head": "Add up.",
+      "text": "Each task shows the time you tracked on it this week and in total. The Lists tab draws open tasks and tracked time per list, and a running timer is shown on top."
+    },
+    {
+      "head": "Change.",
+      "text": "Click a status to pick another from that list's statuses; the pane saves it in ClickUp and drops the task when it is closed."
+    }
+  ]
+}

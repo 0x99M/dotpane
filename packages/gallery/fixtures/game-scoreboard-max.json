@@ -1,0 +1,54 @@
+{
+  "storage": {
+    "sheet": {
+      "roster": ["Ana", "Ben", "Cleo", "Dev"],
+      "current": "g2",
+      "games": [
+        {
+          "id": "g1",
+          "name": "Rummy, Friday",
+          "players": ["Ana", "Ben", "Cleo"],
+          "rounds": [
+            [25, 10, 0],
+            [5, 30, 15],
+            [40, 0, 20],
+            [10, 35, 5]
+          ],
+          "target": 0,
+          "lowWins": false,
+          "created": "__AGO_6d__",
+          "done": true
+        },
+        {
+          "id": "g3",
+          "name": "Mini golf",
+          "players": ["Ana", "Dev"],
+          "rounds": [
+            [3, 4],
+            [2, 2],
+            [5, 3]
+          ],
+          "target": 0,
+          "lowWins": true,
+          "created": "__AGO_3d__",
+          "done": true
+        },
+        {
+          "id": "g2",
+          "name": "Card game night",
+          "players": ["Ana", "Ben", "Cleo", "Dev"],
+          "rounds": [
+            [12, 8, 15, 4],
+            [20, 18, 6, 11],
+            [9, 25, 14, 13],
+            [16, 7, 22, 18]
+          ],
+          "target": 100,
+          "lowWins": false,
+          "created": "__AGO_1h__",
+          "done": false
+        }
+      ]
+    }
+  }
+}

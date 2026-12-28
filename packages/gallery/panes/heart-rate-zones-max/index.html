@@ -1,0 +1,67 @@
+<div class="pane">
+  <section class="side" aria-label="Zones">
+    <header>
+      <span class="title">Zones</span>
+      <span id="max"></span>
+    </header>
+    <ol id="zones"></ol>
+    <p class="note" id="note"></p>
+  </section>
+  <section class="main">
+    <div class="tabs" role="group" aria-label="Show">
+      <button type="button" data-view="week" aria-pressed="true">Week</button>
+      <button type="button" data-view="log" aria-pressed="false">Log a session</button>
+      <button type="button" data-view="list" aria-pressed="false">Sessions</button>
+    </div>
+    <div class="view" id="week">
+      <div class="weekhead">
+        <strong id="weekTotal"></strong>
+        <span id="weekCount"></span>
+      </div>
+      <div class="stack" id="stack" role="img" aria-label="This week's minutes per zone"></div>
+      <ul class="legend" id="legend"></ul>
+      <svg id="weeks" role="img" aria-label="Minutes per zone over the last 8 weeks"></svg>
+    </div>
+    <div class="view" id="log" hidden>
+      <div class="row">
+        <label>
+          <span>Date</span>
+          <input id="date" type="date" required />
+        </label>
+        <label class="grow">
+          <span>Activity</span>
+          <input id="activity" type="text" maxlength="40" placeholder="Run, ride, swim…" />
+        </label>
+      </div>
+      <fieldset class="mode">
+        <legend>Enter</legend>
+        <label class="radio"
+          ><input type="radio" name="mode" value="zones" checked /> Minutes per zone</label
+        >
+        <label class="radio"
+          ><input type="radio" name="mode" value="avg" /> Average heart rate</label
+        >
+      </fieldset>
+      <div class="row" id="zoneInputs"></div>
+      <div class="row" id="avgInputs" hidden>
+        <label>
+          <span>Average bpm</span>
+          <input id="avgHr" type="number" min="40" max="230" step="1" />
+        </label>
+        <label>
+          <span>Minutes</span>
+          <input id="avgMin" type="number" min="1" max="600" step="1" />
+        </label>
+        <span class="hint" id="avgZone"></span>
+      </div>
+      <div class="row end">
+        <span class="hint" id="logMsg" role="status"></span>
+        <button id="add" type="button" class="primary">Add session</button>
+      </div>
+    </div>
+    <div class="view" id="list" hidden>
+      <ul class="sessions" id="sessions"></ul>
+      <p class="hint" id="noSessions" hidden>No sessions yet. Add one under Log a session.</p>
+    </div>
+  </section>
+</div>

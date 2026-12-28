@@ -1,0 +1,14 @@
+{
+  "name": "Uptime report",
+  "description": "Your UptimeRobot monitors with uptime over 24 hours, 7 and 30 days, a 24-hour response-time chart and the latest down events of each.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "UPTIMEROBOT_KEY": {
+      "label": "UptimeRobot read-only API key",
+      "hosts": ["api.uptimerobot.com"],
+      "required": true,
+      "in": "body"
+    }
+  },
+  "network": ["api.uptimerobot.com"]
+}

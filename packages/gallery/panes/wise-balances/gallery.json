@@ -1,0 +1,25 @@
+{
+  "order": 2120,
+  "plan": "pro",
+  "summary": "Your Wise balances per currency, jars included, with a read-only personal token.",
+  "tags": ["wise", "banking", "finance", "currency", "balances"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Token.",
+      "text": "Create a read-only personal API token in your Wise account settings under Developer tools (Wise offers these on business accounts) and bind it to the pane. The server adds it to each call."
+    },
+    {
+      "head": "Profile.",
+      "text": "Once a day the pane looks up your Wise profiles and keeps the ids in dash.storage; the setting picks the personal or business one."
+    },
+    {
+      "head": "Balances.",
+      "text": "Every 10 minutes it reads the profile's currency balances and jars. The headline is the currency you name in settings, or the largest balance; the others are listed below with any reserved amount."
+    },
+    {
+      "head": "Read only.",
+      "text": "The pane only reads balances. It never moves money, and it doesn't use balance statements, which need extra verification in many regions."
+    }
+  ]
+}

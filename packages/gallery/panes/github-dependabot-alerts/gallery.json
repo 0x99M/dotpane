@@ -1,0 +1,21 @@
+{
+  "order": 1212,
+  "plan": "pro",
+  "summary": "Open Dependabot alerts of a GitHub repository by severity, with the version that fixes each.",
+  "tags": ["github", "security", "dependencies"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks GitHub for the open Dependabot alerts of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Count.",
+      "text": "The tiles count the alerts by severity: critical, high, medium and low."
+    },
+    {
+      "head": "Fix.",
+      "text": "The list puts the most severe first and shows the package, the advisory and the first version that fixes it, or that no fix exists yet."
+    }
+  ]
+}

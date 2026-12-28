@@ -1,0 +1,18 @@
+<div class="pane">
+  <header>
+    <strong id="place">Place</strong>
+    <span id="date"></span>
+  </header>
+  <svg id="arc" viewBox="0 0 200 112" role="img" aria-label="Daylight">
+    <path class="path" d="M14 96A86 82 0 0 1 186 96"></path>
+    <line class="horizon" x1="4" y1="96" x2="196" y2="96"></line>
+    <circle id="sun" class="sun" cx="-20" cy="-20" r="8"></circle>
+  </svg>
+  <div class="times">
+    <div><span>Sunrise</span><b id="rise">--:--</b></div>
+    <div><span>Day length</span><b id="length">--</b></div>
+    <div><span>Sunset</span><b id="set">--:--</b></div>
+  </div>
+  <p><span id="note"></span> · Solar noon <span id="noon"></span></p>
+  <p id="warn" role="status"></p>
+</div>

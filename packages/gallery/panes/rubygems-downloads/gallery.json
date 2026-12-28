@@ -1,0 +1,21 @@
+{
+  "order": 3018,
+  "plan": "pro",
+  "summary": "A Ruby gem's total downloads, its latest version and that version's downloads.",
+  "tags": ["ruby", "rubygems", "devops", "stats"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the RubyGems.org API for the gem in its settings. No key is needed, and the answer is cached for an hour."
+    },
+    {
+      "head": "Count.",
+      "text": "The big number is every download of the gem so far. Below it are the downloads of the latest version and how long ago it was released."
+    },
+    {
+      "head": "Read.",
+      "text": "The gem's one-line description and licence sit at the bottom, with a link to its page on RubyGems.org."
+    }
+  ]
+}

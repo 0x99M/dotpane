@@ -1,0 +1,23 @@
+{
+  "name": "Review journal",
+  "description": "A guided weekly review with last week's plans beside you, a searchable archive of past reviews, your review streak and a chart of how the weeks have gone. Kept in pane storage for a year.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "questions": {
+      "type": "string[]",
+      "label": "Questions (up to 6; the last one is shown again next week)",
+      "default": [
+        "What went well this week?",
+        "What did not go to plan, and why?",
+        "What did I learn?",
+        "What are my top three for next week?"
+      ]
+    },
+    "reviewDay": {
+      "type": "select",
+      "label": "Review day",
+      "options": ["Friday", "Saturday", "Sunday"],
+      "default": "Friday"
+    }
+  }
+}

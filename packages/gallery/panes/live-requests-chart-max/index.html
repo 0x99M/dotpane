@@ -1,0 +1,55 @@
+<div class="pane" id="pane" data-state="ok">
+  <header>
+    <span id="title">Service health</span>
+    <span id="badge" class="badge" data-dash-private hidden></span>
+  </header>
+  <div class="cards" role="group" aria-label="Series">
+    <button type="button" class="card" data-series="rps" aria-pressed="true">
+      <span class="label">Requests/s</span>
+      <strong data-now="rps" data-dash-private>–</strong>
+      <svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" data-dash-private>
+        <path data-spark="rps"></path>
+      </svg>
+    </button>
+    <button type="button" class="card" data-series="errors" aria-pressed="false">
+      <span class="label">Errors/s</span>
+      <strong data-now="errors" data-dash-private>–</strong>
+      <svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" data-dash-private>
+        <path data-spark="errors"></path>
+      </svg>
+    </button>
+    <button type="button" class="card" data-series="p95" aria-pressed="false">
+      <span class="label">p95 latency</span>
+      <strong data-now="p95" data-dash-private>–</strong>
+      <svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true" data-dash-private>
+        <path data-spark="p95"></path>
+      </svg>
+    </button>
+  </div>
+  <div class="chart">
+    <svg
+      id="chart"
+      data-dash-private
+      viewBox="0 0 400 120"
+      preserveAspectRatio="none"
+      role="img"
+      tabindex="0"
+      aria-label="Chart"
+    >
+      <path id="area"></path>
+      <path id="line"></path>
+      <line id="limit" x1="0" x2="400" visibility="hidden"></line>
+      <line id="cursor" y1="0" y2="120" visibility="hidden"></line>
+    </svg>
+    <span id="readout" class="readout" data-dash-private aria-live="polite"></span>
+  </div>
+  <div class="foot">
+    <div class="windows" role="group" aria-label="Time window">
+      <button type="button" data-window="1" aria-pressed="false">1 h</button>
+      <button type="button" data-window="6" aria-pressed="true">6 h</button>
+      <button type="button" data-window="24" aria-pressed="false">24 h</button>
+    </div>
+    <span id="stats" data-dash-private></span>
+  </div>
+  <p id="note" class="note"></p>
+</div>

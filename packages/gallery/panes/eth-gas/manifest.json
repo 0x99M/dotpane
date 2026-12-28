@@ -1,0 +1,14 @@
+{
+  "name": "Ethereum gas",
+  "description": "Ethereum mainnet gas prices from Etherscan's gas oracle: slow, standard and fast in gwei, the base fee and how full the latest blocks are. Uses your own free Etherscan API key.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "secrets": {
+    "ETHERSCAN_KEY": {
+      "label": "Etherscan API key (free at etherscan.io)",
+      "hosts": ["api.etherscan.io"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.etherscan.io"]
+}

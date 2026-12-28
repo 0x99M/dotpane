@@ -1,0 +1,33 @@
+{
+  "name": "Deploy console",
+  "description": "The newest deploy of several services in tabs: its status and start time, the log as it arrives, counts of warnings and errors, a level filter and search.",
+  "size": { "default": [7, 5], "min": [4, 3] },
+  "props": {
+    "services": {
+      "type": "string[]",
+      "label": "Services, one per line (each gets a tab)",
+      "default": ["api", "web", "worker"]
+    },
+    "level": {
+      "type": "select",
+      "label": "Show at first",
+      "options": ["All lines", "Warnings and errors", "Errors only"],
+      "default": "All lines"
+    },
+    "keep": {
+      "type": "number",
+      "label": "Lines kept per service",
+      "default": 1000,
+      "min": 100,
+      "max": 5000
+    }
+  },
+  "secrets": {
+    "BUILDS_TOKEN": {
+      "label": "Build API token",
+      "hosts": ["api.example.com"],
+      "required": true
+    }
+  },
+  "network": ["api.example.com"]
+}

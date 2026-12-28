@@ -1,0 +1,35 @@
+<div class="pane">
+  <div class="bar">
+    <div class="pills" role="group" aria-label="View">
+      <button type="button" data-view="soon" aria-pressed="true">Upcoming</button>
+      <button type="button" data-view="out" aria-pressed="false">Just out</button>
+      <button type="button" data-view="watch" aria-pressed="false" id="watch-tab">Watchlist</button>
+    </div>
+    <select id="platform" aria-label="Platform"></select>
+    <select id="window" aria-label="Window">
+      <option value="30">Next 30 days</option>
+      <option value="90" selected>Next 90 days</option>
+      <option value="180">Next 180 days</option>
+      <option value="365">Next year</option>
+    </select>
+  </div>
+  <div class="body">
+    <ul id="list" class="list" aria-label="Games"></ul>
+    <aside id="detail" aria-live="polite">
+      <div id="d-img" class="shot"></div>
+      <h2 id="d-name">Select a game</h2>
+      <p id="d-when" class="when"></p>
+      <dl id="d-facts"></dl>
+      <p id="d-desc" class="desc"></p>
+      <div class="actions">
+        <button id="d-watch" type="button" aria-pressed="false" hidden>☆ Watch</button>
+        <a id="d-link" target="_blank" rel="noopener noreferrer" hidden>On RAWG</a>
+      </div>
+    </aside>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <span id="note">Most followed first, grouped by month</span>
+    <a href="https://rawg.io/" target="_blank" rel="noopener noreferrer">Data: RAWG</a>
+  </footer>
+</div>

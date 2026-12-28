@@ -1,0 +1,21 @@
+{
+  "order": 3004,
+  "plan": "pro",
+  "summary": "The open issues of a Codeberg repository, newest first, with their labels.",
+  "tags": ["codeberg", "forgejo", "issues", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Codeberg's Forgejo API for the open issues of the repository in its settings, with your access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "The newest come first. Each row has the number, the title, its labels in their own colours, the milestone, who opened it and the comment count."
+    },
+    {
+      "head": "Count.",
+      "text": "The header shows how many issues are open in all, even when only the latest 30 fit in the list."
+    }
+  ]
+}

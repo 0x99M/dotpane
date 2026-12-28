@@ -1,0 +1,25 @@
+{
+  "name": "Vercel deployments",
+  "description": "The latest Vercel deployments of your account or team, with their state, project, branch and commit.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "team": {
+      "type": "string",
+      "label": "Team ID or slug (empty for your personal account)",
+      "default": ""
+    },
+    "project": {
+      "type": "string",
+      "label": "Project name or ID (empty for all projects)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "VERCEL_TOKEN": {
+      "label": "Vercel access token",
+      "hosts": ["api.vercel.com"],
+      "required": true
+    }
+  },
+  "network": ["api.vercel.com"]
+}

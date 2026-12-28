@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blog index page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:48px!important}
+.sb-row{flex-direction:column!important;align-items:flex-start!important;gap:6px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+<div aria-hidden="true" style="position: absolute; right: -260px; top: -120px; width: 780px; height: 780px; background: radial-gradient(closest-side, rgba(201, 242, 77, 0.7), rgba(201, 242, 77, 0))"></div>
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 64px">
+<dc-import name="SiteNav" current="blog" hint-size="100%,88px"></dc-import>
+
+<main style="display: flex; flex-direction: column; gap: 40px">
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
+<div><h1 style="margin: 0; font-size: clamp(36px, 5.6cqi, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.02">Blog</h1><p style="margin: 10px 0 0; max-width: 560px; font-size: 18px; color: #3d434d">Guides for people who build their own dashboards: API keys, CORS, sandboxing, and panes worth copying.</p></div>
+<a href="SiteBlog.dc.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"></path><circle cx="6" cy="18" r="1.4" style="fill: currentColor"></circle></svg>RSS feed</a>
+</header>
+
+<a href="SitePost.dc.html" style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: clamp(26px, 4.4cqi, 48px); border-radius: 36px; background: #1a1c1f; color: #ffffff; text-decoration: none">
+<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-size: 12.5px; font-weight: 700">{{lead.tag}}</span>
+<h2 style="margin: 0; font-size: clamp(26px, 3.8cqi, 44px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.06; text-wrap: balance">{{lead.title}}</h2>
+<p style="margin: 0; max-width: 560px; color: #c9ced6">{{lead.text}}</p>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; font-size: 14.5px; color: #c9ced6"><span>{{lead.date}}</span><span>{{lead.read}}</span><span style="margin-top: 10px; color: #c9f24d; font-weight: 700">Read the guide</span></div>
+</a>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{posts}}" as="p" hint-placeholder-count="9"><a href="SitePost.dc.html" class="sb-row" style="display: flex; align-items: center; gap: 24px; padding: 22px 26px; border-radius: 24px; background: #ffffff; color: #1a1c1f; text-decoration: none; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04)">
+<span style="flex: 0 0 104px; padding: 4px 0; border-radius: 999px; background: {{p.tagBg}}; font-size: 12.5px; font-weight: 700; text-align: center">{{p.tag}}</span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.3">{{p.title}}</span><span style="display: block; margin-top: 2px; font-size: 15px; color: #3d434d">{{p.text}}</span></span>
+<span style="flex: none; font-size: 14px; color: #5b6270; white-space: nowrap">{{p.date}} · {{p.read}}</span>
+</a></sc-for>
+</div>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const bg = { Guide: '#e3f7a8', Build: '#dcd0ff', Engineering: '#d5e3ff' };
+    const post = (tag, title, text, date, read) => ({ tag: tag, tagBg: bg[tag], title: title, text: text, date: date, read: read + ' min read' });
+    return {
+      lead: post('Guide', 'How to hide an API key in frontend JavaScript', 'You can’t. Anything the browser can read, a visitor can read. Here is what to do instead, with the trade-offs of each option.', '12 January 2027', 7),
+      posts: [
+        post('Guide', 'CORS error on fetch: what causes it and the ways around it', 'Why the browser blocks the call, and which fix fits which case.', '8 Jan 2027', 8),
+        post('Guide', 'Where to run the dashboard an AI wrote for you', 'You have an HTML file and an API key. Four places to put them.', '5 Jan 2027', 6),
+        post('Build', 'A Stripe MRR dashboard in one HTML file', 'Monthly recurring revenue from the Stripe API, in forty lines.', '22 Dec 2026', 9),
+        post('Build', 'GitHub contribution graph as a widget', 'The same green grid, from the GraphQL API, sized to fit anywhere.', '18 Dec 2026', 6),
+        post('Build', 'A GitHub Copilot metrics dashboard from the API', 'Acceptance rate and active users for your organisation.', '15 Dec 2026', 8),
+        post('Engineering', 'What sandbox="allow-scripts" blocks without allow-same-origin', 'What an untrusted frame can and cannot do, tested.', '9 Dec 2026', 10),
+        post('Engineering', 'postMessage with a sandboxed iframe: checking the origin', 'A sandboxed frame’s origin is null. How to know who you are talking to.', '4 Dec 2026', 9),
+        post('Engineering', 'SSRF protection for a fetch endpoint', 'Private ranges, DNS rebinding, redirects and IPv6, one at a time.', '1 Dec 2026', 12),
+        post('Build', 'A wall dashboard on a Raspberry Pi or an old tablet', 'Kiosk mode, a signed-in browser and a canvas that stays up.', '27 Nov 2026', 7),
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

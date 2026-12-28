@@ -1,0 +1,20 @@
+{
+  "name": "River level",
+  "description": "The latest gauge height and flow at a USGS stream gauge, with the last 24 hours as a small chart and whether the river is rising or falling. Uses your free USGS Water Data API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "USGS site number (from waterdata.usgs.gov)",
+      "default": "01646500"
+    }
+  },
+  "secrets": {
+    "USGS_KEY": {
+      "label": "USGS Water Data API key (free at api.waterdata.usgs.gov/signup)",
+      "hosts": ["api.waterdata.usgs.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.waterdata.usgs.gov"]
+}

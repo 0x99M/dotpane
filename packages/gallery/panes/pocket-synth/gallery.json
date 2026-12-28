@@ -1,0 +1,20 @@
+{
+  "order": 10,
+  "summary": "Five notes and the Web Audio API.",
+  "tags": ["fun", "music"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Start.",
+      "text": "The first tap creates an AudioContext, because browsers start sound only after a click or a key press."
+    },
+    {
+      "head": "Play.",
+      "text": "Each pad starts an oscillator at its note’s frequency, moved up or down by the octave in the props."
+    },
+    {
+      "head": "Shape.",
+      "text": "A gain node swells the note in 20 milliseconds and fades it out within a second, so it does not click."
+    }
+  ]
+}

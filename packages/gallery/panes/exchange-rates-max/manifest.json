@@ -1,0 +1,19 @@
+{
+  "name": "Exchange rate charts",
+  "description": "Several currency pairs, each with any base, charted over 30 days to a year: the last rate, the change over the period, the high and low, and the rate on any day under the pointer. Daily rates from Frankfurter; no key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "pairs": {
+      "type": "string[]",
+      "label": "Pairs as BASE/QUOTE, such as EUR/USD (up to 12)",
+      "default": ["EUR/USD", "GBP/USD", "USD/JPY", "USD/CHF", "EUR/GBP", "AUD/USD"]
+    },
+    "range": {
+      "type": "select",
+      "label": "Period shown first",
+      "options": ["30 days", "90 days", "180 days", "1 year"],
+      "default": "90 days"
+    }
+  },
+  "network": ["api.frankfurter.dev"]
+}

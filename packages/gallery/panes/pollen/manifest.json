@@ -1,0 +1,31 @@
+{
+  "name": "Pollen",
+  "description": "Today's pollen levels for grass, trees and weeds at a place, on Google's Universal Pollen Index from 0 to 5, with the plants that are highest today. From the Google Maps Platform Pollen API with your own API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "secrets": {
+    "GOOGLE_POLLEN_API_KEY": {
+      "label": "Google Maps Platform API key with the Pollen API enabled",
+      "hosts": ["pollen.googleapis.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["pollen.googleapis.com"]
+}

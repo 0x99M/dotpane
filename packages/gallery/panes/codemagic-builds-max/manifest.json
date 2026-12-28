@@ -1,0 +1,20 @@
+{
+  "name": "Codemagic build stats",
+  "description": "Your team's Codemagic builds for all apps or the one you pick: 30 days of builds per day by outcome with the share that finished, the latest 20 builds, and a form to start a build of a workflow and branch.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "App to open first (empty: all apps)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CODEMAGIC_TOKEN": {
+      "label": "Codemagic API token",
+      "hosts": ["codemagic.io"],
+      "required": true
+    }
+  },
+  "network": ["codemagic.io"]
+}

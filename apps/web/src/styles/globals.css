@@ -1,0 +1,183 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  /* OQ-152: the browser's own parts (scroll bars, the caret, form controls) follow. */
+  html[data-theme='dark'] {
+    color-scheme: dark;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+  code,
+  kbd,
+  pre {
+    font-family: var(--font-mono);
+  }
+  /* Focus is always visible (UI-BASIC §1): a 2px ink ring, 2px away. */
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* The dotted page behind sign-in and the error pages (the canvas draws its own, grid.ts). */
+.dp-dots {
+  background-image: radial-gradient(circle, var(--color-grid-dot) 1.6px, transparent 2.3px);
+  background-size: 48px 48px;
+}
+
+/* The same dots, close together, behind a small drawing (the empty My panes, OQ-134). */
+.dp-dots-fine {
+  background-image: radial-gradient(circle, var(--color-grid-dot) 1.2px, transparent 1.8px);
+  background-size: 22px 22px;
+}
+
+/*
+ * A pane's extended view (FR-23, features/canvas/extended.tsx). The pane that is open stands over
+ * its neighbours: on the grid each pane is in a box of its own, which has to be raised with it.
+ * While one is open and not pinned, the other panes fade back; a pinned one stands beside them.
+ */
+.react-grid-item:has([data-extended]) {
+  z-index: 30;
+}
+[data-extended-bounds]:has([data-extended='open'])
+  [data-instance]:not(:has([data-extended]))
+  > article {
+  opacity: 0.45;
+}
+/* The corner mark fills while the pointer rests on the pane. */
+.dp-extended-ring circle {
+  fill: none;
+  stroke: var(--color-accent-hover);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 100.5;
+  stroke-dashoffset: 100.5;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  animation: dp-extended-fill 400ms linear forwards;
+}
+@keyframes dp-extended-fill {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dp-extended-ring circle {
+    animation-timing-function: steps(1, end);
+  }
+}
+
+/* react-grid-layout's vendor styles, in the app's tokens (UI-BASIC §1). */
+/* Where a moving pane will land (OQ-132): lime, with a dashed edge, the size of the pane's card. */
+.react-grid-layout .react-grid-item.react-grid-placeholder {
+  background: none;
+  opacity: 1;
+}
+.react-grid-layout .react-grid-item.react-grid-placeholder::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 2px dashed color-mix(in srgb, var(--color-accent) 62%, var(--color-text));
+  border-radius: var(--radius-pane);
+  background: color-mix(in srgb, var(--color-accent) 38%, transparent);
+}
+/* The edges of other panes it lines up with. */
+.dp-guide {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  border-color: color-mix(in srgb, var(--color-accent) 62%, var(--color-text));
+  border-style: solid;
+}
+/* While one pane moves or changes size, the others fade back and the moving one lifts. */
+.dp-moving .react-grid-item:not(.react-draggable-dragging, .resizing, .react-grid-placeholder) {
+  opacity: 0.55;
+}
+.react-grid-item.react-draggable-dragging [data-instance] > article {
+  box-shadow: var(--shadow-overlay);
+  transform: rotate(-1.2deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .react-grid-item.react-draggable-dragging [data-instance] > article {
+    transform: none;
+  }
+}
+.react-grid-item > .react-resizable-handle {
+  /* Inside the card's inset, so the handle sits on the card corner. */
+  right: 6px;
+  bottom: 6px;
+}
+/* A pane that is being moved shows no handles: they come back where it lands. */
+.react-grid-layout .react-grid-item.react-draggable-dragging > .react-resizable-handle {
+  display: none;
+}
+/* Only the corner handle shows on every pane; the chosen pane has one on each side and corner,
+   drawn as small squares on its outline (OQ-132). */
+.react-grid-layout
+  .react-grid-item:not(.dp-chosen)
+  > .react-resizable-handle:not(.react-resizable-handle-se) {
+  display: none;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle {
+  z-index: 11;
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  border: 2px solid var(--color-text);
+  border-radius: 4px;
+  background: var(--color-surface);
+  opacity: 1;
+  transform: none;
+  inset: auto;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle::after {
+  display: none;
+}
+/* The outline is 3px outside the card, which is 6px inside the cell box: its middle is 2px inside the box. */
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-n,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-nw,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-ne {
+  top: -4px;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-s,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-sw,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-se {
+  bottom: -4px;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-w,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-nw,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-sw {
+  left: -4px;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-e,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-ne,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-se {
+  right: -4px;
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-n,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-s {
+  left: calc(50% - 6px);
+}
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-w,
+.react-grid-layout .react-grid-item.dp-chosen > .react-resizable-handle-e {
+  top: calc(50% - 6px);
+}
+.react-grid-item > .react-resizable-handle::after {
+  border-color: var(--color-border-strong);
+}

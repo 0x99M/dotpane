@@ -1,0 +1,20 @@
+{
+  "name": "Slack channel",
+  "description": "The latest 20 messages of one Slack channel, with who wrote them, when, thread replies and reactions. Uses a bot token from your own Slack app.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "props": {
+    "channel": {
+      "type": "string",
+      "label": "Channel name or ID",
+      "default": "general"
+    }
+  },
+  "secrets": {
+    "SLACK_BOT_TOKEN": {
+      "label": "Slack bot token (xoxb-…)",
+      "hosts": ["slack.com"],
+      "required": true
+    }
+  },
+  "network": ["slack.com"]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 715,
+  "plan": "max",
+  "extends": "clockify-today",
+  "summary": "Start and stop your Clockify timer from the canvas, with a chart of the week by project.",
+  "tags": ["clockify", "time-tracking", "timer", "productivity", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane reads your time entries since Monday, and once an hour your projects, with your API key as a placeholder. That stays well inside the Free plan's 30 calls an hour."
+    },
+    {
+      "head": "Time.",
+      "text": "Start sends a new entry with your description and project; Stop ends the running one. The running time counts up every second in the pane."
+    },
+    {
+      "head": "Chart.",
+      "text": "One column per day, Monday to Sunday, stacked in each project's colour, with today and this week's totals and a total per project."
+    }
+  ]
+}

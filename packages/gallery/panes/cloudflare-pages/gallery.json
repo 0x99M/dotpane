@@ -1,0 +1,16 @@
+{
+  "order": 3410,
+  "summary": "Your Cloudflare Pages projects and whether the latest deployment of each is live, building or failed.",
+  "tags": ["cloudflare", "pages", "deploys", "hosting", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Cloudflare API for the Pages projects of your account, with your API token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows live, in progress or failed, with the stage it reached, production or preview, branch, commit message and domain. Recently deployed projects come first."
+    }
+  ]
+}

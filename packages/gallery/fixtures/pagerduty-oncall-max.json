@@ -1,0 +1,662 @@
+{
+  "props": {
+    "email": "ada@example.com"
+  },
+  "responses": [
+    {
+      "match": ["api.pagerduty.com/incidents?"],
+      "json": {
+        "incidents": [
+          {
+            "id": "PT4KHL1",
+            "type": "incident",
+            "summary": "[#1231] Checkout API error rate above 5%",
+            "self": "https://api.pagerduty.com/incidents/PT4KHL1",
+            "html_url": "https://example.pagerduty.com/incidents/PT4KHL1",
+            "incident_number": 1231,
+            "title": "Checkout API error rate above 5%",
+            "created_at": "__AGO_7m__",
+            "updated_at": "__AGO_7m__",
+            "status": "triggered",
+            "service": {
+              "id": "PIJ90N7",
+              "type": "service_reference",
+              "summary": "Checkout API",
+              "self": "https://api.pagerduty.com/services/PIJ90N7",
+              "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+            },
+            "assignments": [
+              {
+                "at": "__AGO_7m__",
+                "assignee": {
+                  "id": "PXPGF42",
+                  "type": "user_reference",
+                  "summary": "Ada Example",
+                  "self": "https://api.pagerduty.com/users/PXPGF42",
+                  "html_url": "https://example.pagerduty.com/users/PXPGF42"
+                }
+              }
+            ],
+            "assigned_via": "escalation_policy",
+            "last_status_change_at": "__AGO_7m__",
+            "resolved_at": null,
+            "first_trigger_log_entry": {
+              "id": "Q02JTSNZWHSEK1",
+              "type": "trigger_log_entry_reference",
+              "summary": "Triggered through the API",
+              "self": "https://api.pagerduty.com/log_entries/Q02JTSNZWHSEK1",
+              "html_url": "https://example.pagerduty.com/log_entries/Q02JTSNZWHSEK1"
+            },
+            "alert_counts": {
+              "all": 2,
+              "triggered": 1,
+              "resolved": 1
+            },
+            "is_mergeable": true,
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "teams": [],
+            "pending_actions": [],
+            "acknowledgements": [],
+            "basic_alert_grouping": null,
+            "alert_grouping": null,
+            "last_status_change_by": {
+              "id": "PIJ90N7",
+              "type": "service_reference",
+              "summary": "Checkout API",
+              "self": "https://api.pagerduty.com/services/PIJ90N7",
+              "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+            },
+            "priority": null,
+            "incidents_responders": [],
+            "responder_requests": [],
+            "subscriber_requests": [],
+            "urgency": "high"
+          },
+          {
+            "id": "PT4KHL2",
+            "type": "incident",
+            "summary": "[#1232] Payment provider latency over 2 s",
+            "self": "https://api.pagerduty.com/incidents/PT4KHL2",
+            "html_url": "https://example.pagerduty.com/incidents/PT4KHL2",
+            "incident_number": 1232,
+            "title": "Payment provider latency over 2 s",
+            "created_at": "__AGO_52m__",
+            "updated_at": "__AGO_52m__",
+            "status": "acknowledged",
+            "service": {
+              "id": "PIJ90N7",
+              "type": "service_reference",
+              "summary": "Checkout API",
+              "self": "https://api.pagerduty.com/services/PIJ90N7",
+              "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+            },
+            "assignments": [
+              {
+                "at": "__AGO_52m__",
+                "assignee": {
+                  "id": "PXPGF42",
+                  "type": "user_reference",
+                  "summary": "Ada Example",
+                  "self": "https://api.pagerduty.com/users/PXPGF42",
+                  "html_url": "https://example.pagerduty.com/users/PXPGF42"
+                }
+              }
+            ],
+            "assigned_via": "escalation_policy",
+            "last_status_change_at": "__AGO_52m__",
+            "resolved_at": null,
+            "first_trigger_log_entry": {
+              "id": "Q02JTSNZWHSEK2",
+              "type": "trigger_log_entry_reference",
+              "summary": "Triggered through the API",
+              "self": "https://api.pagerduty.com/log_entries/Q02JTSNZWHSEK2",
+              "html_url": "https://example.pagerduty.com/log_entries/Q02JTSNZWHSEK2"
+            },
+            "alert_counts": {
+              "all": 2,
+              "triggered": 0,
+              "resolved": 1
+            },
+            "is_mergeable": true,
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "teams": [],
+            "pending_actions": [],
+            "acknowledgements": [
+              {
+                "at": "__AGO_52m__",
+                "acknowledger": {
+                  "id": "PXPGF42",
+                  "type": "user_reference",
+                  "summary": "Ada Example",
+                  "self": "https://api.pagerduty.com/users/PXPGF42",
+                  "html_url": "https://example.pagerduty.com/users/PXPGF42"
+                }
+              }
+            ],
+            "basic_alert_grouping": null,
+            "alert_grouping": null,
+            "last_status_change_by": {
+              "id": "PIJ90N7",
+              "type": "service_reference",
+              "summary": "Checkout API",
+              "self": "https://api.pagerduty.com/services/PIJ90N7",
+              "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+            },
+            "priority": null,
+            "incidents_responders": [],
+            "responder_requests": [],
+            "subscriber_requests": [],
+            "urgency": "high"
+          },
+          {
+            "id": "PT4KHL3",
+            "type": "incident",
+            "summary": "[#1233] Nightly ETL job late",
+            "self": "https://api.pagerduty.com/incidents/PT4KHL3",
+            "html_url": "https://example.pagerduty.com/incidents/PT4KHL3",
+            "incident_number": 1233,
+            "title": "Nightly ETL job late",
+            "created_at": "__AGO_3h__",
+            "updated_at": "__AGO_3h__",
+            "status": "triggered",
+            "service": {
+              "id": "PQL78HM",
+              "type": "service_reference",
+              "summary": "Nightly ETL",
+              "self": "https://api.pagerduty.com/services/PQL78HM",
+              "html_url": "https://example.pagerduty.com/services/PQL78HM"
+            },
+            "assignments": [
+              {
+                "at": "__AGO_3h__",
+                "assignee": {
+                  "id": "PAM4FGS",
+                  "type": "user_reference",
+                  "summary": "Cy Example",
+                  "self": "https://api.pagerduty.com/users/PAM4FGS",
+                  "html_url": "https://example.pagerduty.com/users/PAM4FGS"
+                }
+              }
+            ],
+            "assigned_via": "escalation_policy",
+            "last_status_change_at": "__AGO_3h__",
+            "resolved_at": null,
+            "first_trigger_log_entry": {
+              "id": "Q02JTSNZWHSEK3",
+              "type": "trigger_log_entry_reference",
+              "summary": "Triggered through the API",
+              "self": "https://api.pagerduty.com/log_entries/Q02JTSNZWHSEK3",
+              "html_url": "https://example.pagerduty.com/log_entries/Q02JTSNZWHSEK3"
+            },
+            "alert_counts": {
+              "all": 2,
+              "triggered": 1,
+              "resolved": 1
+            },
+            "is_mergeable": true,
+            "escalation_policy": {
+              "id": "PANZZEQ",
+              "type": "escalation_policy_reference",
+              "summary": "Data Pipeline",
+              "self": "https://api.pagerduty.com/escalation_policies/PANZZEQ",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PANZZEQ"
+            },
+            "teams": [],
+            "pending_actions": [],
+            "acknowledgements": [],
+            "basic_alert_grouping": null,
+            "alert_grouping": null,
+            "last_status_change_by": {
+              "id": "PQL78HM",
+              "type": "service_reference",
+              "summary": "Nightly ETL",
+              "self": "https://api.pagerduty.com/services/PQL78HM",
+              "html_url": "https://example.pagerduty.com/services/PQL78HM"
+            },
+            "priority": null,
+            "incidents_responders": [],
+            "responder_requests": [],
+            "subscriber_requests": [],
+            "urgency": "low"
+          }
+        ],
+        "limit": 25,
+        "offset": 0,
+        "total": null,
+        "more": false
+      }
+    },
+    {
+      "match": ["api.pagerduty.com/oncalls"],
+      "json": {
+        "oncalls": [
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PXPGF42",
+              "type": "user_reference",
+              "summary": "Ada Example",
+              "self": "https://api.pagerduty.com/users/PXPGF42",
+              "html_url": "https://example.pagerduty.com/users/PXPGF42"
+            },
+            "start": "__AGO_20h__",
+            "end": "__IN_4h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PT23IWX",
+              "type": "user_reference",
+              "summary": "Ben Example",
+              "self": "https://api.pagerduty.com/users/PT23IWX",
+              "html_url": "https://example.pagerduty.com/users/PT23IWX"
+            },
+            "start": "__IN_4h__",
+            "end": "__IN_28h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PAM4FGS",
+              "type": "user_reference",
+              "summary": "Cy Example",
+              "self": "https://api.pagerduty.com/users/PAM4FGS",
+              "html_url": "https://example.pagerduty.com/users/PAM4FGS"
+            },
+            "start": "__IN_28h__",
+            "end": "__IN_52h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PXPGF42",
+              "type": "user_reference",
+              "summary": "Ada Example",
+              "self": "https://api.pagerduty.com/users/PXPGF42",
+              "html_url": "https://example.pagerduty.com/users/PXPGF42"
+            },
+            "start": "__IN_52h__",
+            "end": "__IN_76h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PT23IWX",
+              "type": "user_reference",
+              "summary": "Ben Example",
+              "self": "https://api.pagerduty.com/users/PT23IWX",
+              "html_url": "https://example.pagerduty.com/users/PT23IWX"
+            },
+            "start": "__IN_76h__",
+            "end": "__IN_100h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PAM4FGS",
+              "type": "user_reference",
+              "summary": "Cy Example",
+              "self": "https://api.pagerduty.com/users/PAM4FGS",
+              "html_url": "https://example.pagerduty.com/users/PAM4FGS"
+            },
+            "start": "__IN_100h__",
+            "end": "__IN_124h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PXPGF42",
+              "type": "user_reference",
+              "summary": "Ada Example",
+              "self": "https://api.pagerduty.com/users/PXPGF42",
+              "html_url": "https://example.pagerduty.com/users/PXPGF42"
+            },
+            "start": "__IN_124h__",
+            "end": "__IN_148h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PI7DH85",
+              "type": "schedule_reference",
+              "summary": "Web Primary Rotation",
+              "self": "https://api.pagerduty.com/schedules/PI7DH85",
+              "html_url": "https://example.pagerduty.com/schedules/PI7DH85"
+            },
+            "user": {
+              "id": "PT23IWX",
+              "type": "user_reference",
+              "summary": "Ben Example",
+              "self": "https://api.pagerduty.com/users/PT23IWX",
+              "html_url": "https://example.pagerduty.com/users/PT23IWX"
+            },
+            "start": "__IN_148h__",
+            "end": "__IN_172h__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 2,
+            "schedule": {
+              "id": "PJ2KQ7Z",
+              "type": "schedule_reference",
+              "summary": "Web Secondary",
+              "self": "https://api.pagerduty.com/schedules/PJ2KQ7Z",
+              "html_url": "https://example.pagerduty.com/schedules/PJ2KQ7Z"
+            },
+            "user": {
+              "id": "PT23IWX",
+              "type": "user_reference",
+              "summary": "Ben Example",
+              "self": "https://api.pagerduty.com/users/PT23IWX",
+              "html_url": "https://example.pagerduty.com/users/PT23IWX"
+            },
+            "start": "__AGO_3d__",
+            "end": "__IN_4d__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PT20YPA",
+              "type": "escalation_policy_reference",
+              "summary": "Web Platform",
+              "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+            },
+            "escalation_level": 2,
+            "schedule": {
+              "id": "PJ2KQ7Z",
+              "type": "schedule_reference",
+              "summary": "Web Secondary",
+              "self": "https://api.pagerduty.com/schedules/PJ2KQ7Z",
+              "html_url": "https://example.pagerduty.com/schedules/PJ2KQ7Z"
+            },
+            "user": {
+              "id": "P1R8X2K",
+              "type": "user_reference",
+              "summary": "Di Example",
+              "self": "https://api.pagerduty.com/users/P1R8X2K",
+              "html_url": "https://example.pagerduty.com/users/P1R8X2K"
+            },
+            "start": "__IN_4d__",
+            "end": "__IN_11d__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PANZZEQ",
+              "type": "escalation_policy_reference",
+              "summary": "Data Pipeline",
+              "self": "https://api.pagerduty.com/escalation_policies/PANZZEQ",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PANZZEQ"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PQ1ZLAB",
+              "type": "schedule_reference",
+              "summary": "Data Weekly",
+              "self": "https://api.pagerduty.com/schedules/PQ1ZLAB",
+              "html_url": "https://example.pagerduty.com/schedules/PQ1ZLAB"
+            },
+            "user": {
+              "id": "PAM4FGS",
+              "type": "user_reference",
+              "summary": "Cy Example",
+              "self": "https://api.pagerduty.com/users/PAM4FGS",
+              "html_url": "https://example.pagerduty.com/users/PAM4FGS"
+            },
+            "start": "__AGO_2d__",
+            "end": "__IN_5d__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PANZZEQ",
+              "type": "escalation_policy_reference",
+              "summary": "Data Pipeline",
+              "self": "https://api.pagerduty.com/escalation_policies/PANZZEQ",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PANZZEQ"
+            },
+            "escalation_level": 1,
+            "schedule": {
+              "id": "PQ1ZLAB",
+              "type": "schedule_reference",
+              "summary": "Data Weekly",
+              "self": "https://api.pagerduty.com/schedules/PQ1ZLAB",
+              "html_url": "https://example.pagerduty.com/schedules/PQ1ZLAB"
+            },
+            "user": {
+              "id": "P1R8X2K",
+              "type": "user_reference",
+              "summary": "Di Example",
+              "self": "https://api.pagerduty.com/users/P1R8X2K",
+              "html_url": "https://example.pagerduty.com/users/P1R8X2K"
+            },
+            "start": "__IN_5d__",
+            "end": "__IN_12d__"
+          },
+          {
+            "escalation_policy": {
+              "id": "PANZZEQ",
+              "type": "escalation_policy_reference",
+              "summary": "Data Pipeline",
+              "self": "https://api.pagerduty.com/escalation_policies/PANZZEQ",
+              "html_url": "https://example.pagerduty.com/escalation_policies/PANZZEQ"
+            },
+            "escalation_level": 2,
+            "schedule": null,
+            "user": {
+              "id": "P1R8X2K",
+              "type": "user_reference",
+              "summary": "Di Example",
+              "self": "https://api.pagerduty.com/users/P1R8X2K",
+              "html_url": "https://example.pagerduty.com/users/P1R8X2K"
+            },
+            "start": null,
+            "end": null
+          }
+        ],
+        "limit": 100,
+        "offset": 0,
+        "more": false,
+        "total": null
+      }
+    },
+    {
+      "match": ["api.pagerduty.com/incidents/"],
+      "method": "PUT",
+      "json": {
+        "incident": {
+          "id": "PT4KHL1",
+          "type": "incident",
+          "summary": "[#1231] Checkout API error rate above 5%",
+          "self": "https://api.pagerduty.com/incidents/PT4KHL1",
+          "html_url": "https://example.pagerduty.com/incidents/PT4KHL1",
+          "incident_number": 1231,
+          "title": "Checkout API error rate above 5%",
+          "created_at": "__AGO_7m__",
+          "updated_at": "__AGO_7m__",
+          "status": "acknowledged",
+          "service": {
+            "id": "PIJ90N7",
+            "type": "service_reference",
+            "summary": "Checkout API",
+            "self": "https://api.pagerduty.com/services/PIJ90N7",
+            "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+          },
+          "assignments": [
+            {
+              "at": "__AGO_7m__",
+              "assignee": {
+                "id": "PXPGF42",
+                "type": "user_reference",
+                "summary": "Ada Example",
+                "self": "https://api.pagerduty.com/users/PXPGF42",
+                "html_url": "https://example.pagerduty.com/users/PXPGF42"
+              }
+            }
+          ],
+          "assigned_via": "escalation_policy",
+          "last_status_change_at": "__AGO_7m__",
+          "resolved_at": null,
+          "first_trigger_log_entry": {
+            "id": "Q02JTSNZWHSEK1",
+            "type": "trigger_log_entry_reference",
+            "summary": "Triggered through the API",
+            "self": "https://api.pagerduty.com/log_entries/Q02JTSNZWHSEK1",
+            "html_url": "https://example.pagerduty.com/log_entries/Q02JTSNZWHSEK1"
+          },
+          "alert_counts": {
+            "all": 2,
+            "triggered": 1,
+            "resolved": 1
+          },
+          "is_mergeable": true,
+          "escalation_policy": {
+            "id": "PT20YPA",
+            "type": "escalation_policy_reference",
+            "summary": "Web Platform",
+            "self": "https://api.pagerduty.com/escalation_policies/PT20YPA",
+            "html_url": "https://example.pagerduty.com/escalation_policies/PT20YPA"
+          },
+          "teams": [],
+          "pending_actions": [],
+          "acknowledgements": [],
+          "basic_alert_grouping": null,
+          "alert_grouping": null,
+          "last_status_change_by": {
+            "id": "PIJ90N7",
+            "type": "service_reference",
+            "summary": "Checkout API",
+            "self": "https://api.pagerduty.com/services/PIJ90N7",
+            "html_url": "https://example.pagerduty.com/services/PIJ90N7"
+          },
+          "priority": null,
+          "incidents_responders": [],
+          "responder_requests": [],
+          "subscriber_requests": [],
+          "urgency": "high"
+        }
+      }
+    }
+  ]
+}

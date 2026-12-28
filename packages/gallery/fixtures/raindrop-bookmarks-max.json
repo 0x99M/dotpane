@@ -1,0 +1,142 @@
+{
+  "responses": [
+    {
+      "match": ["api.raindrop.io/rest/v1/collections/childrens"],
+      "json": {
+        "result": true,
+        "items": [
+          {
+            "_id": 8492394,
+            "title": "Design systems",
+            "count": 18,
+            "public": false,
+            "view": "list",
+            "sort": 1,
+            "expanded": true,
+            "parent": { "$id": 8492393 },
+            "user": { "$id": 32 },
+            "created": "2025-04-02T10:11:00.000Z",
+            "lastUpdate": "__AGO_3d__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.raindrop.io/rest/v1/collections"],
+      "json": {
+        "result": true,
+        "items": [
+          {
+            "_id": 8492393,
+            "title": "Work",
+            "count": 64,
+            "public": false,
+            "view": "list",
+            "sort": 0,
+            "expanded": true,
+            "user": { "$id": 32 },
+            "created": "2025-03-12T08:00:00.000Z",
+            "lastUpdate": "__AGO_1d__"
+          },
+          {
+            "_id": 8492395,
+            "title": "Recipes",
+            "count": 22,
+            "public": false,
+            "view": "grid",
+            "sort": 2,
+            "expanded": false,
+            "user": { "$id": 32 },
+            "created": "2025-05-20T18:30:00.000Z",
+            "lastUpdate": "__AGO_9d__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.raindrop.io/rest/v1/tags"],
+      "json": {
+        "result": true,
+        "items": [
+          { "_id": "css", "count": 21 },
+          { "_id": "reading list", "count": 14 },
+          { "_id": "typescript", "count": 9 },
+          { "_id": "design", "count": 7 }
+        ]
+      }
+    },
+    {
+      "match": ["api.raindrop.io/rest/v1/raindrops/0"],
+      "json": {
+        "result": true,
+        "items": [
+          {
+            "_id": 712345678,
+            "link": "https://example.com/articles/container-queries",
+            "title": "A practical guide to container queries",
+            "excerpt": "Size components by their container, not the viewport.",
+            "note": "",
+            "type": "article",
+            "user": { "$ref": "users", "$id": 32 },
+            "cover": "https://example.com/images/cq.png",
+            "media": [],
+            "tags": ["css", "design"],
+            "important": true,
+            "removed": false,
+            "created": "__AGO_2h__",
+            "collection": { "$ref": "collections", "$id": 8492394, "oid": 8492394 },
+            "highlights": [],
+            "lastUpdate": "__AGO_2h__",
+            "domain": "example.com",
+            "sort": 712345678,
+            "collectionId": 8492394
+          },
+          {
+            "_id": 712345601,
+            "link": "https://example.org/blog/typescript-erasable-syntax",
+            "title": "Erasable syntax only, explained",
+            "excerpt": "Why some TypeScript features can run directly in Node.",
+            "note": "",
+            "type": "article",
+            "user": { "$ref": "users", "$id": 32 },
+            "cover": "",
+            "media": [],
+            "tags": ["typescript"],
+            "important": false,
+            "removed": false,
+            "created": "__AGO_1d__",
+            "collection": { "$ref": "collections", "$id": 8492393, "oid": 8492393 },
+            "highlights": [],
+            "lastUpdate": "__AGO_1d__",
+            "domain": "example.org",
+            "sort": 712345601,
+            "collectionId": 8492393
+          },
+          {
+            "_id": 712345500,
+            "link": "https://example.net/recipes/weeknight-dal",
+            "title": "Weeknight dal",
+            "excerpt": "",
+            "note": "",
+            "type": "link",
+            "user": { "$ref": "users", "$id": 32 },
+            "cover": "",
+            "media": [],
+            "tags": [],
+            "important": false,
+            "removed": false,
+            "created": "__AGO_4d__",
+            "collection": { "$ref": "collections", "$id": 8492395, "oid": 8492395 },
+            "highlights": [],
+            "lastUpdate": "__AGO_4d__",
+            "domain": "example.net",
+            "sort": 712345500,
+            "collectionId": 8492395
+          }
+        ],
+        "count": 104,
+        "collectionId": 0
+      }
+    }
+  ]
+}

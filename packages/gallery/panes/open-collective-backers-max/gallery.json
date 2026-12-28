@@ -1,0 +1,22 @@
+{
+  "order": 3621,
+  "plan": "max",
+  "extends": "open-collective-backers",
+  "summary": "An Open Collective's income per month for a year, balance, spending, newest backers, tiers and latest expenses.",
+  "tags": ["open-collective", "community", "donations", "sponsors", "open-source", "expenses"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane sends one GraphQL query to Open Collective, with your personal token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Follow the money.",
+      "text": "The tiles give the balance, what came in and went out over 12 months and the contributor count. Income draws a bar per month, this month in lime."
+    },
+    {
+      "head": "Meet backers.",
+      "text": "Backers lists the 20 newest with their tier and lifetime giving. Tiers shows what the collective offers; Expenses lists the 10 latest with paid, pending or rejected."
+    }
+  ]
+}

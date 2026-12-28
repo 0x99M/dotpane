@@ -1,0 +1,21 @@
+{
+  "name": "Discogs crate",
+  "description": "Your Discogs collection at a glance: its estimated value, the records by genre, decade and format, your latest wants, and a random record to play next.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "chart": {
+      "type": "select",
+      "label": "Chart to open with",
+      "options": ["Genre", "Decade", "Format"],
+      "default": "Genre"
+    }
+  },
+  "secrets": {
+    "DISCOGS_TOKEN": {
+      "label": "Discogs personal access token",
+      "hosts": ["api.discogs.com"],
+      "required": true
+    }
+  },
+  "network": ["api.discogs.com"]
+}

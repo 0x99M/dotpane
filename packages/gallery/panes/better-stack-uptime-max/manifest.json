@@ -1,0 +1,20 @@
+{
+  "name": "Uptime incidents",
+  "description": "Your Better Stack Uptime monitors with 30-day availability, and the last 30 days of incidents, where you can acknowledge an ongoing one.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "ackName": {
+      "type": "string",
+      "label": "Acknowledge as (your email or name, optional)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "BETTERSTACK_TOKEN": {
+      "label": "Better Stack Uptime API token",
+      "hosts": ["uptime.betterstack.com"],
+      "required": true
+    }
+  },
+  "network": ["uptime.betterstack.com"]
+}

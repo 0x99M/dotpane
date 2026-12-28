@@ -1,0 +1,21 @@
+{
+  "name": "Sweden departures",
+  "description": "Real-time departures from any Swedish public transport stop (SL, Västtrafik, Skånetrafiken, SJ and the rest): line, destination, platform, delays and cancellations, counted down in minutes. Uses your free Trafiklab Realtime API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "stop": {
+      "type": "string",
+      "label": "Stop name or Trafiklab area ID (740000001 is Stockholm Central)",
+      "default": "740000001"
+    }
+  },
+  "secrets": {
+    "TRAFIKLAB_KEY": {
+      "label": "Trafiklab Realtime API key (free at developer.trafiklab.se)",
+      "hosts": ["realtime-api.trafiklab.se"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["realtime-api.trafiklab.se"]
+}

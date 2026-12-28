@@ -1,0 +1,16 @@
+{
+  "name": "Dependabot alerts",
+  "description": "The open Dependabot security alerts of a GitHub repository, counted by severity, with the vulnerable package and the version that fixes it.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "owner/repo" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Dependabot alerts read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

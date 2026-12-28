@@ -1,0 +1,14 @@
+{
+  "name": "Diff checker",
+  "description": "Paste two versions of a text and see what changed, line by line: added lines in green, removed lines in red, with line numbers and the unchanged parts folded away. Worked out in your browser and kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "show": {
+      "type": "select",
+      "label": "Show",
+      "options": ["Changes and 3 lines around them", "The whole text"],
+      "default": "Changes and 3 lines around them"
+    }
+  },
+  "network": []
+}

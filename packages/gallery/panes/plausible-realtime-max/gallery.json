@@ -1,0 +1,22 @@
+{
+  "order": 621,
+  "plan": "max",
+  "extends": "plausible-realtime",
+  "summary": "Plausible today: visitors now, today against yesterday by hour, top pages, sources and goals.",
+  "tags": ["plausible", "analytics", "realtime", "traffic", "conversions"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Now.",
+      "text": "Every 5 minutes the pane asks Plausible's Stats API v2 for unique visitors in the last 5 minutes, with your API key as a placeholder."
+    },
+    {
+      "head": "By hour.",
+      "text": "Every 30 minutes it reads visitors per hour for yesterday and today and draws both lines; today's line ends at the current hour with a lime dot."
+    },
+    {
+      "head": "Breakdown.",
+      "text": "The same refresh reads today's totals, the top pages and sources, and visitors, conversions and conversion rate for each goal you set up in Plausible."
+    }
+  ]
+}

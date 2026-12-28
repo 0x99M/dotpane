@@ -1,0 +1,41 @@
+<div class="pane">
+  <div class="top">
+    <span class="title">Synth studio</span>
+    <div class="seg" role="group" aria-label="Wave">
+      <button type="button" data-wave="sine" aria-pressed="true">Sine</button>
+      <button type="button" data-wave="triangle" aria-pressed="false">Tri</button>
+      <button type="button" data-wave="square" aria-pressed="false">Square</button>
+      <button type="button" data-wave="sawtooth" aria-pressed="false">Saw</button>
+    </div>
+    <label class="slider">
+      Attack
+      <input id="attack" type="range" min="0" max="1000" step="10" value="20" />
+      <output id="attack-out" for="attack">20 ms</output>
+    </label>
+    <label class="slider">
+      Release
+      <input id="release" type="range" min="20" max="2000" step="10" value="400" />
+      <output id="release-out" for="release">400 ms</output>
+    </label>
+  </div>
+  <div class="transport">
+    <button id="play" type="button" aria-pressed="false">Play</button>
+    <label class="slider">
+      Tempo
+      <input id="tempo" type="range" min="60" max="200" step="1" value="112" />
+      <output id="tempo-out" for="tempo">112 BPM</output>
+    </label>
+    <button id="clear" type="button">Clear</button>
+    <p class="readout" aria-live="polite">
+      <b id="note">–</b>
+      <span id="hz">play a key</span>
+    </p>
+  </div>
+  <div
+    id="steps"
+    class="steps"
+    role="group"
+    aria-label="Sequencer, 8 notes by 16 steps. Arrow keys move, Space turns a step on or off."
+  ></div>
+  <div id="keys" class="keys" role="group" aria-label="Keys, two octaves"></div>
+</div>

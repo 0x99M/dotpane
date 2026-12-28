@@ -1,0 +1,13 @@
+{
+  "name": "Who's on call",
+  "description": "Who is on call right now in PagerDuty for each escalation policy, until when, and who comes next in line.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "PAGERDUTY_KEY": {
+      "label": "PagerDuty REST API key (read-only is enough)",
+      "hosts": ["api.pagerduty.com"],
+      "required": true
+    }
+  },
+  "network": ["api.pagerduty.com"]
+}

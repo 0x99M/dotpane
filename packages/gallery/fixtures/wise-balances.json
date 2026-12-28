@@ -1,0 +1,173 @@
+{
+  "responses": [
+    {
+      "match": ["api.transferwise.com/v2/profiles"],
+      "json": [
+        {
+          "type": "PERSONAL",
+          "id": 14575282,
+          "publicId": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+          "userId": 9889627,
+          "address": {
+            "id": 36086782,
+            "addressFirstLine": "1 Example Street",
+            "city": "Bristol",
+            "countryIso2Code": "GB",
+            "countryIso3Code": "gbr",
+            "postCode": "BS1 0XX",
+            "stateCode": null
+          },
+          "email": "sarah.jenkins@example.com",
+          "createdAt": "2023-01-15T10:30:00",
+          "updatedAt": "2025-06-18T14:20:00",
+          "obfuscated": false,
+          "avatar": null,
+          "currentState": "VISIBLE",
+          "contactDetails": {
+            "email": "sarah.contact@example.com",
+            "phoneNumber": "+447700900123"
+          },
+          "firstName": "Sarah",
+          "lastName": "Jenkins",
+          "preferredName": "Sal",
+          "dateOfBirth": "1985-05-20",
+          "phoneNumber": "+447700900456",
+          "secondaryAddresses": [],
+          "fullName": "Sarah Jenkins"
+        },
+        {
+          "type": "BUSINESS",
+          "id": 14575283,
+          "publicId": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+          "userId": 9889627,
+          "email": "info@example.com",
+          "createdAt": "2023-02-01T09:00:00",
+          "updatedAt": "2025-06-18T14:20:00",
+          "currentState": "VISIBLE",
+          "businessName": "Example Studio Ltd",
+          "registrationNumber": "00000000",
+          "companyType": "LIMITED_COMPANY",
+          "companyRole": "OWNER",
+          "webpage": "https://www.example.com",
+          "fullName": "Example Studio Ltd"
+        }
+      ]
+    },
+    {
+      "match": ["api.transferwise.com/v4/profiles/14575282/balances"],
+      "json": [
+        {
+          "id": 200001,
+          "currency": "EUR",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "EUR"
+          },
+          "cashAmount": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "totalWorth": {
+            "value": 2310.86,
+            "currency": "EUR"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200002,
+          "currency": "USD",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 1250.4,
+            "currency": "USD"
+          },
+          "reservedAmount": {
+            "value": 45.0,
+            "currency": "USD"
+          },
+          "cashAmount": {
+            "value": 1250.4,
+            "currency": "USD"
+          },
+          "totalWorth": {
+            "value": 1295.4,
+            "currency": "USD"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200003,
+          "currency": "GBP",
+          "type": "STANDARD",
+          "name": null,
+          "icon": null,
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "GBP"
+          },
+          "cashAmount": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "totalWorth": {
+            "value": 82.15,
+            "currency": "GBP"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        },
+        {
+          "id": 200004,
+          "currency": "EUR",
+          "type": "SAVINGS",
+          "name": "Holiday",
+          "icon": {
+            "type": "EMOJI",
+            "value": "🏖️"
+          },
+          "investmentState": "NOT_INVESTED",
+          "amount": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "reservedAmount": {
+            "value": 0.0,
+            "currency": "EUR"
+          },
+          "cashAmount": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "totalWorth": {
+            "value": 1200.0,
+            "currency": "EUR"
+          },
+          "creationTime": "2023-01-15T10:43:16.658Z",
+          "modificationTime": "2026-11-14T09:12:40.120Z",
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

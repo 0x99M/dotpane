@@ -1,0 +1,9 @@
+{
+  "name": "DOI lookup",
+  "description": "Look up a DOI in Crossref: title, authors, journal, date, publisher, how often it is cited and how many references it has. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "doi": { "type": "string", "label": "DOI", "default": "10.1038/nature12373" }
+  },
+  "network": ["api.crossref.org"]
+}

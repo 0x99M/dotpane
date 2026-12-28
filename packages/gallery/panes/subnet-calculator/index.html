@@ -1,0 +1,22 @@
+<div class="pane">
+  <input
+    id="cidr"
+    class="cidr"
+    spellcheck="false"
+    autocomplete="off"
+    aria-label="IPv4 address and prefix"
+    placeholder="192.168.1.10/24"
+  />
+  <div class="slide">
+    <input id="prefix" type="range" min="0" max="32" value="24" aria-label="Prefix length" />
+    <output id="plen" for="prefix">/24</output>
+  </div>
+  <p id="msg" class="msg" aria-live="polite"></p>
+  <dl id="facts" class="facts"></dl>
+  <div
+    role="group"
+    id="bits"
+    class="bits"
+    aria-label="Address in binary, network bits marked"
+  ></div>
+</div>

@@ -1,0 +1,14 @@
+{
+  "name": "Markdown table",
+  "description": "Type a table into a grid of cells, add or remove rows and columns, and get a neatly padded Markdown table to copy, with any pipes in your text escaped. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "align": {
+      "type": "select",
+      "label": "Column alignment",
+      "options": ["None", "Left", "Center", "Right"],
+      "default": "None"
+    }
+  },
+  "network": []
+}

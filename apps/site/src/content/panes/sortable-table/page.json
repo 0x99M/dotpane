@@ -1,0 +1,30 @@
+{
+  "order": 3,
+  "component": "PaneTable",
+  "tag": "data",
+  "name": "Sortable table",
+  "summary": "Recent deploys, sorted by any column.",
+  "intro": "A pane that lists the latest runs of a GitHub Actions deploy workflow, checked every minute, in a table you can sort by any column.",
+  "description": "A pane that lists recent runs of a GitHub Actions deploy workflow in a table you can sort by any column. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": "Every minute",
+  "demoNote": "Running here on sample deploys; the real pane reads your workflow’s runs from GitHub.",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every minute the pane asks GitHub’s REST API for the last ten runs of the workflow in its props, with the token as a placeholder."
+    },
+    {
+      "head": "Shape.",
+      "text": "It turns each run into a branch, a status, how long it took and when it started."
+    },
+    {
+      "head": "Sort.",
+      "text": "Each column heading is a button: choosing it sorts the rows by that column, and choosing it again reverses the order."
+    },
+    {
+      "head": "Mark.",
+      "text": "The sorted heading gets an aria-sort attribute, and the CSS draws its arrow from that attribute."
+    }
+  ],
+  "more": ["live-requests-chart", "deploy-log", "traffic-by-source"]
+}

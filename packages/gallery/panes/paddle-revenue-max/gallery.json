@@ -1,0 +1,26 @@
+{
+  "order": 19,
+  "plan": "max",
+  "extends": "paddle-revenue",
+  "summary": "Sales against the period before, per currency, with top products, refunds and the average order.",
+  "tags": ["paddle", "payments", "analytics", "revenue"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Paddle for the completed transactions of the last days and as many days before, with their refund totals, 30 at a time, with your API key as a placeholder."
+    },
+    {
+      "head": "Compare.",
+      "text": "Per currency it adds up sales, earnings after fees, tax and refunds, orders and the average order, and shows each one's change from the period before."
+    },
+    {
+      "head": "Rank.",
+      "text": "Each sale's earnings are shared over its line items by subtotal, so products or prices can be ranked by what they earned. Refunds, chargebacks and credits are listed apart."
+    },
+    {
+      "head": "Stop.",
+      "text": "It reads at most 10 pages (300 transactions) a refresh, so a busy account says \"or more\" and leaves out a change it can't work out."
+    }
+  ]
+}

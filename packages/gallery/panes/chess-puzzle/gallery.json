@@ -1,0 +1,21 @@
+{
+  "order": 2014,
+  "plan": "pro",
+  "summary": "Lichess's puzzle of the day on a board, with its rating, themes and the solution on request.",
+  "tags": ["chess", "lichess", "puzzle", "games"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks Lichess's public API for the daily puzzle. No key is needed, and the answer is cached for an hour."
+    },
+    {
+      "head": "Draw.",
+      "text": "The position is drawn from the side to move, with the opponent's last move marked in lime."
+    },
+    {
+      "head": "Check.",
+      "text": "Think it through, then Show solution lists the moves in short notation. The link opens the puzzle on lichess.org to play it there."
+    }
+  ]
+}

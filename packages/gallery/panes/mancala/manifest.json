@@ -1,0 +1,14 @@
+{
+  "name": "Mancala",
+  "description": "The old sowing game on a board of two rows of six pits and two stores, against the computer. Land in your store to go again, land in an empty pit of yours to capture. Your record and the game in progress are kept in pane storage.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["Take turns", "You", "Computer"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

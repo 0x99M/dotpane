@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shared picture</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 100%; aspect-ratio: {{ratio}}; container-type: inline-size; overflow: hidden; font-family: Manrope, system-ui, sans-serif; color: #1a1c1f; font-weight: 500; line-height: 1.35">
+<div style="position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 2cqw; padding: 3.2cqw; background: {{bg}}">
+
+<div style="display: {{titleDisplay}}; align-items: center; gap: 1.1cqw; color: {{ink}}">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: {{logoSize}}; height: {{logoSize}}; fill: currentColor"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: {{titleSize}}; font-weight: 800; letter-spacing: -0.035em; line-height: 1">{{heading}}</span>
+</div>
+
+<div style="{{gridStyle}}">
+
+<div style="grid-column: 1 / span 3; grid-row: 1 / span 4; display: {{d.weather}}; visibility: {{v.weather}}; min-width: 0">
+<article aria-label="Weather" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; background: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="padding: 5cqw 6.6cqw 0; font-size: 4.6cqw; font-weight: 600; color: #5b6270">Weather · Lisbon</div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 1cqw 6.6cqw 0">
+<div style="font-size: 19cqw; font-weight: 700; letter-spacing: -0.05em; line-height: 1">21°</div>
+<svg viewBox="0 0 48 48" aria-hidden="true" style="width: 18cqw; height: 18cqw; fill: #c9f24d; stroke: #1a1c1f; stroke-width: 2.5; stroke-linecap: round"><circle cx="24" cy="24" r="9"></circle><path d="M24 4v5M24 39v5M4 24h5M39 24h5M9.9 9.9l3.5 3.5M34.6 34.6l3.5 3.5M9.9 38.1l3.5-3.5M34.6 13.4l3.5-3.5" style="fill: none"></path></svg>
+</div>
+<div style="padding: 1.5cqw 6.6cqw 0; font-size: 4.6cqw; color: #5b6270">Sunny · feels like 22°</div>
+<div style="margin-top: auto; display: flex; justify-content: space-between; padding: 0 6.6cqw 5.5cqw; font-size: 4.2cqw; text-align: center">
+<div><div style="color: #5b6270">Now</div><div style="margin-top: 1cqw; font-size: 5cqw; font-weight: 700">21°</div></div>
+<div><div style="color: #5b6270">14</div><div style="margin-top: 1cqw; font-size: 5cqw; font-weight: 700">22°</div></div>
+<div><div style="color: #5b6270">16</div><div style="margin-top: 1cqw; font-size: 5cqw; font-weight: 700">22°</div></div>
+<div><div style="color: #5b6270">18</div><div style="margin-top: 1cqw; font-size: 5cqw; font-weight: 700">20°</div></div>
+<div><div style="color: #5b6270">20</div><div style="margin-top: 1cqw; font-size: 5cqw; font-weight: 700">17°</div></div>
+</div>
+</article>
+</div>
+
+<div style="{{revenueSlot}}; visibility: {{v.revenue}}; min-width: 0">
+<article aria-label="Revenue" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; background: #ffffff; border-radius: {{revenueRadius}}; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 2.6cqw 2.6cqw 0 4.1cqw">
+<span style="font-size: 2.9cqw; font-weight: 600; color: #5b6270">Revenue · Stripe</span>
+<span style="display: flex; gap: 0.4cqw; padding: 0.6cqw; border-radius: 99cqw; background: #f1f3f5; font-size: 2.6cqw; font-weight: 700">
+<span style="padding: 0.6cqw 2cqw; border-radius: 99cqw; color: #5b6270">7d</span>
+<span style="padding: 0.6cqw 2cqw; border-radius: 99cqw; background: #1a1c1f; color: #ffffff">30d</span>
+<span style="padding: 0.6cqw 2cqw; border-radius: 99cqw; color: #5b6270">90d</span>
+</span>
+</div>
+<div style="display: flex; align-items: baseline; gap: 2.2cqw; padding: 1cqw 4.1cqw 0; filter: {{priv}}">
+<span style="font-size: 7.6cqw; font-weight: 700; letter-spacing: -0.04em; font-variant-numeric: tabular-nums">$48,210</span>
+<span style="padding: 0.4cqw 1.8cqw; border-radius: 99cqw; background: #e3f7a8; color: #2f4200; font-size: 2.7cqw; font-weight: 700">+12%</span>
+</div>
+<div style="flex: 1; min-height: 0; padding-top: 1.5cqw">
+<svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true" style="display: block; width: 100%; height: 100%">
+<path d="M0 30 L400 30 M0 60 L400 60 M0 90 L400 90" style="fill: none; stroke: #eceef1; stroke-width: 1; vector-effect: non-scaling-stroke"></path>
+<path d="{{chartArea}}" style="fill: #c9f24d; fill-opacity: 0.55"></path>
+<path d="{{chartLine}}" style="fill: none; stroke: #1a1c1f; stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke"></path>
+</svg>
+</div>
+<div style="display: flex; justify-content: space-between; padding: 1.4cqw 4.1cqw 2.8cqw; font-size: 2.6cqw; color: #5b6270"><span>Oct 20</span><span>Nov 4</span><span>Nov 18</span></div>
+</article>
+</div>
+
+<div style="grid-column: 9 / span 4; grid-row: 1 / span 5; display: {{d.agenda}}; visibility: {{v.agenda}}; min-width: 0">
+<article aria-label="Agenda" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; gap: 2.4cqw; padding: 4.4cqw 4.4cqw 4cqw; background: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="display: flex; align-items: baseline; justify-content: space-between">
+<span style="font-size: 4.4cqw; font-weight: 700; letter-spacing: -0.02em">Wednesday 18</span>
+<span style="font-size: 3.4cqw; font-weight: 600; color: #5b6270">4 events</span>
+</div>
+<sc-for list="{{events}}" as="e" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 3cqw; padding: 2.6cqw 3.2cqw; border-radius: 3.6cqw; background: {{e.bg}}">
+<span aria-hidden="true" style="flex: none; width: 2.2cqw; height: 2.2cqw; border-radius: 50%; background: #1a1c1f; box-shadow: {{e.ring}}"></span>
+<span style="flex: 1; min-width: 0; font-size: 3.7cqw; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; filter: {{priv}}">{{e.title}}</span>
+<span style="font-size: 3.4cqw; color: #5b6270; font-variant-numeric: tabular-nums">{{e.time}}</span>
+</div>
+</sc-for>
+</article>
+</div>
+
+<div style="grid-column: 1 / span 3; grid-row: 5 / span 4; display: {{d.playing}}; visibility: {{v.playing}}; min-width: 0">
+<article aria-label="Now playing" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; gap: 3cqw; padding: 5.2cqw; background: #1a1c1f; color: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.8cqw 2.2cqw rgba(20,24,32,.16); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 4.4cqw">
+<svg viewBox="0 0 56 56" aria-hidden="true" style="flex: none; width: 20.6cqw; height: 20.6cqw; border-radius: 5cqw; background: #c9f24d; fill: none; stroke: #1a1c1f; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0.1 6"><circle cx="28" cy="28" r="20"></circle><circle cx="28" cy="28" r="12"></circle><circle cx="28" cy="28" r="3" style="fill: #1a1c1f; stroke-dasharray: none"></circle></svg>
+<div style="min-width: 0"><div style="font-size: 5.5cqw; font-weight: 700">Lo-fi focus</div><div style="font-size: 4.4cqw; color: #b9bfc8">Playlist · 42 tracks</div></div>
+</div>
+<div>
+<div style="height: 1.5cqw; border-radius: 99cqw; background: #3a3e45; overflow: hidden"><div style="width: 33%; height: 100%; background: #c9f24d"></div></div>
+<div style="display: flex; justify-content: space-between; margin-top: 1.5cqw; font-size: 4cqw; color: #b9bfc8; font-variant-numeric: tabular-nums"><span>1:12</span><span>3:40</span></div>
+</div>
+<div style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 4cqw">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 6.6cqw; height: 6.6cqw; fill: #ffffff"><path d="M7 6h2v12H7zM20 6v12l-9-6z"></path></svg>
+<span style="width: 16cqw; height: 16cqw; display: grid; place-items: center; border-radius: 50%; background: #c9f24d"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 6.6cqw; height: 6.6cqw; fill: #1a1c1f"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></span>
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 6.6cqw; height: 6.6cqw; fill: #ffffff"><path d="M15 6h2v12h-2zM4 6v12l9-6z"></path></svg>
+</div>
+</article>
+</div>
+
+<div style="grid-column: 4 / span 3; grid-row: 5 / span 4; display: {{d.tasks}}; visibility: {{v.tasks}}; min-width: 0">
+<article aria-label="Tasks" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; padding: 4.8cqw 6.6cqw; background: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="display: flex; justify-content: space-between; font-size: 4.6cqw; font-weight: 600; color: #5b6270"><span>Today</span><span>2 of 5</span></div>
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 3.6cqw; min-height: 11.6cqw; font-size: 4.9cqw">
+<span aria-hidden="true" style="flex: none; width: 6.4cqw; height: 6.4cqw; box-sizing: border-box; border-radius: 1.8cqw; border: 0.7cqw solid #1a1c1f; background: {{t.box}}"></span>
+<span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: {{t.color}}; text-decoration: {{t.strike}}; filter: {{priv}}">{{t.text}}</span>
+</div>
+</sc-for>
+</article>
+</div>
+
+<div style="grid-column: 7 / span 2; grid-row: 5 / span 4; display: {{d.focus}}; visibility: {{v.focus}}; min-width: 0">
+<article aria-label="Focus" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; align-items: center; background: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="align-self: stretch; padding: 7cqw 9cqw 0; font-size: 6.6cqw; font-weight: 600; color: #5b6270">Focus</div>
+<div style="position: relative; width: 62cqw; height: 62cqw; margin-top: 4cqw">
+<svg viewBox="0 0 124 124" aria-hidden="true" style="width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 9; stroke-linecap: round"><circle cx="62" cy="62" r="54" style="stroke: #eceef1"></circle><circle cx="62" cy="62" r="54" style="stroke: #1a1c1f; stroke-dasharray: 339.3; stroke-dashoffset: 132"></circle></svg>
+<div style="position: absolute; inset: 0; display: grid; place-items: center; font-size: 13cqw; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums">15:24</div>
+</div>
+<span style="margin-top: auto; margin-bottom: 7cqw; padding: 4.5cqw 10cqw; border-radius: 99cqw; background: #c9f24d; font-size: 6.6cqw; font-weight: 700">Pause</span>
+</article>
+</div>
+
+<div style="grid-column: 9 / span 4; grid-row: 6 / span 3; display: {{d.commits}}; visibility: {{v.commits}}; min-width: 0">
+<article aria-label="Contributions" style="height: 100%; box-sizing: border-box; container-type: inline-size; display: flex; flex-direction: column; gap: 3cqw; padding: 4cqw 5cqw; background: #ffffff; border-radius: 1.6cqw; box-shadow: 0 0.1cqw 0.2cqw rgba(20,24,32,.05), 0 0.8cqw 2.2cqw rgba(20,24,32,.08); overflow: hidden">
+<div style="display: flex; justify-content: space-between; font-size: 3.5cqw; font-weight: 600; color: #5b6270"><span>Commits, 22 weeks</span><span style="color: #1a1c1f">1,284</span></div>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(22, minmax(0, 1fr)); grid-template-rows: repeat(7, auto); grid-auto-flow: column; gap: 0.85cqw">
+<sc-for list="{{heat}}" as="h" hint-placeholder-count="154"><span style="aspect-ratio: 1; border-radius: 0.9cqw; background: {{h.bg}}"></span></sc-for>
+</div>
+</article>
+</div>
+
+</div>
+
+<div style="display: {{markDisplay}}; align-items: center; justify-content: space-between; gap: 2cqw; color: {{ink}}">
+<span style="display: flex; align-items: center; gap: 0.8cqw; font-size: {{markSize}}; font-weight: 800; letter-spacing: -0.02em">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 1.3em; height: 1.3em; fill: currentColor"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>dotpane</span>
+<span style="padding: 0.5em 1.1em; border-radius: 99cqw; background: {{chip}}; font-size: {{markSize}}; font-weight: 700">Made with Dotpane · dotpane.com</span>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"shape":{"editor":"enum","options":["wide","square","tall"],"default":"wide"},"frame":{"editor":"enum","options":["glow","dots","plain","night"],"default":"glow"},"subject":{"editor":"enum","options":["canvas","revenue"],"default":"canvas"},"blur":{"editor":"boolean","default":false},"showTitle":{"editor":"boolean","default":true},"mark":{"editor":"boolean","default":true},"hide":{"editor":null,"default":""},"canvasTitle":{"editor":null,"default":"Ops"},"$preview":{"width":1200,"height":675}}'>
+const SHAPES = {
+  wide: { ratio: '16 / 9', title: '2.4cqw', logo: '2.6cqw', mark: '1.25cqw', single: '50cqw' },
+  square: { ratio: '1 / 1', title: '5.4cqw', logo: '5.4cqw', mark: '1.9cqw', single: '82cqw' },
+  tall: { ratio: '4 / 5', title: '6.4cqw', logo: '6.2cqw', mark: '2.1cqw', single: '86cqw' },
+};
+const DOTS = (c, base) => 'radial-gradient(circle, ' + c + ' 0.14cqw, transparent 0.18cqw) 0 0 / 2.4cqw 2.4cqw, ' + base;
+const FRAMES = {
+  glow: { bg: 'radial-gradient(42cqw 42cqw at 94% 104%, rgba(201,242,77,.75), rgba(201,242,77,0) 70%), radial-gradient(46cqw 46cqw at 2% 108%, rgba(183,156,255,.5), rgba(183,156,255,0) 70%), radial-gradient(40cqw 40cqw at 46% -10%, rgba(109,155,255,.4), rgba(109,155,255,0) 70%), ' + DOTS('rgba(26,28,31,.16)', '#eceef1'), ink: '#1a1c1f', chip: 'rgba(255,255,255,.78)' },
+  dots: { bg: DOTS('rgba(26,28,31,.22)', '#f4f5f7'), ink: '#1a1c1f', chip: '#ffffff' },
+  plain: { bg: '#eceef1', ink: '#1a1c1f', chip: '#ffffff' },
+  night: { bg: DOTS('rgba(255,255,255,.16)', '#141619'), ink: '#ffffff', chip: 'rgba(255,255,255,.12)' },
+};
+const PTS = [22, 28, 25, 34, 31, 40, 37, 45, 43, 52, 49, 60, 58, 66, 72];
+const LINE = PTS.map((v, i) => (i ? 'L' : 'M') + (i * 400 / 14).toFixed(1) + ' ' + (112 - v * 1.3).toFixed(1)).join(' ');
+const LEVELS = ['#eceef1', '#e3f7a8', '#c9f24d', '#8fb62a', '#1a1c1f'];
+const HEAT = [];
+for (let i = 0; i < 154; i++) {
+  const r = (i * 73 + Math.floor(i / 7) * 29 + (i % 5) * 17) % 100;
+  let lvl = r < 30 ? 0 : r < 55 ? 1 : r < 75 ? 2 : r < 92 ? 3 : 4;
+  if (Math.floor(i / 7) > 15 && lvl < 4) lvl++;
+  HEAT.push({ bg: LEVELS[lvl] });
+}
+const EVENTS = [
+  { title: 'Stand-up', time: '09:30' },
+  { title: 'Design review', time: '11:00' },
+  { title: 'Launch review', time: '14:00', now: true },
+  { title: 'Hiring sync', time: '16:30' },
+];
+const TASKS = [
+  { text: 'Ship the pricing page', done: true },
+  { text: 'Reply to invoices', done: true },
+  { text: 'Review PR #212' },
+  { text: 'Book flights' },
+  { text: 'Water the plants' },
+];
+const IDS = ['weather', 'revenue', 'agenda', 'playing', 'tasks', 'focus', 'commits'];
+
+class Component extends DCLogic {
+  renderVals() {
+    const shape = SHAPES[this.props.shape ?? 'wide'] ?? SHAPES.wide;
+    const frame = FRAMES[this.props.frame ?? 'glow'] ?? FRAMES.glow;
+    const single = (this.props.subject ?? 'canvas') === 'revenue';
+    const hidden = String(this.props.hide ?? '').split(',');
+    const d = {}, v = {};
+    for (const id of IDS) {
+      d[id] = single && id !== 'revenue' ? 'none' : 'block';
+      v[id] = hidden.includes(id) && !single ? 'hidden' : 'visible';
+    }
+    const priv = this.props.blur ? 'blur(1.4cqw)' : 'none';
+    return {
+      ratio: shape.ratio,
+      bg: frame.bg,
+      ink: frame.ink,
+      chip: frame.chip,
+      titleDisplay: (this.props.showTitle ?? true) ? 'flex' : 'none',
+      markDisplay: (this.props.mark ?? true) ? 'flex' : 'none',
+      titleSize: shape.title,
+      logoSize: shape.logo,
+      markSize: shape.mark,
+      heading: single ? 'Revenue' : (this.props.canvasTitle ?? 'Ops'),
+      gridStyle: single
+        ? 'display: grid; grid-template-columns: ' + shape.single + '; justify-content: center'
+        : 'display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(8, 4.05cqw); gap: 1cqw',
+      revenueSlot: single ? 'display: block; aspect-ratio: 437 / 234' : 'display: block; grid-column: 4 / span 5; grid-row: 1 / span 4',
+      revenueRadius: single ? '2.6cqw' : '1.6cqw',
+      d, v, priv,
+      chartLine: LINE,
+      chartArea: LINE + ' L400 120 L0 120 Z',
+      heat: HEAT,
+      events: EVENTS.map((e) => ({ ...e, bg: e.now ? '#f1f3f5' : 'transparent', ring: e.now ? '0 0 0 0.9cqw #c9f24d' : 'none' })),
+      tasks: TASKS.map((t) => ({ text: t.text, box: t.done ? '#1a1c1f' : '#ffffff', color: t.done ? '#5b6270' : '#1a1c1f', strike: t.done ? 'line-through' : 'none' })),
+    };
+  }
+}
+</script>
+</body>
+</html>

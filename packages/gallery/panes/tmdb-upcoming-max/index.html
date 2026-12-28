@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Show">
+      <button type="button" role="tab" data-tab="upcoming">Upcoming</button>
+      <button type="button" role="tab" data-tab="movies">Trending</button>
+      <button type="button" role="tab" data-tab="tv">TV</button>
+      <button type="button" role="tab" data-tab="watchlist">
+        Watchlist <span id="count"></span>
+      </button>
+    </div>
+    <div id="window" class="seg" role="group" aria-label="Trending over">
+      <button type="button" data-window="day">Today</button>
+      <button type="button" data-window="week">This week</button>
+    </div>
+  </header>
+  <ul id="grid" class="grid"></ul>
+  <ul id="watch" class="watch" hidden></ul>
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <img
+      class="logo"
+      src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
+      alt="TMDB"
+    />
+    <span>This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+  </footer>
+</div>

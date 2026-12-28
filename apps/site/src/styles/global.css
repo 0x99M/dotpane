@@ -1,0 +1,459 @@
+/* Tokens and base rules from docs/design/site/README.md. Fonts are self-hosted (SITE-07). */
+@import '@fontsource/manrope/latin-500.css';
+@import '@fontsource/manrope/latin-600.css';
+@import '@fontsource/manrope/latin-700.css';
+@import '@fontsource/manrope/latin-800.css';
+@import '@fontsource/jetbrains-mono/latin-400.css';
+@import '@fontsource/jetbrains-mono/latin-500.css';
+@import './tokens.css';
+
+:root {
+  --mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --sans: Manrope, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page);
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--mono);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* The page shell every design board shares: a full-width page that clips its decorations,
+   and a 1200px column with 24px gutters (16px under 560px). */
+.page {
+  position: relative;
+  container-type: inline-size;
+  overflow-x: clip;
+  min-height: 100vh;
+  background: var(--page);
+}
+
+.st {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+@container (max-width: 560px) {
+  .st {
+    padding: 0 16px;
+  }
+}
+
+.skip {
+  position: absolute;
+  left: 16px;
+  top: -80px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: var(--ink-bg);
+  color: var(--on-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip:focus {
+  top: 16px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/*
+ * Touch and scrolling, the same on every page (OQ-152). CSS only, so it also works on the pages
+ * that ship no script of their own. A link to a place on the same page glides there and stops
+ * clear of the top edge; a button rises a little under the pointer and presses in; a link in
+ * running text fills with the accent. None of it moves under reduced motion (SITE-10): the
+ * glide and the lifts are inside `no-preference`, and the rule at the end of this file switches
+ * every transition off.
+ */
+:where(h1, h2, h3, section, article, [id]) {
+  scroll-margin-top: 24px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+:is(a, button):is(.hm-btn, .gp-btn, .btn, .gx-btn, .lg-btn, .sn-cta, .mi-cta, .gx-more-btn, .open) {
+  transition:
+    translate 0.15s cubic-bezier(0.2, 0.8, 0.2, 1),
+    scale 0.15s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.2s,
+    background-color 0.15s,
+    color 0.15s;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :is(a, button):is(
+      .hm-btn,
+      .gp-btn,
+      .btn,
+      .gx-btn,
+      .lg-btn,
+      .sn-cta,
+      .mi-cta,
+      .gx-more-btn,
+      .open
+    ):hover {
+    translate: 0 -2px;
+    box-shadow: 0 10px 24px rgb(var(--shadow-rgb) / 0.16);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(a, button):is(
+      .hm-btn,
+      .gp-btn,
+      .btn,
+      .gx-btn,
+      .lg-btn,
+      .sn-cta,
+      .mi-cta,
+      .gx-more-btn,
+      .open
+    ):active {
+    translate: 0 0;
+    scale: 0.98;
+  }
+}
+
+/* A link in running text, in the docs, a post and the policies: it fills with the accent. */
+:is(.sd-body, .sp-body, .sl-doc) :is(p, li, td, blockquote) a {
+  border-radius: 4px;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    text-decoration-color 0.15s;
+}
+.sd-body :is(p, li, td, blockquote) a {
+  text-decoration-color: var(--lime-deep-3);
+  text-decoration-thickness: 2px;
+}
+@media (hover: hover) {
+  :is(.sd-body, .sp-body, .sl-doc) :is(p, li, td, blockquote) a:hover {
+    background: var(--lime);
+    color: var(--on-accent);
+    text-decoration-color: transparent;
+  }
+}
+
+/*
+ * A surface that is the accent in both themes (a lime card): the text tokens inside it keep
+ * their dark values, whatever the theme, so every rule that colours text with a token still
+ * reads on it.
+ */
+.on-accent {
+  --ink: var(--on-accent);
+  --body: var(--on-accent);
+  --secondary: var(--on-accent-3);
+  --muted: var(--on-accent-3);
+  --ink-rgb: 26 28 31;
+  --stage: var(--on-accent-stage);
+  color: var(--on-accent);
+}
+
+/* A pane's picture is light in both themes: on a dark page it gets a thin edge. */
+img[src^='/gallery/'] {
+  outline: 1px solid var(--picture-edge);
+  outline-offset: -1px;
+}
+
+/*
+ * Motion on the other pages (owner, 2026-11-16), in the home page's vocabulary: the whole page
+ * fades up on load with its heading coming in a beat at a time on top, later blocks rise as they
+ * scroll into view, the decorative glows drift and cards lift under the pointer. CSS only (no
+ * scripts, SITE-07), decorative only, and none of it under reduced motion (SITE-10, below). Legal
+ * pages, /checkout and /thank-you are left alone. Hover lifts and drifts use `translate`, so they
+ * never fight the entrances' `transform`.
+ *
+ * The whole page comes in, not only its heading (owner, 2026-11-17): a heading moving over a body
+ * that is already still looked like a glitch. And a scroll rise finishes 160px into the screen at
+ * most, so a block that is on screen at load never sits half faded waiting for a scroll.
+ */
+@keyframes st-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes st-rise {
+  from {
+    opacity: 0.35;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes st-page {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes st-drift {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 46px -34px;
+  }
+}
+
+/* The whole page, together: docs and blog posts with their side columns. */
+:is(
+  main.pr,
+  main.sec,
+  main.ct,
+  main.sb,
+  main.px-doc,
+  main.cl,
+  main.gl,
+  main.ex,
+  .sd-wrap,
+  .sp-wrap
+) {
+  animation: st-page 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* The heading area of each page, children one after another. */
+:is(
+    main.pr > .hero,
+    main.sec > .hero,
+    main.ct > header,
+    main.sb > .sb-head,
+    main.nf,
+    main.px-doc > header,
+    main.cl > header,
+    main.gl > header,
+    main.ex > header
+  )
+  > *,
+:is(.sp-main article > header, .sd-main > .sd-head) > * {
+  animation: st-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+:is(
+    main.pr > .hero,
+    main.sec > .hero,
+    main.ct > header,
+    main.sb > .sb-head,
+    main.nf,
+    main.px-doc > header,
+    main.cl > header,
+    main.gl > header,
+    main.ex > header
+  )
+  > :nth-child(2),
+:is(.sp-main article > header, .sd-main > .sd-head) > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+:is(
+    main.pr > .hero,
+    main.sec > .hero,
+    main.ct > header,
+    main.sb > .sb-head,
+    main.nf,
+    main.px-doc > header,
+    main.cl > header,
+    main.gl > header,
+    main.ex > header
+  )
+  > :nth-child(n + 3),
+:is(.sp-main article > header, .sd-main > .sd-head) > :nth-child(n + 3) {
+  animation-delay: 0.16s;
+}
+
+/*
+ * First things below the heading, in on load: the plan cards, the latest post, contact cards, the
+ * example's stage, the first changelog entries and the first examples, and the body of a doc or
+ * post with its side columns.
+ */
+:is(
+  main.pr .plans > article,
+  main.ct .cards > *,
+  main.sb .sb-lead,
+  main.ex > .top,
+  main.cl .entries > :nth-child(-n + 2),
+  main.gl .cards > :nth-child(-n + 6)
+) {
+  animation: st-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s both;
+}
+:is(main.pr .plans > article:nth-child(2), main.ct .cards > :nth-child(2)) {
+  animation-delay: 0.3s;
+}
+:is(main.pr .plans > article:nth-child(3), main.ct .cards > :nth-child(3)) {
+  animation-delay: 0.4s;
+}
+main.pr .plans > article:nth-child(4) {
+  animation-delay: 0.5s;
+}
+:is(main.cl .entries > :nth-child(2), main.gl .cards > :nth-child(n + 2):nth-child(-n + 3)) {
+  animation-delay: 0.28s;
+}
+main.gl .cards > :nth-child(n + 4):nth-child(-n + 6) {
+  animation-delay: 0.36s;
+}
+:is(.sd-body, .sd-side, .sd-rail, .sp-body, .sp-rail) {
+  animation: st-page 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.18s both;
+}
+
+/* Everything further down rises as it scrolls into view. */
+:is(
+  main.pr > section:not(.hero, .plans),
+  main.sec > section:not(.hero),
+  main.sec .topic,
+  main.ct > section,
+  main.sb .sb-row,
+  main.px-doc > section,
+  main.ex > section:not(.top),
+  main.cl .entries > :nth-child(n + 3),
+  main.gl .cards > :nth-child(n + 7),
+  main.gl > .cta,
+  .sp-main .more,
+  .sd-main .sd-pn
+) {
+  animation: st-rise 1ms linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry min(70%, 160px);
+}
+
+/* The decorative glows behind the pricing, security, contact and blog pages. */
+.glow {
+  animation: st-drift 26s ease-in-out infinite;
+}
+.glow-violet {
+  animation-duration: 34s;
+  animation-direction: reverse;
+}
+
+/* Cards lift a little under the pointer. */
+:is(
+  main.pr .plans > article,
+  main.ct .cards > *,
+  main.sb .sb-lead,
+  main.sb .sb-row,
+  .sp-main .more a,
+  .sd-pn a
+) {
+  transition:
+    translate 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.25s;
+}
+@media (hover: hover) {
+  :is(
+    main.pr .plans > article,
+    main.ct .cards > *,
+    main.sb .sb-lead,
+    main.sb .sb-row,
+    .sp-main .more a,
+    .sd-pn a
+  ):hover {
+    translate: 0 -4px;
+    box-shadow:
+      0 2px 4px rgb(var(--shadow-rgb) / 0.06),
+      0 18px 40px rgb(var(--shadow-rgb) / 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    main.pr,
+    main.sec,
+    main.ct,
+    main.sb,
+    main.nf,
+    main.px-doc,
+    main.cl,
+    main.gl,
+    main.ex,
+    .sd-wrap,
+    .sp-wrap
+  ),
+  :is(
+      main.pr,
+      main.sec,
+      main.ct,
+      main.sb,
+      main.nf,
+      main.px-doc,
+      main.cl,
+      main.gl,
+      main.ex,
+      .sd-wrap,
+      .sp-wrap
+    )
+    *,
+  .glow {
+    animation: none !important;
+    translate: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

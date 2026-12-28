@@ -1,0 +1,20 @@
+{
+  "order": 3310,
+  "summary": "The open errors of a BugSnag project, with events, users and when each was last seen.",
+  "tags": ["bugsnag", "errors", "crash-reporting", "observability", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "With your personal auth token, the pane looks up your organizations and their projects once an hour, and picks the project you name in settings, or your first one."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks BugSnag's Data Access API for the project's errors whose status is open, sorted the way you choose."
+    },
+    {
+      "head": "List.",
+      "text": "Each row shows the error class, its message and context, how many events and users it hit, and when it was last seen. The dot is the severity: red error, amber warning, blue info."
+    }
+  ]
+}

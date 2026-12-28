@@ -1,0 +1,16 @@
+{
+  "order": 3412,
+  "summary": "Your bunny.net pull zones with bandwidth and charges, and 30 days of requests and cache hits.",
+  "tags": ["bunny-net", "cdn", "bandwidth", "hosting", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the bunny.net API for your pull zones, with your account API key as a placeholder. Account statistics are read every 30 minutes."
+    },
+    {
+      "head": "Show.",
+      "text": "Tiles give bandwidth, requests and cache hit rate for the last 30 days. Each zone shows this month's bandwidth and charges, its hostname and origin, busiest first."
+    }
+  ]
+}

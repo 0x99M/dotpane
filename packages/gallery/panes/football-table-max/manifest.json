@@ -1,0 +1,39 @@
+{
+  "name": "Football league centre",
+  "description": "A football competition from football-data.org in one pane: the full table with home and away splits, every round's fixtures and results, the top scorers, and a card for your team with its next match and form.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "competition": {
+      "type": "select",
+      "label": "Competition",
+      "options": [
+        "Premier League (England)",
+        "Championship (England)",
+        "Bundesliga (Germany)",
+        "Serie A (Italy)",
+        "La Liga (Spain)",
+        "Ligue 1 (France)",
+        "Eredivisie (Netherlands)",
+        "Primeira Liga (Portugal)",
+        "Série A (Brazil)",
+        "Champions League",
+        "European Championship",
+        "World Cup"
+      ],
+      "default": "Premier League (England)"
+    },
+    "team": {
+      "type": "string",
+      "label": "Your team (name or three-letter code, optional)",
+      "default": "Arsenal"
+    }
+  },
+  "secrets": {
+    "FOOTBALL_DATA_KEY": {
+      "label": "football-data.org API token (free plan is enough)",
+      "hosts": ["api.football-data.org"],
+      "required": true
+    }
+  },
+  "network": ["api.football-data.org"]
+}

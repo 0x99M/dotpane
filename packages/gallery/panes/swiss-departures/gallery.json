@@ -1,0 +1,21 @@
+{
+  "order": 4510,
+  "plan": "pro",
+  "summary": "The departure board of any Swiss stop: line, destination, time, delay and platform.",
+  "tags": ["transit", "switzerland", "sbb", "trains", "travel", "commute"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the free Swiss public transport API for the next 60 departures at your stop. No key or account needed."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row shows the line, destination, timetable time, any delay and the platform, with a changed platform highlighted."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the pane counts the minutes to each departure and drops the ones that have left."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "order": 4611,
+  "plan": "max",
+  "extends": "cricket-scores",
+  "summary": "Current cricket matches and a full scorecard: batting, bowling, extras and totals for every innings.",
+  "note": "CricketData’s free plan has a small daily allowance of calls.",
+  "tags": ["sports", "cricket", "scores", "scorecard", "live", "cricketdata"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Matches.",
+      "text": "Every hour (or every 30 minutes or 2 hours, as you choose) the pane asks CricketData.org for the current matches and lists them live first."
+    },
+    {
+      "head": "Scorecard.",
+      "text": "Pick a match to load its scorecard: one tab per innings with each batter's dismissal, runs, balls, fours, sixes and strike rate, and each bowler's figures."
+    },
+    {
+      "head": "Within the plan.",
+      "text": "The scorecard is fetched when you pick a match and again on refresh only while it is live, so a pane open all day stays near 48 calls, inside the free 100."
+    }
+  ]
+}

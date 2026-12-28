@@ -1,0 +1,13 @@
+{
+  "name": "Checkers",
+  "description": "Checkers on an 8×8 board against the computer. Captures are required, jumps chain, and men that reach the far row are crowned. Your game and record are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "showMoves": {
+      "type": "boolean",
+      "label": "Mark the pieces that can move",
+      "default": true
+    }
+  },
+  "network": []
+}

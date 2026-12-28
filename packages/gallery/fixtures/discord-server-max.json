@@ -1,0 +1,212 @@
+{
+  "responses": [
+    {
+      "match": ["discord.com/api/v10/channels/41771983423143938/messages?limit=30"],
+      "json": [
+        {
+          "id": "1180000000000000003",
+          "type": 0,
+          "content": "Shipped the new build, notes are in #announcements",
+          "channel_id": "41771983423143938",
+          "author": {
+            "id": "53908232506183680",
+            "username": "robin",
+            "global_name": "Robin",
+            "avatar": "a_bab14f271d565501444b2ca3be944b25",
+            "discriminator": "0",
+            "public_flags": 0
+          },
+          "attachments": [],
+          "embeds": [],
+          "mentions": [],
+          "mention_roles": [],
+          "pinned": false,
+          "mention_everyone": false,
+          "tts": false,
+          "timestamp": "__AGO_25m__",
+          "edited_timestamp": null,
+          "flags": 0,
+          "components": [],
+          "reactions": [
+            {
+              "count": 4,
+              "me": false,
+              "emoji": {
+                "id": null,
+                "name": "🎉"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1180000000000000002",
+          "type": 0,
+          "content": "",
+          "channel_id": "41771983423143938",
+          "author": {
+            "id": "82198898841029460",
+            "username": "sam",
+            "global_name": null,
+            "avatar": null,
+            "discriminator": "0",
+            "public_flags": 0
+          },
+          "attachments": [
+            {
+              "id": "1180000000000000010",
+              "filename": "screenshot.png",
+              "size": 120394,
+              "url": "https://cdn.discordapp.com/attachments/1/2/screenshot.png",
+              "proxy_url": "https://media.discordapp.net/attachments/1/2/screenshot.png",
+              "content_type": "image/png"
+            }
+          ],
+          "embeds": [],
+          "mentions": [],
+          "mention_roles": [],
+          "pinned": false,
+          "mention_everyone": false,
+          "tts": false,
+          "timestamp": "__AGO_2h__",
+          "edited_timestamp": null,
+          "flags": 0,
+          "components": []
+        },
+        {
+          "id": "1180000000000000001",
+          "type": 0,
+          "content": "Welcome everyone! Introduce yourselves here.",
+          "channel_id": "41771983423143938",
+          "author": {
+            "id": "73193882359173120",
+            "username": "example-mod",
+            "global_name": "Mod",
+            "avatar": null,
+            "discriminator": "0",
+            "public_flags": 0
+          },
+          "attachments": [],
+          "embeds": [],
+          "mentions": [],
+          "mention_roles": [],
+          "pinned": true,
+          "mention_everyone": false,
+          "tts": false,
+          "timestamp": "__AGO_3d__",
+          "edited_timestamp": "__AGO_2d__",
+          "flags": 0,
+          "components": []
+        }
+      ]
+    },
+    {
+      "match": ["discord.com/api/v10/users/@me/guilds"],
+      "json": [
+        {
+          "id": "80351110224678912",
+          "name": "Example Makers",
+          "icon": "8342729096ea3675442027381ff50dfe",
+          "banner": null,
+          "owner": false,
+          "permissions": "36953089",
+          "features": ["COMMUNITY", "NEWS"]
+        }
+      ]
+    },
+    {
+      "match": ["discord.com/api/v10/guilds/80351110224678912/channels"],
+      "json": [
+        {
+          "id": "41771983423143937",
+          "type": 4,
+          "guild_id": "80351110224678912",
+          "position": 0,
+          "name": "Community",
+          "parent_id": null,
+          "nsfw": false,
+          "permission_overwrites": []
+        },
+        {
+          "id": "41771983423143938",
+          "type": 0,
+          "guild_id": "80351110224678912",
+          "position": 0,
+          "name": "general",
+          "topic": "Say hi",
+          "parent_id": "41771983423143937",
+          "nsfw": false,
+          "last_message_id": "155117677105512449",
+          "rate_limit_per_user": 0,
+          "permission_overwrites": []
+        },
+        {
+          "id": "41771983423143939",
+          "type": 5,
+          "guild_id": "80351110224678912",
+          "position": 1,
+          "name": "announcements",
+          "topic": null,
+          "parent_id": "41771983423143937",
+          "nsfw": false,
+          "permission_overwrites": []
+        },
+        {
+          "id": "41771983423143940",
+          "type": 15,
+          "guild_id": "80351110224678912",
+          "position": 2,
+          "name": "help",
+          "topic": "Ask anything",
+          "parent_id": "41771983423143937",
+          "nsfw": false,
+          "permission_overwrites": []
+        },
+        {
+          "id": "41771983423143941",
+          "type": 4,
+          "guild_id": "80351110224678912",
+          "position": 1,
+          "name": "Voice",
+          "parent_id": null,
+          "nsfw": false,
+          "permission_overwrites": []
+        },
+        {
+          "id": "155101607195836416",
+          "type": 2,
+          "guild_id": "80351110224678912",
+          "position": 0,
+          "name": "Lounge",
+          "parent_id": "41771983423143941",
+          "nsfw": false,
+          "bitrate": 64000,
+          "user_limit": 0,
+          "rtc_region": null,
+          "permission_overwrites": []
+        }
+      ]
+    },
+    {
+      "match": ["discord.com/api/v10/guilds/80351110224678912?with_counts=true"],
+      "json": {
+        "id": "80351110224678912",
+        "name": "Example Makers",
+        "icon": "8342729096ea3675442027381ff50dfe",
+        "description": "A place to share what you build",
+        "splash": null,
+        "discovery_splash": null,
+        "features": ["COMMUNITY", "NEWS"],
+        "banner": null,
+        "owner_id": "73193882359173120",
+        "region": "us-east",
+        "verification_level": 1,
+        "premium_tier": 2,
+        "premium_subscription_count": 9,
+        "preferred_locale": "en-US",
+        "approximate_member_count": 4820,
+        "approximate_presence_count": 612,
+        "nsfw_level": 0
+      }
+    }
+  ]
+}

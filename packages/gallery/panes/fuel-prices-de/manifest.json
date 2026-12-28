@@ -1,0 +1,44 @@
+{
+  "name": "Fuel prices (Germany)",
+  "description": "The cheapest open petrol stations near a place in Germany for E5, E10 or diesel, from the official MTS-K price feed through Tankerkönig with your own free API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "Berlin Mitte" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 52.521,
+      "min": 47,
+      "max": 55.1
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": 13.438,
+      "min": 5.8,
+      "max": 15.1
+    },
+    "radius": {
+      "type": "number",
+      "label": "Radius in km (up to 25)",
+      "default": 5,
+      "min": 1,
+      "max": 25
+    },
+    "fuel": {
+      "type": "select",
+      "label": "Fuel",
+      "options": ["E5", "E10", "Diesel"],
+      "default": "E10"
+    }
+  },
+  "secrets": {
+    "TANKERKOENIG_API_KEY": {
+      "label": "Tankerkönig API key (free at creativecommons.tankerkoenig.de)",
+      "hosts": ["creativecommons.tankerkoenig.de"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["creativecommons.tankerkoenig.de"]
+}

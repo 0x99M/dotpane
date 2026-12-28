@@ -1,0 +1,31 @@
+{
+  "name": "Net worth",
+  "description": "List what you own and what you owe, with amounts you can update any time: your net worth is the assets minus the debts. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

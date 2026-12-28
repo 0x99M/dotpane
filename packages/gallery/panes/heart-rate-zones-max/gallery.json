@@ -1,0 +1,26 @@
+{
+  "order": 4109,
+  "plan": "max",
+  "extends": "heart-rate-zones",
+  "summary": "Karvonen or percent-of-max zones, a session log, and your minutes per zone this week and over 8 weeks.",
+  "tags": ["fitness", "heart-rate", "training", "running", "cycling", "log", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Zones.",
+      "text": "Pick heart rate reserve (Karvonen), which works from the gap between your resting and maximum heart rate, or plain percent of maximum. With no maximum set, 220 − age stands in."
+    },
+    {
+      "head": "Log.",
+      "text": "Add a session with the minutes your watch shows in each zone, or with an average heart rate and a duration; the pane then counts the minutes in that average's zone."
+    },
+    {
+      "head": "Chart.",
+      "text": "Week shows this week's minutes per zone, Monday to Sunday, and a stacked chart of the last 8 weeks. Sessions lists what you logged, newest first."
+    },
+    {
+      "head": "Save.",
+      "text": "Sessions are kept in dash.storage for 400 days."
+    }
+  ]
+}

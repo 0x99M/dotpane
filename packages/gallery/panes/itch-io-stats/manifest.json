@@ -1,0 +1,14 @@
+{
+  "name": "itch.io stats",
+  "description": "Views, downloads, purchases and earnings across the games you have on itch.io, with your most viewed game.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "ITCH_KEY": {
+      "label": "itch.io API key (Settings › API keys)",
+      "hosts": ["api.itch.io"],
+      "required": true
+    }
+  },
+  "network": ["api.itch.io"]
+}

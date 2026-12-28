@@ -1,0 +1,65 @@
+<div class="pane">
+  <header>
+    <span id="games">itch.io dashboard</span>
+    <span id="note"></span>
+  </header>
+  <ul class="tiles">
+    <li>
+      <p class="label">Views</p>
+      <p id="views" class="big" data-dash-private>–</p>
+      <p id="views-d" class="delta" data-dash-private></p>
+    </li>
+    <li>
+      <p class="label">Downloads</p>
+      <p id="downloads" class="big" data-dash-private>–</p>
+      <p id="downloads-d" class="delta" data-dash-private></p>
+    </li>
+    <li>
+      <p class="label">Purchases</p>
+      <p id="purchases" class="big" data-dash-private>–</p>
+      <p id="purchases-d" class="delta" data-dash-private></p>
+    </li>
+    <li class="hl">
+      <p class="label">Earnings</p>
+      <p id="earnings" class="big" data-dash-private>–</p>
+      <p id="earnings-d" class="delta" data-dash-private></p>
+    </li>
+  </ul>
+  <section class="chart">
+    <div class="row">
+      <div class="tabs" role="group" aria-label="Chart">
+        <button type="button" data-tab="Views">Views</button>
+        <button type="button" data-tab="Downloads">Downloads</button>
+        <button type="button" data-tab="Purchases">Purchases</button>
+      </div>
+      <span id="chart-note" class="small"></span>
+    </div>
+    <svg
+      id="chart"
+      data-dash-private
+      viewBox="0 0 600 80"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="New per day"
+    >
+      <g id="bars"></g>
+      <line x1="0" x2="600" y1="79.5" y2="79.5" class="base"></line>
+    </svg>
+  </section>
+  <div class="table">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Game</th>
+          <th scope="col">Views</th>
+          <th scope="col">Downloads</th>
+          <th scope="col">Buys</th>
+          <th scope="col">Earned</th>
+          <th scope="col" title="Downloads per view">Conv.</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

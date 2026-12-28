@@ -1,0 +1,20 @@
+{
+  "name": "Codeberg issues",
+  "description": "The open issues of a Codeberg repository, newest first, with their coloured labels, milestone, author and comment count.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repository)",
+      "default": "forgejo/forgejo"
+    }
+  },
+  "secrets": {
+    "CODEBERG_TOKEN": {
+      "label": "Codeberg access token with the read:issue scope",
+      "hosts": ["codeberg.org"],
+      "required": true
+    }
+  },
+  "network": ["codeberg.org"]
+}

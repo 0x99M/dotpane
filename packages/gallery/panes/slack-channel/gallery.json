@@ -1,0 +1,20 @@
+{
+  "order": 3614,
+  "summary": "The latest messages of one Slack channel with names, times, thread replies and reactions.",
+  "tags": ["slack", "chat", "messages", "team"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Create a Slack app in your workspace with the bot scopes channels:history, channels:read and users:read (groups:* for private channels), install it, invite the bot to the channel and save its xoxb- token."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 3 minutes the pane asks Slack for the channel's 20 latest messages, with your token as a placeholder that Dotpane fills in on the server. Names are looked up once and kept in the pane."
+    },
+    {
+      "head": "Show.",
+      "text": "Messages read top to bottom, newest last, with thread reply counts and reactions. Mentions, channel links and web links show as plain text."
+    }
+  ]
+}

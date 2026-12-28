@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>Vercel overview</span>
+    <span id="summary"></span>
+  </header>
+  <ul id="projects"></ul>
+  <div class="builds">
+    <h2 id="builds-title">Build times</h2>
+    <svg
+      id="chart"
+      viewBox="0 0 300 60"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Build times"
+    ></svg>
+  </div>
+  <div class="bar">
+    <h2>Deployments</h2>
+    <label><input type="checkbox" id="only-errors" /> Errors only</label>
+  </div>
+  <ol id="list"></ol>
+  <p id="note" role="status"></p>
+</div>

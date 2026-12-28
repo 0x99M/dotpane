@@ -1,0 +1,20 @@
+{
+  "name": "YAML ↔ JSON",
+  "description": "Paste YAML and get JSON as you type, or swap to turn JSON into clean YAML. Anchors, merges, block text and several documents are understood; a mistake is shown with its line and column. Runs in your browser and is kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "direction": {
+      "type": "select",
+      "label": "Start with",
+      "options": ["YAML to JSON", "JSON to YAML"],
+      "default": "YAML to JSON"
+    },
+    "indent": {
+      "type": "select",
+      "label": "JSON indent",
+      "options": ["2 spaces", "4 spaces"],
+      "default": "2 spaces"
+    }
+  },
+  "network": []
+}

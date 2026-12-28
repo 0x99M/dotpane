@@ -1,0 +1,28 @@
+{
+  "storage": {
+    "lists": [
+      { "id": 1, "name": "Home" },
+      { "id": 2, "name": "Work" },
+      { "id": 3, "name": "Shopping" }
+    ],
+    "list:1": [
+      { "id": 11, "text": "Fix the bathroom tap", "due": "2026-11-12", "done": false, "at": "" },
+      { "id": 12, "text": "Book the boiler service", "due": "__TODAY__", "done": false, "at": "" },
+      { "id": 13, "text": "Return the library books", "due": "", "done": true, "at": "__TODAY__" },
+      {
+        "id": 14,
+        "text": "Plan the weekend trip to the coast with the family",
+        "due": "2026-12-20",
+        "done": false,
+        "at": ""
+      }
+    ],
+    "list:2": [
+      { "id": 21, "text": "Send the quarterly report", "due": "", "done": false, "at": "" }
+    ],
+    "history": [
+      { "text": "Renew the car insurance", "list": "Home", "at": "2026-11-10" },
+      { "text": "Order printer ink", "list": "Work", "at": "2026-11-09" }
+    ]
+  }
+}

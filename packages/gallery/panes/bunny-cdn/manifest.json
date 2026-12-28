@@ -1,0 +1,13 @@
+{
+  "name": "bunny.net CDN",
+  "description": "Your bunny.net pull zones with this month's bandwidth, charges and hostname, and the account's bandwidth, requests and cache hit rate for the last 30 days.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "BUNNY_KEY": {
+      "label": "bunny.net account API key",
+      "hosts": ["api.bunny.net"],
+      "required": true
+    }
+  },
+  "network": ["api.bunny.net"]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Neon branches",
+  "description": "Your Neon Postgres projects and the branches of the one you choose: which is the default, which are protected, each branch's size, parent and when it last changed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project ID (blank: the first project)",
+      "default": ""
+    },
+    "org": {
+      "type": "string",
+      "label": "Organization ID (blank: your first organization)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NEON_KEY": {
+      "label": "Neon API key",
+      "hosts": ["console.neon.tech"],
+      "required": true
+    }
+  },
+  "network": ["console.neon.tech"]
+}

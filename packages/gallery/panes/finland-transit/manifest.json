@@ -1,0 +1,26 @@
+{
+  "name": "Finland stop departures",
+  "description": "The next buses, trams, trains, metros and ferries from a Finnish public transport stop, with real-time minutes and delays, from the Digitransit routing API (HSL, Waltti cities or all of Finland). Uses your free Digitransit API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "stop": {
+      "type": "string",
+      "label": "Stop ID (such as HSL:1040129; find it on reittiopas.hsl.fi)",
+      "default": "HSL:1040129"
+    },
+    "region": {
+      "type": "select",
+      "label": "Region",
+      "options": ["HSL (Helsinki region)", "Waltti (other cities)", "Finland (all)"],
+      "default": "HSL (Helsinki region)"
+    }
+  },
+  "secrets": {
+    "DIGITRANSIT_KEY": {
+      "label": "Digitransit API key (free at portal-api.digitransit.fi)",
+      "hosts": ["api.digitransit.fi"],
+      "required": true
+    }
+  },
+  "network": ["api.digitransit.fi"]
+}

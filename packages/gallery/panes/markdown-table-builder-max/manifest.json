@@ -1,0 +1,20 @@
+{
+  "name": "Table studio",
+  "description": "Build a table in a grid or paste one as CSV, TSV or Markdown; set each column's alignment, sort by any column, move rows, transpose, and undo. Export it as padded or compact Markdown, HTML or CSV. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Table", "Paste", "Export"],
+      "default": "Table"
+    },
+    "format": {
+      "type": "select",
+      "label": "Export as",
+      "options": ["Markdown", "Markdown (compact)", "HTML", "CSV"],
+      "default": "Markdown"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,22 @@
+{
+  "order": 3607,
+  "plan": "max",
+  "extends": "resend-emails",
+  "summary": "Your last 100 Resend emails with status filters and search, delivery rates, sends per day and your sending domains.",
+  "tags": ["resend", "email", "transactional", "deliverability", "domains"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Resend for your last 100 emails, and every 30 minutes for your domains, with your full-access API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Filter.",
+      "text": "The tiles give the share delivered, opened and clicked. Filter the list by last event or search a subject or recipient; Chart draws sends per day for two weeks."
+    },
+    {
+      "head": "Verify.",
+      "text": "Domains shows each sending domain's status and region. For one that isn't verified yet, Verify asks Resend to check its DNS records again, after a second click."
+    }
+  ]
+}

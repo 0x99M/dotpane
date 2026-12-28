@@ -1,0 +1,23 @@
+{
+  "order": 4819,
+  "plan": "max",
+  "extends": "us-inflation",
+  "summary": "Up to 10 years of US inflation charted against 17 categories, all ranked by their latest 12-month rate.",
+  "note": "A BLS API key has to be renewed every year.",
+  "tags": ["inflation", "economy", "cpi", "bls", "prices", "finance", "usa", "charts"],
+  "refresh": "Every 12 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Twice a day the pane makes one call to the BLS Public Data API for 19 CPI-U series over the chosen years, with your free BLS key as a placeholder the server fills in."
+    },
+    {
+      "head": "Rank.",
+      "text": "Each category's 12-month rate is worked out from its index and ranked, with how much that rate moved since the month before."
+    },
+    {
+      "head": "Chart.",
+      "text": "The chart draws all-items inflation and the category you pick, month by month, with a 2 % line for reference. A single month BLS did not publish is filled in from the months either side, and the footer says so."
+    }
+  ]
+}

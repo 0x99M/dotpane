@@ -1,0 +1,32 @@
+{
+  "name": "Honeycomb SLO burn",
+  "description": "Your Honeycomb SLOs with an error-budget burn chart for each, how fast the budget went over the last day and when it runs out at that pace, plus every trigger in the dataset with the firing ones first.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Honeycomb region",
+      "options": ["US", "EU"],
+      "default": "US"
+    },
+    "dataset": {
+      "type": "string",
+      "label": "Dataset slug (__all__ for the whole environment)",
+      "default": "__all__"
+    },
+    "days": {
+      "type": "select",
+      "label": "Burn chart range",
+      "options": ["7 days", "14 days", "30 days", "90 days"],
+      "default": "30 days"
+    }
+  },
+  "secrets": {
+    "HONEYCOMB_API_KEY": {
+      "label": "Honeycomb configuration key (Manage SLOs, Manage Triggers)",
+      "hosts": ["api.eu1.honeycomb.io", "api.honeycomb.io"],
+      "required": true
+    }
+  },
+  "network": ["api.eu1.honeycomb.io", "api.honeycomb.io"]
+}

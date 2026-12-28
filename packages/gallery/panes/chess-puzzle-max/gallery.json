@@ -1,0 +1,22 @@
+{
+  "order": 2015,
+  "plan": "max",
+  "extends": "chess-puzzle",
+  "summary": "Play Lichess's daily puzzle on the board with move checking, hints and a 30-day solving record.",
+  "tags": ["chess", "lichess", "puzzle", "games", "training"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks Lichess's public API for the daily puzzle. No key is needed, and the answer is cached for an hour."
+    },
+    {
+      "head": "Play.",
+      "text": "Click a piece, then the square to move it to. Each move is checked against the solution; a right one plays the opponent's reply for you, a wrong one lets you try again."
+    },
+    {
+      "head": "Keep score.",
+      "text": "Hint marks the piece to move, Show solution plays it out. Days you solve it are kept in the pane's storage: lime for first try, pale lime with help, and your streak."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<div class="pane">
+  <div class="fields">
+    <label>Price <input id="price" type="text" inputmode="decimal" /></label>
+    <label>% off <input id="off" type="number" min="0" max="100" step="1" /></label>
+    <label>Extra % off <input id="extra" type="number" min="0" max="100" step="1" /></label>
+    <label>Sales tax % <input id="tax" type="number" min="0" max="50" step="0.25" /></label>
+  </div>
+  <div class="hero">
+    <span>You pay</span>
+    <b id="pay"></b>
+  </div>
+  <dl>
+    <div>
+      <dt>You save</dt>
+      <dd id="save"></dd>
+    </div>
+    <div>
+      <dt>Real discount</dt>
+      <dd id="real"></dd>
+    </div>
+    <div>
+      <dt>Tax</dt>
+      <dd id="tax-amount"></dd>
+    </div>
+  </dl>
+  <p id="error" class="error" hidden></p>
+</div>

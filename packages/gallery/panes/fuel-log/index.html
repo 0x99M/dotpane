@@ -1,0 +1,45 @@
+<div class="pane">
+  <div class="hero">
+    <span>Average</span>
+    <b id="avg"></b>
+  </div>
+  <dl>
+    <div>
+      <dt>Last tank</dt>
+      <dd id="last" data-dash-private></dd>
+    </div>
+    <div>
+      <dt id="cost-label">Fuel cost per km</dt>
+      <dd id="per" data-dash-private></dd>
+    </div>
+  </dl>
+  <form id="add" class="add">
+    <input
+      id="odo"
+      type="text"
+      inputmode="numeric"
+      placeholder="Odometer"
+      aria-label="Odometer reading"
+      required
+    />
+    <input
+      id="vol"
+      type="text"
+      inputmode="decimal"
+      placeholder="Litres"
+      aria-label="Fuel added"
+      required
+    />
+    <input
+      id="cost"
+      type="text"
+      inputmode="decimal"
+      placeholder="Paid"
+      aria-label="Amount paid"
+      required
+    />
+    <button type="submit" class="primary">Add</button>
+  </form>
+  <ul id="list" class="rows" data-dash-private aria-label="Fill-ups"></ul>
+  <p id="error" class="error" hidden></p>
+</div>

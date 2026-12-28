@@ -1,0 +1,66 @@
+<div class="pane">
+  <header>
+    <div class="stats">
+      <div class="rta" id="rtaBox">
+        <span>Ready to Assign</span><b id="rta" data-dash-private>–</b>
+      </div>
+      <div><span id="monthName">This month</span><b id="spent" data-dash-private>–</b></div>
+      <div><span>Age of money</span><b id="age" data-dash-private>–</b></div>
+    </div>
+    <div class="months">
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 120 40"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Spending in the last six months"
+      ></svg>
+      <div id="monthLabels" class="labels"></div>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-view="Budget">Budget</button>
+    <button type="button" role="tab" data-view="Accounts">Accounts</button>
+    <button type="button" role="tab" data-view="Add">Add</button>
+  </div>
+
+  <section id="budget" class="view">
+    <div id="alerts" data-dash-private class="alerts" hidden></div>
+    <div class="filter" role="group" aria-label="Show">
+      <button type="button" data-filter="all">All</button>
+      <button type="button" data-filter="over">Overspent</button>
+      <button type="button" data-filter="under">Underfunded</button>
+    </div>
+    <ul id="cats" class="list" aria-label="Categories"></ul>
+  </section>
+
+  <section id="accounts" class="view" hidden>
+    <div class="worth"><span>Net worth</span><b id="worth" data-dash-private>–</b></div>
+    <ul id="accts" class="list" aria-label="Accounts"></ul>
+  </section>
+
+  <section id="add" class="view" hidden>
+    <form id="form" class="form">
+      <label>Account<select id="account" required></select></label>
+      <label>Category<select id="category"></select></label>
+      <label>Payee<input id="payee" maxlength="200" placeholder="Corner shop" /></label>
+      <label
+        >Type<select id="flow">
+          <option value="out">Outflow</option>
+          <option value="in">Inflow</option>
+        </select></label
+      >
+      <label
+        >Amount<input id="amount" type="number" min="0.01" step="0.01" inputmode="decimal" required
+      /></label>
+      <label>Date<input id="date" type="date" required /></label>
+      <label class="wide">Memo<input id="memo" maxlength="500" /></label>
+      <button id="save" type="submit" class="wide">Add transaction</button>
+    </form>
+    <p id="result" data-dash-private class="result" aria-live="polite"></p>
+  </section>
+
+  <p id="note" class="note">Loading…</p>
+</div>

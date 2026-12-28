@@ -1,0 +1,26 @@
+{
+  "name": "Jotform submissions",
+  "description": "The latest Jotform submissions, from one form or all of them: how many are unread and a short preview of each.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "form": {
+      "type": "string",
+      "label": "Form ID (empty for all your forms)",
+      "default": ""
+    },
+    "host": {
+      "type": "select",
+      "label": "API host (EU and HIPAA accounts have their own)",
+      "options": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"],
+      "default": "api.jotform.com"
+    }
+  },
+  "secrets": {
+    "JOTFORM_KEY": {
+      "label": "Jotform API key (read access)",
+      "hosts": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"],
+      "required": true
+    }
+  },
+  "network": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"]
+}

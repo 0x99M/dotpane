@@ -1,0 +1,22 @@
+{
+  "order": 2011,
+  "plan": "max",
+  "extends": "bluesky-feed",
+  "summary": "Up to four Bluesky accounts in one timeline, the week's most liked post and follower trends.",
+  "tags": ["bluesky", "social", "feed", "followers"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Bluesky's public API for the accounts' profiles in one call and each account's latest posts. No key is needed; answers are cached for 5 minutes."
+    },
+    {
+      "head": "Merge.",
+      "text": "Posts from all accounts are put in one timeline, newest first, with images, replies, reposts and likes. Click an account to see only its posts."
+    },
+    {
+      "head": "Trend.",
+      "text": "Each day's follower count is kept in the pane's storage for 60 days, drawn as a line per account with the change over the last week."
+    }
+  ]
+}

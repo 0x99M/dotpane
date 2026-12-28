@@ -1,0 +1,21 @@
+{
+  "order": 406,
+  "plan": "pro",
+  "summary": "The latest GitHub Actions runs of a repository, with their status and duration.",
+  "tags": ["github", "devops", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub for the 15 newest workflow runs of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Mark.",
+      "text": "Each run gets a mark: passed, failed, running, queued or cancelled."
+    },
+    {
+      "head": "Time.",
+      "text": "Rows show the workflow, the branch, when the run started and how long it took."
+    }
+  ]
+}

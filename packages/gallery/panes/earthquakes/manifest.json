@@ -1,0 +1,20 @@
+{
+  "name": "Earthquakes",
+  "description": "Recent earthquakes from the USGS feeds, newest first, with magnitude, place, how long ago and a tsunami flag.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "magnitude": {
+      "type": "select",
+      "label": "Which earthquakes",
+      "options": ["Significant", "4.5+", "2.5+"],
+      "default": "4.5+"
+    },
+    "period": {
+      "type": "select",
+      "label": "Time range",
+      "options": ["Past day", "Past week"],
+      "default": "Past week"
+    }
+  },
+  "network": ["earthquake.usgs.gov"]
+}

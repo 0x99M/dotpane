@@ -1,0 +1,32 @@
+{
+  "name": "Bike share map",
+  "description": "Your bike-share stations — Citi Bike, Bay Wheels, Divvy, Bluebikes, Biketown or Vélib' — with bikes, e-bikes and docks, a 24-hour history, the nearest station with bikes or docks when yours runs low, and a dot map of every station around. From the open GBFS feeds; no key needed.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "system": {
+      "type": "select",
+      "label": "Bike-share system",
+      "options": [
+        "Citi Bike (New York)",
+        "Bay Wheels (San Francisco)",
+        "Divvy (Chicago)",
+        "Bluebikes (Boston)",
+        "Biketown (Portland)",
+        "Vélib' Métropole (Paris)"
+      ],
+      "default": "Citi Bike (New York)"
+    },
+    "stations": {
+      "type": "string[]",
+      "label": "Your stations (names, up to 5)",
+      "default": ["W 41 St & 8 Ave", "W 42 St & 6 Ave", "Broadway & W 38 St"]
+    },
+    "radius": {
+      "type": "select",
+      "label": "Map radius",
+      "options": ["300 m", "600 m", "1 km"],
+      "default": "600 m"
+    }
+  },
+  "network": ["gbfs.lyft.com", "velib-metropole-opendata.smovengo.cloud"]
+}

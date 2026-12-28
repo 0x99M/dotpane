@@ -1,0 +1,35 @@
+{
+  "name": "Morse school",
+  "description": "Learn Morse code by ear, the Koch way: start with two characters played at full speed, type what you hear, and a new character joins each time you reach 90%. Practise sending on a key with your mouse or space bar, and turn any text into Morse and play it. Speed, spacing and tone are yours to set; progress is kept in the pane. Works offline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "wpm": {
+      "type": "number",
+      "label": "Character speed (words per minute)",
+      "default": 20,
+      "min": 5,
+      "max": 40
+    },
+    "effectiveWpm": {
+      "type": "number",
+      "label": "Overall speed with wider gaps (words per minute)",
+      "default": 10,
+      "min": 5,
+      "max": 40
+    },
+    "sendWpm": {
+      "type": "number",
+      "label": "Your sending speed (words per minute)",
+      "default": 12,
+      "min": 5,
+      "max": 30
+    },
+    "tone": {
+      "type": "number",
+      "label": "Tone (Hz)",
+      "default": 650,
+      "min": 300,
+      "max": 1000
+    }
+  }
+}

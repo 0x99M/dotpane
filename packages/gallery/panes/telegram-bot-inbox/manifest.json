@@ -1,0 +1,14 @@
+{
+  "name": "Telegram bot inbox",
+  "description": "Messages people send to your Telegram bot, newest last, with who sent them and from which chat. The pane keeps them, so they stay after Telegram's 24-hour window.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "secrets": {
+    "TELEGRAM_BOT_TOKEN": {
+      "label": "Telegram bot token (from @BotFather)",
+      "hosts": ["api.telegram.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.telegram.org"]
+}

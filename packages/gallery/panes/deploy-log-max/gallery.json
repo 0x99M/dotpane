@@ -1,0 +1,28 @@
+{
+  "order": 15,
+  "plan": "max",
+  "extends": "deploy-log",
+  "summary": "Several services' newest deploys in tabs, with status, warning and error counts, a level filter and search.",
+  "note": "An example to adapt: it calls api.example.com, an address that doesn't exist. Copy its code into your own pane and point it at your API; it isn't in the app's Gallery.",
+  "example": true,
+  "tags": ["devops", "ci", "logs", "deploys"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks the build API for the new lines of the open tab's latest deploy, with the token as a placeholder. Other tabs are only asked when you open them."
+    },
+    {
+      "head": "Sort.",
+      "text": "Each line is marked as a command, success, warning, error or plain output, and counted. Warnings shows warnings and errors; Errors shows errors only."
+    },
+    {
+      "head": "Find.",
+      "text": "Search keeps the lines that contain your text and highlights it. The deploy's status and start time sit above the log."
+    },
+    {
+      "head": "Pause.",
+      "text": "Paused stops the calls and keeps the log still. Following again catches up with every line written in between."
+    }
+  ]
+}

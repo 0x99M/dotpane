@@ -1,0 +1,14 @@
+{
+  "name": "GitHub inbox",
+  "description": "How many unread GitHub notifications you have, and what they are about.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub classic token with the notifications scope",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

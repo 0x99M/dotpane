@@ -1,0 +1,16 @@
+{
+  "order": 3420,
+  "summary": "Your team's latest Codemagic builds with status, workflow, branch, duration and app files.",
+  "tags": ["codemagic", "ci", "mobile", "flutter", "builds", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Codemagic API for your team's latest 15 builds, with your API token as a placeholder. Team and app names are read once an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows finished, failed or in progress, with app, workflow, branch or pull request, commit message, duration and whether an IPA, APK or AAB came out."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Crypto spot price",
+  "description": "One coin's spot price, its 24-hour change and where it sits in the day's low-to-high range, from CoinGecko with your free Demo API key.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "coin": {
+      "type": "string",
+      "label": "CoinGecko coin id, such as bitcoin",
+      "default": "bitcoin"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": ["usd", "eur", "gbp", "jpy", "cad", "aud", "chf", "inr", "btc", "eth"],
+      "default": "usd"
+    }
+  },
+  "secrets": {
+    "COINGECKO_KEY": {
+      "label": "CoinGecko Demo API key (free at coingecko.com)",
+      "hosts": ["api.coingecko.com"],
+      "required": true
+    }
+  },
+  "network": ["api.coingecko.com"]
+}

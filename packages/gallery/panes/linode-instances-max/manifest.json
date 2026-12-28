@@ -1,0 +1,13 @@
+{
+  "name": "Linode monitor",
+  "description": "Your Linode instances with 24-hour CPU, network and disk charts for the one you pick, its network transfer this month, your account balance, and Reboot, Shut down and Boot buttons.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "LINODE_TOKEN": {
+      "label": "Linode token: Linodes read/write, Account read-only",
+      "hosts": ["api.linode.com"],
+      "required": true
+    }
+  },
+  "network": ["api.linode.com"]
+}

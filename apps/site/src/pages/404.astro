@@ -1,0 +1,112 @@
+---
+// SITE-P13 (docs/design/site/Site404.dc.html). Served with status 404 and noindex.
+import Base from '../layouts/Base.astro';
+import { DOCS_HOME, OPENED, PAGES } from '../lib/site.ts';
+
+const meta = PAGES['/404'];
+// SITE.md §1: coming-soon offers Pricing where live offers Example panes.
+const links = [
+  { label: 'Home', href: '/', primary: true },
+  { label: 'Docs', href: DOCS_HOME, primary: false },
+  OPENED ? { label: 'Example panes', href: '/panes', primary: false } : { label: 'Pricing', href: '/pricing', primary: false },
+  { label: 'Blog', href: '/blog', primary: false },
+];
+---
+
+<Base path="/404" title={meta.title} description="" noindex gap={56} phoneGap={48}>
+  <main id="main" class="nf">
+    <div aria-hidden="true" class="art">
+      <div class="box">404</div>
+    </div>
+    <div class="text">
+      <h1>There is no page here.</h1>
+      <p>The address may be mistyped, or the page may have moved. These are the places people usually want.</p>
+      <nav aria-label="Useful pages">
+        {
+          links.map((l) => (
+            <a href={l.href} class:list={{ primary: l.primary }}>
+              {l.label}
+            </a>
+          ))
+        }
+      </nav>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .nf {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px 64px;
+    padding-bottom: 24px;
+  }
+  .art {
+    flex: 1 1 320px;
+    min-width: 0;
+    height: 320px;
+    display: grid;
+    place-items: center;
+    border-radius: 32px;
+    background-color: var(--stage);
+    background-size: 64px 64px;
+    background-image:
+      radial-gradient(circle at 0 0, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 100% 0, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 0 100%, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 100% 100%, var(--dot) 1.6px, transparent 2.3px);
+  }
+  .box {
+    width: 192px;
+    height: 128px;
+    display: grid;
+    place-items: center;
+    border: 3px dotted var(--ink);
+    border-radius: 22px;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+  }
+  .text {
+    flex: 1 1 360px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(36px, 5.6cqi, 64px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+  p {
+    margin: 0;
+    max-width: 460px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 6px;
+  }
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  nav a.primary {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+</style>

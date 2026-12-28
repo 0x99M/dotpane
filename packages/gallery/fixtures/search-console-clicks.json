@@ -1,0 +1,219 @@
+{
+  "props": {
+    "site": "sc-domain:example.com"
+  },
+  "responses": [
+    {
+      "match": [
+        "www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query?fields=rows(keys%2Cclicks)"
+      ],
+      "method": "POST",
+      "json": {
+        "rows": [
+          {
+            "keys": ["dashboard for api data"],
+            "clicks": 212
+          },
+          {
+            "keys": ["dotted grid canvas"],
+            "clicks": 148
+          },
+          {
+            "keys": ["tv dashboard browser"],
+            "clicks": 96
+          },
+          {
+            "keys": ["api key proxy"],
+            "clicks": 71
+          },
+          {
+            "keys": ["self made widgets"],
+            "clicks": 64
+          },
+          {
+            "keys": ["status wall for teams"],
+            "clicks": 39
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query?fields=rows(keys%2Cclicks%2Cimpressions%2Cposition)"
+      ],
+      "method": "POST",
+      "json": {
+        "rows": [
+          {
+            "keys": ["__AGO_27d__"],
+            "clicks": 41,
+            "impressions": 1391,
+            "position": 14.2
+          },
+          {
+            "keys": ["__AGO_26d__"],
+            "clicks": 38,
+            "impressions": 1298,
+            "position": 14.1
+          },
+          {
+            "keys": ["__AGO_25d__"],
+            "clicks": 22,
+            "impressions": 802,
+            "position": 14.0
+          },
+          {
+            "keys": ["__AGO_24d__"],
+            "clicks": 19,
+            "impressions": 709,
+            "position": 13.8
+          },
+          {
+            "keys": ["__AGO_23d__"],
+            "clicks": 47,
+            "impressions": 1577,
+            "position": 13.7
+          },
+          {
+            "keys": ["__AGO_22d__"],
+            "clicks": 52,
+            "impressions": 1732,
+            "position": 13.6
+          },
+          {
+            "keys": ["__AGO_21d__"],
+            "clicks": 49,
+            "impressions": 1639,
+            "position": 13.5
+          },
+          {
+            "keys": ["__AGO_20d__"],
+            "clicks": 44,
+            "impressions": 1484,
+            "position": 13.4
+          },
+          {
+            "keys": ["__AGO_19d__"],
+            "clicks": 40,
+            "impressions": 1360,
+            "position": 13.2
+          },
+          {
+            "keys": ["__AGO_18d__"],
+            "clicks": 25,
+            "impressions": 895,
+            "position": 13.1
+          },
+          {
+            "keys": ["__AGO_17d__"],
+            "clicks": 21,
+            "impressions": 771,
+            "position": 13.0
+          },
+          {
+            "keys": ["__AGO_16d__"],
+            "clicks": 55,
+            "impressions": 1825,
+            "position": 12.9
+          },
+          {
+            "keys": ["__AGO_15d__"],
+            "clicks": 61,
+            "impressions": 2011,
+            "position": 12.8
+          },
+          {
+            "keys": ["__AGO_14d__"],
+            "clicks": 58,
+            "impressions": 1918,
+            "position": 12.6
+          },
+          {
+            "keys": ["__AGO_13d__"],
+            "clicks": 50,
+            "impressions": 1670,
+            "position": 12.5
+          },
+          {
+            "keys": ["__AGO_12d__"],
+            "clicks": 46,
+            "impressions": 1546,
+            "position": 12.4
+          },
+          {
+            "keys": ["__AGO_11d__"],
+            "clicks": 27,
+            "impressions": 957,
+            "position": 12.3
+          },
+          {
+            "keys": ["__AGO_10d__"],
+            "clicks": 24,
+            "impressions": 864,
+            "position": 12.2
+          },
+          {
+            "keys": ["__AGO_9d__"],
+            "clicks": 63,
+            "impressions": 2073,
+            "position": 12.0
+          },
+          {
+            "keys": ["__AGO_8d__"],
+            "clicks": 66,
+            "impressions": 2166,
+            "position": 11.9
+          },
+          {
+            "keys": ["__AGO_7d__"],
+            "clicks": 60,
+            "impressions": 1980,
+            "position": 11.8
+          },
+          {
+            "keys": ["__AGO_6d__"],
+            "clicks": 57,
+            "impressions": 1887,
+            "position": 11.7
+          },
+          {
+            "keys": ["__AGO_5d__"],
+            "clicks": 52,
+            "impressions": 1732,
+            "position": 11.6
+          },
+          {
+            "keys": ["__AGO_4d__"],
+            "clicks": 30,
+            "impressions": 1050,
+            "position": 11.4
+          },
+          {
+            "keys": ["__AGO_3d__"],
+            "clicks": 26,
+            "impressions": 926,
+            "position": 11.3
+          },
+          {
+            "keys": ["__AGO_2d__"],
+            "clicks": 70,
+            "impressions": 2290,
+            "position": 11.2
+          },
+          {
+            "keys": ["__AGO_1d__"],
+            "clicks": 74,
+            "impressions": 2414,
+            "position": 11.1
+          },
+          {
+            "keys": ["__AGO_0d__"],
+            "clicks": 68,
+            "impressions": 2228,
+            "position": 11.0
+          }
+        ]
+      }
+    }
+  ]
+}

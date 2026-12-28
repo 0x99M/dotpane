@@ -1,0 +1,32 @@
+{
+  "name": "Core Web Vitals",
+  "description": "How fast a site or page feels to real Chrome users: Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift at the 75th percentile over the last 28 days, each rated and split into good, needs improvement and poor, with a pass or fail. From the Chrome UX Report API with your own free Google API key.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "target": {
+      "type": "string",
+      "label": "Site or page address (https://…)",
+      "default": "https://web.dev"
+    },
+    "scope": {
+      "type": "select",
+      "label": "Measure",
+      "options": ["Whole site", "This page only"],
+      "default": "Whole site"
+    },
+    "device": {
+      "type": "select",
+      "label": "Devices",
+      "options": ["Phones", "Desktops", "All devices"],
+      "default": "Phones"
+    }
+  },
+  "secrets": {
+    "CRUX_API_KEY": {
+      "label": "Google API key with the Chrome UX Report API enabled",
+      "hosts": ["chromeuxreport.googleapis.com"],
+      "required": true
+    }
+  },
+  "network": ["chromeuxreport.googleapis.com"]
+}

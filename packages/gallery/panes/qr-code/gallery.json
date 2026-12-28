@@ -1,0 +1,21 @@
+{
+  "order": 1602,
+  "plan": "pro",
+  "summary": "Turn text or a link into a QR code, drawn in the pane as you type.",
+  "tags": ["qr-code", "tools", "developer", "links"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Write a link or any text. It becomes UTF-8 bytes, encoded in byte mode in the smallest QR version (1 to 40) that fits."
+    },
+    {
+      "head": "Encode.",
+      "text": "The pane adds Reed–Solomon error correction at level L or M, places the bits, and picks the mask with the lowest penalty score."
+    },
+    {
+      "head": "Show.",
+      "text": "The code is drawn as an SVG with a quiet zone, so it stays sharp at any size. Your last text is kept in dash.storage."
+    }
+  ]
+}

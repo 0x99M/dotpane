@@ -1,0 +1,20 @@
+{
+  "name": "ZenHub kanban",
+  "description": "A ZenHub workspace board as columns with estimate points per pipeline, labels on each card, and controls to set an issue's estimate or move it to another pipeline.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: your first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "ZENHUB_KEY": {
+      "label": "ZenHub personal API key (GraphQL)",
+      "hosts": ["api.zenhub.com"],
+      "required": true
+    }
+  },
+  "network": ["api.zenhub.com"]
+}

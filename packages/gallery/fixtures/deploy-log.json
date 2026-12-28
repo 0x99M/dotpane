@@ -1,0 +1,13 @@
+{
+  "responses": [
+    {
+      "match": ["api.example.com/deploys/latest/log"],
+      "json": {
+        "build": "b-118",
+        "lines": ["Installing dependencies", "Building", "Deployed"],
+        "next": 3,
+        "finished": true
+      }
+    }
+  ]
+}

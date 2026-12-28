@@ -1,0 +1,20 @@
+{
+  "name": "Tropical storms",
+  "description": "Active tropical cyclones in the Atlantic and the eastern and central Pacific from the US National Hurricane Center: type and category, wind, pressure, movement and position. No key needed.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "basin": {
+      "type": "select",
+      "label": "Basin",
+      "options": ["All", "Atlantic", "Eastern Pacific", "Central Pacific"],
+      "default": "All"
+    },
+    "units": {
+      "type": "select",
+      "label": "Wind speed in",
+      "options": ["mph", "km/h", "knots"],
+      "default": "mph"
+    }
+  },
+  "network": ["www.nhc.noaa.gov"]
+}

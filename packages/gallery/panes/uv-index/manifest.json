@@ -1,0 +1,9 @@
+{
+  "name": "UV index",
+  "description": "Today's UV index forecast for a US ZIP code from the EPA and the National Weather Service: the day's peak with its EPA category, the hours at moderate or above, and any EPA UV Alert. No key needed.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "zip": { "type": "string", "label": "US ZIP code", "default": "10001" }
+  },
+  "network": ["data.epa.gov"]
+}

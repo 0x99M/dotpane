@@ -1,0 +1,26 @@
+{
+  "order": 1607,
+  "plan": "max",
+  "extends": "json-formatter",
+  "summary": "Format and check JSON, browse it as a tree with paths, and diff two documents.",
+  "tags": ["json", "developer", "tools", "formatter", "diff", "tree"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Edit.",
+      "text": "A strict parser checks the text as you type and shows the line, column and caret of the first mistake. Format, minify or sort keys; numbers keep every digit."
+    },
+    {
+      "head": "Browse.",
+      "text": "The Tree tab folds objects and arrays. Pick a value to see its path, like $.maintainers[1].email, and its JSON Pointer, and copy the path."
+    },
+    {
+      "head": "Find.",
+      "text": "Search keys and values: the tree shrinks to the matches and the objects that hold them."
+    },
+    {
+      "head": "Compare.",
+      "text": "Diff walks two documents key by key and lists what was added, removed or changed, with paths. All three texts are kept in dash.storage."
+    }
+  ]
+}

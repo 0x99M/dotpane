@@ -1,0 +1,20 @@
+{
+  "order": 512,
+  "summary": "Every service in a Railway project and whether its latest deployment is up, building or crashed.",
+  "tags": ["railway", "deploys", "devops", "hosting", "status"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one call to Railway's GraphQL API, with your project token as a placeholder, reads the token's project, environment and services."
+    },
+    {
+      "head": "Sort.",
+      "text": "Crashed and failed services come first, then ones building or deploying, then the rest."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the service, its latest deployment's state, how long ago it started and the service's public address."
+    }
+  ]
+}

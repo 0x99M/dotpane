@@ -1,0 +1,26 @@
+{
+  "order": 1615,
+  "plan": "max",
+  "extends": "cron-explainer",
+  "summary": "Build cron expressions, see the next runs in several time zones and a week's timeline.",
+  "tags": ["developer", "cron", "schedule", "tools", "time-zones", "time"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Build.",
+      "text": "Pick every, every n, at or from–to for each of the five fields, or type the expression and the builder follows. Examples cover the usual schedules."
+    },
+    {
+      "head": "Zones.",
+      "text": "The schedule runs in the zone from the settings, UTC by default. Each next run is shown in your time and in up to four other zones, worked out with Intl, clock changes included."
+    },
+    {
+      "head": "Week.",
+      "text": "A timeline of the next seven days in your time marks every run, and shades busy hours by how many runs they hold."
+    },
+    {
+      "head": "Save.",
+      "text": "Keep up to 20 expressions with their meaning in a list, kept in dash.storage, and load one with a click."
+    }
+  ]
+}

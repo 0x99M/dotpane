@@ -1,0 +1,26 @@
+{
+  "order": 821,
+  "plan": "max",
+  "extends": "budget-tracker",
+  "summary": "A monthly budget with category limits and charts, 12 months of history, recurring costs and CSV.",
+  "tags": ["finance", "budget", "money", "expenses", "personal", "charts", "csv"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "Add expenses with a date, category and note, in this month or any earlier one. Step through months with the arrows to look back or fix one."
+    },
+    {
+      "head": "See.",
+      "text": "Categories shows a ring of where the month's money went and a bar for each category against its own limit. History shows the last 12 months against the budget."
+    },
+    {
+      "head": "Repeat.",
+      "text": "Recurring expenses, such as rent on the 1st, are added to the month on their day the next time the pane is open, once per month."
+    },
+    {
+      "head": "Export.",
+      "text": "The CSV links show the month or every month as text to copy, made in your browser. Everything is kept in dash.storage, a key per month, for 24 months."
+    }
+  ]
+}

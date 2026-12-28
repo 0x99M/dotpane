@@ -1,0 +1,26 @@
+{
+  "order": 807,
+  "plan": "max",
+  "extends": "stock-quote",
+  "summary": "A stock's quote, daily chart, company profile and the week's news in one pane.",
+  "tags": ["stocks", "finance", "markets", "finnhub", "alpha-vantage", "chart", "news"],
+  "refresh": "Every 5 minutes in market hours",
+  "steps": [
+    {
+      "head": "Quote.",
+      "text": "Finnhub's quote endpoint gives the price and today's change, every 5 minutes while the US market is open and hourly otherwise."
+    },
+    {
+      "head": "Chart.",
+      "text": "Alpha Vantage's TIME_SERIES_DAILY gives up to 100 daily closes. The pane keeps them in dash.storage and asks again once a day, well inside the free 25 calls a day."
+    },
+    {
+      "head": "Profile.",
+      "text": "Finnhub's company profile adds the name, logo, exchange, industry and market value, asked once a day."
+    },
+    {
+      "head": "News.",
+      "text": "Finnhub's company news for the last 7 days is asked hourly; each headline links to the article."
+    }
+  ]
+}

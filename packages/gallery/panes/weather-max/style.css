@@ -1,0 +1,261 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 2.8fr);
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: 10px 16px;
+  padding: 12px 14px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+nav {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+nav button {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  max-width: 200px;
+  padding: 4px 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+nav button[aria-pressed='true'] {
+  border-color: #1a1c1f;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+nav .name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+nav .t {
+  font-variant-numeric: tabular-nums;
+}
+
+#now {
+  grid-row: 2 / 4;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#icon {
+  flex: none;
+  margin-left: -6px;
+  border-radius: 50%;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+#temp {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+
+#desc {
+  color: var(--dash-muted, #555d6a);
+}
+
+#desc::first-letter {
+  text-transform: uppercase;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 10px;
+  margin: 0;
+}
+
+dl div {
+  min-width: 0;
+  padding-top: 5px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+dt {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+dd {
+  overflow: hidden;
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+}
+
+svg {
+  flex: 1;
+  min-height: 60px;
+  width: 100%;
+  overflow: visible;
+}
+
+figcaption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.key {
+  display: inline-block;
+  width: 14px;
+}
+
+.key.line {
+  height: 2px;
+  background: currentColor;
+}
+
+.key.bar {
+  height: 9px;
+  margin-left: 8px;
+  background: #e3f7a8;
+}
+
+.temp {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.rain {
+  fill: #e3f7a8;
+}
+
+.split {
+  stroke: var(--dash-border, #d5d9df);
+}
+
+.label {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.value {
+  fill: currentColor;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dot {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+  stroke-width: 1.5;
+}
+
+#days {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#days li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 4px 2px 6px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  text-align: center;
+}
+
+#days img {
+  width: 36px;
+  height: 36px;
+  margin: -4px 0;
+}
+
+#days .day {
+  font-weight: 700;
+}
+
+#days .hl {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#days .pop,
+#days .sky {
+  overflow: hidden;
+  max-width: 100%;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#msg {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .pane {
+    grid-template-columns: minmax(130px, 1fr) minmax(0, 2.4fr);
+    gap: 8px 10px;
+  }
+
+  #days {
+    gap: 4px;
+  }
+
+  #days .sky {
+    display: none;
+  }
+}

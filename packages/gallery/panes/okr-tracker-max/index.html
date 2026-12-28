@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <button id="prev" type="button" aria-label="Previous quarter">‹</button>
+    <strong id="quarter">This quarter</strong>
+    <button id="next" type="button" aria-label="Next quarter">›</button>
+    <span id="score" class="score"></span>
+    <button id="edit" type="button" aria-pressed="false">Edit</button>
+  </header>
+  <div class="body">
+    <div class="okrs">
+      <div id="list" class="list" data-dash-private></div>
+      <div id="start" class="start" hidden>
+        <p id="start-text">Nothing planned for this quarter yet.</p>
+        <button id="carry" type="button" class="primary">Carry over unfinished</button>
+      </div>
+      <form id="add" class="add" hidden>
+        <label class="sr" for="title">New objective</label>
+        <input
+          id="title"
+          data-dash-private
+          maxlength="80"
+          autocomplete="off"
+          placeholder="New objective"
+        />
+        <button type="submit">Add</button>
+      </form>
+    </div>
+    <aside class="side">
+      <div class="chart-head">
+        <span id="chart-title">Score this quarter</span>
+        <span class="key"><i class="k-all"></i>All <i class="k-one"></i>Chosen</span>
+      </div>
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 320 150"
+        role="img"
+        aria-label="Score chart"
+      ></svg>
+      <h3>Latest check-ins</h3>
+      <ul id="log" class="log" data-dash-private></ul>
+    </aside>
+  </div>
+</div>

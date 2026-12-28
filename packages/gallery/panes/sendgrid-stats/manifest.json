@@ -1,0 +1,13 @@
+{
+  "name": "SendGrid today",
+  "description": "Today's SendGrid email numbers: delivered, unique opens, bounces and spam reports, each next to yesterday's.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "secrets": {
+    "SENDGRID_KEY": {
+      "label": "SendGrid API key (Stats read access)",
+      "hosts": ["api.sendgrid.com"],
+      "required": true
+    }
+  },
+  "network": ["api.sendgrid.com"]
+}

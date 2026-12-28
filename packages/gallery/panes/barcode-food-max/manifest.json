@@ -1,0 +1,25 @@
+{
+  "name": "Product compare",
+  "description": "Compare up to six packaged foods by barcode (UPC or EAN): nutrients per 100 g or per serving side by side, and each product's ingredients with your watch words marked. Data from USDA FoodData Central's branded foods, mostly US products, with your own free api.data.gov key.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "barcodes": {
+      "type": "string[]",
+      "label": "Barcodes to compare (up to 6)",
+      "default": ["016000275287"]
+    },
+    "watch": {
+      "type": "string[]",
+      "label": "Words to mark in the ingredients",
+      "default": ["sugar", "syrup", "palm oil", "salt"]
+    }
+  },
+  "secrets": {
+    "FDC_API_KEY": {
+      "label": "api.data.gov API key (free, for FoodData Central)",
+      "hosts": ["api.nal.usda.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.nal.usda.gov"]
+}

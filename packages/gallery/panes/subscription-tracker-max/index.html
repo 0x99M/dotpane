@@ -1,0 +1,81 @@
+<div class="pane">
+  <header>
+    <dl class="stats">
+      <div>
+        <dt>A month</dt>
+        <dd id="s-month" data-dash-private>0</dd>
+      </div>
+      <div>
+        <dt>A year</dt>
+        <dd id="s-year" data-dash-private>0</dd>
+      </div>
+      <div>
+        <dt>Next 30 days</dt>
+        <dd id="s-soon" data-dash-private>0</dd>
+      </div>
+    </dl>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="list" aria-pressed="true">List</button>
+      <button type="button" data-view="chart" aria-pressed="false">By category</button>
+      <button type="button" data-view="cal" aria-pressed="false">Calendar</button>
+    </div>
+  </header>
+  <div class="body">
+    <main>
+      <section id="v-list">
+        <ul id="list" class="list"></ul>
+      </section>
+      <section id="v-chart" hidden>
+        <svg id="chart" data-dash-private role="img" aria-label="Yearly cost by category"></svg>
+      </section>
+      <section id="v-cal" hidden>
+        <div class="calnav">
+          <button type="button" id="prev" aria-label="Last month">‹</button>
+          <strong id="mname"></strong>
+          <button type="button" id="nextm" aria-label="Next month">›</button>
+          <span id="mtotal" data-dash-private></span>
+        </div>
+        <div class="cal" id="cal"></div>
+        <ul id="mlist" class="mlist"></ul>
+      </section>
+      <p id="note" class="note"></p>
+    </main>
+    <form id="form">
+      <h2 id="ftitle">Add a subscription</h2>
+      <label for="name">Name</label>
+      <input id="name" maxlength="40" required />
+      <div class="two">
+        <div>
+          <label for="cost">Price</label>
+          <input id="cost" type="number" min="0" step="0.01" required />
+        </div>
+        <div>
+          <label for="cur">Currency</label>
+          <select id="cur"></select>
+        </div>
+      </div>
+      <div class="two">
+        <div>
+          <label for="cycle">Billed</label>
+          <select id="cycle">
+            <option value="month">Monthly</option>
+            <option value="year">Yearly</option>
+            <option value="quarter">Quarterly</option>
+            <option value="week">Weekly</option>
+          </select>
+        </div>
+        <div>
+          <label for="next">Next renewal</label>
+          <input id="next" type="date" required />
+        </div>
+      </div>
+      <label for="cat">Category</label>
+      <select id="cat"></select>
+      <div class="row">
+        <button type="submit" class="go" id="submit">Add</button>
+        <button type="button" id="cancel" hidden>Cancel</button>
+        <button type="button" id="del" class="quiet" hidden>Delete</button>
+      </div>
+    </form>
+  </div>
+</div>

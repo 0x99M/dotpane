@@ -1,0 +1,135 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  overflow: auto;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.inputs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+
+.inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.inputs .wide {
+  grid-column: 1 / -1;
+}
+
+input {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.result {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #1a1c1f;
+  color: #fff;
+}
+
+.result span {
+  color: #b9bfc8;
+  font-size: 12px;
+}
+
+.result b {
+  overflow: hidden;
+  color: #c9f24d;
+  font-size: 24px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.split {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--dash-text, #1a1c1f);
+}
+
+.split i {
+  display: block;
+  height: 100%;
+  margin-left: auto;
+  background: #c9f24d;
+}
+
+dl {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+}
+
+dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+}
+
+dd {
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.key {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.key.principal {
+  background: var(--dash-text, #1a1c1f);
+}
+
+.key.interest {
+  background: #c9f24d;
+}
+
+.error {
+  margin: 0;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.error[hidden] {
+  display: none;
+}

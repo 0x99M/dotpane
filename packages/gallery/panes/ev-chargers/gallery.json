@@ -1,0 +1,21 @@
+{
+  "order": 4418,
+  "plan": "pro",
+  "summary": "The nearest EV charging locations to a place, with power, connectors and status, from Open Charge Map.",
+  "tags": ["ev", "charging", "cars", "energy", "maps"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Open Charge Map for the ten charging locations nearest the coordinates in settings, within your radius, with your API key as a placeholder."
+    },
+    {
+      "head": "Sum up.",
+      "text": "Each location shows its distance, its fastest connector in kW, how many charging points it has and which connector types, such as Type 2 or CCS."
+    },
+    {
+      "head": "Status.",
+      "text": "A tag says whether the location is reported working. Click one to open its page on Open Charge Map, where people add check-ins and photos."
+    }
+  ]
+}

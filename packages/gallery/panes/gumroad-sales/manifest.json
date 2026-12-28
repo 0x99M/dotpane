@@ -1,0 +1,14 @@
+{
+  "name": "Gumroad sales",
+  "description": "Your ten latest Gumroad sales: product, price, buyer and when, with refunds marked.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "GUMROAD_TOKEN": {
+      "label": "Gumroad access token (Settings → Advanced → Applications)",
+      "hosts": ["api.gumroad.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.gumroad.com"]
+}

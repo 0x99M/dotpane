@@ -1,0 +1,76 @@
+<div class="pane">
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="make">Generate</button>
+    <button type="button" role="tab" data-tab="inspect">Inspect</button>
+  </div>
+  <section data-panel="make" class="panel">
+    <div class="opts">
+      <label
+        >Kind
+        <select id="kind">
+          <option>UUID v4</option>
+          <option>UUID v7</option>
+          <option>ULID</option>
+          <option>Nano ID</option>
+          <option>Hex token</option>
+          <option>Base62 token</option>
+        </select>
+      </label>
+      <label>How many <input id="count" type="number" min="1" max="1000" /></label>
+      <label data-for="len">Length <input id="len" type="number" min="4" max="128" /></label>
+      <label data-for="alpha"
+        >Alphabet
+        <select id="alpha">
+          <option value="url">URL-safe (64)</option>
+          <option value="alnum">Letters and digits (62)</option>
+          <option value="lower">Lower case and digits (36)</option>
+          <option value="clear">No look-alikes (49)</option>
+          <option value="hex">Hex (16)</option>
+          <option value="num">Digits (10)</option>
+          <option value="custom">Custom…</option>
+        </select>
+      </label>
+      <label data-for="custom"
+        >Characters <input id="custom" type="text" spellcheck="false" maxlength="256"
+      /></label>
+      <label data-for="case"
+        >Case
+        <select id="case">
+          <option value="lower">lower</option>
+          <option value="upper">UPPER</option>
+        </select>
+      </label>
+      <label data-for="uuid" class="check"><input id="hyphens" type="checkbox" /> Hyphens</label>
+      <label data-for="uuid" class="check"><input id="braces" type="checkbox" /> {Braces}</label>
+      <label data-for="uuid" class="check"><input id="urn" type="checkbox" /> urn:uuid:</label>
+      <label
+        >Wrap
+        <select id="wrap">
+          <option value="lines">One per line</option>
+          <option value="comma">Comma-separated</option>
+          <option value="json">JSON array</option>
+          <option value="sql">SQL IN list</option>
+          <option value="csv">CSV with header</option>
+        </select>
+      </label>
+    </div>
+    <p id="odds" class="muted"></p>
+    <textarea id="out" readonly spellcheck="false" aria-label="Generated IDs"></textarea>
+    <div class="bar">
+      <button id="gen" type="button" class="primary">Generate</button>
+      <button id="copy" type="button" class="quiet">Copy all</button>
+      <span id="sum" class="muted"></span>
+    </div>
+  </section>
+  <section data-panel="inspect" class="panel">
+    <input
+      id="probe"
+      type="text"
+      spellcheck="false"
+      placeholder="Paste a UUID, ULID or other ID"
+      aria-label="ID to inspect"
+    />
+    <p id="verdict" class="verdict" aria-live="polite"></p>
+    <dl id="facts" class="facts"></dl>
+  </section>
+</div>

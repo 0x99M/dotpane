@@ -1,0 +1,22 @@
+{
+  "order": 3009,
+  "plan": "max",
+  "extends": "github-code-scanning",
+  "summary": "Code scanning alerts across repositories, with a 12-week trend, filters and dismiss.",
+  "tags": ["github", "security", "codeql", "devops", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks GitHub, for each repository in its settings (up to five), for its open alerts and its most recently changed ones: two calls each, with your token as a placeholder."
+    },
+    {
+      "head": "Trend.",
+      "text": "From when each alert was opened, fixed or dismissed, the chart shows how many were open at the end of each of the last 12 weeks."
+    },
+    {
+      "head": "Triage.",
+      "text": "Filter by severity or repository. Dismiss an alert with one of GitHub's reasons (false positive, won't fix, used in tests) and an optional comment; nothing is sent until you choose Dismiss alert."
+    }
+  ]
+}

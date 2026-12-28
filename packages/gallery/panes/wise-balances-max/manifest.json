@@ -1,0 +1,30 @@
+{
+  "name": "Wise money",
+  "description": "Your Wise account at a glance: every balance and jar with its value and the total in your home currency, the latest activity, and the exchange rate of a currency pair with its history over 30 days, 90 days or a year. Uses a read-only Wise personal API token from your own account.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "profile": {
+      "type": "select",
+      "label": "Profile",
+      "options": ["Personal", "Business"],
+      "default": "Personal"
+    },
+    "home": { "type": "string", "label": "Home currency for the total", "default": "EUR" },
+    "source": { "type": "string", "label": "Rate pair: from currency", "default": "EUR" },
+    "target": { "type": "string", "label": "Rate pair: to currency", "default": "USD" },
+    "range": {
+      "type": "select",
+      "label": "Rate chart range at start",
+      "options": ["30 days", "90 days", "1 year"],
+      "default": "90 days"
+    }
+  },
+  "secrets": {
+    "WISE_TOKEN": {
+      "label": "Wise personal API token (read only)",
+      "hosts": ["api.transferwise.com"],
+      "required": true
+    }
+  },
+  "network": ["api.transferwise.com"]
+}

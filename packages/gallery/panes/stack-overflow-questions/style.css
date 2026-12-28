@@ -1,0 +1,144 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.tag {
+  overflow: hidden;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: var(--dash-bg, #f1f3f5);
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+ol {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li + li {
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.q {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 34px 34px minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 5px 2px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.q:hover .title {
+  text-decoration: underline;
+}
+
+.q:focus-visible {
+  outline: 2px solid #3f5800;
+  outline-offset: -2px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2px 0;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.box small {
+  color: var(--dash-muted, #555d6a);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.answers {
+  border: 1px solid var(--dash-border, #d5d9df);
+}
+
+.answers.some {
+  border-color: #3f5800;
+  color: #3f5800;
+}
+
+.answers.accepted {
+  border-color: #3f5800;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.answers.some small,
+.answers.accepted small {
+  color: inherit;
+}
+
+.text {
+  min-width: 0;
+}
+
+.title {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.meta {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#note {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}
+
+footer {
+  color: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}

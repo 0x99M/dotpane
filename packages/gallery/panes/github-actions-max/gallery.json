@@ -1,0 +1,26 @@
+{
+  "order": 407,
+  "plan": "max",
+  "extends": "github-actions",
+  "summary": "Success rate and durations per workflow over 50 runs, and failed runs you can re-run.",
+  "tags": ["github", "devops", "ci", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub for the 50 newest workflow runs of the repository, with your token as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "Runs are grouped by workflow. Each gets its success rate over its finished runs (cancelled ones not counted), its median duration, and a bar per run."
+    },
+    {
+      "head": "Bars.",
+      "text": "A bar's height is how long the run took; failed runs are red, cancelled ones grey."
+    },
+    {
+      "head": "Re-run.",
+      "text": "Failed runs are listed with a Re-run button, which asks GitHub to run the whole workflow again. It needs a token that can write Actions."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WakaTime week",
+  "description": "Your last 7 days of coding from WakaTime: a chart per day, your best day, the daily average, and time by language, project and editor.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "WAKATIME_KEY": {
+      "label": "WakaTime secret API key (wakatime.com/settings/api-key)",
+      "hosts": ["wakatime.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["wakatime.com"]
+}

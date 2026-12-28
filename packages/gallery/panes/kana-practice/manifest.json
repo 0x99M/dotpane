@@ -1,0 +1,18 @@
+{
+  "name": "Kana practice",
+  "description": "A quick hiragana and katakana quiz: see a kana, pick its reading from four. Your score and best streak are kept in the pane. Works offline.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "script": {
+      "type": "select",
+      "label": "Kana",
+      "options": ["Hiragana", "Katakana", "Both"],
+      "default": "Hiragana"
+    },
+    "voiced": {
+      "type": "boolean",
+      "label": "Include voiced kana (が, ぱ…)",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order": 4820,
+  "plan": "pro",
+  "summary": "Annual inflation for the euro area or a European country, with core, energy, food and services.",
+  "tags": ["inflation", "economy", "europe", "eurostat", "prices", "finance"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks Eurostat's open data API for the HICP annual rates of the area in its settings. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Pick.",
+      "text": "It takes the newest month with a figure. Early figures for the euro area are flash estimates and are marked as such."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the headline rate, with how far it moved since the month before. Below are core (without energy and food), energy, food and services."
+    }
+  ]
+}

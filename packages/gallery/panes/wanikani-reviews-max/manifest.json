@@ -1,0 +1,22 @@
+{
+  "name": "WaniKani study",
+  "description": "Your WaniKani day: lessons and reviews now, a 24-hour review forecast, kanji left to level up, items by SRS stage, days per level, and the items you miss most.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "weak": {
+      "type": "number",
+      "label": "Weak item: correct below this percent",
+      "default": 75,
+      "min": 10,
+      "max": 95
+    }
+  },
+  "secrets": {
+    "WANIKANI_TOKEN": {
+      "label": "WaniKani API token (read-only is enough)",
+      "hosts": ["api.wanikani.com"],
+      "required": true
+    }
+  },
+  "network": ["api.wanikani.com"]
+}

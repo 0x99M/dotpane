@@ -1,0 +1,186 @@
+---
+// The theme switch (OQ-152): Light, Dark, or Match my device. `menu` is the small button in the
+// header that opens the three choices; `row` is the same three side by side, for the folded menu.
+// It works through src/scripts/theme.js, the one script every page loads, and is shown only once
+// that script has run (`data-js` on <html>): without scripts the page is light and stays so.
+interface Props {
+  variant: 'menu' | 'row';
+}
+const { variant } = Astro.props;
+const CHOICES = [
+  { value: 'light', label: 'Light' },
+  { value: 'dark', label: 'Dark' },
+  { value: 'system', label: 'Match my device' },
+] as const;
+---
+
+{
+  variant === 'menu' ? (
+    <details class="th" data-theme-menu>
+      <summary aria-label="Theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="th-i th-light">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" />
+        </svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="th-i th-dark">
+          <path d="M20 14.2A8 8 0 0 1 9.8 4a8 8 0 1 0 10.2 10.2z" />
+        </svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="th-i th-system">
+          <rect x="3" y="4.5" width="18" height="12" rx="2.5" />
+          <path d="M9 20h6M12 16.5V20" />
+        </svg>
+      </summary>
+      <div class="th-list" role="group" aria-label="Theme">
+        {CHOICES.map((c) => (
+          <button type="button" data-theme-choice={c.value} aria-pressed={c.value === 'light' ? 'true' : 'false'}>
+            {c.label}
+          </button>
+        ))}
+      </div>
+    </details>
+  ) : (
+    <div class="th-row" role="group" aria-label="Theme">
+      <span class="th-row-label" aria-hidden="true">
+        Theme
+      </span>
+      {CHOICES.map((c) => (
+        <button type="button" data-theme-choice={c.value} aria-pressed={c.value === 'light' ? 'true' : 'false'}>
+          {c.value === 'system' ? 'Device' : c.label}
+          {c.value === 'system' && <span class="visually-hidden"> (match my device)</span>}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+<style>
+  /* Shown only where the theme script has run. */
+  .th,
+  .th-row {
+    display: none;
+  }
+  :global(html[data-js]) .th {
+    display: block;
+  }
+  :global(html[data-js]) .th-row {
+    display: flex;
+  }
+  .th {
+    position: relative;
+  }
+  /* On the narrowest phones the header has no room for it: it is in the folded menu. */
+  @container sn (max-width: 400px) {
+    :global(html[data-js]) .th {
+      display: none;
+    }
+  }
+  .th summary {
+    list-style: none;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .th summary::-webkit-details-marker {
+    display: none;
+  }
+  .th summary:hover,
+  .th[open] summary {
+    background: rgb(var(--ink-rgb) / 0.07);
+  }
+  .th-i {
+    display: none;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  :global(html:not([data-theme])) .th-light,
+  :global(html[data-theme='dark']) .th-dark,
+  :global(html[data-theme='system']) .th-system {
+    display: block;
+  }
+  .th-list {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 30;
+    margin-top: 8px;
+    min-width: 190px;
+    display: flex;
+    flex-direction: column;
+    padding: 6px;
+    border-radius: 20px;
+    background: var(--card);
+    box-shadow: 0 20px 50px rgb(var(--shadow-rgb) / 0.18);
+  }
+  .th-list button,
+  .th-row button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 14px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .th-list button::before {
+    content: '';
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1.5px var(--line-strong);
+  }
+  .th-list button[aria-pressed='true']::before {
+    background: var(--lime);
+    box-shadow: inset 0 0 0 1.5px var(--ink);
+  }
+  .th-list button:hover,
+  .th-row button:hover {
+    background: var(--wash);
+  }
+  .th-list button[aria-pressed='true'] {
+    font-weight: 800;
+  }
+  .th-row {
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    padding: 10px 8px 4px;
+    border-top: 1px solid var(--line);
+  }
+  .th-row-label {
+    margin-right: auto;
+    padding-left: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .th-row button {
+    justify-content: center;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: var(--wash);
+  }
+  .th-row button[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+</style>

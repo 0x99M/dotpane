@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <div class="stat">
+      <span class="muted" id="upLabel">Upcoming</span>
+      <strong id="up">–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted" id="pricedLabel">Priced</span>
+      <strong id="priced">–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">Average since IPO</span>
+      <strong id="avg">–</strong>
+    </div>
+    <div class="stat">
+      <span class="muted">Above IPO price</span>
+      <strong id="above">–</strong>
+    </div>
+  </header>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="upcoming" aria-selected="true">Upcoming</button>
+    <button type="button" role="tab" data-tab="recent" aria-selected="false">Recent</button>
+    <button type="button" role="tab" data-tab="filed" aria-selected="false">Filed</button>
+    <span id="filters" class="muted"></span>
+  </div>
+  <ul id="list" class="list" aria-label="IPOs"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

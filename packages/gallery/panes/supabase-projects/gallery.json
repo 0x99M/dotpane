@@ -1,0 +1,20 @@
+{
+  "order": 1306,
+  "summary": "Your Supabase projects with health, region and Postgres version; failing and paused ones stand out.",
+  "tags": ["supabase", "postgres", "database", "backend", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks the Supabase Management API for your projects, with your personal access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each project has a dot for its status: healthy, unhealthy, paused, or busy coming up, restoring or upgrading. Failing projects come first."
+    },
+    {
+      "head": "Count.",
+      "text": "Under each name: region, Postgres version and organization. The header counts healthy and paused projects."
+    }
+  ]
+}

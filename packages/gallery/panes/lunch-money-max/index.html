@@ -1,0 +1,42 @@
+<div class="pane">
+  <header>
+    <div class="stats">
+      <div><span id="monthName">This month</span><b id="spent" data-dash-private>–</b></div>
+      <div><span>Budgeted</span><b id="budgeted" data-dash-private>–</b></div>
+      <div><span>Net worth</span><b id="worthTop" data-dash-private>–</b></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="Budgets">Budgets</button>
+      <button type="button" role="tab" data-view="Recurring">Recurring</button>
+      <button type="button" role="tab" data-view="Net worth">Net worth</button>
+    </div>
+  </header>
+
+  <section id="budgets" class="view">
+    <ul id="budgetList" class="list" data-dash-private aria-label="Budgets"></ul>
+  </section>
+
+  <section id="recurring" class="view" hidden>
+    <p id="recurringHead" class="label"></p>
+    <ul id="recurringList" class="list" data-dash-private aria-label="Recurring items"></ul>
+  </section>
+
+  <section id="worth" class="view" hidden>
+    <div class="worthBody">
+      <div class="plot">
+        <svg
+          id="chart"
+          data-dash-private
+          viewBox="0 0 400 120"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Net worth over time"
+        ></svg>
+        <span id="chartNote" class="label" data-dash-private></span>
+      </div>
+      <ul id="accountList" class="list" data-dash-private aria-label="Accounts"></ul>
+    </div>
+  </section>
+
+  <p id="note" class="note">Loading…</p>
+</div>

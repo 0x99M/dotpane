@@ -1,0 +1,40 @@
+<div class="pane">
+  <div class="body">
+    <ul id="packages" class="packages" aria-label="Packages"></ul>
+    <section class="detail" aria-live="polite">
+      <header>
+        <h2 id="name">Pick a package</h2>
+        <span id="facts" class="facts"></span>
+      </header>
+      <p id="deprecated" class="deprecated" hidden></p>
+      <div role="group" id="tags" class="tags" aria-label="Dist-tags"></div>
+      <div class="charts">
+        <figure>
+          <figcaption>Releases per month, 2 years</figcaption>
+          <svg
+            id="releases"
+            viewBox="0 0 240 60"
+            preserveAspectRatio="none"
+            role="img"
+            aria-label="No releases loaded yet"
+          ></svg>
+        </figure>
+        <figure>
+          <figcaption id="dl-caption">Weekly downloads, 1 year</figcaption>
+          <svg
+            id="downloads"
+            viewBox="0 0 240 60"
+            preserveAspectRatio="none"
+            role="img"
+            aria-label="No downloads loaded yet"
+          >
+            <path id="dl-area" class="area" d=""></path>
+            <polyline id="dl-line" class="line" points=""></polyline>
+          </svg>
+        </figure>
+      </div>
+      <ol id="versions" class="versions" aria-label="Latest releases"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

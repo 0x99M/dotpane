@@ -1,0 +1,153 @@
+{
+  "responses": [
+    {
+      "match": ["www.wrike.com/api/v4/contacts?me=true"],
+      "json": {
+        "kind": "contacts",
+        "data": [
+          {
+            "id": "KUAQZ3FB",
+            "firstName": "Avery",
+            "lastName": "Example",
+            "type": "Person",
+            "profiles": [
+              {
+                "accountId": "IEAGHF3B",
+                "email": "avery@example.com",
+                "role": "User",
+                "external": false,
+                "admin": false,
+                "owner": true
+              }
+            ],
+            "timezone": "Europe/London",
+            "locale": "en",
+            "deleted": false,
+            "me": true,
+            "primaryEmail": "avery@example.com"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["www.wrike.com/api/v4/folders?project=true"],
+      "json": {
+        "kind": "folderTree",
+        "data": [
+          {
+            "id": "IEAGHF3BI4XLSW01",
+            "title": "Website relaunch",
+            "color": "Indigo4",
+            "childIds": [],
+            "scope": "WsFolder",
+            "project": {
+              "authorId": "KUAQZ3FB",
+              "ownerIds": ["KUAQZ3FB"],
+              "status": "Yellow",
+              "customStatusId": "IEAGHF3BJMAAAAAB",
+              "startDate": "2026-10-01",
+              "endDate": "2026-12-12",
+              "createdDate": "2026-09-20T10:00:00Z"
+            }
+          },
+          {
+            "id": "IEAGHF3BI4XLSW02",
+            "title": "Partner programme",
+            "color": "Gray3",
+            "childIds": ["IEAGHF3BI4XLSW03"],
+            "scope": "WsFolder",
+            "project": {
+              "authorId": "KUAQZ3FB",
+              "ownerIds": ["KUAQZ3FB"],
+              "status": "Green",
+              "customStatusId": "IEAGHF3BJMAAAAAC",
+              "createdDate": "2026-08-02T08:30:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["www.wrike.com/api/v4/tasks?", "responsibles="],
+      "json": {
+        "kind": "tasks",
+        "data": [
+          {
+            "id": "IEAGHF3BKRBXLSWA",
+            "accountId": "IEAGHF3B",
+            "title": "Finalise launch checklist",
+            "status": "Active",
+            "importance": "High",
+            "createdDate": "2026-11-02T09:15:42Z",
+            "updatedDate": "2026-11-16T14:02:11Z",
+            "dates": {
+              "type": "Planned",
+              "duration": 960,
+              "start": "2026-11-10T09:00:00",
+              "due": "2026-11-13T17:00:00"
+            },
+            "scope": "WsTask",
+            "customStatusId": "IEAGHF3BJMAAAAAA",
+            "permalink": "https://www.wrike.com/open.htm?id=1084532001",
+            "priority": "1d6a6c008000000000001400",
+            "parentIds": ["IEAGHF3BI4XLSW01"],
+            "superParentIds": []
+          },
+          {
+            "id": "IEAGHF3BKRBXLSWB",
+            "accountId": "IEAGHF3B",
+            "title": "Review partner contract draft",
+            "status": "Active",
+            "importance": "Normal",
+            "createdDate": "2026-11-05T11:20:00Z",
+            "updatedDate": "2026-11-15T08:44:37Z",
+            "dates": {
+              "type": "Planned",
+              "duration": 480,
+              "start": "__TODAY__T09:00:00",
+              "due": "__IN_1d__"
+            },
+            "scope": "WsTask",
+            "customStatusId": "IEAGHF3BJMAAAAAA",
+            "permalink": "https://www.wrike.com/open.htm?id=1084532002",
+            "priority": "1d6a6c008000000000001800",
+            "parentIds": ["IEAGHF3BI4XLSW03"],
+            "superParentIds": ["IEAGHF3BI4XLSW02"]
+          },
+          {
+            "id": "IEAGHF3BKRBXLSWC",
+            "accountId": "IEAGHF3B",
+            "title": "Homepage goes live",
+            "status": "Active",
+            "importance": "Normal",
+            "createdDate": "2026-10-28T16:00:00Z",
+            "updatedDate": "2026-11-12T10:10:10Z",
+            "dates": { "type": "Milestone", "due": "__IN_9d__" },
+            "scope": "WsTask",
+            "customStatusId": "IEAGHF3BJMAAAAAA",
+            "permalink": "https://www.wrike.com/open.htm?id=1084532003",
+            "priority": "1d6a6c008000000000001c00",
+            "parentIds": ["IEAGHF3BI4XLSW01"],
+            "superParentIds": []
+          },
+          {
+            "id": "IEAGHF3BKRBXLSWD",
+            "accountId": "IEAGHF3B",
+            "title": "Expense report",
+            "status": "Active",
+            "importance": "Low",
+            "createdDate": "2026-10-20T13:30:00Z",
+            "updatedDate": "2026-11-01T09:00:00Z",
+            "dates": { "type": "Backlog" },
+            "scope": "WsTask",
+            "customStatusId": "IEAGHF3BJMAAAAAA",
+            "permalink": "https://www.wrike.com/open.htm?id=1084532004",
+            "priority": "1d6a6c008000000000002000",
+            "parentIds": ["IEAGHF3BI4XLSW99"],
+            "superParentIds": []
+          }
+        ]
+      }
+    }
+  ]
+}

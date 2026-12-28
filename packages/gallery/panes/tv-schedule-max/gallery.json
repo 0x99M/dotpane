@@ -1,0 +1,22 @@
+{
+  "order": 4703,
+  "plan": "max",
+  "extends": "tv-schedule",
+  "summary": "A week of TV and streaming schedules, plus the shows you follow with next episodes and a seen list.",
+  "tags": ["tv", "schedule", "tvmaze", "streaming", "episodes", "tracker"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Browse.",
+      "text": "Pick a day this week and TV channels in your country or streaming services. One keyless TVmaze call per schedule, cached for 30 minutes; filter by genre or name."
+    },
+    {
+      "head": "Follow.",
+      "text": "Star a show in the schedule or search for one. Up to 20 followed shows are kept in the pane's storage and checked every 3 hours for their next and last episodes."
+    },
+    {
+      "head": "Tick off.",
+      "text": "Open a show's episodes season by season and tick the ones you have seen. The pane counts how many aired episodes you still have to watch."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<div class="pane">
+  <section class="side" aria-label="Counters">
+    <ul id="counters"></ul>
+    <form id="form" class="add">
+      <label class="hide" for="name">New counter</label>
+      <input id="name" maxlength="40" autocomplete="off" placeholder="New counter" />
+      <button type="submit">Add</button>
+    </form>
+  </section>
+  <section class="main">
+    <header>
+      <h2 id="title" data-dash-private>Counter</h2>
+      <button id="reset" type="button">Reset count</button>
+      <button id="drop" type="button">Delete</button>
+    </header>
+    <dl class="stats" id="stats"></dl>
+    <div class="chart"><svg id="chart" role="img" aria-label="Daily totals"></svg></div>
+  </section>
+</div>

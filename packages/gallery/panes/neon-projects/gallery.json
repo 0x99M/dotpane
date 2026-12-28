@@ -1,0 +1,20 @@
+{
+  "order": 1308,
+  "summary": "Your Neon Postgres projects and the branches of one, with size, parent and default marks.",
+  "tags": ["neon", "postgres", "database", "branches", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Neon API for your projects and the branches of the chosen one, with your API key as a placeholder."
+    },
+    {
+      "head": "Choose.",
+      "text": "Switch project from the menu at the top. A blank organization ID uses the first organization your key can see."
+    },
+    {
+      "head": "Show.",
+      "text": "The default branch comes first. Each branch shows its data size, the branch it came from, when it last changed and its compute hours this period."
+    }
+  ]
+}

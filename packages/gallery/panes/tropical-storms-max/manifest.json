@@ -1,0 +1,14 @@
+{
+  "name": "Storm desk",
+  "description": "Active tropical cyclones from the US National Hurricane Center on a basin map, with each storm's details, watch and warning status, and the full text of its latest public advisory. When the tropics are quiet it shows the Tropical Weather Outlooks instead. No key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "units": {
+      "type": "select",
+      "label": "Wind speed in",
+      "options": ["mph", "km/h", "knots"],
+      "default": "mph"
+    }
+  },
+  "network": ["www.nhc.noaa.gov"]
+}

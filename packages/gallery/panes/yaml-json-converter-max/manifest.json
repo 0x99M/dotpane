@@ -1,0 +1,14 @@
+{
+  "name": "Config converter",
+  "description": "Paste YAML or JSON and get JSON, clean YAML, TOML or CSV side by side as you type. Every mistake comes with its line, column and a caret, and notes flag YAML 1.1 traps such as yes/no and 0755. Pick one of several documents, sort keys, copy the result or keep editing it. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "format": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["JSON", "YAML", "TOML", "CSV"],
+      "default": "JSON"
+    }
+  },
+  "network": []
+}

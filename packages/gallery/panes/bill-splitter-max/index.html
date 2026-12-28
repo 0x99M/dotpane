@@ -1,0 +1,41 @@
+<div class="pane">
+  <section class="items-side" aria-label="Items">
+    <h3>Items <span class="note">tap names to say who had it; none means everyone</span></h3>
+    <ul id="items" data-dash-private class="items"></ul>
+    <div class="row">
+      <button id="add-item" type="button" class="small">Add item</button>
+      <button id="new-bill" type="button" class="small quiet">New bill</button>
+    </div>
+  </section>
+  <section class="side" aria-label="People and summary">
+    <h3>People</h3>
+    <ul id="people" data-dash-private class="people"></ul>
+    <form id="add-person" class="row">
+      <input
+        id="person-name"
+        type="text"
+        maxlength="24"
+        placeholder="Add a person"
+        aria-label="New person"
+      />
+      <button type="submit" class="small">Add</button>
+    </form>
+    <div class="settings">
+      <label>Tax % <input id="tax" type="number" min="0" max="50" step="0.1" /></label>
+      <label>Tip % <input id="tip" type="number" min="0" max="50" step="0.5" /></label>
+      <label>
+        Round up
+        <select id="round">
+          <option value="0">Exact</option>
+          <option value="0.5">to 0.50</option>
+          <option value="1">to 1</option>
+          <option value="5">to 5</option>
+        </select>
+      </label>
+    </div>
+    <h3>Who pays what</h3>
+    <ol id="summary" data-dash-private class="summary"></ol>
+    <p id="totals" data-dash-private class="totals"></p>
+    <button id="copy" type="button" class="primary">Copy summary</button>
+  </section>
+</div>

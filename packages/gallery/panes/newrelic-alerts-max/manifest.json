@@ -1,0 +1,44 @@
+{
+  "name": "New Relic health",
+  "description": "Open New Relic alert issues with Acknowledge and Resolve buttons, every alerting entity by health, and a chart of any NRQL query you write, all from one NerdGraph call.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "accountId": {
+      "type": "string",
+      "label": "Account ID (blank uses the first account your key can see)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Data center",
+      "options": ["US", "EU"],
+      "default": "US"
+    },
+    "days": {
+      "type": "number",
+      "label": "Issues from the last this many days",
+      "default": 7,
+      "min": 1,
+      "max": 30
+    },
+    "nrql": {
+      "type": "string",
+      "label": "NRQL for the chart (no FACET; TIMESERIES is added)",
+      "default": "SELECT count(*) FROM Transaction WHERE error IS true"
+    },
+    "since": {
+      "type": "select",
+      "label": "Chart range",
+      "options": ["1 hour", "6 hours", "24 hours", "7 days"],
+      "default": "6 hours"
+    }
+  },
+  "secrets": {
+    "NEW_RELIC_API_KEY": {
+      "label": "New Relic user key (NRAK-…)",
+      "hosts": ["api.newrelic.com", "api.eu.newrelic.com"],
+      "required": true
+    }
+  },
+  "network": ["api.newrelic.com", "api.eu.newrelic.com"]
+}

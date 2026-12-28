@@ -1,0 +1,14 @@
+{
+  "name": "Pace calculator",
+  "description": "Give two of distance, time and pace and the pane works out the third, with your speed and the pace in the other unit. Quick buttons for 5K, 10K, half marathon and marathon. The last entries are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "unit": {
+      "type": "select",
+      "label": "Distance unit",
+      "options": ["km", "mi"],
+      "default": "km"
+    }
+  },
+  "network": []
+}

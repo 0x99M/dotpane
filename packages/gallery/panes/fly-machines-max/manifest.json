@@ -1,0 +1,16 @@
+{
+  "name": "Fly fleet",
+  "description": "Every app of a Fly.io organization with its Machines: state, region, size, health checks and the last event of each, Machines grouped by region, and Start and Stop buttons.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "org": { "type": "string", "label": "Organization slug", "default": "personal" }
+  },
+  "secrets": {
+    "FLY_TOKEN": {
+      "label": "Fly.io API token (fly tokens create org; read-only cannot start or stop)",
+      "hosts": ["api.machines.dev"],
+      "required": true
+    }
+  },
+  "network": ["api.machines.dev"]
+}

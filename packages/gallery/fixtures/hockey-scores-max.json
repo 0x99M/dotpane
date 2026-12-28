@@ -1,0 +1,801 @@
+{
+  "props": {
+    "team": "Toronto Maple Leafs"
+  },
+  "responses": [
+    {
+      "match": ["v1.hockey.api-sports.io/games?", "league=57", "season="],
+      "json": {
+        "get": "games",
+        "parameters": {
+          "league": "57",
+          "season": "2026",
+          "date": "2026-11-17",
+          "timezone": "America/Toronto"
+        },
+        "errors": [],
+        "results": 5,
+        "response": [
+          {
+            "id": 401201,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794963600,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Finished",
+              "short": "FT"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 673,
+                "name": "Boston Bruins",
+                "logo": "https://media.api-sports.io/hockey/teams/673.png"
+              },
+              "away": {
+                "id": 685,
+                "name": "Montreal Canadiens",
+                "logo": "https://media.api-sports.io/hockey/teams/685.png"
+              }
+            },
+            "scores": {
+              "home": 4,
+              "away": 2
+            },
+            "periods": {
+              "first": "1-0",
+              "second": "2-1",
+              "third": "1-1",
+              "overtime": null,
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401202,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794963600,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "After Over Time",
+              "short": "AOT"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 699,
+                "name": "Toronto Maple Leafs",
+                "logo": "https://media.api-sports.io/hockey/teams/699.png"
+              },
+              "away": {
+                "id": 681,
+                "name": "Florida Panthers",
+                "logo": "https://media.api-sports.io/hockey/teams/681.png"
+              }
+            },
+            "scores": {
+              "home": 3,
+              "away": 2
+            },
+            "periods": {
+              "first": "1-1",
+              "second": "0-1",
+              "third": "1-0",
+              "overtime": "1-0",
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401203,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794965400,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": "12",
+            "status": {
+              "long": "Second Period",
+              "short": "P2"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 677,
+                "name": "Carolina Hurricanes",
+                "logo": "https://media.api-sports.io/hockey/teams/677.png"
+              },
+              "away": {
+                "id": 691,
+                "name": "New York Rangers",
+                "logo": "https://media.api-sports.io/hockey/teams/691.png"
+              }
+            },
+            "scores": {
+              "home": 1,
+              "away": 1
+            },
+            "periods": {
+              "first": "1-0",
+              "second": "0-1",
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": true
+          },
+          {
+            "id": 401204,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794967200,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Not Started",
+              "short": "NS"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 682,
+                "name": "Edmonton Oilers",
+                "logo": "https://media.api-sports.io/hockey/teams/682.png"
+              },
+              "away": {
+                "id": 700,
+                "name": "Vancouver Canucks",
+                "logo": "https://media.api-sports.io/hockey/teams/700.png"
+              }
+            },
+            "scores": {
+              "home": null,
+              "away": null
+            },
+            "periods": {
+              "first": null,
+              "second": null,
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": false
+          },
+          {
+            "id": 401205,
+            "date": "__AGO_1h__",
+            "time": "19:00",
+            "timestamp": 1794970800,
+            "timezone": "America/Toronto",
+            "week": null,
+            "timer": null,
+            "status": {
+              "long": "Not Started",
+              "short": "NS"
+            },
+            "country": {
+              "id": 34,
+              "name": "USA",
+              "code": "US",
+              "flag": "https://media.api-sports.io/flags/us.svg"
+            },
+            "league": {
+              "id": 57,
+              "name": "NHL",
+              "type": "League",
+              "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+              "season": 2026
+            },
+            "teams": {
+              "home": {
+                "id": 697,
+                "name": "Tampa Bay Lightning",
+                "logo": "https://media.api-sports.io/hockey/teams/697.png"
+              },
+              "away": {
+                "id": 680,
+                "name": "Detroit Red Wings",
+                "logo": "https://media.api-sports.io/hockey/teams/680.png"
+              }
+            },
+            "scores": {
+              "home": null,
+              "away": null
+            },
+            "periods": {
+              "first": null,
+              "second": null,
+              "third": null,
+              "overtime": null,
+              "penalties": null
+            },
+            "events": false
+          }
+        ]
+      }
+    },
+    {
+      "match": ["v1.hockey.api-sports.io/standings?", "league=57", "season="],
+      "json": {
+        "get": "standings",
+        "parameters": {
+          "league": "57",
+          "season": "2026"
+        },
+        "errors": [],
+        "results": 2,
+        "response": [
+          [
+            {
+              "position": 1,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 699,
+                "name": "Toronto Maple Leafs",
+                "logo": "https://media.api-sports.io/hockey/teams/699.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 20,
+                "win": {
+                  "total": 11,
+                  "percentage": "0.550"
+                },
+                "win_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                },
+                "lose": {
+                  "total": 5,
+                  "percentage": "0.250"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                }
+              },
+              "goals": {
+                "for": 68,
+                "against": 52
+              },
+              "points": 28,
+              "form": "WWLWW",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 2,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 681,
+                "name": "Florida Panthers",
+                "logo": "https://media.api-sports.io/hockey/teams/681.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 19,
+                "win": {
+                  "total": 10,
+                  "percentage": "0.526"
+                },
+                "win_overtime": {
+                  "total": 2,
+                  "percentage": "0.105"
+                },
+                "lose": {
+                  "total": 6,
+                  "percentage": "0.316"
+                },
+                "lose_overtime": {
+                  "total": 1,
+                  "percentage": "0.053"
+                }
+              },
+              "goals": {
+                "for": 64,
+                "against": 50
+              },
+              "points": 25,
+              "form": "LWWOW",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 3,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 673,
+                "name": "Boston Bruins",
+                "logo": "https://media.api-sports.io/hockey/teams/673.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 20,
+                "win": {
+                  "total": 9,
+                  "percentage": "0.450"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.050"
+                },
+                "lose": {
+                  "total": 8,
+                  "percentage": "0.400"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                }
+              },
+              "goals": {
+                "for": 59,
+                "against": 57
+              },
+              "points": 22,
+              "form": "WLWLW",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 4,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 697,
+                "name": "Tampa Bay Lightning",
+                "logo": "https://media.api-sports.io/hockey/teams/697.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 18,
+                "win": {
+                  "total": 8,
+                  "percentage": "0.444"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.056"
+                },
+                "lose": {
+                  "total": 7,
+                  "percentage": "0.389"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.111"
+                }
+              },
+              "goals": {
+                "for": 57,
+                "against": 55
+              },
+              "points": 20,
+              "form": "LLWWL",
+              "description": null
+            },
+            {
+              "position": 5,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 680,
+                "name": "Detroit Red Wings",
+                "logo": "https://media.api-sports.io/hockey/teams/680.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 19,
+                "win": {
+                  "total": 7,
+                  "percentage": "0.368"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.053"
+                },
+                "lose": {
+                  "total": 9,
+                  "percentage": "0.474"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.105"
+                }
+              },
+              "goals": {
+                "for": 51,
+                "against": 60
+              },
+              "points": 18,
+              "form": "WLLLW",
+              "description": null
+            },
+            {
+              "position": 6,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Atlantic Division"
+              },
+              "team": {
+                "id": 685,
+                "name": "Montreal Canadiens",
+                "logo": "https://media.api-sports.io/hockey/teams/685.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 20,
+                "win": {
+                  "total": 6,
+                  "percentage": "0.300"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.050"
+                },
+                "lose": {
+                  "total": 11,
+                  "percentage": "0.550"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                }
+              },
+              "goals": {
+                "for": 50,
+                "against": 66
+              },
+              "points": 16,
+              "form": "LLWLL",
+              "description": null
+            }
+          ],
+          [
+            {
+              "position": 1,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Metropolitan Division"
+              },
+              "team": {
+                "id": 677,
+                "name": "Carolina Hurricanes",
+                "logo": "https://media.api-sports.io/hockey/teams/677.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 19,
+                "win": {
+                  "total": 12,
+                  "percentage": "0.632"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.053"
+                },
+                "lose": {
+                  "total": 5,
+                  "percentage": "0.263"
+                },
+                "lose_overtime": {
+                  "total": 1,
+                  "percentage": "0.053"
+                }
+              },
+              "goals": {
+                "for": 70,
+                "against": 48
+              },
+              "points": 27,
+              "form": "WWWLW",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 2,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Metropolitan Division"
+              },
+              "team": {
+                "id": 689,
+                "name": "New Jersey Devils",
+                "logo": "https://media.api-sports.io/hockey/teams/689.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 20,
+                "win": {
+                  "total": 10,
+                  "percentage": "0.500"
+                },
+                "win_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                },
+                "lose": {
+                  "total": 7,
+                  "percentage": "0.350"
+                },
+                "lose_overtime": {
+                  "total": 1,
+                  "percentage": "0.050"
+                }
+              },
+              "goals": {
+                "for": 63,
+                "against": 54
+              },
+              "points": 25,
+              "form": "WLWWL",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 3,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Metropolitan Division"
+              },
+              "team": {
+                "id": 691,
+                "name": "New York Rangers",
+                "logo": "https://media.api-sports.io/hockey/teams/691.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 19,
+                "win": {
+                  "total": 9,
+                  "percentage": "0.474"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.053"
+                },
+                "lose": {
+                  "total": 7,
+                  "percentage": "0.368"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.105"
+                }
+              },
+              "goals": {
+                "for": 58,
+                "against": 55
+              },
+              "points": 22,
+              "form": "LWLWW",
+              "description": "Promotion - NHL (Play Offs)"
+            },
+            {
+              "position": 4,
+              "stage": "NHL - Regular Season",
+              "group": {
+                "name": "Metropolitan Division"
+              },
+              "team": {
+                "id": 694,
+                "name": "Pittsburgh Penguins",
+                "logo": "https://media.api-sports.io/hockey/teams/694.png"
+              },
+              "league": {
+                "id": 57,
+                "name": "NHL",
+                "type": "League",
+                "logo": "https://media.api-sports.io/hockey/leagues/57.png",
+                "season": 2026
+              },
+              "country": {
+                "id": 34,
+                "name": "USA",
+                "code": "US",
+                "flag": "https://media.api-sports.io/flags/us.svg"
+              },
+              "games": {
+                "played": 20,
+                "win": {
+                  "total": 7,
+                  "percentage": "0.350"
+                },
+                "win_overtime": {
+                  "total": 1,
+                  "percentage": "0.050"
+                },
+                "lose": {
+                  "total": 10,
+                  "percentage": "0.500"
+                },
+                "lose_overtime": {
+                  "total": 2,
+                  "percentage": "0.100"
+                }
+              },
+              "goals": {
+                "for": 55,
+                "against": 63
+              },
+              "points": 18,
+              "form": "LLLWL",
+              "description": null
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

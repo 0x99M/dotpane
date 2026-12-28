@@ -1,0 +1,26 @@
+{
+  "name": "Copper opportunities",
+  "description": "The open opportunities in a Copper pipeline, biggest first: total value, and each opportunity's company, stage and close date.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "email": {
+      "type": "string",
+      "label": "Your Copper login email (Copper asks for it with the API key)",
+      "default": ""
+    },
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline name or ID (empty for your first pipeline)",
+      "default": ""
+    },
+    "currency": { "type": "string", "label": "Currency code for values", "default": "USD" }
+  },
+  "secrets": {
+    "COPPER_TOKEN": {
+      "label": "Copper API key",
+      "hosts": ["api.copper.com"],
+      "required": true
+    }
+  },
+  "network": ["api.copper.com"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 817,
+  "plan": "max",
+  "extends": "fear-greed-index",
+  "summary": "The Crypto Fear & Greed Index on a gauge, against past days, charted over 30 or 90 days.",
+  "tags": ["crypto", "bitcoin", "sentiment", "markets", "index", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks alternative.me's free Fear & Greed API, which needs no key, for the last 90 days of the index. The answer is cached for an hour."
+    },
+    {
+      "head": "Gauge.",
+      "text": "Today's value points a needle on a half-circle gauge split into extreme fear, fear, neutral, greed and extreme greed."
+    },
+    {
+      "head": "Compare.",
+      "text": "Beside it, yesterday, last week, last month and 90 days ago, each with how far today has moved since."
+    },
+    {
+      "head": "Chart.",
+      "text": "An SVG area chart shows 30 or 90 days with the average, low and high. The period you pick is kept in dash.storage."
+    }
+  ]
+}

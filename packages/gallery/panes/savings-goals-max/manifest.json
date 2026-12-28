@@ -1,0 +1,31 @@
+{
+  "name": "Savings plan",
+  "description": "Up to eight savings goals with targets and dates, and a log of deposits for each. A plan splits what you can save each month across the goals by what each needs, projects the month each is reached with interest, and charts your deposits by month. Kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,26 @@
+{
+  "order": 619,
+  "plan": "max",
+  "extends": "cal-com-bookings",
+  "summary": "Your Cal.com week, 30-day booking stats, and cancel or reschedule from the pane.",
+  "tags": ["cal-com", "calendar", "meetings", "scheduling"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane asks Cal.com's v2 API for the next 7 days of bookings and for the past and cancelled ones of the last 30 days, with your API key as a placeholder."
+    },
+    {
+      "head": "Week.",
+      "text": "The next 7 days are columns with each booking's time, title and attendee; today is lime."
+    },
+    {
+      "head": "Stats.",
+      "text": "Held, cancelled and no-show counts (attendees marked absent) cover 30 days, and Event types counts bookings per type."
+    },
+    {
+      "head": "Manage.",
+      "text": "Cancel asks for an optional reason and a confirmation; Reschedule takes a new start time. Both call Cal.com's API, which emails the attendees."
+    }
+  ]
+}

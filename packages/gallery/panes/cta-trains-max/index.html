@@ -1,0 +1,17 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="board" aria-selected="true">Arrivals</button>
+      <button type="button" role="tab" data-tab="status" aria-selected="false">Lines</button>
+      <button type="button" role="tab" data-tab="alerts" aria-selected="false">
+        Alerts <span id="alert-count"></span>
+      </button>
+    </div>
+    <span id="updated"></span>
+  </header>
+  <div role="group" id="lines" class="chips" aria-label="Show lines"></div>
+  <div id="board" class="view cards"></div>
+  <ul id="status" class="view list" hidden></ul>
+  <ul id="alerts" class="view list" hidden></ul>
+  <p id="note">Loading arrivals…</p>
+</div>

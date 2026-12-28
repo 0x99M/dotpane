@@ -1,0 +1,13 @@
+{
+  "name": "Stripe MRR",
+  "description": "Monthly recurring revenue from your active Stripe subscriptions, new and cancelled subscriptions this month, failed payments with their reasons, and a 12-month revenue chart.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Charges, Subscriptions and Events read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

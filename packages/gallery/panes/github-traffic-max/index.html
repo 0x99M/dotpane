@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span class="title">Traffic history</span>
+    <span id="period"></span>
+  </header>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Repository</th>
+        <th scope="col">Views</th>
+        <th scope="col">Clones</th>
+      </tr>
+    </thead>
+    <tbody id="repos"></tbody>
+  </table>
+  <div class="body">
+    <section class="trend">
+      <p class="head">
+        <strong id="pick" data-dash-private>–</strong> <span id="pick-sub" data-dash-private></span>
+      </p>
+      <div class="chart">
+        <div class="axis" aria-hidden="true"><span id="y-high"></span><span>0</span></div>
+        <svg
+          id="chart"
+          data-dash-private
+          viewBox="0 0 300 100"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Traffic history not loaded yet"
+        >
+          <path id="area" class="area" d=""></path>
+          <polyline id="line" class="line" points=""></polyline>
+          <polyline id="uline" class="uline" points=""></polyline>
+        </svg>
+      </div>
+      <p id="range" class="range" data-dash-private></p>
+    </section>
+    <section class="sources">
+      <p class="sub">Referring sites · 14 days</p>
+      <ol id="referrers" class="rank"></ol>
+      <p class="sub">Popular pages · 14 days</p>
+      <ol id="paths" class="rank"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

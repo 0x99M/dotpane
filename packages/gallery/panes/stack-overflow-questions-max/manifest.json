@@ -1,0 +1,13 @@
+{
+  "name": "Stack Overflow watch",
+  "description": "Watch up to four Stack Overflow tags at once: the newest questions, the unanswered ones and the best scored, a count per tag of today's and unanswered questions, and a mark on everything new since you last looked. From the public Stack Exchange API; no key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "tags": {
+      "type": "string[]",
+      "label": "Tags (up to 4)",
+      "default": ["python", "javascript", "rust"]
+    }
+  },
+  "network": ["api.stackexchange.com"]
+}

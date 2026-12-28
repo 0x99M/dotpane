@@ -1,0 +1,26 @@
+{
+  "order": 517,
+  "plan": "max",
+  "extends": "digitalocean-droplets",
+  "summary": "Droplets with CPU and bandwidth charts, your month-to-date bill and a power cycle button.",
+  "tags": ["digitalocean", "servers", "cloud", "devops", "monitoring", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your droplets; every 20 minutes the picked droplet's CPU and public bandwidth for the last 6 hours; every hour the balance."
+    },
+    {
+      "head": "Chart.",
+      "text": "CPU use is worked out from the per-mode CPU counters of the metrics agent. Bandwidth shows inbound as the lime area and outbound as the line, in Mbps."
+    },
+    {
+      "head": "Bill.",
+      "text": "The header shows the account's month-to-date usage and balance from the billing API."
+    },
+    {
+      "head": "Act.",
+      "text": "Power cycle turns the picked droplet off and on again. Click twice to confirm; DigitalOcean reports the action as started."
+    }
+  ]
+}

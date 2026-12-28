@@ -1,0 +1,21 @@
+{
+  "order": 4802,
+  "plan": "pro",
+  "summary": "Gold, silver, platinum and palladium spot prices in your currency, per ounce, gram or kilo.",
+  "tags": ["metals", "gold", "silver", "prices", "markets", "money"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks gold-api.com for the spot price of each of the four metals in your currency. Its live price API is free, needs no key and allows commercial use."
+    },
+    {
+      "head": "Convert.",
+      "text": "Prices come per troy ounce (31.1 g). The pane shows them per ounce, gram or kilogram, as set in the settings, with the other common unit underneath."
+    },
+    {
+      "head": "Show.",
+      "text": "Each metal gets a tile with its price and when the source last updated it. Spot prices are market prices; dealers charge more for coins and bars."
+    }
+  ]
+}

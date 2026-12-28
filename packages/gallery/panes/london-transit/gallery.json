@@ -1,0 +1,21 @@
+{
+  "order": 1918,
+  "plan": "pro",
+  "summary": "Every Tube line's status, problems first, with the reason a click away.",
+  "tags": ["transit", "london", "tfl", "tube", "travel", "commute"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks TfL's Unified API for the status of the Underground lines, with your free app key as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Lines with delays, closures or suspensions move to the top, each with its line colour. Good service sits below."
+    },
+    {
+      "head": "Explain.",
+      "text": "Click a line with a problem to read TfL's own reason. Data is Powered by TfL Open Data."
+    }
+  ]
+}

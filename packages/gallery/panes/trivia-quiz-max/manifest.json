@@ -1,0 +1,69 @@
+{
+  "name": "Trivia night",
+  "description": "Trivia rounds from the Open Trivia Database with 24 categories, three difficulties, a question timer with speed points and up to six players taking turns. Best rounds, accuracy by category and recent rounds are kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Category",
+      "options": [
+        "Any",
+        "General knowledge",
+        "Books",
+        "Film",
+        "Music",
+        "Musicals and theatre",
+        "Television",
+        "Video games",
+        "Board games",
+        "Science and nature",
+        "Computers",
+        "Mathematics",
+        "Mythology",
+        "Sports",
+        "Geography",
+        "History",
+        "Politics",
+        "Art",
+        "Celebrities",
+        "Animals",
+        "Vehicles",
+        "Comics",
+        "Gadgets",
+        "Anime and manga",
+        "Cartoons"
+      ],
+      "default": "Any"
+    },
+    "difficulty": {
+      "type": "select",
+      "label": "Difficulty",
+      "options": ["Any", "Easy", "Medium", "Hard"],
+      "default": "Any"
+    },
+    "type": {
+      "type": "select",
+      "label": "Question type",
+      "options": ["Any", "Multiple choice", "True or false"],
+      "default": "Any"
+    },
+    "length": {
+      "type": "select",
+      "label": "Questions per round",
+      "options": ["5", "10", "15", "20"],
+      "default": "10"
+    },
+    "timer": {
+      "type": "select",
+      "label": "Time per question",
+      "options": ["Off", "10 s", "20 s", "30 s"],
+      "default": "20 s"
+    },
+    "players": {
+      "type": "string[]",
+      "label": "Players taking turns (leave empty to play alone)",
+      "default": []
+    }
+  },
+  "network": ["opentdb.com"]
+}

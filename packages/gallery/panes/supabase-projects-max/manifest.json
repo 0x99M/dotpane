@@ -1,0 +1,21 @@
+{
+  "name": "Supabase health",
+  "description": "Your Supabase projects with the health of each service of the one you pick (database, auth, REST, realtime, storage, pooler), its API request counts as a chart, and its edge functions.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "interval": {
+      "type": "select",
+      "label": "API requests over",
+      "options": ["Last hour", "Last 24 hours", "Last 7 days"],
+      "default": "Last 24 hours"
+    }
+  },
+  "secrets": {
+    "SUPABASE_TOKEN": {
+      "label": "Supabase personal access token",
+      "hosts": ["api.supabase.com"],
+      "required": true
+    }
+  },
+  "network": ["api.supabase.com"]
+}

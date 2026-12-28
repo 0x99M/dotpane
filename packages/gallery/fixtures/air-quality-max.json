@@ -1,0 +1,781 @@
+{
+  "props": {
+    "place": "Albuquerque",
+    "latitude": 35.1353,
+    "longitude": -106.5847
+  },
+  "responses": [
+    {
+      "match": ["api.openaq.org/v3/locations?coordinates=35.1353,-106.5847", "radius=10000"],
+      "json": {
+        "meta": {
+          "name": "openaq-api",
+          "website": "/",
+          "page": 1,
+          "limit": 100,
+          "found": 2
+        },
+        "results": [
+          {
+            "id": 2178,
+            "name": "Del Norte",
+            "locality": "Albuquerque",
+            "timezone": "America/Denver",
+            "country": {
+              "id": 155,
+              "code": "US",
+              "name": "United States"
+            },
+            "owner": {
+              "id": 4,
+              "name": "Unknown Governmental Organization"
+            },
+            "provider": {
+              "id": 119,
+              "name": "AirNow"
+            },
+            "isMobile": false,
+            "isMonitor": true,
+            "instruments": [
+              {
+                "id": 2,
+                "name": "Government Monitor"
+              }
+            ],
+            "sensors": [
+              {
+                "id": 25227,
+                "name": "co ppm",
+                "parameter": {
+                  "id": 8,
+                  "name": "co",
+                  "units": "ppm",
+                  "displayName": "CO"
+                }
+              },
+              {
+                "id": 4272226,
+                "name": "no ppm",
+                "parameter": {
+                  "id": 35,
+                  "name": "no",
+                  "units": "ppm",
+                  "displayName": "NO"
+                }
+              },
+              {
+                "id": 3916,
+                "name": "no2 ppm",
+                "parameter": {
+                  "id": 7,
+                  "name": "no2",
+                  "units": "ppm",
+                  "displayName": "NO₂"
+                }
+              },
+              {
+                "id": 4272103,
+                "name": "nox ppm",
+                "parameter": {
+                  "id": 19840,
+                  "name": "nox",
+                  "units": "ppm",
+                  "displayName": "NOx"
+                }
+              },
+              {
+                "id": 3917,
+                "name": "o3 ppm",
+                "parameter": {
+                  "id": 10,
+                  "name": "o3",
+                  "units": "ppm",
+                  "displayName": "O₃"
+                }
+              },
+              {
+                "id": 3919,
+                "name": "pm10 µg/m³",
+                "parameter": {
+                  "id": 1,
+                  "name": "pm10",
+                  "units": "µg/m³",
+                  "displayName": "PM10"
+                }
+              },
+              {
+                "id": 3920,
+                "name": "pm25 µg/m³",
+                "parameter": {
+                  "id": 2,
+                  "name": "pm25",
+                  "units": "µg/m³",
+                  "displayName": "PM2.5"
+                }
+              },
+              {
+                "id": 3918,
+                "name": "so2 ppm",
+                "parameter": {
+                  "id": 9,
+                  "name": "so2",
+                  "units": "ppm",
+                  "displayName": "SO₂"
+                }
+              }
+            ],
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "licenses": [
+              {
+                "id": 33,
+                "name": "US Public Domain",
+                "attribution": {
+                  "name": "Unknown Governmental Organization",
+                  "url": null
+                },
+                "dateFrom": "2016-01-30",
+                "dateTo": null
+              }
+            ],
+            "bounds": [-106.584702, 35.1353, -106.584702, 35.1353],
+            "distance": 1203.4,
+            "datetimeFirst": {
+              "utc": "2016-03-06T20:00:00Z",
+              "local": "2016-03-06T13:00:00-07:00"
+            },
+            "datetimeLast": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            }
+          },
+          {
+            "id": 2180,
+            "name": "South Valley",
+            "locality": "Albuquerque",
+            "timezone": "America/Denver",
+            "country": {
+              "id": 155,
+              "code": "US",
+              "name": "United States"
+            },
+            "owner": {
+              "id": 4,
+              "name": "Unknown Governmental Organization"
+            },
+            "provider": {
+              "id": 119,
+              "name": "AirNow"
+            },
+            "isMobile": false,
+            "isMonitor": true,
+            "instruments": [
+              {
+                "id": 2,
+                "name": "Government Monitor"
+              }
+            ],
+            "sensors": [
+              {
+                "id": 3925,
+                "name": "pm10 µg/m³",
+                "parameter": {
+                  "id": 1,
+                  "name": "pm10",
+                  "units": "µg/m³",
+                  "displayName": "PM10"
+                }
+              },
+              {
+                "id": 3926,
+                "name": "pm25 µg/m³",
+                "parameter": {
+                  "id": 2,
+                  "name": "pm25",
+                  "units": "µg/m³",
+                  "displayName": "PM2.5"
+                }
+              }
+            ],
+            "coordinates": {
+              "latitude": 35.0164,
+              "longitude": -106.6578
+            },
+            "licenses": [
+              {
+                "id": 33,
+                "name": "US Public Domain",
+                "attribution": {
+                  "name": "Unknown Governmental Organization",
+                  "url": null
+                },
+                "dateFrom": "2016-01-30",
+                "dateTo": null
+              }
+            ],
+            "bounds": [-106.584702, 35.1353, -106.584702, 35.1353],
+            "distance": 8420.7,
+            "datetimeFirst": {
+              "utc": "2016-03-06T20:00:00Z",
+              "local": "2016-03-06T13:00:00-07:00"
+            },
+            "datetimeLast": {
+              "utc": "__AGO_70m__",
+              "local": "__AGO_70m__"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.openaq.org/v3/locations/2178/latest"],
+      "json": {
+        "meta": {
+          "name": "openaq-api",
+          "website": "/",
+          "page": 1,
+          "limit": 100,
+          "found": 8
+        },
+        "results": [
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.0023,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 3916,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.0005,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 3918,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 4.4,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 3920,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.067,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 3917,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 29.0,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 3919,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.2,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 25227,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.002,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 4272103,
+            "locationsId": 2178
+          },
+          {
+            "datetime": {
+              "utc": "__AGO_40m__",
+              "local": "__AGO_40m__"
+            },
+            "value": 0.0,
+            "coordinates": {
+              "latitude": 35.1353,
+              "longitude": -106.584702
+            },
+            "sensorsId": 4272226,
+            "locationsId": 2178
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.openaq.org/v3/sensors/3920/days?date_from="],
+      "json": {
+        "meta": {
+          "name": "openaq-api",
+          "website": "/",
+          "page": 1,
+          "limit": 8,
+          "found": 8
+        },
+        "results": [
+          {
+            "value": 6.1,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_8d__",
+                "local": "__AGO_8d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_7d__",
+                "local": "__AGO_7d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 2.3,
+              "q02": 2.3,
+              "q25": 4.9,
+              "median": 6.1,
+              "q75": 7.3,
+              "q98": 11.8,
+              "max": 11.8,
+              "avg": 6.1,
+              "sd": 1.83
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_8d__",
+                "local": "__AGO_8d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_7d__",
+                "local": "__AGO_7d__"
+              }
+            }
+          },
+          {
+            "value": 7.4,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_7d__",
+                "local": "__AGO_7d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_6d__",
+                "local": "__AGO_6d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 3.0,
+              "q02": 3.0,
+              "q25": 5.9,
+              "median": 7.4,
+              "q75": 8.9,
+              "q98": 14.2,
+              "max": 14.2,
+              "avg": 7.4,
+              "sd": 2.22
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_7d__",
+                "local": "__AGO_7d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_6d__",
+                "local": "__AGO_6d__"
+              }
+            }
+          },
+          {
+            "value": 12.8,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_6d__",
+                "local": "__AGO_6d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_5d__",
+                "local": "__AGO_5d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 5.1,
+              "q02": 5.1,
+              "q25": 10.2,
+              "median": 12.8,
+              "q75": 15.4,
+              "q98": 24.6,
+              "max": 24.6,
+              "avg": 12.8,
+              "sd": 3.84
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_6d__",
+                "local": "__AGO_6d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_5d__",
+                "local": "__AGO_5d__"
+              }
+            }
+          },
+          {
+            "value": 18.2,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_5d__",
+                "local": "__AGO_5d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_4d__",
+                "local": "__AGO_4d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 8.7,
+              "q02": 8.7,
+              "q25": 14.6,
+              "median": 18.2,
+              "q75": 21.8,
+              "q98": 31.0,
+              "max": 31.0,
+              "avg": 18.2,
+              "sd": 5.46
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_5d__",
+                "local": "__AGO_5d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_4d__",
+                "local": "__AGO_4d__"
+              }
+            }
+          },
+          {
+            "value": 9.6,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_4d__",
+                "local": "__AGO_4d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_3d__",
+                "local": "__AGO_3d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 4.2,
+              "q02": 4.2,
+              "q25": 7.7,
+              "median": 9.6,
+              "q75": 11.5,
+              "q98": 17.5,
+              "max": 17.5,
+              "avg": 9.6,
+              "sd": 2.88
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_4d__",
+                "local": "__AGO_4d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_3d__",
+                "local": "__AGO_3d__"
+              }
+            }
+          },
+          {
+            "value": 5.3,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_3d__",
+                "local": "__AGO_3d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_2d__",
+                "local": "__AGO_2d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 1.9,
+              "q02": 1.9,
+              "q25": 4.2,
+              "median": 5.3,
+              "q75": 6.4,
+              "q98": 9.8,
+              "max": 9.8,
+              "avg": 5.3,
+              "sd": 1.59
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_3d__",
+                "local": "__AGO_3d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_2d__",
+                "local": "__AGO_2d__"
+              }
+            }
+          },
+          {
+            "value": 4.9,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_2d__",
+                "local": "__AGO_2d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_1d__",
+                "local": "__AGO_1d__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 2.2,
+              "q02": 2.2,
+              "q25": 3.9,
+              "median": 4.9,
+              "q75": 5.9,
+              "q98": 8.1,
+              "max": 8.1,
+              "avg": 4.9,
+              "sd": 1.47
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_2d__",
+                "local": "__AGO_2d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_1d__",
+                "local": "__AGO_1d__"
+              }
+            }
+          },
+          {
+            "value": 4.4,
+            "flagInfo": {
+              "hasFlags": false
+            },
+            "parameter": {
+              "id": 2,
+              "name": "pm25",
+              "units": "µg/m³",
+              "displayName": null
+            },
+            "period": {
+              "label": "1 day",
+              "interval": "24:00:00",
+              "datetimeFrom": {
+                "utc": "__AGO_1d__",
+                "local": "__AGO_1d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_1m__",
+                "local": "__AGO_1m__"
+              }
+            },
+            "coordinates": null,
+            "summary": {
+              "min": 2.0,
+              "q02": 2.0,
+              "q25": 3.5,
+              "median": 4.4,
+              "q75": 5.3,
+              "q98": 7.7,
+              "max": 7.7,
+              "avg": 4.4,
+              "sd": 1.32
+            },
+            "coverage": {
+              "expectedCount": 24,
+              "expectedInterval": "24:00:00",
+              "observedCount": 24,
+              "observedInterval": "24:00:00",
+              "percentComplete": 100.0,
+              "percentCoverage": 100.0,
+              "datetimeFrom": {
+                "utc": "__AGO_1d__",
+                "local": "__AGO_1d__"
+              },
+              "datetimeTo": {
+                "utc": "__AGO_1m__",
+                "local": "__AGO_1m__"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

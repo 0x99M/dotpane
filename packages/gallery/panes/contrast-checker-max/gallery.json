@@ -1,0 +1,26 @@
+{
+  "order": 1613,
+  "plan": "max",
+  "extends": "contrast-checker",
+  "summary": "A contrast matrix for your palette, fixes that pass AA or AAA, and colour-blindness views.",
+  "tags": ["design", "accessibility", "wcag", "colour", "contrast", "colour-blindness"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Matrix.",
+      "text": "Every colour of your palette as text on every other one as background, each cell with its ratio and AAA, AA, AA large or Fail. Press a cell to open that pair."
+    },
+    {
+      "head": "Fix.",
+      "text": "For a pair that falls short, the pane walks the HSL lightness up and down and shows the nearest text or background colour that passes AA and AAA. Use one with a press."
+    },
+    {
+      "head": "Vision.",
+      "text": "The pair and the palette are redrawn as people with protanopia, deuteranopia, tritanopia or achromatopsia see them, with the ratio each view keeps."
+    },
+    {
+      "head": "Keep.",
+      "text": "Edit the palette in the pane, up to eight colours. The palette, the pair and the open tab are kept in dash.storage."
+    }
+  ]
+}

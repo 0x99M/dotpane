@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <strong>Neon usage</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" data-dash-private class="picker" aria-label="Projects"></ul>
+    <section class="detail">
+      <h2><span id="name" data-dash-private>Loading…</span><span id="pg" class="chip"></span></h2>
+      <p id="specs" class="msg"></p>
+      <dl id="stats" class="stats"></dl>
+      <p id="period" class="msg"></p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="branches" aria-selected="true">Branches</button>
+        <button type="button" role="tab" data-tab="computes" aria-selected="false">Computes</button>
+        <button type="button" role="tab" data-tab="operations" aria-selected="false">
+          Operations
+        </button>
+      </div>
+      <ul id="rows" class="events" data-dash-private role="tabpanel"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,31 @@
+{
+  "name": "Recipe box",
+  "description": "Your own recipe collection: scale any recipe to the people you cook for, switch amounts between metric and US cups and ounces (oven temperatures too), and see what a recipe costs and the cost per serving. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency for prices",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

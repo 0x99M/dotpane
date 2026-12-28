@@ -1,0 +1,38 @@
+<div class="pane">
+  <header>
+    <div class="now">
+      <span id="zone">Power price</span>
+      <p class="big"><span id="now">–</span> <small>ct/kWh now</small></p>
+    </div>
+    <div class="finder">
+      <div class="group" role="group" aria-label="Hours to find">
+        <button type="button" data-hours="1" aria-pressed="false">1 h</button>
+        <button type="button" data-hours="2" aria-pressed="false">2 h</button>
+        <button type="button" data-hours="3" aria-pressed="true">3 h</button>
+        <button type="button" data-hours="4" aria-pressed="false">4 h</button>
+        <button type="button" data-hours="6" aria-pressed="false">6 h</button>
+      </div>
+      <p id="best">Loading prices…</p>
+    </div>
+  </header>
+  <div class="body">
+    <section class="week">
+      <p id="stats" class="muted"></p>
+      <svg
+        id="chart"
+        viewBox="0 0 800 140"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Day-ahead prices for the week"
+      ></svg>
+      <div id="days" class="days"></div>
+    </section>
+    <section class="mix">
+      <p class="title">Past 24 h mix <span id="green"></span></p>
+      <ul id="mix"></ul>
+    </section>
+  </div>
+  <footer>
+    Data: ENTSO-E Transparency Platform · prices in euros per MWh ÷ 10 = cents per kWh
+  </footer>
+</div>

@@ -1,0 +1,26 @@
+{
+  "order": 3919,
+  "plan": "max",
+  "extends": "trip-budget",
+  "summary": "A trip budget in several currencies, by category and by day, with the share per person.",
+  "tags": ["money", "travel", "budget", "trip", "expenses", "currencies", "charts"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Edit the trip: its name, budget in your home currency, first and last day, and how many people share it. Add the currencies you will pay in with the rate you get."
+    },
+    {
+      "head": "Spend.",
+      "text": "Log each payment with its date, amount, currency, category and a note. It is kept in the currency you paid and counted in yours at your rate."
+    },
+    {
+      "head": "Days.",
+      "text": "Bars show each day of the trip against the daily budget, with days over it marked. Cards show what is left, what you can spend a day from now and the share per person."
+    },
+    {
+      "head": "Categories.",
+      "text": "Give stay, food, transport, activities or shopping a budget of its own to see when one runs over. No rates are fetched; everything stays in dash.storage."
+    }
+  ]
+}

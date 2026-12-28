@@ -1,0 +1,72 @@
+{
+  "responses": [
+    {
+      "match": ["backboard.railway.com/graphql/v2"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "projectToken": {
+            "project": {
+              "name": "example-shop"
+            },
+            "environment": {
+              "name": "production",
+              "serviceInstances": {
+                "edges": [
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "serviceName": "web",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003d-cdab-8c75b9187834",
+                        "status": "SUCCESS",
+                        "createdAt": "__AGO_35m__",
+                        "staticUrl": "web-production-3f1a.up.railway.app"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "serviceName": "api",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003e-6be3-062f3862f449",
+                        "status": "DEPLOYING",
+                        "createdAt": "__AGO_2m__",
+                        "staticUrl": "api-production-3f1a.up.railway.app"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "serviceName": "worker",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003f-0a1a-7fe8b7ad705e",
+                        "status": "CRASHED",
+                        "createdAt": "__AGO_300m__",
+                        "staticUrl": null
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0002-78dd-e6e5fd29f054",
+                      "serviceName": "Postgres",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003f-a851-f9a236f7ec73",
+                        "status": "SUCCESS",
+                        "createdAt": "__AGO_17280m__",
+                        "staticUrl": null
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

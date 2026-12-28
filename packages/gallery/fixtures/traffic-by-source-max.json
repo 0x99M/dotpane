@@ -1,0 +1,79 @@
+{
+  "responses": [
+    {
+      "match": ["plausible.io/api/v1/stats/aggregate", "compare=previous_period"],
+      "json": {
+        "results": {
+          "bounce_rate": { "value": 53.0, "change": -4 },
+          "pageviews": { "value": 18942, "change": 12 },
+          "visit_duration": { "value": 86.0, "change": 7 },
+          "visitors": { "value": 9876, "change": 9 }
+        }
+      }
+    },
+    {
+      "match": ["plausible.io/api/v1/stats/timeseries"],
+      "json": {
+        "results": [
+          { "date": "2026-10-18", "visitors": 310 },
+          { "date": "2026-10-19", "visitors": 295 },
+          { "date": "2026-10-20", "visitors": 280 },
+          { "date": "2026-10-21", "visitors": 402 },
+          { "date": "2026-10-22", "visitors": 388 },
+          { "date": "2026-10-23", "visitors": 350 },
+          { "date": "2026-10-24", "visitors": 240 },
+          { "date": "2026-10-25", "visitors": 220 },
+          { "date": "2026-10-26", "visitors": 330 },
+          { "date": "2026-10-27", "visitors": 345 },
+          { "date": "2026-10-28", "visitors": 360 },
+          { "date": "2026-10-29", "visitors": 380 },
+          { "date": "2026-10-30", "visitors": 415 },
+          { "date": "2026-10-31", "visitors": 290 },
+          { "date": "2026-11-01", "visitors": 260 },
+          { "date": "2026-11-02", "visitors": 355 },
+          { "date": "2026-11-03", "visitors": 372 },
+          { "date": "2026-11-04", "visitors": 398 },
+          { "date": "2026-11-05", "visitors": 410 },
+          { "date": "2026-11-06", "visitors": 430 },
+          { "date": "2026-11-07", "visitors": 300 },
+          { "date": "2026-11-08", "visitors": 275 },
+          { "date": "2026-11-09", "visitors": 390 },
+          { "date": "2026-11-10", "visitors": 405 },
+          { "date": "2026-11-11", "visitors": 420 },
+          { "date": "2026-11-12", "visitors": 445 },
+          { "date": "2026-11-13", "visitors": 470 },
+          { "date": "2026-11-14", "visitors": 350 },
+          { "date": "2026-11-15", "visitors": 320 },
+          { "date": "2026-11-16", "visitors": 180 }
+        ]
+      }
+    },
+    {
+      "match": ["plausible.io/api/v1/stats/breakdown", "property=visit%3Asource", "limit=20"],
+      "json": {
+        "results": [
+          { "source": "Google", "visitors": 4120 },
+          { "source": "Direct / None", "visitors": 2650 },
+          { "source": "Hacker News", "visitors": 1210 },
+          { "source": "GitHub", "visitors": 806 },
+          { "source": "DuckDuckGo", "visitors": 402 },
+          { "source": "Bing", "visitors": 220 },
+          { "source": "Bluesky", "visitors": 140 }
+        ]
+      }
+    },
+    {
+      "match": ["plausible.io/api/v1/stats/breakdown", "property=visit%3Asource", "limit=100"],
+      "json": {
+        "results": [
+          { "source": "Google", "visitors": 3890 },
+          { "source": "Direct / None", "visitors": 2710 },
+          { "source": "Hacker News", "visitors": 640 },
+          { "source": "GitHub", "visitors": 815 },
+          { "source": "DuckDuckGo", "visitors": 380 },
+          { "source": "Bing", "visitors": 245 }
+        ]
+      }
+    }
+  ]
+}

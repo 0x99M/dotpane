@@ -1,0 +1,48 @@
+<div class="pane">
+  <section class="play" aria-label="Wheel">
+    <div class="bar">
+      <select data-dash-private id="pick-wheel" aria-label="Wheel"></select>
+      <button id="new" type="button" class="small">New</button>
+      <button id="delete" type="button" class="small quiet">Delete</button>
+    </div>
+    <div class="stage">
+      <svg id="svg" viewBox="-110 -110 220 220" role="img" aria-label="Decision wheel">
+        <g id="wheel" class="wheel" data-dash-private></g>
+        <circle r="12" class="hub"></circle>
+        <path d="M -9 -110 L 9 -110 L 0 -92 Z" class="pointer"></path>
+      </svg>
+    </div>
+    <p id="result" class="result" data-dash-private aria-live="polite"></p>
+    <div class="controls">
+      <button id="spin" type="button" class="spin">Spin</button>
+      <label class="check"><input id="remove-mode" type="checkbox" /> Remove after pick</label>
+      <button id="reset" type="button" class="small quiet" hidden>Put back</button>
+    </div>
+  </section>
+  <section class="side">
+    <div class="tabs" role="tablist" aria-label="Panel">
+      <button type="button" role="tab" id="tab-options" aria-selected="true">Options</button>
+      <button type="button" role="tab" id="tab-history" aria-selected="false">History</button>
+    </div>
+    <div id="panel-options" class="panel">
+      <label class="name">Name <input id="name" type="text" maxlength="40" /></label>
+      <div class="head"><span>Option</span><span>Weight</span></div>
+      <ul id="items" class="items" data-dash-private></ul>
+      <form id="add" class="add">
+        <input
+          id="add-label"
+          type="text"
+          maxlength="40"
+          placeholder="Add an option"
+          aria-label="New option"
+        />
+        <button type="submit" class="small">Add</button>
+      </form>
+    </div>
+    <div id="panel-history" class="panel" hidden>
+      <ol id="history" class="history" data-dash-private></ol>
+      <p id="no-history" class="empty">Spins are listed here.</p>
+      <button id="clear-history" type="button" class="link">Clear history</button>
+    </div>
+  </section>
+</div>

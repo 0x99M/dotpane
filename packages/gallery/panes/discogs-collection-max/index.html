@@ -1,0 +1,43 @@
+<div class="pane">
+  <header>
+    <span id="user" data-dash-private>Discogs crate</span>
+    <span id="note"></span>
+  </header>
+  <ul class="stats">
+    <li>
+      <p class="label">Records</p>
+      <p id="records" class="big" data-dash-private>–</p>
+    </li>
+    <li class="value">
+      <p class="label">Median value</p>
+      <p id="median" class="big" data-dash-private>–</p>
+      <p id="range" class="small" data-dash-private></p>
+    </li>
+    <li>
+      <p class="label">Wantlist</p>
+      <p id="wanted" class="big" data-dash-private>–</p>
+    </li>
+  </ul>
+  <div class="body">
+    <section class="pick">
+      <img id="cover" alt="" />
+      <p id="title" class="title" data-dash-private></p>
+      <p id="artist" class="small" data-dash-private></p>
+      <button id="again" type="button">Another record</button>
+    </section>
+    <section class="chart">
+      <div class="tabs" role="group" aria-label="Chart">
+        <button type="button" data-tab="Genre">Genre</button>
+        <button type="button" data-tab="Decade">Decade</button>
+        <button type="button" data-tab="Format">Format</button>
+      </div>
+      <ol id="bars" aria-label="Records by genre"></ol>
+      <p id="counted" class="small"></p>
+    </section>
+    <section class="wants">
+      <h3>Latest wants</h3>
+      <ul id="wants" data-dash-private></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

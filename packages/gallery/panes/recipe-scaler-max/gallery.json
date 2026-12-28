@@ -1,0 +1,26 @@
+{
+  "order": 1721,
+  "plan": "max",
+  "extends": "recipe-scaler",
+  "summary": "A recipe box that scales servings, converts metric and US units, and works out cost per serving.",
+  "tags": ["cooking", "recipes", "food", "kitchen", "units", "cost"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Save.",
+      "text": "Keep up to 40 recipes with their ingredients, one per line with the amount first, and the method. Search them by name."
+    },
+    {
+      "head": "Scale.",
+      "text": "Pick how many you are cooking for and every amount is scaled, with fractions such as 1½ cups kept readable."
+    },
+    {
+      "head": "Convert.",
+      "text": "Switch between As written, Metric and US: cups and ounces become millilitres and grams, or the other way round, and oven temperatures in the method follow."
+    },
+    {
+      "head": "Cost.",
+      "text": "End an ingredient line with @ and its price, such as 500 g pasta @ 1.20. The pane adds up the scaled cost and the cost per serving."
+    }
+  ]
+}

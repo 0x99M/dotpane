@@ -1,0 +1,22 @@
+{
+  "order": 417,
+  "plan": "max",
+  "extends": "pypi-downloads",
+  "summary": "A Python package's downloads over 180 days, split by Python version and operating system.",
+  "tags": ["python", "pypi", "devops", "stats", "charts"],
+  "refresh": "Every 12 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 12 hours the pane asks the PyPI Stats API (pypistats.org) for the package's daily downloads overall, per Python version and per operating system. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Chart.",
+      "text": "180 days of downloads, the most PyPI Stats keeps: each day in grey, and the 7-day average as a line. Known mirrors are not counted."
+    },
+    {
+      "head": "Split.",
+      "text": "The last 30 days are added up per Python version and per operating system, the largest first."
+    }
+  ]
+}

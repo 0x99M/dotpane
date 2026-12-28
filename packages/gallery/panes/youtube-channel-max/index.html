@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <img id="avatar" class="avatar" alt="" hidden />
+    <div class="who">
+      <p id="title" class="title">YouTube</p>
+      <p id="summary" data-dash-private class="muted"></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Show">
+      <button type="button" role="tab" data-tab="videos">Videos</button>
+      <button type="button" role="tab" data-tab="growth">Growth</button>
+      <button type="button" role="tab" data-tab="compare">Compare</button>
+    </div>
+  </header>
+  <ol id="videos" class="view rows"></ol>
+  <section id="growth" class="view" hidden>
+    <div class="seg" role="group" aria-label="Measure">
+      <button type="button" data-measure="subs">Subscribers</button>
+      <button type="button" data-measure="views">Views</button>
+    </div>
+    <svg id="chart" data-dash-private role="img" aria-label="Growth over 30 days"></svg>
+    <p id="change" data-dash-private class="muted"></p>
+  </section>
+  <ol id="compare" class="view rows" hidden></ol>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,22 @@
+{
+  "order": 721,
+  "plan": "max",
+  "extends": "google-calendar-ics",
+  "summary": "Up to three Google or Microsoft 365 calendars in a week grid, with a countdown to your next meeting.",
+  "tags": ["google-calendar", "calendar", "outlook", "events", "meetings", "productivity"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "Every 15 minutes the pane downloads each calendar's iCal file from calendar.google.com or outlook.office365.com, with the private key part of its secret address as a placeholder."
+    },
+    {
+      "head": "Merge.",
+      "text": "It expands repeating events, time zones and all-day events itself, and lays the next 7 days out as a week grid, or 14 days as an agenda, each calendar in its colour."
+    },
+    {
+      "head": "Join.",
+      "text": "A bar on top counts down to your next meeting, or shows the one going on, with a Join link when the event has a Meet, Zoom, Teams or Webex address."
+    }
+  ]
+}

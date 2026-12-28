@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site footer</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<footer style="display: flex; flex-direction: column; gap: 28px; padding: 36px 0 40px; border-top: 3px dotted #aab0ba; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 15px; font-weight: 500; line-height: 1.5">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px">
+<div style="flex: 2 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<a href="Landing.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; color: #1a1c1f; text-decoration: none">
+<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 26px; height: 26px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 18px; font-weight: 800; letter-spacing: -0.02em">dotpane</span>
+</a>
+<p style="margin: 0; max-width: 300px; color: #3d434d">A dotted canvas for your own HTML, CSS and JS components.</p>
+</div>
+<sc-for list="{{cols}}" as="c" hint-placeholder-count="4"><nav aria-label="{{c.title}}" style="flex: 1 1 130px; min-width: 0; display: flex; flex-direction: column">
+<div style="padding-bottom: 4px; font-size: 13px; font-weight: 700; color: #5b6270">{{c.title}}</div>
+<sc-for list="{{c.links}}" as="l" hint-placeholder-count="3"><a href="{{l.href}}" style="display: flex; align-items: center; min-height: 40px; color: #1a1c1f; text-decoration: none">{{l.label}}</a></sc-for>
+</nav></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 13.5px; color: #3d434d">
+<span style="margin-right: auto">© 2026 Dotpane. Operated by 0x99M.</span>
+<span>Payments are handled by Paddle, our merchant of record.</span>
+</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":340}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const col = (title, links) => ({ title: title, links: links.map((l) => ({ label: l[0], href: l[1] })) });
+    return {
+      cols: [
+        col('Product', [['Pricing', 'SitePricing.dc.html'], ['Security', 'SiteSecurity.dc.html']]),
+        col('Build', [['Docs', 'SiteDocs.dc.html'], ['Blog', 'SiteBlog.dc.html']]),
+        col('Company', [['Contact', 'SiteContact.dc.html']]),
+        col('Legal', [['Terms', 'SiteTerms.dc.html'], ['Privacy', 'SitePrivacy.dc.html'], ['Refunds', 'SiteRefund.dc.html'], ['Acceptable use', 'SiteAup.dc.html']]),
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

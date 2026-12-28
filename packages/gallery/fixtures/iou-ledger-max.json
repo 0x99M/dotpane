@@ -1,0 +1,55 @@
+{
+  "storage": {
+    "groups": [
+      { "id": "lisbon", "name": "Lisbon trip" },
+      { "id": "flat", "name": "Flat 4B" }
+    ],
+    "current": "lisbon",
+    "g:lisbon": {
+      "name": "Lisbon trip",
+      "members": ["Sam", "Alex", "Jo", "Kim"],
+      "items": [
+        {
+          "id": "e1",
+          "kind": "expense",
+          "desc": "Apartment",
+          "by": "Sam",
+          "split": ["Sam", "Alex", "Jo", "Kim"],
+          "cents": 64000,
+          "at": 1762000000000
+        },
+        {
+          "id": "e2",
+          "kind": "expense",
+          "desc": "Dinner at the harbour",
+          "by": "Alex",
+          "split": ["Sam", "Alex", "Jo"],
+          "cents": 9850,
+          "at": 1762100000000
+        },
+        {
+          "id": "e3",
+          "kind": "expense",
+          "desc": "Train to Sintra",
+          "by": "Jo",
+          "split": ["Sam", "Alex", "Jo", "Kim"],
+          "cents": 3240,
+          "at": 1762200000000
+        },
+        {
+          "id": "p1",
+          "kind": "payment",
+          "by": "Kim",
+          "to": "Sam",
+          "cents": 10000,
+          "at": 1762300000000
+        }
+      ]
+    },
+    "g:flat": {
+      "name": "Flat 4B",
+      "members": ["Sam", "Robin"],
+      "items": []
+    }
+  }
+}

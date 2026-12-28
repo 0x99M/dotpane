@@ -1,0 +1,93 @@
+{
+  "responses": [
+    {
+      "match": ["api.opsgenie.com/v2/alerts?limit=100"],
+      "json": {
+        "data": [
+          {
+            "id": "70413a06-38d6-4c85-92b8-5ebc900d42e2",
+            "tinyId": "1791",
+            "alias": "event_573",
+            "message": "Checkout API error rate above 5%",
+            "status": "open",
+            "acknowledged": false,
+            "isSeen": true,
+            "tags": ["Critical", "checkout"],
+            "snoozed": false,
+            "count": 4,
+            "lastOccurredAt": "__AGO_3m__",
+            "createdAt": "__AGO_25m__",
+            "updatedAt": "__AGO_3m__",
+            "source": "Datadog",
+            "owner": "",
+            "priority": "P1",
+            "responders": [{ "id": "4513b7ea-3b91-438f-b7e4-e3e54af9147c", "type": "team" }],
+            "integration": {
+              "id": "4513b7ea-3b91-438f-b7e4-e3e54af9147c",
+              "name": "Datadog",
+              "type": "Datadog"
+            },
+            "report": {}
+          },
+          {
+            "id": "9a1f7c22-5e0b-4d8a-8a45-0c3b4f6e2b11",
+            "tinyId": "1790",
+            "alias": "disk-db-2",
+            "message": "Disk usage 91% on db-2",
+            "status": "open",
+            "acknowledged": true,
+            "isSeen": true,
+            "tags": ["database"],
+            "snoozed": false,
+            "count": 1,
+            "lastOccurredAt": "__AGO_2h__",
+            "createdAt": "__AGO_2h__",
+            "updatedAt": "__AGO_90m__",
+            "source": "Prometheus",
+            "owner": "ana@example.com",
+            "priority": "P3",
+            "responders": [{ "id": "bb4d9938-c3c2-455d-aaab-727aa701c0d8", "type": "user" }],
+            "integration": {
+              "id": "aee8a0de-c80f-4515-a232-501c0bc9d715",
+              "name": "Prometheus",
+              "type": "Prometheus"
+            },
+            "report": { "ackTime": 1802000, "acknowledgedBy": "ana@example.com" }
+          },
+          {
+            "id": "c3f2d0b9-7f6e-4b3c-9d2a-1e8f5a4b6c70",
+            "tinyId": "1786",
+            "alias": "cert-expiry-www",
+            "message": "TLS certificate for www.example.com expires in 14 days",
+            "status": "open",
+            "acknowledged": false,
+            "isSeen": false,
+            "tags": ["tls"],
+            "snoozed": true,
+            "snoozedUntil": "__IN_1d__",
+            "count": 1,
+            "lastOccurredAt": "__AGO_2d__",
+            "createdAt": "__AGO_2d__",
+            "updatedAt": "__AGO_1d__",
+            "source": "Zion",
+            "owner": "",
+            "priority": "P5",
+            "responders": [],
+            "integration": {
+              "id": "80564037-1984-4f38-b98e-8a1f662df552",
+              "name": "Default API",
+              "type": "API"
+            },
+            "report": {}
+          }
+        ],
+        "paging": {
+          "first": "https://api.opsgenie.com/v2/alerts?query=status%3A%20open&offset=0&limit=100&sort=createdAt&order=desc",
+          "last": "https://api.opsgenie.com/v2/alerts?query=status%3A%20open&offset=0&limit=100&sort=createdAt&order=desc"
+        },
+        "took": 0.605,
+        "requestId": "9ae63dd7-ed00-4c81-86f0-c4ffd33142c9"
+      }
+    }
+  ]
+}

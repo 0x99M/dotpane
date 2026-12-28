@@ -1,0 +1,35 @@
+<div class="pane">
+  <div class="hero">
+    <span>Net worth</span>
+    <b id="net" data-dash-private></b>
+  </div>
+  <p class="totals"><span id="assets" data-dash-private></span><span id="debts"></span></p>
+  <ul id="list" class="rows" data-dash-private aria-label="Assets and debts"></ul>
+  <p id="empty" class="muted" hidden>Add what you own, like savings or a car, and what you owe.</p>
+  <form id="add" class="add">
+    <input
+      id="name"
+      data-dash-private
+      type="text"
+      maxlength="40"
+      placeholder="Name"
+      aria-label="Name"
+      required
+    />
+    <input
+      id="amount"
+      data-dash-private
+      type="text"
+      inputmode="decimal"
+      placeholder="Amount"
+      aria-label="Amount"
+      required
+    />
+    <select id="kind" aria-label="Asset or debt">
+      <option value="a">Own</option>
+      <option value="d">Owe</option>
+    </select>
+    <button type="submit" class="primary">Add</button>
+  </form>
+  <p id="error" class="error" hidden></p>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 2104,
+  "plan": "pro",
+  "summary": "The latest market headlines from Finnhub, general, forex, crypto or mergers, each linked.",
+  "tags": ["news", "markets", "finance", "stocks", "finnhub"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Finnhub's market news for the category in its settings, with your free Finnhub key as a placeholder the server fills in."
+    },
+    {
+      "head": "Cache.",
+      "text": "Answers are cached for 5 minutes on the Dotpane proxy, so a reload does not ask again."
+    },
+    {
+      "head": "Read.",
+      "text": "Each headline shows its source and how long ago it was published, and opens the full article in a new tab."
+    }
+  ]
+}

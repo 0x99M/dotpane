@@ -1,0 +1,31 @@
+{
+  "name": "CircleCI insights",
+  "description": "CircleCI for one project: each workflow's success rate, run count and median and p95 duration over 30 days, a chart of a workflow's recent run times, and the latest pipelines with a button to rerun a failed workflow from its failed jobs.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project slug (such as gh/org/repo)",
+      "default": "gh/CircleCI-Public/circleci-cli"
+    },
+    "branch": {
+      "type": "string",
+      "label": "Branch (empty for the default branch in insights, all branches in pipelines)",
+      "default": ""
+    },
+    "window": {
+      "type": "select",
+      "label": "Insights window",
+      "options": ["last-7-days", "last-30-days", "last-90-days"],
+      "default": "last-30-days"
+    }
+  },
+  "secrets": {
+    "CIRCLECI_TOKEN": {
+      "label": "CircleCI personal API token",
+      "hosts": ["circleci.com"],
+      "required": true
+    }
+  },
+  "network": ["circleci.com"]
+}

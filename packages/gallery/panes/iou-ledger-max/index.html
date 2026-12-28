@@ -1,0 +1,56 @@
+<div class="pane">
+  <header>
+    <select id="group" aria-label="Group"></select>
+    <button id="newToggle" type="button">New group</button>
+    <span id="spent" class="muted" data-dash-private></span>
+  </header>
+  <form id="newForm" class="newform" autocomplete="off" hidden>
+    <input id="newName" placeholder="Group name" aria-label="Group name" maxlength="40" required />
+    <input
+      id="newMembers"
+      placeholder="Members, separated by commas"
+      aria-label="Members"
+      maxlength="300"
+      required
+    />
+    <button type="submit">Create</button>
+  </form>
+  <div class="body">
+    <section class="col">
+      <h3>Balances</h3>
+      <ul id="balances" class="balances" aria-label="Balances"></ul>
+      <h3>Settle up</h3>
+      <ul id="plan" class="list" aria-label="Payments that settle the group"></ul>
+    </section>
+    <section class="col">
+      <form id="add" class="add" autocomplete="off">
+        <input id="desc" placeholder="What for" aria-label="What for" maxlength="50" required />
+        <input
+          id="amount"
+          type="number"
+          inputmode="decimal"
+          min="0.01"
+          step="0.01"
+          placeholder="Amount"
+          aria-label="Amount"
+          required
+        />
+        <label class="paid"
+          >Paid by
+          <select id="payer" aria-label="Paid by"></select
+        ></label>
+        <button type="submit">Add</button>
+        <fieldset id="split" class="split">
+          <legend>Split between</legend>
+        </fieldset>
+      </form>
+      <div class="memberbar">
+        <input id="member" placeholder="Add a member" aria-label="Add a member" maxlength="30" />
+        <button id="addMember" type="button">Add</button>
+      </div>
+      <h3>History</h3>
+      <ul id="history" class="list" aria-label="History"></ul>
+    </section>
+  </div>
+  <p id="note" class="note"></p>
+</div>

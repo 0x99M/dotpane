@@ -1,0 +1,26 @@
+{
+  "order": 1921,
+  "plan": "max",
+  "extends": "boston-transit",
+  "summary": "Departures from several MBTA stops, the alerts that affect them, and live vehicle positions.",
+  "tags": ["transit", "boston", "mbta", "travel", "commute", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 3 minutes one call to the MBTA V3 API brings predictions for all your stops, with the routes, trips and vehicles behind them. Your free key goes in as a placeholder."
+    },
+    {
+      "head": "Alerts.",
+      "text": "Every 15 minutes the pane also asks for the active alerts at those stops and lists them, the most severe first, with the full text a click away."
+    },
+    {
+      "head": "Vehicles.",
+      "text": "The Vehicles tab shows each train or bus on its way: where it is, how full it is, and when it reaches your stop."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and departures that have left drop off."
+    }
+  ]
+}

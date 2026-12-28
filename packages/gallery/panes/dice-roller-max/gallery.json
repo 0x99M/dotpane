@@ -1,0 +1,26 @@
+{
+  "order": 309,
+  "plan": "max",
+  "extends": "dice-roller",
+  "summary": "Roll any dice notation, see the odds of every total, and keep a history of your rolls.",
+  "tags": ["fun", "games", "dice", "random", "tabletop"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Write.",
+      "text": "Type dice notation: 2d6+3, 1d20-1, d% or 4d6kh3 to keep the highest three. Quick buttons cover single dice, advantage and disadvantage."
+    },
+    {
+      "head": "Roll.",
+      "text": "Every die is drawn with crypto.getRandomValues and tumbles before it settles. Dropped dice are struck through, and a natural 20 stands out."
+    },
+    {
+      "head": "Odds.",
+      "text": "A chart shows the chance of every total, worked out exactly, or from 20,000 simulated rolls when dice are dropped, with your roll and its odds marked."
+    },
+    {
+      "head": "Keep.",
+      "text": "The last 60 rolls are kept in dash.storage. Click one to roll it again."
+    }
+  ]
+}

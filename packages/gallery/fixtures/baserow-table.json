@@ -1,0 +1,136 @@
+{
+  "responses": [
+    {
+      "match": ["api.baserow.io/api/database/tables/all-tables/"],
+      "json": [
+        { "id": 412873, "name": "Content calendar", "order": 1, "database_id": 190021 },
+        { "id": 412874, "name": "Authors", "order": 2, "database_id": 190021 }
+      ]
+    },
+    {
+      "match": ["api.baserow.io/api/database/fields/table/412873/"],
+      "json": [
+        {
+          "id": 3348101,
+          "table_id": 412873,
+          "name": "Title",
+          "order": 0,
+          "type": "text",
+          "primary": true,
+          "read_only": false,
+          "description": null,
+          "text_default": ""
+        },
+        {
+          "id": 3348102,
+          "table_id": 412873,
+          "name": "Status",
+          "order": 1,
+          "type": "single_select",
+          "primary": false,
+          "read_only": false,
+          "description": null,
+          "select_options": [
+            { "id": 1520011, "value": "Idea", "color": "light-gray" },
+            { "id": 1520012, "value": "Drafting", "color": "light-blue" },
+            { "id": 1520013, "value": "Scheduled", "color": "light-green" },
+            { "id": 1520014, "value": "Published", "color": "green" }
+          ],
+          "single_select_default": null
+        },
+        {
+          "id": 3348103,
+          "table_id": 412873,
+          "name": "Publish on",
+          "order": 2,
+          "type": "date",
+          "primary": false,
+          "read_only": false,
+          "description": null,
+          "date_format": "ISO",
+          "date_include_time": false,
+          "date_time_format": "24",
+          "date_show_tzinfo": false,
+          "date_force_timezone": null
+        },
+        {
+          "id": 3348104,
+          "table_id": 412873,
+          "name": "Author",
+          "order": 3,
+          "type": "link_row",
+          "primary": false,
+          "read_only": false,
+          "description": null,
+          "link_row_table_id": 412874,
+          "link_row_related_field_id": 3348120,
+          "link_row_table": 412874,
+          "link_row_related_field": 3348120
+        },
+        {
+          "id": 3348105,
+          "table_id": 412873,
+          "name": "Words",
+          "order": 4,
+          "type": "number",
+          "primary": false,
+          "read_only": false,
+          "description": null,
+          "number_decimal_places": 0,
+          "number_negative": false
+        },
+        {
+          "id": 3348106,
+          "table_id": 412873,
+          "name": "Featured",
+          "order": 5,
+          "type": "boolean",
+          "primary": false,
+          "read_only": false,
+          "description": null,
+          "boolean_default": false
+        }
+      ]
+    },
+    {
+      "match": ["api.baserow.io/api/database/rows/table/412873/?", "user_field_names=true"],
+      "json": {
+        "count": 3,
+        "next": null,
+        "previous": null,
+        "results": [
+          {
+            "id": 1,
+            "order": "1.00000000000000000000",
+            "Title": "Why we moved to a four-day week",
+            "Status": { "id": 1520013, "value": "Scheduled", "color": "light-green" },
+            "Publish on": "__TODAY__",
+            "Author": [{ "id": 2, "value": "Sam Example" }],
+            "Words": "1840",
+            "Featured": true
+          },
+          {
+            "id": 2,
+            "order": "2.00000000000000000000",
+            "Title": "A field guide to API rate limits",
+            "Status": { "id": 1520012, "value": "Drafting", "color": "light-blue" },
+            "Publish on": "2026-11-28",
+            "Author": [{ "id": 1, "value": "Avery Example" }],
+            "Words": "960",
+            "Featured": false
+          },
+          {
+            "id": 3,
+            "order": "3.00000000000000000000",
+            "Title": "Customer story: a bakery on the grid",
+            "Status": { "id": 1520011, "value": "Idea", "color": "light-gray" },
+            "Publish on": null,
+            "Author": [],
+            "Words": null,
+            "Featured": false
+          }
+        ]
+      }
+    }
+  ]
+}

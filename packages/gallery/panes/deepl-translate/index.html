@@ -1,0 +1,21 @@
+<div class="pane">
+  <div class="bar">
+    <span class="title">Translate</span>
+    <label class="to">
+      <span class="muted">into</span>
+      <select id="target" aria-label="Translate into"></select>
+    </label>
+  </div>
+  <textarea
+    id="text"
+    maxlength="5000"
+    placeholder="Type or paste text, then press Translate (Ctrl+Enter)"
+    aria-label="Text to translate"
+  ></textarea>
+  <div class="bar">
+    <span id="count" class="muted">0 characters</span>
+    <button id="go" type="button" class="primary">Translate</button>
+  </div>
+  <div id="out" class="out" data-dash-private aria-live="polite"></div>
+  <p id="status" class="status">Uses your DeepL API key from the settings.</p>
+</div>

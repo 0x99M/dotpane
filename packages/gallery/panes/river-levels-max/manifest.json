@@ -1,0 +1,20 @@
+{
+  "name": "River gauges",
+  "description": "Several USGS stream gauges side by side: gauge height, flow and flood category for each, and a 7-day chart of the one you pick with the National Weather Service's action and flood stages marked. Uses your free USGS Water Data API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "sites": {
+      "type": "string[]",
+      "label": "USGS site numbers (up to 6)",
+      "default": ["01646500", "07010000", "08158000"]
+    }
+  },
+  "secrets": {
+    "USGS_KEY": {
+      "label": "USGS Water Data API key (free at api.waterdata.usgs.gov/signup)",
+      "hosts": ["api.waterdata.usgs.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.waterdata.usgs.gov", "api.water.noaa.gov"]
+}

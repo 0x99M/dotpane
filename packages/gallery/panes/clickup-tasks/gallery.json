@@ -1,0 +1,21 @@
+{
+  "order": 712,
+  "plan": "pro",
+  "summary": "The open ClickUp tasks assigned to you, the soonest due first, with status and list.",
+  "tags": ["clickup", "tasks", "productivity", "todo"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The first time, the pane asks ClickUp's API who you are and which workspaces you are in, and keeps your user ID and the workspace's ID."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks for the open tasks and subtasks assigned to you in that workspace, with your personal token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Tasks are sorted by due date, late ones in red, each with its status in ClickUp's colour, its list and its priority."
+    }
+  ]
+}

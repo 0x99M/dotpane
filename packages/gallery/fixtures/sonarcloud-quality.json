@@ -1,0 +1,193 @@
+{
+  "props": {
+    "project": "SonarSource_sonar-dev-agent"
+  },
+  "responses": [
+    {
+      "match": [
+        "sonarcloud.io/api/qualitygates/project_status",
+        "projectKey=SonarSource_sonar-dev-agent"
+      ],
+      "json": {
+        "projectStatus": {
+          "status": "ERROR",
+          "conditions": [
+            {
+              "status": "OK",
+              "metricKey": "reliability_rating",
+              "comparator": "GT",
+              "errorThreshold": "2",
+              "actualValue": "1"
+            },
+            {
+              "status": "OK",
+              "metricKey": "security_rating",
+              "comparator": "GT",
+              "errorThreshold": "1",
+              "actualValue": "1"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_coverage",
+              "comparator": "LT",
+              "periodIndex": 1,
+              "errorThreshold": "80",
+              "actualValue": "100.0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_duplicated_lines_density",
+              "comparator": "GT",
+              "periodIndex": 1,
+              "errorThreshold": "3",
+              "actualValue": "0.0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_sca_count_malware",
+              "comparator": "GT",
+              "periodIndex": 1,
+              "errorThreshold": "0",
+              "actualValue": "0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_sca_severity_licensing",
+              "comparator": "GT",
+              "periodIndex": 1,
+              "errorThreshold": "19",
+              "actualValue": "0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_sca_severity_vulnerability",
+              "comparator": "GT",
+              "periodIndex": 1,
+              "errorThreshold": "14",
+              "actualValue": "0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_security_hotspots_reviewed",
+              "comparator": "LT",
+              "periodIndex": 1,
+              "errorThreshold": "100",
+              "actualValue": "100.0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "new_violations",
+              "comparator": "GT",
+              "periodIndex": 1,
+              "errorThreshold": "0",
+              "actualValue": "0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "sca_count_malware",
+              "comparator": "GT",
+              "errorThreshold": "0",
+              "actualValue": "0"
+            },
+            {
+              "status": "OK",
+              "metricKey": "sca_severity_licensing",
+              "comparator": "GT",
+              "errorThreshold": "19",
+              "actualValue": "0"
+            },
+            {
+              "status": "ERROR",
+              "metricKey": "sca_severity_vulnerability",
+              "comparator": "GT",
+              "errorThreshold": "14",
+              "actualValue": "15"
+            },
+            {
+              "status": "OK",
+              "metricKey": "security_hotspots_reviewed",
+              "comparator": "LT",
+              "errorThreshold": "100",
+              "actualValue": "100.0"
+            }
+          ],
+          "periods": [
+            {
+              "index": 1,
+              "mode": "days",
+              "date": "2026-07-17T10:03:19+0000",
+              "parameter": "30"
+            }
+          ],
+          "ignoredConditions": false
+        }
+      }
+    },
+    {
+      "match": ["sonarcloud.io/api/measures/component", "component=SonarSource_sonar-dev-agent"],
+      "json": {
+        "component": {
+          "id": "AZ9nnFSthin3418xXLoh",
+          "key": "SonarSource_sonar-dev-agent",
+          "name": "deva",
+          "qualifier": "TRK",
+          "measures": [
+            {
+              "metric": "coverage",
+              "value": "91.2",
+              "bestValue": false
+            },
+            {
+              "metric": "reliability_rating",
+              "value": "1.0",
+              "bestValue": true
+            },
+            {
+              "metric": "bugs",
+              "value": "0",
+              "bestValue": true
+            },
+            {
+              "metric": "alert_status",
+              "value": "ERROR"
+            },
+            {
+              "metric": "duplicated_lines_density",
+              "value": "0.0",
+              "bestValue": true
+            },
+            {
+              "metric": "code_smells",
+              "value": "0",
+              "bestValue": true
+            },
+            {
+              "metric": "security_rating",
+              "value": "1.0",
+              "bestValue": true
+            },
+            {
+              "metric": "ncloc",
+              "value": "538"
+            },
+            {
+              "metric": "vulnerabilities",
+              "value": "0",
+              "bestValue": true
+            },
+            {
+              "metric": "security_hotspots",
+              "value": "0",
+              "bestValue": true
+            },
+            {
+              "metric": "sqale_rating",
+              "value": "1.0",
+              "bestValue": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

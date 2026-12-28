@@ -1,0 +1,279 @@
+{
+  "responses": [
+    {
+      "match": ["habitica.com/api/v3/tasks/user"],
+      "json": {
+        "success": true,
+        "data": [
+          {
+            "_id": "2b774d70-ec8b-41c1-8967-eb6b13d962ba",
+            "id": "2b774d70-ec8b-41c1-8967-eb6b13d962ba",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Stretch for 10 minutes",
+            "type": "daily",
+            "notes": "",
+            "tags": [],
+            "value": 4.2,
+            "priority": 1,
+            "attribute": "con",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "2026-01-02T08:00:00.000Z",
+            "updatedAt": "__AGO_2h__",
+            "checklist": [],
+            "collapseChecklist": false,
+            "completed": true,
+            "isDue": true,
+            "nextDue": ["__IN_1d__"],
+            "yesterDaily": true,
+            "history": [],
+            "streak": 12,
+            "repeat": {
+              "m": true,
+              "t": true,
+              "w": true,
+              "th": true,
+              "f": true,
+              "s": true,
+              "su": true
+            },
+            "frequency": "weekly",
+            "everyX": 1,
+            "startDate": "2026-01-02T08:00:00.000Z",
+            "daysOfMonth": [],
+            "weeksOfMonth": []
+          },
+          {
+            "_id": "3c885e81-fd9c-42d2-9a78-fc7c24e073cb",
+            "id": "3c885e81-fd9c-42d2-9a78-fc7c24e073cb",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Inbox to zero",
+            "type": "daily",
+            "notes": "",
+            "tags": [],
+            "value": -1.5,
+            "priority": 1.5,
+            "attribute": "str",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "2026-02-10T08:00:00.000Z",
+            "updatedAt": "__AGO_1d__",
+            "checklist": [
+              {
+                "id": "c1",
+                "text": "Work mail",
+                "completed": true
+              },
+              {
+                "id": "c2",
+                "text": "Personal mail",
+                "completed": false
+              }
+            ],
+            "collapseChecklist": false,
+            "completed": false,
+            "isDue": true,
+            "nextDue": ["__IN_1d__"],
+            "yesterDaily": true,
+            "history": [],
+            "streak": 0,
+            "repeat": {
+              "m": true,
+              "t": true,
+              "w": true,
+              "th": true,
+              "f": true,
+              "s": false,
+              "su": false
+            },
+            "frequency": "weekly",
+            "everyX": 1,
+            "startDate": "2026-02-10T08:00:00.000Z",
+            "daysOfMonth": [],
+            "weeksOfMonth": []
+          },
+          {
+            "_id": "4d996f92-0ead-43e3-8b89-0d8d35f184dc",
+            "id": "4d996f92-0ead-43e3-8b89-0d8d35f184dc",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Water the plants",
+            "type": "daily",
+            "notes": "",
+            "tags": [],
+            "value": 0,
+            "priority": 1,
+            "attribute": "str",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "2026-03-01T08:00:00.000Z",
+            "updatedAt": "__AGO_3d__",
+            "checklist": [],
+            "collapseChecklist": false,
+            "completed": false,
+            "isDue": false,
+            "nextDue": ["__IN_2d__"],
+            "yesterDaily": true,
+            "history": [],
+            "streak": 3,
+            "repeat": {
+              "m": false,
+              "t": false,
+              "w": true,
+              "th": false,
+              "f": false,
+              "s": true,
+              "su": false
+            },
+            "frequency": "weekly",
+            "everyX": 1,
+            "startDate": "2026-03-01T08:00:00.000Z",
+            "daysOfMonth": [],
+            "weeksOfMonth": []
+          },
+          {
+            "_id": "5eaa7003-1fbe-44f4-9c9a-1e9e46a295ed",
+            "id": "5eaa7003-1fbe-44f4-9c9a-1e9e46a295ed",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Book the dentist",
+            "type": "todo",
+            "notes": "",
+            "tags": [],
+            "value": 0,
+            "priority": 2,
+            "attribute": "str",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "__AGO_4d__",
+            "updatedAt": "__AGO_4d__",
+            "checklist": [],
+            "collapseChecklist": false,
+            "completed": false,
+            "date": "__IN_2d__"
+          },
+          {
+            "_id": "6fbb8114-20cf-4505-8dab-2fa0f5a3a6fe",
+            "id": "6fbb8114-20cf-4505-8dab-2fa0f5a3a6fe",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Renew passport",
+            "type": "todo",
+            "notes": "",
+            "tags": [],
+            "value": -3.1,
+            "priority": 1,
+            "attribute": "str",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "__AGO_20d__",
+            "updatedAt": "__AGO_20d__",
+            "checklist": [],
+            "collapseChecklist": false,
+            "completed": false
+          },
+          {
+            "_id": "7acc9225-31d0-4616-9ebc-3ab1f6b4b70f",
+            "id": "7acc9225-31d0-4616-9ebc-3ab1f6b4b70f",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Drink a glass of water",
+            "type": "habit",
+            "notes": "",
+            "tags": [],
+            "value": 6.8,
+            "priority": 1,
+            "attribute": "con",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "2026-01-02T08:00:00.000Z",
+            "updatedAt": "__AGO_1h__",
+            "history": [],
+            "up": true,
+            "down": false,
+            "counterUp": 5,
+            "counterDown": 0,
+            "frequency": "daily"
+          },
+          {
+            "_id": "8bdd0336-42e1-4727-8fcd-4bc207c5c810",
+            "id": "8bdd0336-42e1-4727-8fcd-4bc207c5c810",
+            "userId": "b0413351-405f-416f-8787-947ec1c85199",
+            "text": "Doomscrolling",
+            "type": "habit",
+            "notes": "",
+            "tags": [],
+            "value": -2.3,
+            "priority": 1,
+            "attribute": "str",
+            "challenge": {},
+            "group": {
+              "approval": {
+                "required": false,
+                "approved": false,
+                "requested": false
+              },
+              "assignedUsers": []
+            },
+            "reminders": [],
+            "createdAt": "2026-01-02T08:00:00.000Z",
+            "updatedAt": "__AGO_5h__",
+            "history": [],
+            "up": false,
+            "down": true,
+            "counterUp": 0,
+            "counterDown": 2,
+            "frequency": "daily"
+          }
+        ],
+        "notifications": [],
+        "userV": 4210,
+        "appVersion": "5.52.1"
+      }
+    }
+  ]
+}

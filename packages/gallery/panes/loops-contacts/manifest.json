@@ -1,0 +1,20 @@
+{
+  "name": "Loops contacts",
+  "description": "Look up any contact in your Loops audience by email, and keep an eye on a few: whether they're subscribed, their mailing lists, user group, source and opt-in status.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "emails": {
+      "type": "string[]",
+      "label": "Contacts to watch (emails, up to 10)",
+      "default": []
+    }
+  },
+  "secrets": {
+    "LOOPS_KEY": {
+      "label": "Loops API key",
+      "hosts": ["app.loops.so"],
+      "required": true
+    }
+  },
+  "network": ["app.loops.so"]
+}

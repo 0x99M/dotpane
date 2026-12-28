@@ -1,0 +1,108 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 12px 8px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+select,
+button {
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+}
+
+select {
+  padding: 2px 4px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.tabs button {
+  padding: 2px 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: none;
+  cursor: pointer;
+}
+
+.tabs button[aria-selected='true'] {
+  border-color: #1a1c1f;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 6px;
+}
+
+.tile {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.tile:first-child {
+  background: #e3f7a8;
+}
+
+.tile b {
+  display: block;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile span {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+#chart {
+  flex: 1;
+  width: 100%;
+  min-height: 110px;
+}
+
+#chart text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+#legend,
+#status {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}

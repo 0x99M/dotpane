@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <span id="pipeline">HubSpot pipeline</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Open pipeline</span
+      ><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Weighted</span
+      ><span id="weighted" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Closing this month</span
+      ><span id="month" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-stages" aria-selected="true">Stages</button>
+    <button type="button" role="tab" id="tab-month" aria-selected="false">
+      Closing this month
+    </button>
+    <button type="button" role="tab" id="tab-deals" aria-selected="false">All deals</button>
+  </div>
+  <ol id="list" class="list" role="tabpanel" aria-labelledby="tab-stages"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

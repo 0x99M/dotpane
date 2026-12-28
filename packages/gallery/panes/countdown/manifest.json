@@ -1,0 +1,14 @@
+{
+  "name": "Countdown",
+  "description": "Days, hours, minutes and seconds to one date, with a label. Once the date has passed it counts up.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "props": {
+    "label": { "type": "string", "label": "Label", "default": "New Year" },
+    "date": {
+      "type": "string",
+      "label": "Date, such as 2027-03-14 or 2027-03-14 09:30 (empty for the next New Year)",
+      "default": ""
+    },
+    "showSeconds": { "type": "boolean", "label": "Show seconds", "default": true }
+  }
+}

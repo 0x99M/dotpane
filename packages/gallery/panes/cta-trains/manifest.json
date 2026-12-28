@@ -1,0 +1,37 @@
+{
+  "name": "CTA 'L' arrivals",
+  "description": "Live Chicago 'L' train arrivals at one CTA station, one row per line and destination with the next three trains, delays marked, counted down in minutes. Uses your free CTA Train Tracker API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "CTA station ID (mapid, such as 40380 for Clark/Lake)",
+      "default": "40380"
+    },
+    "line": {
+      "type": "select",
+      "label": "Line",
+      "options": [
+        "All lines",
+        "Red",
+        "Blue",
+        "Brown",
+        "Green",
+        "Orange",
+        "Purple",
+        "Pink",
+        "Yellow"
+      ],
+      "default": "All lines"
+    }
+  },
+  "secrets": {
+    "CTA_TRAIN_KEY": {
+      "label": "CTA Train Tracker API key (free at transitchicago.com/developers)",
+      "hosts": ["lapi.transitchicago.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["lapi.transitchicago.com"]
+}

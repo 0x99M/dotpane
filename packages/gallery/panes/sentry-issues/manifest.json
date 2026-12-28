@@ -1,0 +1,23 @@
+{
+  "name": "Sentry issues",
+  "description": "The unresolved issues of a Sentry project, most recently seen first, with how many events and users each has.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "organization": { "type": "string", "label": "Organization slug", "default": "" },
+    "project": { "type": "string", "label": "Project slug", "default": "" },
+    "region": {
+      "type": "select",
+      "label": "Data region",
+      "options": ["US (sentry.io)", "US (us.sentry.io)", "EU (de.sentry.io)"],
+      "default": "US (sentry.io)"
+    }
+  },
+  "secrets": {
+    "SENTRY_TOKEN": {
+      "label": "Sentry auth token with event:read",
+      "hosts": ["sentry.io", "us.sentry.io", "de.sentry.io"],
+      "required": true
+    }
+  },
+  "network": ["sentry.io", "us.sentry.io", "de.sentry.io"]
+}

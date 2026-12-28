@@ -1,0 +1,50 @@
+<div class="pane">
+  <header>
+    <span id="title" class="title">Sea ice years</span>
+    <div class="tabs" role="group" aria-label="Hemisphere">
+      <button type="button" data-h="north" aria-pressed="true">Arctic</button>
+      <button type="button" data-h="south" aria-pressed="false">Antarctic</button>
+    </div>
+  </header>
+  <dl class="stats">
+    <div>
+      <dt id="todayLabel">Latest</dt>
+      <dd id="today">–</dd>
+    </div>
+    <div>
+      <dt>vs 1981–2010</dt>
+      <dd id="vsMean">–</dd>
+    </div>
+    <div>
+      <dt id="lastLabel">vs last year</dt>
+      <dd id="vsLast">–</dd>
+    </div>
+    <div>
+      <dt id="cmpLabel">vs compare year</dt>
+      <dd id="vsCmp">–</dd>
+    </div>
+  </dl>
+  <div class="chart">
+    <span id="ymax" class="ymax" aria-hidden="true"></span>
+    <svg
+      id="years"
+      viewBox="0 0 600 200"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Daily sea ice extent by year"
+    ></svg>
+    <div id="axis" class="axis" aria-hidden="true"></div>
+  </div>
+  <ul id="legend" class="legend"></ul>
+  <p id="barsTitle" class="barsTitle"></p>
+  <svg
+    id="bars"
+    class="bars"
+    viewBox="0 0 600 70"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Monthly extent anomaly by year"
+  ></svg>
+  <p id="msg" class="msg" hidden></p>
+  <footer>NSIDC Sea Ice Index · extent in million km², 5-day average</footer>
+</div>

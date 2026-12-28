@@ -1,0 +1,161 @@
+---
+// SITE-P16 /changelog (docs/design/site/SiteChangelog.dc.html). Live mode only: in coming-soon
+// mode nothing is built, so it answers 404 (SITE-08). Entries are real releases from
+// src/data/changelog.ts (SITE-13); a live build with none, or with a malformed list, stops here
+// rather than publish an empty or placeholder page.
+import { checkReleases, RELEASES } from '../../data/changelog.ts';
+import Base from '../../layouts/Base.astro';
+import { organization } from '../../lib/schema.ts';
+import { OPENED, PAGES, formatDate, isoDay } from '../../lib/site.ts';
+
+export function getStaticPaths() {
+  if (!OPENED) return [];
+  if (RELEASES.length === 0)
+    throw new Error('SITE-13: a live build needs at least one real release in src/data/changelog.ts');
+  const problems = checkReleases(RELEASES, isoDay(new Date()));
+  if (problems.length > 0) throw new Error(`src/data/changelog.ts: ${problems.join('; ')}`);
+  return [{ params: { path: undefined } }];
+}
+
+const meta = PAGES['/changelog'];
+const KIND_BG = { Added: 'var(--lime-tint)', Changed: 'var(--blue-soft-2)', Fixed: 'var(--page)' } as const;
+---
+
+<Base path="/changelog" title={meta.title} description={meta.description} schema={[organization()]}>
+  <main id="main" class="cl">
+    <header>
+      <h1>Changelog</h1>
+      <p class="lead">What changed in Dotpane, newest first.</p>
+    </header>
+
+    <div class="entries">
+      {
+        RELEASES.map((r) => {
+          const day = new Date(`${r.date}T00:00:00Z`);
+          return (
+            <article class="entry">
+              <div class="when">
+                <div class="version">{r.version}</div>
+                <time datetime={r.date}>{formatDate(day)}</time>
+              </div>
+              <div class="body">
+                <h2>{r.title}</h2>
+                <p>{r.text}</p>
+                <ul>
+                  {r.items.map((i) => (
+                    <li>
+                      <span class="kind" style={`background: ${KIND_BG[i.kind]}`}>
+                        {i.kind}
+                      </span>
+                      <span>{i.text}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          );
+        })
+      }
+    </div>
+  </main>
+</Base>
+
+<style>
+  .cl {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 920px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+  .lead {
+    margin: 10px 0 0;
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  .entries {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .when {
+    flex: 0 0 170px;
+    position: sticky;
+    top: 20px;
+    padding-top: 26px;
+  }
+  .version {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  time {
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  .body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 26px 30px;
+    border-radius: 28px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+  }
+  .body p {
+    margin: 0;
+    color: var(--secondary);
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .kind {
+    flex: 0 0 76px;
+    padding: 2px 0;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+  }
+  @container (max-width: 700px) {
+    .entry {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .when {
+      flex: none;
+      position: static;
+    }
+  }
+</style>

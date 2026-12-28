@@ -1,0 +1,19 @@
+{
+  "name": "QR code",
+  "description": "Type text or a link and get a QR code for it, drawn as you type. The encoder runs in the pane: nothing is sent anywhere. The last text is kept in pane storage.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "text": {
+      "type": "string",
+      "label": "Text to start with",
+      "default": "https://dotpane.com"
+    },
+    "level": {
+      "type": "select",
+      "label": "Error correction (L recovers 7%, M 15%)",
+      "options": ["L", "M"],
+      "default": "M"
+    }
+  },
+  "network": []
+}

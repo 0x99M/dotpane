@@ -1,0 +1,13 @@
+{
+  "name": "Moon phase",
+  "description": "The Moon's phase now, drawn to scale, with how much of it is lit, its age, and the dates of the next full and new moons. Worked out in the browser, no API.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "hemisphere": {
+      "type": "select",
+      "label": "Hemisphere you see it from",
+      "options": ["Northern", "Southern"],
+      "default": "Northern"
+    }
+  }
+}

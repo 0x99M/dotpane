@@ -1,0 +1,20 @@
+{
+  "name": "GitLab pipelines",
+  "description": "The latest CI/CD pipelines of a GitLab.com project, with their status, branch or merge request, who started them and how long they took.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project path (group/project)",
+      "default": "gitlab-org/cli"
+    }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the read_api scope",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

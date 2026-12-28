@@ -1,0 +1,22 @@
+{
+  "order": 1405,
+  "plan": "max",
+  "extends": "stripe-invoices",
+  "summary": "Stripe invoices by age and by customer, money collected in 30 days, and one-click reminders.",
+  "tags": ["stripe", "invoices", "payments", "billing", "receivables"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane reads your open Stripe invoices and the ones paid in the last 30 days, with your restricted key as a placeholder."
+    },
+    {
+      "head": "Age.",
+      "text": "What is owed is split into not yet due, 1–30, 31–60, 61–90 and over 90 days late, and added up per customer with their oldest late invoice."
+    },
+    {
+      "head": "Remind.",
+      "text": "On Invoices, Remind asks Stripe to email an invoice to the customer again. It asks you to click twice, and only shows on invoices sent for manual payment."
+    }
+  ]
+}

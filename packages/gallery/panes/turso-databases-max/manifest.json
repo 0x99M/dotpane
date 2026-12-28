@@ -1,0 +1,20 @@
+{
+  "name": "Turso usage",
+  "description": "A Turso organization's rows read, rows written, storage and databases this month against its plan's quotas, rows read per database, and for the database you pick its usage, group locations and top queries.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization slug (empty: your first organization)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TURSO_TOKEN": {
+      "label": "Turso Platform API token",
+      "hosts": ["api.turso.tech"],
+      "required": true
+    }
+  },
+  "network": ["api.turso.tech"]
+}

@@ -1,0 +1,71 @@
+<div class="pane">
+  <header>
+    <div class="tabs" id="tabs" data-dash-private role="group" aria-label="Trips"></div>
+    <button type="button" id="new" class="go">+ Trip</button>
+  </header>
+  <div class="body">
+    <main>
+      <form id="add" class="row">
+        <label class="hide" for="text">Item</label>
+        <input
+          id="text"
+          data-dash-private
+          maxlength="50"
+          placeholder="Add an item"
+          autocomplete="off"
+        />
+        <label class="hide" for="addbag">Bag</label>
+        <select id="addbag" data-dash-private></select>
+        <button type="submit" class="go">Add</button>
+      </form>
+      <div id="bags" class="bags" data-dash-private></div>
+    </main>
+    <aside>
+      <form id="trip">
+        <h2 id="ttitle" data-dash-private>New trip</h2>
+        <div
+          class="bar"
+          role="progressbar"
+          id="bar"
+          aria-label="Packed"
+          aria-valuemin="0"
+          aria-valuemax="100"
+        >
+          <i id="fill"></i>
+        </div>
+        <p id="sum" class="note"></p>
+        <label for="name">Name</label>
+        <input id="name" data-dash-private maxlength="30" placeholder="Lisbon in May" />
+        <div class="two">
+          <div>
+            <label for="kind">Kind</label>
+            <select id="kind"></select>
+          </div>
+          <div>
+            <label for="nights">Nights</label>
+            <input id="nights" type="number" min="1" max="30" value="3" />
+          </div>
+        </div>
+        <fieldset>
+          <legend>Weather</legend>
+          <label><input type="checkbox" value="hot" /> Hot</label>
+          <label><input type="checkbox" value="cold" /> Cold</label>
+          <label><input type="checkbox" value="rain" /> Rain</label>
+          <label><input type="checkbox" value="snow" /> Snow</label>
+        </fieldset>
+        <label class="check"><input type="checkbox" id="flying" /> Flying</label>
+        <label for="notes">Notes</label>
+        <textarea
+          id="notes"
+          data-dash-private
+          maxlength="600"
+          placeholder="Forecast, bookings, things to remember"
+        ></textarea>
+        <div class="row">
+          <button type="submit" class="go" id="build">Create list</button>
+          <button type="button" id="drop" class="quiet" hidden>Delete trip</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</div>

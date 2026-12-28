@@ -1,0 +1,21 @@
+{
+  "order": 3618,
+  "summary": "Messages people send to your Telegram bot, kept in the pane so they outlast Telegram's 24-hour window.",
+  "note": "Telegram gives each message to one reader, so use one Telegram pane per bot, with no other tool reading its updates.",
+  "tags": ["telegram", "bot", "chat", "messages", "inbox"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Make a bot with @BotFather and save its token. Dotpane puts the token into the request path on the server; the pane never sees it. The bot must not have a webhook set."
+    },
+    {
+      "head": "Collect.",
+      "text": "Every 3 minutes the pane asks Telegram for new updates and keeps the last 100 messages. The next call confirms the ones already kept, so use one inbox pane per bot."
+    },
+    {
+      "head": "Read.",
+      "text": "Messages read top to bottom, newest last, with the sender, the time and, for groups and channels, the chat's name."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Statuspage incidents",
+  "description": "The page you run on Atlassian Statuspage, read with your own API key: its open incidents with their impact, status and latest update, and every component's current status, worst first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "page_id": {
+      "type": "string",
+      "label": "Page ID (blank for the first page of your account)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "STATUSPAGE_API_KEY": {
+      "label": "Statuspage API key",
+      "hosts": ["api.statuspage.io"],
+      "required": true
+    }
+  },
+  "network": ["api.statuspage.io"]
+}

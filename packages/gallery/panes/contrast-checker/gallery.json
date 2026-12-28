@@ -1,0 +1,21 @@
+{
+  "order": 1612,
+  "plan": "pro",
+  "summary": "The WCAG contrast ratio of two colours, with AA and AAA results and a live sample.",
+  "tags": ["design", "accessibility", "wcag", "colour", "contrast", "developer"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Choose a text colour and a background with the colour pickers, or type their hex codes. The swap button turns them round."
+    },
+    {
+      "head": "Measure.",
+      "text": "The pane works out the relative luminance of each colour and their contrast ratio, from 1:1 to 21:1, as WCAG 2 defines it."
+    },
+    {
+      "head": "Check.",
+      "text": "It marks AA and AAA for normal and large text and the 3:1 rule for interface parts, next to a sample in the two colours. The last pair is kept in dash.storage."
+    }
+  ]
+}

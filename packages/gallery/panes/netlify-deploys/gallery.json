@@ -1,0 +1,20 @@
+{
+  "order": 508,
+  "summary": "The latest deploys of a Netlify site, with what failed and what is building now.",
+  "tags": ["netlify", "deploys", "devops", "ci", "hosting"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Name a site in the settings, or leave it empty and the pane picks your most recently updated site from Netlify's site list."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks the Netlify API for that site's last 10 deploys, with your personal access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each deploy has its state, commit title, context, branch, short commit and build time, newest first."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 3403,
+  "plan": "max",
+  "extends": "heroku-apps",
+  "summary": "Heroku dynos, formation and release history per app, with Restart and Maintenance buttons.",
+  "tags": ["heroku", "dynos", "releases", "hosting", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Heroku apps and, for the app you pick, its dynos and last 30 releases. The process formation is read once an hour."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars count releases per day for two weeks; failed ones are red and today is lime. Each dyno shows its state, size and command; each release its version, author and time."
+    },
+    {
+      "head": "Act.",
+      "text": "Restart every dyno of the app, or turn maintenance mode on or off. Both buttons ask for a second click first."
+    }
+  ]
+}

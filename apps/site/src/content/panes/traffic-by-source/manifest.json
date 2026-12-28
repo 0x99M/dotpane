@@ -1,0 +1,22 @@
+{
+  "name": "Traffic by source",
+  "description": "A site's visitors by source from Plausible, as a donut.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "site": { "type": "string", "label": "Site (as in Plausible)", "default": "example.com" },
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["day", "7d", "30d", "month", "6mo", "12mo"],
+      "default": "30d"
+    }
+  },
+  "secrets": {
+    "PLAUSIBLE_KEY": {
+      "label": "Plausible Stats API key",
+      "hosts": ["plausible.io"],
+      "required": true
+    }
+  },
+  "network": ["plausible.io"]
+}

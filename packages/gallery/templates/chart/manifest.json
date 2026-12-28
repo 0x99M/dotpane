@@ -1,0 +1,16 @@
+{
+  "name": "Temperature today",
+  "description": "The hourly temperature forecast for a place, as a line.",
+  "size": { "default": [5, 3], "min": [3, 2] },
+  "props": {
+    "latitude": { "type": "number", "label": "Latitude", "default": 51.51, "min": -90, "max": 90 },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.13,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "network": ["api.open-meteo.com"]
+}

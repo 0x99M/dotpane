@@ -1,0 +1,13 @@
+{
+  "name": "My open pull requests",
+  "description": "How many pull requests you have open on GitHub, and the oldest ones.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (fine-grained, read-only)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

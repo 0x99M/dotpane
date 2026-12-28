@@ -1,0 +1,13 @@
+{
+  "name": "Docker Hub pulls",
+  "description": "How many times a public Docker Hub image has been pulled, its stars and when it was last updated.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "image": {
+      "type": "string",
+      "label": "Image, such as nginx or grafana/grafana",
+      "default": "library/nginx"
+    }
+  },
+  "network": ["hub.docker.com"]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 4320,
+  "summary": "Daily reads of a Wikipedia article over the last month, with the average and the busiest day.",
+  "tags": ["research", "wikipedia", "analytics", "chart", "reading"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the Wikimedia pageviews API for the article's daily views by people (not bots) over the last 30 days. No key is needed."
+    },
+    {
+      "head": "Sum up.",
+      "text": "You see yesterday's views, the daily average, the busiest day and how the last 7 days compare with the 7 before."
+    },
+    {
+      "head": "Draw.",
+      "text": "Bars show each day, with the busiest one picked out. Wikimedia publishes a day's numbers the following day."
+    }
+  ]
+}

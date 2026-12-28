@@ -1,0 +1,610 @@
+{
+  "responses": [
+    {
+      "match": ["api.paddle.com/subscriptions", "status=active"],
+      "json": {
+        "data": [
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb01",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a01",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g01",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_1d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_1d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "month"
+            },
+            "scheduled_change": null,
+            "items": [
+              {
+                "status": "active",
+                "quantity": 3,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_1d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "type": "standard",
+                  "description": "Monthly",
+                  "name": "Monthly (per seat)",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "month"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "3000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 999
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:55:22.538367Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "name": "AeroEdit Pro",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Designed for professional pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb01/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb01/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          },
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb02",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a02",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g02",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_4d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_4d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "year"
+            },
+            "scheduled_change": null,
+            "items": [
+              {
+                "status": "active",
+                "quantity": 1,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_4d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8z1q1n00f12qt82y31smh",
+                  "product_id": "pro_01gsz4s0w61y0pp88528f1wvvb",
+                  "type": "standard",
+                  "description": "Annual",
+                  "name": "Annual plan",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "year"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "24000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 100
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:56:25.218403Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4s0w61y0pp88528f1wvvb",
+                  "name": "AeroEdit Basic",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Essential tools for student pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb02/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb02/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          },
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb03",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a03",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g03",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_12d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_12d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "month"
+            },
+            "scheduled_change": null,
+            "items": [
+              {
+                "status": "active",
+                "quantity": 1,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_12d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "type": "standard",
+                  "description": "Monthly",
+                  "name": "Monthly (per seat)",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "month"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "3000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 999
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:55:22.538367Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "name": "AeroEdit Pro",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Designed for professional pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb03/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb03/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          },
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb04",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a04",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g04",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_20d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_20d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "month"
+            },
+            "scheduled_change": null,
+            "items": [
+              {
+                "status": "active",
+                "quantity": 10,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_20d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "type": "standard",
+                  "description": "Monthly",
+                  "name": "Monthly (per seat)",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "month"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "3000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 999
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:55:22.538367Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "name": "AeroEdit Pro",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Designed for professional pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb04/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb04/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          },
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb05",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a05",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g05",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_200d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_200d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "year"
+            },
+            "scheduled_change": null,
+            "items": [
+              {
+                "status": "active",
+                "quantity": 1,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_200d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8z1q1n00f12qt82y31smh",
+                  "product_id": "pro_01gsz4s0w61y0pp88528f1wvvb",
+                  "type": "standard",
+                  "description": "Annual",
+                  "name": "Annual plan",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "year"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "24000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 100
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:56:25.218403Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4s0w61y0pp88528f1wvvb",
+                  "name": "AeroEdit Basic",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Essential tools for student pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb05/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb05/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          },
+          {
+            "id": "sub_01hv959anj4zrw503h2acawb06",
+            "status": "active",
+            "customer_id": "ctm_01hv8wt8nffez4p2t6typn4a06",
+            "address_id": "add_01hv958rbhm5n0r6h3tmna4g06",
+            "business_id": null,
+            "currency_code": "USD",
+            "created_at": "__AGO_40d__",
+            "updated_at": "__AGO_2d__",
+            "started_at": "__AGO_40d__",
+            "first_billed_at": "__AGO_40d__",
+            "next_billed_at": "__IN_9d__",
+            "paused_at": null,
+            "canceled_at": null,
+            "collection_mode": "automatic",
+            "billing_details": null,
+            "current_billing_period": {
+              "starts_at": "__AGO_5d__",
+              "ends_at": "__IN_9d__"
+            },
+            "billing_cycle": {
+              "frequency": 1,
+              "interval": "month"
+            },
+            "scheduled_change": {
+              "action": "cancel",
+              "effective_at": "__IN_9d__",
+              "resume_at": null
+            },
+            "items": [
+              {
+                "status": "active",
+                "quantity": 1,
+                "recurring": true,
+                "created_at": "__AGO_40d__",
+                "updated_at": "__AGO_5d__",
+                "previously_billed_at": "__AGO_5d__",
+                "next_billed_at": "__IN_9d__",
+                "trial_dates": null,
+                "price": {
+                  "id": "pri_01gsz8x8sawmvhz1pv30nge1ke",
+                  "product_id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "type": "standard",
+                  "description": "Monthly",
+                  "name": "Monthly (per seat)",
+                  "tax_mode": "account_setting",
+                  "billing_cycle": {
+                    "frequency": 1,
+                    "interval": "month"
+                  },
+                  "trial_period": null,
+                  "unit_price": {
+                    "amount": "3000",
+                    "currency_code": "USD"
+                  },
+                  "unit_price_overrides": [],
+                  "custom_data": null,
+                  "status": "active",
+                  "quantity": {
+                    "minimum": 1,
+                    "maximum": 999
+                  },
+                  "import_meta": null,
+                  "created_at": "2023-02-23T13:55:22.538367Z",
+                  "updated_at": "2024-04-11T13:54:52.254748Z"
+                },
+                "product": {
+                  "id": "pro_01gsz4t5hdjse780zja8vvr7jg",
+                  "name": "AeroEdit Pro",
+                  "type": "standard",
+                  "tax_category": "standard",
+                  "description": "Designed for professional pilots.",
+                  "image_url": null,
+                  "custom_data": null,
+                  "status": "active",
+                  "import_meta": null,
+                  "created_at": "2023-02-23T12:43:46.605Z",
+                  "updated_at": "2024-04-05T15:53:44.687Z"
+                }
+              }
+            ],
+            "custom_data": null,
+            "management_urls": {
+              "update_payment_method": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb06/update-payment-method",
+              "cancel": "https://buyer-portal.paddle.com/subscriptions/sub_01hv959anj4zrw503h2acawb06/cancel"
+            },
+            "discount": null,
+            "import_meta": null
+          }
+        ],
+        "meta": {
+          "request_id": "c7b4e7c3-1a0e-4c49-9f0d-4f7f2b2b7c11",
+          "pagination": {
+            "per_page": 200,
+            "next": "https://api.paddle.com/subscriptions?status=active&per_page=200&after=sub_01hv959anj4zrw503h2acawb06",
+            "has_more": false,
+            "estimated_total": 6
+          }
+        }
+      }
+    },
+    {
+      "match": ["api.paddle.com/customers"],
+      "json": {
+        "data": [
+          {
+            "id": "ctm_01hv8wt8nffez4p2t6typn4a01",
+            "status": "active",
+            "custom_data": null,
+            "name": "Ben Ortiz",
+            "email": "ben@example.com",
+            "marketing_consent": false,
+            "locale": "en",
+            "created_at": "2024-04-11T15:57:24.813Z",
+            "updated_at": "2024-04-11T15:59:56.658719Z",
+            "import_meta": null
+          },
+          {
+            "id": "ctm_01hv8wt8nffez4p2t6typn4a02",
+            "status": "active",
+            "custom_data": null,
+            "name": "Cleo",
+            "email": "cleo@example.com",
+            "marketing_consent": false,
+            "locale": "en",
+            "created_at": "2024-04-11T15:57:24.813Z",
+            "updated_at": "2024-04-11T15:59:56.658719Z",
+            "import_meta": null
+          },
+          {
+            "id": "ctm_01hv8wt8nffez4p2t6typn4a03",
+            "status": "active",
+            "custom_data": null,
+            "name": "Dev",
+            "email": "dev@example.com",
+            "marketing_consent": false,
+            "locale": "en",
+            "created_at": "2024-04-11T15:57:24.813Z",
+            "updated_at": "2024-04-11T15:59:56.658719Z",
+            "import_meta": null
+          },
+          {
+            "id": "ctm_01hv8wt8nffez4p2t6typn4a04",
+            "status": "active",
+            "custom_data": null,
+            "name": "Sam",
+            "email": "sam@example.com",
+            "marketing_consent": false,
+            "locale": "en",
+            "created_at": "2024-04-11T15:57:24.813Z",
+            "updated_at": "2024-04-11T15:59:56.658719Z",
+            "import_meta": null
+          },
+          {
+            "id": "ctm_01hv8wt8nffez4p2t6typn4a05",
+            "status": "active",
+            "custom_data": null,
+            "name": "Noor",
+            "email": "noor@example.com",
+            "marketing_consent": false,
+            "locale": "en",
+            "created_at": "2024-04-11T15:57:24.813Z",
+            "updated_at": "2024-04-11T15:59:56.658719Z",
+            "import_meta": null
+          }
+        ],
+        "meta": {
+          "request_id": "1d1b6c4e-6c2d-4f6e-9f1a-0c4a2e1b9d22",
+          "pagination": {
+            "per_page": 50,
+            "next": "https://api.paddle.com/customers?after=ctm_01hv8wt8nffez4p2t6typn4a07",
+            "has_more": false,
+            "estimated_total": 5
+          }
+        }
+      }
+    }
+  ]
+}

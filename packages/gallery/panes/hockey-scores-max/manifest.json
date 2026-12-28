@@ -1,0 +1,33 @@
+{
+  "name": "Hockey league",
+  "description": "An ice hockey league from API-Sports with your own key: games day by day with period-by-period scores, and the standings by division or conference with goals, points and recent form. Follow a team to pin its game and highlight it. NHL by default; any API-Sports hockey league works by its id.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "league": {
+      "type": "select",
+      "label": "League",
+      "options": ["NHL", "KHL", "OHL"],
+      "default": "NHL"
+    },
+    "leagueId": {
+      "type": "number",
+      "label": "Other league id from API-Sports (0 to use the list)",
+      "default": 0,
+      "min": 0,
+      "max": 100000
+    },
+    "team": {
+      "type": "string",
+      "label": "Team to follow (part of its name, optional)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "API_SPORTS_KEY": {
+      "label": "API-Sports key (dashboard.api-football.com)",
+      "hosts": ["v1.hockey.api-sports.io"],
+      "required": true
+    }
+  },
+  "network": ["v1.hockey.api-sports.io"]
+}

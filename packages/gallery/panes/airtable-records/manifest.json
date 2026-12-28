@@ -1,0 +1,41 @@
+{
+  "name": "Airtable records",
+  "description": "The records of an Airtable table or view as a list, with the fields you pick.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "link": {
+      "type": "string",
+      "label": "Link to the table or view (airtable.com/app…/tbl…/viw…)",
+      "default": ""
+    },
+    "table": {
+      "type": "string",
+      "label": "Table name, if the link has none",
+      "default": ""
+    },
+    "titleField": {
+      "type": "string",
+      "label": "Field shown as the title (empty: Name, or the first field)",
+      "default": ""
+    },
+    "fields": {
+      "type": "string[]",
+      "label": "Fields shown under the title (empty: the next two)",
+      "default": []
+    },
+    "every": {
+      "type": "select",
+      "label": "Refresh (the Free plan allows 1,000 API calls a month)",
+      "options": ["Every hour", "Every 15 minutes", "Every 5 minutes"],
+      "default": "Every hour"
+    }
+  },
+  "secrets": {
+    "AIRTABLE_TOKEN": {
+      "label": "Airtable personal access token (data.records:read)",
+      "hosts": ["api.airtable.com"],
+      "required": true
+    }
+  },
+  "network": ["api.airtable.com"]
+}

@@ -1,0 +1,194 @@
+{
+  "responses": [
+    {
+      "match": ["api.smartsheet.com/2.0/sheets?pageSize="],
+      "json": {
+        "pageNumber": 1,
+        "pageSize": 100,
+        "totalPages": 1,
+        "totalCount": 2,
+        "data": [
+          {
+            "id": 1888207043356548,
+            "name": "Hiring pipeline",
+            "accessLevel": "OWNER",
+            "permalink": "https://app.smartsheet.com/sheets/Wq2mV8cXh5pR3vJ9fG7kL4tN6bY1zA0sD8eF2gH1",
+            "createdAt": "2026-03-04T10:12:44Z",
+            "modifiedAt": "2026-10-30T16:02:11Z"
+          },
+          {
+            "id": 4583173393803140,
+            "name": "Website relaunch plan",
+            "accessLevel": "OWNER",
+            "permalink": "https://app.smartsheet.com/sheets/Pq7vX2cRh5mW3nJ9fG7kL4tN6bY1zA0sD8eF2gH2",
+            "createdAt": "2026-09-14T08:30:00Z",
+            "modifiedAt": "2026-11-16T09:41:27Z"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.smartsheet.com/2.0/sheets/4583173393803140?"],
+      "json": {
+        "id": 4583173393803140,
+        "name": "Website relaunch plan",
+        "version": 42,
+        "totalRowCount": 4,
+        "accessLevel": "OWNER",
+        "effectiveAttachmentOptions": ["FILE", "GOOGLE_DRIVE", "LINK"],
+        "ganttEnabled": false,
+        "dependenciesEnabled": false,
+        "resourceManagementEnabled": false,
+        "cellImageUploadEnabled": true,
+        "userSettings": { "criticalPathEnabled": false, "displaySummaryTasks": true },
+        "permalink": "https://app.smartsheet.com/sheets/Pq7vX2cRh5mW3nJ9fG7kL4tN6bY1zA0sD8eF2gH2",
+        "createdAt": "2026-09-14T08:30:00Z",
+        "modifiedAt": "2026-11-16T09:41:27Z",
+        "isMultiPicklistEnabled": true,
+        "columns": [
+          {
+            "id": 7960873114331012,
+            "version": 0,
+            "index": 0,
+            "title": "Task",
+            "type": "TEXT_NUMBER",
+            "primary": true,
+            "validation": false,
+            "width": 220
+          },
+          {
+            "id": 642523719853956,
+            "version": 0,
+            "index": 1,
+            "title": "Status",
+            "type": "PICKLIST",
+            "options": ["Not Started", "In Progress", "Blocked", "Complete"],
+            "validation": true,
+            "width": 120
+          },
+          {
+            "id": 5146123347224452,
+            "version": 0,
+            "index": 2,
+            "title": "Owner",
+            "type": "CONTACT_LIST",
+            "validation": false,
+            "width": 140
+          },
+          {
+            "id": 2894323533539204,
+            "version": 0,
+            "index": 3,
+            "title": "Due",
+            "type": "DATE",
+            "validation": false,
+            "width": 100
+          },
+          {
+            "id": 7397923160909700,
+            "version": 0,
+            "index": 4,
+            "title": "Done",
+            "type": "CHECKBOX",
+            "symbol": "FLAG",
+            "validation": false,
+            "width": 60
+          }
+        ],
+        "rows": [
+          {
+            "id": 2361756178769796,
+            "rowNumber": 1,
+            "expanded": true,
+            "createdAt": "2026-09-14T08:31:02Z",
+            "modifiedAt": "2026-11-16T09:41:27Z",
+            "cells": [
+              {
+                "columnId": 7960873114331012,
+                "value": "Write homepage copy",
+                "displayValue": "Write homepage copy"
+              },
+              {
+                "columnId": 642523719853956,
+                "value": "In Progress",
+                "displayValue": "In Progress"
+              },
+              {
+                "columnId": 5146123347224452,
+                "value": "avery@example.com",
+                "displayValue": "Avery Example"
+              },
+              { "columnId": 2894323533539204, "value": "__TODAY__" },
+              { "columnId": 7397923160909700, "value": false }
+            ]
+          },
+          {
+            "id": 6865355806140292,
+            "rowNumber": 2,
+            "siblingId": 2361756178769796,
+            "expanded": true,
+            "createdAt": "2026-09-14T08:31:40Z",
+            "modifiedAt": "2026-11-12T15:20:01Z",
+            "cells": [
+              {
+                "columnId": 7960873114331012,
+                "value": "Design pricing page",
+                "displayValue": "Design pricing page"
+              },
+              { "columnId": 642523719853956, "value": "Blocked", "displayValue": "Blocked" },
+              {
+                "columnId": 5146123347224452,
+                "value": "sam@example.com",
+                "displayValue": "Sam Example"
+              },
+              { "columnId": 2894323533539204, "value": "2026-11-10" },
+              { "columnId": 7397923160909700, "value": false }
+            ]
+          },
+          {
+            "id": 4613555992455044,
+            "rowNumber": 3,
+            "siblingId": 6865355806140292,
+            "expanded": true,
+            "createdAt": "2026-09-15T10:00:00Z",
+            "modifiedAt": "2026-11-02T11:00:00Z",
+            "cells": [
+              {
+                "columnId": 7960873114331012,
+                "value": "Set up analytics",
+                "displayValue": "Set up analytics"
+              },
+              { "columnId": 642523719853956, "value": "Complete", "displayValue": "Complete" },
+              { "columnId": 5146123347224452 },
+              { "columnId": 2894323533539204, "value": "2026-10-28" },
+              { "columnId": 7397923160909700, "value": true }
+            ]
+          },
+          {
+            "id": 9117155619825540,
+            "rowNumber": 4,
+            "siblingId": 4613555992455044,
+            "expanded": true,
+            "createdAt": "2026-09-15T10:05:00Z",
+            "modifiedAt": "2026-09-15T10:05:00Z",
+            "cells": [
+              {
+                "columnId": 7960873114331012,
+                "value": "Launch announcement",
+                "displayValue": "Launch announcement"
+              },
+              {
+                "columnId": 642523719853956,
+                "value": "Not Started",
+                "displayValue": "Not Started"
+              },
+              { "columnId": 5146123347224452 },
+              { "columnId": 2894323533539204, "value": "2026-12-01" },
+              { "columnId": 7397923160909700, "value": false }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

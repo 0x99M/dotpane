@@ -1,0 +1,22 @@
+{
+  "order": 4717,
+  "plan": "max",
+  "extends": "poem-of-the-day",
+  "summary": "Read public-domain poetry: the poem of the day, every poet's poems, search and favourites.",
+  "tags": ["poetry", "books", "literature", "reading", "search", "favourites"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "The poem of the day opens first: one keyless PoetryDB call a day, kept in the pane's storage. Poems are laid out in stanzas with their poet."
+    },
+    {
+      "head": "Browse.",
+      "text": "Open any of PoetryDB's poets to list their poems with line counts, or ask for another random poem by the same poet. Lists are cached for an hour."
+    },
+    {
+      "head": "Search.",
+      "text": "Find poems with a word in the title or the lines, then keep the ones you like. Up to 100 favourites stay in the pane's storage."
+    }
+  ]
+}

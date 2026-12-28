@@ -1,0 +1,26 @@
+<div class="pane">
+  <header>
+    <strong id="day">Today</strong>
+    <span id="status" data-dash-private></span>
+  </header>
+  <div class="scroll">
+    <div id="timeline" class="timeline" role="list" aria-label="Today's time blocks"></div>
+  </div>
+  <div id="picked" class="picked" hidden>
+    <span id="picked-text" data-dash-private></span>
+    <button id="delete" type="button">Delete</button>
+    <button id="close" type="button" aria-label="Close">×</button>
+  </div>
+  <form id="add" class="add">
+    <label class="sr" for="start">Start</label>
+    <input id="start" type="time" value="09:00" required />
+    <label class="sr" for="end">End</label>
+    <input id="end" type="time" value="10:00" required />
+    <label class="sr" for="kind">Kind</label>
+    <select id="kind"></select>
+    <label class="sr" for="title">Title</label>
+    <input id="title" maxlength="60" autocomplete="off" placeholder="Block title" />
+    <button type="submit">Add</button>
+  </form>
+  <p id="msg" class="msg" role="status"></p>
+</div>

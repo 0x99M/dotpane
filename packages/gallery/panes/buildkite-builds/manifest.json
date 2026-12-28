@@ -1,0 +1,26 @@
+{
+  "name": "Buildkite builds",
+  "description": "The latest Buildkite builds of a pipeline, or of your whole organization, with their state, branch, commit message, who started them and how long they took.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization slug (empty for your token's first organization)",
+      "default": ""
+    },
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline slug (empty for every pipeline)",
+      "default": ""
+    },
+    "branch": { "type": "string", "label": "Only this branch (empty for all)", "default": "" }
+  },
+  "secrets": {
+    "BUILDKITE_TOKEN": {
+      "label": "Buildkite API access token with read_builds (and read_organizations) scopes",
+      "hosts": ["api.buildkite.com"],
+      "required": true
+    }
+  },
+  "network": ["api.buildkite.com"]
+}

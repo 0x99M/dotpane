@@ -1,0 +1,26 @@
+{
+  "order": 3205,
+  "plan": "max",
+  "extends": "id-generator",
+  "summary": "Up to 1,000 UUIDs, ULIDs, Nano IDs or tokens at once, formatted your way, plus an ID inspector.",
+  "tags": ["uuid", "ulid", "nanoid", "developer", "tools", "generator", "bulk"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "UUID v4 or v7, ULID, Nano ID with a ready or custom alphabet and length, or hex and Base62 tokens. Time-ordered kinds stay in order even within one millisecond."
+    },
+    {
+      "head": "Format.",
+      "text": "Upper or lower case, with or without hyphens, braces or urn:uuid:, one per line, comma-separated, CSV, a JSON array or an SQL IN list. Copy all in one click."
+    },
+    {
+      "head": "Weigh.",
+      "text": "The pane shows the random bits in each ID and about how many you could make before a 1% chance that two are the same."
+    },
+    {
+      "head": "Inspect.",
+      "text": "Paste any UUID, ULID or token to read its version and variant, the time inside a v1, v6, v7 or ULID, and its likely alphabet and entropy."
+    }
+  ]
+}

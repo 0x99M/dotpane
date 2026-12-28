@@ -1,0 +1,22 @@
+<div class="pane">
+  <div class="tabs" id="tabs" data-dash-private role="tablist" aria-label="Services"></div>
+  <header>
+    <span id="status" class="status" data-status="waiting">waiting</span>
+    <span id="started" class="muted"></span>
+    <button type="button" id="follow" class="follow" aria-pressed="true">Following</button>
+  </header>
+  <div class="tools">
+    <div class="levels" role="group" aria-label="Show">
+      <button type="button" data-level="all" aria-pressed="true">All <b id="n-all">0</b></button>
+      <button type="button" data-level="warn" aria-pressed="false">
+        Warnings <b id="n-warn">0</b>
+      </button>
+      <button type="button" data-level="err" aria-pressed="false">
+        Errors <b id="n-err">0</b>
+      </button>
+    </div>
+    <input id="search" type="search" placeholder="Search the log" aria-label="Search the log" />
+  </div>
+  <div id="log" data-dash-private role="log" tabindex="0" aria-label="Deploy log"></div>
+  <p id="note" class="muted" aria-live="polite"></p>
+</div>

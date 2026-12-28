@@ -1,0 +1,21 @@
+# Docs are hand-formatted; prettier would realign every table.
+**/*.md
+pnpm-lock.yaml
+dist/
+coverage/
+.turbo/
+.cache/
+.next/
+next-env.d.ts
+
+# Design sources (x-dc markup, not app code)
+docs/design/
+.astro/
+# Claude Code's state, including agent worktrees: whole checkouts of this repository.
+.claude/
+
+# Written by scripts/gallery-sync.ts (SITE.md §5)
+apps/site/src/data/gallery.json
+
+# The pane runtime production served before, kept byte for byte (OQ-106, pnpm runtime:keep-live)
+apps/usercontent/previous-runtime/

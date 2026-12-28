@@ -1,0 +1,191 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stepper span {
+  min-width: 56px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.stepper button {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.stepper button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+select {
+  min-height: 30px;
+  padding: 0 6px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.tray {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+  overflow: auto;
+  border-radius: 10px;
+  background: var(--dash-bg, #f1f3f5);
+  cursor: pointer;
+}
+
+.die {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-size: 17px;
+  font-weight: 800;
+  border-radius: 9px;
+  box-shadow: inset 0 -3px 0 rgba(26, 28, 31, 0.18);
+}
+
+.die.d6 {
+  background: #fff;
+  box-shadow:
+    inset 0 0 0 1px var(--dash-border, #d5d9df),
+    inset 0 -3px 0 rgba(26, 28, 31, 0.12);
+}
+
+.pips {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.pips i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.pips i.on {
+  background: #1a1c1f;
+}
+
+.d4 {
+  clip-path: polygon(50% 4%, 98% 92%, 2% 92%);
+  border-radius: 0;
+}
+
+.d4 b {
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.d8 {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  border-radius: 0;
+}
+
+.d10 {
+  clip-path: polygon(50% 0, 100% 42%, 50% 100%, 0 42%);
+  border-radius: 0;
+}
+
+.d12 {
+  clip-path: polygon(50% 0, 98% 36%, 80% 96%, 20% 96%, 2% 36%);
+  border-radius: 0;
+}
+
+.d20 {
+  clip-path: polygon(50% 0, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+  border-radius: 0;
+}
+
+.d100 {
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+.rolling .die {
+  animation: tumble 0.12s linear infinite alternate;
+}
+
+@keyframes tumble {
+  from {
+    transform: rotate(-12deg) translateY(-2px);
+  }
+
+  to {
+    transform: rotate(12deg) translateY(2px);
+  }
+}
+
+.total {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.roll {
+  min-height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.roll:hover {
+  background: color-mix(in srgb, var(--dash-text, #1a1c1f) 93%, var(--dash-surface, #fff));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rolling .die {
+    animation: none;
+  }
+}

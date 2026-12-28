@@ -1,0 +1,14 @@
+{
+  "name": "Markdown note",
+  "description": "One note written in Markdown, with a rendered preview beside it or a tab away: headings, lists, task boxes, links, code and quotes. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "open": {
+      "type": "select",
+      "label": "Open on (when the pane is narrow)",
+      "options": ["Preview", "Write"],
+      "default": "Preview"
+    }
+  },
+  "network": []
+}

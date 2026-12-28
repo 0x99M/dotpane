@@ -1,0 +1,14 @@
+{
+  "name": "Bluesky board",
+  "description": "Up to four Bluesky accounts in one timeline, with images, replies, reposts and likes, the most liked post of the week, and each account's follower trend kept day by day.",
+  "size": { "default": [7, 6], "min": [5, 4] },
+  "props": {
+    "handles": {
+      "type": "string[]",
+      "label": "Bluesky handles (up to 4)",
+      "default": ["bsky.app", "atproto.com"]
+    },
+    "replies": { "type": "boolean", "label": "Include replies", "default": false }
+  },
+  "network": ["public.api.bsky.app"]
+}

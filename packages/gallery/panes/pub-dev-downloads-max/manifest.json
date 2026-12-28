@@ -1,0 +1,13 @@
+{
+  "name": "Dart packages",
+  "description": "Up to five Dart or Flutter packages from pub.dev side by side (downloads over 30 days, likes, pub points, latest version), and for the one you pick its release history and a downloads chart the pane builds from one saved reading a day. No key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "packages": {
+      "type": "string[]",
+      "label": "pub.dev packages to compare (up to 5)",
+      "default": ["http", "dio", "provider"]
+    }
+  },
+  "network": ["pub.dev"]
+}

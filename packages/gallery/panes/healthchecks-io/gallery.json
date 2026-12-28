@@ -1,0 +1,20 @@
+{
+  "order": 1316,
+  "summary": "Your Healthchecks.io cron and heartbeat checks, down and late first, with the last ping.",
+  "tags": ["healthchecks", "cron", "monitoring", "uptime", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Healthchecks.io for the checks of the project your API key belongs to. A read-only key is enough."
+    },
+    {
+      "head": "Sort.",
+      "text": "Down checks come first, then late ones (in their grace time), new, up and paused. A running job that sent a start signal says so."
+    },
+    {
+      "head": "Show.",
+      "text": "Each check shows when it last pinged, its period or cron schedule and time zone, and its tags."
+    }
+  ]
+}

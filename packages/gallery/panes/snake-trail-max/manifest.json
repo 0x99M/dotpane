@@ -1,0 +1,33 @@
+{
+  "name": "Snake arena",
+  "description": "The snake game with four speeds, three board sizes, solid or wrap-around edges, obstacle layouts, bonus seeds and a top-ten table of your best rounds.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "speed": {
+      "type": "select",
+      "label": "Speed",
+      "options": ["Relaxed", "Normal", "Quick", "Frantic"],
+      "default": "Normal"
+    },
+    "board": {
+      "type": "select",
+      "label": "Board",
+      "options": ["Small", "Medium", "Large"],
+      "default": "Medium"
+    },
+    "edges": {
+      "type": "select",
+      "label": "Edges",
+      "options": ["Solid", "Wrap"],
+      "default": "Solid"
+    },
+    "layout": {
+      "type": "select",
+      "label": "Obstacles",
+      "options": ["None", "Pillars", "Box", "Rocks"],
+      "default": "None"
+    },
+    "speedUp": { "type": "boolean", "label": "Speed up as the snake grows", "default": true }
+  },
+  "network": []
+}

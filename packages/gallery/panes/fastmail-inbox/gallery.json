@@ -1,0 +1,21 @@
+{
+  "order": 1518,
+  "plan": "pro",
+  "summary": "Your Fastmail unread count and the newest unread messages, over JMAP.",
+  "tags": ["fastmail", "email", "inbox", "jmap", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "The pane reads your JMAP session and finds your Inbox once, with your Fastmail API token as a placeholder."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one JMAP request reads the Inbox's unread count and the 15 newest unread messages."
+    },
+    {
+      "head": "Show.",
+      "text": "Each message shows the sender, the subject, how long ago it arrived and the first words of the text."
+    }
+  ]
+}

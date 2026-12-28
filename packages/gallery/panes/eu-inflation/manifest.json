@@ -1,0 +1,47 @@
+{
+  "name": "Euro area inflation",
+  "description": "Annual inflation (HICP) for the euro area, the EU or one European country, from Eurostat: the headline rate, how it moved since the month before, and core, energy, food and services. No key needed.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "area": {
+      "type": "select",
+      "label": "Area",
+      "options": [
+        "Euro area",
+        "European Union",
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland"
+      ],
+      "default": "Euro area"
+    }
+  },
+  "network": ["ec.europa.eu"]
+}

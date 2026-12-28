@@ -1,0 +1,13 @@
+{
+  "name": "Railway services",
+  "description": "The services of a Railway project environment and the state of each one's latest deployment.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "RAILWAY_TOKEN": {
+      "label": "Railway project token (for one project and environment)",
+      "hosts": ["backboard.railway.com"],
+      "required": true
+    }
+  },
+  "network": ["backboard.railway.com"]
+}

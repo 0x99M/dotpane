@@ -1,0 +1,24 @@
+{
+  "order": 5,
+  "summary": "Sales and earnings over the last days, with a bar per day.",
+  "tags": ["paddle", "payments", "analytics"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Paddle for the completed transactions billed in the last days, 30 at a time, with your API key as a placeholder."
+    },
+    {
+      "head": "Add up.",
+      "text": "It adds up the totals and what you earned after fees and tax, per currency, and counts the sales."
+    },
+    {
+      "head": "Draw.",
+      "text": "The currency with the most sales is shown, with a bar for each day; today's bar is the dark one."
+    },
+    {
+      "head": "Stop.",
+      "text": "It reads at most 300 transactions, so a busy period says \"or more\" after the count."
+    }
+  ]
+}

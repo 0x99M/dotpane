@@ -1,0 +1,24 @@
+<div class="pane">
+  <div class="bar">
+    <select id="size" aria-label="Board size"></select>
+    <span class="chip" title="Mines not yet flagged"><b id="left">40</b> mines</span>
+    <span id="time" class="time" role="timer" aria-label="Time">0:00</span>
+    <span id="status" class="status" aria-live="polite"></span>
+    <button id="flag" type="button" aria-pressed="false" title="Flag mode: clicks place flags">
+      Flag
+    </button>
+    <button id="new" type="button" class="dark">New</button>
+  </div>
+  <div class="main">
+    <div class="wrap">
+      <div id="board" class="board" role="group" aria-label="Mine field"></div>
+    </div>
+    <aside class="side">
+      <h3>Best times, <span id="sizeName">Medium</span></h3>
+      <ol id="best" class="best"></ol>
+      <p id="nobest" class="muted">No wins at this size yet.</p>
+      <dl id="stats" class="stats"></dl>
+      <p class="muted keys">Arrows move · Enter opens · F flags</p>
+    </aside>
+  </div>
+</div>

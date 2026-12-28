@@ -1,0 +1,13 @@
+{
+  "name": "bunny.net zone stats",
+  "description": "Your bunny.net pull zones and, for the one you pick, 30 days of bandwidth, requests, cache hit rate, 4xx and 5xx errors and origin response time with a daily chart, the account's charges and balance, and a button to purge the zone's cache.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "BUNNY_KEY": {
+      "label": "bunny.net account API key",
+      "hosts": ["api.bunny.net"],
+      "required": true
+    }
+  },
+  "network": ["api.bunny.net"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 1913,
+  "plan": "max",
+  "extends": "asteroid-flybys",
+  "summary": "Six months of asteroid flybys on a distance chart, with filters, sorting and lunar-distance highlights.",
+  "tags": ["space", "asteroids", "nasa", "science", "astronomy", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour one call to NASA JPL's public close-approach API brings every asteroid and comet passing within about 19 lunar distances in the next 180 days."
+    },
+    {
+      "head": "Chart.",
+      "text": "Each flyby is a dot: across is the date, up is the distance in lunar distances, and bigger dots are bigger objects. A line marks the Moon's distance; anything inside it is lime."
+    },
+    {
+      "head": "Filter.",
+      "text": "Chips narrow the view to 30, 60 or 180 days and to 1, 5 or 19 lunar distances, and sort the list by date, distance or size. Your choices are kept in storage."
+    },
+    {
+      "head": "Detail.",
+      "text": "Pick a dot or a row to see the exact time, the distance with its uncertainty range, the speed, the brightness and the size, measured or estimated."
+    }
+  ]
+}

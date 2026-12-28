@@ -1,0 +1,20 @@
+{
+  "order": 1102,
+  "summary": "The track a Last.fm user is playing now, or the last one they played.",
+  "tags": ["music", "lastfm", "fun"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks Last.fm for the user's most recent scrobble, with your own API key as a placeholder."
+    },
+    {
+      "head": "Check.",
+      "text": "A track Last.fm marks as now playing gets moving bars; otherwise the pane says how long ago the last track was played."
+    },
+    {
+      "head": "Show.",
+      "text": "You see the cover, the track, the artist and the album, credited to Last.fm."
+    }
+  ]
+}

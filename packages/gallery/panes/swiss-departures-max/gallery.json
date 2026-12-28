@@ -1,0 +1,22 @@
+{
+  "order": 4511,
+  "plan": "max",
+  "extends": "swiss-departures",
+  "summary": "Swiss connections from A to B with changes, delays, crowding and a leg timeline, plus A's board.",
+  "tags": ["transit", "switzerland", "sbb", "trains", "travel", "commute", "trip-planner"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Every 10 minutes the pane asks the free Swiss public transport API for the next six connections from A to B. No key needed."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each connection shows its times, duration, changes, platform, expected crowding and every leg on a timeline. Later connections load on a tap."
+    },
+    {
+      "head": "Board.",
+      "text": "The Board tab lists the next departures at A, with delays and platforms, counted down between calls."
+    }
+  ]
+}

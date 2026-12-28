@@ -1,0 +1,37 @@
+{
+  "name": "Fuel log",
+  "description": "Add each fill-up's odometer reading, fuel and price, filling the tank each time: see your average and last-tank consumption in L/100 km or mpg and what fuel costs you per km or mile. Kept in pane storage.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["km and litres", "miles and US gallons", "miles and UK gallons"],
+      "default": "km and litres"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "EUR"
+    }
+  },
+  "network": []
+}

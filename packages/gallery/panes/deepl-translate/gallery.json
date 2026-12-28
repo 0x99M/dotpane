@@ -1,0 +1,21 @@
+{
+  "order": 4202,
+  "summary": "Translate text into another language with DeepL and your own API key.",
+  "note": "DeepL’s free API plan allows 500,000 characters a month.",
+  "tags": ["language", "translation", "deepl", "learning"],
+  "refresh": "Usage on open; translations on demand",
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Type or paste up to 5,000 characters and pick the language to translate into, in the pane or in its settings."
+    },
+    {
+      "head": "Translate.",
+      "text": "Translate (or Ctrl+Enter) sends one POST to DeepL's /v2/translate, on the Free or Pro host your key belongs to, with the key as a placeholder."
+    },
+    {
+      "head": "Read.",
+      "text": "The translation shows with the language DeepL detected. On open the pane reads /v2/usage once to show the characters used this period; your last translation stays in the pane."
+    }
+  ]
+}

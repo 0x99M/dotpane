@@ -1,0 +1,173 @@
+/* Dark like a small instrument, whatever the theme. */
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 12px 10px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: #1a1c1f;
+  color: #fff;
+  border-radius: var(--dash-radius, 8px);
+}
+
+.top,
+.transport {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+
+.title {
+  font-size: 12.5px;
+  color: #b9bfc8;
+}
+
+.seg {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #2a2d33;
+}
+
+button {
+  min-height: 30px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: #2a2d33;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.seg button {
+  background: transparent;
+  color: #b9bfc8;
+}
+
+.seg button[aria-pressed='true'],
+#play[aria-pressed='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #b9bfc8;
+}
+
+.slider input {
+  width: 80px;
+  accent-color: #c9f24d;
+}
+
+output {
+  min-width: 52px;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.readout {
+  margin: 0 0 0 auto;
+  font-size: 12px;
+  color: #b9bfc8;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.readout b {
+  font-size: 16px;
+  color: #fff;
+}
+
+.steps {
+  flex: 1 1 80px;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 28px repeat(16, minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 2px;
+}
+
+.steps .row-name {
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: #b9bfc8;
+}
+
+.steps button {
+  min-height: 0;
+  padding: 0;
+  border-radius: 3px;
+  background: #2a2d33;
+}
+
+.steps button.beat {
+  background: #353941;
+}
+
+.steps button[aria-pressed='true'] {
+  background: #c9f24d;
+}
+
+.steps button.now {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.steps button:focus-visible {
+  outline: 2px solid #6d9bff;
+  outline-offset: -2px;
+}
+
+.keys {
+  position: relative;
+  flex: 0 1 34%;
+  min-height: 56px;
+  display: flex;
+  gap: 2px;
+}
+
+.keys .white {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 0 6px;
+  border-radius: 0 0 6px 6px;
+  background: #f1f3f5;
+  color: #555d6a;
+  font-size: 10.5px;
+}
+
+.keys .black {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  width: calc(100% / 15 * 0.62);
+  height: 58%;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0 0 4px 4px;
+  background: #1a1c1f;
+  box-shadow: 0 0 0 1px #000;
+}
+
+.keys .white.on,
+.keys .black.on {
+  background: #c9f24d;
+  color: #1a1c1f;
+}

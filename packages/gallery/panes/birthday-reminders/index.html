@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong>Birthdays</strong>
+    <span id="soon"></span>
+  </header>
+  <ul id="list"></ul>
+  <p id="empty" hidden>No birthdays yet.</p>
+  <button type="button" id="open" class="go">+ Add birthday</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Name</label>
+    <input id="name" maxlength="40" placeholder="Name" required />
+    <label class="hide" for="date">Date of birth</label>
+    <input id="date" type="date" required />
+    <label class="check"><input type="checkbox" id="noyear" /> Year unknown</label>
+    <div class="row">
+      <button type="submit" class="go">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+</div>

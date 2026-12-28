@@ -1,0 +1,20 @@
+{
+  "name": "Strength sheet",
+  "description": "Estimate your one-rep max from a set with seven formulas and their average, get a loading table from 50% to 100% rounded to your smallest plate step with the reps each load allows, and keep a history per lift with a chart of your estimated max and your best so far. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "lifts": {
+      "type": "string[]",
+      "label": "Lifts (up to 8)",
+      "default": ["Squat", "Bench press", "Deadlift", "Overhead press"]
+    },
+    "unit": { "type": "select", "label": "Unit", "options": ["kg", "lb"], "default": "kg" },
+    "step": {
+      "type": "number",
+      "label": "Smallest load step, in your unit (for example 2.5)",
+      "default": 2.5,
+      "min": 0.25,
+      "max": 25
+    }
+  }
+}

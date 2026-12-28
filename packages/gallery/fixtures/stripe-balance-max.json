@@ -1,0 +1,568 @@
+{
+  "responses": [
+    {
+      "match": ["api.stripe.com/v1/balance_transactions", "limit=100"],
+      "json": {
+        "object": "list",
+        "url": "/v1/balance_transactions",
+        "has_more": false,
+        "data": [
+          {
+            "id": "txn_example000001",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_IN_44h__",
+            "created": "__UNIX_AGO_4h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 138,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              },
+              {
+                "amount": 34,
+                "application": null,
+                "currency": "usd",
+                "description": "VAT",
+                "type": "tax"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000001",
+            "status": "pending",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000002",
+            "object": "balance_transaction",
+            "amount": 1900,
+            "available_on": "__UNIX_IN_27h__",
+            "created": "__UNIX_AGO_21h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 85,
+            "fee_details": [
+              {
+                "amount": 85,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 1815,
+            "reporting_category": "charge",
+            "source": "ch_example000002",
+            "status": "pending",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000003",
+            "object": "balance_transaction",
+            "amount": 9900,
+            "available_on": "__UNIX_IN_10h__",
+            "created": "__UNIX_AGO_38h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 317,
+            "fee_details": [
+              {
+                "amount": 317,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 9583,
+            "reporting_category": "charge",
+            "source": "ch_example000003",
+            "status": "pending",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000015",
+            "object": "balance_transaction",
+            "amount": -1900,
+            "available_on": "__UNIX_AGO_7h__",
+            "created": "__UNIX_AGO_55h__",
+            "currency": "usd",
+            "description": null,
+            "exchange_rate": null,
+            "fee": 0,
+            "fee_details": [],
+            "net": -1900,
+            "reporting_category": "refund",
+            "source": "re_example000015",
+            "status": "available",
+            "type": "refund"
+          },
+          {
+            "id": "txn_example000004",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_7h__",
+            "created": "__UNIX_AGO_55h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 172,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000004",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000005",
+            "object": "balance_transaction",
+            "amount": 1900,
+            "available_on": "__UNIX_AGO_24h__",
+            "created": "__UNIX_AGO_72h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 85,
+            "fee_details": [
+              {
+                "amount": 68,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              },
+              {
+                "amount": 17,
+                "application": null,
+                "currency": "usd",
+                "description": "VAT",
+                "type": "tax"
+              }
+            ],
+            "net": 1815,
+            "reporting_category": "charge",
+            "source": "ch_example000005",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000006",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_41h__",
+            "created": "__UNIX_AGO_89h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 172,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000006",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000007",
+            "object": "balance_transaction",
+            "amount": 19900,
+            "available_on": "__UNIX_AGO_58h__",
+            "created": "__UNIX_AGO_106h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 607,
+            "fee_details": [
+              {
+                "amount": 607,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 19293,
+            "reporting_category": "charge",
+            "source": "ch_example000007",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000008",
+            "object": "balance_transaction",
+            "amount": 1900,
+            "available_on": "__UNIX_AGO_75h__",
+            "created": "__UNIX_AGO_123h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 85,
+            "fee_details": [
+              {
+                "amount": 85,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 1815,
+            "reporting_category": "charge",
+            "source": "ch_example000008",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000009",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_92h__",
+            "created": "__UNIX_AGO_140h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 138,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              },
+              {
+                "amount": 34,
+                "application": null,
+                "currency": "usd",
+                "description": "VAT",
+                "type": "tax"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000009",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000016",
+            "object": "balance_transaction",
+            "amount": -52000,
+            "available_on": "__UNIX_AGO_100h__",
+            "created": "__UNIX_AGO_148h__",
+            "currency": "usd",
+            "description": null,
+            "exchange_rate": null,
+            "fee": 0,
+            "fee_details": [],
+            "net": -52000,
+            "reporting_category": "payout",
+            "source": "po_example000016",
+            "status": "available",
+            "type": "payout"
+          },
+          {
+            "id": "txn_example000010",
+            "object": "balance_transaction",
+            "amount": 9900,
+            "available_on": "__UNIX_AGO_109h__",
+            "created": "__UNIX_AGO_157h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 317,
+            "fee_details": [
+              {
+                "amount": 317,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 9583,
+            "reporting_category": "charge",
+            "source": "ch_example000010",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000011",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_126h__",
+            "created": "__UNIX_AGO_174h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 172,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000011",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000012",
+            "object": "balance_transaction",
+            "amount": 1900,
+            "available_on": "__UNIX_AGO_143h__",
+            "created": "__UNIX_AGO_191h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 85,
+            "fee_details": [
+              {
+                "amount": 85,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 1815,
+            "reporting_category": "charge",
+            "source": "ch_example000012",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000013",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_160h__",
+            "created": "__UNIX_AGO_208h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 138,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              },
+              {
+                "amount": 34,
+                "application": null,
+                "currency": "usd",
+                "description": "VAT",
+                "type": "tax"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000013",
+            "status": "available",
+            "type": "charge"
+          },
+          {
+            "id": "txn_example000014",
+            "object": "balance_transaction",
+            "amount": 4900,
+            "available_on": "__UNIX_AGO_177h__",
+            "created": "__UNIX_AGO_225h__",
+            "currency": "usd",
+            "description": "Pro plan",
+            "exchange_rate": null,
+            "fee": 172,
+            "fee_details": [
+              {
+                "amount": 172,
+                "application": null,
+                "currency": "usd",
+                "description": "Stripe processing fees",
+                "type": "stripe_fee"
+              }
+            ],
+            "net": 4728,
+            "reporting_category": "charge",
+            "source": "ch_example000014",
+            "status": "available",
+            "type": "charge"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.stripe.com/v1/payouts", "limit=10"],
+      "json": {
+        "object": "list",
+        "url": "/v1/payouts",
+        "has_more": false,
+        "data": [
+          {
+            "id": "po_example000004",
+            "object": "payout",
+            "amount": 38700,
+            "arrival_date": "__UNIX_IN_44h__",
+            "automatic": true,
+            "balance_transaction": "txn_examplepo0004",
+            "created": "__UNIX_AGO_28h__",
+            "currency": "usd",
+            "description": "STRIPE PAYOUT",
+            "destination": "ba_example000001",
+            "failure_balance_transaction": null,
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "metadata": {},
+            "method": "standard",
+            "original_payout": null,
+            "reconciliation_status": "not_applicable",
+            "reversed_by": null,
+            "source_type": "card",
+            "statement_descriptor": null,
+            "status": "in_transit",
+            "type": "bank_account"
+          },
+          {
+            "id": "po_example000003",
+            "object": "payout",
+            "amount": 52000,
+            "arrival_date": "__UNIX_AGO_100h__",
+            "automatic": true,
+            "balance_transaction": "txn_examplepo0003",
+            "created": "__UNIX_AGO_148h__",
+            "currency": "usd",
+            "description": "STRIPE PAYOUT",
+            "destination": "ba_example000001",
+            "failure_balance_transaction": null,
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "metadata": {},
+            "method": "standard",
+            "original_payout": null,
+            "reconciliation_status": "completed",
+            "reversed_by": null,
+            "source_type": "card",
+            "statement_descriptor": null,
+            "status": "paid",
+            "type": "bank_account"
+          },
+          {
+            "id": "po_example000002",
+            "object": "payout",
+            "amount": 41250,
+            "arrival_date": "__UNIX_AGO_268h__",
+            "automatic": true,
+            "balance_transaction": "txn_examplepo0002",
+            "created": "__UNIX_AGO_316h__",
+            "currency": "usd",
+            "description": "STRIPE PAYOUT",
+            "destination": "ba_example000001",
+            "failure_balance_transaction": null,
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "metadata": {},
+            "method": "standard",
+            "original_payout": null,
+            "reconciliation_status": "completed",
+            "reversed_by": null,
+            "source_type": "card",
+            "statement_descriptor": null,
+            "status": "paid",
+            "type": "bank_account"
+          },
+          {
+            "id": "po_example000001",
+            "object": "payout",
+            "amount": 12000,
+            "arrival_date": "__UNIX_AGO_436h__",
+            "automatic": true,
+            "balance_transaction": "txn_examplepo0001",
+            "created": "__UNIX_AGO_484h__",
+            "currency": "usd",
+            "description": "STRIPE PAYOUT",
+            "destination": "ba_example000001",
+            "failure_balance_transaction": null,
+            "failure_code": "account_closed",
+            "failure_message": "The bank account has been closed.",
+            "livemode": false,
+            "metadata": {},
+            "method": "standard",
+            "original_payout": null,
+            "reconciliation_status": "not_applicable",
+            "reversed_by": null,
+            "source_type": "card",
+            "statement_descriptor": null,
+            "status": "failed",
+            "type": "bank_account"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.stripe.com/v1/balance"],
+      "json": {
+        "object": "balance",
+        "livemode": false,
+        "available": [
+          {
+            "amount": 841230,
+            "currency": "usd",
+            "source_types": {
+              "card": 841230
+            }
+          },
+          {
+            "amount": 12000,
+            "currency": "eur",
+            "source_types": {
+              "card": 12000
+            }
+          }
+        ],
+        "pending": [
+          {
+            "amount": 190410,
+            "currency": "usd",
+            "source_types": {
+              "card": 190410
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

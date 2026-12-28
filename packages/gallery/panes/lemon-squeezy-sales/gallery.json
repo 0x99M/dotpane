@@ -1,0 +1,20 @@
+{
+  "order": 604,
+  "summary": "Lemon Squeezy orders and revenue today and this month, with the latest orders.",
+  "tags": ["lemon-squeezy", "payments", "revenue", "sales"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Lemon Squeezy for your orders, newest first and 100 at a time, with your API key as a placeholder, until it reaches the 1st of the month."
+    },
+    {
+      "head": "Add up.",
+      "text": "Paid orders count towards today and this month, less anything refunded, in the currency most orders use."
+    },
+    {
+      "head": "List.",
+      "text": "The newest orders are listed below with the product, the buyer and the amount; refunds are marked."
+    }
+  ]
+}

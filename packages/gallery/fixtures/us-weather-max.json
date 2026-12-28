@@ -1,0 +1,1940 @@
+{
+  "responses": [
+    {
+      "match": ["/points/40.7128,-74.006"],
+      "json": {
+        "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld"],
+        "id": "https://api.weather.gov/points/40.7128,-74.006",
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-74.006, 40.7128]
+        },
+        "properties": {
+          "@id": "https://api.weather.gov/points/40.7128,-74.006",
+          "@type": "wx:Point",
+          "cwa": "OKX",
+          "type": "land",
+          "forecastOffice": "https://api.weather.gov/offices/OKX",
+          "gridId": "OKX",
+          "gridX": 33,
+          "gridY": 42,
+          "forecast": "https://api.weather.gov/gridpoints/OKX/33,42/forecast",
+          "forecastHourly": "https://api.weather.gov/gridpoints/OKX/33,42/forecast/hourly",
+          "forecastGridData": "https://api.weather.gov/gridpoints/OKX/33,42",
+          "observationStations": "https://api.weather.gov/gridpoints/OKX/33,42/stations",
+          "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [-73.9386769, 40.6627117]
+            },
+            "properties": {
+              "city": "New York",
+              "state": "NY",
+              "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 0
+              },
+              "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 0
+              }
+            }
+          },
+          "forecastZone": "https://api.weather.gov/zones/forecast/NYZ072",
+          "county": "https://api.weather.gov/zones/county/NYC061",
+          "fireWeatherZone": "https://api.weather.gov/zones/fire/NYZ212",
+          "timeZone": "America/New_York",
+          "radarStation": "KDIX"
+        }
+      }
+    },
+    {
+      "match": ["/points/41.8781,-87.6298"],
+      "json": {
+        "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld"],
+        "id": "https://api.weather.gov/points/41.8781,-87.6298",
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-87.6298, 41.8781]
+        },
+        "properties": {
+          "@id": "https://api.weather.gov/points/41.8781,-87.6298",
+          "@type": "wx:Point",
+          "cwa": "LOT",
+          "type": "land",
+          "forecastOffice": "https://api.weather.gov/offices/LOT",
+          "gridId": "LOT",
+          "gridX": 76,
+          "gridY": 73,
+          "forecast": "https://api.weather.gov/gridpoints/LOT/76,73/forecast",
+          "forecastHourly": "https://api.weather.gov/gridpoints/LOT/76,73/forecast/hourly",
+          "forecastGridData": "https://api.weather.gov/gridpoints/LOT/76,73",
+          "observationStations": "https://api.weather.gov/gridpoints/LOT/76,73/stations",
+          "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [-87.6849386, 41.8370453]
+            },
+            "properties": {
+              "city": "Chicago",
+              "state": "IL",
+              "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 0
+              },
+              "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 0
+              }
+            }
+          },
+          "forecastZone": "https://api.weather.gov/zones/forecast/ILZ104",
+          "county": "https://api.weather.gov/zones/county/ILC031",
+          "fireWeatherZone": "https://api.weather.gov/zones/fire/ILZ014",
+          "timeZone": "America/Chicago",
+          "radarStation": "KLOT"
+        }
+      }
+    },
+    {
+      "match": ["/points/34.0522,-118.2437"],
+      "json": {
+        "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld"],
+        "id": "https://api.weather.gov/points/34.0522,-118.2437",
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [-118.2437, 34.0522]
+        },
+        "properties": {
+          "@id": "https://api.weather.gov/points/34.0522,-118.2437",
+          "@type": "wx:Point",
+          "cwa": "LOX",
+          "type": "land",
+          "forecastOffice": "https://api.weather.gov/offices/LOX",
+          "gridId": "LOX",
+          "gridX": 155,
+          "gridY": 45,
+          "forecast": "https://api.weather.gov/gridpoints/LOX/155,45/forecast",
+          "forecastHourly": "https://api.weather.gov/gridpoints/LOX/155,45/forecast/hourly",
+          "forecastGridData": "https://api.weather.gov/gridpoints/LOX/155,45",
+          "observationStations": "https://api.weather.gov/gridpoints/LOX/155,45/stations",
+          "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [-118.4108248, 34.0193936]
+            },
+            "properties": {
+              "city": "Los Angeles",
+              "state": "CA",
+              "distance": {
+                "unitCode": "wmoUnit:m",
+                "value": 0
+              },
+              "bearing": {
+                "unitCode": "wmoUnit:degree_(angle)",
+                "value": 0
+              }
+            }
+          },
+          "forecastZone": "https://api.weather.gov/zones/forecast/CAZ368",
+          "county": "https://api.weather.gov/zones/county/CAC037",
+          "fireWeatherZone": "https://api.weather.gov/zones/fire/CAZ368",
+          "timeZone": "America/Los_Angeles",
+          "radarStation": "KSOX"
+        }
+      }
+    },
+    {
+      "match": ["/alerts/active?point=40.7128,-74.006"],
+      "json": {
+        "@context": {
+          "@version": "1.1"
+        },
+        "type": "FeatureCollection",
+        "features": [],
+        "title": "Current watches, warnings, and advisories for 40.7128 N, 74.006 W",
+        "updated": "__AGO_10m__"
+      }
+    },
+    {
+      "match": ["/alerts/active?point=41.8781,-87.6298"],
+      "json": {
+        "@context": {
+          "@version": "1.1"
+        },
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.002.1",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.002.1",
+              "areaDesc": "Prince of Wales Island",
+              "geocode": {
+                "SAME": ["002198"],
+                "UGC": ["AKZ328"]
+              },
+              "affectedZones": ["https://api.weather.gov/zones/forecast/AKZ328"],
+              "sent": "__AGO_3h__",
+              "effective": "__AGO_3h__",
+              "onset": "__AGO_3h__",
+              "expires": "__IN_5h__",
+              "ends": "__IN_20h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Moderate",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Wind Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Juneau AK",
+              "headline": "Wind Advisory issued November 15 at 9:09AM AKST until November 16 at 6:00AM AKST by NWS Juneau AK",
+              "description": "* WHAT...Southeast winds becoming southwesterly 15 to 25 mph with\ngusts up to 50 mph.\n\n* WHERE...Prince of Wales Island.\n\n* WHEN...Until 6 AM AKST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...Wind gusts will increase through Sunday, with\na wind shift southwesterly Sunday night.",
+              "instruction": "Winds this strong can make travel difficult. Use extra caution.",
+              "response": "Execute"
+            }
+          },
+          {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.003.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+              "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.003.1",
+              "@type": "wx:Alert",
+              "id": "urn:oid:2.49.0.1.840.0.34d9a1b1eb1d1ae3b3fd63a3eed7affa25fb8901.003.1",
+              "areaDesc": "Ketchikan Gateway Borough; Annette Island",
+              "geocode": {
+                "SAME": ["002130", "002198"],
+                "UGC": ["AKZ330", "AKZ332"]
+              },
+              "affectedZones": [
+                "https://api.weather.gov/zones/forecast/AKZ330",
+                "https://api.weather.gov/zones/forecast/AKZ332"
+              ],
+              "sent": "__AGO_3h__",
+              "effective": "__AGO_3h__",
+              "onset": "__AGO_3h__",
+              "expires": "__IN_5h__",
+              "ends": "__IN_20h__",
+              "status": "Actual",
+              "messageType": "Update",
+              "category": "Met",
+              "severity": "Moderate",
+              "certainty": "Likely",
+              "urgency": "Expected",
+              "event": "Wind Advisory",
+              "sender": "w-nws.webmaster@noaa.gov",
+              "senderName": "NWS Juneau AK",
+              "headline": "Wind Advisory issued November 15 at 9:09AM AKST until November 16 at 6:00AM AKST by NWS Juneau AK",
+              "description": "* WHAT...Southeast winds 20 to 30 mph with gusts up to 55 mph.\n\n* WHERE...Annette Island and Ketchikan Gateway Borough.\n\n* WHEN...Until 6 AM AKST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...Wind gusts will increase through Sunday, with\na wind shift southwesterly Sunday night.",
+              "instruction": "Winds this strong can make travel difficult. Use extra caution.",
+              "response": "Execute"
+            }
+          }
+        ],
+        "title": "Current watches, warnings, and advisories",
+        "updated": "__AGO_10m__"
+      }
+    },
+    {
+      "match": ["/alerts/active?point=34.0522,-118.2437"],
+      "json": {
+        "@context": {
+          "@version": "1.1"
+        },
+        "type": "FeatureCollection",
+        "features": [],
+        "title": "Current watches, warnings, and advisories for 34.0522 N, 118.2437 W",
+        "updated": "__AGO_10m__"
+      }
+    },
+    {
+      "match": ["/gridpoints/OKX/33,42/forecast/hourly"],
+      "json": {
+        "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld"],
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74.0009, 40.702],
+              [-73.9965, 40.7237],
+              [-74.0251, 40.727],
+              [-74.0296, 40.7054],
+              [-74.0009, 40.702]
+            ]
+          ]
+        },
+        "properties": {
+          "units": "us",
+          "forecastGenerator": "HourlyForecastGenerator",
+          "elevation": {
+            "unitCode": "wmoUnit:m",
+            "value": 2.1336
+          },
+          "generatedAt": "__AGO_40m__",
+          "updateTime": "__AGO_95m__",
+          "periods": [
+            {
+              "number": 1,
+              "name": "",
+              "startTime": "__AGO_30m__",
+              "endTime": "__IN_30m__",
+              "isDaytime": true,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "14 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 2,
+              "name": "",
+              "startTime": "__IN_30m__",
+              "endTime": "__IN_90m__",
+              "isDaytime": true,
+              "temperature": 51,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 56
+              },
+              "windSpeed": "14 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 3,
+              "name": "",
+              "startTime": "__IN_90m__",
+              "endTime": "__IN_150m__",
+              "isDaytime": true,
+              "temperature": 51,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "14 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 4,
+              "name": "",
+              "startTime": "__IN_150m__",
+              "endTime": "__IN_210m__",
+              "isDaytime": true,
+              "temperature": 51,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "14 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 5,
+              "name": "",
+              "startTime": "__IN_210m__",
+              "endTime": "__IN_270m__",
+              "isDaytime": true,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "13 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 6,
+              "name": "",
+              "startTime": "__IN_270m__",
+              "endTime": "__IN_330m__",
+              "isDaytime": true,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 58
+              },
+              "windSpeed": "13 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 7,
+              "name": "",
+              "startTime": "__IN_330m__",
+              "endTime": "__IN_390m__",
+              "isDaytime": false,
+              "temperature": 49,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "13 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 8,
+              "name": "",
+              "startTime": "__IN_390m__",
+              "endTime": "__IN_450m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 1.6666666666666667
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 63
+              },
+              "windSpeed": "12 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 9,
+              "name": "",
+              "startTime": "__IN_450m__",
+              "endTime": "__IN_510m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 1.6666666666666667
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 63
+              },
+              "windSpeed": "12 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 10,
+              "name": "",
+              "startTime": "__IN_510m__",
+              "endTime": "__IN_570m__",
+              "isDaytime": false,
+              "temperature": 46,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 1.6666666666666667
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 65
+              },
+              "windSpeed": "10 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 11,
+              "name": "",
+              "startTime": "__IN_570m__",
+              "endTime": "__IN_630m__",
+              "isDaytime": false,
+              "temperature": 46,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 1.6666666666666667
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 65
+              },
+              "windSpeed": "10 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 12,
+              "name": "",
+              "startTime": "__IN_630m__",
+              "endTime": "__IN_690m__",
+              "isDaytime": false,
+              "temperature": 46,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 68
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 13,
+              "name": "",
+              "startTime": "__IN_690m__",
+              "endTime": "__IN_750m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 14,
+              "name": "",
+              "startTime": "__IN_750m__",
+              "endTime": "__IN_810m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 15,
+              "name": "",
+              "startTime": "__IN_810m__",
+              "endTime": "__IN_870m__",
+              "isDaytime": false,
+              "temperature": 43,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
+              "shortForecast": "Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 16,
+              "name": "",
+              "startTime": "__IN_870m__",
+              "endTime": "__IN_930m__",
+              "isDaytime": false,
+              "temperature": 42,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 79
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
+              "shortForecast": "Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 17,
+              "name": "",
+              "startTime": "__IN_930m__",
+              "endTime": "__IN_990m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
+              "shortForecast": "Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 18,
+              "name": "",
+              "startTime": "__IN_990m__",
+              "endTime": "__IN_1050m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/skc?size=small",
+              "shortForecast": "Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 19,
+              "name": "",
+              "startTime": "__IN_1050m__",
+              "endTime": "__IN_1110m__",
+              "isDaytime": true,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 1.6666666666666667
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 70
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 20,
+              "name": "",
+              "startTime": "__IN_1110m__",
+              "endTime": "__IN_1170m__",
+              "isDaytime": true,
+              "temperature": 45,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.2222222222222223
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 70
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 21,
+              "name": "",
+              "startTime": "__IN_1170m__",
+              "endTime": "__IN_1230m__",
+              "isDaytime": true,
+              "temperature": 45,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 22,
+              "name": "",
+              "startTime": "__IN_1230m__",
+              "endTime": "__IN_1290m__",
+              "isDaytime": true,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 68
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 23,
+              "name": "",
+              "startTime": "__IN_1290m__",
+              "endTime": "__IN_1350m__",
+              "isDaytime": true,
+              "temperature": 48,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 65
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 24,
+              "name": "",
+              "startTime": "__IN_1350m__",
+              "endTime": "__IN_1410m__",
+              "isDaytime": true,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 63
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 25,
+              "name": "",
+              "startTime": "__IN_1410m__",
+              "endTime": "__IN_1470m__",
+              "isDaytime": true,
+              "temperature": 52,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 26,
+              "name": "",
+              "startTime": "__IN_1470m__",
+              "endTime": "__IN_1530m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+              "shortForecast": "Partly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 27,
+              "name": "",
+              "startTime": "__IN_1530m__",
+              "endTime": "__IN_1590m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+              "shortForecast": "Partly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 28,
+              "name": "",
+              "startTime": "__IN_1590m__",
+              "endTime": "__IN_1650m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+              "shortForecast": "Partly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 29,
+              "name": "",
+              "startTime": "__IN_1650m__",
+              "endTime": "__IN_1710m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 4.444444444444445
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+              "shortForecast": "Partly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 30,
+              "name": "",
+              "startTime": "__IN_1710m__",
+              "endTime": "__IN_1770m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 59
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+              "shortForecast": "Partly Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 31,
+              "name": "",
+              "startTime": "__IN_1770m__",
+              "endTime": "__IN_1830m__",
+              "isDaytime": false,
+              "temperature": 51,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 63
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
+              "shortForecast": "Mostly Cloudy",
+              "detailedForecast": ""
+            },
+            {
+              "number": 32,
+              "name": "",
+              "startTime": "__IN_1830m__",
+              "endTime": "__IN_1890m__",
+              "isDaytime": false,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 66
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+              "shortForecast": "Partly Cloudy",
+              "detailedForecast": ""
+            },
+            {
+              "number": 33,
+              "name": "",
+              "startTime": "__IN_1890m__",
+              "endTime": "__IN_1950m__",
+              "isDaytime": false,
+              "temperature": 49,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 66
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 34,
+              "name": "",
+              "startTime": "__IN_1950m__",
+              "endTime": "__IN_2010m__",
+              "isDaytime": false,
+              "temperature": 48,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 68
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 35,
+              "name": "",
+              "startTime": "__IN_2010m__",
+              "endTime": "__IN_2070m__",
+              "isDaytime": false,
+              "temperature": 48,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 68
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 36,
+              "name": "",
+              "startTime": "__IN_2070m__",
+              "endTime": "__IN_2130m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 71
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 37,
+              "name": "",
+              "startTime": "__IN_2130m__",
+              "endTime": "__IN_2190m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 71
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 38,
+              "name": "",
+              "startTime": "__IN_2190m__",
+              "endTime": "__IN_2250m__",
+              "isDaytime": false,
+              "temperature": 46,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 39,
+              "name": "",
+              "startTime": "__IN_2250m__",
+              "endTime": "__IN_2310m__",
+              "isDaytime": false,
+              "temperature": 45,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 40,
+              "name": "",
+              "startTime": "__IN_2310m__",
+              "endTime": "__IN_2370m__",
+              "isDaytime": false,
+              "temperature": 45,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 41,
+              "name": "",
+              "startTime": "__IN_2370m__",
+              "endTime": "__IN_2430m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 42,
+              "name": "",
+              "startTime": "__IN_2430m__",
+              "endTime": "__IN_2490m__",
+              "isDaytime": false,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": ""
+            },
+            {
+              "number": 43,
+              "name": "",
+              "startTime": "__IN_2490m__",
+              "endTime": "__IN_2550m__",
+              "isDaytime": true,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "5 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 44,
+              "name": "",
+              "startTime": "__IN_2550m__",
+              "endTime": "__IN_2610m__",
+              "isDaytime": true,
+              "temperature": 44,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 2.7777777777777777
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 76
+              },
+              "windSpeed": "5 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 45,
+              "name": "",
+              "startTime": "__IN_2610m__",
+              "endTime": "__IN_2670m__",
+              "isDaytime": true,
+              "temperature": 46,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.3333333333333335
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 73
+              },
+              "windSpeed": "5 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 46,
+              "name": "",
+              "startTime": "__IN_2670m__",
+              "endTime": "__IN_2730m__",
+              "isDaytime": true,
+              "temperature": 48,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 3.888888888888889
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 71
+              },
+              "windSpeed": "5 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 47,
+              "name": "",
+              "startTime": "__IN_2730m__",
+              "endTime": "__IN_2790m__",
+              "isDaytime": true,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 4.444444444444445
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 68
+              },
+              "windSpeed": "5 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 48,
+              "name": "",
+              "startTime": "__IN_2790m__",
+              "endTime": "__IN_2850m__",
+              "isDaytime": true,
+              "temperature": 52,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 4.444444444444445
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 63
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 49,
+              "name": "",
+              "startTime": "__IN_2850m__",
+              "endTime": "__IN_2910m__",
+              "isDaytime": true,
+              "temperature": 54,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 5
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 61
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            },
+            {
+              "number": 50,
+              "name": "",
+              "startTime": "__IN_2910m__",
+              "endTime": "__IN_2970m__",
+              "isDaytime": true,
+              "temperature": 56,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "dewpoint": {
+                "unitCode": "wmoUnit:degC",
+                "value": 5
+              },
+              "relativeHumidity": {
+                "unitCode": "wmoUnit:percent",
+                "value": 57
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
+              "shortForecast": "Sunny",
+              "detailedForecast": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["/gridpoints/OKX/33,42/forecast"],
+      "json": {
+        "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld"],
+        "type": "Feature",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74.0009, 40.702],
+              [-73.9965, 40.7237],
+              [-74.0251, 40.727],
+              [-74.0296, 40.7054],
+              [-74.0009, 40.702]
+            ]
+          ]
+        },
+        "properties": {
+          "units": "us",
+          "forecastGenerator": "BaselineForecastGenerator",
+          "elevation": {
+            "unitCode": "wmoUnit:m",
+            "value": 2.1336
+          },
+          "generatedAt": "__AGO_40m__",
+          "updateTime": "__AGO_95m__",
+          "periods": [
+            {
+              "number": 1,
+              "name": "Today",
+              "startTime": "__AGO_360m__",
+              "endTime": "__IN_360m__",
+              "isDaytime": true,
+              "temperature": 51,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "windSpeed": "14 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 51. Northwest wind around 14 mph."
+            },
+            {
+              "number": 2,
+              "name": "Tonight",
+              "startTime": "__IN_360m__",
+              "endTime": "__IN_1080m__",
+              "isDaytime": false,
+              "temperature": 41,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "windSpeed": "7 to 13 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear. Low around 41, with temperatures rising to around 44 overnight. Northwest wind 7 to 13 mph."
+            },
+            {
+              "number": 3,
+              "name": "Monday",
+              "startTime": "__IN_1080m__",
+              "endTime": "__IN_1800m__",
+              "isDaytime": true,
+              "temperature": 53,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "windSpeed": "9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+              "shortForecast": "Mostly Sunny",
+              "detailedForecast": "Mostly sunny, with a high near 53. Northwest wind around 9 mph."
+            },
+            {
+              "number": 4,
+              "name": "Monday Night",
+              "startTime": "__IN_1800m__",
+              "endTime": "__IN_2520m__",
+              "isDaytime": false,
+              "temperature": 42,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "6 to 9 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear. Low around 42, with temperatures rising to around 44 overnight. Northwest wind 6 to 9 mph."
+            },
+            {
+              "number": 5,
+              "name": "Tuesday",
+              "startTime": "__IN_2520m__",
+              "endTime": "__IN_3240m__",
+              "isDaytime": true,
+              "temperature": 58,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 58. Northwest wind around 7 mph."
+            },
+            {
+              "number": 6,
+              "name": "Tuesday Night",
+              "startTime": "__IN_3240m__",
+              "endTime": "__IN_3960m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "8 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear. Low around 47, with temperatures rising to around 49 overnight."
+            },
+            {
+              "number": 7,
+              "name": "Wednesday",
+              "startTime": "__IN_3960m__",
+              "endTime": "__IN_4680m__",
+              "isDaytime": true,
+              "temperature": 61,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 61."
+            },
+            {
+              "number": 8,
+              "name": "Wednesday Night",
+              "startTime": "__IN_4680m__",
+              "endTime": "__IN_5400m__",
+              "isDaytime": false,
+              "temperature": 45,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear, with a low around 45."
+            },
+            {
+              "number": 9,
+              "name": "Thursday",
+              "startTime": "__IN_5400m__",
+              "endTime": "__IN_6120m__",
+              "isDaytime": true,
+              "temperature": 62,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "3 to 7 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 62."
+            },
+            {
+              "number": 10,
+              "name": "Thursday Night",
+              "startTime": "__IN_6120m__",
+              "endTime": "__IN_6840m__",
+              "isDaytime": false,
+              "temperature": 47,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear, with a low around 47."
+            },
+            {
+              "number": 11,
+              "name": "Friday",
+              "startTime": "__IN_6840m__",
+              "endTime": "__IN_7560m__",
+              "isDaytime": true,
+              "temperature": 64,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "W",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 64."
+            },
+            {
+              "number": 12,
+              "name": "Friday Night",
+              "startTime": "__IN_7560m__",
+              "endTime": "__IN_8280m__",
+              "isDaytime": false,
+              "temperature": 48,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "NW",
+              "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+              "shortForecast": "Mostly Clear",
+              "detailedForecast": "Mostly clear, with a low around 48."
+            },
+            {
+              "number": 13,
+              "name": "Saturday",
+              "startTime": "__IN_8280m__",
+              "endTime": "__IN_9000m__",
+              "isDaytime": true,
+              "temperature": 62,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 0
+              },
+              "windSpeed": "7 mph",
+              "windDirection": "E",
+              "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+              "shortForecast": "Sunny",
+              "detailedForecast": "Sunny, with a high near 62."
+            },
+            {
+              "number": 14,
+              "name": "Saturday Night",
+              "startTime": "__IN_9000m__",
+              "endTime": "__IN_9720m__",
+              "isDaytime": false,
+              "temperature": 50,
+              "temperatureUnit": "F",
+              "temperatureTrend": null,
+              "probabilityOfPrecipitation": {
+                "unitCode": "wmoUnit:percent",
+                "value": 1
+              },
+              "windSpeed": "6 mph",
+              "windDirection": "S",
+              "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+              "shortForecast": "Partly Cloudy",
+              "detailedForecast": "Partly cloudy, with a low around 50."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

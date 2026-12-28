@@ -1,0 +1,22 @@
+{
+  "order": 921,
+  "plan": "max",
+  "extends": "product-hunt",
+  "summary": "Product Hunt's launches with how their votes grew today, a topic filter and the last six days.",
+  "tags": ["product-hunt", "startups", "launches", "news", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Token.",
+      "text": "Create an application at api.producthunt.com and copy its developer token, which does not expire. Product Hunt's API is for personal use, so the pane runs on your token."
+    },
+    {
+      "head": "Track.",
+      "text": "Every 15 minutes one GraphQL query fetches today's ranking. The votes are saved in the pane's storage, so each product gets a line of how its votes grew and its gain in the last hour."
+    },
+    {
+      "head": "Filter.",
+      "text": "Click a topic under any product to see only that topic, or set one in the settings. The last six days show their final order by votes."
+    }
+  ]
+}

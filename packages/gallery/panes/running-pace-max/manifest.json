@@ -1,0 +1,14 @@
+{
+  "name": "Race planner",
+  "description": "A pace calculator with a split table for even or negative splits, race-time estimates for 5K, 10K, half marathon and marathon from one result, and a list of saved results with a pace chart. Kilometres or miles. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "unit": {
+      "type": "select",
+      "label": "Distance unit",
+      "options": ["km", "mi"],
+      "default": "km"
+    }
+  },
+  "network": []
+}

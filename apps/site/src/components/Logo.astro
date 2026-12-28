@@ -1,0 +1,20 @@
+---
+// The dotpane mark: three dots and a rounded square (SiteNav, SiteFooter).
+interface Props {
+  size: number;
+  label?: string;
+}
+const { size, label } = Astro.props;
+---
+
+<svg
+  viewBox="0 0 24 24"
+  role={label === undefined ? undefined : 'img'}
+  aria-label={label}
+  aria-hidden={label === undefined ? 'true' : undefined}
+  style={`width: ${size}px; height: ${size}px; fill: var(--ink); flex: none`}
+  ><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle
+    cx="6"
+    cy="18"
+    r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg
+>

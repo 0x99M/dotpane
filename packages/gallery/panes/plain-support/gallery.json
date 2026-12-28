@@ -1,0 +1,21 @@
+{
+  "order": 3518,
+  "plan": "pro",
+  "summary": "Open Plain support threads with customer, priority, assignee and how long they've waited.",
+  "tags": ["plain", "support", "helpdesk", "customers"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Plain's GraphQL API for your Todo (or Snoozed) threads, newest first, with your machine user's API key."
+    },
+    {
+      "head": "Count.",
+      "text": "The big number is how many threads are waiting; urgent and high priority ones are counted in the corner."
+    },
+    {
+      "head": "List.",
+      "text": "Each thread shows its title, the customer, who it is assigned to and how long since it changed status."
+    }
+  ]
+}

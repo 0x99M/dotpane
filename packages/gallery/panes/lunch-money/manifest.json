@@ -1,0 +1,22 @@
+{
+  "name": "Lunch Money spending",
+  "description": "What you spent this month in Lunch Money, by category, with each category's share of the total. Uses your own Lunch Money access token.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "top": {
+      "type": "number",
+      "label": "Categories to list",
+      "default": 12,
+      "min": 3,
+      "max": 40
+    }
+  },
+  "secrets": {
+    "LUNCH_MONEY_TOKEN": {
+      "label": "Lunch Money access token (my.lunchmoney.app/developers)",
+      "hosts": ["api.lunchmoney.dev"],
+      "required": true
+    }
+  },
+  "network": ["api.lunchmoney.dev"]
+}

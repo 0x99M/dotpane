@@ -1,0 +1,46 @@
+{
+  "name": "FIRE calculator",
+  "description": "Your yearly spending, what you have invested and what you save each year: the amount you need to live off your investments at a chosen withdrawal rate, and how many years it takes to get there.",
+  "size": { "default": [3, 5], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "age": { "type": "number", "label": "Your age now", "default": 30, "min": 0, "max": 100 },
+    "returnRate": {
+      "type": "number",
+      "label": "Yearly return % after inflation",
+      "default": 5,
+      "min": 0,
+      "max": 20
+    },
+    "withdrawal": {
+      "type": "number",
+      "label": "Safe withdrawal rate %",
+      "default": 4,
+      "min": 1,
+      "max": 10
+    }
+  },
+  "network": []
+}

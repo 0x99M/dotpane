@@ -1,0 +1,126 @@
+{
+  "responses": [
+    {
+      "match": ["/v1/campaigns/5/metrics?"],
+      "json": {
+        "metric": {
+          "series": {
+            "attempted": [130, 142, 128, 150, 161, 139, 147],
+            "bounced": [1, 0, 2, 1, 0, 1, 0],
+            "clicked": [12, 15, 11, 18, 17, 13, 14],
+            "converted": [3, 4, 2, 5, 4, 3, 4],
+            "created": [130, 142, 128, 150, 161, 139, 147],
+            "delivered": [128, 141, 125, 148, 160, 137, 146],
+            "drafted": [0, 0, 0, 0, 0, 0, 0],
+            "failed": [0, 0, 0, 0, 0, 0, 0],
+            "opened": [61, 70, 58, 75, 80, 66, 71],
+            "sent": [129, 142, 127, 149, 161, 138, 147],
+            "spammed": [0, 0, 0, 0, 0, 0, 0],
+            "suppressed": [0, 0, 1, 0, 0, 0, 0],
+            "undeliverable": [1, 0, 1, 1, 0, 1, 0],
+            "unsubscribed": [0, 1, 0, 0, 1, 0, 0]
+          }
+        }
+      }
+    },
+    {
+      "match": ["/v1/segments/7/customer_count"],
+      "json": { "count": 1820 }
+    },
+    {
+      "match": ["/v1/segments/12/customer_count"],
+      "json": { "count": 342 }
+    },
+    {
+      "match": ["/v1/segments"],
+      "json": {
+        "segments": [
+          {
+            "id": 7,
+            "deduplicate_id": "7:1752341937",
+            "name": "Trial users",
+            "description": "People on a free trial",
+            "state": "finished",
+            "progress": null,
+            "type": "dynamic",
+            "tags": null,
+            "created_at": "__UNIX_AGO_200d__",
+            "updated_at": "__UNIX_AGO_30d__"
+          },
+          {
+            "id": 12,
+            "deduplicate_id": "12:1752341937",
+            "name": "Beta testers",
+            "description": "",
+            "state": "finished",
+            "progress": null,
+            "type": "manual",
+            "tags": null,
+            "created_at": "__UNIX_AGO_90d__",
+            "updated_at": "__UNIX_AGO_5d__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/v1/broadcasts"],
+      "json": {
+        "broadcasts": [
+          {
+            "id": 2,
+            "deduplicate_id": "2:1520467200",
+            "name": "Service update",
+            "type": "triggered_broadcast",
+            "created": "__UNIX_AGO_120d__",
+            "updated": "__UNIX_AGO_6d__",
+            "active": true,
+            "state": "running",
+            "actions": [{ "id": 3, "type": "email" }],
+            "first_started": "__UNIX_AGO_120d__",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/v1/campaigns"],
+      "json": {
+        "campaigns": [
+          {
+            "id": 5,
+            "deduplicate_id": "5:1752341937",
+            "name": "Onboarding series",
+            "type": "segment",
+            "created": "__UNIX_AGO_90d__",
+            "updated": "__UNIX_AGO_2d__",
+            "active": true,
+            "state": "running",
+            "actions": [
+              { "id": 259, "type": "email" },
+              { "id": 260, "type": "email" }
+            ],
+            "first_started": "__UNIX_AGO_89d__",
+            "tags": ["onboarding"],
+            "trigger_segment_ids": [90],
+            "filter_segment_ids": []
+          },
+          {
+            "id": 8,
+            "deduplicate_id": "8:1752341937",
+            "name": "Trial ending reminder",
+            "type": "event",
+            "event_name": "trial_ending",
+            "created": "__UNIX_AGO_60d__",
+            "updated": "__UNIX_AGO_9d__",
+            "active": true,
+            "state": "running",
+            "actions": [{ "id": 301, "type": "email" }],
+            "first_started": "__UNIX_AGO_59d__",
+            "tags": ["billing"],
+            "filter_segment_ids": [21]
+          }
+        ]
+      }
+    }
+  ]
+}

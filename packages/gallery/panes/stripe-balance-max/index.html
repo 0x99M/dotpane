@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span>Stripe cash flow</span>
+    <span id="mode"></span>
+  </header>
+  <div class="top">
+    <div>
+      <p id="available" data-dash-private class="big">–</p>
+      <p id="pending" data-dash-private class="sub"></p>
+    </div>
+    <div class="next">
+      <p class="sub">Next payout</p>
+      <p id="next-amount" data-dash-private class="mid">–</p>
+      <p id="next-when" class="sub"></p>
+    </div>
+  </div>
+  <section class="chart">
+    <div class="row">
+      <span id="chart-title" class="sub">Net per day</span>
+      <span id="totals" data-dash-private class="sub"></span>
+    </div>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Net per day"
+    >
+      <g id="bar-g"></g>
+      <line id="zero" x1="0" x2="600" y1="100" y2="100"></line>
+    </svg>
+    <div class="row axis"><span id="first-day"></span><span>Today</span></div>
+  </section>
+  <div class="bottom">
+    <section>
+      <h3>Fees</h3>
+      <ul id="fees"></ul>
+    </section>
+    <section>
+      <h3>Payouts</h3>
+      <ul id="payouts"></ul>
+    </section>
+  </div>
+  <p id="note" class="note"></p>
+</div>

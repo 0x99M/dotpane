@@ -1,0 +1,14 @@
+{
+  "name": "WaniKani queue",
+  "description": "Your WaniKani lessons and reviews waiting now, when the next reviews arrive, and how many come in the next 24 hours.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "WANIKANI_TOKEN": {
+      "label": "WaniKani API token (read-only is enough)",
+      "hosts": ["api.wanikani.com"],
+      "required": true
+    }
+  },
+  "network": ["api.wanikani.com"]
+}

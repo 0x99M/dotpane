@@ -1,0 +1,20 @@
+{
+  "order": 1320,
+  "summary": "Your Datadog monitors counted by state, with Alert, Warn and No Data monitors listed first.",
+  "tags": ["datadog", "monitoring", "alerts", "observability", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane runs Datadog's monitor search on your site's API host, with your API key and application key as two placeholders."
+    },
+    {
+      "head": "Count.",
+      "text": "Chips count the monitors in each state: Alert, Warn, No Data and OK. The header says how many need attention."
+    },
+    {
+      "head": "List.",
+      "text": "Monitors in trouble come first, then the rest, each with its type, first tags and when it last triggered. Pick your Datadog site in settings."
+    }
+  ]
+}

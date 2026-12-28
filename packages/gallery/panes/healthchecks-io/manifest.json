@@ -1,0 +1,13 @@
+{
+  "name": "Healthchecks.io checks",
+  "description": "The cron jobs and heartbeats you watch with Healthchecks.io: which are down, late, up, new or paused, when each last pinged and on what schedule.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "HC_KEY": {
+      "label": "Healthchecks.io project API key (read-only is enough)",
+      "hosts": ["healthchecks.io"],
+      "required": true
+    }
+  },
+  "network": ["healthchecks.io"]
+}

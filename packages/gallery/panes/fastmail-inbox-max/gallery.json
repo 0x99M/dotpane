@@ -1,0 +1,22 @@
+{
+  "order": 1519,
+  "plan": "max",
+  "extends": "fastmail-inbox",
+  "summary": "Fastmail mailboxes with unread counts, a flagged view, and mark-read and flag buttons.",
+  "tags": ["fastmail", "email", "inbox", "jmap", "productivity", "triage"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one JMAP request with your Fastmail token reads every mailbox's unread count, the flagged total and the 25 newest messages of the open view."
+    },
+    {
+      "head": "Switch.",
+      "text": "Click a mailbox on the left, or Flagged for everything you flagged in any folder. Choose which mailboxes are listed in settings."
+    },
+    {
+      "head": "Act.",
+      "text": "Read marks one message read, Mark all read does the whole list, and the star flags or unflags. Each sends JMAP's Email/set and reads the view again."
+    }
+  ]
+}

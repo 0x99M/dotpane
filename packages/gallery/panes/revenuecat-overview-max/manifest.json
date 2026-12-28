@@ -1,0 +1,59 @@
+{
+  "name": "RevenueCat charts",
+  "description": "Up to three RevenueCat projects side by side: MRR, subscriptions, trials and 28-day revenue for each and in total, with a chart of MRR, revenue, subscriptions or trials over 30 days, 90 days or 12 months.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "projectId": {
+      "type": "string",
+      "label": "Project ID (in the project's settings, like proj1ab2c3d4)",
+      "default": ""
+    },
+    "projectName": { "type": "string", "label": "Its name in the pane (optional)", "default": "" },
+    "projectId2": {
+      "type": "string",
+      "label": "Second project ID (needs the second key)",
+      "default": ""
+    },
+    "projectName2": { "type": "string", "label": "Second project's name", "default": "" },
+    "projectId3": {
+      "type": "string",
+      "label": "Third project ID (needs the third key)",
+      "default": ""
+    },
+    "projectName3": { "type": "string", "label": "Third project's name", "default": "" },
+    "chart": {
+      "type": "select",
+      "label": "Chart",
+      "options": ["MRR", "Revenue", "Active subscriptions", "Active trials"],
+      "default": "MRR"
+    },
+    "range": {
+      "type": "select",
+      "label": "Chart range",
+      "options": ["30 days", "90 days", "12 months"],
+      "default": "90 days"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": ["USD", "EUR", "GBP", "AUD", "CAD", "JPY", "BRL", "SEK", "CHF"],
+      "default": "USD"
+    }
+  },
+  "secrets": {
+    "REVENUECAT_KEY": {
+      "label": "RevenueCat v2 secret key with Charts & Metrics read access",
+      "hosts": ["api.revenuecat.com"],
+      "required": true
+    },
+    "REVENUECAT_KEY_2": {
+      "label": "Second project's v2 secret key (optional)",
+      "hosts": ["api.revenuecat.com"]
+    },
+    "REVENUECAT_KEY_3": {
+      "label": "Third project's v2 secret key (optional)",
+      "hosts": ["api.revenuecat.com"]
+    }
+  },
+  "network": ["api.revenuecat.com"]
+}

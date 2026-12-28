@@ -1,0 +1,21 @@
+{
+  "order": 4508,
+  "plan": "pro",
+  "summary": "Departures from a Dutch railway station: time, delay, track changes and cancellations.",
+  "tags": ["transit", "netherlands", "ns", "trains", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks the NS Reisinformatie API for the departures at your station, with your free key added by the server as a header."
+    },
+    {
+      "head": "Show.",
+      "text": "Each train shows its planned time and delay, type (Intercity or Sprinter), destination, the first stops and its track."
+    },
+    {
+      "head": "Mark.",
+      "text": "A changed track is highlighted, a cancelled train is struck through, and NS travel notices appear under the destination."
+    }
+  ]
+}

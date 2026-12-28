@@ -1,0 +1,26 @@
+{
+  "order": 4307,
+  "plan": "max",
+  "extends": "pubmed-search",
+  "summary": "Several PubMed searches with new-since-last-look marks, type filters, abstracts and a saved list.",
+  "tags": ["science", "research", "pubmed", "medicine", "biology", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Once an hour the pane runs each search on PubMed through NCBI's free E-utilities, newest first, then fetches all the summaries in one call. Calls go one at a time, inside NCBI's limit of 3 a second."
+    },
+    {
+      "head": "Spot new.",
+      "text": "Records you have not seen yet get a New mark and each tab counts them. Mark seen clears the marks for that search; what you have seen is kept in the pane's storage."
+    },
+    {
+      "head": "Filter.",
+      "text": "Chips keep only reviews, clinical trials or records with free full text in PubMed Central."
+    },
+    {
+      "head": "Read.",
+      "text": "Open a record to read its abstract in place (one call, on demand), save it to the Saved tab or open it on PubMed."
+    }
+  ]
+}

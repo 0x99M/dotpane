@@ -1,0 +1,21 @@
+{
+  "order": 1506,
+  "plan": "pro",
+  "summary": "Your open Shortcut stories, in progress first, with type, state, estimate and deadline.",
+  "tags": ["shortcut", "stories", "tasks", "productivity", "project-management"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Who.",
+      "text": "The pane asks Shortcut's REST API who owns the token once, and reads the workflow state names once an hour."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it searches for the stories you own in a started or unstarted state, with your token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "In progress comes first, then to do. Each story shows its type, state, estimate and deadline, red when it has passed."
+    }
+  ]
+}

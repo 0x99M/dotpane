@@ -1,0 +1,351 @@
+{
+  "responses": [
+    {
+      "match": ["console.neon.tech/api/v2/users/me/organizations"],
+      "json": {
+        "organizations": [
+          {
+            "id": "org-morning-bread-81040908",
+            "name": "Acme",
+            "handle": "acme-org-morning-bread-81040908",
+            "plan": "launch_v3",
+            "created_at": "__AGO_500d__",
+            "managed_by": "console",
+            "updated_at": "__AGO_30d__",
+            "allow_hipaa_projects": false,
+            "require_mfa": false
+          }
+        ]
+      }
+    },
+    {
+      "match": ["console.neon.tech/api/v2/projects?limit=100", "org_id=org-morning-bread-81040908"],
+      "json": {
+        "projects": [
+          {
+            "id": "shiny-wind-028834",
+            "platform_id": "aws",
+            "region_id": "aws-eu-central-1",
+            "name": "shop",
+            "provisioner": "k8s-neonvm",
+            "default_endpoint_settings": {
+              "autoscaling_limit_min_cu": 0.25,
+              "autoscaling_limit_max_cu": 2,
+              "suspend_timeout_seconds": 0
+            },
+            "settings": {
+              "allowed_ips": {
+                "ips": [],
+                "protected_branches_only": false
+              },
+              "enable_logical_replication": false
+            },
+            "pg_version": 17,
+            "proxy_host": "eu-central-1.aws.neon.tech",
+            "branch_logical_size_limit": 0,
+            "branch_logical_size_limit_bytes": -1,
+            "store_passwords": true,
+            "active_time": 1306800,
+            "cpu_used_sec": 322056,
+            "creation_source": "console",
+            "created_at": "__AGO_300d__",
+            "updated_at": "__AGO_2d__",
+            "synthetic_storage_size": 2415919104,
+            "quota_reset_at": "__IN_14d__",
+            "owner_id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+            "compute_last_active_at": "__AGO_5m__",
+            "org_id": "org-morning-bread-81040908",
+            "history_retention_seconds": 86400
+          },
+          {
+            "id": "quiet-sun-552190",
+            "platform_id": "aws",
+            "region_id": "aws-us-east-2",
+            "name": "analytics",
+            "provisioner": "k8s-neonvm",
+            "default_endpoint_settings": {
+              "autoscaling_limit_min_cu": 0.25,
+              "autoscaling_limit_max_cu": 1,
+              "suspend_timeout_seconds": 300
+            },
+            "settings": {
+              "allowed_ips": {
+                "ips": [],
+                "protected_branches_only": false
+              },
+              "enable_logical_replication": false
+            },
+            "pg_version": 16,
+            "proxy_host": "us-east-2.aws.neon.tech",
+            "branch_logical_size_limit": 0,
+            "branch_logical_size_limit_bytes": -1,
+            "store_passwords": true,
+            "active_time": 20400,
+            "cpu_used_sec": 5110,
+            "creation_source": "console",
+            "created_at": "__AGO_120d__",
+            "updated_at": "__AGO_20d__",
+            "synthetic_storage_size": 104857600,
+            "quota_reset_at": "__IN_14d__",
+            "owner_id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+            "compute_last_active_at": "__AGO_3d__",
+            "org_id": "org-morning-bread-81040908",
+            "history_retention_seconds": 86400
+          }
+        ],
+        "unavailable_project_ids": [],
+        "pagination": {
+          "cursor": "quiet-sun-552190"
+        },
+        "applications": {},
+        "integrations": {}
+      }
+    },
+    {
+      "match": ["console.neon.tech/api/v2/projects/shiny-wind-028834/branches"],
+      "json": {
+        "branches": [
+          {
+            "id": "br-aged-salad-637688",
+            "project_id": "shiny-wind-028834",
+            "name": "main",
+            "current_state": "ready",
+            "state_changed_at": "__AGO_300d__",
+            "logical_size": 1893728256,
+            "creation_source": "console",
+            "primary": true,
+            "default": true,
+            "protected": true,
+            "cpu_used_sec": 301220,
+            "compute_time_seconds": 301220,
+            "active_time_seconds": 1209600,
+            "written_data_bytes": 7340032000,
+            "data_transfer_bytes": 2147483648,
+            "created_at": "__AGO_300d__",
+            "updated_at": "__AGO_5m__",
+            "init_source": "parent-data"
+          },
+          {
+            "id": "br-sweet-breeze-497520",
+            "project_id": "shiny-wind-028834",
+            "parent_id": "br-aged-salad-637688",
+            "parent_lsn": "0/1DE2850",
+            "name": "preview/checkout-redesign",
+            "current_state": "ready",
+            "state_changed_at": "__AGO_2d__",
+            "logical_size": 1610612736,
+            "creation_source": "vercel",
+            "primary": false,
+            "default": false,
+            "protected": false,
+            "cpu_used_sec": 18000,
+            "compute_time_seconds": 18000,
+            "active_time_seconds": 86400,
+            "written_data_bytes": 52428800,
+            "data_transfer_bytes": 10485760,
+            "created_at": "__AGO_2d__",
+            "updated_at": "__AGO_2d__",
+            "expires_at": "__IN_5d__",
+            "init_source": "parent-data"
+          },
+          {
+            "id": "br-cold-river-112233",
+            "project_id": "shiny-wind-028834",
+            "parent_id": "br-aged-salad-637688",
+            "parent_lsn": "0/1A00000",
+            "name": "dev",
+            "current_state": "ready",
+            "state_changed_at": "__AGO_30d__",
+            "logical_size": 1543503872,
+            "creation_source": "console",
+            "primary": false,
+            "default": false,
+            "protected": false,
+            "cpu_used_sec": 2836,
+            "compute_time_seconds": 2836,
+            "active_time_seconds": 10800,
+            "written_data_bytes": 15728640,
+            "data_transfer_bytes": 1048576,
+            "created_at": "__AGO_60d__",
+            "updated_at": "__AGO_6d__",
+            "init_source": "parent-data"
+          }
+        ],
+        "annotations": {},
+        "pagination": {
+          "sort_by": "updated_at",
+          "sort_order": "desc"
+        }
+      }
+    },
+    {
+      "match": ["console.neon.tech/api/v2/projects/shiny-wind-028834/endpoints"],
+      "json": {
+        "endpoints": [
+          {
+            "host": "ep-cool-darkness-123456.eu-central-1.aws.neon.tech",
+            "id": "ep-cool-darkness-123456",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-aged-salad-637688",
+            "autoscaling_limit_min_cu": 0.25,
+            "autoscaling_limit_max_cu": 2,
+            "region_id": "aws-eu-central-1",
+            "type": "read_write",
+            "current_state": "active",
+            "settings": {
+              "pg_settings": {}
+            },
+            "pooler_enabled": true,
+            "pooler_mode": "transaction",
+            "disabled": false,
+            "passwordless_access": true,
+            "last_active": "__AGO_5m__",
+            "creation_source": "console",
+            "created_at": "__AGO_300d__",
+            "updated_at": "__AGO_5m__",
+            "started_at": "__AGO_7h__",
+            "proxy_host": "eu-central-1.aws.neon.tech",
+            "suspend_timeout_seconds": 0,
+            "provisioner": "k8s-neonvm"
+          },
+          {
+            "host": "ep-steep-wave-654321.eu-central-1.aws.neon.tech",
+            "id": "ep-steep-wave-654321",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-sweet-breeze-497520",
+            "autoscaling_limit_min_cu": 0.25,
+            "autoscaling_limit_max_cu": 0.5,
+            "region_id": "aws-eu-central-1",
+            "type": "read_write",
+            "current_state": "idle",
+            "settings": {
+              "pg_settings": {}
+            },
+            "pooler_enabled": false,
+            "pooler_mode": "transaction",
+            "disabled": false,
+            "passwordless_access": true,
+            "last_active": "__AGO_3h__",
+            "creation_source": "vercel",
+            "created_at": "__AGO_2d__",
+            "updated_at": "__AGO_3h__",
+            "suspended_at": "__AGO_3h__",
+            "proxy_host": "eu-central-1.aws.neon.tech",
+            "suspend_timeout_seconds": 300,
+            "provisioner": "k8s-neonvm"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["console.neon.tech/api/v2/projects/shiny-wind-028834/operations"],
+      "json": {
+        "operations": [
+          {
+            "id": "a07f8772-1877-4da9-a939-3a3ae62d1d8d",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-sweet-breeze-497520",
+            "endpoint_id": "ep-steep-wave-654321",
+            "action": "suspend_compute",
+            "status": "finished",
+            "failures_count": 0,
+            "created_at": "__AGO_3h__",
+            "updated_at": "__AGO_3h__",
+            "total_duration_ms": 182
+          },
+          {
+            "id": "d8ac46eb-a757-42b1-9907-f78322ee394e",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-sweet-breeze-497520",
+            "endpoint_id": "ep-steep-wave-654321",
+            "action": "start_compute",
+            "status": "finished",
+            "failures_count": 0,
+            "created_at": "__AGO_4h__",
+            "updated_at": "__AGO_4h__",
+            "total_duration_ms": 412
+          },
+          {
+            "id": "5e1f2a3b-4c5d-4e6f-8a7b-9c0d1e2f3a4b",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-aged-salad-637688",
+            "endpoint_id": "ep-cool-darkness-123456",
+            "action": "apply_config",
+            "status": "failed",
+            "error": "compute did not become ready in time",
+            "failures_count": 1,
+            "created_at": "__AGO_7h__",
+            "updated_at": "__AGO_7h__",
+            "total_duration_ms": 30012
+          },
+          {
+            "id": "0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d",
+            "project_id": "shiny-wind-028834",
+            "branch_id": "br-sweet-breeze-497520",
+            "action": "create_branch",
+            "status": "finished",
+            "failures_count": 0,
+            "created_at": "__AGO_2d__",
+            "updated_at": "__AGO_2d__",
+            "total_duration_ms": 1240
+          }
+        ],
+        "pagination": {
+          "cursor": "2026-11-14T08:00:00Z"
+        }
+      }
+    },
+    {
+      "match": ["console.neon.tech/api/v2/projects/shiny-wind-028834"],
+      "json": {
+        "project": {
+          "data_storage_bytes_hour": 9663676416000,
+          "data_transfer_bytes": 2158969408,
+          "written_data_bytes": 7408140640,
+          "compute_time_seconds": 322056,
+          "active_time_seconds": 1306800,
+          "cpu_used_sec": 322056,
+          "id": "shiny-wind-028834",
+          "platform_id": "aws",
+          "region_id": "aws-eu-central-1",
+          "name": "shop",
+          "provisioner": "k8s-neonvm",
+          "default_endpoint_settings": {
+            "autoscaling_limit_min_cu": 0.25,
+            "autoscaling_limit_max_cu": 2,
+            "suspend_timeout_seconds": 0
+          },
+          "settings": {
+            "allowed_ips": {
+              "ips": [],
+              "protected_branches_only": false
+            },
+            "enable_logical_replication": false
+          },
+          "pg_version": 17,
+          "proxy_host": "eu-central-1.aws.neon.tech",
+          "branch_logical_size_limit": 0,
+          "branch_logical_size_limit_bytes": -1,
+          "store_passwords": true,
+          "creation_source": "console",
+          "history_retention_seconds": 86400,
+          "created_at": "__AGO_300d__",
+          "updated_at": "__AGO_2d__",
+          "synthetic_storage_size": 2415919104,
+          "consumption_period_start": "__AGO_16d__",
+          "consumption_period_end": "__IN_14d__",
+          "quota_reset_at": "__IN_14d__",
+          "owner_id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+          "owner": {
+            "email": "owner@example.com",
+            "name": "Jane Example",
+            "branches_limit": 5000,
+            "subscription_type": "launch_v3"
+          },
+          "compute_last_active_at": "__AGO_5m__",
+          "org_id": "org-morning-bread-81040908"
+        }
+      }
+    }
+  ]
+}

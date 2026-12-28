@@ -1,0 +1,26 @@
+{
+  "order": 2109,
+  "plan": "max",
+  "extends": "eth-wallet",
+  "summary": "Several Ethereum wallets with a dollar total, activity, ERC-20 tokens and gas prices.",
+  "tags": ["ethereum", "crypto", "wallet", "etherscan", "tokens", "gas"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Balances.",
+      "text": "Every 10 minutes one Etherscan call reads the ETH balance of all your addresses, a second the gas oracle and a third the chosen wallet's newest transactions."
+    },
+    {
+      "head": "Tokens.",
+      "text": "Every 3 hours, or when you pick another wallet, its recent ERC-20 transfers show which tokens it holds, and up to six token balances are read and kept in pane storage."
+    },
+    {
+      "head": "Pace.",
+      "text": "Calls go out at most three per second, inside Etherscan's free limit; the ETH price in dollars is asked once an hour."
+    },
+    {
+      "head": "Tabs.",
+      "text": "Wallets with their share of the total, Activity with ETH or token transfers, Tokens, and Gas with the safe, normal and fast prices and how full recent blocks were."
+    }
+  ]
+}

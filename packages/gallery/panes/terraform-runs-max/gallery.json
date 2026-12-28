@@ -1,0 +1,23 @@
+{
+  "order": 3417,
+  "plan": "max",
+  "extends": "terraform-runs",
+  "summary": "Every HCP Terraform workspace with its current run, run history with planned changes, and Apply or Discard.",
+  "note": "Apply and Discard need a user or team token; an organization token can only read.",
+  "tags": ["terraform", "hcp", "infrastructure", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the workspaces of your organization with their current runs, and the last 20 runs of the workspace you pick."
+    },
+    {
+      "head": "Chart.",
+      "text": "Stacked bars show what each run's plan would add (lime), change (dark) and destroy (red). The list gives status, planned changes and what started each run."
+    },
+    {
+      "head": "Act.",
+      "text": "When the latest run waits for confirmation, apply or discard it with two clicks. This needs a user or team token that may apply runs."
+    }
+  ]
+}

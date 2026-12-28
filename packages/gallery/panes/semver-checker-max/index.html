@@ -1,0 +1,108 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="match">Match</button>
+      <button type="button" role="tab" data-tab="bump">Bump</button>
+      <button type="button" role="tab" data-tab="compare">Compare</button>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </header>
+
+  <section data-panel="match" class="panel">
+    <div class="row">
+      <input
+        id="range"
+        class="mono grow"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Range"
+        placeholder="Range, like ^2.1.0"
+      />
+      <label class="check"><input id="pre" type="checkbox" /> Prereleases</label>
+      <select id="order" aria-label="Order">
+        <option value="desc">Newest first</option>
+        <option value="asc">Oldest first</option>
+      </select>
+    </div>
+    <div id="explain" class="explain"></div>
+    <div class="split">
+      <textarea
+        id="versions"
+        class="mono"
+        spellcheck="false"
+        aria-label="Versions, one per line"
+        placeholder="Versions, one per line or separated by spaces"
+      ></textarea>
+      <ul id="list" class="list" aria-label="Versions sorted"></ul>
+    </div>
+    <div class="row">
+      <span id="best" class="best"></span>
+      <button id="copy-matches" type="button" class="quiet">Copy matches</button>
+    </div>
+  </section>
+
+  <section data-panel="bump" class="panel">
+    <div class="row">
+      <input
+        id="bump-version"
+        class="mono grow"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Version to bump"
+        placeholder="Version, like 1.4.2"
+      />
+      <input
+        id="preid"
+        class="mono preid"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Prerelease id"
+        placeholder="preid: beta"
+      />
+    </div>
+    <table class="bumps">
+      <thead>
+        <tr>
+          <th scope="col">Bump</th>
+          <th scope="col">Result</th>
+          <th scope="col">Command</th>
+        </tr>
+      </thead>
+      <tbody id="bumps"></tbody>
+    </table>
+  </section>
+
+  <section data-panel="compare" class="panel">
+    <div class="row">
+      <input
+        id="a"
+        class="mono grow"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Version A"
+        placeholder="A"
+      />
+      <button id="swap" type="button" class="quiet" aria-label="Swap A and B">⇄</button>
+      <input
+        id="b"
+        class="mono grow"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Version B"
+        placeholder="B"
+      />
+    </div>
+    <p id="order-result" class="big"></p>
+    <table class="parts">
+      <thead>
+        <tr>
+          <th scope="col">Part</th>
+          <th scope="col">A</th>
+          <th scope="col">B</th>
+        </tr>
+      </thead>
+      <tbody id="parts"></tbody>
+    </table>
+    <p id="rule" class="rule"></p>
+  </section>
+</div>

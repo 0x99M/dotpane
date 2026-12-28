@@ -1,0 +1,22 @@
+{
+  "order": 3017,
+  "plan": "max",
+  "extends": "sonarcloud-quality",
+  "summary": "Several SonarCloud projects' gates and measures, with a history chart for the one you pick.",
+  "tags": ["sonarcloud", "code-quality", "testing", "devops", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks SonarQube Cloud for the gate and main measures of each project in its settings, up to five: one call each, with your token as a placeholder."
+    },
+    {
+      "head": "Compare.",
+      "text": "A table shows each project's gate, bugs, vulnerabilities, code smells, coverage and duplication. Failed gates come first."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a project to chart one measure over 30 days to a year from its analysis history: one more call. The change since the first analysis sits next to the title."
+    }
+  ]
+}

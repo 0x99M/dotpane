@@ -1,0 +1,22 @@
+{
+  "order": 3411,
+  "plan": "max",
+  "extends": "cloudflare-pages",
+  "summary": "Cloudflare Pages deployment history per project with build times, plus Retry and Roll back.",
+  "tags": ["cloudflare", "pages", "deploys", "hosting", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Pages projects and the last 20 deployments of the project you pick. Tabs switch between all, production and preview deployments."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show how long each finished deployment took, oldest on the left; failed ones are red and the latest is lime. The list gives commit, branch, environment and the current production one."
+    },
+    {
+      "head": "Act.",
+      "text": "Retry the latest deployment, or roll production back to the previous live one. Both ask for a second click first and need a token with Pages Edit."
+    }
+  ]
+}

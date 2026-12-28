@@ -1,0 +1,47 @@
+<div class="pane">
+  <header>
+    <dl class="stats">
+      <div>
+        <dt>Streak</dt>
+        <dd id="streak">0</dd>
+      </div>
+      <div>
+        <dt>Longest</dt>
+        <dd id="best">0</dd>
+      </div>
+      <div>
+        <dt>Days written</dt>
+        <dd id="total">0</dd>
+      </div>
+    </dl>
+    <label class="hide" for="q">Search entries</label>
+    <input id="q" type="search" maxlength="40" placeholder="Search entries" />
+  </header>
+  <div class="body">
+    <section class="cal-box">
+      <div class="calnav">
+        <button type="button" id="prev" aria-label="Last month">‹</button>
+        <strong id="mname"></strong>
+        <button type="button" id="next" aria-label="Next month">›</button>
+      </div>
+      <div class="cal" id="cal" role="group" aria-label="Days"></div>
+    </section>
+    <section id="entry" class="entry">
+      <h2 id="dname"></h2>
+      <p class="prompt">
+        <span id="prompt"></span>
+        <button type="button" id="another">Another</button>
+      </p>
+      <ol>
+        <li><input id="l0" data-dash-private maxlength="100" aria-label="First line" /></li>
+        <li><input id="l1" data-dash-private maxlength="100" aria-label="Second line" /></li>
+        <li><input id="l2" data-dash-private maxlength="100" aria-label="Third line" /></li>
+      </ol>
+      <button type="button" id="back" hidden>Back to today</button>
+    </section>
+    <section id="results" class="results" hidden>
+      <h2 id="rcount"></h2>
+      <ul id="rlist"></ul>
+    </section>
+  </div>
+</div>

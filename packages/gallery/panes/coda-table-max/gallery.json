@@ -1,0 +1,27 @@
+{
+  "order": 1503,
+  "plan": "max",
+  "extends": "coda-table",
+  "summary": "Filter, sort and edit a Coda table's cells, and add rows, without opening the doc.",
+  "note": "Coda is becoming Superhuman Docs. If coda.io starts redirecting, this pane stops working until it is updated.",
+  "tags": ["coda", "tables", "docs", "productivity", "editing"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 5 minutes the pane reads up to 100 rows of the table with your Coda token. The column list, with each column's type and whether it is a formula, is read once an hour."
+    },
+    {
+      "head": "Find.",
+      "text": "Type to filter rows, in every column or one you pick. Click a column heading to sort by it; click again to reverse."
+    },
+    {
+      "head": "Edit.",
+      "text": "Click a cell, type, press Enter: the pane sends Coda's update row request. Checkboxes flip with one click. Formula columns stay read-only."
+    },
+    {
+      "head": "Add.",
+      "text": "Add row opens a short form for the first editable columns. Coda applies writes within a few seconds, so the pane reads the table again shortly after."
+    }
+  ]
+}

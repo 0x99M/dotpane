@@ -1,0 +1,14 @@
+{
+  "name": "Decision wheel",
+  "description": "Spin a wheel of your options and let it choose. Set the options in the pane's settings.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "title": { "type": "string", "label": "Question", "default": "What's for lunch?" },
+    "options": {
+      "type": "string[]",
+      "label": "Options",
+      "default": ["Pizza", "Sushi", "Tacos", "Salad", "Curry", "Burgers"]
+    }
+  },
+  "network": []
+}

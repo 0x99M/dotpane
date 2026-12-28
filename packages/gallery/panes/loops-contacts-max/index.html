@@ -1,0 +1,50 @@
+<div class="pane">
+  <header>
+    <span>Loops audience</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Sends · 5 campaigns</span
+      ><span id="sends" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Open rate</span><span id="open" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Click rate</span><span id="click" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Unsubscribes</span
+      ><span id="unsubs" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Contacts" aria-selected="true">Contacts</button>
+    <button type="button" role="tab" id="tab-Add" aria-selected="false">Add</button>
+    <button type="button" role="tab" id="tab-Lists" aria-selected="false">Lists</button>
+    <button type="button" role="tab" id="tab-Campaigns" aria-selected="false">Campaigns</button>
+  </div>
+  <form id="find" class="find">
+    <input
+      id="email"
+      data-dash-private
+      type="email"
+      placeholder="name@example.com"
+      aria-label="Email to look up"
+    />
+    <button type="submit" class="act primary">Look up</button>
+  </form>
+  <form id="add" class="add view" hidden>
+    <label>Email <input id="add-email" data-dash-private type="email" required /></label>
+    <label>First name <input id="add-first" data-dash-private type="text" /></label>
+    <label>Last name <input id="add-last" data-dash-private type="text" /></label>
+    <label>User group <input id="add-group" data-dash-private type="text" /></label>
+    <fieldset id="add-lists" class="checks">
+      <legend>Mailing lists</legend>
+    </fieldset>
+    <button type="submit" class="act primary">Add contact</button>
+  </form>
+  <ul id="list" class="list view" data-dash-private></ul>
+  <p id="note" class="note" data-dash-private>Loading…</p>
+</div>

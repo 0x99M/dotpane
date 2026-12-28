@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span class="title">Code quality trends</span>
+    <span id="summary"></span>
+  </header>
+  <div class="table">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Project</th>
+          <th scope="col">Gate</th>
+          <th scope="col" title="Bugs">Bugs</th>
+          <th scope="col" title="Vulnerabilities">Vuln.</th>
+          <th scope="col" title="Code smells">Smells</th>
+          <th scope="col" title="Coverage">Cov.</th>
+          <th scope="col" title="Duplication">Dup.</th>
+        </tr>
+      </thead>
+      <tbody id="rows" data-dash-private></tbody>
+    </table>
+  </div>
+  <section class="trend">
+    <p class="head">
+      <strong id="pick" data-dash-private>–</strong> <span id="metric"></span>
+      <span id="delta" data-dash-private class="delta"></span>
+    </p>
+    <div class="chart">
+      <div class="axis" aria-hidden="true">
+        <span id="y-high" data-dash-private></span><span id="y-low" data-dash-private></span>
+      </div>
+      <svg
+        id="chart"
+        data-dash-private
+        viewBox="0 0 300 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="History not loaded yet"
+      >
+        <path id="area" class="area" d=""></path>
+        <polyline id="line" class="line" points=""></polyline>
+      </svg>
+    </div>
+    <p id="range" class="range"></p>
+  </section>
+  <p id="note" role="status"></p>
+</div>

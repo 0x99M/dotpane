@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <span>Kit · last 30 days</span>
+    <span id="updated"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Subscribers</span
+      ><span id="total" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">New</span><span id="new" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Cancelled</span><span id="left" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Growth</span><span id="rate" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-growth" aria-selected="true">Growth</button>
+    <button type="button" role="tab" id="tab-broadcasts" aria-selected="false">Broadcasts</button>
+    <button type="button" role="tab" id="tab-tags" aria-selected="false">Tags</button>
+  </div>
+  <div id="view-growth" class="view" role="tabpanel" aria-labelledby="tab-growth">
+    <svg
+      id="chart"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Loading"
+    ></svg>
+  </div>
+  <div id="view-broadcasts" class="view" role="tabpanel" aria-labelledby="tab-broadcasts" hidden>
+    <ol id="broadcasts" class="list"></ol>
+  </div>
+  <div id="view-tags" class="view" role="tabpanel" aria-labelledby="tab-tags" hidden>
+    <ol id="tags" class="bars list"></ol>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

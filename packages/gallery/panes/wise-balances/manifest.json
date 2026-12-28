@@ -1,0 +1,26 @@
+{
+  "name": "Wise balances",
+  "description": "Your Wise balances in every currency, including jars, with any amount reserved for pending payments. Uses a read-only Wise personal API token from your own account.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "props": {
+    "profile": {
+      "type": "select",
+      "label": "Profile",
+      "options": ["Personal", "Business"],
+      "default": "Personal"
+    },
+    "currency": {
+      "type": "string",
+      "label": "Headline currency, such as EUR (empty: the largest balance)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "WISE_TOKEN": {
+      "label": "Wise personal API token (read only)",
+      "hosts": ["api.transferwise.com"],
+      "required": true
+    }
+  },
+  "network": ["api.transferwise.com"]
+}

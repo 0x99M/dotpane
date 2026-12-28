@@ -1,0 +1,38 @@
+{
+  "name": "Fuel price board",
+  "description": "Every petrol station near a place in Germany with its E5, E10 and diesel prices side by side, the cheapest for each fuel, and a chart of the lowest nearby price that the pane records while it is open, for up to a week. Tankerkönig (MTS-K) with your own free API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "Berlin Mitte" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 52.521,
+      "min": 47,
+      "max": 55.1
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": 13.438,
+      "min": 5.8,
+      "max": 15.1
+    },
+    "radius": {
+      "type": "number",
+      "label": "Radius in km (up to 25)",
+      "default": 5,
+      "min": 1,
+      "max": 25
+    }
+  },
+  "secrets": {
+    "TANKERKOENIG_API_KEY": {
+      "label": "Tankerkönig API key (free at creativecommons.tankerkoenig.de)",
+      "hosts": ["creativecommons.tankerkoenig.de"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["creativecommons.tankerkoenig.de"]
+}

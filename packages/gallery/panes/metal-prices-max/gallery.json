@@ -1,0 +1,27 @@
+{
+  "order": 4803,
+  "plan": "max",
+  "extends": "metal-prices",
+  "summary": "Metal prices with day change, a history chart, ratios against their year and a holdings value calculator.",
+  "note": "History needs a free gold-api.com key; without one, the chart is built from the pane’s own daily readings.",
+  "tags": ["metals", "gold", "silver", "prices", "markets", "chart", "portfolio", "money"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Prices.",
+      "text": "Every 15 minutes the pane asks gold-api.com for the four spot prices in your currency (free, no key). Each shows its change from the previous day's average and where it sits in its 1-year range."
+    },
+    {
+      "head": "History.",
+      "text": "With a free gold-api.com key in settings, a year of daily averages is read twice a day, 4 calls each time, within the free plan's 10 history calls an hour. Without one, the pane keeps its own point a day and the chart grows."
+    },
+    {
+      "head": "Ratios.",
+      "text": "Gold/silver, gold/platinum and platinum/palladium are shown now and against their low, average and high, and the chart can draw the gold/silver ratio over time."
+    },
+    {
+      "head": "Holdings.",
+      "text": "Add what you hold in troy ounces, grams or kilograms, and what you paid if you like. The pane values it at spot and shows the gain; the list stays in dash.storage."
+    }
+  ]
+}

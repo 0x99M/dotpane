@@ -1,0 +1,33 @@
+{
+  "name": "World clocks",
+  "description": "Several cities at once, each with its time, date, offset from yours and whether it is day or night there.",
+  "size": { "default": [6, 4], "min": [4, 3] },
+  "props": {
+    "zones": {
+      "type": "string[]",
+      "label": "Time zones, such as Europe/London (one per line)",
+      "default": [
+        "America/Los_Angeles",
+        "America/New_York",
+        "Europe/London",
+        "Asia/Dubai",
+        "Asia/Tokyo"
+      ]
+    },
+    "workStart": {
+      "type": "number",
+      "label": "Working day starts (hour)",
+      "default": 9,
+      "min": 0,
+      "max": 23
+    },
+    "workEnd": {
+      "type": "number",
+      "label": "Working day ends (hour)",
+      "default": 17,
+      "min": 1,
+      "max": 24
+    },
+    "seconds": { "type": "boolean", "label": "Show seconds", "default": false }
+  }
+}

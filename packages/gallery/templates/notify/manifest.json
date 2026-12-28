@@ -1,0 +1,50 @@
+{
+  "name": "Price alert",
+  "description": "Watches a price and tells your own ntfy, Slack or Discord when it drops below your limit.",
+  "size": {
+    "default": [3, 2],
+    "min": [2, 2]
+  },
+  "props": {
+    "coin": {
+      "type": "string",
+      "label": "CoinGecko coin id",
+      "default": "bitcoin"
+    },
+    "below": {
+      "type": "number",
+      "label": "Tell me when it drops below (USD)",
+      "default": 50000,
+      "min": 0
+    },
+    "channel": {
+      "type": "select",
+      "label": "Send to",
+      "options": ["ntfy", "Slack", "Discord"],
+      "default": "ntfy"
+    },
+    "to": {
+      "type": "string",
+      "label": "Slack or Discord channel id (not for ntfy)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NTFY_TOPIC": {
+      "label": "Your ntfy topic (for ntfy)",
+      "hosts": ["ntfy.sh"],
+      "required": false
+    },
+    "SLACK_TOKEN": {
+      "label": "Slack bot token, xoxb-… (for Slack)",
+      "hosts": ["slack.com"],
+      "required": false
+    },
+    "DISCORD_TOKEN": {
+      "label": "Discord bot token (for Discord)",
+      "hosts": ["discord.com"],
+      "required": false
+    }
+  },
+  "network": ["api.coingecko.com", "ntfy.sh", "slack.com", "discord.com"]
+}

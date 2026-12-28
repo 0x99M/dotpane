@@ -1,0 +1,608 @@
+{
+  "responses": [
+    {
+      "match": ["api.bugsnag.com/user/organizations"],
+      "json": [
+        {
+          "id": "515fb9337c1074f6fd000007",
+          "name": "Acme Co.",
+          "slug": "acme-co",
+          "creator": {
+            "email": "emily@example.com",
+            "id": "58c9b9b09ef17217f1fb8b30",
+            "name": "Emily Example"
+          },
+          "collaborators_url": "https://api.bugsnag.com/organizations/515fb9337c1074f6fd000007/collaborators",
+          "projects_url": "https://api.bugsnag.com/organizations/515fb9337c1074f6fd000007/projects",
+          "created_at": "2017-04-24T22:17:13Z",
+          "updated_at": "2017-04-24T22:17:13Z",
+          "auto_upgrade": true,
+          "managed_by_platform_services": false
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/organizations/515fb9337c1074f6fd000007/projects"],
+      "json": [
+        {
+          "id": "515fb9337c1074f6fd000003",
+          "organization_id": "515fb9337c1074f6fd000007",
+          "slug": "storefront-web",
+          "name": "Storefront web",
+          "type": "react",
+          "language": "javascript",
+          "release_stages": ["staging", "production"],
+          "created_at": "2023-03-02T05:55:55.555Z",
+          "updated_at": "2025-03-03T05:55:55.555Z",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003",
+          "html_url": "https://app.bugsnag.com/acme-co/storefront-web",
+          "errors_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors",
+          "events_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/events",
+          "open_error_count": 4,
+          "for_review_error_count": 1,
+          "collaborators_count": 15,
+          "teams_count": 3,
+          "stability_target_type": "session",
+          "target_stability": {
+            "value": 0.995,
+            "updated_at": "2025-03-02T05:55:55.555Z"
+          },
+          "critical_stability": {
+            "value": 0.98,
+            "updated_at": "2025-03-02T05:55:55.555Z"
+          }
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors?"],
+      "headers": {
+        "x-total-count": "4"
+      },
+      "json": [
+        {
+          "id": "65a1f0c27c1074f6fd000101",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000101",
+          "project_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003",
+          "error_class": "TypeError",
+          "message": "Cannot read properties of null (reading 'price')",
+          "context": "/checkout",
+          "severity": "error",
+          "original_severity": "error",
+          "overridden_severity": null,
+          "events": 412,
+          "unthrottled_occurrence_count": 412,
+          "users": 138,
+          "first_seen": "__AGO_3d__",
+          "last_seen": "__AGO_4m__",
+          "first_seen_unfiltered": "__AGO_3d__",
+          "last_seen_unfiltered": "__AGO_4m__",
+          "status": "open",
+          "comment_count": 2,
+          "release_stages": ["production"],
+          "grouping_reason": "frame-inner",
+          "discarded": false,
+          "trend": [
+            ["2025-03-01T00:00:00.000Z", 3],
+            ["2025-03-02T00:00:00.000Z", 5],
+            ["2025-03-03T00:00:00.000Z", 9],
+            ["2025-03-04T00:00:00.000Z", 4],
+            ["2025-03-05T00:00:00.000Z", 7],
+            ["2025-03-06T00:00:00.000Z", 12],
+            ["2025-03-07T00:00:00.000Z", 6],
+            ["2025-03-08T00:00:00.000Z", 2],
+            ["2025-03-09T00:00:00.000Z", 3],
+            ["2025-03-10T00:00:00.000Z", 5],
+            ["2025-03-11T00:00:00.000Z", 9],
+            ["2025-03-12T00:00:00.000Z", 4],
+            ["2025-03-13T00:00:00.000Z", 7],
+            ["2025-03-14T00:00:00.000Z", 12]
+          ]
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000102",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000102",
+          "error_class": "ChunkLoadError",
+          "message": "Loading chunk 412 failed.",
+          "context": "/products/[slug]",
+          "severity": "warning",
+          "original_severity": "error",
+          "overridden_severity": "warning",
+          "events": 97,
+          "users": 64,
+          "first_seen": "__AGO_12d__",
+          "last_seen": "__AGO_38m__",
+          "status": "open",
+          "comment_count": 0,
+          "release_stages": ["production", "staging"],
+          "grouping_reason": "frame-code",
+          "discarded": false,
+          "trend": [
+            ["2025-03-01T00:00:00.000Z", 1],
+            ["2025-03-02T00:00:00.000Z", 2],
+            ["2025-03-03T00:00:00.000Z", 1],
+            ["2025-03-04T00:00:00.000Z", 0],
+            ["2025-03-05T00:00:00.000Z", 3],
+            ["2025-03-06T00:00:00.000Z", 4],
+            ["2025-03-07T00:00:00.000Z", 8],
+            ["2025-03-08T00:00:00.000Z", 6],
+            ["2025-03-09T00:00:00.000Z", 1],
+            ["2025-03-10T00:00:00.000Z", 2],
+            ["2025-03-11T00:00:00.000Z", 1],
+            ["2025-03-12T00:00:00.000Z", 0],
+            ["2025-03-13T00:00:00.000Z", 3],
+            ["2025-03-14T00:00:00.000Z", 4]
+          ]
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000103",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000103",
+          "error_class": "AbortError",
+          "message": "The user aborted a request.",
+          "context": "/search",
+          "severity": "info",
+          "original_severity": "info",
+          "overridden_severity": null,
+          "events": 23,
+          "users": 19,
+          "first_seen": "__AGO_20d__",
+          "last_seen": "__AGO_5h__",
+          "status": "open",
+          "comment_count": 0,
+          "release_stages": ["production"],
+          "grouping_reason": "frame-inner",
+          "discarded": false,
+          "trend": [
+            ["2025-03-01T00:00:00.000Z", 0],
+            ["2025-03-02T00:00:00.000Z", 1],
+            ["2025-03-03T00:00:00.000Z", 2],
+            ["2025-03-04T00:00:00.000Z", 1],
+            ["2025-03-05T00:00:00.000Z", 0],
+            ["2025-03-06T00:00:00.000Z", 1],
+            ["2025-03-07T00:00:00.000Z", 2],
+            ["2025-03-08T00:00:00.000Z", 1],
+            ["2025-03-09T00:00:00.000Z", 0],
+            ["2025-03-10T00:00:00.000Z", 1],
+            ["2025-03-11T00:00:00.000Z", 2],
+            ["2025-03-12T00:00:00.000Z", 1],
+            ["2025-03-13T00:00:00.000Z", 0],
+            ["2025-03-14T00:00:00.000Z", 1]
+          ]
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000104",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000104",
+          "error_class": "UnhandledRejection",
+          "message": "Network request failed: 503 Service Unavailable",
+          "context": "/account/orders",
+          "severity": "error",
+          "original_severity": "error",
+          "overridden_severity": null,
+          "events": 8,
+          "users": 6,
+          "first_seen": "__AGO_2d__",
+          "last_seen": "__AGO_1d__",
+          "status": "open",
+          "comment_count": 1,
+          "release_stages": ["staging"],
+          "grouping_reason": "frame-inner",
+          "discarded": false,
+          "trend": [
+            ["2025-03-01T00:00:00.000Z", 0],
+            ["2025-03-02T00:00:00.000Z", 0],
+            ["2025-03-03T00:00:00.000Z", 0],
+            ["2025-03-04T00:00:00.000Z", 0],
+            ["2025-03-05T00:00:00.000Z", 1],
+            ["2025-03-06T00:00:00.000Z", 2],
+            ["2025-03-07T00:00:00.000Z", 3],
+            ["2025-03-08T00:00:00.000Z", 2],
+            ["2025-03-09T00:00:00.000Z", 0],
+            ["2025-03-10T00:00:00.000Z", 0],
+            ["2025-03-11T00:00:00.000Z", 0],
+            ["2025-03-12T00:00:00.000Z", 0],
+            ["2025-03-13T00:00:00.000Z", 1],
+            ["2025-03-14T00:00:00.000Z", 2]
+          ]
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/projects/515fb9337c1074f6fd000003/trends?"],
+      "json": [
+        {
+          "from": "2025-03-08T00:00:00Z",
+          "to": "2025-03-08T06:00:00Z",
+          "events_count": 4
+        },
+        {
+          "from": "2025-03-08T06:00:00Z",
+          "to": "2025-03-08T12:00:00Z",
+          "events_count": 9
+        },
+        {
+          "from": "2025-03-08T12:00:00Z",
+          "to": "2025-03-08T18:00:00Z",
+          "events_count": 31
+        },
+        {
+          "from": "2025-03-08T18:00:00Z",
+          "to": "2025-03-09T00:00:00Z",
+          "events_count": 22
+        },
+        {
+          "from": "2025-03-09T00:00:00Z",
+          "to": "2025-03-09T06:00:00Z",
+          "events_count": 6
+        },
+        {
+          "from": "2025-03-09T06:00:00Z",
+          "to": "2025-03-09T12:00:00Z",
+          "events_count": 11
+        },
+        {
+          "from": "2025-03-09T12:00:00Z",
+          "to": "2025-03-09T18:00:00Z",
+          "events_count": 40
+        },
+        {
+          "from": "2025-03-09T18:00:00Z",
+          "to": "2025-03-10T00:00:00Z",
+          "events_count": 28
+        },
+        {
+          "from": "2025-03-10T00:00:00Z",
+          "to": "2025-03-10T06:00:00Z",
+          "events_count": 5
+        },
+        {
+          "from": "2025-03-10T06:00:00Z",
+          "to": "2025-03-10T12:00:00Z",
+          "events_count": 8
+        },
+        {
+          "from": "2025-03-10T12:00:00Z",
+          "to": "2025-03-10T18:00:00Z",
+          "events_count": 37
+        },
+        {
+          "from": "2025-03-10T18:00:00Z",
+          "to": "2025-03-11T00:00:00Z",
+          "events_count": 19
+        },
+        {
+          "from": "2025-03-11T00:00:00Z",
+          "to": "2025-03-11T06:00:00Z",
+          "events_count": 7
+        },
+        {
+          "from": "2025-03-11T06:00:00Z",
+          "to": "2025-03-11T12:00:00Z",
+          "events_count": 12
+        },
+        {
+          "from": "2025-03-11T12:00:00Z",
+          "to": "2025-03-11T18:00:00Z",
+          "events_count": 44
+        },
+        {
+          "from": "2025-03-11T18:00:00Z",
+          "to": "2025-03-12T00:00:00Z",
+          "events_count": 30
+        },
+        {
+          "from": "2025-03-12T00:00:00Z",
+          "to": "2025-03-12T06:00:00Z",
+          "events_count": 3
+        },
+        {
+          "from": "2025-03-12T06:00:00Z",
+          "to": "2025-03-12T12:00:00Z",
+          "events_count": 9
+        },
+        {
+          "from": "2025-03-12T12:00:00Z",
+          "to": "2025-03-12T18:00:00Z",
+          "events_count": 58
+        },
+        {
+          "from": "2025-03-12T18:00:00Z",
+          "to": "2025-03-13T00:00:00Z",
+          "events_count": 35
+        },
+        {
+          "from": "2025-03-13T00:00:00Z",
+          "to": "2025-03-13T06:00:00Z",
+          "events_count": 6
+        },
+        {
+          "from": "2025-03-13T06:00:00Z",
+          "to": "2025-03-13T12:00:00Z",
+          "events_count": 10
+        },
+        {
+          "from": "2025-03-13T12:00:00Z",
+          "to": "2025-03-13T18:00:00Z",
+          "events_count": 26
+        },
+        {
+          "from": "2025-03-13T18:00:00Z",
+          "to": "2025-03-14T00:00:00Z",
+          "events_count": 18
+        },
+        {
+          "from": "2025-03-14T00:00:00Z",
+          "to": "2025-03-14T06:00:00Z",
+          "events_count": 2
+        },
+        {
+          "from": "2025-03-14T06:00:00Z",
+          "to": "2025-03-14T12:00:00Z",
+          "events_count": 4
+        },
+        {
+          "from": "2025-03-14T12:00:00Z",
+          "to": "2025-03-14T18:00:00Z",
+          "events_count": 21
+        },
+        {
+          "from": "2025-03-14T18:00:00Z",
+          "to": "2025-03-15T00:00:00Z",
+          "events_count": 14
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/projects/515fb9337c1074f6fd000003/stability_trend"],
+      "json": {
+        "project_id": "515fb9337c1074f6fd000003",
+        "release_stage_name": "production",
+        "timeline_points": [
+          {
+            "bucket_start": "2025-02-06T00:00:00.000Z",
+            "bucket_end": "2025-02-07T00:00:00.000Z",
+            "total_sessions_count": 9000,
+            "unhandled_sessions_count": 18,
+            "users_seen": 1000,
+            "users_with_unhandled": 9
+          },
+          {
+            "bucket_start": "2025-02-07T00:00:00.000Z",
+            "bucket_end": "2025-02-08T00:00:00.000Z",
+            "total_sessions_count": 9137,
+            "unhandled_sessions_count": 25,
+            "users_seen": 1015,
+            "users_with_unhandled": 12
+          },
+          {
+            "bucket_start": "2025-02-08T00:00:00.000Z",
+            "bucket_end": "2025-02-09T00:00:00.000Z",
+            "total_sessions_count": 9274,
+            "unhandled_sessions_count": 32,
+            "users_seen": 1030,
+            "users_with_unhandled": 16
+          },
+          {
+            "bucket_start": "2025-02-09T00:00:00.000Z",
+            "bucket_end": "2025-02-10T00:00:00.000Z",
+            "total_sessions_count": 9411,
+            "unhandled_sessions_count": 39,
+            "users_seen": 1045,
+            "users_with_unhandled": 19
+          },
+          {
+            "bucket_start": "2025-02-10T00:00:00.000Z",
+            "bucket_end": "2025-02-11T00:00:00.000Z",
+            "total_sessions_count": 9548,
+            "unhandled_sessions_count": 46,
+            "users_seen": 1060,
+            "users_with_unhandled": 23
+          },
+          {
+            "bucket_start": "2025-02-11T00:00:00.000Z",
+            "bucket_end": "2025-02-12T00:00:00.000Z",
+            "total_sessions_count": 9685,
+            "unhandled_sessions_count": 53,
+            "users_seen": 1076,
+            "users_with_unhandled": 26
+          },
+          {
+            "bucket_start": "2025-02-12T00:00:00.000Z",
+            "bucket_end": "2025-02-13T00:00:00.000Z",
+            "total_sessions_count": 9822,
+            "unhandled_sessions_count": 20,
+            "users_seen": 1091,
+            "users_with_unhandled": 10
+          },
+          {
+            "bucket_start": "2025-02-13T00:00:00.000Z",
+            "bucket_end": "2025-02-14T00:00:00.000Z",
+            "total_sessions_count": 9959,
+            "unhandled_sessions_count": 27,
+            "users_seen": 1106,
+            "users_with_unhandled": 13
+          },
+          {
+            "bucket_start": "2025-02-14T00:00:00.000Z",
+            "bucket_end": "2025-02-15T00:00:00.000Z",
+            "total_sessions_count": 10096,
+            "unhandled_sessions_count": 34,
+            "users_seen": 1121,
+            "users_with_unhandled": 17
+          },
+          {
+            "bucket_start": "2025-02-15T00:00:00.000Z",
+            "bucket_end": "2025-02-16T00:00:00.000Z",
+            "total_sessions_count": 10233,
+            "unhandled_sessions_count": 41,
+            "users_seen": 1137,
+            "users_with_unhandled": 20
+          },
+          {
+            "bucket_start": "2025-02-16T00:00:00.000Z",
+            "bucket_end": "2025-02-17T00:00:00.000Z",
+            "total_sessions_count": 10370,
+            "unhandled_sessions_count": 48,
+            "users_seen": 1152,
+            "users_with_unhandled": 24
+          },
+          {
+            "bucket_start": "2025-02-17T00:00:00.000Z",
+            "bucket_end": "2025-02-18T00:00:00.000Z",
+            "total_sessions_count": 10507,
+            "unhandled_sessions_count": 55,
+            "users_seen": 1167,
+            "users_with_unhandled": 27
+          },
+          {
+            "bucket_start": "2025-02-18T00:00:00.000Z",
+            "bucket_end": "2025-02-19T00:00:00.000Z",
+            "total_sessions_count": 10644,
+            "unhandled_sessions_count": 22,
+            "users_seen": 1182,
+            "users_with_unhandled": 11
+          },
+          {
+            "bucket_start": "2025-02-19T00:00:00.000Z",
+            "bucket_end": "2025-02-20T00:00:00.000Z",
+            "total_sessions_count": 10781,
+            "unhandled_sessions_count": 29,
+            "users_seen": 1197,
+            "users_with_unhandled": 14
+          },
+          {
+            "bucket_start": "2025-02-20T00:00:00.000Z",
+            "bucket_end": "2025-02-21T00:00:00.000Z",
+            "total_sessions_count": 10918,
+            "unhandled_sessions_count": 36,
+            "users_seen": 1213,
+            "users_with_unhandled": 18
+          },
+          {
+            "bucket_start": "2025-02-21T00:00:00.000Z",
+            "bucket_end": "2025-02-22T00:00:00.000Z",
+            "total_sessions_count": 11055,
+            "unhandled_sessions_count": 43,
+            "users_seen": 1228,
+            "users_with_unhandled": 21
+          },
+          {
+            "bucket_start": "2025-02-22T00:00:00.000Z",
+            "bucket_end": "2025-02-23T00:00:00.000Z",
+            "total_sessions_count": 11192,
+            "unhandled_sessions_count": 50,
+            "users_seen": 1243,
+            "users_with_unhandled": 25
+          },
+          {
+            "bucket_start": "2025-02-23T00:00:00.000Z",
+            "bucket_end": "2025-02-24T00:00:00.000Z",
+            "total_sessions_count": 9129,
+            "unhandled_sessions_count": 57,
+            "users_seen": 1014,
+            "users_with_unhandled": 28
+          },
+          {
+            "bucket_start": "2025-02-24T00:00:00.000Z",
+            "bucket_end": "2025-02-25T00:00:00.000Z",
+            "total_sessions_count": 9266,
+            "unhandled_sessions_count": 24,
+            "users_seen": 1029,
+            "users_with_unhandled": 12
+          },
+          {
+            "bucket_start": "2025-02-25T00:00:00.000Z",
+            "bucket_end": "2025-02-26T00:00:00.000Z",
+            "total_sessions_count": 9403,
+            "unhandled_sessions_count": 31,
+            "users_seen": 1044,
+            "users_with_unhandled": 15
+          },
+          {
+            "bucket_start": "2025-02-26T00:00:00.000Z",
+            "bucket_end": "2025-02-27T00:00:00.000Z",
+            "total_sessions_count": 9540,
+            "unhandled_sessions_count": 38,
+            "users_seen": 1060,
+            "users_with_unhandled": 19
+          },
+          {
+            "bucket_start": "2025-02-27T00:00:00.000Z",
+            "bucket_end": "2025-02-28T00:00:00.000Z",
+            "total_sessions_count": 9677,
+            "unhandled_sessions_count": 45,
+            "users_seen": 1075,
+            "users_with_unhandled": 22
+          },
+          {
+            "bucket_start": "2025-02-28T00:00:00.000Z",
+            "bucket_end": "2025-03-01T00:00:00.000Z",
+            "total_sessions_count": 9814,
+            "unhandled_sessions_count": 52,
+            "users_seen": 1090,
+            "users_with_unhandled": 26
+          },
+          {
+            "bucket_start": "2025-03-01T00:00:00.000Z",
+            "bucket_end": "2025-03-02T00:00:00.000Z",
+            "total_sessions_count": 9951,
+            "unhandled_sessions_count": 19,
+            "users_seen": 1105,
+            "users_with_unhandled": 9
+          },
+          {
+            "bucket_start": "2025-03-02T00:00:00.000Z",
+            "bucket_end": "2025-03-03T00:00:00.000Z",
+            "total_sessions_count": 10088,
+            "unhandled_sessions_count": 26,
+            "users_seen": 1120,
+            "users_with_unhandled": 13
+          },
+          {
+            "bucket_start": "2025-03-03T00:00:00.000Z",
+            "bucket_end": "2025-03-04T00:00:00.000Z",
+            "total_sessions_count": 10225,
+            "unhandled_sessions_count": 33,
+            "users_seen": 1136,
+            "users_with_unhandled": 16
+          },
+          {
+            "bucket_start": "2025-03-04T00:00:00.000Z",
+            "bucket_end": "2025-03-05T00:00:00.000Z",
+            "total_sessions_count": 10362,
+            "unhandled_sessions_count": 40,
+            "users_seen": 1151,
+            "users_with_unhandled": 20
+          },
+          {
+            "bucket_start": "2025-03-05T00:00:00.000Z",
+            "bucket_end": "2025-03-06T00:00:00.000Z",
+            "total_sessions_count": 10499,
+            "unhandled_sessions_count": 47,
+            "users_seen": 1166,
+            "users_with_unhandled": 23
+          },
+          {
+            "bucket_start": "2025-03-06T00:00:00.000Z",
+            "bucket_end": "2025-03-07T00:00:00.000Z",
+            "total_sessions_count": 10636,
+            "unhandled_sessions_count": 54,
+            "users_seen": 1181,
+            "users_with_unhandled": 27
+          },
+          {
+            "bucket_start": "2025-03-07T00:00:00.000Z",
+            "bucket_end": "2025-03-08T00:00:00.000Z",
+            "total_sessions_count": 10773,
+            "unhandled_sessions_count": 21,
+            "users_seen": 1197,
+            "users_with_unhandled": 10
+          }
+        ]
+      }
+    }
+  ]
+}

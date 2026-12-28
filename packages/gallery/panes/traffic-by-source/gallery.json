@@ -1,0 +1,24 @@
+{
+  "order": 6,
+  "summary": "Shares of a total, drawn in SVG.",
+  "tags": ["plausible", "analytics"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every five minutes the pane asks Plausible’s Stats API for visitors by source, with the API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Group.",
+      "text": "It keeps the four biggest sources and adds every other source together as Other."
+    },
+    {
+      "head": "Draw.",
+      "text": "Each share becomes an SVG circle whose dash covers that part of the ring, and the chart’s label lists every share for screen readers."
+    },
+    {
+      "head": "Pick.",
+      "text": "Choosing a source in the list thickens its slice and shows its share in the middle."
+    }
+  ]
+}

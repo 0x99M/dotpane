@@ -1,0 +1,76 @@
+<div class="pane">
+  <header>
+    <label class="hide" for="carsel">Car</label>
+    <select id="carsel"></select>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="due" aria-pressed="true">Due</button>
+      <button type="button" data-view="book" aria-pressed="false">Book</button>
+      <button type="button" data-view="costs" aria-pressed="false">Costs</button>
+    </div>
+    <span id="sum"></span>
+  </header>
+  <div class="body">
+    <main id="main"></main>
+    <aside>
+      <form id="odoform" class="line">
+        <label for="odo">Odometer</label>
+        <input id="odo" type="number" min="0" max="9999999" inputmode="numeric" required />
+        <button type="submit">Save</button>
+      </form>
+      <form id="logform">
+        <h2>Log a service</h2>
+        <label for="what">Service</label>
+        <input id="what" list="services" maxlength="40" required />
+        <datalist id="services"></datalist>
+        <div class="two">
+          <div>
+            <label for="when">Date</label>
+            <input id="when" type="date" required />
+          </div>
+          <div>
+            <label for="at">Reading</label>
+            <input id="at" type="number" min="0" max="9999999" inputmode="numeric" />
+          </div>
+          <div>
+            <label for="cost">Cost</label>
+            <input id="cost" type="number" min="0" max="1000000" step="0.01" />
+          </div>
+          <div>
+            <label for="note">Note</label>
+            <input id="note" maxlength="80" placeholder="Garage, parts" />
+          </div>
+        </div>
+        <button type="submit" class="go">Log</button>
+      </form>
+      <details>
+        <summary>Schedule</summary>
+        <ul id="sched"></ul>
+        <form id="schedform">
+          <label class="hide" for="sname">Service</label>
+          <input id="sname" maxlength="40" placeholder="Service, such as Timing belt" required />
+          <div class="line">
+            <label for="skm">Every</label>
+            <input id="skm" type="number" min="0" max="500000" step="500" />
+            <span class="unit">km</span>
+            <label for="smo">or</label>
+            <input id="smo" type="number" min="0" max="120" value="12" />
+            <span>mo</span>
+          </div>
+          <button type="submit">Add to schedule</button>
+        </form>
+      </details>
+      <details>
+        <summary>Cars</summary>
+        <form id="carform" class="line">
+          <label class="hide" for="cname">Car name</label>
+          <input id="cname" maxlength="30" required />
+          <button type="submit">Rename</button>
+        </form>
+        <div class="line">
+          <button type="button" id="addcar">+ Add car</button>
+          <button type="button" id="delcar" class="quiet">Delete car</button>
+        </div>
+      </details>
+    </aside>
+  </div>
+</div>

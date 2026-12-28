@@ -1,0 +1,43 @@
+{
+  "name": "Debt payoff",
+  "description": "Your debts with their interest rates and minimum payments, and a plan to pay them all off with a monthly budget: the order, the date each one is gone, the debt-free date and the interest on the way. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "budget": {
+      "type": "number",
+      "label": "Paid towards debts each month",
+      "default": 800,
+      "min": 0
+    },
+    "method": {
+      "type": "select",
+      "label": "Pay off first",
+      "options": ["Highest interest (avalanche)", "Smallest balance (snowball)"],
+      "default": "Highest interest (avalanche)"
+    }
+  },
+  "network": []
+}

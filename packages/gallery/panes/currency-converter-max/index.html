@@ -1,0 +1,42 @@
+<div class="pane">
+  <div class="controls">
+    <label>
+      <span>Amount</span>
+      <input id="amount" type="number" inputmode="decimal" min="0" step="any" />
+    </label>
+    <label>
+      <span>From</span>
+      <select id="from"></select>
+    </label>
+    <label>
+      <span>Compare with</span>
+      <input id="date" type="date" min="1999-01-04" />
+    </label>
+    <button type="button" id="today">Today only</button>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Currency</th>
+          <th scope="col" class="num then">Then</th>
+          <th scope="col" class="num">Now</th>
+          <th scope="col" class="num then">Change</th>
+          <th scope="col"><span class="sr">Favourite</span></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="foot">
+    <label class="add">
+      <span class="sr">Add a currency</span>
+      <select id="add"></select>
+    </label>
+    <span id="status" role="status"></span>
+  </div>
+  <footer>
+    Rates from
+    <a href="https://frankfurter.dev" target="_blank" rel="noopener noreferrer">Frankfurter</a>
+  </footer>
+</div>

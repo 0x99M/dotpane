@@ -1,0 +1,114 @@
+{
+  "props": { "docId": "AbCDeFGH", "table": "grid-pqRst-U" },
+  "responses": [
+    {
+      "match": ["coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns"],
+      "json": {
+        "items": [
+          {
+            "id": "c-tuVwxYz",
+            "type": "column",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns/c-tuVwxYz",
+            "name": "Task",
+            "display": true,
+            "calculated": false,
+            "format": { "type": "text", "isArray": false }
+          },
+          {
+            "id": "c-bCdeFgh",
+            "type": "column",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns/c-bCdeFgh",
+            "name": "Status",
+            "calculated": false,
+            "format": { "type": "select", "isArray": false }
+          },
+          {
+            "id": "c-CdEfgHi",
+            "type": "column",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns/c-CdEfgHi",
+            "name": "Estimate",
+            "calculated": false,
+            "format": { "type": "number", "isArray": false }
+          },
+          {
+            "id": "c-DeFgHiJ",
+            "type": "column",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns/c-DeFgHiJ",
+            "name": "Done",
+            "calculated": false,
+            "format": { "type": "checkbox", "isArray": false }
+          },
+          {
+            "id": "c-EfGhIjK",
+            "type": "column",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns/c-EfGhIjK",
+            "name": "Days open",
+            "calculated": true,
+            "formula": "Today() - thisRow.Created()",
+            "format": { "type": "number", "isArray": false }
+          }
+        ],
+        "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/columns?limit=50"
+      }
+    },
+    {
+      "match": ["coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/rows"],
+      "json": {
+        "items": [
+          {
+            "id": "i-tuVwxYz",
+            "type": "row",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/rows/i-tuVwxYz",
+            "name": "Write launch post",
+            "index": 0,
+            "browserLink": "https://coda.io/d/_dAbCDeFGH#Tasks_tpqRst-U/_rui-tuVwxYz",
+            "createdAt": "2026-10-02T09:18:57.946Z",
+            "updatedAt": "2026-11-12T14:02:11.120Z",
+            "values": {
+              "c-tuVwxYz": "Write launch post",
+              "c-bCdeFgh": "In progress",
+              "c-CdEfgHi": 3,
+              "c-DeFgHiJ": false,
+              "c-EfGhIjK": 45
+            }
+          },
+          {
+            "id": "i-RstUv-W",
+            "type": "row",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/rows/i-RstUv-W",
+            "name": "Fix signup email",
+            "index": 1,
+            "browserLink": "https://coda.io/d/_dAbCDeFGH#Tasks_tpqRst-U/_rui-RstUv-W",
+            "createdAt": "2026-10-05T11:00:12.000Z",
+            "updatedAt": "2026-11-14T08:30:40.511Z",
+            "values": {
+              "c-tuVwxYz": "Fix signup email",
+              "c-bCdeFgh": "Review",
+              "c-CdEfgHi": 1,
+              "c-DeFgHiJ": false,
+              "c-EfGhIjK": 42
+            }
+          },
+          {
+            "id": "i-AbcDe-F",
+            "type": "row",
+            "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/rows/i-AbcDe-F",
+            "name": "Plan Q1 roadmap",
+            "index": 2,
+            "browserLink": "https://coda.io/d/_dAbCDeFGH#Tasks_tpqRst-U/_rui-AbcDe-F",
+            "createdAt": "2026-10-09T16:45:00.000Z",
+            "updatedAt": "2026-11-10T10:12:00.000Z",
+            "values": {
+              "c-tuVwxYz": "Plan Q1 roadmap",
+              "c-bCdeFgh": "Done",
+              "c-CdEfgHi": 5,
+              "c-DeFgHiJ": true,
+              "c-EfGhIjK": 38
+            }
+          }
+        ],
+        "href": "https://coda.io/apis/v1/docs/AbCDeFGH/tables/grid-pqRst-U/rows?limit=100"
+      }
+    }
+  ]
+}

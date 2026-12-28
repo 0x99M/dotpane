@@ -1,0 +1,29 @@
+{
+  "name": "Natural events",
+  "description": "Natural events that are happening now, from NASA's EONET: wildfires, storms, volcanoes, icebergs, floods and more, newest first, with their size and source. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Category",
+      "options": [
+        "All",
+        "Wildfires",
+        "Severe storms",
+        "Volcanoes",
+        "Sea and lake ice",
+        "Floods",
+        "Earthquakes",
+        "Drought",
+        "Dust and haze",
+        "Landslides",
+        "Manmade",
+        "Snow",
+        "Temperature extremes",
+        "Water colour"
+      ],
+      "default": "All"
+    }
+  },
+  "network": ["eonet.gsfc.nasa.gov"]
+}

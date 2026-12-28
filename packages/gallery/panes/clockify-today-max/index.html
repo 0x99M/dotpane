@@ -1,0 +1,19 @@
+<div class="pane">
+  <form id="timer">
+    <div id="now" data-dash-private>
+      <label class="sr" for="desc">What are you working on?</label>
+      <input id="desc" placeholder="What are you working on?" maxlength="3000" autocomplete="off" />
+      <label class="sr" for="project">Project</label>
+      <select id="project"></select>
+    </div>
+    <span id="elapsed">0:00:00</span>
+    <button id="toggle" type="submit">Start</button>
+  </form>
+  <div class="totals">
+    <span>Today <b id="today">0:00</b></span>
+    <span>This week <b id="week">0:00</b></span>
+  </div>
+  <div id="chart"></div>
+  <ul id="legend"></ul>
+  <p id="message" hidden></p>
+</div>

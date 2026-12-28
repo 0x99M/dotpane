@@ -1,0 +1,20 @@
+{
+  "order": 3302,
+  "summary": "Open New Relic alert issues, the most urgent first, with priority, entities and acknowledgement.",
+  "tags": ["new-relic", "monitoring", "alerts", "observability", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane sends one NerdGraph query to New Relic's US or EU API host, with your user key as a placeholder, for issues created or activated in the last days you set."
+    },
+    {
+      "head": "Order.",
+      "text": "Critical issues come first, then High, Medium and Low; inside each priority the newest is on top. Chips count the open issues by priority."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the alert title, the entities it touches, how long ago it activated, and an Acked mark once someone acknowledged it. Leave the account ID blank to use your first account."
+    }
+  ]
+}

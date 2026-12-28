@@ -1,0 +1,27 @@
+{
+  "name": "Steam library",
+  "description": "A Steam player's library by hours played, achievement progress for one game, and which friends are online and what they are playing.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "steamId": {
+      "type": "string",
+      "label": "SteamID64 (17 digits) or custom profile name",
+      "default": "76561197960287930"
+    },
+    "appId": {
+      "type": "number",
+      "label": "Game for achievements (Steam app ID, 0 for your most played)",
+      "default": 0,
+      "min": 0
+    }
+  },
+  "secrets": {
+    "STEAM_API_KEY": {
+      "label": "Steam Web API key",
+      "hosts": ["api.steampowered.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.steampowered.com"]
+}

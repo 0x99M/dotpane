@@ -1,0 +1,31 @@
+<div class="pane">
+  <div class="side">
+    <nav class="pills" aria-label="Shelf">
+      <button type="button" data-tab="poets" aria-pressed="true">Poets</button>
+      <button type="button" data-tab="search" aria-pressed="false">Search</button>
+      <button type="button" data-tab="favs" aria-pressed="false" id="favs-tab">Favourites</button>
+    </nav>
+    <form id="find" class="find">
+      <input id="q" type="search" placeholder="Filter poets" aria-label="Filter poets" />
+    </form>
+    <p id="crumb" class="small"></p>
+    <ul id="list" class="list" aria-label="Poets and poems"></ul>
+  </div>
+  <article id="reader" aria-live="polite">
+    <div class="head">
+      <div class="grow">
+        <p id="label" class="label">Poem of the day</p>
+        <h2 id="title">–</h2>
+        <button id="author" type="button" class="author" title="Show this poet's poems"></button>
+      </div>
+      <button id="fav" type="button" aria-pressed="false" hidden>♡ Keep</button>
+    </div>
+    <div id="lines" class="lines"></div>
+    <div class="foot">
+      <button id="today" type="button">Poem of the day</button>
+      <button id="another" type="button" hidden>Another by this poet</button>
+      <span id="count" class="small"></span>
+    </div>
+  </article>
+  <p id="msg" class="msg" hidden></p>
+</div>

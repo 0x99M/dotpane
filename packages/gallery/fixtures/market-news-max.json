@@ -1,0 +1,119 @@
+{
+  "storage": {
+    "read": ["7523380"]
+  },
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/news?category=general"],
+      "json": [
+        {
+          "category": "top news",
+          "datetime": "__UNIX_AGO_14m__",
+          "headline": "Stocks edge higher as investors look ahead to earnings season and Fed minutes",
+          "id": 7523411,
+          "image": "https://www.example.com/images/trading-floor.jpg",
+          "related": "",
+          "source": "Example Wire",
+          "summary": "U.S. stock futures rose slightly on Monday as traders prepared for a week of quarterly results and the minutes from the Federal Reserve's latest meeting.",
+          "url": "https://www.example.com/news/stock-market-today"
+        },
+        {
+          "category": "business",
+          "datetime": "__UNIX_AGO_48m__",
+          "headline": "Oil slips as supply worries ease and the dollar firms",
+          "id": 7523380,
+          "image": "",
+          "related": "",
+          "source": "Example Markets",
+          "summary": "Oil prices fell in early trade, giving back part of last week's gains, as concerns about supply disruptions eased and a stronger dollar weighed on commodities.",
+          "url": "https://www.example.com/news/oil-slips-supply-worries-ease"
+        },
+        {
+          "category": "top news",
+          "datetime": "__UNIX_AGO_2h__",
+          "headline": "Treasury yields steady ahead of a busy week of economic data",
+          "id": 7523302,
+          "image": "https://www.example.com/images/treasury.jpg",
+          "related": "",
+          "source": "Example Wire",
+          "summary": "U.S. Treasury yields were little changed as investors awaited retail sales and housing data for clues on the path of interest rates.",
+          "url": "https://www.example.com/news/treasury-yields-steady"
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/company-news?symbol=AAPL"],
+      "json": [
+        {
+          "category": "company",
+          "datetime": "__UNIX_AGO_3h__",
+          "headline": "Example Corp opens two new flagship stores",
+          "id": 136845021,
+          "image": "",
+          "related": "AAPL",
+          "source": "Example Daily",
+          "summary": "Example Corp plans to open two more stores next year as demand grows in its fastest-growing markets.",
+          "url": "https://www.example.com/news/example-corp-new-stores"
+        },
+        {
+          "category": "company",
+          "datetime": "__UNIX_AGO_20h__",
+          "headline": "Large-cap tech leads a weekly gain",
+          "id": 136844310,
+          "image": "",
+          "related": "AAPL,MSFT,NVDA",
+          "source": "Example Markets",
+          "summary": "Shares of the largest technology companies rose on Friday, lifting the index to its second weekly gain in a row.",
+          "url": "https://www.example.com/news/large-cap-tech-weekly-gain"
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/company-news?symbol=MSFT"],
+      "json": [
+        {
+          "category": "company",
+          "datetime": "__UNIX_AGO_6h__",
+          "headline": "Example Corp signs a multiyear cloud deal",
+          "id": 136844902,
+          "image": "",
+          "related": "MSFT",
+          "source": "Example Wire",
+          "summary": "The agreement moves a manufacturer's data platforms and factory software to Example Corp's cloud over the next three years.",
+          "url": "https://www.example.com/news/example-corp-cloud-deal"
+        },
+        {
+          "category": "company",
+          "datetime": "__UNIX_AGO_20h__",
+          "headline": "Large-cap tech leads a weekly gain",
+          "id": 136844311,
+          "image": "",
+          "related": "MSFT",
+          "source": "Example Markets",
+          "summary": "Shares of the largest technology companies rose on Friday, lifting the index to its second weekly gain in a row.",
+          "url": "https://www.example.com/news/large-cap-tech-weekly-gain"
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/company-news?symbol=NVDA"],
+      "json": [
+        {
+          "category": "company",
+          "datetime": "__UNIX_AGO_1h__",
+          "headline": "What to watch in chipmaker results this week",
+          "id": 136845107,
+          "image": "",
+          "related": "NVDA",
+          "source": "Example Daily",
+          "summary": "Data center revenue and the outlook for next-generation chips are expected to be the focus when results arrive on Wednesday.",
+          "url": "https://www.example.com/news/chipmaker-results-preview"
+        }
+      ]
+    },
+    {
+      "match": ["finnhub.io/api/v1/company-news?symbol=TSLA"],
+      "json": []
+    }
+  ]
+}

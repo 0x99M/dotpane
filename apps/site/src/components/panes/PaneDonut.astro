@@ -1,0 +1,178 @@
+---
+// Example pane: traffic by source as a donut; picking a source thickens its slice
+// (PaneDonut.dc.html).
+const data: [string, number, string][] = [
+  ['Direct', 42, 'var(--ink)'],
+  ['Search', 28, 'var(--blue)'],
+  ['Social', 18, 'var(--violet)'],
+  ['Referral', 12, 'var(--lime)'],
+];
+const arcs = [
+  { dash: '113.11 276.46', offset: '0' },
+  { dash: '74.41 276.46', offset: '-116.11' },
+  { dash: '46.76 276.46', offset: '-193.52' },
+  { dash: '30.18 276.46', offset: '-243.28' },
+];
+---
+
+<article aria-label="Traffic by source" class="pd" data-pane="donut">
+  <div class="pd-head">Traffic by source</div>
+  <div class="pd-body">
+    <div class="pd-ring">
+      <svg viewBox="0 0 108 108" role="img" aria-label="Direct 42 percent, search 28, social 18, referral 12">
+        {
+          arcs.map((a, i) => (
+            <circle
+              cx="54"
+              cy="54"
+              r="44"
+              data-i={i}
+              style={`stroke: ${data[i]?.[2] ?? 'var(--ink)'}; stroke-width: ${i === 0 ? 18 : 11}; stroke-dasharray: ${a.dash}; stroke-dashoffset: ${a.offset}`}
+            />
+          ))
+        }
+      </svg>
+      <div class="pd-center"><span class="pd-pct">42%</span><span class="pd-name">Direct</span></div>
+    </div>
+    <div class="pd-list">
+      {
+        data.map(([name, pct, color], i) => (
+          <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} class="pd-item" data-i={i} data-name={name} data-pct={`${pct}%`}>
+            <span aria-hidden="true" class="pd-swatch" style={`background: ${color}`} />
+            <span class="pd-label">{name}</span>
+            <span class="pd-value">{pct}%</span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+</article>
+
+<style>
+  .pd {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .pd-head {
+    padding: 13px 18px 0;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .pd-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 8px 8px 14px;
+  }
+  .pd-ring {
+    position: relative;
+    flex: none;
+    width: 108px;
+    height: 108px;
+  }
+  .pd-ring svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+    fill: none;
+  }
+  .pd-ring circle {
+    transition: stroke-width 0.2s ease;
+  }
+  .pd-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .pd-pct {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+  .pd-name {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .pd-list {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .pd-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12.5px;
+    text-align: left;
+    cursor: pointer;
+  }
+  .pd-item[aria-pressed='true'] {
+    background: var(--wash);
+  }
+  .pd-item[aria-pressed='true'] .pd-label {
+    font-weight: 700;
+  }
+  .pd-swatch {
+    flex: none;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+  }
+  .pd-label {
+    flex: 1;
+    min-width: 0;
+  }
+  .pd-value {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+
+<script>
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="donut"]')) {
+    const pct = pane.querySelector('.pd-pct');
+    const name = pane.querySelector('.pd-name');
+    pane.addEventListener('click', (e) => {
+      const item = (e.target as Element).closest<HTMLElement>('.pd-item');
+      if (!item) return;
+      const picked = item.dataset['i'];
+      for (const b of pane.querySelectorAll<HTMLElement>('.pd-item')) {
+        b.setAttribute('aria-pressed', String(b.dataset['i'] === picked));
+      }
+      for (const c of pane.querySelectorAll<SVGCircleElement>('circle[data-i]')) {
+        c.style.strokeWidth = c.dataset['i'] === picked ? '18' : '11';
+      }
+      if (pct) pct.textContent = item.dataset['pct'] ?? '';
+      if (name) name.textContent = item.dataset['name'] ?? '';
+    });
+  }
+</script>

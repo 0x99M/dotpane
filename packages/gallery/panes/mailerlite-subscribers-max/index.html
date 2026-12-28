@@ -1,0 +1,43 @@
+<div class="pane">
+  <header>
+    <span>MailerLite audience</span>
+    <span id="when"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Active</span><span id="active" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Joined this month</span
+      ><span id="month" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Joined · 12 months</span
+      ><span id="year" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg open · campaigns</span
+      ><span id="open" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Growth" aria-selected="true">Growth</button>
+    <button type="button" role="tab" id="tab-Groups" aria-selected="false">Groups</button>
+    <button type="button" role="tab" id="tab-Campaigns" aria-selected="false">Campaigns</button>
+  </div>
+  <section id="growth" class="view">
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Sign-ups per month"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div id="labels" class="labels"></div>
+  </section>
+  <ul id="list" class="list view" data-dash-private hidden></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

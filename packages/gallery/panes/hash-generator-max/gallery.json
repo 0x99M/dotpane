@@ -1,0 +1,26 @@
+{
+  "order": 1617,
+  "plan": "max",
+  "extends": "hash-generator",
+  "summary": "Four SHA hashes at once, HMAC signatures, and a check of two hashes, in hex or Base64.",
+  "tags": ["developer", "hash", "hmac", "sha256", "crypto", "base64", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Hash.",
+      "text": "Type text, or paste bytes as hex or Base64, and see SHA-1, SHA-256, SHA-384 and SHA-512 side by side, worked out by your browser's crypto.subtle."
+    },
+    {
+      "head": "Sign.",
+      "text": "HMAC takes a key and a message and gives the signature that webhooks such as Stripe's or GitHub's send, so you can check one by hand."
+    },
+    {
+      "head": "Compare.",
+      "text": "Paste two hashes: spaces are ignored, hex ignores case, and the pane marks the first character where they differ and guesses the hash from the length."
+    },
+    {
+      "head": "Private.",
+      "text": "Nothing is saved or sent. The HMAC key only lives in the field while the pane is open."
+    }
+  ]
+}

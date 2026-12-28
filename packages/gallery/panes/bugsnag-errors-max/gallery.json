@@ -1,0 +1,26 @@
+{
+  "order": 3311,
+  "plan": "max",
+  "extends": "bugsnag-errors",
+  "summary": "A BugSnag project's 7-day event chart, stability against target, error trends and Fix and Ignore buttons.",
+  "tags": ["bugsnag", "errors", "crash-reporting", "stability", "observability", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "With your personal auth token, the pane looks up your organizations and projects once an hour and picks the project you name in settings, or your first one."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the errors in the chosen tab with a 14-day trend each; every 30 minutes the project's 7-day event counts and its 30-day session stability."
+    },
+    {
+      "head": "Read.",
+      "text": "Bars show events in 6-hour slices. Stability is the share of sessions without an unhandled error on the last day, coloured against your target and critical levels."
+    },
+    {
+      "head": "Triage.",
+      "text": "Fix marks an error fixed and Ignore hides it from the open list; both ask for a second click. Open shows the error in BugSnag."
+    }
+  ]
+}

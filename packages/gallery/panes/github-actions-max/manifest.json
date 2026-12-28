@@ -1,0 +1,16 @@
+{
+  "name": "Actions health",
+  "description": "GitHub Actions over the last 50 runs of a repository: the success rate and run durations of each workflow, the runs in progress, and the failed runs with a button to run them again.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Actions read and write access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

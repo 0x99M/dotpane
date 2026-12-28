@@ -1,0 +1,21 @@
+{
+  "name": "CircleCI pipelines",
+  "description": "The latest CircleCI pipelines of a project with the result of each workflow, the branch, the commit and who triggered it.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project slug (such as gh/org/repo)",
+      "default": "gh/CircleCI-Public/circleci-cli"
+    },
+    "branch": { "type": "string", "label": "Only this branch (empty for all)", "default": "" }
+  },
+  "secrets": {
+    "CIRCLECI_TOKEN": {
+      "label": "CircleCI personal API token",
+      "hosts": ["circleci.com"],
+      "required": true
+    }
+  },
+  "network": ["circleci.com"]
+}

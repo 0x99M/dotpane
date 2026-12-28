@@ -1,0 +1,33 @@
+<div class="pane">
+  <div role="group" id="cards" class="cards" aria-label="Buoys"></div>
+  <div class="bar">
+    <p id="now"></p>
+    <div role="group" class="group" aria-label="Chart range">
+      <button type="button" data-range="24" aria-pressed="true">24 h</button>
+      <button type="button" data-range="120" aria-pressed="false">5 d</button>
+    </div>
+  </div>
+  <div class="charts">
+    <figure>
+      <figcaption id="wave-cap">Wave height</figcaption>
+      <svg
+        id="wave-chart"
+        viewBox="0 0 400 110"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Wave height chart"
+      ></svg>
+    </figure>
+    <figure>
+      <figcaption id="wind-cap">Wind and gusts</figcaption>
+      <svg
+        id="wind-chart"
+        viewBox="0 0 400 110"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Wind chart"
+      ></svg>
+    </figure>
+  </div>
+  <p id="note">Loading buoys…</p>
+</div>

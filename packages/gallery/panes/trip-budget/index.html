@@ -1,0 +1,45 @@
+<div class="pane">
+  <header>
+    <div class="title">
+      <b id="name" data-dash-private></b>
+      <span id="dates" class="muted"></span>
+    </div>
+    <button type="button" id="edit" class="x" aria-expanded="false">Edit</button>
+  </header>
+  <form id="trip" class="fields" hidden>
+    <label class="wide">Trip <input id="t-name" type="text" maxlength="40" required /></label>
+    <label>Budget <input id="t-budget" type="text" inputmode="decimal" required /></label>
+    <label>From <input id="t-start" type="date" required /></label>
+    <label>To <input id="t-end" type="date" required /></label>
+    <button type="submit" class="primary">Save trip</button>
+  </form>
+  <div class="hero">
+    <span id="left-label" data-dash-private>Left to spend</span>
+    <b id="left" data-dash-private></b>
+  </div>
+  <div
+    class="bar"
+    id="meter"
+    role="meter"
+    aria-label="Share of the budget spent"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <i id="fill"></i>
+  </div>
+  <p id="pace" data-dash-private class="pace"></p>
+  <form id="add" class="add">
+    <input
+      id="amount"
+      type="text"
+      inputmode="decimal"
+      placeholder="Amount"
+      aria-label="Amount"
+      required
+    />
+    <input id="note" type="text" maxlength="40" placeholder="What for" aria-label="What for" />
+    <button type="submit" class="primary">Add</button>
+  </form>
+  <ul id="list" class="rows" aria-label="Spending"></ul>
+  <p id="error" class="error" hidden></p>
+</div>

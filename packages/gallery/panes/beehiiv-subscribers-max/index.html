@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <span id="name" data-dash-private>beehiiv growth</span>
+    <span id="growth" data-dash-private></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Active</span><span id="active" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Premium</span><span id="premium" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label" id="new-label">Sign-ups</span
+      ><span id="new" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg open</span><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Avg click</span><span id="click" data-dash-private class="value">–</span>
+    </div>
+  </div>
+  <section class="chart">
+    <div class="row">
+      <span id="chart-title" class="sub">Sign-ups per day</span>
+      <span id="best" data-dash-private class="sub"></span>
+    </div>
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Sign-ups per day"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div class="row axis"><span id="first-day"></span><span>Today</span></div>
+  </section>
+  <section class="posts">
+    <h3>Latest posts</h3>
+    <ul id="posts" data-dash-private></ul>
+  </section>
+  <p id="note" class="note">Loading…</p>
+</div>

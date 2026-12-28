@@ -1,0 +1,298 @@
+# Deploy (TESTING §6, TEST-PLAN §5.4; G5–G9). The only path to Railway: auto-deploy is off for
+# every service, and the Railway tokens are secrets of the GitHub environments `staging` and
+# `production` (docs/RAILWAY-SETUP.md). `production` needs the owner's approval and `main`.
+#
+#   gates (G1–G6) → build → load (G7) ─────────────────────────────┐
+#                         └→ deploy-staging → smoke-staging (G8) ──┴→ deploy-production
+#                                                → smoke-production (G9) → rollback on failure
+#
+# No inputs and no skip switches (TC-STA-008). A staging deploy that fails smoke stays up for
+# debugging; production is untouched until staging is green.
+name: deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  FORCE_COLOR: '1'
+  # Services deploy in this order (TEST-PLAN §5.4): the api's pre-deploy command migrates first.
+  DOTPANE_SERVICES: api,usercontent,web,jobs-cleanup,jobs-rollup
+
+jobs:
+  gates:
+    uses: ./.github/workflows/ci.yml
+    with:
+      full: true
+      # The load job below runs G7 right before production.
+      load: false
+
+  build:
+    name: build images
+    needs: gates
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      fail-fast: true
+      matrix:
+        app: [api, web, usercontent, jobs, egress]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      # The same Dockerfile Railway builds at this commit (OQ-44); kept in GHCR as evidence.
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          file: apps/${{ matrix.app }}/Dockerfile
+          push: true
+          tags: ghcr.io/${{ github.repository }}/${{ matrix.app }}:${{ github.sha }}
+          cache-from: type=gha,scope=${{ matrix.app }}
+          cache-to: type=gha,scope=${{ matrix.app }},mode=max
+
+  load:
+    name: load (G7, TC-LD-001/002)
+    needs: [gates, build]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Install k6 v1.8.2 (checksum-pinned)
+        run: |
+          # GitHub's release CDN sometimes answers 5xx for minutes; retry before failing the gate.
+          curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors -o k6.tgz https://github.com/grafana/k6/releases/download/v1.8.2/k6-v1.8.2-linux-amd64.tar.gz
+          echo "37620781d35406ebf402397a6c5cf4adb62d175cb052ff45325ae0b860527063  k6.tgz" | sha256sum -c -
+          tar xzf k6.tgz
+          echo "K6_BIN=$PWD/k6-v1.8.2-linux-amd64/k6" >> "$GITHUB_ENV"
+      - name: Proxy load test (api, egress and mock-upstream as separate processes)
+        run: pnpm test:load
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: load-summary
+          path: load-summary.md
+          retention-days: 30
+
+  deploy-staging:
+    name: deploy staging
+    needs: [gates, build]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    environment: staging
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - uses: ./.github/actions/railway-cli
+      - name: Egress (its own project)
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_EGRESS_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_EGRESS_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_EGRESS_ENVIRONMENT_ID }}
+        run: |
+          since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          railway up --ci --service egress --environment "$RAILWAY_ENVIRONMENT_ID" --project "$RAILWAY_PROJECT_ID"
+          node scripts/railway.ts wait egress "$since"
+      - name: dotpane services, in order
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+        run: |
+          for service in ${DOTPANE_SERVICES//,/ }; do
+            since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            railway up --ci --service "$service" --environment "$RAILWAY_ENVIRONMENT_ID" --project "$RAILWAY_PROJECT_ID"
+            node scripts/railway.ts wait "$service" "$since"
+          done
+
+  smoke-staging:
+    name: smoke staging (G8)
+    needs: deploy-staging
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: staging
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Playwright browser (Chromium)
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Smoke (TC-SMK-001…006)
+        run: pnpm test:smoke
+        env:
+          CI: 'true'
+          SMOKE_MODE: staging
+          SMOKE_APP_URL: ${{ vars.SMOKE_APP_URL }}
+          SMOKE_USERCONTENT_URL: ${{ vars.SMOKE_USERCONTENT_URL }}
+          SMOKE_EGRESS_URL: ${{ vars.SMOKE_EGRESS_URL }}
+          SMOKE_EMAIL: ${{ vars.SMOKE_EMAIL }}
+          SMOKE_MAILPIT_URL: ${{ vars.SMOKE_MAILPIT_URL }}
+          SMOKE_MAILPIT_USER: ${{ secrets.SMOKE_MAILPIT_USER }}
+          SMOKE_MAILPIT_PASSWORD: ${{ secrets.SMOKE_MAILPIT_PASSWORD }}
+          SMOKE_TOKEN: ${{ secrets.SMOKE_TOKEN }}
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: smoke-staging
+          path: |
+            playwright-report-smoke/
+            test-results-smoke/
+          retention-days: 7
+
+  deploy-production:
+    name: deploy production
+    needs: [build, load, smoke-staging]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    # Required reviewer (the owner) and branch `main` only (RAILWAY-SETUP.md, GitHub settings).
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - uses: ./.github/actions/railway-cli
+      - name: Record the current deployments (for rollback)
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+          EGRESS_TOKEN: ${{ secrets.RAILWAY_EGRESS_TOKEN }}
+          EGRESS_PROJECT_ID: ${{ vars.RAILWAY_EGRESS_PROJECT_ID }}
+          EGRESS_ENVIRONMENT_ID: ${{ vars.RAILWAY_EGRESS_ENVIRONMENT_ID }}
+        run: |
+          mkdir -p previous
+          node scripts/railway.ts record "$DOTPANE_SERVICES" previous/dotpane.json
+          RAILWAY_TOKEN=$EGRESS_TOKEN RAILWAY_PROJECT_ID=$EGRESS_PROJECT_ID \
+            RAILWAY_ENVIRONMENT_ID=$EGRESS_ENVIRONMENT_ID \
+            node scripts/railway.ts record egress previous/egress.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: previous-production
+          path: previous/
+          retention-days: 90
+      - name: Egress (its own project)
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_EGRESS_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_EGRESS_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_EGRESS_ENVIRONMENT_ID }}
+        run: |
+          since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          railway up --ci --service egress --environment "$RAILWAY_ENVIRONMENT_ID" --project "$RAILWAY_PROJECT_ID"
+          node scripts/railway.ts wait egress "$since"
+      - name: dotpane services, in order
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+        run: |
+          for service in ${DOTPANE_SERVICES//,/ }; do
+            since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            railway up --ci --service "$service" --environment "$RAILWAY_ENVIRONMENT_ID" --project "$RAILWAY_PROJECT_ID"
+            node scripts/railway.ts wait "$service" "$since"
+          done
+
+  smoke-production:
+    name: smoke production (G9)
+    needs: deploy-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - name: Playwright browser (Chromium)
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Smoke (TC-SMK-001…006)
+        run: pnpm test:smoke
+        env:
+          CI: 'true'
+          SMOKE_MODE: production
+          SMOKE_APP_URL: ${{ vars.SMOKE_APP_URL }}
+          SMOKE_USERCONTENT_URL: ${{ vars.SMOKE_USERCONTENT_URL }}
+          SMOKE_EGRESS_URL: ${{ vars.SMOKE_EGRESS_URL }}
+          SMOKE_EMAIL: ${{ vars.SMOKE_EMAIL }}
+          SMOKE_SESSION: ${{ secrets.SMOKE_SESSION }}
+          SMOKE_TOKEN: ${{ secrets.SMOKE_TOKEN }}
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: smoke-production
+          path: |
+            playwright-report-smoke/
+            test-results-smoke/
+          retention-days: 7
+
+  rollback:
+    name: rollback production
+    # Production was touched (deployed, or failed part-way) and something after it failed.
+    needs: [deploy-production, smoke-production]
+    if: failure() && needs.deploy-production.result != 'skipped'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    environment: production
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: previous-production
+          path: previous/
+      - name: Redeploy the recorded deployments
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+          EGRESS_TOKEN: ${{ secrets.RAILWAY_EGRESS_TOKEN }}
+          EGRESS_PROJECT_ID: ${{ vars.RAILWAY_EGRESS_PROJECT_ID }}
+          EGRESS_ENVIRONMENT_ID: ${{ vars.RAILWAY_EGRESS_ENVIRONMENT_ID }}
+        run: |
+          node scripts/railway.ts rollback previous/dotpane.json
+          RAILWAY_TOKEN=$EGRESS_TOKEN RAILWAY_PROJECT_ID=$EGRESS_PROJECT_ID \
+            RAILWAY_ENVIRONMENT_ID=$EGRESS_ENVIRONMENT_ID \
+            node scripts/railway.ts rollback previous/egress.json
+      - name: Playwright browser (Chromium)
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Smoke the rolled-back production
+        run: pnpm test:smoke
+        env:
+          CI: 'true'
+          SMOKE_MODE: production
+          SMOKE_APP_URL: ${{ vars.SMOKE_APP_URL }}
+          SMOKE_USERCONTENT_URL: ${{ vars.SMOKE_USERCONTENT_URL }}
+          SMOKE_EGRESS_URL: ${{ vars.SMOKE_EGRESS_URL }}
+          SMOKE_EMAIL: ${{ vars.SMOKE_EMAIL }}
+          SMOKE_SESSION: ${{ secrets.SMOKE_SESSION }}
+          SMOKE_TOKEN: ${{ secrets.SMOKE_TOKEN }}
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_PROJECT_ID: ${{ vars.RAILWAY_PROJECT_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}
+      - name: Open an issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create --title "Production deploy rolled back (${GITHUB_SHA::7})" \
+            --body "Production smoke failed after deploying ${GITHUB_SHA}; the previous deployments were restored. Run: ${RUN_URL}"

@@ -1,0 +1,267 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(170px, 210px);
+  gap: 12px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.play {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+#moves,
+#clock {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+#status {
+  margin-left: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--dash-muted, #555d6a);
+}
+
+.board {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  gap: 5px;
+  padding: 6px;
+  border-radius: 10px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.card {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background-color: var(--dash-text, #1a1c1f);
+  background-image: radial-gradient(circle, #c9f24d 1.5px, transparent 2px);
+  background-size: 10px 10px;
+  color: #1a1c1f;
+  font: inherit;
+  font-size: clamp(14px, 4.5vmin, 28px);
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+
+.card:focus-visible {
+  outline: 3px solid #3f5800;
+  outline-offset: 2px;
+}
+
+.card.up {
+  background: var(--dash-surface, #fff);
+  box-shadow: inset 0 0 0 2px #1a1c1f;
+  transform: scale(1.04);
+}
+
+.card.done {
+  background: #e3f7a8;
+  box-shadow: inset 0 0 0 2px #c9f24d;
+  cursor: default;
+}
+
+.card.done.by1 {
+  background: #dbe4ff;
+  box-shadow: inset 0 0 0 2px #2456d3;
+}
+
+.card.miss {
+  box-shadow: inset 0 0 0 2px #b42318;
+}
+
+/* Shape cards: the shape tells them apart; the colour only helps. */
+.c0 {
+  color: #1a1c1f;
+}
+
+.c1 {
+  color: #2456d3;
+}
+
+.c2 {
+  color: #b42318;
+}
+
+.c3 {
+  color: #3f5800;
+}
+
+.c4 {
+  color: #8a4b00;
+}
+
+.c5 {
+  color: #6b2fb3;
+}
+
+aside {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+}
+
+.controls {
+  display: grid;
+  gap: 6px;
+}
+
+.controls label {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+}
+
+select {
+  min-width: 0;
+  min-height: 28px;
+  padding: 0 4px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+}
+
+.new {
+  min-height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.new:hover {
+  background: color-mix(in srgb, var(--dash-text, #1a1c1f) 93%, var(--dash-surface, #fff));
+}
+
+select:focus-visible,
+.new:focus-visible {
+  outline: 3px solid #3f5800;
+  outline-offset: 2px;
+}
+
+.duel {
+  display: grid;
+  gap: 4px;
+}
+
+.duel[hidden] {
+  display: none;
+}
+
+.player {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--dash-bg, #f1f3f5);
+  border-left: 4px solid #c9f24d;
+}
+
+#p1 {
+  border-left-color: #2456d3;
+}
+
+.player b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player.turn {
+  box-shadow: inset 0 0 0 2px #1a1c1f;
+}
+
+.tally {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.bests {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bests caption {
+  padding-bottom: 4px;
+  text-align: left;
+  font-weight: 800;
+}
+
+.bests th {
+  color: var(--dash-muted, #555d6a);
+  font-weight: 600;
+  text-align: right;
+}
+
+.bests td {
+  padding: 2px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  text-align: right;
+}
+
+.bests th:first-child,
+.bests td:first-child {
+  text-align: left;
+}
+
+.bests tr.now td {
+  font-weight: 800;
+}
+
+@media (max-width: 420px) {
+  .pane {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+
+  aside {
+    max-height: 120px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card.up {
+    transform: none;
+  }
+}

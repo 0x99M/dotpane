@@ -1,0 +1,42 @@
+{
+  "responses": [
+    {
+      "match": ["api.kit.com/v4/subscribers"],
+      "json": {
+        "subscribers": [
+          {
+            "id": 204,
+            "state": "active",
+            "first_name": "Alice",
+            "email_address": "alice@example.com",
+            "created_at": "__AGO_2d__",
+            "fields": {
+              "category": "One"
+            }
+          }
+        ],
+        "pagination": {
+          "has_previous_page": false,
+          "has_next_page": true,
+          "start_cursor": "MjAyMy0wMS0yNyAxMTo0Mzo1NSBVVEM=",
+          "end_cursor": "MjAyMy0wMi0xMyAxMTo0Mzo1NSBVVEM=",
+          "per_page": 1,
+          "total_count": 1284
+        }
+      }
+    },
+    {
+      "match": ["api.kit.com/v4/account/growth_stats"],
+      "json": {
+        "stats": {
+          "cancellations": 9,
+          "net_new_subscribers": 47,
+          "new_subscribers": 56,
+          "subscribers": 1284,
+          "starting": "2023-02-10T00:00:00-05:00",
+          "ending": "2023-02-24T23:59:59-05:00"
+        }
+      }
+    }
+  ]
+}

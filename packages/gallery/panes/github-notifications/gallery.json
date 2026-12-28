@@ -1,0 +1,21 @@
+{
+  "order": 410,
+  "plan": "pro",
+  "summary": "Your unread GitHub notifications: how many, and what each is about.",
+  "tags": ["github", "devops", "notifications", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub for your unread notifications, with your token as a placeholder. GitHub only allows classic tokens with the notifications scope here."
+    },
+    {
+      "head": "Count.",
+      "text": "The big number is how many are unread (50+ when there are more than one page)."
+    },
+    {
+      "head": "List.",
+      "text": "Each row has the kind (issue, pull request, release…), the title, the repository, why you got it and when."
+    }
+  ]
+}

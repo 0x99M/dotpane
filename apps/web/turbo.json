@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    "build": {
+      "inputs": ["src/**", "tsconfig.json", "package.json", "next.config.ts", "postcss.config.js"],
+      "outputs": [".next/**", "!.next/cache/**"],
+      "env": ["NEXT_PUBLIC_DP_TEST"]
+    },
+    "typecheck": {
+      "inputs": ["src/**", "tsconfig.json", "package.json", "next.config.ts"]
+    }
+  }
+}

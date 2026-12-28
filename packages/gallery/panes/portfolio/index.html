@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <span>Portfolio</span>
+    <span id="updated"></span>
+  </header>
+  <div class="total">
+    <strong id="total" data-dash-private>–</strong>
+    <span id="gain" data-dash-private></span>
+  </div>
+  <ul id="list"></ul>
+  <form id="add" autocomplete="off">
+    <input
+      id="sym"
+      placeholder="Symbol"
+      aria-label="Symbol, such as AAPL or BINANCE:BTCUSDT"
+      maxlength="24"
+      required
+    />
+    <input
+      id="qty"
+      type="number"
+      step="any"
+      min="0"
+      placeholder="Qty"
+      aria-label="Quantity"
+      required
+    />
+    <input
+      id="cost"
+      type="number"
+      step="any"
+      min="0"
+      placeholder="Paid each"
+      aria-label="Price paid per unit"
+    />
+    <button type="submit">Add</button>
+  </form>
+  <p id="note" class="note"></p>
+</div>

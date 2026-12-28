@@ -1,0 +1,47 @@
+<div class="pane">
+  <header>
+    <span class="title" id="title">Search</span>
+    <span id="site" data-dash-private></span>
+  </header>
+  <dl>
+    <div>
+      <dt>Clicks</dt>
+      <dd id="clicks" data-dash-private>–</dd>
+      <dd id="clicks-d" data-dash-private class="u"></dd>
+    </div>
+    <div>
+      <dt>Impressions</dt>
+      <dd id="impressions" data-dash-private>–</dd>
+      <dd id="impressions-d" data-dash-private class="u"></dd>
+    </div>
+    <div>
+      <dt>Click rate</dt>
+      <dd id="ctr" data-dash-private>–</dd>
+    </div>
+    <div>
+      <dt>Position</dt>
+      <dd id="position" data-dash-private>–</dd>
+    </div>
+  </dl>
+  <div class="tabs" role="tablist" aria-label="Table">
+    <button type="button" role="tab" data-dim="query" aria-selected="true">Queries</button>
+    <button type="button" role="tab" data-dim="page" aria-selected="false">Pages</button>
+    <button type="button" role="tab" data-dim="country" aria-selected="false">Countries</button>
+    <button type="button" role="tab" data-dim="device" aria-selected="false">Devices</button>
+  </div>
+  <div class="scroll">
+    <table data-dash-private>
+      <thead>
+        <tr>
+          <th scope="col" id="what">Query</th>
+          <th scope="col">Clicks</th>
+          <th scope="col">Impr.</th>
+          <th scope="col">Rate</th>
+          <th scope="col">Pos.</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="note" role="status"></p>
+</div>

@@ -1,0 +1,300 @@
+---
+// Home page: "Follow one API call" (docs/design/site/LandingProxy.dc.html). The server HTML
+// shows the finished, allowed call; the script replays it or switches to a refused host.
+const hosts = ['api.github.com', 'evil.example.net'];
+const stages = [
+  ['Pane calls dash.fetch', 'Its code holds a placeholder, not the key.'],
+  ['Dotpane checks the host', `${hosts[0] ?? ''} is on this key's list.`],
+  ['Dotpane adds the key', 'Decrypted on the server, for this call only.'],
+  ['API answers', 'The response goes back to the pane.'],
+];
+const placeholder = '{{secrets.GITHUB_TOKEN}}';
+---
+
+<div class="lp" data-proxy>
+  <div class="lp-top">
+    <h3>Follow one API call</h3>
+    <div role="group" aria-label="Host the pane calls" class="lp-hosts">
+      {
+        hosts.map((h, i) => (
+          <button type="button" class="lp-host" aria-pressed={i === 0 ? 'true' : 'false'} data-i={i}>
+            {h}
+          </button>
+        ))
+      }
+    </div>
+    <button type="button" class="lp-run">Run the call</button>
+  </div>
+
+  <ol class="lp-stages">
+    {
+      stages.map(([title, text], i) => (
+        <li class:list={['lp-stage', i === 3 ? 'active' : 'done']}>
+          <span class="lp-n">Step {i + 1}</span>
+          <span class="lp-title">{title}</span>
+          <span class="lp-text">{text}</span>
+        </li>
+      ))
+    }
+  </ol>
+
+  <div aria-live="polite" class="lp-io">
+    <div class="lp-box">
+      <div class="lp-cap">What the pane sends</div>
+      <div>GET https://<span class="lp-hostname">{hosts[0]}</span>/user</div>
+      <div>authorization: Bearer <span class="lp-ph">{placeholder}</span></div>
+    </div>
+    <div class="lp-box">
+      <div class="lp-cap">What the API receives</div>
+      <div class="lp-seen">authorization: Bearer ghp_••••••••a1f4</div>
+      <div class="lp-result">200 OK · 184 ms</div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .lp {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 22px 22px;
+    border-radius: 24px;
+    background: var(--dark);
+    color: var(--on-dark);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .lp-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  h3 {
+    margin: 0 auto 0 0;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .lp-hosts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--ink-bg);
+  }
+  .lp-host {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--on-dark-2);
+    font-family: var(--mono);
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .lp-host[aria-pressed='true'] {
+    background: var(--dark-3);
+    color: var(--on-dark);
+  }
+  .lp-run {
+    min-height: 46px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .lp-stages {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .lp-stage {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: var(--ink-bg);
+    color: var(--on-dark-2);
+    transition:
+      background 0.2s ease,
+      color 0.2s ease;
+  }
+  .lp-stage.done {
+    background: var(--dark-3);
+    color: var(--on-dark);
+  }
+  .lp-stage.active {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .lp-stage.bad {
+    background: var(--red-dark);
+    color: var(--red-pale);
+  }
+  .lp-n {
+    font-size: 11.5px;
+    font-weight: 700;
+    opacity: 0.8;
+  }
+  .lp-title {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .lp-text {
+    font-size: 12.5px;
+  }
+  .lp-io {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 20px;
+  }
+  .lp-box {
+    flex: 1 1 280px;
+    min-width: 0;
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: var(--ink-bg);
+    overflow-wrap: anywhere;
+  }
+  .lp-cap {
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--on-dark-2);
+  }
+  .lp-ph {
+    color: var(--lime);
+  }
+  .lp-seen {
+    color: var(--on-dark);
+  }
+  .lp-seen.waiting {
+    color: var(--on-dark-2);
+  }
+  .lp-result {
+    color: var(--lime);
+  }
+  .lp-result.refused {
+    color: var(--red-pale-2);
+  }
+  @container (max-width: 900px) {
+    .lp-stages {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @container (max-width: 560px) {
+    .lp {
+      padding: 18px 16px 16px;
+    }
+    .lp-stages {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .lp-hosts {
+      flex: 1 1 100%;
+      flex-wrap: nowrap;
+    }
+    .lp-host {
+      flex: 1;
+      min-width: 0;
+      padding: 0 6px;
+      font-size: 11px;
+    }
+  }
+</style>
+
+<script>
+  const HOSTS = ['api.github.com', 'evil.example.net'];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-proxy]')) {
+    let host = 0;
+    let stage = 4;
+    let timer: ReturnType<typeof setInterval> | undefined;
+    const stages = [...root.querySelectorAll<HTMLElement>('.lp-stage')];
+    const run = root.querySelector<HTMLButtonElement>('.lp-run');
+    const hostName = root.querySelector('.lp-hostname');
+    const seen = root.querySelector<HTMLElement>('.lp-seen');
+    const result = root.querySelector<HTMLElement>('.lp-result');
+    const check = stages[1]?.querySelector('.lp-text');
+
+    const last = (): number => (host === 0 ? 4 : 2);
+    const render = (): void => {
+      const allowed = host === 0;
+      const refused = !allowed && stage >= 2;
+      stages.forEach((el, i) => {
+        const n = i + 1;
+        const bad = refused && n === 2;
+        el.classList.toggle('bad', bad);
+        el.classList.toggle('active', n === stage && !bad);
+        el.classList.toggle('done', n < stage);
+      });
+      const name = HOSTS[host] ?? '';
+      if (hostName) hostName.textContent = name;
+      if (check) check.textContent = `${name} is ${allowed ? '' : 'not '}on this key's list.`;
+      let seenText = 'Waiting…';
+      let resultText = '';
+      if (refused) {
+        seenText = 'Nothing. The call was refused.';
+        resultText = 'PROXY_SECRET_HOST_MISMATCH';
+      } else if (allowed && stage >= 3) {
+        seenText = 'authorization: Bearer ghp_••••••••a1f4';
+        resultText = stage >= 4 ? '200 OK · 184 ms' : '';
+      }
+      if (seen) {
+        seen.textContent = seenText;
+        seen.classList.toggle('waiting', seenText === 'Waiting…');
+      }
+      if (result) {
+        result.textContent = resultText;
+        result.classList.toggle('refused', refused);
+      }
+      if (run) run.textContent = stage < last() ? 'Running…' : 'Run the call';
+    };
+
+    root.addEventListener('click', (e) => {
+      const t = e.target as Element;
+      const hostButton = t.closest<HTMLElement>('.lp-host');
+      if (hostButton) {
+        clearInterval(timer);
+        host = Number(hostButton.dataset['i']);
+        stage = last();
+        for (const b of root.querySelectorAll('.lp-host')) b.setAttribute('aria-pressed', String(b === hostButton));
+        render();
+        return;
+      }
+      if (t.closest('.lp-run')) {
+        clearInterval(timer);
+        if (reduce.matches) {
+          stage = last();
+          render();
+          return;
+        }
+        stage = 1;
+        render();
+        timer = setInterval(() => {
+          stage = Math.min(stage + 1, last());
+          if (stage >= last()) clearInterval(timer);
+          render();
+        }, 700);
+      }
+    });
+  }
+</script>

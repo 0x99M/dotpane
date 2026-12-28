@@ -1,0 +1,84 @@
+{
+  "responses": [
+    {
+      "match": ["core-api.uk.plain.com/graphql/v1"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "threads": {
+            "totalCount": 3,
+            "edges": [
+              {
+                "node": {
+                  "id": "th_01HD44FHMCDSSWE38N14FSYV6M",
+                  "title": "Invoice shows the wrong VAT number",
+                  "previewText": "Our VAT number changed in October, could you update it?",
+                  "priority": 2,
+                  "statusChangedAt": { "iso8601": "__AGO_2d__" },
+                  "customer": {
+                    "fullName": "Kenji Watanabe",
+                    "email": { "email": "kenji@example.org" }
+                  },
+                  "assignedTo": {
+                    "__typename": "User",
+                    "id": "u_01H1V0RBRHGJ8VEJ9NB3F7VG2J",
+                    "fullName": "Alex Morgan"
+                  },
+                  "labels": [
+                    { "labelType": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB1", "name": "Billing" } }
+                  ]
+                }
+              },
+              {
+                "node": {
+                  "id": "th_01HD44FHMCDSSWE38N14FSYV6K",
+                  "title": "Can't log in after password reset",
+                  "previewText": "Hi, I reset my password this morning and now the login page just reloads.",
+                  "priority": 1,
+                  "statusChangedAt": { "iso8601": "__AGO_3h__" },
+                  "customer": {
+                    "fullName": "Dana Reyes",
+                    "email": { "email": "dana@example.com" }
+                  },
+                  "assignedTo": null,
+                  "labels": [
+                    { "labelType": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB2", "name": "Bug" } },
+                    { "labelType": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB3", "name": "Login" } }
+                  ]
+                }
+              },
+              {
+                "node": {
+                  "id": "th_01HD44FHMCDSSWE38N14FSYV6P",
+                  "title": "Feature request: export to CSV",
+                  "previewText": "Would love to export the report as a CSV file.",
+                  "priority": 3,
+                  "statusChangedAt": { "iso8601": "__AGO_40m__" },
+                  "customer": {
+                    "fullName": "Priya Nair",
+                    "email": { "email": "priya@example.com" }
+                  },
+                  "assignedTo": null,
+                  "labels": []
+                }
+              }
+            ]
+          },
+          "users": {
+            "edges": [
+              { "node": { "id": "u_01H1V0RBRHGJ8VEJ9NB3F7VG2J", "fullName": "Alex Morgan" } },
+              { "node": { "id": "u_01H1V0RBRHGJ8VEJ9NB3F7VG2K", "fullName": "Sam Lee" } }
+            ]
+          },
+          "labelTypes": {
+            "edges": [
+              { "node": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB1", "name": "Billing" } },
+              { "node": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB2", "name": "Bug" } },
+              { "node": { "id": "lt_01HB8BTN2S0HSDY0VWYV4FKSB3", "name": "Login" } }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <span id="day">Today</span>
+    <span id="score"></span>
+    <button type="button" id="manage" aria-pressed="false">Edit list</button>
+  </header>
+  <ul id="list" data-dash-private></ul>
+  <p id="empty" hidden>No medicines yet. Add one below.</p>
+  <form id="form" hidden>
+    <label class="sr" for="name">Medicine</label>
+    <input id="name" data-dash-private maxlength="40" placeholder="Medicine" required />
+    <label class="sr" for="dose">Dose</label>
+    <input id="dose" data-dash-private maxlength="40" placeholder="Dose, e.g. 1 tablet" />
+    <label class="sr" for="times">Times</label>
+    <input
+      id="times"
+      data-dash-private
+      maxlength="60"
+      placeholder="Times, e.g. 08:00, 20:00"
+      required
+    />
+    <button type="submit" class="go">Add</button>
+  </form>
+  <p class="foot">Your own list. Follow your prescriber's instructions.</p>
+</div>

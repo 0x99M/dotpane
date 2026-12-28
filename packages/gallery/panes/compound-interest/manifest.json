@@ -1,0 +1,52 @@
+{
+  "name": "Compound interest",
+  "description": "A starting amount, a yearly interest rate, how often interest is added and how many years: see what it grows to, the interest earned and the effective yearly rate.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "amount": { "type": "number", "label": "Amount to start with", "default": 10000, "min": 0 },
+    "rate": {
+      "type": "number",
+      "label": "Yearly interest % to start with",
+      "default": 5,
+      "min": 0,
+      "max": 100
+    },
+    "years": {
+      "type": "number",
+      "label": "Years to start with",
+      "default": 10,
+      "min": 1,
+      "max": 100
+    },
+    "compounding": {
+      "type": "select",
+      "label": "Interest added",
+      "options": ["Yearly", "Quarterly", "Monthly", "Daily"],
+      "default": "Monthly"
+    }
+  },
+  "network": []
+}

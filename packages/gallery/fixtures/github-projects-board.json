@@ -1,0 +1,129 @@
+{
+  "responses": [
+    {
+      "match": ["api.github.com/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "viewer": {
+            "projectsV2": {
+              "nodes": [
+                {
+                  "id": "PVT_kwDOAExample01",
+                  "title": "Launch plan",
+                  "number": 3,
+                  "field": {
+                    "id": "PVTSSF_lADOAExample01",
+                    "name": "Status",
+                    "options": [
+                      {
+                        "id": "f75ad846",
+                        "name": "Todo",
+                        "color": "GRAY"
+                      },
+                      {
+                        "id": "47fc9ee4",
+                        "name": "In Progress",
+                        "color": "YELLOW"
+                      },
+                      {
+                        "id": "98236657",
+                        "name": "Done",
+                        "color": "GREEN"
+                      }
+                    ]
+                  },
+                  "items": {
+                    "totalCount": 4,
+                    "nodes": [
+                      {
+                        "id": "PVTI_lADOAExample0001",
+                        "isArchived": false,
+                        "fieldValueByName": {
+                          "name": "In Progress",
+                          "optionId": "47fc9ee4"
+                        },
+                        "content": {
+                          "__typename": "Issue",
+                          "title": "Write the launch announcement",
+                          "number": 142,
+                          "state": "OPEN",
+                          "repository": {
+                            "name": "website"
+                          },
+                          "assignees": {
+                            "nodes": [
+                              {
+                                "login": "octo-ada"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "PVTI_lADOAExample0002",
+                        "isArchived": false,
+                        "fieldValueByName": {
+                          "name": "Todo",
+                          "optionId": "f75ad846"
+                        },
+                        "content": {
+                          "__typename": "PullRequest",
+                          "title": "Add pricing page",
+                          "number": 150,
+                          "state": "OPEN",
+                          "repository": {
+                            "name": "website"
+                          },
+                          "assignees": {
+                            "nodes": [
+                              {
+                                "login": "octo-grace"
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "id": "PVTI_lADOAExample0003",
+                        "isArchived": false,
+                        "fieldValueByName": {
+                          "name": "Done",
+                          "optionId": "98236657"
+                        },
+                        "content": {
+                          "__typename": "Issue",
+                          "title": "Pick the launch date",
+                          "number": 120,
+                          "state": "CLOSED",
+                          "repository": {
+                            "name": "planning"
+                          },
+                          "assignees": {
+                            "nodes": []
+                          }
+                        }
+                      },
+                      {
+                        "id": "PVTI_lADOAExample0004",
+                        "isArchived": false,
+                        "fieldValueByName": null,
+                        "content": {
+                          "__typename": "DraftIssue",
+                          "title": "Ask support about FAQ updates",
+                          "assignees": {
+                            "nodes": []
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

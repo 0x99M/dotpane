@@ -1,0 +1,26 @@
+{
+  "order": 1713,
+  "plan": "max",
+  "extends": "chore-rotation",
+  "summary": "A weekly chore rota with points, swaps and skips, and a chart of how fairly chores are shared.",
+  "tags": ["chores", "home", "family", "rotation", "rota", "chart", "points"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Rota.",
+      "text": "Chores move on to the next person every Monday. Each chore has points from the pane settings, such as Bathroom=3, so bigger jobs count for more."
+    },
+    {
+      "head": "Swap.",
+      "text": "Pick another name on a chore to swap it this week, or Skip it when it is not needed. Ticking a chore gives its points to whoever has it."
+    },
+    {
+      "head": "Fair.",
+      "text": "Fairness charts the points each person earned over the last eight weeks, with each one's total against an equal share."
+    },
+    {
+      "head": "Save.",
+      "text": "Ticks, swaps and skips are kept in dash.storage for twelve weeks; last week can still be fixed."
+    }
+  ]
+}

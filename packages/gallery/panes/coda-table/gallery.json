@@ -1,0 +1,22 @@
+{
+  "order": 1502,
+  "plan": "pro",
+  "summary": "The rows of a Coda table as a compact grid, refreshed every 5 minutes.",
+  "note": "Coda is becoming Superhuman Docs. If coda.io starts redirecting, this pane stops working until it is updated.",
+  "tags": ["coda", "tables", "docs", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "With no doc set, the pane lists the docs your token can open with their IDs. With a doc but no table, it lists the doc's tables and views."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 5 minutes it asks Coda's API v1 for the table's rows in the order the table shows them, with your token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "The first columns of each row appear as a small grid: ticks for checkboxes, lists joined with commas."
+    }
+  ]
+}

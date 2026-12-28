@@ -1,0 +1,22 @@
+{
+  "order": 4515,
+  "plan": "max",
+  "extends": "finland-transit",
+  "summary": "Real-time departures from up to four Finnish stops, a mode filter and the alerts for their lines.",
+  "tags": ["transit", "finland", "helsinki", "hsl", "travel", "commute", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 3 minutes one GraphQL query to the Digitransit routing API brings the departures for all your stops, with your free key added by the server."
+    },
+    {
+      "head": "Filter.",
+      "text": "Each stop gets a card with live minutes and delays. Tap Bus, Tram, Train, Metro or Ferry to hide or show that mode on every card."
+    },
+    {
+      "head": "Alerts.",
+      "text": "The same query brings the alerts for your stops and every line that serves them, the most severe first."
+    }
+  ]
+}

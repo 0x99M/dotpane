@@ -1,0 +1,651 @@
+{
+  "responses": [
+    {
+      "match": ["api.heroku.com/apps/shop-api/dynos"],
+      "method": "DELETE",
+      "status": 202,
+      "json": {}
+    },
+    {
+      "match": ["api.heroku.com/apps/shop-api/dynos"],
+      "json": [
+        {
+          "attach_url": null,
+          "command": "node dist/server.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd01",
+          "name": "web.1",
+          "release": {
+            "id": "01234567-89ab-cdef-0123-456789abce01",
+            "version": 142
+          },
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "size": "Standard-1X",
+          "state": "up",
+          "type": "web",
+          "updated_at": "__AGO_2h__"
+        },
+        {
+          "attach_url": null,
+          "command": "node dist/server.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd02",
+          "name": "web.2",
+          "release": {
+            "id": "01234567-89ab-cdef-0123-456789abce01",
+            "version": 142
+          },
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "size": "Standard-1X",
+          "state": "up",
+          "type": "web",
+          "updated_at": "__AGO_2h__"
+        },
+        {
+          "attach_url": null,
+          "command": "node dist/worker.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd03",
+          "name": "worker.1",
+          "release": {
+            "id": "01234567-89ab-cdef-0123-456789abce01",
+            "version": 142
+          },
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "size": "Standard-1X",
+          "state": "crashed",
+          "type": "worker",
+          "updated_at": "__AGO_12m__"
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/shop-api/releases"],
+      "json": [
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000142"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_2h__",
+          "description": "Deploy 9f2c1a7",
+          "id": "01234567-89ab-cdef-0123-456789100142",
+          "updated_at": "__AGO_2h__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200142"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 142,
+          "current": true,
+          "output_stream_url": null,
+          "eligible_for_rollback": false
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000141"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_5h__",
+          "description": "Set LOG_LEVEL config vars",
+          "id": "01234567-89ab-cdef-0123-456789100141",
+          "updated_at": "__AGO_5h__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200141"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 141,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000140"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_1d__",
+          "description": "Deploy 4e3d2c1",
+          "id": "01234567-89ab-cdef-0123-456789100140",
+          "updated_at": "__AGO_1d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200140"
+          },
+          "status": "failed",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "dev@example.com"
+          },
+          "version": 140,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000139"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_1d__",
+          "description": "Deploy 7c6b5a4",
+          "id": "01234567-89ab-cdef-0123-456789100139",
+          "updated_at": "__AGO_1d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200139"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "dev@example.com"
+          },
+          "version": 139,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000138"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_3d__",
+          "description": "Deploy 5e4d3c2",
+          "id": "01234567-89ab-cdef-0123-456789100138",
+          "updated_at": "__AGO_3d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200138"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 138,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000137"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_4d__",
+          "description": "Update REDIS_URL by heroku-redis",
+          "id": "01234567-89ab-cdef-0123-456789100137",
+          "updated_at": "__AGO_4d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200137"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 137,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000136"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_6d__",
+          "description": "Deploy 3c2b1a0",
+          "id": "01234567-89ab-cdef-0123-456789100136",
+          "updated_at": "__AGO_6d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200136"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 136,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000135"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_9d__",
+          "description": "Rollback to v133",
+          "id": "01234567-89ab-cdef-0123-456789100135",
+          "updated_at": "__AGO_9d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200135"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 135,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000134"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_9d__",
+          "description": "Deploy 0f9e8d7",
+          "id": "01234567-89ab-cdef-0123-456789100134",
+          "updated_at": "__AGO_9d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200134"
+          },
+          "status": "failed",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 134,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        },
+        {
+          "addon_plan_names": ["heroku-postgresql:essential-1"],
+          "artifacts": [
+            {
+              "type": "slug",
+              "id": "01234567-89ab-cdef-0123-456789000133"
+            }
+          ],
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "created_at": "__AGO_12d__",
+          "description": "Deploy 1a2b3c4",
+          "id": "01234567-89ab-cdef-0123-456789100133",
+          "updated_at": "__AGO_12d__",
+          "slug": {
+            "id": "01234567-89ab-cdef-0123-456789200133"
+          },
+          "status": "succeeded",
+          "user": {
+            "id": "01234567-89ab-cdef-0123-456789abcd97",
+            "email": "ops@example.com"
+          },
+          "version": 133,
+          "current": false,
+          "output_stream_url": null,
+          "eligible_for_rollback": true
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/shop-api/formation"],
+      "json": [
+        {
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "command": "node dist/server.js",
+          "created_at": "__AGO_400d__",
+          "dyno_size": {
+            "id": "01234567-89ab-cdef-0123-456789abcd80",
+            "name": "Standard-1X"
+          },
+          "id": "01234567-89ab-cdef-0123-456789abcd81",
+          "quantity": 2,
+          "size": "Standard-1X",
+          "type": "web",
+          "updated_at": "__AGO_30d__"
+        },
+        {
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "command": "node dist/worker.js",
+          "created_at": "__AGO_400d__",
+          "dyno_size": {
+            "id": "01234567-89ab-cdef-0123-456789abcd80",
+            "name": "Standard-1X"
+          },
+          "id": "01234567-89ab-cdef-0123-456789abcd82",
+          "quantity": 1,
+          "size": "Standard-1X",
+          "type": "worker",
+          "updated_at": "__AGO_30d__"
+        },
+        {
+          "app": {
+            "name": "shop-api",
+            "id": "01234567-89ab-cdef-0123-456789abcf01"
+          },
+          "command": "node dist/release.js",
+          "created_at": "__AGO_400d__",
+          "dyno_size": {
+            "id": "01234567-89ab-cdef-0123-456789abcd83",
+            "name": "Basic"
+          },
+          "id": "01234567-89ab-cdef-0123-456789abcd84",
+          "quantity": 0,
+          "size": "Basic",
+          "type": "release",
+          "updated_at": "__AGO_400d__"
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/shop-api"],
+      "method": "PATCH",
+      "json": {
+        "acm": true,
+        "archived_at": null,
+        "buildpack_provided_description": "Node.js",
+        "build_stack": {
+          "id": "01234567-89ab-cdef-0123-456789abcd99",
+          "name": "heroku-24"
+        },
+        "created_at": "__AGO_400d__",
+        "generation": {
+          "id": "01234567-89ab-cdef-0123-456789abcd98",
+          "name": "cedar"
+        },
+        "git_url": "https://git.heroku.com/shop-api.git",
+        "id": "01234567-89ab-cdef-0123-456789abcf01",
+        "internal_routing": false,
+        "maintenance": true,
+        "name": "shop-api",
+        "owner": {
+          "email": "ops@example.com",
+          "id": "01234567-89ab-cdef-0123-456789abcd97"
+        },
+        "organization": {
+          "id": "01234567-89ab-cdef-0123-456789abcd96",
+          "name": "acme"
+        },
+        "team": {
+          "id": "01234567-89ab-cdef-0123-456789abcd96",
+          "name": "acme"
+        },
+        "region": {
+          "id": "01234567-89ab-cdef-0123-456789abcd95",
+          "name": "eu"
+        },
+        "released_at": "__AGO_2h__",
+        "repo_size": null,
+        "slug_size": 52428800,
+        "space": null,
+        "stack": {
+          "id": "01234567-89ab-cdef-0123-456789abcd99",
+          "name": "heroku-24"
+        },
+        "updated_at": "__AGO_2h__",
+        "web_url": "https://shop-api-3f9a2b1c4d5e.herokuapp.com/"
+      }
+    },
+    {
+      "match": ["api.heroku.com/apps"],
+      "json": [
+        {
+          "acm": true,
+          "archived_at": null,
+          "buildpack_provided_description": "Node.js",
+          "build_stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "created_at": "__AGO_400d__",
+          "generation": {
+            "id": "01234567-89ab-cdef-0123-456789abcd98",
+            "name": "cedar"
+          },
+          "git_url": "https://git.heroku.com/shop-api.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf01",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "shop-api",
+          "owner": {
+            "email": "ops@example.com",
+            "id": "01234567-89ab-cdef-0123-456789abcd97"
+          },
+          "organization": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "team": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "region": {
+            "id": "01234567-89ab-cdef-0123-456789abcd95",
+            "name": "eu"
+          },
+          "released_at": "__AGO_2h__",
+          "repo_size": null,
+          "slug_size": 52428800,
+          "space": null,
+          "stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "updated_at": "__AGO_2h__",
+          "web_url": "https://shop-api-3f9a2b1c4d5e.herokuapp.com/"
+        },
+        {
+          "acm": true,
+          "archived_at": null,
+          "buildpack_provided_description": "Node.js",
+          "build_stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "created_at": "__AGO_300d__",
+          "generation": {
+            "id": "01234567-89ab-cdef-0123-456789abcd98",
+            "name": "cedar"
+          },
+          "git_url": "https://git.heroku.com/shop-web.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf11",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "shop-web",
+          "owner": {
+            "email": "ops@example.com",
+            "id": "01234567-89ab-cdef-0123-456789abcd97"
+          },
+          "organization": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "team": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "region": {
+            "id": "01234567-89ab-cdef-0123-456789abcd95",
+            "name": "eu"
+          },
+          "released_at": "__AGO_1d__",
+          "repo_size": null,
+          "slug_size": 31457280,
+          "space": null,
+          "stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "updated_at": "__AGO_1d__",
+          "web_url": "https://shop-web-8a7b6c5d4e3f.herokuapp.com/"
+        },
+        {
+          "acm": false,
+          "archived_at": null,
+          "buildpack_provided_description": "Ruby/Rack",
+          "build_stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd94",
+            "name": "heroku-22"
+          },
+          "created_at": "__AGO_200d__",
+          "generation": {
+            "id": "01234567-89ab-cdef-0123-456789abcd98",
+            "name": "cedar"
+          },
+          "git_url": "https://git.heroku.com/docs-preview.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf21",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "docs-preview",
+          "owner": {
+            "email": "dev@example.com",
+            "id": "01234567-89ab-cdef-0123-456789abcd93"
+          },
+          "organization": null,
+          "team": null,
+          "region": {
+            "id": "01234567-89ab-cdef-0123-456789abcd92",
+            "name": "us"
+          },
+          "released_at": "__AGO_6d__",
+          "repo_size": null,
+          "slug_size": 41943040,
+          "space": null,
+          "stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd94",
+            "name": "heroku-22"
+          },
+          "updated_at": "__AGO_5h__",
+          "web_url": "https://docs-preview-1b2c3d4e5f6a.herokuapp.com/"
+        },
+        {
+          "acm": false,
+          "archived_at": null,
+          "buildpack_provided_description": "Python",
+          "build_stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "created_at": "__AGO_500d__",
+          "generation": {
+            "id": "01234567-89ab-cdef-0123-456789abcd98",
+            "name": "cedar"
+          },
+          "git_url": "https://git.heroku.com/legacy-cron.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf31",
+          "internal_routing": false,
+          "maintenance": true,
+          "name": "legacy-cron",
+          "owner": {
+            "email": "ops@example.com",
+            "id": "01234567-89ab-cdef-0123-456789abcd97"
+          },
+          "organization": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "team": {
+            "id": "01234567-89ab-cdef-0123-456789abcd96",
+            "name": "acme"
+          },
+          "region": {
+            "id": "01234567-89ab-cdef-0123-456789abcd92",
+            "name": "us"
+          },
+          "released_at": "__AGO_40d__",
+          "repo_size": null,
+          "slug_size": 20971520,
+          "space": null,
+          "stack": {
+            "id": "01234567-89ab-cdef-0123-456789abcd99",
+            "name": "heroku-24"
+          },
+          "updated_at": "__AGO_20d__",
+          "web_url": "https://legacy-cron-9f8e7d6c5b4a.herokuapp.com/"
+        }
+      ]
+    }
+  ]
+}

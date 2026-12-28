@@ -1,0 +1,26 @@
+{
+  "order": 4005,
+  "plan": "max",
+  "extends": "home-inventory",
+  "summary": "A home register with values, photos and serial numbers, room totals and an export for insurance.",
+  "tags": ["home", "inventory", "insurance", "rooms", "photos", "export"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Record.",
+      "text": "Add a thing with its room, category, count, value, purchase date, model or serial number and a note. Pick a photo and the pane shrinks it to a small thumbnail kept with the item."
+    },
+    {
+      "head": "Rooms.",
+      "text": "Rooms shows a card for each room with what is in it and what it is worth. Items lists everything with search and sorting by name, value or date."
+    },
+    {
+      "head": "Report.",
+      "text": "Report adds up the value by category and lists things that still lack a value, a photo or a serial number, which an insurer may ask for."
+    },
+    {
+      "head": "Export.",
+      "text": "Show the list as CSV, or a JSON backup that includes the photos, as text to copy. Kept in dash.storage, with room for about 16 photos."
+    }
+  ]
+}

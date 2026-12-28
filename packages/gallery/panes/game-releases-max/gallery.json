@@ -1,0 +1,27 @@
+{
+  "order": 4709,
+  "plan": "max",
+  "extends": "game-releases",
+  "summary": "Upcoming and just-released games by platform, with ratings, details and a watchlist countdown.",
+  "note": "RAWG’s free tier has conditions on commercial use; check RAWG’s terms against how you use it.",
+  "tags": ["games", "gaming", "rawg", "releases", "calendar", "watchlist"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Get a free API key at rawg.io/apidocs and add it in the pane settings. The proxy adds it to each request; the pane never sees it."
+    },
+    {
+      "head": "Browse.",
+      "text": "Every 6 hours two RAWG calls fetch the 40 most-followed games due in your window, grouped by month, and those released in the last 30 days with ratings and Metacritic scores."
+    },
+    {
+      "head": "Open.",
+      "text": "Select a game for its genres, studio, publisher, age rating and description: one more call, cached for an hour."
+    },
+    {
+      "head": "Watch.",
+      "text": "Add up to 30 games to the watchlist in the pane's storage. It counts down the days to each release and keeps dates current when they change."
+    }
+  ]
+}

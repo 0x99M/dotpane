@@ -1,0 +1,22 @@
+{
+  "order": 3114,
+  "plan": "pro",
+  "summary": "The newest Stack Overflow questions for a tag, with score, answers and age.",
+  "note": "Without a key, Stack Exchange allows 300 calls a day from one address. Past that, the pane waits until the next day.",
+  "tags": ["stack-overflow", "questions", "developer", "community"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the public Stack Exchange API for the 20 newest Stack Overflow questions with the tag in its settings. No key is needed; the answer is cached for 10 minutes."
+    },
+    {
+      "head": "Fair use.",
+      "text": "Without a key Stack Exchange allows 300 calls a day from one address, so the pane asks at most 96 times a day and waits whenever the API asks it to back off."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the score, the number of answers (lime when one is accepted), the title and its age. Click a question to open it on Stack Overflow."
+    }
+  ]
+}

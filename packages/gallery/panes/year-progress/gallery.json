@@ -1,0 +1,21 @@
+{
+  "order": 102,
+  "plan": "pro",
+  "summary": "How much of the year has passed, with the days left and a bar for today.",
+  "tags": ["time", "dates", "progress", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Measure.",
+      "text": "The pane takes the time since 1 January and divides it by the length of the year in your own time zone, leap years included."
+    },
+    {
+      "head": "Show.",
+      "text": "It writes the percentage, fills the bar, and counts the day of the year and the days left."
+    },
+    {
+      "head": "Tick.",
+      "text": "A local timer updates it every second, so it needs no network. A second bar shows how much of today has passed."
+    }
+  ]
+}

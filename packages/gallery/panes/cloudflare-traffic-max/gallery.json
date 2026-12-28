@@ -1,0 +1,26 @@
+{
+  "order": 511,
+  "plan": "max",
+  "extends": "cloudflare-traffic",
+  "summary": "A Cloudflare zone's week: daily charts, cache hit ratio, threats blocked and top countries.",
+  "tags": ["cloudflare", "analytics", "traffic", "security", "cdn", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GraphQL Analytics call asks for the last 7 days of the zone, day by day, with your API token as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "Switch the chart between requests, visitors and threats per day; today is the lime bar."
+    },
+    {
+      "head": "Sum up.",
+      "text": "Totals for the week: requests, cache hit ratio, bandwidth served and threats blocked."
+    },
+    {
+      "head": "Map.",
+      "text": "The top countries by requests, each with its share and the threats that came from it."
+    }
+  ]
+}

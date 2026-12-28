@@ -1,0 +1,13 @@
+{
+  "name": "Plain inbox",
+  "description": "Your Plain support inbox at a glance: Todo threads by label and by assignee, how long they have waited, a label filter, and assigning a thread to a teammate from the pane.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "PLAIN_KEY": {
+      "label": "Plain API key (thread read and assign, user and label read)",
+      "hosts": ["core-api.uk.plain.com"],
+      "required": true
+    }
+  },
+  "network": ["core-api.uk.plain.com"]
+}

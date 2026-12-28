@@ -1,0 +1,26 @@
+<div class="pane">
+  <header>
+    <strong>Bitrise build board</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Apps"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <p id="tabs" class="tabs" role="tablist" aria-label="Workflow"></p>
+      <p class="actions">
+        <button id="rebuild" type="button" class="act">Rebuild</button>
+        <button id="abort" type="button" class="act">Abort</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <h3 id="chart-label">Build time</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Build times"></svg>
+      <ul id="builds" class="events" aria-label="Builds"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

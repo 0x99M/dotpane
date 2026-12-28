@@ -1,0 +1,20 @@
+{
+  "name": "Front inbox",
+  "description": "The open conversations in one of your Front inboxes, the longest waiting first, with the contact, who has it and its tags.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "inbox": {
+      "type": "string",
+      "label": "Inbox name or ID (empty for your first inbox)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "FRONT_TOKEN": {
+      "label": "Front API token with access to your shared inboxes",
+      "hosts": ["api2.frontapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api2.frontapp.com"]
+}

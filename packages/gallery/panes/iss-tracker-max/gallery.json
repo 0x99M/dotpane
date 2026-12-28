@@ -1,0 +1,26 @@
+{
+  "order": 1013,
+  "plan": "max",
+  "extends": "iss-tracker",
+  "summary": "The ISS's path for the next orbit and its next passes over your place, with the ones you may see marked.",
+  "tags": ["space", "iss", "science", "maps", "satellites", "astronomy"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Orbit.",
+      "text": "Once an hour the pane fetches the ISS's orbit (a two-line element set) from the free Where the ISS at? API. No key is needed."
+    },
+    {
+      "head": "Track.",
+      "text": "From that orbit it works out the station's position in your browser and draws the next orbit as a line, the last half orbit dimmer, and the area that can see it."
+    },
+    {
+      "head": "Passes.",
+      "text": "It steps through the next 48 hours, every 30 seconds, and lists each time the ISS climbs above your minimum height: when, how high, how long and which way."
+    },
+    {
+      "head": "Visible?",
+      "text": "A pass is marked as maybe visible when your sky is dark and the station is still in sunlight, which is when it shines as a bright moving star."
+    }
+  ]
+}

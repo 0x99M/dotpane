@@ -1,0 +1,21 @@
+{
+  "order": 3720,
+  "plan": "pro",
+  "summary": "The pipelines of a ZenHub board with issue counts, estimate points and the top issues.",
+  "tags": ["zenhub", "github", "kanban", "agile"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The first time, the pane asks ZenHub's GraphQL API for the workspace with your name (or your first) and keeps its ID in the pane's storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes one query reads the board's pipelines and up to 30 issues in each, with your personal API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each pipeline shows its issue count, the estimate points it holds, a bar against the fullest pipeline and its first two issues."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<div class="pane">
+  <form id="form" class="search" role="search">
+    <input
+      id="q"
+      type="search"
+      maxlength="40"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Type a word"
+      aria-label="Word"
+    />
+    <button type="submit" class="primary">Find</button>
+  </form>
+  <div class="bar">
+    <span
+      ><a id="word" class="word" target="_blank" rel="noopener noreferrer"></a>
+      <span id="syllables" class="muted"></span
+    ></span>
+    <div class="filters">
+      <input id="starts" maxlength="10" placeholder="Starts with" aria-label="Starts with" />
+      <select id="length" aria-label="Length">
+        <option value="0-99">Any length</option>
+        <option value="1-4">1–4 letters</option>
+        <option value="5-7">5–7 letters</option>
+        <option value="8-99">8+ letters</option>
+      </select>
+      <button id="collect" type="button" aria-pressed="false">Collect</button>
+    </div>
+  </div>
+  <div class="tabs" id="kinds" role="tablist" aria-label="Kind of word"></div>
+  <div class="body">
+    <div id="words" class="words" aria-live="polite"></div>
+    <aside class="saved" aria-label="Saved words">
+      <div class="bar">
+        <b id="saved-title">Saved</b>
+        <button id="clear" type="button" class="small">Clear</button>
+      </div>
+      <div id="saved" class="words"></div>
+    </aside>
+  </div>
+  <footer class="foot">
+    <p id="status" class="status">Uses your Wordnik API key from the settings.</p>
+    <a class="credit" href="https://www.wordnik.com/" target="_blank" rel="noopener noreferrer"
+      >Powered by Wordnik</a
+    >
+  </footer>
+</div>

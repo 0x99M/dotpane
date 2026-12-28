@@ -1,0 +1,26 @@
+{
+  "order": 22,
+  "plan": "max",
+  "extends": "pocket-synth",
+  "summary": "Two octaves of keys, four waves, attack and release, and a 16-step sequencer that keeps its pattern.",
+  "tags": ["fun", "music", "audio"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Start.",
+      "text": "The first key or Play creates an AudioContext, because browsers start sound only after a click or a key press."
+    },
+    {
+      "head": "Play.",
+      "text": "Click the keys or use the computer keyboard: Z to M for the lower octave, Q to I for the upper one. A note sounds while the key is held."
+    },
+    {
+      "head": "Shape.",
+      "text": "Each note is an oscillator with a gain envelope: it swells over the attack time and fades over the release time, in the wave you picked."
+    },
+    {
+      "head": "Loop.",
+      "text": "The 16-step sequencer schedules notes ahead on the audio clock at the tempo you set. The pattern and sound are saved in dash.storage a moment after a change."
+    }
+  ]
+}

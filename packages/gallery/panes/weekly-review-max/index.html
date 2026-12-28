@@ -1,0 +1,57 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="Show">
+      <button type="button" data-view="review" aria-pressed="true">Review</button>
+      <button type="button" data-view="past" aria-pressed="false">Past</button>
+      <button type="button" data-view="trends" aria-pressed="false">Trends</button>
+    </div>
+    <span id="streak" class="streak"></span>
+  </header>
+  <section id="review" class="view">
+    <div class="title">
+      <strong id="week">This week</strong>
+      <span id="status"></span>
+    </div>
+    <ol id="steps" class="steps" aria-label="Progress"></ol>
+    <div class="work">
+      <div id="ask" class="ask">
+        <label id="q" for="answer" class="q">Question</label>
+        <textarea id="answer" maxlength="400" placeholder="Write a few lines"></textarea>
+        <div id="rate" class="rate" role="group" aria-labelledby="q" hidden></div>
+        <div class="nav">
+          <button id="back" type="button">Back</button>
+          <span id="count" class="count"></span>
+          <button id="forward" type="button" class="primary">Next</button>
+        </div>
+      </div>
+      <div id="read" class="read" hidden>
+        <dl id="answers"></dl>
+        <button id="edit" type="button">Edit answers</button>
+      </div>
+      <aside id="last" class="last" hidden>
+        <h2 id="last-q">Last week</h2>
+        <p id="last-a" data-dash-private></p>
+      </aside>
+    </div>
+  </section>
+  <section id="past" class="view" hidden>
+    <label class="sr" for="find">Search reviews</label>
+    <input id="find" type="search" placeholder="Search your reviews" autocomplete="off" />
+    <ul id="list" class="list"></ul>
+    <p id="none" class="muted" hidden>No reviews yet.</p>
+    <div id="open" class="open" hidden>
+      <div class="title">
+        <button id="close" type="button" class="icon" aria-label="Back to the list">‹</button>
+        <strong id="open-week"></strong>
+        <button id="redo" type="button">Edit</button>
+      </div>
+      <dl id="open-answers"></dl>
+    </div>
+  </section>
+  <section id="trends" class="view" hidden>
+    <div class="chart-wrap">
+      <svg id="chart" class="chart" role="img" aria-label="Week ratings"></svg>
+    </div>
+    <dl id="facts" class="facts"></dl>
+  </section>
+</div>

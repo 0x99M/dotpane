@@ -1,0 +1,34 @@
+{
+  "name": "Weather alert desk",
+  "description": "Every active National Weather Service alert for a US state or for one exact point: a severity overview you can filter by, the alerts grouped by severity with live countdowns to when they end, and the full text of the one you pick, with what to do. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "mode": {
+      "type": "select",
+      "label": "Show alerts for",
+      "options": ["A state", "A point"],
+      "default": "A state"
+    },
+    "state": {
+      "type": "string",
+      "label": "US state or territory (two-letter code, e.g. TX)",
+      "default": "TX"
+    },
+    "placeName": { "type": "string", "label": "Name of the point", "default": "Houston" },
+    "latitude": {
+      "type": "number",
+      "label": "Point latitude",
+      "default": 29.7604,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Point longitude",
+      "default": -95.3698,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "network": ["api.weather.gov"]
+}

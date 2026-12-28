@@ -1,0 +1,18 @@
+{
+  "name": "Go module versions",
+  "description": "The latest version of a Go module and its newest tagged releases with their dates, from the public Go module proxy (proxy.golang.org). No key needed.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "module": {
+      "type": "string",
+      "label": "Go module path (such as golang.org/x/text)",
+      "default": "golang.org/x/text"
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "List prereleases (beta, rc)",
+      "default": false
+    }
+  },
+  "network": ["proxy.golang.org"]
+}

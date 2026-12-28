@@ -1,0 +1,82 @@
+<div class="pane">
+  <header>
+    <img id="emblem" alt="" hidden />
+    <div class="title">
+      <span id="name">Football league centre</span>
+      <span id="season" class="muted"></span>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-table" data-tab="table" aria-selected="true">
+        Table
+      </button>
+      <button type="button" role="tab" id="tab-matches" data-tab="matches" aria-selected="false">
+        Matches
+      </button>
+      <button type="button" role="tab" id="tab-scorers" data-tab="scorers" aria-selected="false">
+        Scorers
+      </button>
+    </div>
+  </header>
+  <div class="body">
+    <main>
+      <section id="view-table" role="tabpanel" aria-labelledby="tab-table">
+        <div class="bar">
+          <div class="seg" role="group" aria-label="Table type">
+            <button type="button" data-kind="TOTAL" aria-pressed="true">Overall</button>
+            <button type="button" data-kind="HOME" aria-pressed="false">Home</button>
+            <button type="button" data-kind="AWAY" aria-pressed="false">Away</button>
+          </div>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="pos"><abbr title="Position">#</abbr></th>
+                <th scope="col" class="club">Club</th>
+                <th scope="col" class="num"><abbr title="Played">P</abbr></th>
+                <th scope="col" class="num"><abbr title="Won">W</abbr></th>
+                <th scope="col" class="num"><abbr title="Drawn">D</abbr></th>
+                <th scope="col" class="num"><abbr title="Lost">L</abbr></th>
+                <th scope="col" class="num wide"><abbr title="Goals for">GF</abbr></th>
+                <th scope="col" class="num wide"><abbr title="Goals against">GA</abbr></th>
+                <th scope="col" class="num"><abbr title="Goal difference">GD</abbr></th>
+                <th scope="col" class="num pts"><abbr title="Points">Pts</abbr></th>
+                <th scope="col" class="wide">Form</th>
+              </tr>
+            </thead>
+            <tbody id="table-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="view-matches" role="tabpanel" aria-labelledby="tab-matches" hidden>
+        <div class="bar">
+          <button type="button" id="prev" class="step" aria-label="Previous matchday">‹</button>
+          <span id="round" class="round"></span>
+          <button type="button" id="next" class="step" aria-label="Next matchday">›</button>
+          <label class="only"><input type="checkbox" id="only-mine" /> Only my team</label>
+        </div>
+        <ul id="match-list" class="scroll matches"></ul>
+      </section>
+      <section id="view-scorers" role="tabpanel" aria-labelledby="tab-scorers" hidden>
+        <ol id="scorer-list" class="scroll scorers"></ol>
+      </section>
+      <p id="note" class="note">Loading…</p>
+    </main>
+    <aside id="card" aria-label="Your team" hidden>
+      <div class="card-head">
+        <img id="card-crest" alt="" hidden />
+        <b id="card-name"></b>
+      </div>
+      <p class="card-big"><span id="card-pos"></span> <small id="card-pts"></small></p>
+      <div id="card-form" class="dots"></div>
+      <dl>
+        <dt>Last result</dt>
+        <dd id="card-last">—</dd>
+        <dt>Next match</dt>
+        <dd id="card-next">—</dd>
+        <dt>Home · Away</dt>
+        <dd id="card-split">—</dd>
+      </dl>
+    </aside>
+  </div>
+</div>

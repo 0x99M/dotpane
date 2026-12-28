@@ -1,0 +1,22 @@
+{
+  "order": 3421,
+  "plan": "max",
+  "extends": "codemagic-builds",
+  "summary": "30 days of Codemagic builds by outcome per app, the latest builds, and a Start build form.",
+  "tags": ["codemagic", "ci", "mobile", "flutter", "builds", "devops", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your team's latest 20 builds, for all apps or the app you pick. Builds per day for 30 days are read every 30 minutes."
+    },
+    {
+      "head": "Chart.",
+      "text": "Stacked bars count each day's builds: finished in lime, failed and timed out in red, canceled in dark, with the share that finished."
+    },
+    {
+      "head": "Act.",
+      "text": "For a picked app, choose a workflow and branch and start a build. The button asks for a second click first."
+    }
+  ]
+}

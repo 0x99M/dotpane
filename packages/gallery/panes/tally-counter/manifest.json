@@ -1,0 +1,9 @@
+{
+  "name": "Tally counter",
+  "description": "One big counter with plus, minus and reset buttons, kept in pane storage.",
+  "size": { "default": [3, 3], "min": [2, 3] },
+  "props": {
+    "label": { "type": "string", "label": "Label", "default": "Cups of coffee" },
+    "step": { "type": "number", "label": "Step", "default": 1, "min": 1, "max": 1000 }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order": 120,
+  "plan": "pro",
+  "summary": "Sunrise, sunset and day length for a place, with the Sun on its arc.",
+  "tags": ["sun", "daylight", "sunrise", "astronomy", "weather"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Place.",
+      "text": "Set a place's name, latitude, longitude and time zone. London is filled in to start."
+    },
+    {
+      "head": "Compute.",
+      "text": "The pane runs NOAA's solar equations in your browser to find sunrise, sunset and solar noon. No API is called."
+    },
+    {
+      "head": "Show.",
+      "text": "It writes the times and the day length, and moves the Sun along its arc every minute, with the daylight left."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site hand-off sheet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 100vh; display: flex; flex-direction: column; gap: 44px; padding: 48px; background: #ffffff; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 15px; font-weight: 500; line-height: 1.5">
+
+<header><h1 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.05">Landing site: hand-off sheet</h1><p style="margin: 8px 0 0; max-width: 760px; font-size: 17px; color: #3d434d">Every page of dotpane.com, the file that draws it, its search metadata, and the tokens and rules to build it from. The app at app.dotpane.com is not covered here.</p></header>
+
+<section style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Pages</h2>
+<table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 13.5px">
+<thead><tr style="background: #f1f3f5"><th scope="col" style="padding: 10px 12px; width: 15%">Address</th><th scope="col" style="padding: 10px 12px; width: 11%">Design file</th><th scope="col" style="padding: 10px 12px; width: 21%">Title tag</th><th scope="col" style="padding: 10px 12px">Meta description</th><th scope="col" style="padding: 10px 12px; width: 7%">Indexed</th><th scope="col" style="padding: 10px 12px; width: 13%">Structured data</th></tr></thead>
+<tbody><sc-for list="{{pages}}" as="p" hint-placeholder-count="17"><tr style="border-top: 1px solid #e3e6ea; vertical-align: top"><th scope="row" style="padding: 10px 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; font-weight: 500; overflow-wrap: anywhere">{{p.url}}</th><td style="padding: 10px 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #5b6270">{{p.file}}</td><td style="padding: 10px 12px">{{p.title}} <span style="color: #5b6270; white-space: nowrap">{{p.titleLen}}</span></td><td style="padding: 10px 12px; color: #3d434d">{{p.desc}} <span style="color: #5b6270; white-space: nowrap">{{p.descLen}}</span></td><td style="padding: 10px 12px; font-weight: 700">{{p.index}}</td><td style="padding: 10px 12px; color: #3d434d">{{p.data}}</td></tr></sc-for></tbody>
+</table>
+<p style="margin: 0; font-size: 13.5px; color: #5b6270">Numbers in brackets are character counts. Titles stay within 63 and descriptions within 158.</p>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Colour</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px">
+<sc-for list="{{colors}}" as="c" hint-placeholder-count="12"><div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 44px; height: 44px; border-radius: 14px; background: {{c.hex}}; box-shadow: inset 0 0 0 1px rgba(20, 24, 32, 0.12)"></span><span><span style="display: block; font-weight: 700">{{c.name}}</span><span style="display: block; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #5b6270">{{c.hex}}</span></span></div></sc-for>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Type, shape and layout</h2>
+<table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px">
+<tbody><sc-for list="{{tokens}}" as="t" hint-placeholder-count="11"><tr style="border-top: 1px solid #e3e6ea; vertical-align: top"><th scope="row" style="padding: 9px 12px 9px 0; width: 34%; font-weight: 700">{{t.name}}</th><td style="padding: 9px 0; color: #3d434d">{{t.value}}</td></tr></sc-for></tbody>
+</table>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Build rules</h2>
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; color: #24272c"><sc-for list="{{rules}}" as="r" hint-placeholder-count="12"><li>{{r.text}}</li></sc-for></ol>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Coming-soon launch</h2>
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; color: #24272c"><sc-for list="{{soon}}" as="r" hint-placeholder-count="5"><li>{{r.text}}</li></sc-for></ol>
+<h2 style="margin: 14px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Still open</h2>
+<ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; color: #24272c"><sc-for list="{{open}}" as="r" hint-placeholder-count="10"><li>{{r.text}}</li></sc-for></ol>
+<h2 style="margin: 14px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Shared parts</h2>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; color: #24272c"><sc-for list="{{parts}}" as="r" hint-placeholder-count="6"><li>{{r.text}}</li></sc-for></ul>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":2500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const text = (list) => list.map((t) => ({ text: t }));
+    const org = 'Organization';
+    const pages = [
+      ['/', 'Landing', 'Dotpane: a canvas for your own HTML, CSS and JS components', 'Write small components in HTML, CSS and JS, drop them on a dotted grid and let them call your APIs while your keys stay on the server. Free for 14 days.', 'Yes', org + ', WebSite, SoftwareApplication with the Pro offer. No rating.'],
+      ['/pricing', 'SitePricing', 'Pricing: one plan, free for 14 days — Dotpane', 'Dotpane Pro is $9 a month or $90 a year for 20 canvases, 100 panes and 100,000 API calls a month. Try it free for 14 days, no card needed.', 'Yes', org + ', BreadcrumbList'],
+      ['/security', 'SiteSecurity', 'How Dotpane keeps your API keys out of the browser', 'Secrets are encrypted with AES-256-GCM, panes run in a sandboxed frame on a separate domain, and a key is only ever sent to the hosts you allow.', 'Yes', org + ', BreadcrumbList'],
+      ['/docs/dash-fetch (one per docs page)', 'SiteDocs', 'dash.fetch: make API requests from a pane — Dotpane Docs', 'Reference for dash.fetch: its options, the response object, how to add a secret with a placeholder, the limits and every error code.', 'Yes', 'TechArticle, BreadcrumbList'],
+      ['/panes', 'SiteGallery', 'Example panes with source code — Dotpane', 'Charts, tables, timers and small tools written as Dotpane panes. Each example runs on the page and shows its HTML, CSS, JS and manifest.', 'Yes', 'ItemList, BreadcrumbList'],
+      ['/panes/live-requests-chart (one per example)', 'SitePane', 'Live requests chart: an example pane with code — Dotpane', 'A pane that polls a metrics API every 15 seconds and draws the last ten minutes as a line. Full HTML, CSS, JS and manifest to copy.', 'Yes', 'SoftwareSourceCode, BreadcrumbList'],
+      ['/blog', 'SiteBlog', 'Blog: dashboards, API keys and sandboxing — Dotpane', 'Guides for people who build their own dashboards: hiding API keys, fixing CORS errors, sandboxing untrusted code, and panes worth copying.', 'Yes', 'Blog'],
+      ['/blog/hide-api-key-frontend-javascript (one per post)', 'SitePost', 'How to hide an API key in frontend JavaScript', 'You can’t hide an API key in frontend JavaScript: the browser has to send it. Here are the three ways to keep it on a server, and what each costs.', 'Yes', 'BlogPosting, BreadcrumbList'],
+      ['/blog/rss.xml', 'none', 'Feed of the posts', '', 'n/a', ''],
+      ['/changelog', 'SiteChangelog', 'Changelog: what changed in Dotpane', 'Every Dotpane release, newest first: what was added, what changed and what was fixed.', 'Yes', org],
+      ['/contact', 'SiteContact', 'Contact Dotpane: support, billing and security reports', 'Email Dotpane for help with panes and accounts, for billing and refunds, or to report a security problem. We reply to every email within one week.', 'Yes', org],
+      ['/terms', 'SiteTerms', 'Terms of Service — Dotpane', 'The terms for using Dotpane: your account, the free trial and the Pro plan, payment through Paddle, cancelling, refunds and acceptable use.', 'Yes', org],
+      ['/privacy', 'SitePrivacy', 'Privacy Policy — Dotpane', 'What Dotpane stores, why, who else handles it and how to have it deleted. No analytics scripts and one cookie, which keeps you signed in.', 'Yes', org],
+      ['/refund', 'SiteRefund', 'Refund Policy — Dotpane', 'Dotpane Pro payments can be refunded for 14 days. Email support with your order number and Paddle returns the money in 5 to 10 business days.', 'Yes', org],
+      ['/acceptable-use', 'SiteAup', 'Acceptable Use Policy — Dotpane', 'What Dotpane may and may not be used for. It runs your own panes with your own keys; it is not a general-purpose proxy, VPN or scraper.', 'Yes', org],
+      ['/checkout', 'SiteCheckout', 'Checkout — Dotpane', '', 'No', ''],
+      ['/thank-you', 'SiteThanks', 'You’re subscribed — Dotpane', '', 'No', ''],
+      ['any unknown address', 'Site404', 'Page not found — Dotpane', '', 'No (status 404)', ''],
+    ];
+    return {
+      pages: pages.map((p) => ({
+        url: p[0], file: p[1], title: p[2], desc: p[3], index: p[4], data: p[5],
+        titleLen: '(' + p[2].length + ')',
+        descLen: p[3] ? '(' + p[3].length + ')' : '',
+      })),
+      colors: [
+        ['Page', '#eceef1'], ['Card', '#ffffff'], ['Ink', '#1a1c1f'], ['Body text', '#24272c'], ['Secondary text', '#3d434d'], ['Muted label', '#5b6270'],
+        ['Lime', '#c9f24d'], ['Lime tint', '#e3f7a8'], ['Violet', '#b79cff'], ['Blue', '#6d9bff'], ['Dark card', '#26292e'], ['Grid dot', '#aab0ba'],
+      ].map((c) => ({ name: c[0], hex: c[1] })),
+      tokens: [
+        ['Typefaces', 'Manrope 500, 600, 700, 800 for everything. JetBrains Mono 400, 500 for code.'],
+        ['Page title', '800 weight, clamp(36px, 5.6% of page width, 68px), tracking -0.05em, line height 1.02.'],
+        ['Section title', '800 weight, clamp(24px, 3.2% of page width, 36px), tracking -0.03em.'],
+        ['Body', '16px at line height 1.5. Articles use 18px at 1.65. Legal text 16px at 1.6.'],
+        ['Corner radius', '36px large sections, 28 to 32px cards, 20 to 24px small cards and code, 999px buttons.'],
+        ['Shadow', 'Cards: 0 10px 30px rgba(20,24,32,.05). Small cards: 0 6px 20px rgba(20,24,32,.04).'],
+        ['Page width', '1200px maximum with 24px gutters; 16px gutters under 560px.'],
+        ['Section spacing', '72px between sections; 56px or less under 560px.'],
+        ['Breakpoints', '560px: phone layout. 780 to 860px: side navigation folds into a menu. 980 to 1040px: the “on this page” rail hides.'],
+        ['Touch targets', 'At least 44px tall for every link and button outside the animated demo.'],
+        ['Motion', 'Decorative only, and off when the visitor asks for reduced motion.'],
+      ].map((t) => ({ name: t[0], value: t[1] })),
+      rules: text([
+        'Build every page as static HTML. Text must be in the HTML the server sends, not added by a script.',
+        'One h1 per page. Each page’s canonical link is its own address on dotpane.com.',
+        'One host: www redirects to dotpane.com in one hop, and the hosting provider’s default address must not serve the site.',
+        'One JSON-LD graph per page, with the types in the table. No ratings, no FAQ markup, no search action.',
+        'The sitemap lists the indexed pages only. A page’s last-modified date changes only when its visible text changes.',
+        'Blog posts and docs carry a visible published date, and an updated date once they change.',
+        'Each post names its three “Keep reading” links by hand.',
+        'No analytics script and no cookies on the site. Measure with Search Console only.',
+        'Paddle’s script loads on /checkout only. The app never loads it.',
+        'Once the app is open: “Start free trial” and “Sign in” go to app.dotpane.com, and “Subscribe now” goes to /checkout.',
+        'Screenshots must come from the shipped app. Until the app has this design, use the live demo, not mock-ups.',
+        'Add a build check for: canonical, title and description length, one h1, an og:image, and sitemap coverage.',
+      ]),
+      soon: text([
+        'The header shows a “Coming soon” label where “Sign in” and “Start free trial” will go. Nothing links to the app.',
+        'Not published yet: /checkout, /thank-you, /changelog, /panes and its example pages. The header and footer leave them out.',
+        'The home page’s buttons go to /pricing, /security and /blog. The pricing page shows the price and the trial, with “Opening soon” in place of a button.',
+        'Publish only blog posts that are written and docs pages written from the SDK. No placeholder titles or dates.',
+        'When the app opens: restore the two header buttons, the pricing page’s “Start 14-day free trial” and “Subscribe now”, and publish the held-back pages.',
+      ]),
+      open: text([
+        'Pro’s limits, and the monthly data cap, which does not exist in the app yet.',
+        'The trial: 14 days, no card and a reminder email on day 11. Its limits are 1 canvas, 5 panes, 2 secrets, 5,000 API calls and a 5-minute refresh.',
+        'Content is kept for 90 days after a trial or subscription ends. That number is a default to confirm.',
+        'If Sentry error reporting is switched on in production, add it to the Privacy Policy’s list of providers.',
+        'Apply to Paddle once the app can be shown to a reviewer.',
+      ]),
+      parts: text([
+        'SiteNav: header on every page except /checkout and /thank-you. It takes the current section.',
+        'SiteFooter: footer on every page except /checkout and /thank-you.',
+        'SiteLegal: one layout for the four policies; the text is data.',
+        'LandingDemo, LandingStudio, LandingProxy: the three interactive sections of the home page.',
+        'Pane examples (PaneStream, PaneTable and the rest): reused on the home page, /panes and each example page.',
+      ]),
+    };
+  }
+}
+</script>
+</body>
+</html>

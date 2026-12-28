@@ -1,0 +1,165 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(210px, 4fr) minmax(0, 5fr);
+  gap: 14px;
+  padding: 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+section {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+}
+
+#total {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#goal {
+  color: var(--dash-muted, #555d6a);
+}
+
+.met #goal {
+  color: #3f5800;
+  font-weight: 700;
+}
+
+.bar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+#fill {
+  display: block;
+  height: 100%;
+  background: #c9f24d;
+}
+
+.next {
+  margin: 0;
+  color: #3f5800;
+  font-weight: 700;
+}
+
+.cups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cups button {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.log {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.log li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.log .none {
+  color: var(--dash-muted, #555d6a);
+}
+
+.time {
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+}
+
+.what {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.remove {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dash-muted, #555d6a);
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.remove:hover {
+  background: var(--dash-bg, #f1f3f5);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+svg {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.met {
+  fill: #c9f24d;
+}
+
+.under {
+  fill: #a9b0ba;
+}
+
+.goal {
+  stroke: #1a1c1f;
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+}
+
+text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}

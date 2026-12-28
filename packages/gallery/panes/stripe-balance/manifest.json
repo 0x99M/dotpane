@@ -1,0 +1,13 @@
+{
+  "name": "Stripe balance",
+  "description": "Your Stripe balance: what is available to pay out and what is still pending.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Balance read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

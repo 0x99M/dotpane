@@ -1,0 +1,84 @@
+{
+  "responses": [
+    {
+      "match": ["serv.amazingmarvin.com/api/todayItems?date="],
+      "json": [
+        {
+          "_id": "3a2f7c1e9b4d48e1a6f0c2d5",
+          "_rev": "4-1b6c0f2e8d3a",
+          "db": "Tasks",
+          "title": "Draft the quarterly newsletter",
+          "parentId": "c0f7e21a5b",
+          "day": "__TODAY__",
+          "firstScheduled": "__TODAY__",
+          "rank": 1,
+          "dailySection": "Morning",
+          "done": false,
+          "isStarred": 1,
+          "isFrogged": 1,
+          "timeEstimate": 5400000,
+          "dueDate": "__TODAY__",
+          "labelIds": ["l7a2c9"],
+          "note": "Lead with the product launch\nThen customer stories",
+          "createdAt": 1794326400000,
+          "updatedAt": 1794655200000
+        },
+        {
+          "_id": "8e1d4c7b2a9f40b3c5d6e7f8",
+          "_rev": "2-7c9a0e1b2d3f",
+          "db": "Tasks",
+          "title": "Reply to the agency about timelines",
+          "parentId": "c0f7e21a5b",
+          "day": "__TODAY__",
+          "rank": 2,
+          "done": false,
+          "isStarred": 0,
+          "timeEstimate": 900000,
+          "dueDate": "2026-11-12",
+          "labelIds": [],
+          "createdAt": 1794240000000,
+          "updatedAt": 1794580000000
+        },
+        {
+          "_id": "5b6c7d8e9f0a41b2c3d4e5f6",
+          "_rev": "1-0a1b2c3d4e5f",
+          "db": "Tasks",
+          "title": "Book dentist appointment",
+          "parentId": "unassigned",
+          "day": "__TODAY__",
+          "rank": 3,
+          "done": false,
+          "timeEstimate": 600000,
+          "labelIds": [],
+          "createdAt": 1794560000000
+        },
+        {
+          "_id": "1f2e3d4c5b6a47980a1b2c3d",
+          "_rev": "3-9f8e7d6c5b4a",
+          "db": "Tasks",
+          "title": "Morning review",
+          "parentId": "unassigned",
+          "day": "__TODAY__",
+          "rank": 0,
+          "done": true,
+          "doneAt": 1794729600000,
+          "timeEstimate": 1200000,
+          "duration": 1080000,
+          "labelIds": [],
+          "createdAt": 1794560000000
+        },
+        {
+          "_id": "c0f7e21a5b",
+          "_rev": "6-aa11bb22cc33",
+          "db": "Categories",
+          "type": "project",
+          "title": "Newsletter",
+          "parentId": "w0rk1d",
+          "day": "__TODAY__",
+          "done": false,
+          "priority": "high"
+        }
+      ]
+    }
+  ]
+}

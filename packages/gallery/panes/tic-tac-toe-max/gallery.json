@@ -1,0 +1,26 @@
+{
+  "order": 1815,
+  "plan": "max",
+  "extends": "tic-tac-toe",
+  "summary": "Three levels, 3 × 3 to 5 × 5 boards, undo and hints, and a score history per board and level.",
+  "tags": ["fun", "games", "board-game", "puzzle", "strategy"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "Pick a board: 3 × 3 needs three in a row, 4 × 4 and 5 × 5 need four. Pick Easy, Medium or Hard, and who starts."
+    },
+    {
+      "head": "Think.",
+      "text": "Hard searches ahead with minimax and alpha-beta pruning: every move to the end on 3 × 3, where it never loses, and as deep as 0.2 seconds allows on bigger boards."
+    },
+    {
+      "head": "Help.",
+      "text": "Undo takes back your last move and the reply. Hint asks the same search for your best square and lights it up."
+    },
+    {
+      "head": "Track.",
+      "text": "Every result is kept in dash.storage. A chart shows wins, draws and losses per level for the board you play, with your last games beside it."
+    }
+  ]
+}

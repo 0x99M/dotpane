@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <div>
+      <strong id="month" data-dash-private>0</strong>
+      <span class="per">a month</span>
+    </div>
+    <span id="year" data-dash-private></span>
+  </header>
+  <ul id="list"></ul>
+  <p id="empty" hidden>No subscriptions yet.</p>
+  <button type="button" id="open" class="go">+ Add subscription</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Name</label>
+    <input id="name" maxlength="40" placeholder="Name, such as Music" required />
+    <label class="hide" for="cost">Price</label>
+    <input id="cost" type="number" min="0" step="0.01" placeholder="Price" required />
+    <label class="hide" for="cycle">Billed</label>
+    <select id="cycle">
+      <option value="month">Monthly</option>
+      <option value="year">Yearly</option>
+      <option value="quarter">Quarterly</option>
+      <option value="week">Weekly</option>
+    </select>
+    <label class="hide" for="next">Next renewal</label>
+    <input id="next" type="date" required />
+    <button type="submit" class="go">Add</button>
+    <button type="button" id="cancel">Cancel</button>
+  </form>
+</div>

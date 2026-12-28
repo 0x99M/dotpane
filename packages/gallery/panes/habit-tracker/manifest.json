@@ -1,0 +1,12 @@
+{
+  "name": "Habit tracker",
+  "description": "Tick off up to five daily habits, with this week's ticks and your current streak. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "habits": {
+      "type": "string[]",
+      "label": "Habits (up to 5)",
+      "default": ["Read 20 pages", "Walk 30 minutes", "No phone after 10 pm"]
+    }
+  }
+}

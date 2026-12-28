@@ -1,0 +1,26 @@
+{
+  "order": 4205,
+  "plan": "max",
+  "extends": "dictionary",
+  "summary": "Wiktionary with examples, every language, linked words to follow, saved words and history.",
+  "tags": ["language", "dictionary", "words", "learning", "wiktionary", "vocabulary"],
+  "refresh": "On open and when you look up a word",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane asks Wiktionary's keyless REST API for a word when it opens and whenever you look one up or follow a link. Answers are cached for an hour."
+    },
+    {
+      "head": "Read.",
+      "text": "Meanings come grouped by part of speech, with up to two example sentences each, in English or in every language Wiktionary has for that spelling."
+    },
+    {
+      "head": "Follow.",
+      "text": "Words linked inside the meanings become buttons, so you can wander from word to word; the back button retraces your steps."
+    },
+    {
+      "head": "Keep.",
+      "text": "Star a word to save it, and the last 30 lookups stay in History. Both are kept in the pane's storage."
+    }
+  ]
+}

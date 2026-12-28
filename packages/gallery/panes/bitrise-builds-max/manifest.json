@@ -1,0 +1,20 @@
+{
+  "name": "Bitrise build board",
+  "description": "Your Bitrise apps with the last 30 builds of the one you pick, filtered by workflow: status, branch, duration and credits, the success rate, a chart of build times, and buttons to rebuild and abort.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "App to open first (empty: the most recently built)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "BITRISE_TOKEN": {
+      "label": "Bitrise personal access token",
+      "hosts": ["api.bitrise.io"],
+      "required": true
+    }
+  },
+  "network": ["api.bitrise.io"]
+}

@@ -1,0 +1,380 @@
+---
+// SITE-P22, the shared payment page (SITE.md §5, SITE-17). The live Paddle account sells
+// several products and has one default payment link, which Paddle's own emails use (an
+// abandoned checkout, a card update for a subscription). That link is this page:
+// `/pay?_ptxn=<id>`. Paddle.js opens the transaction itself; the page never opens one from a
+// price or from anything else in the address. Before Paddle reports the transaction the page
+// is neutral (the seller, 0x99M); then it names the product from the transaction's first price
+// (src/lib/pay.ts), with its mark and support address, and shows the order from Paddle's own
+// totals. Nothing Paddle reports leaves
+// the browser: it is only written into the page as text. Published in both modes, noindex,
+// without SiteNav and SiteFooter, linked from no page (SITE.md §2).
+import ClipmerMark from '../components/ClipmerMark.astro';
+import Logo from '../components/Logo.astro';
+import Base from '../layouts/Base.astro';
+import { PADDLE, PADDLE_SCRIPT } from '../lib/paddle.ts';
+import { PAYMENT_PAGES, SITE_URL, SUPPORT_EMAIL } from '../lib/site.ts';
+---
+
+<Base path="/pay" title={PAYMENT_PAGES['/pay'].title} description="" noindex bare gap={36} phoneGap={28}>
+  {PADDLE !== undefined && <script is:inline slot="head" src={PADDLE_SCRIPT} />}
+
+  <header class="top">
+    <span class="brand">
+      <span class="mark" data-logo="dotpane" hidden><Logo size={28} /></span>
+      <span class="mark" data-logo="clipmer" hidden><ClipmerMark size={28} /></span>
+      <span data-brand>Secure payment</span>
+    </span>
+  </header>
+
+  <main id="main" class="co">
+    <section aria-label="Your order" class="order">
+      <span class="eyebrow">Payment for</span>
+      <h1 data-product>Your order</h1>
+      <dl aria-live="polite" class="sum" data-summary hidden>
+        <div><dt>Subtotal</dt><dd data-subtotal></dd></div>
+        <div data-discount-row hidden><dt>Discount</dt><dd data-discount></dd></div>
+        <div><dt>Tax</dt><dd data-tax></dd></div>
+        <div class="total"><dt>Due today</dt><dd data-total></dd></div>
+      </dl>
+      <p class="note" data-recurring hidden></p>
+      <p class="note" data-free hidden>
+        Nothing is charged now. This keeps your subscription’s payment details up to date.
+      </p>
+      <p class="note" data-done hidden></p>
+      <p class="fine">
+        Paddle sells this as merchant of record for 0x99M, and handles tax and receipts. Your
+        statement will say <span class="mono">PADDLE.NET* 0X99M</span>.
+      </p>
+      <p class="fine" data-support hidden>Questions about this payment? <a data-support-link></a></p>
+      <a class="home" data-home hidden></a>
+    </section>
+
+    <section aria-label="Payment" class="pay">
+      <h2>Payment</h2>
+      {
+        PADDLE !== undefined ? (
+          <div
+            class="slot"
+            data-pay
+            data-paddle-env={PADDLE.env}
+            data-paddle-token={PADDLE.token}
+            data-price-pro-monthly={PADDLE.prices.pro.monthly}
+            data-price-pro-yearly={PADDLE.prices.pro.yearly}
+            data-price-max-monthly={PADDLE.prices.max.monthly}
+            data-price-max-yearly={PADDLE.prices.max.yearly}
+            data-price-ultra-monthly={PADDLE.prices.ultra.monthly}
+            data-price-ultra-yearly={PADDLE.prices.ultra.yearly}
+            data-dotpane-home={SITE_URL}
+            data-dotpane-support={SUPPORT_EMAIL}
+          >
+            <div class="dp-pay-frame" data-frame />
+            <div class="message" data-message>
+              <strong data-message-title>Nothing to pay here</strong>
+              <span data-message-text>
+                This page opens payment links from Paddle’s emails. Open the link in your email
+                again.
+              </span>
+              <noscript>
+                <span>Paddle’s payment form needs JavaScript. Turn it on and reload this page.</span>
+              </noscript>
+            </div>
+          </div>
+        ) : (
+          <div class="slot">
+            <div class="message">
+              <strong>Payments are not open yet</strong>
+              <span>Nothing can be charged here.</span>
+            </div>
+          </div>
+        )
+      }
+      <p class="fine">Card details go straight to Paddle, inside its form. Paddle’s terms are linked below it.</p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  // Paddle's inline checkout for a `?_ptxn=` link, and the order card from its events.
+  import { paddleOpensItself, type Prices } from '../lib/checkout.ts';
+  import { brandFor, summaryFrom, type Brand, type CheckoutData } from '../lib/pay.ts';
+
+  interface PaddleJs {
+    Environment: { set(env: string): void };
+    Initialize(options: Record<string, unknown>): void;
+  }
+  interface PaddleEvent {
+    name?: string;
+    data?: CheckoutData;
+  }
+
+  const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector);
+  const slot = $('[data-pay]');
+  const paddle = (window as unknown as { Paddle?: PaddleJs }).Paddle;
+
+  if (slot && paddle) {
+    const d = slot.dataset;
+    const env = d['paddleEnv'] === 'sandbox' ? 'sandbox' : 'production';
+    const prices: Prices = {
+      pro: { monthly: d['priceProMonthly'] ?? '', yearly: d['priceProYearly'] ?? '' },
+      max: { monthly: d['priceMaxMonthly'] ?? '', yearly: d['priceMaxYearly'] ?? '' },
+      ultra: { monthly: d['priceUltraMonthly'] ?? '', yearly: d['priceUltraYearly'] ?? '' },
+    };
+    const message = slot.querySelector<HTMLElement>('[data-message]');
+    const say = (title: string, text: string): void => {
+      const t = slot.querySelector('[data-message-title]');
+      const b = slot.querySelector('[data-message-text]');
+      if (t) t.textContent = title;
+      if (b) b.textContent = text;
+      if (message) message.hidden = false;
+    };
+    const set = (selector: string, value: string | undefined): void => {
+      const el = $(selector);
+      if (!el) return;
+      el.textContent = value ?? '';
+      el.hidden = value === undefined;
+    };
+    let named = false;
+    let brand: Brand | undefined;
+
+    const show = (data: CheckoutData | undefined): void => {
+      const s = summaryFrom(data);
+      if (s === undefined) return;
+      if (!named) {
+        named = true;
+        brand = brandFor(s.priceId, env, prices, {
+          homeUrl: d['dotpaneHome'] ?? '',
+          supportEmail: d['dotpaneSupport'] ?? '',
+        });
+        set('[data-brand]', brand.name);
+        for (const logo of document.querySelectorAll<HTMLElement>('[data-logo]'))
+          logo.hidden = logo.dataset['logo'] !== brand.id;
+        const support = $<HTMLAnchorElement>('[data-support-link]');
+        const line = $('[data-support]');
+        if (support && line && brand.supportEmail !== undefined && brand.supportEmail !== '') {
+          support.href = `mailto:${brand.supportEmail}`;
+          support.textContent = brand.supportEmail;
+          line.hidden = false;
+        }
+        const home = $<HTMLAnchorElement>('[data-home]');
+        if (home && brand.homeUrl !== undefined) {
+          home.href = brand.homeUrl;
+          home.textContent = `Back to ${brand.name}`;
+        }
+      }
+      set('[data-product]', s.product);
+      set('[data-subtotal]', s.subtotal);
+      set('[data-tax]', s.tax);
+      set('[data-total]', s.total);
+      set('[data-discount]', s.discount);
+      const row = $('[data-discount-row]');
+      if (row) row.hidden = s.discount === undefined;
+      set('[data-recurring]', s.recurring);
+      const free = $('[data-free]');
+      if (free) free.hidden = !s.free;
+      const summary = $('[data-summary]');
+      if (summary) summary.hidden = false;
+    };
+
+    if (env === 'sandbox') paddle.Environment.set('sandbox');
+    paddle.Initialize({
+      token: d['paddleToken'],
+      checkout: {
+        settings: {
+          displayMode: 'inline',
+          frameTarget: 'dp-pay-frame',
+          frameInitialHeight: 450,
+          frameStyle: 'width: 100%; min-width: 312px; background-color: transparent; border: none;',
+          theme: 'light',
+          // LR-17: the email can't be changed in the form; Paddle would make a new customer for it.
+          allowLogout: false,
+          locale: 'en',
+        },
+      },
+      eventCallback: (event: PaddleEvent) => {
+        if (event.name === 'checkout.error') {
+          say('The payment form could not load', 'Open the link in your email again, or reply to that email for help.');
+          return;
+        }
+        if (event.name === 'checkout.completed') {
+          show(event.data);
+          set('[data-recurring]', undefined);
+          set('[data-done]', brand?.done);
+          const home = $('[data-home]');
+          if (home && home.getAttribute('href') !== null) home.hidden = false;
+          return;
+        }
+        if (event.name?.startsWith('checkout.') !== true) return;
+        if (message) message.hidden = true;
+        show(event.data);
+      },
+    });
+
+    if (paddleOpensItself(location.search)) say('Loading the payment', 'Paddle’s payment form appears in a moment.');
+  }
+</script>
+
+<style>
+  .top {
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    color: var(--ink);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .mark {
+    display: inline-flex;
+  }
+  .mark[hidden] {
+    display: none;
+  }
+  .co {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 48px;
+  }
+  .order,
+  .pay {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 30px;
+    border-radius: 32px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .order {
+    flex: 1 1 340px;
+  }
+  .pay {
+    flex: 1.3 1 400px;
+  }
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+  h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+  h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .sum {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px 20px;
+    border-radius: 20px;
+    background: var(--wash-3);
+    font-size: 15px;
+  }
+  .sum[hidden],
+  .sum div[hidden],
+  .note[hidden],
+  .home[hidden],
+  .fine[hidden],
+  .message[hidden] {
+    display: none;
+  }
+  .sum div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sum dt {
+    color: var(--secondary);
+  }
+  .sum dd {
+    margin: 0;
+  }
+  .sum .total {
+    padding-top: 10px;
+    border-top: 1px solid var(--line-2);
+    font-size: 17px;
+    font-weight: 800;
+  }
+  .sum .total dt {
+    color: var(--ink);
+  }
+  .note {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--body);
+  }
+  .fine {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--secondary);
+  }
+  .mono {
+    font-family: var(--mono);
+    font-size: 12.5px;
+  }
+  .home {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .slot {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .message {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 24px;
+    border: 3px dotted var(--dot);
+    border-radius: 22px;
+    background: var(--wash-3);
+    text-align: center;
+  }
+  .message strong {
+    font-size: 17px;
+  }
+  .message span {
+    max-width: 340px;
+    font-size: 14.5px;
+    color: var(--secondary);
+  }
+  @container (max-width: 560px) {
+    .order,
+    .pay {
+      padding: 24px 20px;
+    }
+  }
+</style>

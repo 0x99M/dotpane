@@ -1,0 +1,21 @@
+{
+  "order": 3008,
+  "plan": "pro",
+  "summary": "Open code scanning alerts of a GitHub repository, counted by severity, worst first.",
+  "tags": ["github", "security", "codeql", "devops"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks GitHub for up to 100 open code scanning alerts of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Count.",
+      "text": "Security alerts are counted by their security severity, critical to low; other findings by error, warning and note."
+    },
+    {
+      "head": "List.",
+      "text": "The worst come first, each with the rule, the tool that found it, the file and line, and how long it has been open."
+    }
+  ]
+}

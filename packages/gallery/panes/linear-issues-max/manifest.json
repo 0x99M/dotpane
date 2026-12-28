@@ -1,0 +1,13 @@
+{
+  "name": "Linear focus",
+  "description": "Your open Linear issues grouped by priority, where you can move each to another state, and the active cycle of each of your teams with its progress and a burn-up chart.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "LINEAR_KEY": {
+      "label": "Linear personal API key (with write access to change states)",
+      "hosts": ["api.linear.app"],
+      "required": true
+    }
+  },
+  "network": ["api.linear.app"]
+}

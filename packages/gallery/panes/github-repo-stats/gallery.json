@@ -1,0 +1,21 @@
+{
+  "order": 402,
+  "plan": "pro",
+  "summary": "Stars, forks, open issues and watchers of a GitHub repository at a glance.",
+  "tags": ["github", "devops", "stats"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks GitHub's REST API for the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Count.",
+      "text": "It shows the stars, forks, open issues and pull requests, and the people watching the repository."
+    },
+    {
+      "head": "Date.",
+      "text": "The header says how long ago someone last pushed to the repository."
+    }
+  ]
+}

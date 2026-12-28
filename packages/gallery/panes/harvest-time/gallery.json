@@ -1,0 +1,21 @@
+{
+  "order": 1508,
+  "plan": "pro",
+  "summary": "Today's Harvest hours against your daily target, with the running timer and every entry.",
+  "tags": ["harvest", "time-tracking", "timesheets", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane reads today's time entries from Harvest's API v2, with your token and account ID as placeholders."
+    },
+    {
+      "head": "Add up.",
+      "text": "The total shows as hours and minutes against the daily target in the settings, with a bar that fills as the day goes."
+    },
+    {
+      "head": "Tick.",
+      "text": "A running timer is marked in lime and keeps counting in the pane between reads, without extra calls."
+    }
+  ]
+}

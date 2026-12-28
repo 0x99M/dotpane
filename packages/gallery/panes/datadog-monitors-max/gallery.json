@@ -1,0 +1,22 @@
+{
+  "order": 1321,
+  "plan": "max",
+  "extends": "datadog-monitors",
+  "summary": "Datadog monitors filtered by tag, the last day's alert events, and Mute and Unmute buttons.",
+  "tags": ["datadog", "monitoring", "alerts", "observability", "devops", "on-call"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane searches your monitors and active downtimes; every 20 minutes it reads the last 24 hours of monitor events, all on your site's API host."
+    },
+    {
+      "head": "Filter.",
+      "text": "Set a tag such as env:prod in settings, or click one of the most used tags above the list. Counts, monitors and events then cover that tag only."
+    },
+    {
+      "head": "Mute.",
+      "text": "Mute 1 h schedules a one-hour downtime for a monitor; Unmute cancels it. Both ask for a second click and need an application key with downtime write access."
+    }
+  ]
+}

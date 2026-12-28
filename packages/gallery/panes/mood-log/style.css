@@ -1,0 +1,124 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: auto;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 700;
+}
+
+#day,
+.label {
+  color: var(--dash-muted, #555d6a);
+  font-weight: 500;
+}
+
+.faces {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.face {
+  aspect-ratio: 1;
+  max-height: 52px;
+  padding: 4px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: none;
+  cursor: pointer;
+}
+
+.face[aria-pressed='true'] {
+  border-color: #3f5800;
+  background: #e3f7a8;
+}
+
+.face svg {
+  width: 100%;
+  height: 100%;
+}
+
+.head {
+  fill: var(--dash-bg, #f1f3f5);
+  stroke: #1a1c1f;
+  stroke-width: 1.5;
+}
+
+.face[aria-pressed='true'] .head,
+.small .head {
+  fill: #c9f24d;
+}
+
+.small.m1 .head,
+.small.m2 .head {
+  fill: #e4e7eb;
+}
+
+.small.m3 .head {
+  fill: #e3f7a8;
+}
+
+.eye {
+  fill: #1a1c1f;
+}
+
+.mouth {
+  fill: none;
+  stroke: #1a1c1f;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+textarea {
+  flex: 1;
+  min-height: 40px;
+  padding: 6px 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  resize: none;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.cell svg,
+.blank {
+  width: 20px;
+  height: 20px;
+}
+
+.blank {
+  box-sizing: border-box;
+  border: 1.5px dashed var(--dash-border, #d5d9df);
+  border-radius: 50%;
+}

@@ -1,0 +1,26 @@
+{
+  "order": 4017,
+  "plan": "max",
+  "extends": "pantry-tracker",
+  "summary": "Fridge, freezer and cupboard stock with low levels, a to-buy list and a used-or-wasted history.",
+  "tags": ["pantry", "freezer", "food", "home", "stock", "kitchen"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Stock.",
+      "text": "Each item has a place, an amount, a use-by date and a low level. Use − when you eat one, + when you buy one, and Bin when one is thrown away."
+    },
+    {
+      "head": "To buy.",
+      "text": "Anything at or below its low level, or used up, goes on the To buy list with how many to get. Copy it as text or save it as a file."
+    },
+    {
+      "head": "History.",
+      "text": "A chart of the last eight weeks shows how much was used and how much thrown away, with the share that went to waste."
+    },
+    {
+      "head": "Save.",
+      "text": "Stock and history are kept in dash.storage and saved a second after the last change."
+    }
+  ]
+}

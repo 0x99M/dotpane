@@ -1,0 +1,21 @@
+{
+  "order": 3112,
+  "plan": "pro",
+  "summary": "Installs of a Homebrew formula or cask in the last 30, 90 and 365 days, with its version.",
+  "tags": ["homebrew", "macos", "linux", "stats", "devops"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks Homebrew's public API (formulae.brew.sh) for the formula or cask in its settings. No key is needed; the answer is cached for an hour."
+    },
+    {
+      "head": "Why slowly.",
+      "text": "Homebrew rebuilds its analytics once a day from users who leave analytics on, so asking more often would show nothing new."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the last 30 days' installs with a daily average, then the 90-day and 365-day totals, the current version and the description."
+    }
+  ]
+}

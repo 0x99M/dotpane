@@ -1,0 +1,13 @@
+{
+  "name": "Stack Overflow questions",
+  "description": "The newest Stack Overflow questions for a tag, with their score, answer count and age; open one with a click. From the public Stack Exchange API; no key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "tag": {
+      "type": "string",
+      "label": "Tag (such as python)",
+      "default": "python"
+    }
+  },
+  "network": ["api.stackexchange.com"]
+}

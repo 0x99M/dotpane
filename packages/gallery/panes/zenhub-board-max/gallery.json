@@ -1,0 +1,22 @@
+{
+  "order": 3721,
+  "plan": "max",
+  "extends": "zenhub-board",
+  "summary": "A ZenHub board as columns with points per pipeline; set estimates and move issues from the pane.",
+  "tags": ["zenhub", "github", "kanban", "agile", "estimates"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes one GraphQL query reads the board's pipelines and up to 50 issues in each, with labels and estimates, using your personal API key as a placeholder."
+    },
+    {
+      "head": "See.",
+      "text": "Each column shows its issue count and estimate points; the header counts the whole board and how many issues still have no estimate."
+    },
+    {
+      "head": "Change.",
+      "text": "Pick points on a card to set its estimate, or pick a pipeline to move the issue to the top of it; both are saved in ZenHub at once."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "responses": [
+    {
+      "match": ["exoplanetarchive.ipac.caltech.edu/TAP/sync", "disc_pubdate%20%3E%3D"],
+      "json": [
+        {
+          "pl_name": "TOI-4596 b",
+          "hostname": "TOI-4596",
+          "disc_pubdate": "2026-11",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 2.68492,
+          "pl_orbper": 4.11941,
+          "sy_dist": 93.4913
+        },
+        {
+          "pl_name": "TOI-6842 A b",
+          "hostname": "TOI-6842",
+          "disc_pubdate": "2026-10",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 18.46119,
+          "pl_orbper": 5.39174,
+          "sy_dist": 399.765
+        },
+        {
+          "pl_name": "TOI-6649 b",
+          "hostname": "TOI-6649",
+          "disc_pubdate": "2026-10",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 14.01123,
+          "pl_orbper": 5.9878,
+          "sy_dist": 201.21
+        },
+        {
+          "pl_name": "TIC 237254473 b",
+          "hostname": "TIC 237254473",
+          "disc_pubdate": "2026-10",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 3.3,
+          "pl_orbper": 10.1177,
+          "sy_dist": 406.633
+        },
+        {
+          "pl_name": "TIC 219893931 b",
+          "hostname": "TIC 219893931",
+          "disc_pubdate": "2026-10",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 3.03,
+          "pl_orbper": 6.41051,
+          "sy_dist": 410.453
+        },
+        {
+          "pl_name": "TOI-5217 A b",
+          "hostname": "TOI-5217",
+          "disc_pubdate": "2026-10",
+          "discoverymethod": "Transit",
+          "disc_facility": "Transiting Exoplanet Survey Satellite (TESS)",
+          "pl_rade": 15.52444,
+          "pl_orbper": 4.37124,
+          "sy_dist": 517.506
+        },
+        {
+          "pl_name": "TOI-426 c",
+          "hostname": "TOI-426",
+          "disc_pubdate": "2026-09",
+          "discoverymethod": "Radial Velocity",
+          "disc_facility": "La Silla Observatory",
+          "pl_rade": 13.6,
+          "pl_orbper": 235.8,
+          "sy_dist": 113.59
+        },
+        {
+          "pl_name": "Elias 2-24 b",
+          "hostname": "Elias 2-24",
+          "disc_pubdate": "2026-09",
+          "discoverymethod": "Imaging",
+          "disc_facility": "W. M. Keck Observatory",
+          "pl_rade": 13.2,
+          "pl_orbper": null,
+          "sy_dist": 135.745
+        },
+        {
+          "pl_name": "TOI-2158 c",
+          "hostname": "TOI-2158",
+          "disc_pubdate": "2026-09",
+          "discoverymethod": "Radial Velocity",
+          "disc_facility": "Multiple Facilities",
+          "pl_rade": 13.5,
+          "pl_orbper": 414.5,
+          "sy_dist": 198.473
+        },
+        {
+          "pl_name": "KMT-2023-BLG-1118L b",
+          "hostname": "KMT-2023-BLG-1118L",
+          "disc_pubdate": "2026-09",
+          "discoverymethod": "Microlensing",
+          "disc_facility": "KMTNet",
+          "pl_rade": 9.6,
+          "pl_orbper": null,
+          "sy_dist": 7200.0
+        }
+      ]
+    },
+    {
+      "match": [
+        "exoplanetarchive.ipac.caltech.edu/TAP/sync",
+        "count(*)%20as%20n%20from%20pscomppars"
+      ],
+      "json": [
+        {
+          "n": 6470
+        }
+      ]
+    }
+  ]
+}

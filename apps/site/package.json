@@ -1,0 +1,29 @@
+{
+  "name": "@dotpane/site",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Public site, dotpane.com. Static Astro build (docs/SITE.md).",
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "serve": "node scripts/serve.ts dist",
+    "typecheck": "ASTRO_TELEMETRY_DISABLED=1 astro check",
+    "check:metadata": "node scripts/check-metadata.ts",
+    "check:live": "node scripts/check-live.ts",
+    "test:browser": "playwright test -c playwright.config.ts",
+    "check": "pnpm build && pnpm check:metadata && pnpm test:browser",
+    "gallery:sync": "node scripts/gallery-sync.ts"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/manrope": "5.3.0",
+    "@playwright/test": "1.65.0",
+    "@types/node": "24.19.2",
+    "astro": "7.4.8",
+    "happy-dom": "21.0.4",
+    "typescript": "6.0.3"
+  }
+}

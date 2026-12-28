@@ -1,0 +1,26 @@
+{
+  "order": 4303,
+  "plan": "max",
+  "extends": "preprint-search",
+  "summary": "Several preprint searches with abstracts, citations, author follow-ups and a saved list, through Europe PMC.",
+  "tags": ["science", "research", "preprints", "biology", "citations", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Once an hour the pane asks Europe PMC's free REST API for the 25 newest (or most cited) preprints of each of your searches, one call per search. With newest first, each tab shows how many arrived this week."
+    },
+    {
+      "head": "Narrow.",
+      "text": "Switch between newest and most cited, and use the server chips to keep only bioRxiv, medRxiv, Research Square or any other server in the results."
+    },
+    {
+      "head": "Dig in.",
+      "text": "Open a preprint to read its abstract, list the papers that cite it, or choose an author to see their other preprints in a tab of its own."
+    },
+    {
+      "head": "Save.",
+      "text": "Save keeps a preprint in the Saved tab, up to 100, in the pane's storage."
+    }
+  ]
+}

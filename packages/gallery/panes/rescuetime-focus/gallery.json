@@ -1,0 +1,21 @@
+{
+  "order": 3710,
+  "plan": "pro",
+  "summary": "Today's RescueTime productivity pulse and how your logged time splits across productivity levels.",
+  "tags": ["rescuetime", "productivity", "focus", "time-tracking"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks RescueTime's Analytic Data API how much time you logged today at each productivity level, with your API key as a placeholder."
+    },
+    {
+      "head": "Score.",
+      "text": "It weighs the levels from 100 (very productive) down to 0 (very distracting) to give today's pulse, the same 0–100 scale RescueTime uses."
+    },
+    {
+      "head": "Show.",
+      "text": "A ring shows the pulse, a bar shows the split, and the legend lists the time at each level."
+    }
+  ]
+}

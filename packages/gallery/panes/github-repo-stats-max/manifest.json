@@ -1,0 +1,16 @@
+{
+  "name": "Repository insights",
+  "description": "A GitHub repository's numbers with history: stars gained over 30 days, views and clones over 14 days, and the top contributors. Star history and traffic need admin or collaborator access to the repository.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (Administration or push access shows stars and traffic)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

@@ -1,0 +1,137 @@
+{
+  "responses": [
+    {
+      "match": ["api.linear.app/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "viewer": {
+            "assignedIssues": {
+              "nodes": [
+                {
+                  "id": "00000000-0000-003d-cdab-8c75b918a86d",
+                  "identifier": "ENG-142",
+                  "title": "Checkout fails for saved cards",
+                  "priority": 1,
+                  "priorityLabel": "Urgent",
+                  "dueDate": "__TODAY__",
+                  "url": "https://linear.app/example/issue/eng-142",
+                  "state": {
+                    "name": "In Progress",
+                    "type": "started",
+                    "color": "#f2c94c"
+                  },
+                  "team": {
+                    "key": "ENG"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003e-6be3-062f38632482",
+                  "identifier": "ENG-139",
+                  "title": "Retry failed webhook deliveries",
+                  "priority": 2,
+                  "priorityLabel": "High",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-139",
+                  "state": {
+                    "name": "In Review",
+                    "type": "started",
+                    "color": "#0f783c"
+                  },
+                  "team": {
+                    "key": "ENG"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003f-0a1a-7fe8b7ada097",
+                  "identifier": "ENG-151",
+                  "title": "Add rate limit headers to API",
+                  "priority": 2,
+                  "priorityLabel": "High",
+                  "dueDate": "__IN_3d__",
+                  "url": "https://linear.app/example/issue/eng-151",
+                  "state": {
+                    "name": "Todo",
+                    "type": "unstarted",
+                    "color": "#e2e2e2"
+                  },
+                  "team": {
+                    "key": "ENG"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003f-a851-f9a236f81cac",
+                  "identifier": "ENG-120",
+                  "title": "Flaky test in billing suite",
+                  "priority": 3,
+                  "priorityLabel": "Medium",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-120",
+                  "state": {
+                    "name": "Todo",
+                    "type": "unstarted",
+                    "color": "#e2e2e2"
+                  },
+                  "team": {
+                    "key": "ENG"
+                  }
+                },
+                {
+                  "id": "00000000-0000-0040-4689-735bb64298c1",
+                  "identifier": "WEB-88",
+                  "title": "Pricing page copy update",
+                  "priority": 3,
+                  "priorityLabel": "Medium",
+                  "dueDate": "__IN_6d__",
+                  "url": "https://linear.app/example/issue/web-88",
+                  "state": {
+                    "name": "In Progress",
+                    "type": "started",
+                    "color": "#f2c94c"
+                  },
+                  "team": {
+                    "key": "WEB"
+                  }
+                },
+                {
+                  "id": "00000000-0000-0040-e4c0-ed15358d14d6",
+                  "identifier": "WEB-91",
+                  "title": "Dark mode for settings",
+                  "priority": 4,
+                  "priorityLabel": "Low",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/web-91",
+                  "state": {
+                    "name": "Backlog",
+                    "type": "backlog",
+                    "color": "#bec2c8"
+                  },
+                  "team": {
+                    "key": "WEB"
+                  }
+                },
+                {
+                  "id": "00000000-0000-0041-82f8-66ceb4d790eb",
+                  "identifier": "ENG-160",
+                  "title": "Clean up old feature flags",
+                  "priority": 0,
+                  "priorityLabel": "No priority",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-160",
+                  "state": {
+                    "name": "Backlog",
+                    "type": "backlog",
+                    "color": "#bec2c8"
+                  },
+                  "team": {
+                    "key": "ENG"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

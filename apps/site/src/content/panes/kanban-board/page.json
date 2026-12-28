@@ -1,0 +1,26 @@
+{
+  "order": 5,
+  "component": "PaneKanban",
+  "tag": "tools",
+  "name": "Kanban board",
+  "summary": "Cards you can move between columns.",
+  "intro": "A pane with a small board: add cards, click one to move it to the next column, and find them where you left them after a reload.",
+  "description": "A pane with a kanban board whose cards move between columns with a click and are kept in dash.storage. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": null,
+  "demoNote": "Running here without storage or the field for new cards, so moved cards go back to their places when you reload.",
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "When it starts, the pane reads its cards from dash.storage and the column names from its props."
+    },
+    {
+      "head": "Move.",
+      "text": "Clicking a card moves it to the next column, or from the last column back to the first, and keeps the keyboard focus on it."
+    },
+    {
+      "head": "Save.",
+      "text": "Changes are saved one second after the last one, which keeps well under the limit of 60 writes a minute."
+    }
+  ],
+  "more": ["clock", "pixel-pad", "sortable-table"]
+}

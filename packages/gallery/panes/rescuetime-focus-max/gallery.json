@@ -1,0 +1,22 @@
+{
+  "order": 3711,
+  "plan": "max",
+  "extends": "rescuetime-focus",
+  "summary": "Today's RescueTime pulse, categories and top activities, plus two weeks of productive and distracting hours.",
+  "tags": ["rescuetime", "productivity", "focus", "time-tracking", "chart"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Today.",
+      "text": "Every 15 minutes the pane asks RescueTime's Analytic Data API for today's time by productivity level, by category and by activity, with your API key as a placeholder."
+    },
+    {
+      "head": "History.",
+      "text": "Once an hour it reads the daily summary feed: the last two weeks of pulses and hours, which RescueTime finishes at the end of each day."
+    },
+    {
+      "head": "Show.",
+      "text": "Today shows the pulse ring, the split, the top categories and activities. Two weeks draws each day's productive, neutral and distracting hours with its pulse."
+    }
+  ]
+}

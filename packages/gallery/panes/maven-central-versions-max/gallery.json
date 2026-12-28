@@ -1,0 +1,22 @@
+{
+  "order": 3109,
+  "plan": "max",
+  "extends": "maven-central-versions",
+  "summary": "Several Maven artifacts compared, with release history, license and advisories for the one you pick.",
+  "tags": ["java", "maven", "jvm", "releases", "devops", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks Open Source Insights (api.deps.dev) for every version of each artifact, and for the details of the latest version of the one you pick. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each row shows the latest version, how long ago it came out and how many releases came in the last 12 months."
+    },
+    {
+      "head": "Drill in.",
+      "text": "Pick a row for its releases per month over two years, the newest releases with the days between them, the license, how many security advisories deps.dev lists for the latest version, and a link to its source."
+    }
+  ]
+}

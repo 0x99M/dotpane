@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Landing page, Gallery section</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#eceef1}
+a{color:#1a1c1f}a:hover{color:#3d434d}
+.gdots{background-color:#1f2226;background-image:radial-gradient(rgba(255,255,255,.16) 1.2px,transparent 1.3px);background-size:24px 24px;background-position:6px 6px}
+.ldots{background-color:#f4f5f7;background-image:radial-gradient(#c3c8d0 1.2px,transparent 1.3px);background-size:22px 22px}
+.gt{transition:transform .18s ease, box-shadow .18s ease}
+.gt:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.gt .cap{opacity:0;transform:translateY(8px);transition:opacity .18s ease, transform .18s ease}
+.gt:hover .cap,.gt:focus-visible .cap{opacity:1;transform:none}
+.chip:focus-visible,.gt:focus-visible,.tab:focus-visible{outline:3px solid #c9f24d;outline-offset:3px}
+@media (max-width:760px){
+  .gcanvas{grid-template-columns:1fr !important;grid-auto-rows:auto !important}
+  .gt{grid-column:auto !important;grid-row:auto !important}
+  .gt img{height:auto !important}
+  .gt:nth-child(n+5){display:none !important}
+  .gt .cap{opacity:1;transform:none;position:static !important;border-radius:0 !important}
+  .sec{padding:32px 20px !important;border-radius:28px !important}
+}
+</style>
+</helmet>
+<div style="background: #eceef1; font-family: Manrope, system-ui, sans-serif; color: #24272c; padding: 48px 24px 64px; box-sizing: border-box">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+
+<section id="gallery" class="sec" style="background: #26292e; color: #ffffff; border-radius: 36px; padding: 56px 48px 40px; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-end; justify-content: space-between">
+    <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 16px">
+      <span style="align-self: flex-start; background: #c9f24d; color: #1a1c1f; font-weight: 700; font-size: 13px; letter-spacing: .02em; padding: 6px 12px; border-radius: 999px">The Gallery</span>
+      <h2 style="margin: 0; font-weight: 800; font-size: clamp(28px, 3.4vw, 44px); letter-spacing: -0.035em; line-height: 1.06">Or start from one of more than 400 ready-made panes.</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9ced6; max-width: 620px">Panes for the services you already use, and plenty that need none. Pick one, add your settings and your own key, and it runs on your canvas. No code to write.</p>
+    </div>
+    <dl style="margin: 0; display: flex; gap: 32px; flex-wrap: wrap">
+      <div><dt style="font-size: 13px; color: #a9b0bb">Panes</dt><dd style="margin: 2px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.03em">400+</dd></div>
+      <div><dt style="font-size: 13px; color: #a9b0bb">Services</dt><dd style="margin: 2px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.03em">200+</dd></div>
+      <div><dt style="font-size: 13px; color: #a9b0bb">Need no key</dt><dd style="margin: 2px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.03em">212</dd></div>
+    </dl>
+  </div>
+
+  <div role="group" aria-label="Show panes for" style="display: flex; flex-wrap: wrap; gap: 8px">
+    <sc-for list="{{chips}}" as="c" hint-placeholder-count="7">
+      <button type="button" class="chip" aria-pressed="{{c.pressed}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}</button>
+    </sc-for>
+  </div>
+
+  <div class="gdots gcanvas" style="border-radius: 28px; padding: 16px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: 56px; gap: 12px; grid-auto-flow: dense">
+    <sc-for list="{{tiles}}" as="t" hint-placeholder-count="8">
+      <a class="gt" href="SiteGalleryPane.dc.html" aria-label="{{t.aria}}" style="{{t.style}}">
+        <img src="{{t.img}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top">
+        <span class="cap" style="position: absolute; left: 8px; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 8px; background: rgba(26,28,31,.92); color: #ffffff; padding: 8px 10px; border-radius: 10px; font-size: 13px">
+          <b style="font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{t.name}}</b>
+          <span style="color: #b8bec8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1 1 auto">{{t.service}}</span>
+          <span style="{{t.badgeStyle}}">{{t.badge}}</span>
+        </span>
+      </a>
+    </sc-for>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between">
+    <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #a9b0bb; max-width: 640px">Real Gallery panes, shown with sample data. Names belong to their owners; Dotpane is not affiliated with them. Panes call those services with your own key, or with none.</p>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap">
+      <a href="SiteGalleryIndex.dc.html" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-weight: 700; text-decoration: none">Browse the Gallery
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+      </a>
+      <a href="#max" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.28); color: #ffffff; font-weight: 600; text-decoration: none">See what Max adds</a>
+    </div>
+  </div>
+</section>
+
+<section id="max" class="sec" style="background: #ffffff; border-radius: 36px; padding: 48px; box-shadow: 0 10px 30px rgba(20,24,32,.05); display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: flex-end">
+    <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-weight: 800; font-size: clamp(24px, 2.8vw, 36px); letter-spacing: -0.03em; line-height: 1.1; color: #1a1c1f">Every pane has a Max version.</h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3d434d; max-width: 600px">More history, several items at once, and actions with your own key. Same service, same key, a bigger pane.</p>
+    </div>
+    <div role="tablist" aria-label="Example pane" style="display: flex; flex-wrap: wrap; gap: 6px; background: #eceef1; padding: 6px; border-radius: 999px">
+      <sc-for list="{{spots}}" as="s" hint-placeholder-count="4">
+        <button type="button" role="tab" class="tab" aria-selected="{{s.selected}}" onClick="{{s.pick}}" style="{{s.style}}">{{s.label}}</button>
+      </sc-for>
+    </div>
+  </div>
+
+  <div class="ldots" style="border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: center">
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px; max-width: 100%">
+      <figcaption style="display: flex; gap: 8px; align-items: center; font-size: 14px"><b style="color: #1a1c1f">{{spot.proName}}</b><span style="color: #5b6270">Pro and up</span></figcaption>
+      <img src="{{spot.proImg}}" alt="{{spot.proAlt}}" style="display: block; width: {{spot.proW}}px; max-width: 100%; border-radius: 14px; box-shadow: 0 6px 20px rgba(20,24,32,.10)">
+    </figure>
+    <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px; max-width: 100%">
+      <figcaption style="display: flex; gap: 8px; align-items: center; font-size: 14px"><b style="color: #1a1c1f">{{spot.maxName}}</b><span style="background: #b79cff; color: #1a1c1f; font-weight: 700; font-size: 12px; padding: 3px 8px; border-radius: 999px">Max</span></figcaption>
+      <img src="{{spot.maxImg}}" alt="{{spot.maxAlt}}" style="display: block; width: {{spot.maxW}}px; max-width: 100%; border-radius: 14px; box-shadow: 0 6px 20px rgba(20,24,32,.10)">
+    </figure>
+  </div>
+
+  <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+    <sc-for list="{{spot.adds}}" as="a" hint-placeholder-count="3">
+      <li style="display: flex; gap: 10px; align-items: flex-start; background: #f4f5f7; border-radius: 20px; padding: 16px 18px; font-size: 15px; line-height: 1.45; color: #24272c">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1c1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px; background: #c9f24d; border-radius: 999px; padding: 2px"><path d="m5 12 5 5 9-10"></path></svg>
+        <span>{{a}}</span>
+      </li>
+    </sc-for>
+  </ul>
+</section>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1900}}'>
+// Pictures: the site's committed Gallery pictures (apps/site/public/gallery).
+const B = '../../../apps/site/public/gallery/';
+const P = {
+  'github-pull-requests': ['Pull requests', 'GitHub', 4, 4, 'own', 'github-pull-requests.webp'],
+  'github-pull-requests-max': ['Review queue', 'GitHub', 7, 5, 'own', 'github-pull-requests-max.webp', true],
+  'sentry-issues': ['Sentry issues', 'Sentry', 4, 4, 'own', 'sentry-issues.webp'],
+  'vercel-deployments': ['Vercel deployments', 'Vercel', 4, 4, 'own', 'vercel-deployments.webp'],
+  'github-contributions': ['Contributions', 'GitHub', 6, 3, 'own', 'github-contributions.webp'],
+  'hacker-news': ['Hacker News', 'Hacker News', 4, 4, 'public', 'hacker-news.webp'],
+  'uptime-robot': ['UptimeRobot monitors', 'UptimeRobot', 3, 4, 'own', 'uptime-robot.webp'],
+  'uptime-robot-max': ['Uptime report', 'UptimeRobot', 7, 5, 'own', 'uptime-robot-max.webp', true],
+  'cloudflare-traffic': ['Cloudflare traffic', 'Cloudflare', 4, 3, 'own', 'cloudflare-traffic.webp'],
+  'railway-services': ['Railway services', 'Railway', 3, 4, 'own', 'railway-services.webp'],
+  'stripe-balance': ['Stripe balance', 'Stripe', 3, 3, 'own', 'stripe-balance.webp'],
+  'stripe-balance-max': ['Stripe cash flow', 'Stripe', 7, 5, 'own', 'stripe-balance-max.webp', true],
+  'plausible-realtime': ['Plausible realtime', 'Plausible', 3, 3, 'own', 'plausible-realtime.webp'],
+  'crypto-prices': ['Crypto prices', 'CoinGecko', 3, 4, 'free', 'crypto-prices.webp'],
+  'fred-indicator': ['FRED indicator', 'FRED', 3, 3, 'free', 'fred-indicator.webp'],
+  'mortgage-affordability': ['Home affordability', 'Runs in the pane', 3, 5, 'none', 'mortgage-affordability.webp'],
+  'linear-issues': ['My Linear issues', 'Linear', 4, 4, 'own', 'linear-issues.webp'],
+  'todoist-today': ['Todoist today', 'Todoist', 4, 4, 'own', 'todoist-today.webp'],
+  'habit-tracker': ['Habit tracker', 'Runs in the pane', 3, 4, 'none', 'habit-tracker.webp'],
+  'qr-code': ['QR code', 'Runs in the pane', 3, 4, 'none', 'qr-code.webp'],
+  'weather': ['Weather', 'OpenWeather', 3, 4, 'free', 'weather.webp'],
+  'weather-max': ['Weather planner', 'OpenWeather', 8, 5, 'free', 'weather-max.webp', true],
+  'air-quality': ['Air quality', 'OpenAQ', 3, 4, 'free', 'air-quality.webp'],
+  'earthquakes': ['Earthquakes', 'USGS', 4, 4, 'public', 'earthquakes.webp'],
+  'uk-carbon-intensity': ['UK grid carbon', 'Carbon Intensity API', 3, 3, 'public', 'uk-carbon-intensity.webp'],
+  'boston-transit': ['MBTA departures', 'MBTA', 3, 4, 'free', 'boston-transit.webp'],
+  'f1-standings': ['F1 driver standings', 'API-Sports', 3, 4, 'own', 'f1-standings.webp'],
+  'lastfm-now-playing': ['Now playing', 'Last.fm', 4, 3, 'own', 'lastfm-now-playing.webp'],
+  'sudoku': ['Sudoku', 'Runs in the pane', 4, 4, 'none', 'sudoku.webp'],
+  'reversi': ['Reversi', 'Runs in the pane', 4, 4, 'none', 'reversi.webp'],
+  'game-of-life': ['Game of Life', 'Runs in the pane', 4, 4, 'none', 'game-of-life.webp'],
+};
+const CATS = [
+  ['featured', 'Featured', ['weather-max', 'sudoku', 'github-contributions', 'plausible-realtime', 'fred-indicator', 'vercel-deployments', 'reversi', 'hacker-news']],
+  ['dev', 'Developer', ['github-pull-requests', 'sentry-issues', 'vercel-deployments', 'github-pull-requests-max', 'linear-issues', 'hacker-news']],
+  ['ops', 'Ops and cloud', ['uptime-robot-max', 'cloudflare-traffic', 'railway-services', 'uptime-robot', 'vercel-deployments', 'sentry-issues']],
+  ['money', 'Business and money', ['stripe-balance-max', 'stripe-balance', 'crypto-prices', 'fred-indicator', 'plausible-realtime', 'mortgage-affordability']],
+  ['work', 'Work and tools', ['todoist-today', 'linear-issues', 'habit-tracker', 'qr-code', 'github-pull-requests', 'mortgage-affordability']],
+  ['world', 'World', ['weather-max', 'air-quality', 'earthquakes', 'boston-transit', 'uk-carbon-intensity', 'weather']],
+  ['fun', 'Media and games', ['sudoku', 'reversi', 'game-of-life', 'f1-standings', 'lastfm-now-playing', 'qr-code']],
+];
+const NEED = {
+  none: ['No setup', '#c9f24d', '#1a1c1f'],
+  public: ['No key', '#e3f7a8', '#1a1c1f'],
+  free: ['Free key', '#6d9bff', '#0e1420'],
+  own: ['Your key', '#ffffff', '#1a1c1f'],
+};
+const SPOTS = [
+  ['stripe', 'Stripe', 'stripe-balance', 'stripe-balance-max', ['Net money in per day, for up to 30 days', 'Where the fees went, by type', 'The next payout and the recent ones']],
+  ['weather', 'Weather', 'weather', 'weather-max', ['Five days ahead instead of today', 'Several places side by side', 'A temperature and rain-chance chart']],
+  ['uptime', 'Uptime', 'uptime-robot', 'uptime-robot-max', ['Uptime ratios for each monitor', 'A response-time chart', 'Recent down events']],
+  ['github', 'GitHub', 'github-pull-requests', 'github-pull-requests-max', ['Several repositories at once', 'What waits on you, and your own', 'Checks and reviews on each one']],
+];
+const px = (c) => Math.round((96 * c + 12 * (c - 1)) * 0.62);
+const pill = (bg, fg) => `background: ${bg}; color: ${fg}; font-weight: 700; font-size: 12px; padding: 3px 8px; border-radius: 999px; white-space: nowrap`;
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cat: 'featured', spot: 'stripe' };
+  }
+  renderVals() {
+    const cat = CATS.find((c) => c[0] === this.state.cat) || CATS[0];
+    const chips = CATS.map(([id, label]) => {
+      const on = id === cat[0];
+      return {
+        label,
+        pressed: on ? 'true' : 'false',
+        pick: () => this.setState({ cat: id }),
+        style: `min-height: 44px; padding: 0 18px; border-radius: 999px; font: 600 15px Manrope, system-ui, sans-serif; cursor: pointer; ${on ? 'background: #c9f24d; color: #1a1c1f; border: 1px solid #c9f24d' : 'background: transparent; color: #ffffff; border: 1px solid rgba(255,255,255,.26)'}`,
+      };
+    });
+    const tiles = cat[2].map((slug) => {
+      const [name, service, c, r, need, id, max] = P[slug];
+      const n = max ? ['Max', '#b79cff', '#1a1c1f'] : NEED[need];
+      return {
+        name,
+        service,
+        img: B + id,
+        aria: `${name}, ${service}: see the pane`,
+        badge: n[0],
+        badgeStyle: pill(n[1], n[2]),
+        style: `grid-column: span ${c}; grid-row: span ${r}; position: relative; display: block; overflow: hidden; border-radius: 14px; background: #ffffff; text-decoration: none`,
+      };
+    });
+    const s = SPOTS.find((x) => x[0] === this.state.spot) || SPOTS[0];
+    const pro = P[s[2]];
+    const mx = P[s[3]];
+    const spots = SPOTS.map(([id, label]) => {
+      const on = id === s[0];
+      return {
+        label,
+        selected: on ? 'true' : 'false',
+        pick: () => this.setState({ spot: id }),
+        style: `min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; font: 600 14px Manrope, system-ui, sans-serif; cursor: pointer; ${on ? 'background: #1a1c1f; color: #ffffff' : 'background: transparent; color: #3d434d'}`,
+      };
+    });
+    return {
+      chips,
+      tiles,
+      spots,
+      spot: {
+        proName: pro[0],
+        proImg: B + pro[5],
+        proAlt: `${pro[0]} pane with sample data`,
+        proW: px(pro[2]),
+        maxName: mx[0],
+        maxImg: B + mx[5],
+        maxAlt: `${mx[0]} pane with sample data`,
+        maxW: px(mx[2]),
+        adds: s[4],
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>

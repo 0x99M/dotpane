@@ -1,0 +1,32 @@
+<div class="pane">
+  <div class="bar">
+    <div class="pills" role="group" aria-label="Chart">
+      <button type="button" data-chart="free" aria-pressed="true">Free</button>
+      <button type="button" data-chart="paid" aria-pressed="false">Paid</button>
+      <button type="button" data-chart="grossing" aria-pressed="false">Grossing</button>
+    </div>
+    <select id="category" aria-label="Category"></select>
+    <span id="country" class="tag"></span>
+  </div>
+  <p id="movers" class="small"></p>
+  <div class="body">
+    <ol id="list" aria-label="Chart"></ol>
+    <aside id="detail" aria-live="polite">
+      <div class="top">
+        <img id="d-icon" alt="" />
+        <div class="grow">
+          <h2 id="d-name">–</h2>
+          <p id="d-by" class="small"></p>
+        </div>
+      </div>
+      <dl id="d-facts"></dl>
+      <p id="d-summary" class="summary"></p>
+      <a id="d-link" target="_blank" rel="noopener noreferrer" hidden>View in the App Store</a>
+    </aside>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+  <footer>
+    <span>Charts: Apple App Store · moves since yesterday</span>
+    <span id="updated"></span>
+  </footer>
+</div>

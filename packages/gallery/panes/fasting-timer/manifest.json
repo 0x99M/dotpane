@@ -1,0 +1,14 @@
+{
+  "name": "Fasting timer",
+  "description": "Start a fasting window and watch it fill a ring: time elapsed, time left and the clock time the window ends. The start time is kept in pane storage, so a reload carries on.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "hours": {
+      "type": "number",
+      "label": "Window length in hours",
+      "default": 16,
+      "min": 1,
+      "max": 72
+    }
+  }
+}

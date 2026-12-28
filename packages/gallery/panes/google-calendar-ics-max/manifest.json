@@ -1,0 +1,97 @@
+{
+  "name": "Calendar week",
+  "description": "Up to three Google or Microsoft 365 calendars in one week grid and agenda, each in its own colour, with a countdown to your next meeting and its join link.",
+  "size": {
+    "default": [8, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "cal1Source": {
+      "type": "select",
+      "label": "Calendar 1: service",
+      "options": ["Google", "Microsoft 365"],
+      "default": "Google"
+    },
+    "cal1Id": {
+      "type": "string",
+      "label": "Calendar 1: ID (Google) or the part before the key (Microsoft 365)",
+      "default": ""
+    },
+    "cal1Name": {
+      "type": "string",
+      "label": "Calendar 1: name",
+      "default": "Personal"
+    },
+    "cal1Color": {
+      "type": "select",
+      "label": "Calendar 1: colour",
+      "options": ["Lime", "Blue", "Orange", "Pink", "Purple", "Teal", "Grey"],
+      "default": "Lime"
+    },
+    "cal2Source": {
+      "type": "select",
+      "label": "Calendar 2: service",
+      "options": ["Google", "Microsoft 365"],
+      "default": "Google"
+    },
+    "cal2Id": {
+      "type": "string",
+      "label": "Calendar 2: ID (Google) or the part before the key (Microsoft 365)",
+      "default": ""
+    },
+    "cal2Name": {
+      "type": "string",
+      "label": "Calendar 2: name",
+      "default": "Work"
+    },
+    "cal2Color": {
+      "type": "select",
+      "label": "Calendar 2: colour",
+      "options": ["Lime", "Blue", "Orange", "Pink", "Purple", "Teal", "Grey"],
+      "default": "Blue"
+    },
+    "cal3Source": {
+      "type": "select",
+      "label": "Calendar 3: service",
+      "options": ["Google", "Microsoft 365"],
+      "default": "Google"
+    },
+    "cal3Id": {
+      "type": "string",
+      "label": "Calendar 3: ID (Google) or the part before the key (Microsoft 365)",
+      "default": ""
+    },
+    "cal3Name": {
+      "type": "string",
+      "label": "Calendar 3: name",
+      "default": "Family"
+    },
+    "cal3Color": {
+      "type": "select",
+      "label": "Calendar 3: colour",
+      "options": ["Lime", "Blue", "Orange", "Pink", "Purple", "Teal", "Grey"],
+      "default": "Orange"
+    }
+  },
+  "secrets": {
+    "CAL_1": {
+      "label": "Calendar 1: the private key part of its secret iCal address",
+      "hosts": ["calendar.google.com", "outlook.office365.com"],
+      "required": true,
+      "in": "url"
+    },
+    "CAL_2": {
+      "label": "Calendar 2: the private key part of its secret iCal address",
+      "hosts": ["calendar.google.com", "outlook.office365.com"],
+      "required": false,
+      "in": "url"
+    },
+    "CAL_3": {
+      "label": "Calendar 3: the private key part of its secret iCal address",
+      "hosts": ["calendar.google.com", "outlook.office365.com"],
+      "required": false,
+      "in": "url"
+    }
+  },
+  "network": ["calendar.google.com", "outlook.office365.com"]
+}

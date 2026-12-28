@@ -1,0 +1,44 @@
+{
+  "responses": [
+    {
+      "match": ["api.paddle.com/transactions"],
+      "json": {
+        "data": [
+          {
+            "id": "txn_01example0000000000000001",
+            "status": "completed",
+            "currency_code": "USD",
+            "billed_at": "__AGO_2h__",
+            "details": {
+              "totals": {
+                "total": "900",
+                "earnings": "805"
+              }
+            }
+          },
+          {
+            "id": "txn_01example0000000000000002",
+            "status": "completed",
+            "currency_code": "USD",
+            "billed_at": "__AGO_3d__",
+            "details": {
+              "totals": {
+                "total": "1900",
+                "earnings": "1755"
+              }
+            }
+          }
+        ],
+        "meta": {
+          "request_id": "example",
+          "pagination": {
+            "per_page": 30,
+            "next": "https://api.paddle.com/transactions?after=txn_01example0000000000000002",
+            "has_more": false,
+            "estimated_total": 2
+          }
+        }
+      }
+    }
+  ]
+}

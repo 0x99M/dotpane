@@ -1,0 +1,22 @@
+{
+  "order": 3309,
+  "plan": "max",
+  "extends": "rollbar-items",
+  "summary": "Rollbar occurrences per hour, the day's top items with sparklines, and Resolve and Mute buttons.",
+  "tags": ["rollbar", "errors", "exceptions", "observability", "devops", "triage", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your project's hourly occurrence counts, its top active items of the last 24 hours and all active items from api.rollbar.com, with a project access token as a placeholder."
+    },
+    {
+      "head": "See.",
+      "text": "Bars show occurrences per hour at your levels, the busiest hour in lime. Top, 24 h lists the items that fired most, each with its own hourly sparkline; Active lists every active item."
+    },
+    {
+      "head": "Triage.",
+      "text": "Resolve or Mute an item with a second click to confirm. Both change the item's status in Rollbar, so the token needs the write scope as well as read."
+    }
+  ]
+}

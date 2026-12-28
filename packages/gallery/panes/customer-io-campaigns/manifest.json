@@ -1,0 +1,21 @@
+{
+  "name": "Customer.io campaigns",
+  "description": "Your five most recently changed running Customer.io campaigns with emails sent, open rate and click rate over the last 7 days.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Account region",
+      "options": ["US", "EU"],
+      "default": "US"
+    }
+  },
+  "secrets": {
+    "CUSTOMERIO_KEY": {
+      "label": "Customer.io App API key",
+      "hosts": ["api.customer.io", "api-eu.customer.io"],
+      "required": true
+    }
+  },
+  "network": ["api.customer.io", "api-eu.customer.io"]
+}

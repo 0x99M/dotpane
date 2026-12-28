@@ -1,0 +1,26 @@
+{
+  "order": 4117,
+  "plan": "max",
+  "extends": "calorie-log",
+  "summary": "A food diary by meal with calories and macros, targets, a macro split, a 7-day chart and recent foods.",
+  "tags": ["food", "calories", "macros", "nutrition", "diary", "tracking"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Pick a meal, type a food with its calories and, if you like, protein, carbs and fat in grams. Step back with the arrows to fill in an earlier day."
+    },
+    {
+      "head": "Repeat.",
+      "text": "Your last foods appear as buttons: one click adds the same food again to the chosen meal."
+    },
+    {
+      "head": "Compare.",
+      "text": "The day is shown against the calorie and macro targets from the settings, with a ring of where its calories came from and the last seven days as bars against the target line."
+    },
+    {
+      "head": "Save.",
+      "text": "Entries are kept in dash.storage for 60 days, oldest first out."
+    }
+  ]
+}

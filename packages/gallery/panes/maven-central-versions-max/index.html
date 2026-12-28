@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span class="title">Maven release history</span>
+    <span>latest · releases in 12 months</span>
+  </header>
+  <ol id="rows" class="rows"></ol>
+  <section class="detail">
+    <div class="facts">
+      <h2 id="pick">Pick an artifact</h2>
+      <p id="license" class="chip"></p>
+      <p id="advisories" class="chip"></p>
+      <button type="button" id="source" class="link" hidden>Source</button>
+    </div>
+    <div class="body">
+      <figure>
+        <svg
+          id="chart"
+          viewBox="0 0 240 60"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Releases per month"
+        ></svg>
+        <figcaption>
+          <span id="from"></span><span>Releases per month</span><span>now</span>
+        </figcaption>
+      </figure>
+      <ol id="recent" class="recent"></ol>
+    </div>
+  </section>
+  <p id="note" role="status"></p>
+</div>

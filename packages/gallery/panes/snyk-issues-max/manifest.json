@@ -1,0 +1,31 @@
+{
+  "name": "Snyk projects",
+  "description": "A Snyk organization's issues per project, with severity bars, a trend of open issues the pane builds from one saved reading a day, and the open issues of the project you pick with a fixable filter. Snyk's API needs an Enterprise plan.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization ID or slug (empty for your first organization)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Snyk region",
+      "options": [
+        "US (api.snyk.io)",
+        "US-02 (api.us.snyk.io)",
+        "EU (api.eu.snyk.io)",
+        "AU (api.au.snyk.io)"
+      ],
+      "default": "US (api.snyk.io)"
+    }
+  },
+  "secrets": {
+    "SNYK_TOKEN": {
+      "label": "Snyk API token or service account token (Enterprise plan)",
+      "hosts": ["api.snyk.io", "api.us.snyk.io", "api.eu.snyk.io", "api.au.snyk.io"],
+      "required": true
+    }
+  },
+  "network": ["api.snyk.io", "api.us.snyk.io", "api.eu.snyk.io", "api.au.snyk.io"]
+}

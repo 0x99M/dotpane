@@ -1,0 +1,119 @@
+<div class="pane">
+  <header>
+    <div class="nav">
+      <button type="button" id="prev" aria-label="Previous month">‹</button>
+      <span id="month">This month</span>
+      <button type="button" id="next" aria-label="Next month">›</button>
+    </div>
+    <span id="ready" class="ready" data-dash-private>Ready to fill –</span>
+    <div role="tablist" aria-label="Views" id="tabs">
+      <button type="button" role="tab" data-tab="envelopes" aria-selected="true">Envelopes</button>
+      <button type="button" role="tab" data-tab="history" aria-selected="false">History</button>
+      <button type="button" role="tab" data-tab="goals" aria-selected="false">Goals</button>
+      <button type="button" role="tab" data-tab="activity" aria-selected="false">Activity</button>
+    </div>
+  </header>
+
+  <section id="panel-envelopes" role="tabpanel" aria-label="Envelopes">
+    <p id="totals" class="muted" data-dash-private></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Envelope</th>
+            <th scope="col" class="num wide">Carried</th>
+            <th scope="col" class="num">Filled</th>
+            <th scope="col" class="num">Spent</th>
+            <th scope="col" class="num">Left</th>
+          </tr>
+        </thead>
+        <tbody id="envelopes" data-dash-private></tbody>
+      </table>
+    </div>
+    <form id="add">
+      <select id="kind" aria-label="What to do">
+        <option value="spend">Spend</option>
+        <option value="fill">Fill</option>
+        <option value="move">Move</option>
+        <option value="in">Income</option>
+      </select>
+      <select id="from" aria-label="Envelope"></select>
+      <select id="to" aria-label="Move to" hidden></select>
+      <input
+        id="amount"
+        type="number"
+        inputmode="decimal"
+        min="0.01"
+        step="0.01"
+        placeholder="Amount"
+        aria-label="Amount"
+        required
+      />
+      <input id="note" type="text" maxlength="50" placeholder="Note" aria-label="Note" />
+      <input id="date" type="date" aria-label="Date" required />
+      <button type="submit">Add</button>
+    </form>
+    <div class="actions">
+      <button type="button" id="plan">Fill to plan</button>
+      <span class="muted" id="rule"></span>
+    </div>
+  </section>
+
+  <section id="panel-history" role="tabpanel" aria-label="History" hidden>
+    <div class="row">
+      <select id="h-env" aria-label="Envelope for the chart"></select>
+      <span class="legend"
+        ><i class="sw filled"></i>Filled <i class="sw spent"></i>Spent <i class="sw end"></i>Left at
+        month end</span
+      >
+    </div>
+    <svg
+      id="chart"
+      data-dash-private
+      viewBox="0 0 400 140"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Filled and spent per month"
+    ></svg>
+    <p class="axis">
+      <span id="h-from"></span><span id="h-sum" data-dash-private></span><span id="h-to"></span>
+    </p>
+  </section>
+
+  <section id="panel-goals" role="tabpanel" aria-label="Goals" hidden>
+    <form id="goal">
+      <select id="g-env" aria-label="Envelope"></select>
+      <input
+        id="g-target"
+        type="number"
+        inputmode="decimal"
+        min="1"
+        step="0.01"
+        placeholder="Target"
+        aria-label="Target amount"
+        required
+      />
+      <input id="g-by" type="month" aria-label="Reach it by (optional)" />
+      <button type="submit">Set goal</button>
+    </form>
+    <ul id="goals" data-dash-private class="rows" aria-label="Goals"></ul>
+    <p id="g-empty" class="muted" hidden>
+      Set a target for an envelope, such as Holiday 1,500 by June, to see how much to fill each
+      month.
+    </p>
+  </section>
+
+  <section id="panel-activity" role="tabpanel" aria-label="Activity" hidden>
+    <ul id="activity" data-dash-private class="rows" aria-label="This month's entries"></ul>
+    <p id="a-empty" class="muted" hidden>No entries in this month.</p>
+    <div class="export">
+      <a id="csv-month" download="envelopes.csv" href="data:text/csv;charset=utf-8,"
+        >CSV for this month</a
+      >
+      <a id="csv-all" download="envelopes-all.csv" href="data:text/csv;charset=utf-8,"
+        >CSV for all months</a
+      >
+    </div>
+  </section>
+  <p id="status" role="status"></p>
+</div>

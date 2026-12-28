@@ -1,0 +1,16 @@
+{
+  "name": "Stock quote",
+  "description": "One stock's price, today's change, day range and previous close, from Finnhub with your free API key.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "symbol": { "type": "string", "label": "Symbol, such as AAPL", "default": "AAPL" }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

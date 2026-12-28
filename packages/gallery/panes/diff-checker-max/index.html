@@ -1,0 +1,45 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="texts">Texts</button>
+      <button type="button" role="tab" data-tab="split">Side by side</button>
+      <button type="button" role="tab" data-tab="unified">Unified</button>
+    </div>
+    <p id="sum" class="sum" aria-live="polite"></p>
+  </header>
+  <section data-panel="texts" class="panel">
+    <div class="sides">
+      <label class="side">
+        <span>Old <small id="old-info"></small></span>
+        <textarea id="left" spellcheck="false" placeholder="Paste the old text"></textarea>
+      </label>
+      <label class="side">
+        <span>New <small id="new-info"></small></span>
+        <textarea id="right" spellcheck="false" placeholder="Paste the new text"></textarea>
+      </label>
+    </div>
+    <div class="bar">
+      <button id="compare" type="button" class="primary">Compare</button>
+      <button id="swap" type="button" class="quiet">Swap</button>
+      <button id="clear" type="button" class="quiet">Clear both</button>
+    </div>
+  </section>
+  <section data-panel="view" class="panel">
+    <div class="bar">
+      <label class="check"><input id="ws" type="checkbox" /> Ignore spaces</label>
+      <label class="check"><input id="case" type="checkbox" /> Ignore case</label>
+      <select id="ctx" aria-label="Lines around each change">
+        <option value="0">Changes only</option>
+        <option value="3">3 lines around</option>
+        <option value="10">10 lines around</option>
+        <option value="all">Whole text</option>
+      </select>
+      <span class="nav">
+        <button id="prev" type="button" class="quiet" aria-label="Previous change">↑</button>
+        <button id="next" type="button" class="quiet" aria-label="Next change">↓</button>
+      </span>
+      <button id="copy" type="button" class="quiet">Copy patch</button>
+    </div>
+    <div role="group" id="out" class="out" aria-label="Differences"></div>
+  </section>
+</div>

@@ -1,0 +1,22 @@
+{
+  "responses": [
+    {
+      "match": ["connect.mailerlite.com/api/subscribers?limit=0", "status%5D=active"],
+      "json": {
+        "total": 8421
+      }
+    },
+    {
+      "match": ["connect.mailerlite.com/api/subscribers?limit=0", "status%5D=unsubscribed"],
+      "json": {
+        "total": 612
+      }
+    },
+    {
+      "match": ["connect.mailerlite.com/api/subscribers?limit=0", "subscribed_from%5D="],
+      "json": {
+        "total": 347
+      }
+    }
+  ]
+}

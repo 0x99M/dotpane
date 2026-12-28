@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deploy log pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Deploy log" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; background: #1a1c1f; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.14); overflow: hidden; color: #e8eaed; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; text-align: left">
+<div style="display: flex; align-items: center; padding: 4px 6px 0 18px">
+<span style="flex: 1; font-size: 12.5px; font-weight: 600; color: #b9bfc8">Deploy log</span>
+<button onClick="{{run}}" style="min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #c9f24d; font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer">{{runLabel}}</button>
+</div>
+<div aria-live="polite" style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 18px 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; line-height: 21px; white-space: nowrap; overflow: hidden">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="8"><div style="color: {{l.fg}}; overflow: hidden; text-overflow: ellipsis">{{l.text}}</div></sc-for>
+<div aria-hidden="true" style="color: #c9f24d">{{cursor}}</div>
+</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":280,"height":244}}'>
+class Component extends DCLogic {
+  componentWillUnmount() {
+    clearInterval(this.timer);
+  }
+  renderVals() {
+    const all = [
+      ['$ deploy api --env staging', '#ffffff'],
+      ['building image…', '#b9bfc8'],
+      ['✓ built in 48 s', '#c9f24d'],
+      ['running migrations…', '#b9bfc8'],
+      ['✓ 7 migrations applied', '#c9f24d'],
+      ['health check /healthz', '#b9bfc8'],
+      ['✓ 200 in 31 ms', '#c9f24d'],
+      ['✓ live', '#c9f24d'],
+    ];
+    const shown = this.state && this.state.shown !== undefined ? this.state.shown : all.length;
+    const running = shown < all.length;
+    const run = () => {
+      clearInterval(this.timer);
+      this.setState({ shown: 1 });
+      this.timer = setInterval(() => {
+        const next = ((this.state && this.state.shown) || 1) + 1;
+        if (next >= all.length) clearInterval(this.timer);
+        this.setState({ shown: Math.min(next, all.length) });
+      }, 420);
+    };
+    return {
+      lines: all.slice(0, shown).map((l) => ({ text: l[0], fg: l[1] })),
+      cursor: running ? '▍' : '',
+      runLabel: running ? 'Running…' : 'Run again',
+      run: run,
+    };
+  }
+}
+</script>
+</body>
+</html>

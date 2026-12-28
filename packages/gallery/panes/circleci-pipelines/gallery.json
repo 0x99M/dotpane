@@ -1,0 +1,21 @@
+{
+  "order": 1206,
+  "plan": "pro",
+  "summary": "The latest CircleCI pipelines of a project and how each of their workflows went.",
+  "tags": ["circleci", "devops", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks CircleCI for the newest pipelines of the project in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Only what changed.",
+      "text": "It asks for the workflows of a pipeline only while they are new or still running; finished results are kept in the pane's storage, so most refreshes are one call."
+    },
+    {
+      "head": "Mark.",
+      "text": "Each pipeline shows its branch, commit, who triggered it, how long its workflows took and a mark: passed, failed, running or on hold."
+    }
+  ]
+}

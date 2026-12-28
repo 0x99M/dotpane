@@ -1,0 +1,16 @@
+{
+  "name": "Flag quiz",
+  "description": "Which country has this flag? 91 flags drawn by the pane itself from simple shapes (stripes, crosses, stars and discs, all at 3:2), with four countries to choose from. Pick a region, keep your score. No images, works offline.",
+  "size": {
+    "default": [3, 4],
+    "min": [3, 3]
+  },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Flags from",
+      "options": ["The whole world", "Africa", "The Americas", "Asia and Oceania", "Europe"],
+      "default": "The whole world"
+    }
+  }
+}

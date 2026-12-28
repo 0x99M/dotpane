@@ -1,0 +1,43 @@
+{
+  "expectPath": "props.sort.type",
+  "manifest": {
+    "name": "GitHub PR Board",
+    "description": "Open pull requests for my repos",
+    "size": {
+      "default": [4, 6],
+      "min": [3, 4],
+      "max": [8, 12]
+    },
+    "props": {
+      "repos": {
+        "type": "string[]",
+        "label": "Repositories",
+        "default": ["owner/repo"]
+      },
+      "refreshSeconds": {
+        "type": "number",
+        "label": "Refresh every (s)",
+        "default": 60,
+        "min": 15,
+        "max": 3600
+      },
+      "showDrafts": {
+        "type": "boolean",
+        "label": "Show drafts",
+        "default": false
+      },
+      "sort": {
+        "type": "date",
+        "label": "When"
+      }
+    },
+    "secrets": {
+      "GITHUB_TOKEN": {
+        "label": "GitHub token",
+        "hosts": ["api.github.com"],
+        "required": true
+      }
+    },
+    "network": ["api.github.com"]
+  }
+}

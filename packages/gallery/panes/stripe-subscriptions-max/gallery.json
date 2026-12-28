@@ -1,0 +1,22 @@
+{
+  "order": 1403,
+  "plan": "max",
+  "extends": "stripe-subscriptions",
+  "summary": "Stripe MRR trend, new vs churned per month, MRR by plan, trials ending soon and subscriptions at risk.",
+  "tags": ["stripe", "subscriptions", "mrr", "churn", "trials", "saas"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every hour the pane reads all your Stripe subscriptions, cancelled ones too, 100 a page with their customers, and your product names, with your restricted key as a placeholder."
+    },
+    {
+      "head": "Rebuild.",
+      "text": "Each subscription counts from the day it started paying (after any trial) until it ended, at today's prices before discounts. That gives MRR at each month's end and new and churned per month."
+    },
+    {
+      "head": "Act.",
+      "text": "Plans are ranked by MRR. Trials list who converts or drops soon; At risk lists past-due payments and subscriptions set to cancel, with the customer's email."
+    }
+  ]
+}

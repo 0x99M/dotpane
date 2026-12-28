@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pane states</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+</style>
+</helmet>
+<div style="width: 1440px; height: 420px; box-sizing: border-box; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; padding: 36px; background-color: #eceef1; background-size: 96px 64px; background-image: radial-gradient(circle at 0 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 0 100%, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 100%, #aab0ba 1.6px, transparent 2.3px); color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4">
+
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700">Loading</div>
+<article aria-label="Weather" aria-busy="true" style="flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 16px 18px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06)">
+<div style="font-size: 12.5px; font-weight: 600; color: #5b6270">Weather</div>
+<div role="img" aria-label="Loading pane" style="flex: 1; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 46%; height: 44px; border-radius: 14px; background: #eceef1"></div>
+<div style="width: 70%; height: 14px; border-radius: 999px; background: #eceef1"></div>
+<div style="margin-top: auto; height: 56px; border-radius: 14px; background: #f1f3f5"></div>
+</div>
+</article>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700">Needs a secret</div>
+<article aria-label="Stripe balance" style="flex: 1; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06)">
+<div style="padding: 16px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Stripe balance</div>
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 18px 16px; text-align: center">
+<p style="margin: 0; font-size: 13px">Connect <code style="padding: 2px 7px; border-radius: 8px; background: #f1f3f5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px">STRIPE_KEY</code> to run this pane</p>
+<button style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Bind</button>
+</div>
+</article>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700">Stopped</div>
+<article aria-label="Pull requests" style="flex: 1; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06)">
+<div style="padding: 16px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Pull requests</div>
+<div role="alert" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 18px 16px; text-align: center">
+<p style="margin: 0; font-size: 13px"><strong style="display: block; margin-bottom: 8px; font-size: 14px; font-weight: 700">This pane stopped: </strong><code style="display: inline-block; padding: 8px 10px; border-radius: 12px; background: #fdecea; color: #912018; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; overflow-wrap: anywhere">TypeError: items is undefined</code></p>
+<button style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Reload</button>
+</div>
+</article>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700">Couldn't load</div>
+<article aria-label="Commits" style="flex: 1; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06)">
+<div style="padding: 16px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">Commits</div>
+<div role="alert" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 18px 16px; text-align: center">
+<p style="margin: 0; font-size: 13px"><strong style="display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700">This pane couldn't load: </strong><span style="color: #5b6270">Could not reach Dotpane. Check your connection.</span></p>
+<button style="min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Try again</button>
+</div>
+</article>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700">No saved version</div>
+<article aria-label="World clock" style="flex: 1; display: flex; flex-direction: column; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.06)">
+<div style="padding: 16px 18px 0; font-size: 12.5px; font-weight: 600; color: #5b6270">World clock</div>
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 0 18px 16px; text-align: center">
+<p style="margin: 0; font-size: 13px">Save a version of this pane in the editor first.</p>
+<a href="Editor.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">Open editor</a>
+</div>
+</article>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":420}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

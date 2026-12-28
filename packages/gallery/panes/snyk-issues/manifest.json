@@ -1,0 +1,31 @@
+{
+  "name": "Snyk issues",
+  "description": "The open issues of a Snyk organization counted by severity, with the worst listed first: what it is, where it comes from and whether Snyk can fix it. Snyk's API needs an Enterprise plan.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization ID or slug (empty for your first organization)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Snyk region",
+      "options": [
+        "US (api.snyk.io)",
+        "US-02 (api.us.snyk.io)",
+        "EU (api.eu.snyk.io)",
+        "AU (api.au.snyk.io)"
+      ],
+      "default": "US (api.snyk.io)"
+    }
+  },
+  "secrets": {
+    "SNYK_TOKEN": {
+      "label": "Snyk API token or service account token (Enterprise plan)",
+      "hosts": ["api.snyk.io", "api.us.snyk.io", "api.eu.snyk.io", "api.au.snyk.io"],
+      "required": true
+    }
+  },
+  "network": ["api.snyk.io", "api.us.snyk.io", "api.eu.snyk.io", "api.au.snyk.io"]
+}

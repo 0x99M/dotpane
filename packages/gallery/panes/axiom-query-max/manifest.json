@@ -1,0 +1,36 @@
+{
+  "name": "Axiom query board",
+  "description": "Up to four APL queries of your own side by side, each as a card with its total or latest value and a sparkline. Open one for a bigger chart, split by a group column, or as a table of its rows. Switch the time range in the pane.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Axiom edge region",
+      "options": ["US East 1 (AWS)", "EU Central 1 (AWS)"],
+      "default": "US East 1 (AWS)"
+    },
+    "queries": {
+      "type": "string[]",
+      "label": "Queries, one per line as Label: APL (up to 4)",
+      "default": [
+        "Requests: ['http-logs'] | summarize count() by bin_auto(_time)",
+        "Server errors: ['http-logs'] | where toint(status) >= 500 | summarize count() by bin_auto(_time)",
+        "Top paths: ['http-logs'] | summarize count() by uri | top 10 by count_"
+      ]
+    },
+    "range": {
+      "type": "select",
+      "label": "Starting time range",
+      "options": ["Last hour", "Last 6 hours", "Last 24 hours", "Last 7 days"],
+      "default": "Last 24 hours"
+    }
+  },
+  "secrets": {
+    "AXIOM_TOKEN": {
+      "label": "Axiom API token with query access to the datasets",
+      "hosts": ["us-east-1.aws.edge.axiom.co", "eu-central-1.aws.edge.axiom.co"],
+      "required": true
+    }
+  },
+  "network": ["us-east-1.aws.edge.axiom.co", "eu-central-1.aws.edge.axiom.co"]
+}

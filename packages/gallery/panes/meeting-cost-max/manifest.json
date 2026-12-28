@@ -1,0 +1,29 @@
+{
+  "name": "Meeting ledger",
+  "description": "Live meeting cost from roles, each with its own head count and hourly rate. Save meetings when they end or log past ones by minutes, and see this month's total and the last six months as a chart. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "CHF",
+        "JPY",
+        "INR",
+        "SEK",
+        "NOK",
+        "DKK",
+        "PLN",
+        "BRL",
+        "SGD",
+        "NZD"
+      ],
+      "default": "USD"
+    }
+  }
+}

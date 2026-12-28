@@ -1,0 +1,493 @@
+{
+  "responses": [
+    {
+      "match": ["api.lemonsqueezy.com/v1/subscriptions"],
+      "json": {
+        "meta": {
+          "page": {
+            "currentPage": 1,
+            "from": 1,
+            "lastPage": 1,
+            "perPage": 100,
+            "to": 7,
+            "total": 7
+          }
+        },
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "links": {
+          "first": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100",
+          "last": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+        },
+        "data": [
+          {
+            "type": "subscriptions",
+            "id": "1",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 101,
+              "order_id": 201,
+              "order_item_id": 301,
+              "product_id": 10,
+              "variant_id": 21,
+              "product_name": "Pixel Kit",
+              "variant_name": "Monthly",
+              "user_name": "Ada Lane",
+              "user_email": "ada@example.com",
+              "status": "active",
+              "status_formatted": "Active",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 401,
+                "subscription_id": 1,
+                "price_id": 801,
+                "quantity": 1,
+                "created_at": "__AGO_14d__",
+                "updated_at": "__AGO_14d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__IN_16d__",
+              "ends_at": null,
+              "created_at": "__AGO_14d__",
+              "updated_at": "__AGO_14d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/1"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "2",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 102,
+              "order_id": 202,
+              "order_item_id": 302,
+              "product_id": 10,
+              "variant_id": 22,
+              "product_name": "Pixel Kit",
+              "variant_name": "Yearly",
+              "user_name": "Ben Ortiz",
+              "user_email": "ben@example.org",
+              "status": "on_trial",
+              "status_formatted": "On Trial",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": "__IN_9d__",
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 402,
+                "subscription_id": 2,
+                "price_id": 802,
+                "quantity": 1,
+                "created_at": "__AGO_5d__",
+                "updated_at": "__AGO_5d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__IN_9d__",
+              "ends_at": null,
+              "created_at": "__AGO_5d__",
+              "updated_at": "__AGO_5d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/2"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "3",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 103,
+              "order_id": 203,
+              "order_item_id": 303,
+              "product_id": 11,
+              "variant_id": 31,
+              "product_name": "Team Seats",
+              "variant_name": "Monthly",
+              "user_name": "Example Studio",
+              "user_email": "team@example.net",
+              "status": "active",
+              "status_formatted": "Active",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 403,
+                "subscription_id": 3,
+                "price_id": 803,
+                "quantity": 4,
+                "created_at": "__AGO_200d__",
+                "updated_at": "__AGO_200d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__IN_3d__",
+              "ends_at": null,
+              "created_at": "__AGO_200d__",
+              "updated_at": "__AGO_200d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/3"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "4",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 104,
+              "order_id": 204,
+              "order_item_id": 304,
+              "product_id": 10,
+              "variant_id": 21,
+              "product_name": "Pixel Kit",
+              "variant_name": "Monthly",
+              "user_name": "Cleo Park",
+              "user_email": "cleo@example.com",
+              "status": "past_due",
+              "status_formatted": "Past Due",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 404,
+                "subscription_id": 4,
+                "price_id": 801,
+                "quantity": 1,
+                "created_at": "__AGO_70d__",
+                "updated_at": "__AGO_70d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__AGO_2d__",
+              "ends_at": null,
+              "created_at": "__AGO_70d__",
+              "updated_at": "__AGO_70d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/4"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "5",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 105,
+              "order_id": 205,
+              "order_item_id": 305,
+              "product_id": 10,
+              "variant_id": 22,
+              "product_name": "Pixel Kit",
+              "variant_name": "Yearly",
+              "user_name": "Dev Rao",
+              "user_email": "dev@example.com",
+              "status": "cancelled",
+              "status_formatted": "Cancelled",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": true,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 405,
+                "subscription_id": 5,
+                "price_id": 802,
+                "quantity": 1,
+                "created_at": "__AGO_300d__",
+                "updated_at": "__AGO_300d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__IN_20d__",
+              "ends_at": "__IN_20d__",
+              "created_at": "__AGO_300d__",
+              "updated_at": "__AGO_300d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/5"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "6",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 106,
+              "order_id": 206,
+              "order_item_id": 306,
+              "product_id": 10,
+              "variant_id": 21,
+              "product_name": "Pixel Kit",
+              "variant_name": "Monthly",
+              "user_name": "Eve Moss",
+              "user_email": "eve@example.org",
+              "status": "expired",
+              "status_formatted": "Expired",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": true,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 406,
+                "subscription_id": 6,
+                "price_id": 801,
+                "quantity": 1,
+                "created_at": "__AGO_120d__",
+                "updated_at": "__AGO_120d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__AGO_12d__",
+              "ends_at": "__AGO_12d__",
+              "created_at": "__AGO_120d__",
+              "updated_at": "__AGO_120d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/6"
+            }
+          },
+          {
+            "type": "subscriptions",
+            "id": "7",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 107,
+              "order_id": 207,
+              "order_item_id": 307,
+              "product_id": 10,
+              "variant_id": 22,
+              "product_name": "Pixel Kit",
+              "variant_name": "Yearly",
+              "user_name": "Finn Lee",
+              "user_email": "finn@example.com",
+              "status": "active",
+              "status_formatted": "Active",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "payment_processor": "stripe",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "first_subscription_item": {
+                "id": 407,
+                "subscription_id": 7,
+                "price_id": 802,
+                "quantity": 1,
+                "created_at": "__AGO_150d__",
+                "updated_at": "__AGO_150d__"
+              },
+              "urls": {
+                "update_payment_method": "https://example.com/billing",
+                "customer_portal": "https://example.com/portal"
+              },
+              "renews_at": "__IN_215d__",
+              "ends_at": null,
+              "created_at": "__AGO_150d__",
+              "updated_at": "__AGO_150d__",
+              "test_mode": false
+            },
+            "relationships": {},
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/7"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.lemonsqueezy.com/v1/prices"],
+      "json": {
+        "meta": {
+          "page": {
+            "currentPage": 1,
+            "from": 1,
+            "lastPage": 1,
+            "perPage": 100,
+            "to": 3,
+            "total": 3
+          }
+        },
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "links": {
+          "first": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100",
+          "last": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+        },
+        "data": [
+          {
+            "type": "prices",
+            "id": "801",
+            "attributes": {
+              "variant_id": 21,
+              "category": "subscription",
+              "scheme": "standard",
+              "usage_aggregation": null,
+              "unit_price": 1200,
+              "unit_price_decimal": null,
+              "setup_fee_enabled": false,
+              "setup_fee": null,
+              "package_size": 1,
+              "tiers": null,
+              "renewal_interval_unit": "month",
+              "renewal_interval_quantity": 1,
+              "trial_interval_unit": null,
+              "trial_interval_quantity": null,
+              "min_price": null,
+              "suggested_price": null,
+              "tax_code": "saas",
+              "created_at": "2025-01-15T09:30:00.000000Z",
+              "updated_at": "2025-01-15T09:30:00.000000Z"
+            }
+          },
+          {
+            "type": "prices",
+            "id": "802",
+            "attributes": {
+              "variant_id": 22,
+              "category": "subscription",
+              "scheme": "standard",
+              "usage_aggregation": null,
+              "unit_price": 12000,
+              "unit_price_decimal": null,
+              "setup_fee_enabled": false,
+              "setup_fee": null,
+              "package_size": 1,
+              "tiers": null,
+              "renewal_interval_unit": "year",
+              "renewal_interval_quantity": 1,
+              "trial_interval_unit": "day",
+              "trial_interval_quantity": 14,
+              "min_price": null,
+              "suggested_price": null,
+              "tax_code": "saas",
+              "created_at": "2025-01-15T09:30:00.000000Z",
+              "updated_at": "2025-01-15T09:30:00.000000Z"
+            }
+          },
+          {
+            "type": "prices",
+            "id": "803",
+            "attributes": {
+              "variant_id": 31,
+              "category": "subscription",
+              "scheme": "standard",
+              "usage_aggregation": null,
+              "unit_price": 900,
+              "unit_price_decimal": null,
+              "setup_fee_enabled": false,
+              "setup_fee": null,
+              "package_size": 1,
+              "tiers": null,
+              "renewal_interval_unit": "month",
+              "renewal_interval_quantity": 1,
+              "trial_interval_unit": null,
+              "trial_interval_quantity": null,
+              "min_price": null,
+              "suggested_price": null,
+              "tax_code": "saas",
+              "created_at": "2025-01-15T09:30:00.000000Z",
+              "updated_at": "2025-01-15T09:30:00.000000Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.lemonsqueezy.com/v1/stores"],
+      "json": {
+        "meta": {
+          "page": {
+            "currentPage": 1,
+            "from": 1,
+            "lastPage": 1,
+            "perPage": 100,
+            "to": 1,
+            "total": 1
+          }
+        },
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "links": {
+          "first": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100",
+          "last": "https://api.lemonsqueezy.com/v1/x?page%5Bnumber%5D=1&page%5Bsize%5D=100"
+        },
+        "data": [
+          {
+            "type": "stores",
+            "id": "1",
+            "attributes": {
+              "name": "Example Shop",
+              "slug": "example-shop",
+              "domain": "example-shop.lemonsqueezy.com",
+              "url": "https://example-shop.lemonsqueezy.com",
+              "plan": "fresh",
+              "country": "US",
+              "country_nicename": "United States",
+              "currency": "USD",
+              "total_sales": 120,
+              "total_revenue": 1480000,
+              "thirty_day_sales": 9,
+              "thirty_day_revenue": 128000,
+              "created_at": "2024-03-01T10:00:00.000000Z",
+              "updated_at": "2026-10-01T10:00:00.000000Z"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

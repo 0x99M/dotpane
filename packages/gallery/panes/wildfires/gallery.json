@@ -1,0 +1,21 @@
+{
+  "order": 4404,
+  "plan": "pro",
+  "summary": "Satellite fire detections near a place over two days, from NASA FIRMS: count, nearest and strongest.",
+  "tags": ["wildfires", "nasa", "satellite", "earth", "fire"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks NASA's Fire Information for Resource Management System (FIRMS) for the hotspots seen in a box around your place since yesterday, with your map key as a placeholder."
+    },
+    {
+      "head": "Measure.",
+      "text": "It keeps the detections within your radius and works out the distance and direction of each one from the coordinates in settings."
+    },
+    {
+      "head": "Show.",
+      "text": "You see how many there are, the nearest one, the strongest one by fire radiative power, and when a satellite last passed over with a detection."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 810,
+  "plan": "pro",
+  "summary": "A few coins with their price and 24-hour change, from CoinGecko.",
+  "tags": ["crypto", "prices", "markets", "finance", "coingecko"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks CoinGecko's simple price endpoint for the coins in its settings, with your free Demo API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each coin gets a row with its price in your chosen currency and how much it moved in the last 24 hours, marked + or −."
+    },
+    {
+      "head": "Credit.",
+      "text": "The footer says when CoinGecko last updated the prices and links to CoinGecko, as its Demo plan asks."
+    }
+  ]
+}

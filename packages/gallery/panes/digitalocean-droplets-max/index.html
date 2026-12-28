@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <strong>Droplet monitor</strong>
+    <span id="balance" data-dash-private></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Droplets"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" class="msg" data-dash-private></p>
+      <h3 id="cpu-label">CPU, last 6 hours</h3>
+      <svg id="cpu" class="chart" role="img" aria-label="CPU use"></svg>
+      <h3 id="bw-label">Public bandwidth, last 6 hours</h3>
+      <svg id="bw" class="chart" role="img" aria-label="Public bandwidth"></svg>
+      <p><button id="cycle" type="button" class="act">Power cycle</button></p>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

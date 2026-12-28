@@ -1,0 +1,17 @@
+{
+  "name": "Project board",
+  "description": "A kanban board with labels, due dates, work-in-progress limits, a card editor, search and an archive, kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "columns": {
+      "type": "string[]",
+      "label": "Columns (add \" /3\" for a limit of 3 cards, as in \"Doing /3\")",
+      "default": ["Backlog", "To do", "Doing /3", "Review /2", "Done"]
+    },
+    "labels": {
+      "type": "string[]",
+      "label": "Labels",
+      "default": ["Bug", "Feature", "Design", "Chore"]
+    }
+  }
+}

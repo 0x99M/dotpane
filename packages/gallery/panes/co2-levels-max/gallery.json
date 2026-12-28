@@ -1,0 +1,26 @@
+{
+  "order": 4317,
+  "plan": "max",
+  "extends": "co2-levels",
+  "summary": "The full Mauna Loa CO₂ record since 1958 with the trend, yearly growth and milestones.",
+  "tags": ["science", "climate", "co2", "noaa", "chart"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "Every 6 hours the pane reads two public files from NOAA's Global Monitoring Laboratory: the monthly averages at Mauna Loa since March 1958 and the growth for each year. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "The monthly averages are drawn with the seasonal cycle taken out as a second line. Switch between all years, the last 10 and the last 2, and point at the chart to read any month."
+    },
+    {
+      "head": "Growth.",
+      "text": "Bars show how many parts per million were added each year, with the average for each decade, so you can see the rise speeding up."
+    },
+    {
+      "head": "Milestones.",
+      "text": "Tiles give the latest month, the change on a year ago, the highest month on record and the first month above each round number."
+    }
+  ]
+}

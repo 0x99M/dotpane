@@ -1,0 +1,16 @@
+{
+  "order": 3604,
+  "summary": "Emails your Postmark server sent in the last 7 or 30 days, with bounce, spam complaint and open rates.",
+  "tags": ["postmark", "email", "deliverability", "bounces"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Postmark's outbound overview for the period you picked, with your server API token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Emails sent is the big number. The tiles give the bounce and spam complaint rates Postmark works out, and the open rate of emails sent with open tracking."
+    }
+  ]
+}

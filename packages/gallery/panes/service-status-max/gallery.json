@@ -1,0 +1,26 @@
+{
+  "order": 503,
+  "plan": "max",
+  "extends": "service-status",
+  "summary": "Up to 6 services' status pages on one board: components, incident updates and planned maintenance.",
+  "tags": ["status", "uptime", "devops", "incidents", "maintenance", "monitoring"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "List up to 6 of the 20 supported services in the settings. Their public status pages need no key."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane reads each page's JSON summary at the same time; the proxy keeps each copy for 5 minutes."
+    },
+    {
+      "head": "Compare.",
+      "text": "A tile per service shows its overall state, with the ones in trouble counted at the top."
+    },
+    {
+      "head": "Dig in.",
+      "text": "Pick a tile to see every component by group, open incidents with their latest updates, and scheduled maintenance windows."
+    }
+  ]
+}

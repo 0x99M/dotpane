@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Synth pane</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<article aria-label="Synth" style="height: 100%; min-height: 244px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; padding: 10px 12px 12px; background: #1a1c1f; border-radius: 20px; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.04), 0 8px 24px rgba(20, 24, 32, 0.14); overflow: hidden; color: #ffffff; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; text-align: left">
+<div style="display: flex; align-items: center; gap: 6px">
+<span style="flex: 1; padding-left: 6px; font-size: 12.5px; font-weight: 600; color: #b9bfc8">Synth</span>
+<div style="display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: #2a2d33">
+<sc-for list="{{waves}}" as="w" hint-placeholder-count="3"><button aria-pressed="{{w.on}}" onClick="{{w.pick}}" style="min-width: 44px; min-height: 32px; padding: 0 8px; border: 0; border-radius: 999px; font: inherit; font-size: 11.5px; font-weight: 700; cursor: pointer; background: {{w.bg}}; color: {{w.fg}}">{{w.label}}</button></sc-for>
+</div>
+</div>
+<div style="display: flex; align-items: baseline; gap: 8px; padding: 0 6px">
+<span style="font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.1">{{note}}</span>
+<span style="font-size: 12.5px; color: #b9bfc8; font-variant-numeric: tabular-nums">{{hz}}</span>
+</div>
+<div style="flex: 1; min-height: 0; display: flex; gap: 6px">
+<sc-for list="{{pads}}" as="p" hint-placeholder-count="5"><button aria-label="{{p.aria}}" onClick="{{p.play}}" style="flex: 1; min-width: 0; display: flex; align-items: flex-end; justify-content: center; padding: 0 0 10px; border: 0; border-radius: 14px; font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; background: {{p.bg}}; color: {{p.fg}}">{{p.label}}</button></sc-for>
+</div>
+</article>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":280,"height":244}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const wave = (this.state && this.state.wave) || 'sine';
+    const last = this.state && this.state.last !== undefined ? this.state.last : -1;
+    const notes = [['C', 261.63], ['D', 293.66], ['E', 329.63], ['G', 392.0], ['A', 440.0]];
+    const play = (i) => {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!this.ac) this.ac = new AC();
+        const t = this.ac.currentTime;
+        const osc = this.ac.createOscillator();
+        const gain = this.ac.createGain();
+        osc.type = wave;
+        osc.frequency.value = notes[i][1];
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(wave === 'sine' ? 0.22 : 0.09, t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
+        osc.connect(gain);
+        gain.connect(this.ac.destination);
+        osc.start(t);
+        osc.stop(t + 0.75);
+      } catch (e) {
+        // No audio here; the pad still lights up.
+      }
+      this.setState({ last: i });
+    };
+    return {
+      note: last < 0 ? 'Play' : notes[last][0] + '4',
+      hz: last < 0 ? 'tap a pad' : notes[last][1].toFixed(1) + ' Hz · ' + wave,
+      waves: [['sine', 'Sine'], ['square', 'Square'], ['sawtooth', 'Saw']].map((w) => ({
+        label: w[1],
+        on: w[0] === wave,
+        bg: w[0] === wave ? '#c9f24d' : 'transparent',
+        fg: w[0] === wave ? '#1a1c1f' : '#b9bfc8',
+        pick: () => this.setState({ wave: w[0] }),
+      })),
+      pads: notes.map((n, i) => ({
+        label: n[0],
+        aria: 'Play ' + n[0],
+        bg: i === last ? '#c9f24d' : '#2a2d33',
+        fg: i === last ? '#1a1c1f' : '#ffffff',
+        play: () => play(i),
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

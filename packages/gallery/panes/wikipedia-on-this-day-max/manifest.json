@@ -1,0 +1,47 @@
+{
+  "name": "On this day, in full",
+  "description": "Events, births, deaths and holidays on any date, with pictures, from Wikipedia in one of 12 languages.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "language": {
+      "type": "select",
+      "label": "Wikipedia language",
+      "options": [
+        "English",
+        "Deutsch",
+        "Français",
+        "Español",
+        "Italiano",
+        "Русский",
+        "Português",
+        "Svenska",
+        "العربية",
+        "Українська",
+        "Türkçe",
+        "中文"
+      ],
+      "default": "English"
+    },
+    "tab": {
+      "type": "select",
+      "label": "Tab to open first",
+      "options": ["Selected", "Events", "Births", "Deaths", "Holidays"],
+      "default": "Selected"
+    },
+    "pictures": { "type": "boolean", "label": "Show pictures", "default": true }
+  },
+  "network": [
+    "en.wikipedia.org",
+    "de.wikipedia.org",
+    "fr.wikipedia.org",
+    "es.wikipedia.org",
+    "it.wikipedia.org",
+    "ru.wikipedia.org",
+    "pt.wikipedia.org",
+    "sv.wikipedia.org",
+    "ar.wikipedia.org",
+    "uk.wikipedia.org",
+    "tr.wikipedia.org",
+    "zh.wikipedia.org"
+  ]
+}

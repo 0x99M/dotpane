@@ -1,0 +1,21 @@
+{
+  "order": 4714,
+  "plan": "pro",
+  "summary": "A public-domain painting from the Rijksmuseum in Amsterdam each day, with maker and date.",
+  "tags": ["art", "museum", "rijksmuseum", "culture", "daily", "dutch"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Once a day the pane searches the Rijksmuseum's keyless open data for paintings with images from a decade picked by the date, in the period set in its settings."
+    },
+    {
+      "head": "Check.",
+      "text": "It reads one painting's record and keeps it only when the image is in the public domain. The pick stays in the pane's storage until tomorrow."
+    },
+    {
+      "head": "Show.",
+      "text": "The painting with its Dutch title, maker, date and materials, its object number and a link to its page at rijksmuseum.nl."
+    }
+  ]
+}

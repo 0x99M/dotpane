@@ -1,0 +1,14 @@
+{
+  "name": "Marvin day planner",
+  "description": "Your Amazing Marvin day: today's tasks by project or category, overdue tasks, estimated time done and left, a Done button per task and a quick add.",
+  "size": { "default": [6, 6], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "MARVIN_TOKEN": {
+      "label": "Amazing Marvin API token (not the full-access one)",
+      "hosts": ["serv.amazingmarvin.com"],
+      "required": true
+    }
+  },
+  "network": ["serv.amazingmarvin.com"]
+}

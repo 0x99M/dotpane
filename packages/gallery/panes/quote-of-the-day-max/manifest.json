@@ -1,0 +1,33 @@
+{
+  "name": "Quote book",
+  "description": "A quote a day from about 200 public-domain quotes, with a topic filter, favourites, your own quotes in the rotation, and the history of past days.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "topic": {
+      "type": "select",
+      "label": "Topic",
+      "options": [
+        "any",
+        "courage",
+        "friendship",
+        "happiness",
+        "humour",
+        "kindness",
+        "learning",
+        "life",
+        "love",
+        "nature",
+        "time",
+        "wisdom",
+        "work",
+        "mine"
+      ],
+      "default": "any"
+    },
+    "includeMine": {
+      "type": "boolean",
+      "label": "Mix my own quotes into the daily one",
+      "default": true
+    }
+  }
+}

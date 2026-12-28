@@ -1,0 +1,131 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#when {
+  flex: 1;
+  overflow: hidden;
+  font-weight: 800;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+button {
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 2px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.tick {
+  width: 28px;
+  padding: 0;
+  border-width: 2px;
+  color: #1a1c1f;
+  font-weight: 800;
+}
+
+.tick[aria-pressed='true'] {
+  border-color: #c9f24d;
+  background: #c9f24d;
+}
+
+.tick[disabled] {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.chore {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+li.done .chore {
+  color: var(--dash-muted, #555d6a);
+  text-decoration: line-through;
+}
+
+.who {
+  max-width: 110px;
+  overflow: hidden;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.who.p0 {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.who.p1 {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.who.p2 {
+  background: #1a1c1f;
+  color: #fff;
+}
+
+#empty {
+  margin: auto;
+  color: var(--dash-muted, #555d6a);
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+footer b {
+  color: var(--dash-text, #17191c);
+}

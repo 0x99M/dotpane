@@ -1,0 +1,26 @@
+{
+  "name": "Rollbar items",
+  "description": "The active error items of one Rollbar project, newest occurrence first, with each item's level, environment, total occurrences and when it first and last happened. Filter by level and environment.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Levels",
+      "options": ["All levels", "Warning and up", "Error and up", "Critical only"],
+      "default": "Warning and up"
+    },
+    "environment": {
+      "type": "string",
+      "label": "Environment (e.g. production; blank for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "ROLLBAR_TOKEN": {
+      "label": "Rollbar project access token (read scope)",
+      "hosts": ["api.rollbar.com"],
+      "required": true
+    }
+  },
+  "network": ["api.rollbar.com"]
+}

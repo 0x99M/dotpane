@@ -1,0 +1,295 @@
+{
+  "responses": [
+    {
+      "match": ["api.ngrok.com/endpoints?limit=100"],
+      "json": {
+        "endpoints": [
+          {
+            "id": "ep_2pCL1nC1rJxYw5zQm8eKb0A",
+            "region": "eu",
+            "created_at": "__AGO_3h__",
+            "updated_at": "__AGO_3h__",
+            "public_url": "https://api-staging.example.com",
+            "proto": "https",
+            "scheme": "https",
+            "hostport": "api-staging.example.com:443",
+            "host": "api-staging.example.com",
+            "port": 443,
+            "type": "ephemeral",
+            "metadata": "",
+            "description": "Staging API",
+            "upstream_url": "http://localhost:8080",
+            "upstream_protocol": "http1",
+            "url": "https://api-staging.example.com",
+            "principal": {
+              "id": "bot_2pCL8tJm0nY1xYwzQ7rZ0Ex",
+              "uri": "https://api.ngrok.com/bot_users/bot_2pCL8tJm0nY1xYwzQ7rZ0Ex"
+            },
+            "traffic_policy": "",
+            "bindings": ["public"],
+            "uri": "https://api.ngrok.com/endpoints/ep_2pCL1nC1rJxYw5zQm8eKb0A",
+            "name": "",
+            "pooling_enabled": false,
+            "tunnel_session": {
+              "id": "ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad",
+              "uri": "https://api.ngrok.com/tunnel_sessions/ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad"
+            },
+            "tunnel": {
+              "id": "tn_2pCL1nC1rJxYw5zQm8eKb0A",
+              "uri": "https://api.ngrok.com/tunnels/tn_2pCL1nC1rJxYw5zQm8eKb0A"
+            },
+            "domain": {
+              "id": "rd_2pCL1nC1rJxYw5zQm8eKb0A",
+              "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1nC1rJxYw5zQm8eKb0A"
+            }
+          },
+          {
+            "id": "ep_2pCL1pR4tWmQz7cJk2nVa1B",
+            "region": "eu",
+            "created_at": "__AGO_3h__",
+            "updated_at": "__AGO_3h__",
+            "public_url": "https://acme-demo.ngrok.app",
+            "proto": "https",
+            "scheme": "https",
+            "hostport": "acme-demo.ngrok.app:443",
+            "host": "acme-demo.ngrok.app",
+            "port": 443,
+            "type": "ephemeral",
+            "metadata": "",
+            "description": "",
+            "upstream_url": "http://localhost:3000",
+            "upstream_protocol": "http1",
+            "url": "https://acme-demo.ngrok.app",
+            "principal": {
+              "id": "bot_2pCL8tJm0nY1xYwzQ7rZ0Ex",
+              "uri": "https://api.ngrok.com/bot_users/bot_2pCL8tJm0nY1xYwzQ7rZ0Ex"
+            },
+            "traffic_policy": "",
+            "bindings": ["public"],
+            "uri": "https://api.ngrok.com/endpoints/ep_2pCL1pR4tWmQz7cJk2nVa1B",
+            "name": "",
+            "pooling_enabled": false,
+            "tunnel_session": {
+              "id": "ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad",
+              "uri": "https://api.ngrok.com/tunnel_sessions/ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad"
+            },
+            "tunnel": {
+              "id": "tn_2pCL1pR4tWmQz7cJk2nVa1B",
+              "uri": "https://api.ngrok.com/tunnels/tn_2pCL1pR4tWmQz7cJk2nVa1B"
+            },
+            "domain": {
+              "id": "rd_2pCL1pR4tWmQz7cJk2nVa1B",
+              "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1pR4tWmQz7cJk2nVa1B"
+            }
+          },
+          {
+            "id": "ep_2pCL1sK9vXbHn3fTq6yLc2C",
+            "region": "eu",
+            "created_at": "__AGO_2d__",
+            "updated_at": "__AGO_2d__",
+            "public_url": "tcp://5.tcp.eu.ngrok.io:21843",
+            "proto": "tcp",
+            "scheme": "tcp",
+            "hostport": "5.tcp.eu.ngrok.io:21843",
+            "host": "5.tcp.eu.ngrok.io",
+            "port": 21843,
+            "type": "ephemeral",
+            "metadata": "",
+            "description": "SSH to the build box",
+            "upstream_url": "tcp://localhost:22",
+            "upstream_protocol": "",
+            "url": "tcp://5.tcp.eu.ngrok.io:21843",
+            "principal": {
+              "id": "bot_2pCL8tJm0nY1xYwzQ7rZ0Ex",
+              "uri": "https://api.ngrok.com/bot_users/bot_2pCL8tJm0nY1xYwzQ7rZ0Ex"
+            },
+            "traffic_policy": "",
+            "bindings": ["public"],
+            "uri": "https://api.ngrok.com/endpoints/ep_2pCL1sK9vXbHn3fTq6yLc2C",
+            "name": "",
+            "pooling_enabled": false,
+            "tunnel_session": {
+              "id": "ts_2pCKtW0bq4Jc3Lx7Yh5mR1s",
+              "uri": "https://api.ngrok.com/tunnel_sessions/ts_2pCKtW0bq4Jc3Lx7Yh5mR1s"
+            },
+            "tunnel": {
+              "id": "tn_2pCL1sK9vXbHn3fTq6yLc2C",
+              "uri": "https://api.ngrok.com/tunnels/tn_2pCL1sK9vXbHn3fTq6yLc2C"
+            }
+          },
+          {
+            "id": "ep_2pCL1uM2wYcJp8gRs4zNd3D",
+            "region": "global",
+            "created_at": "__AGO_30d__",
+            "updated_at": "__AGO_30d__",
+            "public_url": "https://hooks.example.com",
+            "proto": "https",
+            "scheme": "https",
+            "hostport": "hooks.example.com:443",
+            "host": "hooks.example.com",
+            "port": 443,
+            "type": "cloud",
+            "metadata": "",
+            "description": "",
+            "upstream_url": "",
+            "upstream_protocol": "http1",
+            "url": "https://hooks.example.com",
+            "principal": {
+              "id": "bot_2pCL8tJm0nY1xYwzQ7rZ0Ex",
+              "uri": "https://api.ngrok.com/bot_users/bot_2pCL8tJm0nY1xYwzQ7rZ0Ex"
+            },
+            "traffic_policy": "on_http_request:\n  - actions:\n      - type: forward-internal\n",
+            "bindings": ["public"],
+            "uri": "https://api.ngrok.com/endpoints/ep_2pCL1uM2wYcJp8gRs4zNd3D",
+            "name": "webhook router",
+            "pooling_enabled": false,
+            "domain": {
+              "id": "rd_2pCL1uM2wYcJp8gRs4zNd3D",
+              "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1uM2wYcJp8gRs4zNd3D"
+            }
+          }
+        ],
+        "uri": "https://api.ngrok.com/endpoints",
+        "next_page_uri": null
+      }
+    },
+    {
+      "match": ["api.ngrok.com/tunnel_sessions?limit=100"],
+      "json": {
+        "tunnel_sessions": [
+          {
+            "agent_version": "3.22.1",
+            "credential": {
+              "id": "cr_2pCJx0aB1cD2eF3gH4iJ5kL",
+              "uri": "https://api.ngrok.com/credentials/cr_2pCJx0aB1cD2eF3gH4iJ5kL"
+            },
+            "id": "ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad",
+            "ip": "203.0.113.42",
+            "metadata": "laptop-ana",
+            "os": "darwin",
+            "region": "eu",
+            "started_at": "__AGO_3h__",
+            "transport": "ngrok/2",
+            "uri": "https://api.ngrok.com/tunnel_sessions/ts_2pCKqfTmJ2ZnA1Wv9eLh0Ad"
+          },
+          {
+            "agent_version": "3.19.0",
+            "credential": {
+              "id": "cr_2pCJx6mN7oP8qR9sT0uV1wX",
+              "uri": "https://api.ngrok.com/credentials/cr_2pCJx6mN7oP8qR9sT0uV1wX"
+            },
+            "id": "ts_2pCKtW0bq4Jc3Lx7Yh5mR1s",
+            "ip": "198.51.100.7",
+            "metadata": "build-box",
+            "os": "linux",
+            "region": "eu",
+            "started_at": "__AGO_2d__",
+            "transport": "ngrok/2",
+            "uri": "https://api.ngrok.com/tunnel_sessions/ts_2pCKtW0bq4Jc3Lx7Yh5mR1s"
+          }
+        ],
+        "uri": "https://api.ngrok.com/tunnel_sessions",
+        "next_page_uri": null
+      }
+    },
+    {
+      "match": ["api.ngrok.com/reserved_domains?limit=100"],
+      "json": {
+        "reserved_domains": [
+          {
+            "id": "rd_2pCL1nC1rJxYw5zQm8eKb0A",
+            "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1nC1rJxYw5zQm8eKb0A",
+            "created_at": "__AGO_200d__",
+            "description": "Staging API",
+            "metadata": "",
+            "domain": "api-staging.example.com",
+            "region": "",
+            "cname_target": "3yfr4dmq8nk2xw7p.8tbh2lqcr5mg.ngrok-cname.com",
+            "certificate": null,
+            "certificate_management_policy": {
+              "authority": "letsencrypt",
+              "private_key_type": "ecdsa"
+            },
+            "certificate_management_status": {
+              "renews_at": "__IN_41d__",
+              "provisioning_job": null
+            },
+            "acme_challenge_cname_target": null,
+            "resolves_to": null
+          },
+          {
+            "id": "rd_2pCL1pR4tWmQz7cJk2nVa1B",
+            "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1pR4tWmQz7cJk2nVa1B",
+            "created_at": "__AGO_200d__",
+            "description": "",
+            "metadata": "",
+            "domain": "acme-demo.ngrok.app",
+            "region": "",
+            "cname_target": null,
+            "certificate": null,
+            "certificate_management_policy": null,
+            "certificate_management_status": null,
+            "acme_challenge_cname_target": null,
+            "resolves_to": null
+          },
+          {
+            "id": "rd_2pCL1uM2wYcJp8gRs4zNd3D",
+            "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1uM2wYcJp8gRs4zNd3D",
+            "created_at": "__AGO_200d__",
+            "description": "",
+            "metadata": "",
+            "domain": "hooks.example.com",
+            "region": "",
+            "cname_target": "7kq2wv9xpm3n.5hbt8rcj2lfa.ngrok-cname.com",
+            "certificate": null,
+            "certificate_management_policy": {
+              "authority": "letsencrypt",
+              "private_key_type": "ecdsa"
+            },
+            "certificate_management_status": {
+              "renews_at": "__IN_12d__",
+              "provisioning_job": null
+            },
+            "acme_challenge_cname_target": null,
+            "resolves_to": null
+          },
+          {
+            "id": "rd_2pCL1wN5xZdKq9hSt6aPe4E",
+            "uri": "https://api.ngrok.com/reserved_domains/rd_2pCL1wN5xZdKq9hSt6aPe4E",
+            "created_at": "__AGO_200d__",
+            "description": "Preview links",
+            "metadata": "",
+            "domain": "preview.example.com",
+            "region": "",
+            "cname_target": "2nb7xq4wmz8k.9cjt3hrv6lpd.ngrok-cname.com",
+            "certificate": null,
+            "certificate_management_policy": {
+              "authority": "letsencrypt",
+              "private_key_type": "ecdsa"
+            },
+            "certificate_management_status": {
+              "renews_at": "__IN_77d__",
+              "provisioning_job": null
+            },
+            "acme_challenge_cname_target": null,
+            "resolves_to": null
+          }
+        ],
+        "uri": "https://api.ngrok.com/reserved_domains",
+        "next_page_uri": null
+      }
+    },
+    {
+      "match": ["/restart"],
+      "method": "POST",
+      "status": 204,
+      "text": ""
+    },
+    {
+      "match": ["/stop"],
+      "method": "POST",
+      "status": 204,
+      "text": ""
+    }
+  ]
+}

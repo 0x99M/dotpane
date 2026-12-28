@@ -1,0 +1,15 @@
+{
+  "name": "Car maintenance",
+  "description": "The services your car needs, each by distance, by time or both: what is due or overdue from your odometer reading, and a Done button that starts the count again. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "car": { "type": "string", "label": "Car", "default": "My car" },
+    "unit": {
+      "type": "select",
+      "label": "Distance in",
+      "options": ["km", "miles"],
+      "default": "km"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <strong id="title" data-dash-private>monday.com</strong>
+    <div class="tabs" role="tablist" aria-label="Group items by">
+      <button type="button" role="tab" data-tab="groups" aria-selected="true">Groups</button>
+      <button type="button" role="tab" data-tab="status" aria-selected="false">Status</button>
+    </div>
+    <span id="count"></span>
+  </header>
+  <div id="body" class="list" data-dash-private></div>
+  <p id="msg" class="msg" hidden></p>
+  <form id="add" hidden>
+    <label class="sr" for="item-name">New item</label>
+    <input
+      id="item-name"
+      data-dash-private
+      placeholder="Add an item"
+      maxlength="255"
+      autocomplete="off"
+    />
+    <label class="sr" for="item-group">Group</label>
+    <select id="item-group" data-dash-private></select>
+    <button type="submit" class="act">Add</button>
+  </form>
+</div>

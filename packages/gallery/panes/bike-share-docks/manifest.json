@@ -1,0 +1,26 @@
+{
+  "name": "Bike share docks",
+  "description": "Bikes, e-bikes and free docks at your bike-share stations — Citi Bike, Bay Wheels, Divvy, Bluebikes, Biketown or Vélib' — from each system's open GBFS feed. No key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "system": {
+      "type": "select",
+      "label": "Bike-share system",
+      "options": [
+        "Citi Bike (New York)",
+        "Bay Wheels (San Francisco)",
+        "Divvy (Chicago)",
+        "Bluebikes (Boston)",
+        "Biketown (Portland)",
+        "Vélib' Métropole (Paris)"
+      ],
+      "default": "Citi Bike (New York)"
+    },
+    "station": {
+      "type": "string",
+      "label": "Station name contains (up to 4 matches are shown)",
+      "default": "W 41 St & 8 Ave"
+    }
+  },
+  "network": ["gbfs.lyft.com", "velib-metropole-opendata.smovengo.cloud"]
+}

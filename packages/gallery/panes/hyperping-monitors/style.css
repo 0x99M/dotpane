@@ -1,0 +1,123 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 8px 6px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 0 6px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+header strong {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  font-size: 13px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.list > li {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) auto;
+  gap: 1px 10px;
+  align-items: baseline;
+  padding: 7px 8px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #c3c8d0;
+  align-self: center;
+}
+
+[data-tone='ok'].dot {
+  background: #8fbf14;
+}
+
+[data-tone='bad'].dot {
+  background: #c4320a;
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chip {
+  padding: 0 7px;
+  border-radius: 999px;
+  background: #e4e7eb;
+  color: #1a1c1f;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+[data-tone='ok'].chip {
+  background: #e3f7a8;
+  color: #3f5800;
+}
+
+[data-tone='bad'].chip {
+  background: #fde2dc;
+  color: #912018;
+}
+
+.sub {
+  grid-column: 2 / 4;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.warn {
+  grid-column: 2 / 4;
+  justify-self: start;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: #fdf0c8;
+  color: #6b4c00;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.msg {
+  margin: 0;
+  padding: 4px 8px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}

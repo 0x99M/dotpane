@@ -1,0 +1,21 @@
+{
+  "order": 3320,
+  "summary": "Your open Opsgenie alerts, highest priority first, with age, acknowledgement and source.",
+  "note": "Atlassian stopped selling Opsgenie in June 2025 and ends it on 5 April 2027. The pane stops working then.",
+  "tags": ["opsgenie", "alerts", "incidents", "on-call", "observability", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane runs your alert search (open alerts by default) on Opsgenie's US or EU API, with your API key as a GenieKey placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Chips count alerts by priority, P1 to P5. The list puts the highest priority first, then the newest, with age, acknowledgement, repeat count and source."
+    },
+    {
+      "head": "Note.",
+      "text": "Atlassian stopped selling Opsgenie on 4 June 2025 and ends support on 5 April 2027. The pane works for existing accounts until Opsgenie is switched off."
+    }
+  ]
+}

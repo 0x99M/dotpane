@@ -1,0 +1,13 @@
+{
+  "name": "Public holidays",
+  "description": "The next public holidays in a country, from the Nager.Date API, with how many days are left until each one.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, two letters (such as US, GB, DE)",
+      "default": "US"
+    }
+  },
+  "network": ["date.nager.at"]
+}

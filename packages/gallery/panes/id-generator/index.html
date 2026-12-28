@@ -1,0 +1,17 @@
+<div class="pane">
+  <div class="bar">
+    <select id="kind" aria-label="Kind of ID">
+      <option>UUID v4</option>
+      <option>UUID v7</option>
+      <option>ULID</option>
+      <option>Nano ID</option>
+    </select>
+    <small id="about" class="muted"></small>
+  </div>
+  <output id="id" class="id" aria-live="polite"></output>
+  <div class="bar">
+    <button id="new" type="button" class="primary">New</button>
+    <button id="copy" type="button" class="quiet">Copy</button>
+  </div>
+  <ul id="recent" class="recent" aria-label="Recent IDs"></ul>
+</div>

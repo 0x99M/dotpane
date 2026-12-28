@@ -1,0 +1,309 @@
+{
+  "responses": [
+    {
+      "match": ["api.render.com/v1/services?limit=100"],
+      "json": [
+        {
+          "service": {
+            "id": "srv-cukouhrtq21c73e9scng",
+            "autoDeploy": "yes",
+            "autoDeployTrigger": "commit",
+            "branch": "main",
+            "createdAt": "__AGO_200d__",
+            "dashboardUrl": "https://dashboard.render.com/web/srv-cukouhrtq21c73e9scng",
+            "environmentId": "evm-cukouhrtq21c73e9sco0",
+            "name": "shop-api",
+            "notifyOnFail": "default",
+            "ownerId": "tea-cukoqkrtq21c73e9ab10",
+            "repo": "https://example.com/acme/shop-api",
+            "rootDir": "",
+            "slug": "shop-api",
+            "suspended": "not_suspended",
+            "suspenders": [],
+            "type": "web_service",
+            "updatedAt": "__AGO_2h__",
+            "serviceDetails": {
+              "env": "node",
+              "runtime": "node",
+              "healthCheckPath": "/healthz",
+              "numInstances": 2,
+              "openPorts": [
+                {
+                  "port": 10000,
+                  "protocol": "TCP"
+                }
+              ],
+              "plan": "standard",
+              "region": "frankfurt",
+              "pullRequestPreviewsEnabled": "no",
+              "url": "https://shop-api.onrender.com",
+              "envSpecificDetails": {
+                "buildCommand": "npm ci && npm run build",
+                "startCommand": "node dist/server.js"
+              }
+            }
+          },
+          "cursor": "c2VydmljZTE="
+        },
+        {
+          "service": {
+            "id": "srv-cuk1m2rtq21c73e7w0fg",
+            "autoDeploy": "yes",
+            "autoDeployTrigger": "commit",
+            "branch": "main",
+            "createdAt": "__AGO_180d__",
+            "dashboardUrl": "https://dashboard.render.com/worker/srv-cuk1m2rtq21c73e7w0fg",
+            "environmentId": "evm-cukouhrtq21c73e9sco0",
+            "name": "email-worker",
+            "notifyOnFail": "default",
+            "ownerId": "tea-cukoqkrtq21c73e9ab10",
+            "repo": "https://example.com/acme/shop-api",
+            "rootDir": "worker",
+            "slug": "email-worker",
+            "suspended": "not_suspended",
+            "suspenders": [],
+            "type": "background_worker",
+            "updatedAt": "__AGO_40m__",
+            "serviceDetails": {
+              "env": "python",
+              "runtime": "python",
+              "numInstances": 1,
+              "plan": "starter",
+              "region": "frankfurt",
+              "envSpecificDetails": {
+                "buildCommand": "pip install -r requirements.txt",
+                "startCommand": "python worker.py"
+              }
+            }
+          },
+          "cursor": "c2VydmljZTI="
+        },
+        {
+          "service": {
+            "id": "srv-cuj9s1btq21c73fbb7lg",
+            "autoDeploy": "yes",
+            "autoDeployTrigger": "commit",
+            "branch": "main",
+            "createdAt": "__AGO_300d__",
+            "dashboardUrl": "https://dashboard.render.com/static/srv-cuj9s1btq21c73fbb7lg",
+            "environmentId": "evm-cukouhrtq21c73e9sco0",
+            "name": "shop-web",
+            "notifyOnFail": "default",
+            "ownerId": "tea-cukoqkrtq21c73e9ab10",
+            "repo": "https://example.com/acme/shop-web",
+            "rootDir": "",
+            "slug": "shop-web",
+            "suspended": "not_suspended",
+            "suspenders": [],
+            "type": "static_site",
+            "updatedAt": "__AGO_1d__",
+            "serviceDetails": {
+              "buildCommand": "npm ci && npm run build",
+              "publishPath": "dist",
+              "pullRequestPreviewsEnabled": "yes",
+              "url": "https://shop-web.onrender.com"
+            }
+          },
+          "cursor": "c2VydmljZTM="
+        },
+        {
+          "service": {
+            "id": "srv-cuh2b7jtq21c73a1n3r0",
+            "autoDeploy": "no",
+            "autoDeployTrigger": "off",
+            "branch": "main",
+            "createdAt": "__AGO_400d__",
+            "dashboardUrl": "https://dashboard.render.com/cron/srv-cuh2b7jtq21c73a1n3r0",
+            "environmentId": "evm-cukouhrtq21c73e9sco0",
+            "name": "nightly-report",
+            "notifyOnFail": "default",
+            "ownerId": "tea-cukoqkrtq21c73e9ab10",
+            "repo": "https://example.com/acme/shop-api",
+            "rootDir": "jobs",
+            "slug": "nightly-report",
+            "suspended": "suspended",
+            "suspenders": ["user"],
+            "type": "cron_job",
+            "updatedAt": "__AGO_20d__",
+            "serviceDetails": {
+              "env": "node",
+              "runtime": "node",
+              "plan": "starter",
+              "region": "oregon",
+              "schedule": "0 3 * * *",
+              "lastSuccessfulRunAt": "__AGO_21d__",
+              "envSpecificDetails": {
+                "buildCommand": "npm ci",
+                "startCommand": "node report.js"
+              }
+            }
+          },
+          "cursor": "c2VydmljZTQ="
+        }
+      ]
+    },
+    {
+      "match": ["/services/srv-cukouhrtq21c73e9scng/deploys"],
+      "json": [
+        {
+          "deploy": {
+            "id": "dep-cukp1hjtq21c73e9t9ug",
+            "commit": {
+              "id": "9f2c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "message": "Cache product images for an hour\n\nCloses #212",
+              "createdAt": "__AGO_3h__"
+            },
+            "status": "live",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_2h__",
+            "finishedAt": "__AGO_2h__",
+            "createdAt": "__AGO_2h__",
+            "updatedAt": "__AGO_2h__"
+          },
+          "cursor": "ZGVwbG95MQ=="
+        }
+      ]
+    },
+    {
+      "match": ["/services/srv-cuj9s1btq21c73fbb7lg/deploys"],
+      "json": [
+        {
+          "deploy": {
+            "id": "dep-cujs8l3tq21c73fbc0q0",
+            "commit": {
+              "id": "a0b1c2d3e4f5061728394a5b6c7d8e9f0a1b2c3d",
+              "message": "Holiday banner",
+              "createdAt": "__AGO_1d__"
+            },
+            "status": "live",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_1d__",
+            "finishedAt": "__AGO_1d__",
+            "createdAt": "__AGO_1d__",
+            "updatedAt": "__AGO_1d__"
+          },
+          "cursor": "ZGVwbG95Mw=="
+        }
+      ]
+    },
+    {
+      "match": ["/services/srv-cuk1m2rtq21c73e7w0fg/deploys?limit=20"],
+      "json": [
+        {
+          "deploy": {
+            "id": "dep-cukq2a3tq21c73e9u1kg",
+            "commit": {
+              "id": "1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e",
+              "message": "Switch email worker to the new queue",
+              "createdAt": "__AGO_1h__"
+            },
+            "status": "build_failed",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_42m__",
+            "finishedAt": "__AGO_40m__",
+            "createdAt": "__AGO_42m__",
+            "updatedAt": "__AGO_40m__"
+          },
+          "cursor": "ZGVwbG95MQ=="
+        },
+        {
+          "deploy": {
+            "id": "dep-cukmv1btq21c73e9r2a0",
+            "commit": {
+              "id": "7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e0d9c8b",
+              "message": "Retry bounced emails twice",
+              "createdAt": "__AGO_1d__"
+            },
+            "status": "live",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_1450m__",
+            "finishedAt": "__AGO_1446m__",
+            "createdAt": "__AGO_1451m__",
+            "updatedAt": "__AGO_1d__"
+          },
+          "cursor": "ZGVwbG95Mg=="
+        },
+        {
+          "deploy": {
+            "id": "dep-cukk4j3tq21c73e9p6r0",
+            "commit": {
+              "id": "5e4d3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d",
+              "message": "Upgrade to Python 3.13",
+              "createdAt": "__AGO_3d__"
+            },
+            "status": "deactivated",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_4325m__",
+            "finishedAt": "__AGO_4319m__",
+            "createdAt": "__AGO_4326m__",
+            "updatedAt": "__AGO_1d__"
+          },
+          "cursor": "ZGVwbG95Mw=="
+        },
+        {
+          "deploy": {
+            "id": "dep-cukh8b3tq21c73e9n1f0",
+            "commit": {
+              "id": "3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b",
+              "message": "Add unsubscribe link",
+              "createdAt": "__AGO_6d__"
+            },
+            "status": "deactivated",
+            "trigger": "manual",
+            "startedAt": "__AGO_8650m__",
+            "finishedAt": "__AGO_8645m__",
+            "createdAt": "__AGO_8651m__",
+            "updatedAt": "__AGO_3d__"
+          },
+          "cursor": "ZGVwbG95NA=="
+        },
+        {
+          "deploy": {
+            "id": "dep-cukf2l3tq21c73e9kc40",
+            "commit": {
+              "id": "0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b3a2f1e",
+              "message": "Pin the SMTP client",
+              "createdAt": "__AGO_9d__"
+            },
+            "status": "update_failed",
+            "trigger": "new_commit",
+            "startedAt": "__AGO_12970m__",
+            "finishedAt": "__AGO_12968m__",
+            "createdAt": "__AGO_12971m__",
+            "updatedAt": "__AGO_9d__"
+          },
+          "cursor": "ZGVwbG95NQ=="
+        }
+      ]
+    },
+    {
+      "match": ["/deploys"],
+      "method": "POST",
+      "status": 201,
+      "json": {
+        "id": "dep-cukr7d3tq21c73e9v8n0",
+        "commit": {
+          "id": "1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e",
+          "message": "Switch email worker to the new queue",
+          "createdAt": "__AGO_1h__"
+        },
+        "status": "created",
+        "trigger": "api",
+        "createdAt": "__AGO_1s__",
+        "updatedAt": "__AGO_1s__"
+      }
+    },
+    {
+      "match": ["/suspend"],
+      "method": "POST",
+      "status": 202,
+      "text": ""
+    },
+    {
+      "match": ["/resume"],
+      "method": "POST",
+      "status": 202,
+      "text": ""
+    }
+  ]
+}

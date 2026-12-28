@@ -1,0 +1,67 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" id="tabCompare" aria-pressed="true">Compare</button>
+      <button type="button" id="tabToday" aria-pressed="false">Today</button>
+    </div>
+    <label class="amount">
+      <input id="grams" type="number" min="1" max="2000" step="1" aria-label="Grams to compare" />
+      g
+    </label>
+  </header>
+
+  <section id="compare">
+    <div class="scroll"><table id="table"></table></div>
+    <div class="row" id="addCol">
+      <input
+        id="colQ"
+        type="search"
+        placeholder="Add a food to compare"
+        aria-label="Food to add"
+        maxlength="80"
+      />
+      <button type="button" class="go">Add</button>
+    </div>
+  </section>
+
+  <section id="today" hidden>
+    <div class="col">
+      <div class="row" id="find">
+        <input
+          id="findQ"
+          type="search"
+          placeholder="Find a food"
+          aria-label="Food to find"
+          maxlength="80"
+        />
+        <button type="button" class="go">Find</button>
+      </div>
+      <div class="row" id="addEntry" hidden>
+        <select id="matches" aria-label="Matching foods"></select>
+        <input
+          id="entryG"
+          type="number"
+          min="1"
+          max="2000"
+          step="1"
+          value="100"
+          aria-label="Grams eaten"
+        />
+        <button type="button" class="go">Add</button>
+      </div>
+      <ul id="entries" data-dash-private></ul>
+      <p id="none" class="muted">Nothing logged today.</p>
+    </div>
+    <div class="col">
+      <div class="target">
+        <span id="kcalToday" data-dash-private>0 kcal</span>
+        <span id="kcalLeft" class="muted" data-dash-private></span>
+      </div>
+      <div class="progress"><span id="kcalBar"></span></div>
+      <dl id="totals" data-dash-private></dl>
+      <svg data-dash-private id="week" role="img" aria-label="Energy over the last 7 days"></svg>
+    </div>
+  </section>
+
+  <p id="msg" hidden></p>
+</div>

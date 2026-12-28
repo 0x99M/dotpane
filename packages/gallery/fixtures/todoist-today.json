@@ -1,0 +1,106 @@
+{
+  "responses": [
+    {
+      "match": ["api.todoist.com/api/v1/tasks/filter", "query="],
+      "json": {
+        "results": [
+          {
+            "user_id": "1234567",
+            "id": "6XGgmFVcrG5RRjVr",
+            "project_id": "6XGgm6PHrGgMpCFX",
+            "section_id": null,
+            "parent_id": null,
+            "added_by_uid": "1234567",
+            "assigned_by_uid": null,
+            "responsible_uid": null,
+            "labels": ["errands"],
+            "deadline": null,
+            "duration": null,
+            "is_collapsed": false,
+            "checked": false,
+            "is_deleted": false,
+            "added_at": "2026-11-10T10:30:00Z",
+            "completed_at": null,
+            "updated_at": "2026-11-12T10:30:00Z",
+            "due": {
+              "date": "2026-11-12",
+              "is_recurring": false,
+              "lang": "en",
+              "string": "12 Nov"
+            },
+            "priority": 4,
+            "child_order": 1,
+            "content": "Renew the passport",
+            "description": "",
+            "note_count": 0,
+            "day_order": 1
+          },
+          {
+            "user_id": "1234567",
+            "id": "6XGgmFQrx44wfGHv",
+            "project_id": "6XGgm6PHrGgMpCFX",
+            "section_id": null,
+            "parent_id": null,
+            "added_by_uid": "1234567",
+            "assigned_by_uid": null,
+            "responsible_uid": null,
+            "labels": [],
+            "deadline": null,
+            "duration": { "amount": 30, "unit": "minute" },
+            "is_collapsed": false,
+            "checked": false,
+            "is_deleted": false,
+            "added_at": "2026-11-14T08:00:00Z",
+            "completed_at": null,
+            "updated_at": "2026-11-14T08:00:00Z",
+            "due": {
+              "date": "2026-11-15T14:00:00",
+              "is_recurring": false,
+              "lang": "en",
+              "string": "today at 2pm",
+              "timezone": "Europe/Paris"
+            },
+            "priority": 2,
+            "child_order": 2,
+            "content": "Call the dentist",
+            "description": "",
+            "note_count": 0,
+            "day_order": 2
+          },
+          {
+            "user_id": "1234567",
+            "id": "6XGgmJ3wCqQpRm8M",
+            "project_id": "6Jf8VQXxpwv56VQ7",
+            "section_id": "6fFPHV272WWh3gpW",
+            "parent_id": null,
+            "added_by_uid": "1234567",
+            "assigned_by_uid": null,
+            "responsible_uid": null,
+            "labels": ["work", "writing"],
+            "deadline": null,
+            "duration": null,
+            "is_collapsed": false,
+            "checked": false,
+            "is_deleted": false,
+            "added_at": "2026-11-13T09:00:00Z",
+            "completed_at": null,
+            "updated_at": "2026-11-13T09:00:00Z",
+            "due": {
+              "date": "2026-11-15",
+              "is_recurring": true,
+              "lang": "en",
+              "string": "every weekday"
+            },
+            "priority": 1,
+            "child_order": 3,
+            "content": "Write the weekly update",
+            "description": "",
+            "note_count": 1,
+            "day_order": 3
+          }
+        ],
+        "next_cursor": null
+      }
+    }
+  ]
+}

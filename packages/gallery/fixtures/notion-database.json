@@ -1,0 +1,188 @@
+{
+  "props": {
+    "database": "https://www.notion.so/acme/248104cd477e80fdb757e945d38000bd?v=1"
+  },
+  "responses": [
+    {
+      "match": ["api.notion.com/v1/databases/248104cd477e80fdb757e945d38000bd"],
+      "json": {
+        "object": "database",
+        "id": "248104cd-477e-80fd-b757-e945d38000bd",
+        "title": [
+          {
+            "type": "text",
+            "text": { "content": "Bug tracker", "link": null },
+            "plain_text": "Bug tracker",
+            "href": null
+          }
+        ],
+        "description": [],
+        "parent": {
+          "type": "page_id",
+          "page_id": "255104cd-477e-808c-b279-d39ab803a7d2"
+        },
+        "is_inline": false,
+        "in_trash": false,
+        "is_locked": false,
+        "created_time": "2025-08-07T10:11:07.504Z",
+        "last_edited_time": "2026-11-12T14:23:00.000Z",
+        "data_sources": [
+          {
+            "id": "248104cd-477e-80af-bc30-000bd28de8f9",
+            "name": "Bug tracker"
+          }
+        ],
+        "icon": null,
+        "cover": null,
+        "url": "https://www.notion.so/248104cd477e80fdb757e945d38000bd",
+        "public_url": null
+      }
+    },
+    {
+      "match": ["api.notion.com/v1/data_sources/248104cd-477e-80af-bc30-000bd28de8f9/query"],
+      "method": "POST",
+      "json": {
+        "object": "list",
+        "results": [
+          {
+            "object": "page",
+            "id": "59833787-2cf9-4fdf-8782-e53db20768a5",
+            "created_time": "2026-11-10T09:00:00.000Z",
+            "last_edited_time": "2026-11-14T16:42:00.000Z",
+            "created_by": {
+              "object": "user",
+              "id": "ee5f0f84-409a-440f-983a-a5315961c6e4"
+            },
+            "last_edited_by": {
+              "object": "user",
+              "id": "ee5f0f84-409a-440f-983a-a5315961c6e4"
+            },
+            "cover": null,
+            "icon": { "type": "emoji", "emoji": "🐞" },
+            "parent": {
+              "type": "data_source_id",
+              "data_source_id": "248104cd-477e-80af-bc30-000bd28de8f9",
+              "database_id": "248104cd-477e-80fd-b757-e945d38000bd"
+            },
+            "in_trash": false,
+            "properties": {
+              "Due date": {
+                "id": "M%3BBw",
+                "type": "date",
+                "date": {
+                  "start": "2026-11-20",
+                  "end": null,
+                  "time_zone": null
+                }
+              },
+              "Status": {
+                "id": "Z%3ClH",
+                "type": "status",
+                "status": {
+                  "id": "86ddb6ec-0627-47f8-800d-b65afd28be13",
+                  "name": "In progress",
+                  "color": "blue"
+                }
+              },
+              "Priority": {
+                "id": "aB%3Ex",
+                "type": "select",
+                "select": {
+                  "id": "c8d7f0a1-1b2e-4c5d-9e0f-123456789abc",
+                  "name": "High",
+                  "color": "red"
+                }
+              },
+              "Title": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": { "content": "Bug bash", "link": null },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Bug bash",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "url": "https://www.notion.so/Bug-bash-598337872cf94fdf8782e53db20768a5",
+            "public_url": null
+          },
+          {
+            "object": "page",
+            "id": "7a1c2e30-55b4-4f0e-9d4a-2b6f3c8e9d10",
+            "created_time": "2026-11-08T09:00:00.000Z",
+            "last_edited_time": "2026-11-13T11:05:00.000Z",
+            "created_by": {
+              "object": "user",
+              "id": "ee5f0f84-409a-440f-983a-a5315961c6e4"
+            },
+            "last_edited_by": {
+              "object": "user",
+              "id": "ee5f0f84-409a-440f-983a-a5315961c6e4"
+            },
+            "cover": null,
+            "icon": null,
+            "parent": {
+              "type": "data_source_id",
+              "data_source_id": "248104cd-477e-80af-bc30-000bd28de8f9",
+              "database_id": "248104cd-477e-80fd-b757-e945d38000bd"
+            },
+            "in_trash": false,
+            "properties": {
+              "Due date": { "id": "M%3BBw", "type": "date", "date": null },
+              "Status": {
+                "id": "Z%3ClH",
+                "type": "status",
+                "status": {
+                  "id": "4f2a1b3c-5d6e-4f70-8a9b-0c1d2e3f4a5b",
+                  "name": "Not started",
+                  "color": "default"
+                }
+              },
+              "Priority": { "id": "aB%3Ex", "type": "select", "select": null },
+              "Title": {
+                "id": "title",
+                "type": "title",
+                "title": [
+                  {
+                    "type": "text",
+                    "text": {
+                      "content": "Login page flickers on Safari",
+                      "link": null
+                    },
+                    "annotations": {
+                      "bold": false,
+                      "italic": false,
+                      "strikethrough": false,
+                      "underline": false,
+                      "code": false,
+                      "color": "default"
+                    },
+                    "plain_text": "Login page flickers on Safari",
+                    "href": null
+                  }
+                ]
+              }
+            },
+            "url": "https://www.notion.so/Login-page-flickers-on-Safari-7a1c2e3055b44f0e9d4a2b6f3c8e9d10",
+            "public_url": null
+          }
+        ],
+        "next_cursor": null,
+        "has_more": false,
+        "type": "page_or_data_source",
+        "page_or_data_source": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 507,
+  "plan": "max",
+  "extends": "better-stack-uptime",
+  "summary": "Better Stack monitors with 30-day availability, recent incidents and an Acknowledge button.",
+  "tags": ["better-stack", "uptime", "monitoring", "incidents", "devops", "on-call"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Better Stack for your monitors and the incidents of the last 30 days, with your API token as a placeholder."
+    },
+    {
+      "head": "Measure.",
+      "text": "Pick a monitor to see its availability over 30 days, total downtime and its longest incident. That figure is fetched at most once an hour."
+    },
+    {
+      "head": "Act.",
+      "text": "The Incidents tab lists each incident's cause and how long it lasted. An ongoing one has an Acknowledge button; click it twice to confirm and stop further escalation."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "props": { "tableId": "m4cv1vbqokx8ftc" },
+  "responses": [
+    {
+      "match": ["app.nocodb.com/api/v2/meta/tables/m4cv1vbqokx8ftc"],
+      "json": {
+        "id": "m4cv1vbqokx8ftc",
+        "source_id": "b8xk2c1zqk5h3pa",
+        "base_id": "p6g0e1ox1ll2zfo",
+        "table_name": "nc_4z1b___Leads",
+        "title": "Leads",
+        "type": "table",
+        "meta": null,
+        "enabled": true,
+        "mm": false,
+        "order": 1,
+        "created_at": "2026-09-02 17:04:06+00:00",
+        "updated_at": "2026-11-12 09:30:01+00:00",
+        "columns": [
+          {
+            "id": "c2l9q0f1nmz7r3a",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Id",
+            "column_name": "id",
+            "uidt": "ID",
+            "dt": "int4",
+            "pk": true,
+            "pv": false,
+            "rqd": true,
+            "ai": true,
+            "system": false,
+            "order": 1
+          },
+          {
+            "id": "c2l9q0f1nmz7r3b",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Company",
+            "column_name": "title",
+            "uidt": "SingleLineText",
+            "dt": "text",
+            "pk": false,
+            "pv": true,
+            "rqd": false,
+            "system": false,
+            "order": 2
+          },
+          {
+            "id": "c2l9q0f1nmz7r3c",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Stage",
+            "column_name": "stage",
+            "uidt": "SingleSelect",
+            "dt": "text",
+            "pk": false,
+            "pv": false,
+            "rqd": false,
+            "system": false,
+            "order": 3,
+            "colOptions": {
+              "options": [
+                { "id": "sl1a", "title": "New", "color": "#cfdffe", "order": 1 },
+                { "id": "sl1b", "title": "Contacted", "color": "#d0f1fd", "order": 2 },
+                { "id": "sl1c", "title": "Proposal", "color": "#c2f5e8", "order": 3 },
+                { "id": "sl1d", "title": "Won", "color": "#ffdaf6", "order": 4 }
+              ]
+            }
+          },
+          {
+            "id": "c2l9q0f1nmz7r3d",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Value",
+            "column_name": "value",
+            "uidt": "Currency",
+            "dt": "decimal",
+            "pk": false,
+            "pv": false,
+            "rqd": false,
+            "system": false,
+            "order": 4,
+            "meta": { "currency_locale": "en-US", "currency_code": "USD" }
+          },
+          {
+            "id": "c2l9q0f1nmz7r3e",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Next call",
+            "column_name": "next_call",
+            "uidt": "Date",
+            "dt": "date",
+            "pk": false,
+            "pv": false,
+            "rqd": false,
+            "system": false,
+            "order": 5,
+            "meta": { "date_format": "YYYY-MM-DD" }
+          },
+          {
+            "id": "c2l9q0f1nmz7r3f",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "Contact",
+            "column_name": "contact",
+            "uidt": "Email",
+            "dt": "text",
+            "pk": false,
+            "pv": false,
+            "rqd": false,
+            "system": false,
+            "order": 6
+          },
+          {
+            "id": "c2l9q0f1nmz7r3g",
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "title": "CreatedAt",
+            "column_name": "created_at",
+            "uidt": "CreatedTime",
+            "dt": "timestamp",
+            "pk": false,
+            "pv": false,
+            "rqd": false,
+            "system": true,
+            "order": 7
+          }
+        ],
+        "views": [
+          {
+            "id": "vw3p8kq2fq3w0ts",
+            "title": "Leads",
+            "type": 3,
+            "is_default": true,
+            "fk_model_id": "m4cv1vbqokx8ftc",
+            "order": 1
+          }
+        ]
+      }
+    },
+    {
+      "match": ["app.nocodb.com/api/v2/tables/m4cv1vbqokx8ftc/records?"],
+      "json": {
+        "list": [
+          {
+            "Id": 1,
+            "Company": "Northwind Bakery",
+            "Stage": "Proposal",
+            "Value": 4800,
+            "Next call": "__TODAY__",
+            "Contact": "orders@example.com",
+            "CreatedAt": "2026-10-02 09:12:44+00:00"
+          },
+          {
+            "Id": 2,
+            "Company": "Harbour Lights Studio",
+            "Stage": "Contacted",
+            "Value": 1250,
+            "Next call": "2026-11-24",
+            "Contact": "hello@example.org",
+            "CreatedAt": "2026-10-11 14:03:10+00:00"
+          },
+          {
+            "Id": 3,
+            "Company": "Greenway Cycles",
+            "Stage": "New",
+            "Value": null,
+            "Next call": null,
+            "Contact": null,
+            "CreatedAt": "2026-11-15 08:40:00+00:00"
+          }
+        ],
+        "pageInfo": {
+          "totalRows": 3,
+          "page": 1,
+          "pageSize": 25,
+          "isFirstPage": true,
+          "isLastPage": true
+        }
+      }
+    }
+  ]
+}

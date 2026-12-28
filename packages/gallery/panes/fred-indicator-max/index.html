@@ -1,0 +1,35 @@
+<div class="pane">
+  <ul id="tiles" class="tiles" aria-label="Series"></ul>
+  <section class="main">
+    <div class="bar">
+      <div class="who">
+        <strong id="title">–</strong>
+        <span id="meta" class="muted"></span>
+      </div>
+      <div class="controls">
+        <div class="tabs" role="group" aria-label="Show">
+          <button type="button" data-mode="Level">Level</button>
+          <button type="button" data-mode="Year-on-year">Year on year</button>
+        </div>
+        <div class="tabs" role="group" aria-label="Range">
+          <button type="button" data-range="1Y">1Y</button>
+          <button type="button" data-range="5Y">5Y</button>
+          <button type="button" data-range="10Y">10Y</button>
+        </div>
+      </div>
+    </div>
+    <div class="plot">
+      <svg
+        id="chart"
+        viewBox="0 0 400 160"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Selected series over time"
+      ></svg>
+      <span id="hi" class="axis top"></span>
+      <span id="lo" class="axis bottom"></span>
+    </div>
+    <div class="dates"><span id="from"></span><span id="perf"></span><span id="to"></span></div>
+  </section>
+  <p id="note" class="note">Loading…</p>
+</div>

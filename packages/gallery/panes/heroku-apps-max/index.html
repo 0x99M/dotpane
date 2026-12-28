@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <strong>Heroku releases</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Apps"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" class="msg" data-dash-private></p>
+      <p role="group" id="formation" class="chips" aria-label="Process formation"></p>
+      <p class="actions">
+        <button id="restart" type="button" class="act">Restart all dynos</button>
+        <button id="maintenance" type="button" class="act">Maintenance on</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <h3>Dynos</h3>
+      <ul id="dynos" class="events" aria-label="Dynos"></ul>
+      <h3 id="chart-label">Releases per day</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Releases per day"></svg>
+      <ul id="releases" class="events" aria-label="Releases"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

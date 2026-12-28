@@ -1,0 +1,142 @@
+{
+  "responses": [
+    {
+      "match": ["api.bugsnag.com/user/organizations"],
+      "json": [
+        {
+          "id": "515fb9337c1074f6fd000007",
+          "name": "Acme Co.",
+          "slug": "acme-co",
+          "creator": {
+            "email": "emily@example.com",
+            "id": "58c9b9b09ef17217f1fb8b30",
+            "name": "Emily Example"
+          },
+          "collaborators_url": "https://api.bugsnag.com/organizations/515fb9337c1074f6fd000007/collaborators",
+          "projects_url": "https://api.bugsnag.com/organizations/515fb9337c1074f6fd000007/projects",
+          "created_at": "2017-04-24T22:17:13Z",
+          "updated_at": "2017-04-24T22:17:13Z",
+          "auto_upgrade": true,
+          "managed_by_platform_services": false
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/organizations/515fb9337c1074f6fd000007/projects"],
+      "json": [
+        {
+          "id": "515fb9337c1074f6fd000003",
+          "organization_id": "515fb9337c1074f6fd000007",
+          "slug": "storefront-web",
+          "name": "Storefront web",
+          "type": "react",
+          "language": "javascript",
+          "release_stages": ["staging", "production"],
+          "created_at": "2023-03-02T05:55:55.555Z",
+          "updated_at": "2025-03-03T05:55:55.555Z",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003",
+          "html_url": "https://app.bugsnag.com/acme-co/storefront-web",
+          "errors_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors",
+          "events_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/events",
+          "open_error_count": 4,
+          "for_review_error_count": 1,
+          "collaborators_count": 15,
+          "teams_count": 3,
+          "stability_target_type": "session",
+          "target_stability": { "value": 0.995, "updated_at": "2025-03-02T05:55:55.555Z" },
+          "critical_stability": { "value": 0.98, "updated_at": "2025-03-02T05:55:55.555Z" }
+        }
+      ]
+    },
+    {
+      "match": ["api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors"],
+      "headers": { "x-total-count": "4" },
+      "json": [
+        {
+          "id": "65a1f0c27c1074f6fd000101",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000101",
+          "project_url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003",
+          "error_class": "TypeError",
+          "message": "Cannot read properties of null (reading 'price')",
+          "context": "/checkout",
+          "severity": "error",
+          "original_severity": "error",
+          "overridden_severity": null,
+          "events": 412,
+          "unthrottled_occurrence_count": 412,
+          "users": 138,
+          "first_seen": "__AGO_3d__",
+          "last_seen": "__AGO_4m__",
+          "first_seen_unfiltered": "__AGO_3d__",
+          "last_seen_unfiltered": "__AGO_4m__",
+          "status": "open",
+          "comment_count": 2,
+          "release_stages": ["production"],
+          "grouping_reason": "frame-inner",
+          "discarded": false
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000102",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000102",
+          "error_class": "ChunkLoadError",
+          "message": "Loading chunk 412 failed.",
+          "context": "/products/[slug]",
+          "severity": "warning",
+          "original_severity": "error",
+          "overridden_severity": "warning",
+          "events": 97,
+          "users": 64,
+          "first_seen": "__AGO_12d__",
+          "last_seen": "__AGO_38m__",
+          "status": "open",
+          "comment_count": 0,
+          "release_stages": ["production", "staging"],
+          "grouping_reason": "frame-code",
+          "discarded": false
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000103",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000103",
+          "error_class": "AbortError",
+          "message": "The user aborted a request.",
+          "context": "/search",
+          "severity": "info",
+          "original_severity": "info",
+          "overridden_severity": null,
+          "events": 23,
+          "users": 19,
+          "first_seen": "__AGO_20d__",
+          "last_seen": "__AGO_5h__",
+          "status": "open",
+          "comment_count": 0,
+          "release_stages": ["production"],
+          "grouping_reason": "frame-inner",
+          "discarded": false
+        },
+        {
+          "id": "65a1f0c27c1074f6fd000104",
+          "project_id": "515fb9337c1074f6fd000003",
+          "url": "https://api.bugsnag.com/projects/515fb9337c1074f6fd000003/errors/65a1f0c27c1074f6fd000104",
+          "error_class": "UnhandledRejection",
+          "message": "Network request failed: 503 Service Unavailable",
+          "context": "/account/orders",
+          "severity": "error",
+          "original_severity": "error",
+          "overridden_severity": null,
+          "events": 8,
+          "users": 6,
+          "first_seen": "__AGO_2d__",
+          "last_seen": "__AGO_1d__",
+          "status": "open",
+          "comment_count": 1,
+          "release_stages": ["staging"],
+          "grouping_reason": "frame-inner",
+          "discarded": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Portfolio",
+  "description": "Your holdings, entered in the pane and kept in its storage, valued with Finnhub quotes using your free API key. Stocks by ticker, crypto as Finnhub symbols such as BINANCE:BTCUSDT.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

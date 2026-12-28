@@ -1,0 +1,22 @@
+{
+  "order": 1407,
+  "plan": "max",
+  "extends": "lemon-squeezy-subscriptions",
+  "summary": "Lemon Squeezy MRR trend, new vs churned, MRR by variant, every status, and recent cancellations.",
+  "tags": ["lemon-squeezy", "subscriptions", "mrr", "churn", "saas"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes the pane reads all your Lemon Squeezy subscriptions, expired ones too, 100 a page, with your API key as a placeholder. Prices and currencies are read every 6 hours."
+    },
+    {
+      "head": "Rebuild.",
+      "text": "Each subscription counts from when it started paying until it ended, at its current price before tax and discounts. That gives MRR at each month's end and new and churned per month."
+    },
+    {
+      "head": "Break down.",
+      "text": "Variants are ranked by MRR, every status is counted, and Churn lists who cancelled or expired with their email and the MRR that leaves."
+    }
+  ]
+}

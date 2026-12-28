@@ -1,0 +1,13 @@
+{
+  "name": "Training log",
+  "description": "Log today's exercises as sets × reps with a weight, see each exercise's weekly volume over 12 weeks and your personal bests, and start a workout from a saved template. A year of history in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "unit": { "type": "select", "label": "Weight unit", "options": ["kg", "lb"], "default": "kg" },
+    "exercises": {
+      "type": "string[]",
+      "label": "Exercises to suggest",
+      "default": ["Squat", "Bench press", "Deadlift", "Overhead press", "Pull-up", "Push-up"]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "PostHog insights",
+  "description": "Up to six saved PostHog insights side by side: trends with their totals and a sparkline, funnels with their overall conversion, and a large view of the one you pick, showing every line or each funnel step's conversion, drop-off and median time.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "insights": {
+      "type": "string[]",
+      "label": "Insight short IDs from their URLs (blank for your latest ones)",
+      "default": []
+    },
+    "range": {
+      "type": "select",
+      "label": "Date range",
+      "options": ["As saved", "Last 7 days", "Last 14 days", "Last 30 days", "Last 90 days"],
+      "default": "As saved"
+    },
+    "project": {
+      "type": "string",
+      "label": "Project ID (@current for the project you last used)",
+      "default": "@current"
+    },
+    "region": {
+      "type": "select",
+      "label": "PostHog Cloud region",
+      "options": ["US (us.posthog.com)", "EU (eu.posthog.com)"],
+      "default": "US (us.posthog.com)"
+    }
+  },
+  "secrets": {
+    "POSTHOG_KEY": {
+      "label": "PostHog personal API key (insight:read)",
+      "hosts": ["us.posthog.com", "eu.posthog.com"],
+      "required": true
+    }
+  },
+  "network": ["us.posthog.com", "eu.posthog.com"]
+}

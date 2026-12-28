@@ -1,0 +1,30 @@
+{
+  "order": 4,
+  "component": "PaneTerminal",
+  "tag": "data",
+  "name": "Deploy log",
+  "summary": "The latest lines from a build, as they arrive.",
+  "intro": "A pane that asks a build API every 15 seconds for the lines a service’s latest deploy has written since the last call, and adds them to a terminal-style log.",
+  "description": "A pane that polls a build API every 15 seconds and adds a deploy’s new log lines to a terminal-style view. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": "Every 15 seconds",
+  "demoNote": "Running here on a recorded log that plays back in a few seconds; the real pane gets new lines every 15 seconds.",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 seconds the pane asks the build API for the lines after the last one it has, with the token as a placeholder."
+    },
+    {
+      "head": "Add.",
+      "text": "New lines go to the bottom, coloured by how they start, and only the last 200 are kept."
+    },
+    {
+      "head": "Follow.",
+      "text": "The log scrolls to the newest line, unless you have scrolled up to read an earlier one."
+    },
+    {
+      "head": "Restart.",
+      "text": "When the API reports a new deploy, the pane clears the log and reads the new one from its first line."
+    }
+  ],
+  "more": ["live-requests-chart", "sortable-table", "kanban-board"]
+}

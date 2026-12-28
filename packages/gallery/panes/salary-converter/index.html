@@ -1,0 +1,18 @@
+<div class="pane">
+  <div class="fields">
+    <label>Pay <input id="amount" data-dash-private type="text" inputmode="decimal" /></label>
+    <label
+      >Per
+      <select id="per">
+        <option value="hour">Hour</option>
+        <option value="day">Day</option>
+        <option value="week">Week</option>
+        <option value="month">Month</option>
+        <option value="year">Year</option>
+      </select>
+    </label>
+  </div>
+  <ul id="out" data-dash-private class="out" aria-label="Pay for each period"></ul>
+  <p id="basis" class="muted"></p>
+  <p id="error" class="error" hidden></p>
+</div>

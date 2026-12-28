@@ -1,0 +1,60 @@
+<div class="pane">
+  <section class="now" aria-label="This meeting">
+    <div class="row">
+      <label class="sr" for="title">Meeting name</label>
+      <input
+        id="title"
+        data-dash-private
+        maxlength="60"
+        autocomplete="off"
+        placeholder="Meeting name"
+      />
+      <span id="state">Not started</span>
+    </div>
+    <div class="live">
+      <output id="cost" class="cost" data-dash-private>0</output>
+      <span id="elapsed" class="elapsed">0:00:00</span>
+    </div>
+    <p id="pace" class="muted" data-dash-private></p>
+    <div class="buttons">
+      <button id="go" type="button" class="primary">Start</button>
+      <button id="save" type="button">Save</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div class="roles">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Role</th>
+            <th scope="col">People</th>
+            <th scope="col">Rate / h</th>
+            <th scope="col">So far</th>
+            <th scope="col"><span class="sr">Remove</span></th>
+          </tr>
+        </thead>
+        <tbody id="roles" data-dash-private></tbody>
+      </table>
+      <button id="add-role" type="button" class="ghost">+ Add role</button>
+    </div>
+  </section>
+  <section class="month" aria-label="Saved meetings">
+    <header>
+      <strong id="month-name">This month</strong>
+      <span id="month-total" data-dash-private></span>
+    </header>
+    <svg
+      id="chart"
+      data-dash-private
+      viewBox="0 0 300 80"
+      role="img"
+      aria-label="Meeting cost by month"
+    ></svg>
+    <ul id="saved" data-dash-private></ul>
+    <p id="none" class="muted">No saved meetings yet.</p>
+    <form id="log" class="log">
+      <label class="sr" for="log-min">Length in minutes</label>
+      <input id="log-min" type="number" min="1" max="600" step="1" placeholder="Minutes" />
+      <button type="submit">Log past meeting</button>
+    </form>
+  </section>
+</div>

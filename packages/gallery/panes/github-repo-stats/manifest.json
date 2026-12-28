@@ -1,0 +1,16 @@
+{
+  "name": "Repository stats",
+  "description": "Stars, forks, open issues and watchers of a GitHub repository, and when it was last pushed to.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (public repositories need no extra access)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

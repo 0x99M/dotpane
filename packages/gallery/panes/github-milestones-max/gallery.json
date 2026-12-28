@@ -1,0 +1,22 @@
+{
+  "order": 1215,
+  "plan": "max",
+  "extends": "github-milestones",
+  "summary": "GitHub milestones with overdue marks and a burn-down chart of the one you pick.",
+  "tags": ["github", "project-management", "progress", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks GitHub for the open milestones of the repository and for the issues and pull requests of the picked one (up to 300, one call per 100), with your token as a placeholder."
+    },
+    {
+      "head": "Burn down.",
+      "text": "For each day it counts what was still open: opened by then and not yet closed. The dashed line is the ideal pace, from all of its issues at the start to zero on the due date; a red line marks today."
+    },
+    {
+      "head": "Mark.",
+      "text": "Overdue milestones are marked red in the list. Under the chart are the milestone's open issues, oldest first, with who they are assigned to."
+    }
+  ]
+}

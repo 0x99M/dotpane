@@ -1,0 +1,21 @@
+{
+  "order": 816,
+  "plan": "pro",
+  "summary": "Today's Crypto Fear & Greed Index, from extreme fear to extreme greed.",
+  "tags": ["crypto", "bitcoin", "sentiment", "markets", "index"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks alternative.me's free Fear & Greed API, which needs no key, for today's index. The answer is cached for an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "It shows the number from 0 to 100 and its name, such as Extreme Fear, and marks it on a scale from extreme fear to extreme greed."
+    },
+    {
+      "head": "Credit.",
+      "text": "The index is published once a day; the footer says when the next one is due and credits alternative.me next to the data, as it asks."
+    }
+  ]
+}

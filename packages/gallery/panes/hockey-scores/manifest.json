@@ -1,0 +1,28 @@
+{
+  "name": "Hockey scores",
+  "description": "Today's ice hockey games in a league, with scores, live periods and start times in your time zone, from API-Sports with your own key. NHL by default; any API-Sports hockey league works by its id.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "league": {
+      "type": "select",
+      "label": "League",
+      "options": ["NHL", "KHL", "OHL"],
+      "default": "NHL"
+    },
+    "leagueId": {
+      "type": "number",
+      "label": "Other league id from API-Sports (0 to use the list)",
+      "default": 0,
+      "min": 0,
+      "max": 100000
+    }
+  },
+  "secrets": {
+    "API_SPORTS_KEY": {
+      "label": "API-Sports key (dashboard.api-football.com)",
+      "hosts": ["v1.hockey.api-sports.io"],
+      "required": true
+    }
+  },
+  "network": ["v1.hockey.api-sports.io"]
+}

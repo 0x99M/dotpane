@@ -1,0 +1,73 @@
+{
+  "storage": {
+    "cards": [
+      {
+        "word": "petrichor",
+        "def": "(noun) A distinctive, pleasant odor that is often noticed in the air when rain falls after a dry spell.",
+        "box": 2,
+        "due": 1700000000000,
+        "added": 1699000000000
+      },
+      {
+        "word": "susurrus",
+        "def": "(noun) A whispering or rustling sound.",
+        "box": 4,
+        "due": 4102444800000,
+        "added": 1699000000000
+      }
+    ]
+  },
+  "responses": [
+    {
+      "match": ["api.wordnik.com/v4/words.json/wordOfTheDay"],
+      "json": {
+        "_id": "6731b8a2c2a3f4001f2e9c11",
+        "word": "lagniappe",
+        "contentProvider": { "name": "wordnik", "id": 711 },
+        "definitions": [
+          {
+            "source": "ahd-5",
+            "text": "A small gift presented by a store owner to a customer with the customer's purchase.",
+            "note": null,
+            "partOfSpeech": "noun"
+          }
+        ],
+        "publishDate": "__TODAY__T03:00:00.000Z",
+        "examples": [
+          {
+            "url": "https://www.example.org/stories/coffee",
+            "title": "A morning at the market",
+            "text": "The baker always slipped an extra roll into the bag as a lagniappe.",
+            "id": 1144172102
+          }
+        ],
+        "pdd": "__TODAY__",
+        "htmlExtra": null,
+        "note": "The word 'lagniappe' came into English through Louisiana French."
+      }
+    },
+    {
+      "match": ["api.wordnik.com/v4/word.json/", "/definitions"],
+      "json": [
+        {
+          "id": "S5099300-1",
+          "partOfSpeech": "noun",
+          "attributionText": "from The American Heritage® Dictionary of the English Language, 5th Edition.",
+          "sourceDictionary": "ahd-5",
+          "text": "The faculty of making fortunate discoveries by accident.",
+          "sequence": "1",
+          "score": 0,
+          "labels": [],
+          "citations": [],
+          "word": "serendipity",
+          "relatedWords": [],
+          "exampleUses": [],
+          "textProns": [],
+          "notes": [],
+          "attributionUrl": "https://ahdictionary.com/",
+          "wordnikUrl": "https://www.wordnik.com/words/serendipity"
+        }
+      ]
+    }
+  ]
+}

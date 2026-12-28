@@ -1,0 +1,32 @@
+{
+  "name": "BugSnag triage",
+  "description": "One BugSnag project at a glance: a 7-day events chart, session stability against your target, open, for-review and snoozed errors with a 14-day trend each, and buttons to mark an error fixed or ignore it.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project name or ID (blank for your first project)",
+      "default": ""
+    },
+    "region": {
+      "type": "select",
+      "label": "Where your BugSnag dashboard lives",
+      "options": ["app.bugsnag.com", "app.bugsnag.smartbear.com"],
+      "default": "app.bugsnag.com"
+    },
+    "sort": {
+      "type": "select",
+      "label": "Sort errors by",
+      "options": ["Last seen", "Events", "Users"],
+      "default": "Last seen"
+    }
+  },
+  "secrets": {
+    "BUGSNAG_TOKEN": {
+      "label": "BugSnag personal auth token",
+      "hosts": ["api.bugsnag.com", "api.bugsnag.smartbear.com"],
+      "required": true
+    }
+  },
+  "network": ["api.bugsnag.com", "api.bugsnag.smartbear.com"]
+}

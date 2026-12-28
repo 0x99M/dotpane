@@ -1,0 +1,31 @@
+{
+  "name": "Savings growth",
+  "description": "Savings grown month by month: a starting amount plus a monthly addition that can rise each year, with compound interest. A chart and a table by year, the value in today's money after inflation, and three rates compared. Inputs are kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

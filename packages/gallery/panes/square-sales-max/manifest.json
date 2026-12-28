@@ -1,0 +1,21 @@
+{
+  "name": "Square sales",
+  "description": "Thirty days of Square sales: today, the last 7 and 30 days, a chart per day, your best-selling items and how each location is doing.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "environment": {
+      "type": "select",
+      "label": "Square environment",
+      "options": ["production", "sandbox"],
+      "default": "production"
+    }
+  },
+  "secrets": {
+    "SQUARE_TOKEN": {
+      "label": "Square personal access token (Orders and Merchant profile read)",
+      "hosts": ["connect.squareup.com", "connect.squareupsandbox.com"],
+      "required": true
+    }
+  },
+  "network": ["connect.squareup.com", "connect.squareupsandbox.com"]
+}

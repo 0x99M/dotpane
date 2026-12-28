@@ -1,0 +1,21 @@
+{
+  "name": "Hyperping SLA and outages",
+  "description": "Your Hyperping monitors with SLA, downtime and recovery time over a chosen period, a downtime timeline per monitor, the outage log, and a Pause or Resume button for each monitor.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "period": {
+      "type": "select",
+      "label": "Report period",
+      "options": ["24 hours", "7 days", "30 days"],
+      "default": "7 days"
+    }
+  },
+  "secrets": {
+    "HYPERPING_TOKEN": {
+      "label": "Hyperping API token (project settings, Developers)",
+      "hosts": ["api.hyperping.io"],
+      "required": true
+    }
+  },
+  "network": ["api.hyperping.io"]
+}

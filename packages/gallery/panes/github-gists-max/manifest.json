@@ -1,0 +1,16 @@
+{
+  "name": "Gist studio",
+  "description": "Your GitHub gists with a preview of every file, and a form to create a new public or secret gist straight from the pane.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "count": { "type": "number", "label": "How many gists", "default": 20, "min": 5, "max": 50 }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Gists read and write access (classic: gist scope)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

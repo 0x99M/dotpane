@@ -1,0 +1,37 @@
+{
+  "name": "EV chargers",
+  "description": "The nearest electric vehicle charging locations to a place from Open Charge Map with your own free API key: distance, top power, number of points, connector types and whether each is working.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": { "type": "string", "label": "Place name to show", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "distance": {
+      "type": "number",
+      "label": "Search radius in km",
+      "default": 3,
+      "min": 1,
+      "max": 50
+    }
+  },
+  "secrets": {
+    "OCM_API_KEY": {
+      "label": "Open Charge Map API key (free under My Apps on openchargemap.org)",
+      "hosts": ["api.openchargemap.io"],
+      "required": true
+    }
+  },
+  "network": ["api.openchargemap.io"]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 1006,
+  "summary": "PM2.5 and the US air quality index at the nearest monitoring station, from OpenAQ.",
+  "tags": ["air-quality", "weather", "health", "environment", "openaq"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Once a day the pane asks OpenAQ for stations near the latitude and longitude in its settings and keeps the nearest one with a recent PM2.5 reading."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 30 minutes it asks for that station's latest readings, with your free OpenAQ key as a placeholder."
+    },
+    {
+      "head": "Rate.",
+      "text": "PM2.5 is turned into the US EPA air quality index with the 2024 breakpoints, shown with its colour band and category."
+    }
+  ]
+}

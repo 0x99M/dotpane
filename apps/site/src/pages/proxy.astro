@@ -1,0 +1,163 @@
+---
+// SITE-P18: the page the egress User-Agent names (TDD §9.3 step 8), for API owners who find
+// `Dotpane-Proxy/1` in their logs. No board of its own: the SiteLegal document style, without
+// the policies' side navigation. Ships no JavaScript.
+import Base from '../layouts/Base.astro';
+import { breadcrumbs, organization } from '../lib/schema.ts';
+import { PAGES, SECURITY_EMAIL, SUPPORT_EMAIL, formatDate, isoDay } from '../lib/site.ts';
+
+const meta = PAGES['/proxy'];
+const updated = new Date(`${meta.updated}T00:00:00Z`);
+const AGENT = 'Dotpane-Proxy/1 (+https://dotpane.com/proxy)';
+---
+
+<Base
+  path="/proxy"
+  title={meta.title}
+  description={meta.description}
+  schema={[organization(), breadcrumbs([{ name: 'Dotpane-Proxy', path: '/proxy' }])]}
+  gap={56}
+  phoneGap={40}
+>
+  <main id="main" class="px-doc">
+    <header>
+      <h1>Dotpane-Proxy</h1>
+      <p class="px-date">Last updated: <time datetime={isoDay(updated)}>{formatDate(updated)}</time></p>
+      <p class="px-lead">
+        If you run an API and found this address in your logs, a Dotpane user called your API from one of their panes.
+        This page explains what that means and what you can do about it.
+      </p>
+      <p class="px-agent"><code>User-Agent: {AGENT}</code></p>
+    </header>
+
+    <section>
+      <h2>What Dotpane is</h2>
+      <p>
+        Dotpane is a web app where people build small dashboard components, called panes, in HTML, CSS and JavaScript.
+        When a pane needs data from an API with a key, Dotpane makes the request from its servers and adds the user’s
+        key there, so the key never reaches the browser. A call without a key may go straight from the user’s browser,
+        to a host the pane lists. <a href="/security">How that works</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why it called your API</h2>
+      <ul>
+        <li>Each request was asked for by a Dotpane user’s pane, on their own canvas or one they showed to someone.</li>
+        <li>It went to a host the user listed in that pane. Dotpane does not choose hosts and does not crawl.</li>
+        <li>Any key or token in it is one the user stored with Dotpane and chose to send to your host.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What every request follows</h2>
+      <ul>
+        <li>No more than 240 calls a minute from one Dotpane account (60 on Pro, 10 on Free), across all its panes.</li>
+        <li>A call is stopped after 10 seconds or after 2 MB of response.</li>
+        <li>Redirects are never followed, and private or internal addresses are never called.</li>
+        <li>A pane can ask Dotpane to reuse a GET response for up to an hour, so that it does not call you again.</li>
+      </ul>
+      <p>
+        The user agent above is sent when the pane does not set its own. A pane may set a different one, so the user
+        agent alone does not show every request that came through Dotpane.
+      </p>
+    </section>
+
+    <section>
+      <h2>How to block it or report it</h2>
+      <p>
+        You can refuse requests whose user agent starts with <code>Dotpane-Proxy</code>, or revoke the key that is being
+        used. Dotpane does not publish a fixed list of addresses.
+      </p>
+      <p>
+        If the calls break your terms, use too much of your service, or look like an attack, email <a
+          href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with the times, the paths called and, if you can, the key
+        that was used. Using Dotpane this way breaks our <a href="/acceptable-use">Acceptable Use Policy</a>, and we can
+        stop the pane or the account. Security problems in Dotpane itself go to <a
+          href={`mailto:${SECURITY_EMAIL}`}>{SECURITY_EMAIL}</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .px-doc {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: clamp(26px, 4.4cqi, 52px);
+    border-radius: 32px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+    line-height: 1.6;
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(32px, 4.6cqi, 52px);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+  }
+  .px-date {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  .px-lead {
+    margin: 0;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  .px-agent {
+    margin: 4px 0 0;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: var(--ink-bg);
+    color: var(--lime);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  .px-agent code {
+    font-family: var(--mono);
+  }
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  h2 {
+    margin: 8px 0 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  section p {
+    margin: 0;
+    color: var(--body);
+  }
+  section code {
+    font-family: var(--mono);
+    font-size: 0.9em;
+  }
+  ul {
+    margin: 0;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--body);
+  }
+  @container (max-width: 560px) {
+    .px-doc {
+      padding: 26px 22px;
+    }
+  }
+</style>

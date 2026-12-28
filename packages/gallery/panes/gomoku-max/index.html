@@ -1,0 +1,56 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >Board
+        <select id="size"></select
+      ></label>
+      <label
+        >Rule
+        <select id="rule"></select
+      ></label>
+      <label
+        >First
+        <select id="first"></select
+      ></label>
+      <label class="check"><input id="numbers" type="checkbox" /> Numbers</label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Your move</p>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="board" class="board">
+        <div class="lines" aria-hidden="true"></div>
+        <div id="points" class="points" role="group" aria-label="Board"></div>
+      </div>
+    </div>
+    <p id="depth" class="depth">The computer has not moved yet.</p>
+  </section>
+  <aside class="side" aria-label="Your record">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Draws">D</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Recent games</h2>
+    <ol id="games" class="games"></ol>
+    <p id="no-games" class="muted">No games yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

@@ -1,0 +1,20 @@
+{
+  "name": "Baremetrics metrics",
+  "description": "A year of Baremetrics metrics: MRR, ARR, customers and LTV, a chart of MRR, customers, churn or ARPU over 30 days to 12 months, and what moved in the period: new customers, upgrades, downgrades, cancellations, revenue.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "string",
+      "label": "Your Baremetrics reporting currency code",
+      "default": "USD"
+    }
+  },
+  "secrets": {
+    "BAREMETRICS_KEY": {
+      "label": "Baremetrics API key (live, read)",
+      "hosts": ["api.baremetrics.com"],
+      "required": true
+    }
+  },
+  "network": ["api.baremetrics.com"]
+}

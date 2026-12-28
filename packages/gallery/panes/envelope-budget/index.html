@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <span id="month">This month</span>
+    <span id="ready" class="ready" data-dash-private>Ready to fill –</span>
+  </header>
+  <p id="totals" class="muted" data-dash-private></p>
+  <ul id="envelopes" data-dash-private aria-label="Envelopes"></ul>
+  <form id="add">
+    <select id="kind" aria-label="What to do">
+      <option value="spend">Spend</option>
+      <option value="fill">Fill</option>
+      <option value="in">Income</option>
+    </select>
+    <select id="envelope" aria-label="Envelope"></select>
+    <input
+      id="amount"
+      type="number"
+      inputmode="decimal"
+      min="0.01"
+      step="0.01"
+      placeholder="Amount"
+      aria-label="Amount"
+      required
+    />
+    <button type="submit">Add</button>
+  </form>
+  <div class="actions">
+    <button type="button" id="plan">Fill to plan</button>
+    <button type="button" id="undo">Undo last</button>
+    <span id="status" role="status"></span>
+  </div>
+</div>

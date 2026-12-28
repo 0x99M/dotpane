@@ -1,0 +1,14 @@
+{
+  "name": "Plant care",
+  "description": "Plants by room with their own watering schedule for each season, an overdue view, eight weeks of watering for every plant, and a history of what you watered when. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "hemisphere": {
+      "type": "select",
+      "label": "Seasons for",
+      "options": ["Northern hemisphere", "Southern hemisphere"],
+      "default": "Northern hemisphere"
+    }
+  },
+  "network": []
+}

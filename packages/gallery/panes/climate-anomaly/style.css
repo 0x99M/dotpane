@@ -1,0 +1,52 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px 8px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+p {
+  margin: 0;
+}
+
+.label,
+#month,
+#status {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.value b {
+  font-size: 34px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#rank {
+  font-size: 12px;
+}
+
+#rank b {
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #e3f7a8;
+  color: #3f5800;
+}
+
+#chart {
+  flex: 1;
+  width: 100%;
+  min-height: 30px;
+}
+
+#chart text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}

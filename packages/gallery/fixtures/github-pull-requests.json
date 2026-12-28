@@ -1,0 +1,25 @@
+{
+  "responses": [
+    {
+      "match": ["api.github.com/repos/", "/pulls"],
+      "json": [
+        {
+          "number": 42,
+          "title": "Add dark mode to the settings page",
+          "draft": false,
+          "created_at": "2026-11-10T08:00:00Z",
+          "user": {
+            "login": "octocat"
+          }
+        },
+        {
+          "number": 45,
+          "title": "WIP: new onboarding",
+          "draft": true,
+          "created_at": "2026-11-14T08:00:00Z",
+          "user": null
+        }
+      ]
+    }
+  ]
+}

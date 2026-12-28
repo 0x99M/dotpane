@@ -1,0 +1,20 @@
+{
+  "name": "Slack channels",
+  "description": "Several Slack channels in one pane: switch between them, read the latest 30 messages, open threads, and post a message as your bot. Uses a bot token from your own Slack app.",
+  "size": { "default": [6, 6], "min": [4, 4] },
+  "props": {
+    "channels": {
+      "type": "string[]",
+      "label": "Channels (names or IDs)",
+      "default": ["general"]
+    }
+  },
+  "secrets": {
+    "SLACK_BOT_TOKEN": {
+      "label": "Slack bot token (xoxb-…)",
+      "hosts": ["slack.com"],
+      "required": true
+    }
+  },
+  "network": ["slack.com"]
+}

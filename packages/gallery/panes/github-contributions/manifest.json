@@ -1,0 +1,20 @@
+{
+  "name": "Contributions",
+  "description": "A GitHub contribution calendar for the last year: a square per day, darker on busier days, and the year's total.",
+  "size": { "default": [6, 3], "min": [4, 2] },
+  "props": {
+    "login": {
+      "type": "string",
+      "label": "GitHub username (empty for the token's owner)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (no extra access needed)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

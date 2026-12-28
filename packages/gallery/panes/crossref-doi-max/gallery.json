@@ -1,0 +1,26 @@
+{
+  "order": 4309,
+  "plan": "max",
+  "extends": "crossref-doi",
+  "summary": "Find works by DOI or title, walk their references, copy citations in 7 styles and keep a list.",
+  "tags": ["science", "research", "doi", "crossref", "citations", "bibtex"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "Paste a DOI, or type title words to pick from Crossref's five best matches. Each lookup is one call to Crossref's free REST API; the open work is refreshed every 6 hours. No key is needed."
+    },
+    {
+      "head": "Walk.",
+      "text": "The References tab lists what the work cites. Any reference with a DOI opens in place, and Back returns to where you were."
+    },
+    {
+      "head": "Cite.",
+      "text": "The Cite tab writes the reference in APA, MLA, Chicago, Harvard, IEEE, BibTeX or RIS, worked out in the pane from Crossref's record, ready to copy."
+    },
+    {
+      "head": "Collect.",
+      "text": "Add works to My list (up to 200, kept in the pane's storage) and export the whole list in any of the styles at once."
+    }
+  ]
+}

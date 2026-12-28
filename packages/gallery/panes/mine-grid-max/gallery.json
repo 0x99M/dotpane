@@ -1,0 +1,26 @@
+{
+  "order": 1805,
+  "plan": "max",
+  "extends": "mine-grid",
+  "summary": "Three board sizes, flags, a safe first click, quick-open, a timer and your best times.",
+  "tags": ["fun", "games", "puzzle", "logic", "mines", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a size.",
+      "text": "Small is 9×9 with 10 mines, Medium 16×16 with 40, Large 30×16 with 99. Your first click always opens an area with no mines in it."
+    },
+    {
+      "head": "Flag.",
+      "text": "Right-click, press F on a focused square, or turn on Flag mode for touch. The counter shows how many mines are still unflagged."
+    },
+    {
+      "head": "Quick-open.",
+      "text": "Click a number once all its mines are flagged to open the rest of its neighbours in one go."
+    },
+    {
+      "head": "Race.",
+      "text": "The timer starts with your first square. Your five best times, wins and streaks per size are kept in dash.storage."
+    }
+  ]
+}

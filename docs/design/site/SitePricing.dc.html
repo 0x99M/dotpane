@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pricing page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+.st-faq summary{list-style:none}
+.st-faq summary::-webkit-details-marker{display:none}
+.st-faq[open] .st-plus{transform:rotate(45deg)}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:56px!important}
+.st-table th,.st-table td{padding:12px 10px!important;font-size:14px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+<div aria-hidden="true" style="position: absolute; right: -240px; top: 40px; width: 760px; height: 760px; background: radial-gradient(closest-side, rgba(201, 242, 77, 0.75), rgba(201, 242, 77, 0))"></div>
+<div aria-hidden="true" style="position: absolute; left: -280px; top: -220px; width: 820px; height: 820px; background: radial-gradient(closest-side, rgba(183, 156, 255, 0.5), rgba(183, 156, 255, 0))"></div>
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 72px">
+<dc-import name="SiteNav" current="pricing" hint-size="100%,88px"></dc-import>
+
+<main style="display: flex; flex-direction: column; gap: 72px">
+
+<section style="display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<h1 style="margin: 0; max-width: 860px; font-size: clamp(36px, 5.6cqi, 68px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.02; text-wrap: balance">One plan. Free for the first 14 days.</h1>
+<p style="margin: 0; max-width: 560px; font-size: 18px; color: #3d434d; text-wrap: pretty">Dotpane is not open yet. When it opens you can try it for two weeks without a card. After that, Pro is $9 a month.</p>
+<div role="group" aria-label="Billing period" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #ffffff; box-shadow: 0 1px 2px rgba(20, 24, 32, 0.06)">
+<sc-for list="{{periods}}" as="p" hint-placeholder-count="2"><button aria-pressed="{{p.on}}" onClick="{{p.pick}}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: {{p.bg}}; color: {{p.fg}}; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">{{p.label}}<sc-if value="{{p.badge}}" hint-placeholder-val="{{false}}"><span style="padding: 2px 9px; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font-size: 12px">2 months free</span></sc-if></button></sc-for>
+</div>
+</section>
+
+<section aria-label="The plan and the trial" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px">
+<article style="display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 32px; background: #1a1c1f; color: #ffffff; box-shadow: 0 20px 60px rgba(20, 24, 32, 0.22)">
+<div><h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Dotpane Pro</h2><p style="margin: 4px 0 0; color: #c9ced6">Everything, for one person.</p></div>
+<div aria-live="polite" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px"><span style="font-size: 60px; font-weight: 800; letter-spacing: -0.05em; line-height: 1">{{proPrice}}</span><span style="color: #c9ced6">{{proPer}}</span></div>
+<span style="display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 54px; border-radius: 999px; background: #26292e; color: #ffffff; font-weight: 700"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #c9f24d"></span>Opening soon, with a 14-day free trial</span>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{proItems}}" as="i" hint-placeholder-count="7"><li style="display: flex; gap: 12px"><svg viewBox="0 0 24 24" aria-hidden="true" style="flex: none; width: 20px; height: 20px; margin-top: 2px; fill: none; stroke: #c9f24d; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>{{i.text}}</span></li></sc-for>
+</ul>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 32px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05)">
+<div><h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">How the trial works</h2><p style="margin: 4px 0 0; color: #3d434d">No card, no charge, nothing to cancel.</p></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{trial}}" as="t" hint-placeholder-count="4"><li style="display: flex; gap: 16px; padding: 16px 18px; border-radius: 20px; background: #f1f3f5"><span style="flex: 0 0 76px; align-self: flex-start; padding: 4px 0; border-radius: 999px; background: {{t.bg}}; color: {{t.fg}}; font-size: 12.5px; font-weight: 700; text-align: center">{{t.when}}</span><div><strong style="font-weight: 700">{{t.head}}</strong> <span style="color: #3d434d">{{t.text}}</span></div></li></sc-for>
+</ol>
+</article>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 3.4cqi, 40px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.1">Every limit</h2>
+<div style="border-radius: 28px; background: #ffffff; box-shadow: 0 10px 30px rgba(20, 24, 32, 0.05); overflow-x: auto">
+<table class="st-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 15px">
+<caption style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)">What the trial and the Pro plan include</caption>
+<thead><tr><th scope="col" style="padding: 18px 24px; font-size: 13px; font-weight: 700; color: #5b6270">Limit</th><th scope="col" style="padding: 18px 24px; font-size: 13px; font-weight: 700; color: #5b6270">During the trial</th><th scope="col" style="padding: 18px 24px; font-size: 13px; font-weight: 700; color: #5b6270">On Pro</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="11"><tr style="border-top: 1px solid #eceef1"><th scope="row" style="padding: 15px 24px; font-weight: 600">{{r.name}}</th><td style="padding: 15px 24px; font-variant-numeric: tabular-nums">{{r.trial}}</td><td style="padding: 15px 24px; font-weight: 700; font-variant-numeric: tabular-nums">{{r.pro}}</td></tr></sc-for>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 14.5px; color: #3d434d">The trial has every feature, with smaller limits. Subscribing lifts them at once, and what you built stays.</p>
+</section>
+
+<section aria-label="Billing" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px">
+<sc-for list="{{notes}}" as="n" hint-placeholder-count="4"><div style="padding: 22px 24px; border-radius: 24px; background: rgba(255, 255, 255, 0.7)"><h3 style="margin: 0 0 4px; font-size: 16px; font-weight: 700">{{n.title}}</h3><p style="margin: 0; font-size: 14.5px; color: #3d434d">{{n.text}}</p></div></sc-for>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 24px 56px">
+<h2 style="flex: 1 1 260px; margin: 0; font-size: clamp(26px, 3.4cqi, 40px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.1">Billing questions</h2>
+<div style="flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{faq}}" as="q" hint-placeholder-count="8"><details class="st-faq" style="border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04)"><summary style="display: flex; align-items: center; gap: 16px; min-height: 60px; padding: 0 22px; font-weight: 700; cursor: pointer"><span style="flex: 1">{{q.q}}</span><svg class="st-plus" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; width: 20px; height: 20px; fill: none; stroke: #1a1c1f; stroke-width: 2.4; stroke-linecap: round; transition: transform 0.2s"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin: 0; padding: 0 22px 20px; color: #3d434d">{{q.a}}</p></details></sc-for>
+<p style="margin: 8px 0 0; font-size: 14.5px; color: #3d434d">More detail is in the <a href="SiteTerms.dc.html">Terms</a> and the <a href="SiteRefund.dc.html">Refund Policy</a>.</p>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: clamp(28px, 5cqi, 56px); border-radius: 36px; background: #c9f24d">
+<h2 style="margin: 0; max-width: 560px; font-size: clamp(28px, 4cqi, 46px); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; text-wrap: balance">Two weeks to build your first canvas. No card.</h2>
+<a href="SiteBlog.dc.html" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 32px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-weight: 700; text-decoration: none">Read the blog meanwhile</a>
+</section>
+
+</main>
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const yearly = !(this.state && this.state.monthly);
+    const items = (list) => list.map((text) => ({ text: text }));
+    return {
+      periods: [
+        { label: 'Monthly', on: !yearly, badge: false, pick: () => this.setState({ monthly: true }) },
+        { label: 'Yearly', on: yearly, badge: true, pick: () => this.setState({ monthly: false }) },
+      ].map((p) => Object.assign(p, { bg: p.on ? '#1a1c1f' : 'transparent', fg: p.on ? '#ffffff' : '#1a1c1f' })),
+      proPrice: yearly ? '$7.50' : '$9',
+      proPer: yearly ? 'a month, billed $90 a year' : 'a month',
+      proItems: items([
+        '20 canvases and 100 panes',
+        '50 secrets in the encrypted vault',
+        '100,000 API calls a month',
+        'Panes refresh as often as every 15 seconds',
+        'Code editor with live preview',
+        'Sandboxed panes on their own domain',
+        'Usage page with every call your panes make',
+      ]),
+      trial: [
+        ['Day 1', 'Sign up with your email.', 'No card. You get one canvas, five panes and two secrets to build with.', '#1a1c1f', '#ffffff'],
+        ['Day 11', 'We email a reminder.', 'Three days before the trial ends, so it never ends by surprise.', '#e3e6ea', '#1a1c1f'],
+        ['Day 14', 'Subscribe to keep going.', 'Monthly or yearly. What you built stays, and the Pro limits open up at once.', '#c9f24d', '#1a1c1f'],
+        ['Or not', 'Do nothing and nothing is charged.', 'Your canvas becomes read-only and your panes stop making API calls. Your work is kept for 90 days in case you come back.', '#e3e6ea', '#1a1c1f'],
+      ].map((t) => ({ when: t[0], head: t[1], text: t[2], bg: t[3], fg: t[4] })),
+      rows: [
+        ['Canvases', '1', '20'],
+        ['Panes you can create', '5', '100'],
+        ['Panes on one canvas', '5', '40'],
+        ['Secrets', '2', '50'],
+        ['API calls', '5,000 in the 14 days', '100,000 a month'],
+        ['Data through API calls', '1 GB in the 14 days', '10 GB a month'],
+        ['Fastest refresh', '5 min', '15 s'],
+        ['API calls a minute', '60', '60'],
+        ['Largest API response', '2 MB', '2 MB'],
+        ['Code per pane', '256 KB', '256 KB'],
+        ['Saved data per pane', '256 KB', '256 KB'],
+      ].map((r) => ({ name: r[0], trial: r[1], pro: r[2] })),
+      notes: [
+        ['Prices exclude tax', 'Prices are in US dollars. Sales tax or VAT is added at checkout where it applies.'],
+        ['Paid through Paddle', 'Paddle is our merchant of record. It takes the payment and sends your receipt.'],
+        ['Cancel any time', 'Pro stays active until the end of the period you paid for. It does not renew after that.'],
+        ['14-day refunds', 'Ask within 14 days of a payment and you can have it back: see the Refund Policy.'],
+      ].map((n) => ({ title: n[0], text: n[1] })),
+      faq: [
+        ['Do I need a card to start the trial?', 'No. You sign up with your email. We only ask for payment if you decide to subscribe.'],
+        ['What can I do during the trial?', 'Everything Pro can do, on a smaller scale: one canvas, five panes, two secrets, 5,000 API calls, and panes that refresh every five minutes or slower.'],
+        ['What happens when the trial ends?', 'If you subscribe, the Pro limits apply at once and everything you built stays. If you do not, your canvas becomes read-only and your panes stop making API calls. We keep your work for 90 days, so you can subscribe later and pick up where you left off.'],
+        ['Is there a free plan?', 'No. There is one plan, and a 14-day trial with smaller limits.'],
+        ['What counts as an API call?', 'Each request a pane makes with dash.fetch counts as one call. Loading a canvas or editing a pane does not use any.'],
+        ['What happens when I reach a limit?', 'On Pro, calls stop until the next month starts. During the trial, they stop until you subscribe. The pane shows an error in the meantime, and you are never charged extra.'],
+        ['How do I cancel?', 'From Account, then Billing. You keep Pro until the end of the period you paid for.'],
+        ['Can I get a refund?', 'Yes, within 14 days of a payment. Email support with your order number.'],
+        ['Do you store my card?', 'No. Paddle handles the payment. Dotpane only learns your email, your plan and whether the payment went through.'],
+        ['Is there a team plan?', 'Not yet. An account is for one person.'],
+      ].map((q) => ({ q: q[0], a: q[1] })),
+    };
+  }
+}
+</script>
+</body>
+</html>

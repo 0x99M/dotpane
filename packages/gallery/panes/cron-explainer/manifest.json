@@ -1,0 +1,13 @@
+{
+  "name": "Cron explainer",
+  "description": "Type a five-field cron expression and read it in plain English, with the next five times it runs in your time zone. Names such as MON or JAN, ranges, lists, steps and @daily-style shortcuts all work.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "expression": {
+      "type": "string",
+      "label": "Cron expression to open with",
+      "default": "*/15 9-17 * * 1-5"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Gomoku dojo",
+  "description": "Five in a row against a computer with four levels, from point scoring to a look-ahead search. 15 by 15 or 19 by 19 boards, a free or exactly-five rule, undo, hints and move numbers, with your record per level and recent games kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "board": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["15×15", "19×19"],
+      "default": "15×15"
+    },
+    "rule": {
+      "type": "select",
+      "label": "What wins",
+      "options": ["Five or more", "Exactly five"],
+      "default": "Five or more"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    },
+    "numbers": {
+      "type": "boolean",
+      "label": "Show move numbers on the stones",
+      "default": false
+    }
+  },
+  "network": []
+}

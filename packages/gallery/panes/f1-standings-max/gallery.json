@@ -1,0 +1,27 @@
+{
+  "order": 4607,
+  "plan": "max",
+  "extends": "f1-standings",
+  "summary": "Drivers, constructors, the calendar and every race result of a Formula 1 season.",
+  "note": "API-Sports’ free plan allows 100 calls a day for each sport and may not cover the current season.",
+  "tags": ["sports", "formula-1", "motorsport", "standings", "results", "api-sports"],
+  "refresh": "Every 2 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 hours the pane asks API-Sports for the drivers' and constructors' standings and the season's races, with your key as a placeholder: 3 calls, 36 a day."
+    },
+    {
+      "head": "Calendar.",
+      "text": "A strip shows every Grand Prix of the season; finished ones are dark, the next one is marked, and the header counts down to it."
+    },
+    {
+      "head": "Results.",
+      "text": "Pick a finished race on the strip to see its result: finishing order, places gained from the grid, gaps, pit stops and the fastest lap. Each result is asked for once."
+    },
+    {
+      "head": "Follow.",
+      "text": "Name a driver in settings to highlight them in every tab."
+    }
+  ]
+}

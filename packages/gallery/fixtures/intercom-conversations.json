@@ -1,0 +1,113 @@
+{
+  "responses": [
+    {
+      "match": ["api.intercom.io/conversations/search"],
+      "method": "POST",
+      "json": {
+        "type": "conversation.list",
+        "conversations": [
+          {
+            "type": "conversation",
+            "id": "1295",
+            "title": null,
+            "created_at": "__UNIX_AGO_5h__",
+            "updated_at": "__UNIX_AGO_3h__",
+            "waiting_since": "__UNIX_AGO_3h__",
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": true,
+            "priority": "not_priority",
+            "admin_assignee_id": 0,
+            "team_assignee_id": null,
+            "source": {
+              "type": "conversation",
+              "id": "3",
+              "delivered_as": "customer_initiated",
+              "subject": "",
+              "body": "<p>Hi! The export button gives me an empty CSV since this morning &amp; I need it for a report.</p>",
+              "author": {
+                "type": "user",
+                "id": "5ba682d23d7cf92bef87bfd4",
+                "name": "Ana Lima",
+                "email": "ana@example.com"
+              }
+            },
+            "contacts": {
+              "type": "contact.list",
+              "contacts": [
+                { "type": "contact", "id": "5ba682d23d7cf92bef87bfd4", "external_id": "70" }
+              ]
+            },
+            "statistics": {
+              "type": "conversation_statistics",
+              "time_to_assignment": null,
+              "time_to_admin_reply": null,
+              "count_reopens": 0,
+              "count_assignments": 0,
+              "count_conversation_parts": 1
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "1301",
+            "title": "Invoice address change",
+            "created_at": "__UNIX_AGO_2d__",
+            "updated_at": "__UNIX_AGO_40m__",
+            "waiting_since": "__UNIX_AGO_40m__",
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": false,
+            "priority": "priority",
+            "admin_assignee_id": 814860,
+            "team_assignee_id": 5017691,
+            "source": {
+              "type": "email",
+              "id": "4",
+              "delivered_as": "customer_initiated",
+              "subject": "Invoice address change",
+              "body": "<p>Could you put our new address on next month's invoice?</p>",
+              "author": {
+                "type": "user",
+                "id": "5ba682d23d7cf92bef87bfd5",
+                "name": "",
+                "email": "billing@example.org"
+              }
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "1288",
+            "title": null,
+            "created_at": "__UNIX_AGO_1d__",
+            "updated_at": "__UNIX_AGO_20h__",
+            "waiting_since": null,
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": true,
+            "priority": "not_priority",
+            "admin_assignee_id": 814860,
+            "team_assignee_id": null,
+            "source": {
+              "type": "conversation",
+              "id": "5",
+              "delivered_as": "customer_initiated",
+              "subject": "",
+              "body": "<p>Is there a discount for nonprofits?</p>",
+              "author": {
+                "type": "lead",
+                "id": "5ba682d23d7cf92bef87bfd6",
+                "name": "Sam Okafor",
+                "email": "sam@example.net"
+              }
+            }
+          }
+        ],
+        "total_count": 3,
+        "pages": { "type": "pages", "page": 1, "per_page": 50, "total_pages": 1 }
+      }
+    }
+  ]
+}

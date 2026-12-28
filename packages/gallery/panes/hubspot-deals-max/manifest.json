@@ -1,0 +1,21 @@
+{
+  "name": "HubSpot pipeline",
+  "description": "Your HubSpot deal pipeline in depth: open and weighted value by stage, the deals closing this month, and a list where you can move a deal to another stage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "pipeline": {
+      "type": "string",
+      "label": "Pipeline name or ID (empty for your first pipeline)",
+      "default": ""
+    },
+    "currency": { "type": "string", "label": "Currency code for amounts", "default": "USD" }
+  },
+  "secrets": {
+    "HUBSPOT_TOKEN": {
+      "label": "HubSpot private app token with deals read and write scopes",
+      "hosts": ["api.hubapi.com"],
+      "required": true
+    }
+  },
+  "network": ["api.hubapi.com"]
+}

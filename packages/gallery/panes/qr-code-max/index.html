@@ -1,0 +1,108 @@
+<div class="pane">
+  <div class="side">
+    <div class="tabs" role="tablist" aria-label="Kind of code">
+      <button type="button" role="tab" data-kind="text">Text</button>
+      <button type="button" role="tab" data-kind="wifi">Wi-Fi</button>
+      <button type="button" role="tab" data-kind="contact">Contact</button>
+    </div>
+    <form id="form" class="form" autocomplete="off">
+      <div data-for="text" class="field wide">
+        <textarea
+          id="f-text"
+          data-dash-private
+          rows="3"
+          maxlength="2900"
+          spellcheck="false"
+          aria-label="Text or link"
+          placeholder="Text or link"
+        ></textarea>
+      </div>
+      <label data-for="wifi" class="field"
+        >Network name<input id="f-ssid" data-dash-private maxlength="64"
+      /></label>
+      <label data-for="wifi" class="field"
+        >Password<input id="f-pass" data-dash-private type="password" maxlength="128"
+      /></label>
+      <label data-for="wifi" class="field"
+        >Security
+        <select id="f-sec">
+          <option value="WPA">WPA / WPA2 / WPA3</option>
+          <option value="WEP">WEP</option>
+          <option value="nopass">None</option>
+        </select>
+      </label>
+      <label data-for="wifi" class="field check"
+        ><input id="f-hidden" type="checkbox" /> Hidden network</label
+      >
+      <label data-for="contact" class="field"
+        >Name<input id="f-name" data-dash-private maxlength="80"
+      /></label>
+      <label data-for="contact" class="field"
+        >Phone<input id="f-tel" data-dash-private type="tel" maxlength="40"
+      /></label>
+      <label data-for="contact" class="field"
+        >Email<input id="f-email" data-dash-private type="email" maxlength="120"
+      /></label>
+      <label data-for="contact" class="field"
+        >Organisation<input id="f-org" data-dash-private maxlength="80"
+      /></label>
+      <label data-for="contact" class="field wide"
+        >Website<input id="f-url" data-dash-private maxlength="200"
+      /></label>
+    </form>
+    <div class="opts">
+      <label
+        >Level
+        <select id="level">
+          <option value="L">L · 7%</option>
+          <option value="M">M · 15%</option>
+          <option value="Q">Q · 25%</option>
+          <option value="H">H · 30%</option>
+        </select>
+      </label>
+      <label>Dark<input id="fg" type="color" value="#1a1c1f" /></label>
+      <label>Light<input id="bg" type="color" value="#ffffff" /></label>
+      <label
+        >Margin
+        <select id="margin">
+          <option value="0">0</option>
+          <option value="2">2</option>
+          <option value="4">4</option>
+          <option value="6">6</option>
+        </select>
+      </label>
+      <label
+        >Export
+        <select id="px">
+          <option value="256">256 px</option>
+          <option value="512">512 px</option>
+          <option value="1024">1024 px</option>
+        </select>
+      </label>
+    </div>
+    <h3>Saved</h3>
+    <ul id="saved" data-dash-private class="saved"></ul>
+  </div>
+  <div class="main">
+    <div class="code" id="code">
+      <svg id="qr" data-dash-private role="img" aria-label="QR code"></svg>
+      <p id="msg" hidden></p>
+    </div>
+    <p id="info" class="info" aria-live="polite"></p>
+    <p id="warn" class="warn" hidden></p>
+    <div class="bar">
+      <input id="label" maxlength="40" placeholder="Name to save as" aria-label="Name to save as" />
+      <button id="save" type="button" class="primary">Save</button>
+      <button id="copy-svg" type="button" class="quiet">Copy SVG</button>
+      <button id="copy-text" type="button" class="quiet">Copy text</button>
+    </div>
+    <textarea
+      id="out"
+      data-dash-private
+      class="out"
+      readonly
+      hidden
+      aria-label="Copy from here"
+    ></textarea>
+  </div>
+</div>

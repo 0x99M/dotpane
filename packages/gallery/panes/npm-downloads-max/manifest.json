@@ -1,0 +1,19 @@
+{
+  "name": "npm compare",
+  "description": "Up to five npm packages compared on a 90-day chart of weekly downloads, with each one's latest version and when it was published. Uses npm's public APIs; no key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "packages": {
+      "type": "string[]",
+      "label": "npm packages (up to 5)",
+      "default": ["react", "vue", "svelte"]
+    },
+    "scale": {
+      "type": "select",
+      "label": "Chart scale",
+      "options": ["linear", "logarithmic"],
+      "default": "logarithmic"
+    }
+  },
+  "network": ["api.npmjs.org", "registry.npmjs.org"]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4813,
+  "plan": "max",
+  "extends": "eth-gas",
+  "summary": "Gas prices with what sending, swapping or minting costs in dollars, a chart of recent hours and the cheapest moment.",
+  "tags": ["ethereum", "crypto", "gas", "etherscan", "blockchain", "fees", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Etherscan's gas oracle, and once an hour the ETH price, with your free Etherscan key as a placeholder the server fills in."
+    },
+    {
+      "head": "Cost.",
+      "text": "Typical gas amounts for sending ETH or a token, approving, swapping and minting are multiplied by the slow, standard and fast prices and the ETH price. Add your own action in settings."
+    },
+    {
+      "head": "Remember.",
+      "text": "Each answer is kept in the pane's storage for 48 hours, so the chart shows the standard price and base fee over the hours you pick and when gas was cheapest."
+    }
+  ]
+}

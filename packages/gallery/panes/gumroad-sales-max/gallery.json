@@ -1,0 +1,22 @@
+{
+  "order": 607,
+  "plan": "max",
+  "extends": "gumroad-sales",
+  "summary": "Thirty days of Gumroad revenue per day, your best day and revenue by product.",
+  "tags": ["gumroad", "payments", "sales", "creator", "revenue"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Fill once.",
+      "text": "The first time, the pane reads 30 days of sales from Gumroad, 10 a page, with your access token as a placeholder, and keeps a short copy of each sale in its storage."
+    },
+    {
+      "head": "Top up.",
+      "text": "Every 30 minutes it only reads pages until it meets a sale it already has, and once a day it reads everything again to pick up refunds."
+    },
+    {
+      "head": "Chart.",
+      "text": "Each day's revenue becomes a bar, the best day is named, and products are ranked by what they brought in. Refunded sales count as zero."
+    }
+  ]
+}

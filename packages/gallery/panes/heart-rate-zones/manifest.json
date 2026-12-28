@@ -1,0 +1,15 @@
+{
+  "name": "Heart rate zones",
+  "description": "Five heart rate zones in beats per minute, from 50% to 100% of your maximum heart rate. Enter your own maximum, or let the pane estimate it from your age with 220 − age.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "age": { "type": "number", "label": "Age in years", "default": 35, "min": 10, "max": 100 },
+    "maxHr": {
+      "type": "number",
+      "label": "Maximum heart rate in bpm (0 = estimate from age)",
+      "default": 0,
+      "min": 0,
+      "max": 230
+    }
+  }
+}

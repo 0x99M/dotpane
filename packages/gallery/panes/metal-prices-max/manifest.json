@@ -1,0 +1,53 @@
+{
+  "name": "Metals desk",
+  "description": "Gold, silver, platinum and palladium spot prices in your currency with the day's change and 1-year range, a price history chart, gold/silver and other ratios against their year, and a value calculator for your own holdings kept in pane storage. Live prices from gold-api.com need no key; a free gold-api.com key adds a year of history.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "US dollar (USD)",
+        "Euro (EUR)",
+        "British pound (GBP)",
+        "Swiss franc (CHF)",
+        "Japanese yen (JPY)",
+        "Canadian dollar (CAD)",
+        "Australian dollar (AUD)",
+        "New Zealand dollar (NZD)",
+        "Chinese yuan (CNY)",
+        "Hong Kong dollar (HKD)",
+        "Singapore dollar (SGD)",
+        "Indian rupee (INR)",
+        "South Korean won (KRW)",
+        "Swedish krona (SEK)",
+        "Norwegian krone (NOK)",
+        "Danish krone (DKK)",
+        "Mexican peso (MXN)",
+        "Brazilian real (BRL)",
+        "South African rand (ZAR)"
+      ],
+      "default": "US dollar (USD)"
+    },
+    "unit": {
+      "type": "select",
+      "label": "Price per",
+      "options": ["Troy ounce", "Gram", "Kilogram"],
+      "default": "Troy ounce"
+    },
+    "range": {
+      "type": "select",
+      "label": "Chart range at start",
+      "options": ["1 month", "3 months", "6 months", "1 year"],
+      "default": "3 months"
+    }
+  },
+  "secrets": {
+    "GOLDAPI_KEY": {
+      "label": "gold-api.com API key for a year of history (free account; optional)",
+      "hosts": ["api.gold-api.com"],
+      "required": false
+    }
+  },
+  "network": ["api.gold-api.com"]
+}

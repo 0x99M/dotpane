@@ -1,0 +1,328 @@
+{
+  "responses": [
+    {
+      "match": ["lichess.org/api/user/thibault/rating-history"],
+      "json": [
+        {
+          "name": "bullet",
+          "points": [
+            [2024, 11, 13, 1799],
+            [2024, 11, 15, 1804],
+            [2024, 11, 18, 1809],
+            [2024, 11, 21, 1793],
+            [2025, 2, 20, 1777],
+            [2025, 2, 27, 1778],
+            [2025, 7, 2, 1785],
+            [2025, 7, 30, 1767],
+            [2025, 8, 19, 1787],
+            [2025, 11, 4, 1767],
+            [2026, 1, 6, 1742],
+            [2026, 3, 18, 1789],
+            [2026, 4, 8, 1785],
+            [2026, 7, 1, 1774],
+            [2026, 10, 5, 1807]
+          ]
+        },
+        {
+          "name": "blitz",
+          "points": [
+            [2026, 8, 27, 1737],
+            [2026, 8, 28, 1724],
+            [2026, 8, 29, 1738],
+            [2026, 8, 30, 1742],
+            [2026, 9, 1, 1758],
+            [2026, 9, 2, 1749],
+            [2026, 9, 3, 1753],
+            [2026, 9, 4, 1742],
+            [2026, 9, 5, 1744],
+            [2026, 9, 7, 1749],
+            [2026, 9, 8, 1749],
+            [2026, 9, 12, 1744],
+            [2026, 10, 6, 1750],
+            [2026, 10, 7, 1745],
+            [2026, 10, 11, 1745]
+          ]
+        },
+        {
+          "name": "rapid",
+          "points": [
+            [2026, 3, 22, 1956],
+            [2026, 4, 1, 1918],
+            [2026, 4, 6, 1925],
+            [2026, 4, 7, 1907],
+            [2026, 6, 2, 1889],
+            [2026, 6, 3, 1843],
+            [2026, 6, 4, 1814],
+            [2026, 6, 10, 1802],
+            [2026, 8, 13, 1789],
+            [2026, 8, 19, 1802],
+            [2026, 9, 19, 1774],
+            [2026, 9, 20, 1798],
+            [2026, 9, 21, 1823],
+            [2026, 9, 22, 1836],
+            [2026, 10, 13, 1854]
+          ]
+        },
+        {
+          "name": "classical",
+          "points": [
+            [2016, 10, 27, 1807],
+            [2016, 11, 1, 1793],
+            [2017, 2, 25, 1782],
+            [2017, 4, 14, 1785],
+            [2017, 6, 13, 1818],
+            [2017, 6, 14, 1823],
+            [2017, 6, 15, 1815],
+            [2017, 7, 4, 1811],
+            [2017, 8, 1, 1814],
+            [2017, 9, 12, 1826],
+            [2017, 9, 24, 1817],
+            [2017, 10, 4, 1826],
+            [2018, 4, 11, 1810],
+            [2021, 3, 9, 1806],
+            [2026, 4, 7, 1858]
+          ]
+        },
+        {
+          "name": "correspondence",
+          "points": [
+            [2022, 2, 24, 1947],
+            [2022, 4, 26, 1920],
+            [2022, 6, 2, 1954],
+            [2022, 10, 30, 1919],
+            [2023, 4, 1, 1960],
+            [2023, 4, 23, 1926],
+            [2023, 6, 14, 1888],
+            [2023, 7, 26, 1858],
+            [2023, 10, 22, 1869],
+            [2024, 0, 26, 1917],
+            [2024, 2, 18, 1864],
+            [2024, 3, 17, 1835],
+            [2024, 7, 25, 1892],
+            [2025, 0, 5, 1942],
+            [2026, 9, 28, 1960]
+          ]
+        },
+        {
+          "name": "puzzle",
+          "points": [
+            [2026, 9, 19, 1955],
+            [2026, 9, 20, 1945],
+            [2026, 9, 21, 1929],
+            [2026, 9, 22, 1916],
+            [2026, 9, 25, 1930],
+            [2026, 9, 28, 1915],
+            [2026, 9, 30, 1929],
+            [2026, 10, 2, 1918],
+            [2026, 10, 4, 1929],
+            [2026, 10, 5, 1918],
+            [2026, 10, 6, 1930],
+            [2026, 10, 7, 1919],
+            [2026, 10, 11, 1893],
+            [2026, 10, 13, 1879],
+            [2026, 10, 14, 1872]
+          ]
+        }
+      ]
+    },
+    {
+      "match": ["lichess.org/api/user/thibault/current-game"],
+      "json": {
+        "id": "ZlkPN7gH",
+        "rated": true,
+        "variant": "standard",
+        "speed": "rapid",
+        "perf": "rapid",
+        "createdAt": 1794566295497,
+        "lastMoveAt": 1794566671948,
+        "status": "mate",
+        "source": "pool",
+        "players": {
+          "white": {
+            "user": {
+              "name": "opponent1",
+              "id": "opponent1"
+            },
+            "rating": 1960,
+            "ratingDiff": -7
+          },
+          "black": {
+            "user": {
+              "name": "thibault",
+              "flair": "symbols.transgender-flag",
+              "patron": true,
+              "patronColor": 10,
+              "id": "thibault"
+            },
+            "rating": 1836,
+            "ratingDiff": 18
+          }
+        },
+        "winner": "black",
+        "opening": {
+          "eco": "B32",
+          "name": "Sicilian Defense: Open",
+          "ply": 7
+        },
+        "clock": {
+          "initial": 600,
+          "increment": 0,
+          "totalTime": 600
+        },
+        "division": {
+          "middle": 22,
+          "end": 32
+        }
+      }
+    },
+    {
+      "match": ["lichess.org/api/user/thibault"],
+      "json": {
+        "id": "thibault",
+        "username": "thibault",
+        "perfs": {
+          "ultraBullet": {
+            "games": 3,
+            "rating": 1688,
+            "rd": 364,
+            "prog": 0,
+            "prov": true
+          },
+          "bullet": {
+            "games": 7484,
+            "rating": 1807,
+            "rd": 101,
+            "prog": 22
+          },
+          "blitz": {
+            "games": 11927,
+            "rating": 1745,
+            "rd": 51,
+            "prog": -4
+          },
+          "rapid": {
+            "games": 923,
+            "rating": 1854,
+            "rd": 67,
+            "prog": 40
+          },
+          "classical": {
+            "games": 25,
+            "rating": 1858,
+            "rd": 250,
+            "prog": 48,
+            "prov": true
+          },
+          "correspondence": {
+            "games": 378,
+            "rating": 1960,
+            "rd": 174,
+            "prog": 41,
+            "prov": true
+          },
+          "chess960": {
+            "games": 348,
+            "rating": 1551,
+            "rd": 272,
+            "prog": 61,
+            "prov": true
+          },
+          "kingOfTheHill": {
+            "games": 94,
+            "rating": 1744,
+            "rd": 292,
+            "prog": 14,
+            "prov": true
+          },
+          "threeCheck": {
+            "games": 66,
+            "rating": 1728,
+            "rd": 265,
+            "prog": 132,
+            "prov": true
+          },
+          "antichess": {
+            "games": 73,
+            "rating": 1465,
+            "rd": 257,
+            "prog": -56,
+            "prov": true
+          },
+          "atomic": {
+            "games": 99,
+            "rating": 1633,
+            "rd": 304,
+            "prog": 18,
+            "prov": true
+          },
+          "horde": {
+            "games": 46,
+            "rating": 1592,
+            "rd": 286,
+            "prog": -20,
+            "prov": true
+          },
+          "racingKings": {
+            "games": 13,
+            "rating": 1552,
+            "rd": 335,
+            "prog": -75,
+            "prov": true
+          },
+          "crazyhouse": {
+            "games": 50,
+            "rating": 1567,
+            "rd": 302,
+            "prog": -34,
+            "prov": true
+          },
+          "puzzle": {
+            "games": 6012,
+            "rating": 1872,
+            "rd": 69,
+            "prog": 0
+          },
+          "storm": {
+            "runs": 44,
+            "score": 33
+          },
+          "racer": {
+            "runs": 84,
+            "score": 51
+          },
+          "streak": {
+            "runs": 49,
+            "score": 33
+          }
+        },
+        "flair": "symbols.transgender-flag",
+        "patron": true,
+        "patronColor": 10,
+        "verified": true,
+        "createdAt": 1290415680000,
+        "profile": {
+          "bio": "Chess and open source.",
+          "realName": "Thibault Duplessis",
+          "links": "github.com/ornicar\nmas.to/@thibault"
+        },
+        "seenAt": 1794656882708,
+        "playTime": {
+          "total": 6704250,
+          "tv": 18024
+        },
+        "url": "https://lichess.org/@/thibault",
+        "count": {
+          "all": 23939,
+          "rated": 21540,
+          "draw": 1062,
+          "loss": 11444,
+          "win": 11428,
+          "bookmark": 81,
+          "playing": 0,
+          "import": 74,
+          "me": 0
+        }
+      }
+    }
+  ]
+}

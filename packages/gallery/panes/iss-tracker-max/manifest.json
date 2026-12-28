@@ -1,0 +1,36 @@
+{
+  "name": "ISS passes",
+  "description": "The International Space Station on a world map with its ground track for the next orbit, and its next passes over your place in the coming 48 hours: when it rises, how high it climbs, which way it goes and whether you may see it.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "placeName": { "type": "string", "label": "Name of your place", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Your latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Your longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "minElevation": {
+      "type": "number",
+      "label": "Lowest height above the horizon that counts (degrees)",
+      "default": 10,
+      "min": 0,
+      "max": 60
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["Kilometres", "Miles"],
+      "default": "Kilometres"
+    }
+  },
+  "network": ["api.wheretheiss.at"]
+}

@@ -1,0 +1,70 @@
+{
+  "responses": [
+    {
+      "match": ["connect.squareup.com/v2/payments"],
+      "json": {
+        "payments": [
+          {
+            "id": "bP9mAsEMYPUGjjGNaNO5ZDVyLhSZY",
+            "created_at": "__AGO_12m__",
+            "updated_at": "__AGO_12m__",
+            "amount_money": { "amount": 1850, "currency": "USD" },
+            "total_money": { "amount": 2150, "currency": "USD" },
+            "tip_money": { "amount": 300, "currency": "USD" },
+            "approved_money": { "amount": 2150, "currency": "USD" },
+            "status": "COMPLETED",
+            "source_type": "CARD",
+            "card_details": {
+              "status": "CAPTURED",
+              "card": {
+                "card_brand": "VISA",
+                "last_4": "1111",
+                "exp_month": 11,
+                "exp_year": 2028,
+                "card_type": "CREDIT"
+              },
+              "entry_method": "EMV"
+            },
+            "location_id": "L88917AVBK2S5",
+            "order_id": "d7eKah653Z579f3gVtjlxpSlmUcZY",
+            "receipt_number": "bP9m",
+            "receipt_url": "https://squareup.com/receipt/preview/bP9mAsEMYPUGjjGNaNO5ZDVyLhSZY",
+            "version_token": "version-1"
+          },
+          {
+            "id": "3XbW6nFNoEmD7S5ywlTmZ0kOuPdZY",
+            "created_at": "__AGO_47m__",
+            "updated_at": "__AGO_47m__",
+            "amount_money": { "amount": 4200, "currency": "USD" },
+            "total_money": { "amount": 4200, "currency": "USD" },
+            "approved_money": { "amount": 4200, "currency": "USD" },
+            "refunded_money": { "amount": 1200, "currency": "USD" },
+            "status": "COMPLETED",
+            "source_type": "CASH",
+            "cash_details": {
+              "buyer_supplied_money": { "amount": 5000, "currency": "USD" },
+              "change_back_money": { "amount": 800, "currency": "USD" }
+            },
+            "location_id": "L88917AVBK2S5",
+            "order_id": "m5qVv5rFKCCyy3QTi5wbmQcZvaB",
+            "receipt_number": "3XbW",
+            "receipt_url": "https://squareup.com/receipt/preview/3XbW6nFNoEmD7S5ywlTmZ0kOuPdZY",
+            "version_token": "version-2"
+          },
+          {
+            "id": "7DmQzHfV8ZjGh6kWcXbN2rTpLsYZY",
+            "created_at": "__AGO_2h__",
+            "updated_at": "__AGO_2h__",
+            "amount_money": { "amount": 900, "currency": "USD" },
+            "total_money": { "amount": 900, "currency": "USD" },
+            "approved_money": { "amount": 900, "currency": "USD" },
+            "status": "FAILED",
+            "source_type": "CARD",
+            "location_id": "L88917AVBK2S5",
+            "version_token": "version-3"
+          }
+        ]
+      }
+    }
+  ]
+}

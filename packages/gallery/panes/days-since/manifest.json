@@ -1,0 +1,13 @@
+{
+  "name": "Days since",
+  "description": "How many days have passed since an event, also in weeks and in months.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "label": { "type": "string", "label": "What happened", "default": "Days since New Year" },
+    "date": {
+      "type": "string",
+      "label": "Date, such as 2026-03-14 (empty for 1 January this year)",
+      "default": ""
+    }
+  }
+}

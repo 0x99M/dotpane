@@ -1,0 +1,163 @@
+{
+  "responses": [
+    {
+      "match": ["api.clockify.me/api/v1/user"],
+      "json": {
+        "activeWorkspace": "64a687e29ae1f428e7ebe303",
+        "customFields": [],
+        "defaultWorkspace": "64a687e29ae1f428e7ebe303",
+        "email": "avery@example.com",
+        "id": "5a0ab5acb07987125438b60f",
+        "memberships": [],
+        "name": "Avery Example",
+        "profilePicture": "https://img.clockify.me/no-user-image.png",
+        "settings": {
+          "weekStart": "MONDAY",
+          "timeZone": "Europe/London",
+          "timeFormat": "HOUR24",
+          "dateFormat": "DD/MM/YYYY"
+        },
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "match": [
+        "api.clockify.me/api/v1/workspaces/64a687e29ae1f428e7ebe303/user/5a0ab5acb07987125438b60f/time-entries"
+      ],
+      "json": [
+        {
+          "billable": true,
+          "costRate": null,
+          "customFieldValues": [],
+          "description": "API pagination",
+          "hourlyRate": {
+            "amount": 10500,
+            "currency": "USD"
+          },
+          "id": "64c777ddd3fcab07cfbb2101",
+          "isLocked": false,
+          "kioskId": null,
+          "projectId": "5b641568b07987035750505e",
+          "project": {
+            "id": "5b641568b07987035750505e",
+            "name": "Software Development",
+            "color": "#03A9F4",
+            "clientId": "",
+            "clientName": "Example Inc",
+            "workspaceId": "64a687e29ae1f428e7ebe303",
+            "billable": true,
+            "archived": false,
+            "public": true,
+            "template": false,
+            "note": "",
+            "duration": "PT0S",
+            "hourlyRate": {
+              "amount": 10500,
+              "currency": "USD"
+            }
+          },
+          "tagIds": [],
+          "tags": [],
+          "taskId": null,
+          "task": null,
+          "timeInterval": {
+            "duration": null,
+            "end": null,
+            "start": "__AGO_50m__"
+          },
+          "type": "REGULAR",
+          "userId": "5a0ab5acb07987125438b60f",
+          "workspaceId": "64a687e29ae1f428e7ebe303"
+        },
+        {
+          "billable": true,
+          "costRate": null,
+          "customFieldValues": [],
+          "description": "Stand-up",
+          "hourlyRate": {
+            "amount": 10500,
+            "currency": "USD"
+          },
+          "id": "64c777ddd3fcab07cfbb2102",
+          "isLocked": false,
+          "kioskId": null,
+          "projectId": "5b641568b079870357505060",
+          "project": {
+            "id": "5b641568b079870357505060",
+            "name": "Meetings",
+            "color": "#FF9800",
+            "clientId": "",
+            "clientName": "",
+            "workspaceId": "64a687e29ae1f428e7ebe303",
+            "billable": true,
+            "archived": false,
+            "public": true,
+            "template": false,
+            "note": "",
+            "duration": "PT0S",
+            "hourlyRate": {
+              "amount": 10500,
+              "currency": "USD"
+            }
+          },
+          "tagIds": [],
+          "tags": [],
+          "taskId": null,
+          "task": null,
+          "timeInterval": {
+            "duration": "PT1H",
+            "end": "__AGO_150m__",
+            "start": "__AGO_3h__"
+          },
+          "type": "REGULAR",
+          "userId": "5a0ab5acb07987125438b60f",
+          "workspaceId": "64a687e29ae1f428e7ebe303"
+        },
+        {
+          "billable": true,
+          "costRate": null,
+          "customFieldValues": [],
+          "description": "Code review",
+          "hourlyRate": {
+            "amount": 10500,
+            "currency": "USD"
+          },
+          "id": "64c777ddd3fcab07cfbb2103",
+          "isLocked": false,
+          "kioskId": null,
+          "projectId": "5b641568b07987035750505e",
+          "project": {
+            "id": "5b641568b07987035750505e",
+            "name": "Software Development",
+            "color": "#03A9F4",
+            "clientId": "",
+            "clientName": "Example Inc",
+            "workspaceId": "64a687e29ae1f428e7ebe303",
+            "billable": true,
+            "archived": false,
+            "public": true,
+            "template": false,
+            "note": "",
+            "duration": "PT0S",
+            "hourlyRate": {
+              "amount": 10500,
+              "currency": "USD"
+            }
+          },
+          "tagIds": [],
+          "tags": [],
+          "taskId": null,
+          "task": null,
+          "timeInterval": {
+            "duration": "PT1H",
+            "end": "__AGO_70m__",
+            "start": "__AGO_150m__"
+          },
+          "type": "REGULAR",
+          "userId": "5a0ab5acb07987125438b60f",
+          "workspaceId": "64a687e29ae1f428e7ebe303"
+        }
+      ]
+    }
+  ]
+}

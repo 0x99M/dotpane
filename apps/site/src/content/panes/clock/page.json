@@ -1,0 +1,26 @@
+{
+  "order": 6,
+  "component": "PaneClock",
+  "tag": "tools",
+  "name": "Clock",
+  "summary": "The current time, redrawn every second.",
+  "intro": "A pane with an analogue and a digital clock, redrawn every second by a timer in the pane, in your own time zone or one you set.",
+  "description": "A pane that shows the time as an analogue and a digital clock, redrawn every second, in any time zone. Full HTML, CSS, JS and manifest to copy.",
+  "refresh": null,
+  "demoNote": "Running here in your own time zone; the real pane also has a time zone setting.",
+  "steps": [
+    {
+      "head": "Format.",
+      "text": "The pane reads the time with Intl.DateTimeFormat, in the time zone from its props, or in yours when that is empty."
+    },
+    {
+      "head": "Draw.",
+      "text": "It turns the hours, minutes and seconds into rotations of three SVG lines and writes the time below them."
+    },
+    {
+      "head": "Tick.",
+      "text": "A setTimeout waits for the start of the next second, because dash.refresh runs at most every 15 seconds."
+    }
+  ],
+  "more": ["kanban-board", "pocket-synth", "live-requests-chart"]
+}

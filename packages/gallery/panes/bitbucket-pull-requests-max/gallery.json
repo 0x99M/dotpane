@@ -1,0 +1,23 @@
+{
+  "order": 3003,
+  "plan": "max",
+  "extends": "bitbucket-pull-requests",
+  "summary": "Open Bitbucket pull requests across repositories, by review state, with approve and decline buttons.",
+  "note": "Several repositories at once needs a workspace or project access token, a Bitbucket Premium feature.",
+  "tags": ["bitbucket", "devops", "code-review"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the Bitbucket Cloud API for the open pull requests of each repository in its settings, up to five: one call each, with your access token as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Tabs split them into waiting for approval, approved, changes requested and drafts. Repository chips narrow the list to one repository."
+    },
+    {
+      "head": "Review.",
+      "text": "Open a pull request to see each reviewer's state. Approve or Request changes acts at once as the token's account; Decline asks you to confirm first."
+    }
+  ]
+}

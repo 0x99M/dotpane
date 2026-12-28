@@ -1,0 +1,21 @@
+{
+  "name": "Jotform overview",
+  "description": "All your Jotform forms at once: unread and recent submission counts, a ranking of forms, a 30-day chart, and an inbox where you mark submissions read or flag them.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "host": {
+      "type": "select",
+      "label": "API host (EU and HIPAA accounts have their own)",
+      "options": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"],
+      "default": "api.jotform.com"
+    }
+  },
+  "secrets": {
+    "JOTFORM_KEY": {
+      "label": "Jotform API key (full access, to mark submissions read)",
+      "hosts": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"],
+      "required": true
+    }
+  },
+  "network": ["api.jotform.com", "eu-api.jotform.com", "hipaa-api.jotform.com"]
+}

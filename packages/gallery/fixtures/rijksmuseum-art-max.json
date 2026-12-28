@@ -1,0 +1,196 @@
+{
+  "responses": [
+    {
+      "match": ["data.rijksmuseum.nl/search/collection", "creator=Johannes"],
+      "json": {
+        "@context": "https://linked.art/ns/v1/search.json",
+        "id": "https://data.rijksmuseum.nl/search/collection?imageAvailable=true&creator=Johannes+Vermeer",
+        "type": "OrderedCollectionPage",
+        "partOf": {
+          "id": "https://data.rijksmuseum.nl/search/collection?imageAvailable=true&creator=Johannes+Vermeer",
+          "type": "OrderedCollection",
+          "totalItems": 4,
+          "first": {
+            "id": "https://data.rijksmuseum.nl/search/collection?imageAvailable=true&creator=Johannes+Vermeer",
+            "type": "OrderedCollectionPage"
+          },
+          "last": {
+            "id": "https://data.rijksmuseum.nl/search/collection?imageAvailable=true&creator=Johannes+Vermeer",
+            "type": "OrderedCollectionPage"
+          }
+        },
+        "orderedItems": [
+          { "id": "https://id.rijksmuseum.nl/200108369", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108370", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108371", "type": "HumanMadeObject" },
+          { "id": "https://id.rijksmuseum.nl/200108372", "type": "HumanMadeObject" }
+        ]
+      }
+    },
+    {
+      "match": ["data.rijksmuseum.nl/200108369?_profile=dc"],
+      "json": {
+        "@context": { "@vocab": "http://purl.org/dc/terms/" },
+        "@id": "https://id.rijksmuseum.nl/200108369",
+        "@type": "PhysicalResource",
+        "type": {
+          "@id": "https://id.rijksmuseum.nl/2208",
+          "title": [
+            { "@language": "en", "@value": "painting" },
+            { "@language": "nl", "@value": "schilderij" }
+          ]
+        },
+        "creator": { "@id": "https://id.rijksmuseum.nl/2101778", "title": "Johannes Vermeer" },
+        "date": "ca. 1660",
+        "description": "Geheel verdiept in haar werk schenkt een dienstmeisje melk in. Behalve de witte melkstraal lijkt niets te bewegen. Die alledaagse handeling balde Vermeer samen tot een indrukwekkend schilderij – als een beeld staat de figuur vrij in de lichte ruimte. Vermeer had oog voor hoe het licht in honderden kleurige puntjes over de voorwerpen speelt.",
+        "format": [
+          {
+            "@id": "https://id.rijksmuseum.nl/22010",
+            "title": [
+              { "@language": "en", "@value": "canvas" },
+              { "@language": "nl", "@value": "doek" }
+            ]
+          },
+          {
+            "@id": "https://id.rijksmuseum.nl/2209",
+            "title": [
+              { "@language": "en", "@value": "oil paint (paint)" },
+              { "@language": "nl", "@value": "olieverf" }
+            ]
+          }
+        ],
+        "identifier": "SK-A-2344",
+        "relation": {
+          "@id": "https://iiif.micr.io/QkOGy/full/max/0/default.jpg",
+          "type": { "@id": "http://purl.org/dc/dcmitype/Image" }
+        },
+        "rights": { "@id": "https://creativecommons.org/publicdomain/mark/1.0/" },
+        "title": "Het melkmeisje"
+      }
+    },
+    {
+      "match": ["data.rijksmuseum.nl/200108370?_profile=dc"],
+      "json": {
+        "@context": { "@vocab": "http://purl.org/dc/terms/" },
+        "@id": "https://id.rijksmuseum.nl/200108370",
+        "@type": "PhysicalResource",
+        "type": {
+          "@id": "https://id.rijksmuseum.nl/2208",
+          "title": [
+            { "@language": "en", "@value": "painting" },
+            { "@language": "nl", "@value": "schilderij" }
+          ]
+        },
+        "creator": { "@id": "https://id.rijksmuseum.nl/2101778", "title": "Johannes Vermeer" },
+        "date": "ca. 1669 - ca. 1670",
+        "description": "Voor dit schilderij koos Vermeer een opmerkelijk standpunt. Vanuit een schemerig vertrek is een glimp van een kamer te zien met een huiselijke scène. Een rijk geklede vrouw neemt verwachtingsvol een brief aan van een dienstmeisje. Het onderwerp van de brief blijkt wellicht uit het zeegezicht achter hen. De zee werd in de 17de eeuw vaak vergeleken met de liefde, en de minnaar met een schip.",
+        "format": [
+          {
+            "@id": "https://id.rijksmuseum.nl/22010",
+            "title": [
+              { "@language": "en", "@value": "canvas" },
+              { "@language": "nl", "@value": "doek" }
+            ]
+          },
+          {
+            "@id": "https://id.rijksmuseum.nl/2209",
+            "title": [
+              { "@language": "en", "@value": "oil paint (paint)" },
+              { "@language": "nl", "@value": "olieverf" }
+            ]
+          }
+        ],
+        "identifier": "SK-A-1595",
+        "relation": {
+          "@id": "https://iiif.micr.io/DwMQy/full/max/0/default.jpg",
+          "type": { "@id": "http://purl.org/dc/dcmitype/Image" }
+        },
+        "rights": { "@id": "https://creativecommons.org/publicdomain/mark/1.0/" },
+        "title": "De liefdesbrief"
+      }
+    },
+    {
+      "match": ["data.rijksmuseum.nl/200108371?_profile=dc"],
+      "json": {
+        "@context": { "@vocab": "http://purl.org/dc/terms/" },
+        "@id": "https://id.rijksmuseum.nl/200108371",
+        "@type": "PhysicalResource",
+        "type": {
+          "@id": "https://id.rijksmuseum.nl/2208",
+          "title": [
+            { "@language": "en", "@value": "painting" },
+            { "@language": "nl", "@value": "schilderij" }
+          ]
+        },
+        "coverage": { "@id": "https://id.rijksmuseum.nl/230132", "title": "Delft" },
+        "creator": { "@id": "https://id.rijksmuseum.nl/2101778", "title": "Johannes Vermeer" },
+        "date": "ca. 1658",
+        "description": "Een ongewoon schilderij in Vermeers oeuvre, en als portret van gewone huizen ook bijzonder voor zijn tijd. De compositie is even spannend als evenwichtig. De oude muren met bakstenen, witkalk en scheuren zijn bijna tastbaar. De locatie is Vlamingstraat 40–42 in Delft. In het rechterhuis woonde Vermeers tante Ariaentgen Claes met haar kinderen, van ongeveer 1645 tot haar dood in 1670.",
+        "format": [
+          {
+            "@id": "https://id.rijksmuseum.nl/22010",
+            "title": [
+              { "@language": "en", "@value": "canvas" },
+              { "@language": "nl", "@value": "doek" }
+            ]
+          },
+          {
+            "@id": "https://id.rijksmuseum.nl/2209",
+            "title": [
+              { "@language": "en", "@value": "oil paint (paint)" },
+              { "@language": "nl", "@value": "olieverf" }
+            ]
+          }
+        ],
+        "identifier": "SK-A-2860",
+        "relation": {
+          "@id": "https://iiif.micr.io/wcmnK/full/max/0/default.jpg",
+          "type": { "@id": "http://purl.org/dc/dcmitype/Image" }
+        },
+        "rights": { "@id": "https://creativecommons.org/publicdomain/mark/1.0/" },
+        "title": "Gezicht op huizen in Delft, bekend als ‘Het straatje’"
+      }
+    },
+    {
+      "match": ["data.rijksmuseum.nl/200108372?_profile=dc"],
+      "json": {
+        "@context": { "@vocab": "http://purl.org/dc/terms/" },
+        "@id": "https://id.rijksmuseum.nl/200108372",
+        "@type": "PhysicalResource",
+        "type": {
+          "@id": "https://id.rijksmuseum.nl/2208",
+          "title": [
+            { "@language": "en", "@value": "painting" },
+            { "@language": "nl", "@value": "schilderij" }
+          ]
+        },
+        "creator": { "@id": "https://id.rijksmuseum.nl/2101778", "title": "Johannes Vermeer" },
+        "date": "ca. 1663",
+        "description": "Een stil privémoment – een jonge vrouw staat aandachtig een brief te lezen in het ochtendlicht. Ze is nog in haar blauwe nachtjakje. Alle kleuren zijn ondergeschikt aan dit stralende lapis lazuli-blauw. Vermeer registreerde exact de lichteffecten. Zo durfde hij het als eerste aan om de huid in zachtgrijs, en de schaduwen op de muur in lichtblauw te schilderen.",
+        "format": [
+          {
+            "@id": "https://id.rijksmuseum.nl/22010",
+            "title": [
+              { "@language": "en", "@value": "canvas" },
+              { "@language": "nl", "@value": "doek" }
+            ]
+          },
+          {
+            "@id": "https://id.rijksmuseum.nl/2209",
+            "title": [
+              { "@language": "en", "@value": "oil paint (paint)" },
+              { "@language": "nl", "@value": "olieverf" }
+            ]
+          }
+        ],
+        "identifier": "SK-C-251",
+        "relation": {
+          "@id": "https://iiif.micr.io/RwfHG/full/max/0/default.jpg",
+          "type": { "@id": "http://purl.org/dc/dcmitype/Image" }
+        },
+        "rights": { "@id": "https://creativecommons.org/publicdomain/mark/1.0/" },
+        "title": "Brieflezende vrouw"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Crate downloads",
+  "description": "Downloads of a Rust crate from crates.io in the last 90 days and in all, with its latest version, when it came out and its license. No key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "crate": {
+      "type": "string",
+      "label": "Crate name (such as serde)",
+      "default": "serde"
+    }
+  },
+  "network": ["crates.io"]
+}

@@ -1,0 +1,28 @@
+{
+  "order": 16,
+  "plan": "max",
+  "extends": "live-requests-chart",
+  "summary": "Requests, errors and p95 latency over a day, with a threshold, min/avg/max and a readout of any point.",
+  "note": "An example to adapt: it calls api.example.com, an address that doesn't exist. Copy its code into your own pane and point it at your API; it isn't in the app's Gallery.",
+  "example": true,
+  "tags": ["metrics", "devops", "analytics", "latency"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 2 minutes one call to the metrics API returns requests per second, errors per second and p95 latency, with the token as a placeholder."
+    },
+    {
+      "head": "Keep a day.",
+      "text": "The answers are kept in the pane's storage, up to 24 hours of them, so the chart is still there after a reload. Gaps while the pane was hidden stay gaps."
+    },
+    {
+      "head": "Watch.",
+      "text": "A dashed line marks the threshold from the settings. When the latest value crosses it, the pane turns to over and says by how much."
+    },
+    {
+      "head": "Read.",
+      "text": "Pick a series and a window of 1, 6 or 24 hours for min, avg and max. Point at the chart, or focus it and use the arrow keys, to read any moment."
+    }
+  ]
+}

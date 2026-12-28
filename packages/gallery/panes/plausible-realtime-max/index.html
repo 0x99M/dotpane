@@ -1,0 +1,49 @@
+<div class="pane">
+  <header>
+    <span id="site" data-dash-private>Plausible</span>
+    <span id="updated"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Right now</span
+      ><span id="current" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Visitors today</span
+      ><span id="visitors" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Pageviews today</span
+      ><span id="pageviews" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Bounce rate</span
+      ><span id="bounce" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="legend">
+    <span>Today</span><span class="alt">Yesterday</span><span id="versus" data-dash-private></span>
+  </div>
+  <svg
+    id="chart"
+    data-dash-private
+    class="chart"
+    viewBox="0 0 300 100"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Loading"
+  ></svg>
+  <div class="tabs" role="tablist" aria-label="Today's breakdown">
+    <button type="button" role="tab" id="tab-pages" aria-selected="true">Top pages</button>
+    <button type="button" role="tab" id="tab-sources" aria-selected="false">Sources</button>
+    <button type="button" role="tab" id="tab-goals" aria-selected="false">Goals</button>
+  </div>
+  <ol
+    id="list"
+    class="list bars"
+    data-dash-private
+    role="tabpanel"
+    aria-labelledby="tab-pages"
+  ></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

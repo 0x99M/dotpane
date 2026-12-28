@@ -1,0 +1,26 @@
+{
+  "order": 20,
+  "plan": "max",
+  "extends": "traffic-by-source",
+  "summary": "Totals, visitors per day and top sources, campaigns, countries, devices or pages, each against the period before.",
+  "tags": ["plausible", "analytics", "traffic"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane makes three calls to Plausible’s Stats API: the totals compared with the period before, visitors per day, and the top rows of the view you picked. The API key is a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Compare.",
+      "text": "The same view for the period before is read once a day and kept, so each row shows its change in visitors without a fourth call every refresh."
+    },
+    {
+      "head": "Switch.",
+      "text": "Source, Campaign, Country, Device and Page switch the list. A view read in the last 10 minutes is shown again without a new call."
+    },
+    {
+      "head": "Draw.",
+      "text": "Visitors per day become an SVG line, today last, with the busiest day marked and described for screen readers."
+    }
+  ]
+}

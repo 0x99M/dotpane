@@ -1,0 +1,22 @@
+{
+  "order": 1415,
+  "plan": "max",
+  "extends": "front-inbox",
+  "summary": "Up to three Front inboxes in one queue, counted by inbox, tag and teammate, with archive in place.",
+  "tags": ["front", "support", "inbox", "email", "team"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the assigned and unassigned conversations of up to three inboxes, one call each, with your API token as a placeholder."
+    },
+    {
+      "head": "Merge.",
+      "text": "All of them go into one queue, the longest waiting first. Tabs count open and unassigned conversations per inbox, per tag and per teammate."
+    },
+    {
+      "head": "Archive.",
+      "text": "Each conversation has an Archive button. It asks for a second click, then marks the conversation archived in Front."
+    }
+  ]
+}

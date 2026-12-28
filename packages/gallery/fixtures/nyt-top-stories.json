@@ -1,0 +1,245 @@
+{
+  "responses": [
+    {
+      "match": ["/svc/topstories/v2/home.json", "api-key={{secrets.NYT_API_KEY}}"],
+      "json": {
+        "status": "OK",
+        "copyright": "Sample data",
+        "section": "home",
+        "last_updated": "__AGO_20m__",
+        "num_results": 5,
+        "results": [
+          {
+            "section": "us",
+            "subsection": "",
+            "title": "Storm Brings Record Snow to the Upper Midwest",
+            "abstract": "Forecasters said more than two feet fell in parts of Minnesota and Wisconsin, closing highways and grounding flights.",
+            "url": "https://www.example.com/news/2026/11/15/us/midwest-snowstorm.html",
+            "uri": "nyt://article/40665163-0000-5000-8000-000000000000",
+            "byline": "By Example Reporter",
+            "item_type": "Article",
+            "updated_date": "__AGO_2h__",
+            "created_date": "__AGO_2h__",
+            "published_date": "__AGO_2h__",
+            "material_type_facet": "",
+            "kicker": "",
+            "des_facet": [],
+            "org_facet": [],
+            "per_facet": [],
+            "geo_facet": [],
+            "multimedia": [
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15midwest-snow-superJumbo.jpg",
+                "format": "Super Jumbo",
+                "height": 1365,
+                "width": 2048,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15midwest-snow-threeByTwoSmallAt2X.jpg",
+                "format": "threeByTwoSmallAt2X",
+                "height": 400,
+                "width": 600,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15midwest-snow-thumbLarge.jpg",
+                "format": "Large Thumbnail",
+                "height": 150,
+                "width": 150,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              }
+            ],
+            "short_url": ""
+          },
+          {
+            "section": "business",
+            "subsection": "economy",
+            "title": "Retail Sales Rose Faster Than Expected in October",
+            "abstract": "Shoppers spent more on electronics and travel, a sign that consumer demand remains steady heading into the holidays.",
+            "url": "https://www.example.com/news/2026/11/15/business/retail-sales-october.html",
+            "uri": "nyt://article/40685198-0000-5000-8000-000000000000",
+            "byline": "By Example Writer and Another Writer",
+            "item_type": "Article",
+            "updated_date": "__AGO_4h__",
+            "created_date": "__AGO_4h__",
+            "published_date": "__AGO_4h__",
+            "material_type_facet": "",
+            "kicker": "The Economy",
+            "des_facet": [],
+            "org_facet": [],
+            "per_facet": [],
+            "geo_facet": [],
+            "multimedia": [
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15retail-sales-superJumbo.jpg",
+                "format": "Super Jumbo",
+                "height": 1365,
+                "width": 2048,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15retail-sales-threeByTwoSmallAt2X.jpg",
+                "format": "threeByTwoSmallAt2X",
+                "height": 400,
+                "width": 600,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15retail-sales-thumbLarge.jpg",
+                "format": "Large Thumbnail",
+                "height": 150,
+                "width": 150,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              }
+            ],
+            "short_url": ""
+          },
+          {
+            "section": "technology",
+            "subsection": "",
+            "title": "A Push to Make Chips Cooler, and Cheaper",
+            "abstract": "Data center operators are testing new liquid cooling designs as power use climbs.",
+            "url": "https://www.example.com/news/2026/11/15/technology/chip-cooling-data-centers.html",
+            "uri": "nyt://article/24756163-0000-5000-8000-000000000000",
+            "byline": "By Example Correspondent",
+            "item_type": "Article",
+            "updated_date": "__AGO_6h__",
+            "created_date": "__AGO_6h__",
+            "published_date": "__AGO_6h__",
+            "material_type_facet": "",
+            "kicker": "",
+            "des_facet": [],
+            "org_facet": [],
+            "per_facet": [],
+            "geo_facet": [],
+            "multimedia": null,
+            "short_url": ""
+          },
+          {
+            "section": "science",
+            "subsection": "",
+            "title": "Astronomers Spot a Comet Heading Toward the Inner Solar System",
+            "abstract": "The comet should be visible with binoculars in early spring, researchers said.",
+            "url": "https://www.example.com/news/2026/11/15/science/comet-inner-solar-system.html",
+            "uri": "nyt://article/28313425-0000-5000-8000-000000000000",
+            "byline": "By Example Science Writer",
+            "item_type": "Article",
+            "updated_date": "__AGO_9h__",
+            "created_date": "__AGO_9h__",
+            "published_date": "__AGO_9h__",
+            "material_type_facet": "",
+            "kicker": "",
+            "des_facet": [],
+            "org_facet": [],
+            "per_facet": [],
+            "geo_facet": [],
+            "multimedia": [
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15comet-inner--superJumbo.jpg",
+                "format": "Super Jumbo",
+                "height": 1365,
+                "width": 2048,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15comet-inner--threeByTwoSmallAt2X.jpg",
+                "format": "threeByTwoSmallAt2X",
+                "height": 400,
+                "width": 600,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15comet-inner--thumbLarge.jpg",
+                "format": "Large Thumbnail",
+                "height": 150,
+                "width": 150,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              }
+            ],
+            "short_url": ""
+          },
+          {
+            "section": "world",
+            "subsection": "europe",
+            "title": "European Leaders Meet on Energy Prices Ahead of Winter",
+            "abstract": "The talks focused on gas storage levels and support for households.",
+            "url": "https://www.example.com/news/2026/11/15/world/europe-energy-prices.html",
+            "uri": "nyt://article/44211384-0000-5000-8000-000000000000",
+            "byline": "By Example Correspondent",
+            "item_type": "Article",
+            "updated_date": "__AGO_12h__",
+            "created_date": "__AGO_12h__",
+            "published_date": "__AGO_12h__",
+            "material_type_facet": "",
+            "kicker": "Europe",
+            "des_facet": [],
+            "org_facet": [],
+            "per_facet": [],
+            "geo_facet": [],
+            "multimedia": [
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15europe-energ-superJumbo.jpg",
+                "format": "Super Jumbo",
+                "height": 1365,
+                "width": 2048,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15europe-energ-threeByTwoSmallAt2X.jpg",
+                "format": "threeByTwoSmallAt2X",
+                "height": 400,
+                "width": 600,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              },
+              {
+                "url": "https://www.example.com/images/2026/11/15/multimedia/15europe-energ-thumbLarge.jpg",
+                "format": "Large Thumbnail",
+                "height": 150,
+                "width": 150,
+                "type": "image",
+                "subtype": "photo",
+                "caption": "",
+                "copyright": "The New York Times"
+              }
+            ],
+            "short_url": ""
+          }
+        ]
+      }
+    }
+  ]
+}

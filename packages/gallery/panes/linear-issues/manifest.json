@@ -1,0 +1,13 @@
+{
+  "name": "My Linear issues",
+  "description": "The open Linear issues assigned to you, most urgent first, with their state and due date.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "LINEAR_KEY": {
+      "label": "Linear personal API key",
+      "hosts": ["api.linear.app"],
+      "required": true
+    }
+  },
+  "network": ["api.linear.app"]
+}

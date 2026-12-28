@@ -1,0 +1,26 @@
+{
+  "name": "Focus timer",
+  "description": "A pomodoro timer: 25 minutes of focus, then a 5-minute break, with start, pause, reset and skip.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "focusMinutes": {
+      "type": "number",
+      "label": "Focus minutes",
+      "default": 25,
+      "min": 1,
+      "max": 180
+    },
+    "breakMinutes": {
+      "type": "number",
+      "label": "Break minutes",
+      "default": 5,
+      "min": 1,
+      "max": 60
+    },
+    "autoStart": {
+      "type": "boolean",
+      "label": "Start the next phase on its own",
+      "default": false
+    }
+  }
+}

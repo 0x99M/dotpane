@@ -1,0 +1,26 @@
+{
+  "order": 1603,
+  "plan": "max",
+  "extends": "qr-code",
+  "summary": "QR codes for links, Wi-Fi and contacts, with colours, sizes, four error levels and a saved list.",
+  "tags": ["qr-code", "tools", "wi-fi", "vcard", "developer", "links"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Fill in.",
+      "text": "Pick Text, Wi-Fi or Contact. Wi-Fi builds the WIFI: string phones join a network from; Contact builds a vCard 3.0 card. Special characters are escaped."
+    },
+    {
+      "head": "Style.",
+      "text": "Choose the error correction level (L, M, Q or H), the colours, the margin and the export size. The pane warns when the colours are too close or inverted."
+    },
+    {
+      "head": "Encode.",
+      "text": "The encoder runs in the pane: byte mode, Reed–Solomon error correction, the smallest version that fits and the best of eight masks."
+    },
+    {
+      "head": "Keep.",
+      "text": "Copy the SVG or the encoded text, and save codes to a list in dash.storage. A Wi-Fi password is stored only when you save that code."
+    }
+  ]
+}

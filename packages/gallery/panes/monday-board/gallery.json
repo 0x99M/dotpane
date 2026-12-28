@@ -1,0 +1,21 @@
+{
+  "order": 1504,
+  "plan": "pro",
+  "summary": "A monday.com board's items grouped by status, with a bar of how the work splits.",
+  "tags": ["monday", "boards", "tasks", "productivity", "project-management"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one GraphQL call to monday.com reads the board's items and their status, with your API token as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "Items are grouped under each status label in the board's own colours, with the done statuses last."
+    },
+    {
+      "head": "Glance.",
+      "text": "A thin bar across the top shows how many items sit in each status. With no board set, the pane lists your boards and their IDs."
+    }
+  ]
+}

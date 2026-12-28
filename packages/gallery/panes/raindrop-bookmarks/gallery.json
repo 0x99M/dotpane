@@ -1,0 +1,21 @@
+{
+  "order": 1510,
+  "plan": "pro",
+  "summary": "The newest bookmarks in a Raindrop.io collection, with site, address and tags.",
+  "tags": ["raindrop", "bookmarks", "reading", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Raindrop.io's REST API for the newest bookmarks in the collection in its settings, with your test token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each bookmark shows its title, site, how long ago you saved it and up to four tags. Favourites get a lime dot."
+    },
+    {
+      "head": "Copy.",
+      "text": "Links can't open from inside a pane, so the address is shown as text: one click selects all of it for copying."
+    }
+  ]
+}

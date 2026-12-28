@@ -1,0 +1,404 @@
+{
+  "responses": [
+    {
+      "match": ["/users/sean/watching"],
+      "status": 204,
+      "text": ""
+    },
+    {
+      "match": ["/users/sean/history", "page=1"],
+      "headers": {
+        "x-pagination-page": "1",
+        "x-pagination-limit": "100",
+        "x-pagination-page-count": "1",
+        "x-pagination-item-count": "12"
+      },
+      "json": [
+        {
+          "id": 1982347,
+          "watched_at": "__AGO_5h__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 4,
+            "title": "Practice Date",
+            "ids": {
+              "trakt": 1347,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Parks and Recreation",
+            "year": 2009,
+            "ids": {
+              "trakt": 4,
+              "slug": "parks-and-recreation",
+              "tvdb": 84912,
+              "imdb": "tt1266020",
+              "tmdb": 8592
+            }
+          }
+        },
+        {
+          "id": 1982348,
+          "watched_at": "__AGO_1d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 3,
+            "title": "Beauty Pageant",
+            "ids": {
+              "trakt": 1348,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Parks and Recreation",
+            "year": 2009,
+            "ids": {
+              "trakt": 4,
+              "slug": "parks-and-recreation",
+              "tvdb": 84912,
+              "imdb": "tt1266020",
+              "tmdb": 8592
+            }
+          }
+        },
+        {
+          "id": 1982349,
+          "watched_at": "__AGO_2d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 9,
+            "title": "Sweet Vitriol",
+            "ids": {
+              "trakt": 1349,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Severance",
+            "year": 2022,
+            "ids": {
+              "trakt": 154997,
+              "slug": "severance",
+              "tvdb": 371980,
+              "imdb": "tt11280740",
+              "tmdb": 95396
+            }
+          }
+        },
+        {
+          "id": 1982356,
+          "watched_at": "__AGO_3d__",
+          "action": "watch",
+          "type": "movie",
+          "movie": {
+            "title": "The Dark Knight",
+            "year": 2008,
+            "ids": {
+              "trakt": 4,
+              "slug": "the-dark-knight-2008",
+              "imdb": "tt0468569",
+              "tmdb": 155
+            }
+          }
+        },
+        {
+          "id": 1982350,
+          "watched_at": "__AGO_9d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 1,
+            "number": 2,
+            "title": "Cat's in the Bag...",
+            "ids": {
+              "trakt": 1350,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Breaking Bad",
+            "year": 2008,
+            "ids": {
+              "trakt": 1,
+              "slug": "breaking-bad",
+              "tvdb": 81189,
+              "imdb": "tt0903747",
+              "tmdb": 1396
+            }
+          }
+        },
+        {
+          "id": 1982351,
+          "watched_at": "__AGO_10d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 1,
+            "number": 1,
+            "title": "Pilot",
+            "ids": {
+              "trakt": 1351,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Breaking Bad",
+            "year": 2008,
+            "ids": {
+              "trakt": 1,
+              "slug": "breaking-bad",
+              "tvdb": 81189,
+              "imdb": "tt0903747",
+              "tmdb": 1396
+            }
+          }
+        },
+        {
+          "id": 1982352,
+          "watched_at": "__AGO_16d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 8,
+            "title": "Sweet Vitriol",
+            "ids": {
+              "trakt": 1352,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Severance",
+            "year": 2022,
+            "ids": {
+              "trakt": 154997,
+              "slug": "severance",
+              "tvdb": 371980,
+              "imdb": "tt11280740",
+              "tmdb": 95396
+            }
+          }
+        },
+        {
+          "id": 1982357,
+          "watched_at": "__AGO_19d__",
+          "action": "watch",
+          "type": "movie",
+          "movie": {
+            "title": "TRON: Legacy",
+            "year": 2010,
+            "ids": {
+              "trakt": 1,
+              "slug": "tron-legacy-2010",
+              "imdb": "tt1104001",
+              "tmdb": 20526
+            }
+          }
+        },
+        {
+          "id": 1982353,
+          "watched_at": "__AGO_23d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 1,
+            "title": "Pawnee Zoo",
+            "ids": {
+              "trakt": 1353,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Parks and Recreation",
+            "year": 2009,
+            "ids": {
+              "trakt": 4,
+              "slug": "parks-and-recreation",
+              "tvdb": 84912,
+              "imdb": "tt1266020",
+              "tmdb": 8592
+            }
+          }
+        },
+        {
+          "id": 1982354,
+          "watched_at": "__AGO_40d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 7,
+            "title": "Chikhai Bardo",
+            "ids": {
+              "trakt": 1354,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Severance",
+            "year": 2022,
+            "ids": {
+              "trakt": 154997,
+              "slug": "severance",
+              "tvdb": 371980,
+              "imdb": "tt11280740",
+              "tmdb": 95396
+            }
+          }
+        },
+        {
+          "id": 1982358,
+          "watched_at": "__AGO_47d__",
+          "action": "watch",
+          "type": "movie",
+          "movie": {
+            "title": "Thor: The Dark World",
+            "year": 2013,
+            "ids": {
+              "trakt": 10,
+              "slug": "thor-the-dark-world-2013",
+              "imdb": "tt1981115",
+              "tmdb": 76338
+            }
+          }
+        },
+        {
+          "id": 1982355,
+          "watched_at": "__AGO_61d__",
+          "action": "scrobble",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 6,
+            "title": "Attila",
+            "ids": {
+              "trakt": 1355,
+              "tvdb": null,
+              "imdb": null,
+              "tmdb": null
+            }
+          },
+          "show": {
+            "title": "Severance",
+            "year": 2022,
+            "ids": {
+              "trakt": 154997,
+              "slug": "severance",
+              "tvdb": 371980,
+              "imdb": "tt11280740",
+              "tmdb": 95396
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": ["/users/sean/stats"],
+      "json": {
+        "movies": {
+          "plays": 155,
+          "watched": 114,
+          "minutes": 15650,
+          "collected": 933,
+          "ratings": 256,
+          "comments": 28
+        },
+        "shows": {
+          "watched": 16,
+          "collected": 7,
+          "ratings": 63,
+          "comments": 20
+        },
+        "seasons": {
+          "ratings": 6,
+          "comments": 1
+        },
+        "episodes": {
+          "plays": 552,
+          "watched": 534,
+          "minutes": 17330,
+          "collected": 117,
+          "ratings": 64,
+          "comments": 14
+        },
+        "network": {
+          "friends": 1,
+          "followers": 4,
+          "following": 11
+        },
+        "ratings": {
+          "total": 389,
+          "distribution": {
+            "1": 18,
+            "2": 1,
+            "3": 4,
+            "4": 1,
+            "5": 10,
+            "6": 9,
+            "7": 37,
+            "8": 37,
+            "9": 57,
+            "10": 215
+          }
+        }
+      }
+    },
+    {
+      "match": ["/shows/severance/next_episode"],
+      "json": {
+        "season": 3,
+        "number": 1,
+        "title": "TBA",
+        "ids": {
+          "trakt": 2279059,
+          "tvdb": 5773656,
+          "imdb": null,
+          "tmdb": null
+        },
+        "number_abs": null,
+        "overview": null,
+        "rating": 0,
+        "votes": 0,
+        "comment_count": 0,
+        "first_aired": "__IN_4d__",
+        "updated_at": "__AGO_2d__",
+        "available_translations": [],
+        "runtime": 55
+      }
+    },
+    {
+      "match": ["/shows/parks-and-recreation/next_episode"],
+      "status": 204,
+      "text": ""
+    },
+    {
+      "match": ["/shows/breaking-bad/next_episode"],
+      "status": 204,
+      "text": ""
+    }
+  ]
+}

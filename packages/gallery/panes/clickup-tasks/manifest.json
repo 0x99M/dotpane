@@ -1,0 +1,20 @@
+{
+  "name": "ClickUp tasks",
+  "description": "The open ClickUp tasks assigned to you, the soonest due first, with their status and list.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: your first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CLICKUP_TOKEN": {
+      "label": "ClickUp personal API token (pk_…)",
+      "hosts": ["api.clickup.com"],
+      "required": true
+    }
+  },
+  "network": ["api.clickup.com"]
+}

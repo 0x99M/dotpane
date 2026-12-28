@@ -1,0 +1,21 @@
+{
+  "order": 3216,
+  "plan": "pro",
+  "summary": "Check whether a version satisfies an npm-style semver range, and see what the range really means.",
+  "tags": ["semver", "developer", "tools", "npm", "versions"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Enter a version like 1.4.2 and a range like ^1.2.0, ~1.2, 1.x, 1.2.3 - 2.0 or >=1.0.0 <2.0.0 || 3.x."
+    },
+    {
+      "head": "See it spelled out.",
+      "text": "The range is turned into the plain comparators npm uses, so ^0.2.3 shows as >=0.2.3 <0.3.0-0."
+    },
+    {
+      "head": "Know why.",
+      "text": "A yes says which bounds it meets; a no names the bound it misses, or the prerelease rule. Your last pair is kept in dash.storage."
+    }
+  ]
+}

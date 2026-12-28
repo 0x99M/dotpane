@@ -1,0 +1,71 @@
+<div class="pane">
+  <header>
+    <div class="quick" role="group" aria-label="Log now">
+      <button type="button" data-feed="L">Left</button>
+      <button type="button" data-feed="R">Right</button>
+      <span class="bottle">
+        <input id="amount" type="number" min="1" max="999" aria-label="Bottle amount" />
+        <button type="button" data-feed="bottle">Bottle</button>
+      </span>
+      <button type="button" id="sleep" class="go">Asleep</button>
+      <button type="button" data-nappy="wet">Wet</button>
+      <button type="button" data-nappy="dirty">Dirty</button>
+      <button type="button" data-nappy="both">Both</button>
+    </div>
+    <span id="status"></span>
+  </header>
+  <nav>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="day" aria-pressed="true">Timeline</button>
+      <button type="button" data-view="totals" aria-pressed="false">Totals</button>
+      <button type="button" data-view="log" aria-pressed="false">Log</button>
+    </div>
+    <a id="csv" download="baby-log.csv" href="data:text/csv;charset=utf-8,">Export CSV</a>
+  </nav>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add an entry</h2>
+        <label for="kind">What</label>
+        <select id="kind">
+          <option value="feed">Feed</option>
+          <option value="sleep">Sleep</option>
+          <option value="nappy">Nappy</option>
+        </select>
+        <label for="start" id="startlabel">Time</label>
+        <input id="start" type="datetime-local" required />
+        <div id="feedf" class="two">
+          <div>
+            <label for="side">Side</label>
+            <select id="side">
+              <option value="L">Left</option>
+              <option value="R">Right</option>
+              <option value="bottle">Bottle</option>
+            </select>
+          </div>
+          <div>
+            <label for="ml" id="mllabel">Amount</label>
+            <input id="ml" type="number" min="0" max="999" />
+          </div>
+        </div>
+        <div id="sleepf">
+          <label for="end">Woke up (blank while asleep)</label>
+          <input id="end" type="datetime-local" />
+        </div>
+        <div id="nappyf" class="checks">
+          <label><input id="wet" type="checkbox" checked /> Wet</label>
+          <label><input id="dirty" type="checkbox" /> Dirty</label>
+        </div>
+        <label for="note">Note</label>
+        <input id="note" maxlength="60" />
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+        <p id="ferr" class="err" role="alert"></p>
+      </form>
+    </aside>
+  </div>
+</div>

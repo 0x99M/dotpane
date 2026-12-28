@@ -1,0 +1,18 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Paper lists">
+      <button type="button" role="tab" id="tab-new" aria-selected="true">Newest</button>
+      <button type="button" role="tab" id="tab-saved" aria-selected="false">Saved</button>
+    </div>
+    <label class="filter">
+      <span class="sr">Filter by keywords</span>
+      <input id="filter" type="search" placeholder="Filter: keywords…" maxlength="120" />
+    </label>
+  </header>
+  <div role="group" id="cats" class="cats" aria-label="Categories"></div>
+  <ol id="list"></ol>
+  <footer>
+    <span id="summary"></span>
+    <span id="status">Loading…</span>
+  </footer>
+</div>

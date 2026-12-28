@@ -1,0 +1,33 @@
+{
+  "name": "Tournament desk",
+  "description": "Run several tournaments at once: single elimination with an optional third-place match, double elimination with a losers bracket and grand final, or round robin with a match schedule, scores and a standings table. Final placings for every format.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "entrants": {
+      "type": "string[]",
+      "label": "Entrants for the first tournament, best seed first",
+      "default": ["Lions", "Tigers", "Bears", "Wolves", "Hawks", "Eagles", "Sharks", "Bulls"]
+    },
+    "format": {
+      "type": "select",
+      "label": "Format for the first tournament",
+      "options": ["Single elimination", "Double elimination", "Round robin"],
+      "default": "Double elimination"
+    },
+    "winPoints": {
+      "type": "number",
+      "label": "Round robin: points for a win",
+      "default": 3,
+      "min": 0,
+      "max": 10
+    },
+    "drawPoints": {
+      "type": "number",
+      "label": "Round robin: points for a draw",
+      "default": 1,
+      "min": 0,
+      "max": 10
+    }
+  },
+  "network": []
+}

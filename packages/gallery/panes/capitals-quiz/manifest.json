@@ -1,0 +1,21 @@
+{
+  "name": "Capitals quiz",
+  "description": "Name the capital: a country appears, you pick its capital city from four, with the wrong choices taken from the same continent. Choose a continent or the whole world, and keep your score in the pane. All 193 UN members are built in; works offline.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "continent": {
+      "type": "select",
+      "label": "Countries from",
+      "options": [
+        "The whole world",
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "default": "The whole world"
+    }
+  }
+}

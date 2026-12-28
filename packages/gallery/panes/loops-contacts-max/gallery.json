@@ -1,0 +1,22 @@
+{
+  "order": 3611,
+  "plan": "max",
+  "extends": "loops-contacts",
+  "summary": "Manage Loops contacts from the canvas: look up, subscribe, change lists, add new ones, and see campaign results.",
+  "tags": ["loops", "email", "contacts", "audience", "campaigns", "lists"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Loops for your mailing lists, your latest campaigns with metrics for the five newest sent ones, and each watched contact, using your API key as a placeholder."
+    },
+    {
+      "head": "Manage.",
+      "text": "Look up any email. Subscribe or unsubscribe a contact and tap a list to add or remove them; unsubscribing and removing ask for a second click. Add creates a new contact."
+    },
+    {
+      "head": "Measure.",
+      "text": "Campaigns lists your latest campaigns with sends, open and click rates, bounces and unsubscribes; the tiles sum the five newest sent ones."
+    }
+  ]
+}

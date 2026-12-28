@@ -1,0 +1,311 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+section {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+section[hidden] {
+  display: none;
+}
+
+.lobby {
+  overflow: auto;
+}
+
+.muted {
+  color: var(--dash-muted, #555d6a);
+}
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+}
+
+select {
+  min-height: 30px;
+  padding: 0 6px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+}
+
+button {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.start,
+.enter {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.start {
+  margin-left: auto;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #3f5800;
+  outline-offset: 2px;
+}
+
+.result {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.result[hidden] {
+  display: none;
+}
+
+.result-head {
+  margin: 0 0 4px;
+  font-weight: 800;
+}
+
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.words li {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.words li.missed {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px rgba(26, 28, 31, 0.3);
+  text-decoration: line-through;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 6px;
+  margin: 0;
+}
+
+.stats div {
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.stats dt {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.stats dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+}
+
+.chart svg {
+  width: 100%;
+  height: 56px;
+}
+
+.chart rect {
+  fill: #1a1c1f;
+}
+
+.chart rect.top {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+  stroke-width: 1;
+}
+
+.chart figcaption {
+  font-size: 12px;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  color: var(--dash-muted, #555d6a);
+}
+
+.hud b {
+  color: var(--dash-text, #17191c);
+  font-variant-numeric: tabular-nums;
+}
+
+.clock {
+  min-width: 42px;
+  font-size: 18px;
+}
+
+.clock.low {
+  color: #a3261c;
+}
+
+.meter {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  overflow: hidden;
+}
+
+.meter i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: #c9f24d;
+}
+
+.tiles {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--dash-bg, #f1f3f5);
+  overflow: auto;
+}
+
+.tile {
+  width: 40px;
+  height: 44px;
+  padding: 0;
+  background: #c9f24d;
+  color: #1a1c1f;
+  box-shadow: inset 0 -3px 0 rgba(26, 28, 31, 0.18);
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.tile.used {
+  background: var(--dash-surface, #fff);
+  color: var(--dash-muted, #555d6a);
+  box-shadow: inset 0 0 0 1px var(--dash-border, #d5d9df);
+}
+
+.tiles.solved .tile {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  box-shadow: none;
+}
+
+.form {
+  display: flex;
+  gap: 6px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  min-height: 34px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 8px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+input::placeholder {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.status {
+  margin: 0;
+  min-height: 1.4em;
+  color: var(--dash-muted, #555d6a);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status.good {
+  color: #3f5800;
+  font-weight: 800;
+}
+
+.status.bad {
+  color: #a3261c;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 0 8px;
+}

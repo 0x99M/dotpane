@@ -1,0 +1,21 @@
+{
+  "order": 710,
+  "plan": "pro",
+  "summary": "Your incomplete Asana tasks, the soonest due first, with their projects.",
+  "tags": ["asana", "tasks", "productivity", "todo"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The first time, the pane asks Asana's API for your workspaces and keeps the one named in settings, or your first."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks for the tasks assigned to you that are not complete, with your personal access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Tasks are sorted by due date with their projects: late ones in red, today's on lime, undated ones last."
+    }
+  ]
+}

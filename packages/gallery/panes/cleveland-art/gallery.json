@@ -1,0 +1,21 @@
+{
+  "order": 4712,
+  "plan": "pro",
+  "summary": "A Cleveland Museum of Art highlight each day, with a short fact about it.",
+  "tags": ["art", "museum", "cleveland", "culture", "daily"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Once a day the pane asks the Cleveland Museum of Art's keyless Open Access API for five open-access highlights at a place picked by the date."
+    },
+    {
+      "head": "Keep.",
+      "text": "It prefers one with a \"did you know\" fact and keeps the pick in the pane's storage until tomorrow, so the hourly check rarely calls out."
+    },
+    {
+      "head": "Show.",
+      "text": "The picture with its title, artist, date and fact, the gallery where it hangs when it is on view, and a link to its page."
+    }
+  ]
+}

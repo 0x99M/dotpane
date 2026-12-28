@@ -1,0 +1,34 @@
+{
+  "name": "Interval timer",
+  "description": "Rounds of work and rest with a big countdown: a 5-second get-ready, then work and rest for as many rounds as you set, with start, pause, skip and reset, and short beeps at each change.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "work": {
+      "type": "number",
+      "label": "Work seconds",
+      "default": 40,
+      "min": 5,
+      "max": 3600
+    },
+    "rest": {
+      "type": "number",
+      "label": "Rest seconds",
+      "default": 20,
+      "min": 0,
+      "max": 3600
+    },
+    "rounds": {
+      "type": "number",
+      "label": "Rounds",
+      "default": 8,
+      "min": 1,
+      "max": 50
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Beep at each change",
+      "default": true
+    }
+  },
+  "network": []
+}

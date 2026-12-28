@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <strong>New Relic health</strong>
+    <span id="summary"></span>
+  </header>
+  <div role="group" id="counts" class="counts" aria-label="Open issues by priority"></div>
+  <div class="chartbox">
+    <div class="cap"><span id="chart-title"></span><span id="chart-stats"></span></div>
+    <svg id="chart" class="chart" viewBox="0 0 300 64" preserveAspectRatio="none" role="img">
+      <title>NRQL time series</title>
+    </svg>
+  </div>
+  <div class="tabs" role="tablist">
+    <button id="issues-tab" type="button" role="tab" data-tab="issues" aria-selected="true">
+      Issues
+    </button>
+    <button id="entities-tab" type="button" role="tab" data-tab="entities" aria-selected="false">
+      Entities
+    </button>
+  </div>
+  <ul id="list" class="list" data-dash-private role="tabpanel"></ul>
+  <p id="note" class="note" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

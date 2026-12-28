@@ -1,0 +1,22 @@
+{
+  "order": 2019,
+  "plan": "max",
+  "extends": "unsplash-photo",
+  "summary": "A rotating Unsplash gallery from a topic or collection, with credits, thumbnails and downloads.",
+  "tags": ["unsplash", "photos", "images", "slideshow", "wallpaper"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane makes one call with your Access Key as a placeholder: 12 random photos on your topic, or the latest 24 of a collection."
+    },
+    {
+      "head": "Rotate.",
+      "text": "The photos change every few seconds without more calls. Pause, step through them, or pick one from the thumbnails; each is credited to its photographer with links."
+    },
+    {
+      "head": "Use.",
+      "text": "Download opens the full-size file; Download and Keep on screen tell Unsplash's download endpoint, so the photographer gets the count, as Unsplash requires."
+    }
+  ]
+}

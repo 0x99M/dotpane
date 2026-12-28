@@ -1,0 +1,187 @@
+{
+  "props": { "country": "FR" },
+  "responses": [
+    {
+      "match": ["api.worldbank.org/v2/country?format=json"],
+      "json": [
+        { "page": 1, "pages": 1, "per_page": "400", "total": 9 },
+        [
+          {
+            "id": "AFE",
+            "iso2Code": "ZH",
+            "name": "Africa Eastern and Southern",
+            "region": { "id": "NA", "iso2code": "NA", "value": "Aggregates" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "NA", "iso2code": "NA", "value": "Aggregates" },
+            "lendingType": { "id": "", "iso2code": "", "value": "Aggregates" },
+            "capitalCity": "",
+            "longitude": "",
+            "latitude": ""
+          },
+          {
+            "id": "BRA",
+            "iso2Code": "BR",
+            "name": "Brazil",
+            "region": { "id": "LCN", "iso2code": "ZJ", "value": "Latin America & Caribbean " },
+            "adminregion": {
+              "id": "LAC",
+              "iso2code": "XJ",
+              "value": "Latin America & Caribbean (excluding high income)"
+            },
+            "incomeLevel": { "id": "UMC", "iso2code": "XT", "value": "Upper middle income" },
+            "lendingType": { "id": "IBD", "iso2code": "XF", "value": "IBRD" },
+            "capitalCity": "Brasilia",
+            "longitude": "-47.9292",
+            "latitude": "-15.7801"
+          },
+          {
+            "id": "CAN",
+            "iso2Code": "CA",
+            "name": "Canada",
+            "region": { "id": "NAC", "iso2code": "XU", "value": "North America" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "HIC", "iso2code": "XD", "value": "High income" },
+            "lendingType": { "id": "LNX", "iso2code": "XX", "value": "Not classified" },
+            "capitalCity": "Ottawa",
+            "longitude": "-75.6919",
+            "latitude": "45.4215"
+          },
+          {
+            "id": "DEU",
+            "iso2Code": "DE",
+            "name": "Germany",
+            "region": { "id": "ECS", "iso2code": "Z7", "value": "Europe & Central Asia" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "HIC", "iso2code": "XD", "value": "High income" },
+            "lendingType": { "id": "LNX", "iso2code": "XX", "value": "Not classified" },
+            "capitalCity": "Berlin",
+            "longitude": "13.4115",
+            "latitude": "52.5235"
+          },
+          {
+            "id": "FRA",
+            "iso2Code": "FR",
+            "name": "France",
+            "region": { "id": "ECS", "iso2code": "Z7", "value": "Europe & Central Asia" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "HIC", "iso2code": "XD", "value": "High income" },
+            "lendingType": { "id": "LNX", "iso2code": "XX", "value": "Not classified" },
+            "capitalCity": "Paris",
+            "longitude": "2.35097",
+            "latitude": "48.8566"
+          },
+          {
+            "id": "JPN",
+            "iso2Code": "JP",
+            "name": "Japan",
+            "region": { "id": "EAS", "iso2code": "Z4", "value": "East Asia & Pacific" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "HIC", "iso2code": "XD", "value": "High income" },
+            "lendingType": { "id": "LNX", "iso2code": "XX", "value": "Not classified" },
+            "capitalCity": "Tokyo",
+            "longitude": "139.77",
+            "latitude": "35.67"
+          },
+          {
+            "id": "KEN",
+            "iso2Code": "KE",
+            "name": "Kenya",
+            "region": { "id": "SSF", "iso2code": "ZG", "value": "Sub-Saharan Africa " },
+            "adminregion": {
+              "id": "SSA",
+              "iso2code": "ZF",
+              "value": "Sub-Saharan Africa (excluding high income)"
+            },
+            "incomeLevel": { "id": "LMC", "iso2code": "XN", "value": "Lower middle income" },
+            "lendingType": { "id": "IDB", "iso2code": "XH", "value": "Blend" },
+            "capitalCity": "Nairobi",
+            "longitude": "36.8126",
+            "latitude": "-1.27975"
+          },
+          {
+            "id": "NZL",
+            "iso2Code": "NZ",
+            "name": "New Zealand",
+            "region": { "id": "EAS", "iso2code": "Z4", "value": "East Asia & Pacific" },
+            "adminregion": { "id": "", "iso2code": "", "value": "" },
+            "incomeLevel": { "id": "HIC", "iso2code": "XD", "value": "High income" },
+            "lendingType": { "id": "LNX", "iso2code": "XX", "value": "Not classified" },
+            "capitalCity": "Wellington",
+            "longitude": "174.776",
+            "latitude": "-41.2865"
+          },
+          {
+            "id": "PER",
+            "iso2Code": "PE",
+            "name": "Peru",
+            "region": { "id": "LCN", "iso2code": "ZJ", "value": "Latin America & Caribbean " },
+            "adminregion": {
+              "id": "LAC",
+              "iso2code": "XJ",
+              "value": "Latin America & Caribbean (excluding high income)"
+            },
+            "incomeLevel": { "id": "UMC", "iso2code": "XT", "value": "Upper middle income" },
+            "lendingType": { "id": "IBD", "iso2code": "XF", "value": "IBRD" },
+            "capitalCity": "Lima",
+            "longitude": "-77.0465",
+            "latitude": "-12.0931"
+          }
+        ]
+      ]
+    },
+    {
+      "match": ["api.worldbank.org/v2/country/FR/indicator/SP.POP.TOTL"],
+      "json": [
+        {
+          "page": 1,
+          "pages": 1,
+          "per_page": 50,
+          "total": 4,
+          "sourceid": null,
+          "lastupdated": "2026-11-11"
+        },
+        [
+          {
+            "indicator": { "id": "SP.POP.TOTL", "value": "Population, total" },
+            "country": { "id": "FR", "value": "France" },
+            "countryiso3code": "FRA",
+            "date": "2025",
+            "value": 68720337,
+            "obs_status": "",
+            "decimal": 0
+          },
+          {
+            "indicator": { "id": "AG.LND.TOTL.K2", "value": "Land area (sq. km)" },
+            "country": { "id": "FR", "value": "France" },
+            "countryiso3code": "FRA",
+            "date": "2024",
+            "value": 538950,
+            "obs_status": "",
+            "decimal": 1
+          },
+          {
+            "indicator": { "id": "NY.GDP.PCAP.CD", "value": "GDP per capita (current US$)" },
+            "country": { "id": "FR", "value": "France" },
+            "countryiso3code": "FRA",
+            "date": "2025",
+            "value": 48985.7307807924,
+            "obs_status": "",
+            "decimal": 1
+          },
+          {
+            "indicator": {
+              "id": "SP.DYN.LE00.IN",
+              "value": "Life expectancy at birth, total (years)"
+            },
+            "country": { "id": "FR", "value": "France" },
+            "countryiso3code": "FRA",
+            "date": "2024",
+            "value": 82.9804878048781,
+            "obs_status": "",
+            "decimal": 0
+          }
+        ]
+      ]
+    }
+  ]
+}

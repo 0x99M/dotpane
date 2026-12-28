@@ -1,0 +1,21 @@
+{
+  "order": 1208,
+  "plan": "pro",
+  "summary": "The latest Buildkite builds of a pipeline or your whole organization, with state and time.",
+  "tags": ["buildkite", "devops", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "With no organization set, the pane asks Buildkite once which organizations your token belongs to and uses the first."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks for the 15 newest builds of the pipeline in its settings, or of every pipeline, without their jobs to keep the answer small."
+    },
+    {
+      "head": "Mark.",
+      "text": "Each build gets a mark (passed, failed, running, blocked or cancelled) with its branch, commit message, who started it and how long it ran."
+    }
+  ]
+}

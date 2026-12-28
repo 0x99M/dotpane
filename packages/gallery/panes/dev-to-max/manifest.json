@@ -1,0 +1,25 @@
+{
+  "name": "DEV reading list",
+  "description": "DEV (dev.to) articles for several tags and the week's top posts, with reactions, reading time, read marks and a saved list.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "tags": {
+      "type": "string[]",
+      "label": "Tags, one per tab (up to 6)",
+      "default": ["javascript", "webdev", "rust"]
+    },
+    "topTag": {
+      "type": "string",
+      "label": "Tag for Top this week (empty for all of DEV)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "DEV_API_KEY": {
+      "label": "DEV API key from dev.to/settings/extensions",
+      "hosts": ["dev.to"],
+      "required": true
+    }
+  },
+  "network": ["dev.to"]
+}

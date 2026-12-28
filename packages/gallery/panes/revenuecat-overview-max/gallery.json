@@ -1,0 +1,22 @@
+{
+  "order": 1411,
+  "plan": "max",
+  "extends": "revenuecat-overview",
+  "summary": "Up to three RevenueCat projects with totals, trials and a 30-day to 12-month chart of MRR or revenue.",
+  "tags": ["revenuecat", "subscriptions", "mrr", "mobile", "revenue", "trials"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks RevenueCat for each project's overview metrics. RevenueCat keys belong to one project, so each project has its own key slot."
+    },
+    {
+      "head": "Add up.",
+      "text": "MRR, active subscriptions, active trials and 28-day revenue are shown per project and added up, all in the currency you pick."
+    },
+    {
+      "head": "Chart.",
+      "text": "One more call reads a RevenueCat chart for the project you select: MRR, revenue, subscriptions or trials, by day or by month. The newest, still open period is the lime one."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "responses": [
+    {
+      "match": ["api.rollbar.com/api/1/items/", "status=active"],
+      "json": {
+        "err": 0,
+        "result": {
+          "page": 1,
+          "total_count": 5,
+          "items": [
+            {
+              "project_id": 482913,
+              "framework": "node",
+              "platform": "node",
+              "unique_occurrences": null,
+              "public_item_id": null,
+              "integrations_data": null,
+              "level_lock": 0,
+              "title_lock": 0,
+              "group_status": 1,
+              "controlling_id": 0,
+              "last_modified_by": 0,
+              "assigned_user_id": null,
+              "assigned_team_id": null,
+              "group_item_id": null,
+              "resolved_in_version": null,
+              "last_resolved_timestamp": null,
+              "id": 1203948811,
+              "counter": 412,
+              "title": "TypeError: Cannot read properties of null (reading 'price')",
+              "level": "error",
+              "status": "active",
+              "environment": "production",
+              "total_occurrences": 1840,
+              "first_occurrence_timestamp": 1794664800,
+              "first_occurrence_id": 12039488111,
+              "last_occurrence_timestamp": 1794923905,
+              "last_occurrence_id": 12039488119,
+              "last_activated_timestamp": 1794664800,
+              "activating_occurrence_id": 12039488111
+            },
+            {
+              "project_id": 482913,
+              "framework": "node",
+              "platform": "node",
+              "unique_occurrences": null,
+              "public_item_id": null,
+              "integrations_data": null,
+              "level_lock": 0,
+              "title_lock": 0,
+              "group_status": 1,
+              "controlling_id": 0,
+              "last_modified_by": 0,
+              "assigned_user_id": null,
+              "assigned_team_id": null,
+              "group_item_id": null,
+              "resolved_in_version": null,
+              "last_resolved_timestamp": null,
+              "id": 1203948802,
+              "counter": 409,
+              "title": "ConnectionRefusedError: connect ECONNREFUSED 10.0.4.12:6379",
+              "level": "critical",
+              "status": "active",
+              "environment": "production",
+              "total_occurrences": 312,
+              "first_occurrence_timestamp": 1794830400,
+              "first_occurrence_id": 12039488021,
+              "last_occurrence_timestamp": 1794923580,
+              "last_occurrence_id": 12039488029,
+              "last_activated_timestamp": 1794830400,
+              "activating_occurrence_id": 12039488021
+            },
+            {
+              "project_id": 482913,
+              "framework": "node",
+              "platform": "node",
+              "unique_occurrences": null,
+              "public_item_id": null,
+              "integrations_data": null,
+              "level_lock": 0,
+              "title_lock": 0,
+              "group_status": 1,
+              "controlling_id": 0,
+              "last_modified_by": 0,
+              "assigned_user_id": null,
+              "assigned_team_id": null,
+              "group_item_id": null,
+              "resolved_in_version": null,
+              "last_resolved_timestamp": null,
+              "id": 1203947390,
+              "counter": 398,
+              "title": "Stripe webhook signature mismatch",
+              "level": "warning",
+              "status": "active",
+              "environment": "production",
+              "total_occurrences": 77,
+              "first_occurrence_timestamp": 1794405600,
+              "first_occurrence_id": 12039473901,
+              "last_occurrence_timestamp": 1794920600,
+              "last_occurrence_id": 12039473909,
+              "last_activated_timestamp": 1794405600,
+              "activating_occurrence_id": 12039473901
+            },
+            {
+              "project_id": 482913,
+              "framework": "browser-js",
+              "platform": "browser",
+              "unique_occurrences": null,
+              "public_item_id": null,
+              "integrations_data": null,
+              "level_lock": 0,
+              "title_lock": 0,
+              "group_status": 1,
+              "controlling_id": 0,
+              "last_modified_by": 0,
+              "assigned_user_id": null,
+              "assigned_team_id": null,
+              "group_item_id": null,
+              "resolved_in_version": null,
+              "last_resolved_timestamp": null,
+              "id": 1203946001,
+              "counter": 377,
+              "title": "ChunkLoadError: Loading chunk 812 failed.",
+              "level": "error",
+              "status": "active",
+              "environment": "production",
+              "total_occurrences": 2915,
+              "first_occurrence_timestamp": 1793714400,
+              "first_occurrence_id": 12039460011,
+              "last_occurrence_timestamp": 1794916800,
+              "last_occurrence_id": 12039460019,
+              "last_activated_timestamp": 1793714400,
+              "activating_occurrence_id": 12039460011
+            },
+            {
+              "project_id": 482913,
+              "framework": "node",
+              "platform": "node",
+              "unique_occurrences": null,
+              "public_item_id": null,
+              "integrations_data": null,
+              "level_lock": 0,
+              "title_lock": 0,
+              "group_status": 1,
+              "controlling_id": 0,
+              "last_modified_by": 0,
+              "assigned_user_id": null,
+              "assigned_team_id": null,
+              "group_item_id": null,
+              "resolved_in_version": null,
+              "last_resolved_timestamp": null,
+              "id": 1203944126,
+              "counter": 351,
+              "title": "Slow query: SELECT * FROM orders WHERE customer_id = ?",
+              "level": "warning",
+              "status": "active",
+              "environment": "staging",
+              "total_occurrences": 64,
+              "first_occurrence_timestamp": 1793109600,
+              "first_occurrence_id": 12039441261,
+              "last_occurrence_timestamp": 1794837600,
+              "last_occurrence_id": 12039441269,
+              "last_activated_timestamp": 1793109600,
+              "activating_occurrence_id": 12039441261
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["api.rollbar.com/api/1/reports/top_active_items"],
+      "json": {
+        "err": 0,
+        "result": [
+          {
+            "item": {
+              "id": 1203948811,
+              "counter": 412,
+              "environment": "production",
+              "framework": 4,
+              "last_occurrence_timestamp": 1794923905,
+              "level": 40,
+              "occurrences": 1840,
+              "project_id": 482913,
+              "title": "TypeError: Cannot read properties of null (reading 'price')",
+              "unique_occurrences": null
+            },
+            "counts": [
+              12, 10, 7, 3, 0, 1, 0, 0, 0, 0, 0, 0, 4, 9, 14, 22, 18, 25, 31, 27, 20, 8, 5, 6
+            ]
+          },
+          {
+            "item": {
+              "id": 1203948802,
+              "counter": 409,
+              "environment": "production",
+              "framework": 4,
+              "last_occurrence_timestamp": 1794923580,
+              "level": 50,
+              "occurrences": 312,
+              "project_id": 482913,
+              "title": "ConnectionRefusedError: connect ECONNREFUSED 10.0.4.12:6379",
+              "unique_occurrences": null
+            },
+            "counts": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 88, 141, 64]
+          },
+          {
+            "item": {
+              "id": 1203947390,
+              "counter": 398,
+              "environment": "production",
+              "framework": 4,
+              "last_occurrence_timestamp": 1794920600,
+              "level": 30,
+              "occurrences": 77,
+              "project_id": 482913,
+              "title": "Stripe webhook signature mismatch",
+              "unique_occurrences": null
+            },
+            "counts": [1, 0, 2, 1, 0, 0, 3, 2, 1, 0, 0, 1, 2, 0, 1, 1, 0, 2, 1, 0, 0, 1, 0, 0]
+          },
+          {
+            "item": {
+              "id": 1203946001,
+              "counter": 377,
+              "environment": "production",
+              "framework": 7,
+              "last_occurrence_timestamp": 1794916800,
+              "level": 40,
+              "occurrences": 2915,
+              "project_id": 482913,
+              "title": "ChunkLoadError: Loading chunk 812 failed.",
+              "unique_occurrences": null
+            },
+            "counts": [
+              40, 31, 22, 18, 9, 6, 8, 12, 25, 44, 61, 70, 66, 58, 63, 71, 69, 52, 44, 37, 30, 26,
+              19, 15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.rollbar.com/api/1/reports/occurrence_counts"],
+      "json": {
+        "err": 0,
+        "result": [
+          [1794841200, 53],
+          [1794844800, 41],
+          [1794848400, 31],
+          [1794852000, 22],
+          [1794855600, 9],
+          [1794859200, 7],
+          [1794862800, 11],
+          [1794866400, 14],
+          [1794870000, 26],
+          [1794873600, 44],
+          [1794877200, 61],
+          [1794880800, 71],
+          [1794884400, 72],
+          [1794888000, 67],
+          [1794891600, 78],
+          [1794895200, 94],
+          [1794898800, 87],
+          [1794902400, 79],
+          [1794906000, 76],
+          [1794909600, 64],
+          [1794913200, 52],
+          [1794916800, 123],
+          [1794920400, 165],
+          [1794924000, 85]
+        ]
+      }
+    }
+  ]
+}

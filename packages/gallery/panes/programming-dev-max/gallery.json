@@ -1,0 +1,26 @@
+{
+  "order": 907,
+  "plan": "max",
+  "extends": "programming-dev",
+  "summary": "programming.dev, a Lemmy community for programmers: Hot, New and Top today, by community, with read marks.",
+  "tags": ["news", "programming", "lemmy", "tech", "reading"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick a list.",
+      "text": "Hot, New and Top today each come from one call to the public Lemmy API of programming.dev, every 10 minutes. No key is needed."
+    },
+    {
+      "head": "Narrow it.",
+      "text": "Chips for the communities in the settings show one community at a time, or All for the whole instance."
+    },
+    {
+      "head": "Keep track.",
+      "text": "Posts you open are marked as read in the pane's storage. Hide them, or mark a whole list read at once."
+    },
+    {
+      "head": "Compare.",
+      "text": "A bar beside each post shows its score against the best post in the list, with the comment count and author below."
+    }
+  ]
+}

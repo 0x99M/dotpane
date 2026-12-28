@@ -1,0 +1,32 @@
+{
+  "name": "Dots and boxes league",
+  "description": "Dots and boxes on boards from 3 by 3 to 7 by 7, for two players on one screen or against a computer with three levels; Hard plays the chains and loops of the endgame. Undo, hints, your record per level and a chart of recent margins, kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "board": {
+      "type": "select",
+      "label": "Board size in boxes",
+      "options": ["3×3", "4×4", "5×5", "6×6", "7×7"],
+      "default": "5×5"
+    },
+    "mode": {
+      "type": "select",
+      "label": "Who plays",
+      "options": ["Against the computer", "Two players"],
+      "default": "Against the computer"
+    },
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard"],
+      "default": "Medium"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts (player 1 or 2 in a two-player game)",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

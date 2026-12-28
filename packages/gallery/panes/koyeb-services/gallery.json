@@ -1,0 +1,16 @@
+{
+  "order": 3404,
+  "summary": "Your Koyeb services and whether each is healthy, starting, degraded, unhealthy or paused.",
+  "tags": ["koyeb", "serverless", "hosting", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Koyeb API for your services, with your API token as a placeholder. App names are read once an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows healthy, in progress, failing or paused, with the type, the app and the time of the last change. A failing service shows Koyeb's reason."
+    }
+  ]
+}

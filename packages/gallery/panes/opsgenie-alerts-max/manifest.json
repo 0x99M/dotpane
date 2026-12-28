@@ -1,0 +1,31 @@
+{
+  "name": "Opsgenie on-call",
+  "description": "Your open Opsgenie alerts with Acknowledge and Close buttons and a priority filter, who is on call now for up to four schedules, and a seven-day view: alerts per day, time to acknowledge and close, and the noisiest sources.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Opsgenie instance",
+      "options": ["US (api.opsgenie.com)", "EU (api.eu.opsgenie.com)"],
+      "default": "US (api.opsgenie.com)"
+    },
+    "query": {
+      "type": "string",
+      "label": "Alert search query",
+      "default": "status: open"
+    },
+    "schedules": {
+      "type": "string",
+      "label": "Schedule names, comma separated (blank for the first four)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "OPSGENIE_API_KEY": {
+      "label": "Opsgenie API key (read, update and configuration access)",
+      "hosts": ["api.opsgenie.com", "api.eu.opsgenie.com"],
+      "required": true
+    }
+  },
+  "network": ["api.opsgenie.com", "api.eu.opsgenie.com"]
+}

@@ -1,0 +1,37 @@
+<div class="pane">
+  <header>
+    <div class="tabs" id="tabs" role="group" aria-label="Lists"></div>
+    <form id="newlist" class="row">
+      <label class="hide" for="lname">New list</label>
+      <input id="lname" data-dash-private maxlength="30" placeholder="New list" />
+      <button type="submit" aria-label="Add list">+</button>
+    </form>
+  </header>
+  <form id="add" class="row add">
+    <label class="hide" for="text">Item</label>
+    <input
+      id="text"
+      data-dash-private
+      maxlength="60"
+      placeholder="Add an item, such as 2 milk"
+      autocomplete="off"
+    />
+    <label class="hide" for="aisle">Aisle</label>
+    <select id="aisle"></select>
+    <button type="submit" class="go">Add</button>
+  </form>
+  <div class="body">
+    <div class="items" id="items" data-dash-private></div>
+    <aside>
+      <h2>Often bought</h2>
+      <div class="chips" id="chips" data-dash-private></div>
+      <p class="note" id="nochips">Items you tick are counted here.</p>
+      <div class="foot">
+        <span id="left"></span>
+        <button type="button" id="clear">Clear ticked</button>
+        <button type="button" id="rename" class="quiet">Rename list</button>
+        <button type="button" id="drop" class="quiet">Delete list</button>
+      </div>
+    </aside>
+  </div>
+</div>

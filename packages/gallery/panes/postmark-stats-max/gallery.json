@@ -1,0 +1,22 @@
+{
+  "order": 3605,
+  "plan": "max",
+  "extends": "postmark-stats",
+  "summary": "Postmark per message stream for 30 days, a daily chart of sends and bounces, and the latest bounces to reactivate.",
+  "tags": ["postmark", "email", "deliverability", "bounces", "streams"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Postmark, with your server API token as a placeholder: your message streams, a 30-day overview for each sending stream (up to four), daily sends and bounces, and the 25 latest bounces."
+    },
+    {
+      "head": "Compare.",
+      "text": "Streams sets your transactional and broadcast streams side by side with their bounce, spam and open rates. Daily draws sends per day with that day's bounces in lime."
+    },
+    {
+      "head": "Reactivate.",
+      "text": "Bounces lists the latest bounced addresses. When Postmark allows it, Reactivate lets the address receive email again; it asks for a second click first."
+    }
+  ]
+}

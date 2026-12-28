@@ -1,0 +1,20 @@
+{
+  "name": "Temperature record",
+  "description": "NOAA's temperature record since 1850 for the world or a hemisphere, over land, ocean or both: yearly anomalies with a 10-year average, warming stripes, this year month by month against recent years, ranks and the trend per decade. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 5] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Region",
+      "options": ["World", "Northern Hemisphere", "Southern Hemisphere"],
+      "default": "World"
+    },
+    "surface": {
+      "type": "select",
+      "label": "Surface",
+      "options": ["Land and ocean", "Land", "Ocean"],
+      "default": "Land and ocean"
+    }
+  },
+  "network": ["www.ncei.noaa.gov"]
+}

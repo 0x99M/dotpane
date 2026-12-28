@@ -1,0 +1,13 @@
+{
+  "name": "Railway deploys",
+  "description": "Each service of a Railway project environment with a timeline of its recent deployments, the history of the one you pick with commit messages, and a Redeploy button.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "RAILWAY_TOKEN": {
+      "label": "Railway project token (for one project and environment)",
+      "hosts": ["backboard.railway.com"],
+      "required": true
+    }
+  },
+  "network": ["backboard.railway.com"]
+}

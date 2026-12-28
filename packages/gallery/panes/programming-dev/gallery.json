@@ -1,0 +1,20 @@
+{
+  "order": 906,
+  "summary": "Hot posts on programming.dev, a Lemmy community for programmers, with score and comments.",
+  "tags": ["news", "programming", "lemmy", "tech", "reading"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the public Lemmy API of programming.dev for its hot posts. No key is needed."
+    },
+    {
+      "head": "Filter.",
+      "text": "Posts marked NSFW are left out, and each post keeps its place in the hot ranking."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the title linking to the story, the score, the community it was posted in, a link to the comments and the age."
+    }
+  ]
+}

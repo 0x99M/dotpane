@@ -1,0 +1,27 @@
+{
+  "order": 4207,
+  "plan": "max",
+  "extends": "word-finder",
+  "summary": "Nine kinds of related words with filters, syllables and a saved list, from Wordnik.",
+  "note": "Wordnik's free Basic API plan is for non-commercial use only. For other uses, see Wordnik's paid plans.",
+  "tags": ["language", "words", "rhymes", "synonyms", "writing", "wordnik", "thesaurus"],
+  "refresh": "On open and when you look up a word",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "For each word the pane makes two calls to Wordnik with your key: relatedWords for nine kinds of related words, and hyphenation for its syllables."
+    },
+    {
+      "head": "Browse.",
+      "text": "Tabs show rhymes, synonyms, antonyms, words used alike, broader and narrower terms, equivalents, words from the same root and other related words."
+    },
+    {
+      "head": "Filter.",
+      "text": "Narrow any list to words that start with some letters, or to short, medium or long words, without another call."
+    },
+    {
+      "head": "Collect.",
+      "text": "Turn on Collect and click words to keep them in the saved list beside the results, kept in the pane's storage."
+    }
+  ]
+}

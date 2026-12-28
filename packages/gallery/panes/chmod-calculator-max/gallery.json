@@ -1,0 +1,26 @@
+{
+  "order": 3215,
+  "plan": "max",
+  "extends": "chmod-calculator",
+  "summary": "Unix permissions with special bits, chmod changes, plain-language meaning, commands and a umask calculator.",
+  "tags": ["chmod", "umask", "unix", "linux", "permissions", "developer", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Enter.",
+      "text": "Tick the boxes, type an octal mode with up to four digits, paste an ls -l string like -rwsr-xr-x, or apply a chmod change like u+x,g-w,o= to the current mode."
+    },
+    {
+      "head": "Understand.",
+      "text": "Each class gets a sentence for a file or a folder (for a folder, run means enter it), with setuid, setgid and sticky explained and risky modes flagged."
+    },
+    {
+      "head": "Copy.",
+      "text": "Copy chmod in octal or symbolic form, or a find command that sets the mode on every file or folder below the path."
+    },
+    {
+      "head": "umask.",
+      "text": "Type a umask to see the modes new files and folders get, and its umask -S form. Everything you set is kept in dash.storage."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Trello board",
+  "description": "The cards on a Trello board, list by list, with their labels and due dates.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "board": {
+      "type": "string",
+      "label": "Board link or ID (trello.com/b/…)",
+      "default": ""
+    },
+    "lists": {
+      "type": "string[]",
+      "label": "Lists to show (empty: all)",
+      "default": []
+    }
+  },
+  "secrets": {
+    "TRELLO_KEY": {
+      "label": "Trello API key (from your Power-Up's admin page)",
+      "hosts": ["api.trello.com"],
+      "required": true,
+      "in": "url"
+    },
+    "TRELLO_TOKEN": {
+      "label": "Trello token made with that key",
+      "hosts": ["api.trello.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.trello.com"]
+}

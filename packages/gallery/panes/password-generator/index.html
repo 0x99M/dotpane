@@ -1,0 +1,23 @@
+<div class="pane">
+  <div class="out">
+    <output id="pw" class="pw" data-dash-private aria-live="polite" aria-label="Password"></output>
+  </div>
+  <div class="actions">
+    <button id="copy" type="button" class="primary">Copy</button>
+    <button id="again" type="button">New password</button>
+  </div>
+  <label class="len">
+    <span>Length <b id="len-value"></b></span>
+    <input id="len" type="range" min="6" max="64" />
+  </label>
+  <fieldset class="sets">
+    <legend>Use</legend>
+    <label><input type="checkbox" id="lower" checked /> a–z</label>
+    <label><input type="checkbox" id="upper" checked /> A–Z</label>
+    <label><input type="checkbox" id="digits" checked /> 0–9</label>
+    <label><input type="checkbox" id="symbols" /> !@#$</label>
+    <label class="wide"
+      ><input type="checkbox" id="similar" /> Avoid look-alikes (l, 1, O, 0)</label
+    >
+  </fieldset>
+</div>

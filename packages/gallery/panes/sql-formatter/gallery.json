@@ -1,0 +1,21 @@
+{
+  "order": 3208,
+  "plan": "pro",
+  "summary": "Format a messy SQL query into clean, indented clauses with keywords in the case you like.",
+  "tags": ["sql", "developer", "tools", "formatter", "database"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Paste one query or several. A tokenizer in the pane reads strings, quoted names, comments and parameters, so nothing inside them is touched."
+    },
+    {
+      "head": "Format.",
+      "text": "Format puts each clause on its own line with its columns and conditions indented under it, and indents subqueries and CASE blocks."
+    },
+    {
+      "head": "Check.",
+      "text": "The line below names the statements and tables it found, or the line of an unclosed string, comment or bracket. The text is kept in dash.storage."
+    }
+  ]
+}

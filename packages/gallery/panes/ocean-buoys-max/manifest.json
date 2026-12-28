@@ -1,0 +1,19 @@
+{
+  "name": "Buoy watch",
+  "description": "Several NOAA NDBC ocean buoys side by side, with the latest waves, wind and water temperature of each and 24-hour or 5-day charts of wave height and wind with gusts for the one you pick. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "NDBC station IDs, each optionally followed by a name (up to 4)",
+      "default": ["46026 San Francisco", "51101 NW Hawaii", "41047 NE Bahamas"]
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["US (ft, kt, °F)", "Metric (m, m/s, °C)"],
+      "default": "US (ft, kt, °F)"
+    }
+  },
+  "network": ["www.ndbc.noaa.gov"]
+}

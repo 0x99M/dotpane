@@ -1,0 +1,21 @@
+{
+  "name": "Solana portfolio",
+  "description": "Up to three Solana wallets together: the combined value, each wallet's share, an allocation bar of the biggest holdings, and the recent activity of any one wallet with what came in and went out. From the Helius Wallet API with your own free Helius API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "wallets": {
+      "type": "string[]",
+      "label": "Wallets: an address, or a name then the address (up to 3)",
+      "default": ["Main 86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY"]
+    }
+  },
+  "secrets": {
+    "HELIUS_KEY": {
+      "label": "Helius API key (free at helius.dev)",
+      "hosts": ["api.helius.xyz"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.helius.xyz"]
+}

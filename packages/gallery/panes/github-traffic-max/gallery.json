@@ -1,0 +1,22 @@
+{
+  "order": 3011,
+  "plan": "max",
+  "extends": "github-traffic",
+  "summary": "GitHub repository traffic kept for up to a year, across repositories, with referrers and popular pages.",
+  "tags": ["github", "analytics", "devops", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks GitHub's traffic API for the views and clones of each repository in its settings (up to five), and the referrers and popular pages of the one you pick. Answers are cached for an hour."
+    },
+    {
+      "head": "Keep.",
+      "text": "GitHub forgets traffic after 14 days, so the pane saves every day it sees in its own storage, up to a year per repository. The history starts the day you add the pane."
+    },
+    {
+      "head": "Compare.",
+      "text": "The table compares the repositories over the chosen period. The chart shows the picked repository's daily views or clones, unique counts as a second line."
+    }
+  ]
+}

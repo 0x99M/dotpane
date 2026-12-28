@@ -1,0 +1,73 @@
+<div class="pane">
+  <form id="inputs" class="fields" aria-label="Savings">
+    <label>Start with <input id="start" type="text" inputmode="decimal" /></label>
+    <label>Monthly add <input id="monthly" type="text" inputmode="decimal" /></label>
+    <label>Rate % a year <input id="rate" type="number" min="0" max="100" step="0.1" /></label>
+    <label>Years <input id="years" type="number" min="1" max="60" step="1" /></label>
+    <label>Yearly raise % <input id="raise" type="number" min="0" max="50" step="0.5" /></label>
+    <label>Inflation % <input id="inflation" type="number" min="0" max="50" step="0.1" /></label>
+    <label
+      >Interest added
+      <select id="often">
+        <option value="1">Yearly</option>
+        <option value="4">Quarterly</option>
+        <option value="12">Monthly</option>
+        <option value="365">Daily</option>
+      </select>
+    </label>
+  </form>
+  <p id="error" class="error" hidden></p>
+  <div class="cards">
+    <div><span id="final-label">Final value</span><b id="final"></b></div>
+    <div><span>You put in</span><b id="put"></b></div>
+    <div class="good"><span>Interest earned</span><b id="earned"></b></div>
+    <div><span>In today's money</span><b id="real"></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="growth">Growth</button>
+    <button type="button" role="tab" data-tab="table">By year</button>
+    <button type="button" role="tab" data-tab="compare">Compare rates</button>
+  </div>
+  <section id="panel-growth" class="panel">
+    <svg id="bars" class="chart" viewBox="0 0 400 150" preserveAspectRatio="none" role="img"></svg>
+    <div class="axis"><span>Year 1</span><span id="mid"></span><span id="end"></span></div>
+    <p class="legend">
+      <span><i class="key"></i>What you put in</span>
+      <span><i class="key lime"></i>Interest</span>
+      <span id="cross"></span>
+    </p>
+  </section>
+  <section id="panel-table" class="panel" hidden>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Put in</th>
+            <th>Interest</th>
+            <th>Balance</th>
+            <th>Today's money</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="panel-compare" class="panel" hidden>
+    <div class="rates">
+      <label
+        ><i class="key"></i>Rate A % <input id="rate-a" type="number" min="0" max="100" step="0.1"
+      /></label>
+      <label
+        ><i class="key mid"></i>Rate B %
+        <input id="rate-b" type="number" min="0" max="100" step="0.1"
+      /></label>
+      <label
+        ><i class="key grey"></i>Rate C %
+        <input id="rate-c" type="number" min="0" max="100" step="0.1"
+      /></label>
+    </div>
+    <svg id="lines" class="chart" viewBox="0 0 400 150" preserveAspectRatio="none" role="img"></svg>
+    <p id="verdict" class="verdict"></p>
+  </section>
+</div>

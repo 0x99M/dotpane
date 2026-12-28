@@ -1,0 +1,16 @@
+{
+  "name": "Word explorer",
+  "description": "Wiktionary for your canvas: meanings with example sentences in English or every language Wiktionary lists, linked words to follow with one click, a back button, a list of saved words and your lookup history, kept in the pane. No key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "word": { "type": "string", "label": "Word to show first", "default": "lantern" },
+    "languages": {
+      "type": "select",
+      "label": "Languages",
+      "options": ["English only", "All languages"],
+      "default": "English only"
+    },
+    "examples": { "type": "boolean", "label": "Show example sentences", "default": true }
+  },
+  "network": ["en.wiktionary.org"]
+}

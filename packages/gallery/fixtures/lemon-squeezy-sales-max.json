@@ -1,0 +1,492 @@
+{
+  "responses": [
+    {
+      "match": ["api.lemonsqueezy.com/v1/orders"],
+      "json": {
+        "meta": {
+          "page": {
+            "currentPage": 1,
+            "from": 1,
+            "lastPage": 1,
+            "perPage": 100,
+            "to": 6,
+            "total": 6
+          }
+        },
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "links": {
+          "first": "https://api.lemonsqueezy.com/v1/orders?page%5Bnumber%5D=1&page%5Bsize%5D=100&sort=-createdAt",
+          "last": "https://api.lemonsqueezy.com/v1/orders?page%5Bnumber%5D=1&page%5Bsize%5D=100&sort=-createdAt"
+        },
+        "data": [
+          {
+            "type": "orders",
+            "id": "1001",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 101,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c01",
+              "order_number": 1001,
+              "user_name": "Maya Patel",
+              "user_email": "maya@example.com",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 2900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 2900,
+              "refunded_amount": 0,
+              "subtotal_usd": 2900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 2900,
+              "refunded_amount_usd": 0,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "paid",
+              "status_formatted": "Paid",
+              "refunded": false,
+              "refunded_at": null,
+              "subtotal_formatted": "$29.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$29.00",
+              "refunded_amount_formatted": "$0.00",
+              "first_order_item": {
+                "id": 1,
+                "order_id": 1001,
+                "product_id": 1,
+                "variant_id": 10,
+                "product_name": "Icon Pack",
+                "variant_name": "Default",
+                "price": 2900,
+                "created_at": "__AGO_40m__",
+                "updated_at": "__AGO_40m__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c01"
+              },
+              "created_at": "__AGO_40m__",
+              "updated_at": "__AGO_40m__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1001/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1001/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1001"
+            }
+          },
+          {
+            "type": "orders",
+            "id": "1002",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 102,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c02",
+              "order_number": 1002,
+              "user_name": "Ben Ortiz",
+              "user_email": "ben@example.org",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 14900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 14900,
+              "refunded_amount": 0,
+              "subtotal_usd": 14900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 14900,
+              "refunded_amount_usd": 0,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "paid",
+              "status_formatted": "Paid",
+              "refunded": false,
+              "refunded_at": null,
+              "subtotal_formatted": "$149.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$149.00",
+              "refunded_amount_formatted": "$0.00",
+              "first_order_item": {
+                "id": 2,
+                "order_id": 1002,
+                "product_id": 2,
+                "variant_id": 20,
+                "product_name": "Course: Shipping SaaS",
+                "variant_name": "Lifetime",
+                "price": 14900,
+                "created_at": "__AGO_3h__",
+                "updated_at": "__AGO_3h__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c02"
+              },
+              "created_at": "__AGO_3h__",
+              "updated_at": "__AGO_3h__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1002/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1002/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1002"
+            }
+          },
+          {
+            "type": "orders",
+            "id": "1003",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 103,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c03",
+              "order_number": 1003,
+              "user_name": "Cleo",
+              "user_email": "cleo@example.com",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 7900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 7900,
+              "refunded_amount": 2000,
+              "subtotal_usd": 7900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 7900,
+              "refunded_amount_usd": 2000,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "partial_refund",
+              "status_formatted": "Partial refund",
+              "refunded": false,
+              "refunded_at": null,
+              "subtotal_formatted": "$79.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$79.00",
+              "refunded_amount_formatted": "$20.00",
+              "first_order_item": {
+                "id": 3,
+                "order_id": 1003,
+                "product_id": 1,
+                "variant_id": 10,
+                "product_name": "Icon Pack",
+                "variant_name": "Team",
+                "price": 7900,
+                "created_at": "__AGO_1d__",
+                "updated_at": "__AGO_1d__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c03"
+              },
+              "created_at": "__AGO_1d__",
+              "updated_at": "__AGO_1d__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1003/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1003/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1003"
+            }
+          },
+          {
+            "type": "orders",
+            "id": "1004",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 104,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c04",
+              "order_number": 1004,
+              "user_name": "Dev",
+              "user_email": "dev@example.com",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 9900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 9900,
+              "refunded_amount": 0,
+              "subtotal_usd": 9900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 9900,
+              "refunded_amount_usd": 0,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "paid",
+              "status_formatted": "Paid",
+              "refunded": false,
+              "refunded_at": null,
+              "subtotal_formatted": "$99.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$99.00",
+              "refunded_amount_formatted": "$0.00",
+              "first_order_item": {
+                "id": 4,
+                "order_id": 1004,
+                "product_id": 3,
+                "variant_id": 30,
+                "product_name": "Pro License",
+                "variant_name": "Yearly",
+                "price": 9900,
+                "created_at": "__AGO_4d__",
+                "updated_at": "__AGO_4d__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c04"
+              },
+              "created_at": "__AGO_4d__",
+              "updated_at": "__AGO_4d__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1004/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1004/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1004"
+            }
+          },
+          {
+            "type": "orders",
+            "id": "1005",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 105,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c05",
+              "order_number": 1005,
+              "user_name": "Sam",
+              "user_email": "sam@example.com",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 2900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 2900,
+              "refunded_amount": 2900,
+              "subtotal_usd": 2900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 2900,
+              "refunded_amount_usd": 2900,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "refunded",
+              "status_formatted": "Refunded",
+              "refunded": true,
+              "refunded_at": "__AGO_9d__",
+              "subtotal_formatted": "$29.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$29.00",
+              "refunded_amount_formatted": "$29.00",
+              "first_order_item": {
+                "id": 5,
+                "order_id": 1005,
+                "product_id": 1,
+                "variant_id": 10,
+                "product_name": "Icon Pack",
+                "variant_name": "Default",
+                "price": 2900,
+                "created_at": "__AGO_9d__",
+                "updated_at": "__AGO_9d__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c05"
+              },
+              "created_at": "__AGO_9d__",
+              "updated_at": "__AGO_9d__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1005/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1005/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1005"
+            }
+          },
+          {
+            "type": "orders",
+            "id": "1006",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 106,
+              "identifier": "104e18a2-d755-4d4b-80c4-a6c1dcbe1c06",
+              "order_number": 1006,
+              "user_name": "Noor",
+              "user_email": "noor@example.com",
+              "currency": "USD",
+              "currency_rate": "1.0000",
+              "subtotal": 14900,
+              "setup_fee": 0,
+              "discount_total": 0,
+              "tax": 0,
+              "total": 14900,
+              "refunded_amount": 0,
+              "subtotal_usd": 14900,
+              "setup_fee_usd": 0,
+              "discount_total_usd": 0,
+              "tax_usd": 0,
+              "total_usd": 14900,
+              "refunded_amount_usd": 0,
+              "tax_name": null,
+              "tax_rate": "0.00",
+              "tax_inclusive": false,
+              "status": "paid",
+              "status_formatted": "Paid",
+              "refunded": false,
+              "refunded_at": null,
+              "subtotal_formatted": "$149.00",
+              "setup_fee_formatted": "$0.00",
+              "discount_total_formatted": "$0.00",
+              "tax_formatted": "$0.00",
+              "total_formatted": "$149.00",
+              "refunded_amount_formatted": "$0.00",
+              "first_order_item": {
+                "id": 6,
+                "order_id": 1006,
+                "product_id": 2,
+                "variant_id": 20,
+                "product_name": "Course: Shipping SaaS",
+                "variant_name": "Lifetime",
+                "price": 14900,
+                "created_at": "__AGO_20d__",
+                "updated_at": "__AGO_20d__",
+                "test_mode": false
+              },
+              "urls": {
+                "receipt": "https://app.lemonsqueezy.com/my-orders/104e18a2-d755-4d4b-80c4-a6c1dcbe1c06"
+              },
+              "created_at": "__AGO_20d__",
+              "updated_at": "__AGO_20d__",
+              "test_mode": false
+            },
+            "relationships": {
+              "store": {
+                "links": {
+                  "related": "https://api.lemonsqueezy.com/v1/orders/1006/store",
+                  "self": "https://api.lemonsqueezy.com/v1/orders/1006/relationships/store"
+                }
+              }
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/orders/1006"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.lemonsqueezy.com/v1/subscriptions"],
+      "json": {
+        "meta": {
+          "page": {
+            "currentPage": 1,
+            "from": 1,
+            "lastPage": 42,
+            "perPage": 1,
+            "to": 1,
+            "total": 42
+          }
+        },
+        "jsonapi": {
+          "version": "1.0"
+        },
+        "links": {
+          "first": "https://api.lemonsqueezy.com/v1/subscriptions?filter%5Bstatus%5D=active&page%5Bnumber%5D=1&page%5Bsize%5D=1&sort=-createdAt",
+          "last": "https://api.lemonsqueezy.com/v1/subscriptions?filter%5Bstatus%5D=active&page%5Bnumber%5D=42&page%5Bsize%5D=1&sort=-createdAt"
+        },
+        "data": [
+          {
+            "type": "subscriptions",
+            "id": "1",
+            "attributes": {
+              "store_id": 1,
+              "customer_id": 101,
+              "order_id": 1001,
+              "order_item_id": 1,
+              "product_id": 3,
+              "variant_id": 30,
+              "product_name": "Pro License",
+              "variant_name": "Yearly",
+              "user_name": "Maya Patel",
+              "user_email": "maya@example.com",
+              "status": "active",
+              "status_formatted": "Active",
+              "card_brand": "visa",
+              "card_last_four": "4242",
+              "pause": null,
+              "cancelled": false,
+              "trial_ends_at": null,
+              "billing_anchor": 12,
+              "renews_at": "__IN_20d__",
+              "ends_at": null,
+              "created_at": "__AGO_4d__",
+              "updated_at": "__AGO_4d__",
+              "test_mode": false
+            },
+            "links": {
+              "self": "https://api.lemonsqueezy.com/v1/subscriptions/1"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

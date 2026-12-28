@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <strong>Turso usage</strong>
+    <span id="summary" data-dash-private></span>
+  </header>
+  <div role="group" id="meters" class="meters" aria-label="This month against the plan"></div>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Databases"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <dl class="stats" aria-label="This database this month">
+        <div>
+          <dt>Rows read</dt>
+          <dd id="db-read">–</dd>
+        </div>
+        <div>
+          <dt>Rows written</dt>
+          <dd id="db-written">–</dd>
+        </div>
+        <div>
+          <dt>Storage</dt>
+          <dd id="db-storage">–</dd>
+        </div>
+        <div>
+          <dt>Synced</dt>
+          <dd id="db-synced">–</dd>
+        </div>
+      </dl>
+      <h3>Rows read this month by database</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Rows read by database"></svg>
+      <h3>Top queries</h3>
+      <ul id="queries" class="events" aria-label="Top queries"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

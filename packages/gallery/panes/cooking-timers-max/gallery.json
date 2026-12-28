@@ -1,0 +1,26 @@
+{
+  "order": 4015,
+  "plan": "max",
+  "extends": "cooking-timers",
+  "summary": "Recipes as step-by-step timer sequences, several at once, with sounds and a ready-at time.",
+  "tags": ["cooking", "kitchen", "timer", "recipes", "home", "countdown"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Recipes.",
+      "text": "Save a recipe as a list of timed steps, one per line, such as 10:00 Boil water. Four recipes are there to start with."
+    },
+    {
+      "head": "Cook.",
+      "text": "Start a recipe and each step counts down in turn, with a short sound between steps and the time the dish will be ready."
+    },
+    {
+      "head": "Juggle.",
+      "text": "Run several recipes and quick timers at once. Pause, skip a step or add a minute to each on its own."
+    },
+    {
+      "head": "Sound.",
+      "text": "Choose a bell, beep or chime in the settings, or silence; finished cards flash either way. Recipes and running timers are kept in dash.storage."
+    }
+  ]
+}

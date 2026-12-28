@@ -1,0 +1,20 @@
+{
+  "order": 1106,
+  "summary": "Games a Steam player has played in the last two weeks, with hours played.",
+  "tags": ["games", "steam", "fun"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane takes a SteamID64 from its settings, or turns a custom profile name into one with Steam's ResolveVanityURL."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes it asks the Steam Web API for recently played games, with your own Web API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each game gets its icon, the hours of the last two weeks as a bar, and the hours played in all."
+    }
+  ]
+}

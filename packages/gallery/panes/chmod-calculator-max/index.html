@@ -1,0 +1,63 @@
+<div class="pane">
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="mode">Mode</button>
+    <button type="button" role="tab" data-tab="umask">umask</button>
+  </div>
+  <section data-panel="mode" class="panel two">
+    <div class="col">
+      <div class="entry">
+        <input
+          id="entry"
+          type="text"
+          spellcheck="false"
+          placeholder="0755, rwxr-xr-x or u+x,g-w"
+          aria-label="Mode or chmod change"
+        />
+        <button id="apply" type="button" class="primary">Apply</button>
+        <select id="type" aria-label="Applies to">
+          <option value="-">File</option>
+          <option value="d">Directory</option>
+        </select>
+      </div>
+      <p id="msg" class="msg" aria-live="polite"></p>
+      <table class="grid">
+        <thead>
+          <tr>
+            <td></td>
+            <th scope="col">Read</th>
+            <th scope="col">Write</th>
+            <th scope="col">Run</th>
+            <th scope="col">Special</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div class="readout">
+        <code id="oct" class="oct" aria-label="Octal mode"></code>
+        <code id="sym" class="sym" aria-label="ls -l mode"></code>
+      </div>
+      <div role="group" id="presets" class="presets" aria-label="Common modes"></div>
+    </div>
+    <div class="col side">
+      <h3>What it means</h3>
+      <ul id="explain" class="explain"></ul>
+      <ul id="warn" class="warn"></ul>
+      <h3>Commands</h3>
+      <label class="path"
+        >Path <input id="path" type="text" spellcheck="false" aria-label="Path"
+      /></label>
+      <ul id="cmds" class="cmds"></ul>
+    </div>
+  </section>
+  <section data-panel="umask" class="panel">
+    <div class="entry">
+      <label class="path"
+        >umask <input id="umask" type="text" inputmode="numeric" maxlength="4" spellcheck="false"
+      /></label>
+      <span id="umask-msg" class="msg"></span>
+    </div>
+    <dl id="umask-out" class="facts"></dl>
+    <h3>Common umasks</h3>
+    <div id="umask-presets" class="umasks"></div>
+  </section>
+</div>

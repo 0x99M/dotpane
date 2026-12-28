@@ -1,0 +1,21 @@
+{
+  "order": 802,
+  "plan": "pro",
+  "summary": "Today's exchange rates for one base currency, with the change since the day before.",
+  "tags": ["finance", "currency", "exchange-rates", "forex", "money"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the free Frankfurter API for the last week of rates from your base currency to the currencies in its settings. No key is needed."
+    },
+    {
+      "head": "Compare.",
+      "text": "It takes the newest rate of each currency and compares it with the one before, so you see how far it moved."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the code, the currency's name, the rate and the change with an up or down mark."
+    }
+  ]
+}

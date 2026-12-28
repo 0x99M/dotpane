@@ -1,0 +1,22 @@
+{
+  "order": 3603,
+  "plan": "max",
+  "extends": "sendgrid-stats",
+  "summary": "SendGrid over 30 days: a daily chart, open, click and bounce rates, top categories and the latest bounces.",
+  "tags": ["sendgrid", "email", "deliverability", "stats", "bounces", "categories"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane makes three SendGrid calls with your API key as a placeholder: daily stats for 30 days, the top 10 categories and the 25 latest bounces."
+    },
+    {
+      "head": "Chart.",
+      "text": "Trend draws one bar per day, today in lime. Switch the chart between delivered, unique opens, unique clicks and bounces; the tiles give the month's rates."
+    },
+    {
+      "head": "Dig in.",
+      "text": "Categories ranks your categories by deliveries with their open and click rates. Bounces lists the addresses SendGrid now suppresses, with the reason it gave."
+    }
+  ]
+}

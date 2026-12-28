@@ -1,0 +1,22 @@
+{
+  "order": 12,
+  "plan": "max",
+  "extends": "clock",
+  "summary": "Several cities at once, with offsets, day and night, and who is at work now.",
+  "tags": ["productivity", "time", "teams"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Format.",
+      "text": "For each time zone in its settings the pane reads the time with Intl.DateTimeFormat; a name the browser doesn't know shows as such instead of a wrong time."
+    },
+    {
+      "head": "Compare.",
+      "text": "It works out each city's offset from your own time, and marks the cities where it is night or inside the working hours from the settings."
+    },
+    {
+      "head": "Band.",
+      "text": "A 24-hour band per city shows the working hours, with a line at now, so a time that suits everyone is easy to find."
+    }
+  ]
+}

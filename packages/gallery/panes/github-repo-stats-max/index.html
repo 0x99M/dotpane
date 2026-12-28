@@ -1,0 +1,67 @@
+<div class="pane">
+  <header>
+    <span id="repo" data-dash-private>Repository</span>
+    <span id="pushed"></span>
+  </header>
+  <dl>
+    <div class="lead">
+      <dt>Stars</dt>
+      <dd id="stars">–</dd>
+      <dd class="sub" id="gained"></dd>
+    </div>
+    <div>
+      <dt>Forks</dt>
+      <dd id="forks">–</dd>
+    </div>
+    <div>
+      <dt>Issues &amp; PRs</dt>
+      <dd id="issues">–</dd>
+    </div>
+    <div>
+      <dt>Watchers</dt>
+      <dd id="watchers">–</dd>
+    </div>
+  </dl>
+  <div class="main">
+    <section class="stars">
+      <h2>Stars, last 30 days</h2>
+      <svg
+        id="chart"
+        viewBox="0 0 300 100"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Stars over the last 30 days"
+      ></svg>
+      <p class="hint" id="chart-note"></p>
+    </section>
+    <section class="side">
+      <h2>Traffic, last 14 days</h2>
+      <div class="traffic">
+        <div>
+          <span class="k">Views</span><span id="views" data-dash-private>–</span
+          ><svg
+            id="views-bars"
+            viewBox="0 0 140 24"
+            preserveAspectRatio="none"
+            role="img"
+            aria-label="Views per day"
+          ></svg>
+        </div>
+        <div>
+          <span class="k">Clones</span><span id="clones" data-dash-private>–</span
+          ><svg
+            id="clones-bars"
+            viewBox="0 0 140 24"
+            preserveAspectRatio="none"
+            role="img"
+            aria-label="Clones per day"
+          ></svg>
+        </div>
+      </div>
+      <p class="hint" id="traffic-note"></p>
+      <h2>Top contributors</h2>
+      <ol id="people"></ol>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

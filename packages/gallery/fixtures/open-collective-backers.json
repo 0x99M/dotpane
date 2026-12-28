@@ -1,0 +1,57 @@
+{
+  "responses": [
+    {
+      "match": ["api.opencollective.com/graphql/v2"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "account": {
+            "name": "Babel",
+            "slug": "babel",
+            "imageUrl": "https://images.opencollective.com/babel/3787879/logo.png",
+            "currency": "USD",
+            "totalFinancialContributors": 1262,
+            "stats": {
+              "balance": { "valueInCents": 19435749, "currency": "USD" }
+            },
+            "transactions": {
+              "totalCount": 15462,
+              "nodes": [
+                {
+                  "id": "0189380a-192f-4e4c-801f-a753101958f2",
+                  "createdAt": "__AGO_3h__",
+                  "amount": { "valueInCents": 500, "currency": "USD" },
+                  "fromAccount": {
+                    "name": "Robin Lane",
+                    "slug": "guest-f6d3b741",
+                    "imageUrl": "https://images.opencollective.com/guest-f6d3b741/avatar.png"
+                  }
+                },
+                {
+                  "id": "73c67b89-1e0d-4a60-8831-f4e51c35359e",
+                  "createdAt": "__AGO_1d__",
+                  "amount": { "valueInCents": 10000, "currency": "USD" },
+                  "fromAccount": {
+                    "name": "Example Corp",
+                    "slug": "example-corp",
+                    "imageUrl": "https://images.opencollective.com/example-corp/logo.png"
+                  }
+                },
+                {
+                  "id": "bed7bb82-d7a1-4792-9526-700c6ba8c14a",
+                  "createdAt": "__AGO_3d__",
+                  "amount": { "valueInCents": 2550, "currency": "USD" },
+                  "fromAccount": {
+                    "name": "Sam Park",
+                    "slug": "guest-a5695ee3",
+                    "imageUrl": null
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

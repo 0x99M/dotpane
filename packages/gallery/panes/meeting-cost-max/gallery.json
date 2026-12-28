@@ -1,0 +1,22 @@
+{
+  "order": 3811,
+  "plan": "max",
+  "extends": "meeting-cost",
+  "summary": "Meeting cost by role and rate, with saved meetings, a monthly total and a six-month chart.",
+  "tags": ["meetings", "productivity", "cost", "timer", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Roles.",
+      "text": "List who is in the meeting by role, each with a head count and an hourly rate. The pane shows the cost per role as the meeting runs."
+    },
+    {
+      "head": "Run and save.",
+      "text": "Start, pause and carry on as the meeting goes. Save it with a name when it ends, or log a past meeting from its length in minutes."
+    },
+    {
+      "head": "Month.",
+      "text": "Saved meetings add up to this month's total, and a chart compares the last six months. Everything is kept in dash.storage."
+    }
+  ]
+}

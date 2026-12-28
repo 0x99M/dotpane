@@ -1,0 +1,48 @@
+<div class="pane">
+  <div class="split">
+    <aside class="side">
+      <ul id="products" class="rows products" aria-label="Products"></ul>
+      <form id="new" class="add">
+        <input
+          id="p-name"
+          type="text"
+          maxlength="40"
+          placeholder="New product"
+          aria-label="New product"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+    </aside>
+    <section class="main">
+      <header>
+        <b id="title" data-dash-private></b>
+        <button type="button" id="remove" class="x">Remove product</button>
+      </header>
+      <ul id="entries" class="rows entries" aria-label="Prices seen"></ul>
+      <form id="add" class="entry">
+        <input id="e-store" type="text" maxlength="30" placeholder="Store" aria-label="Store" />
+        <input
+          id="e-price"
+          type="text"
+          inputmode="decimal"
+          placeholder="Price"
+          aria-label="Price"
+          required
+        />
+        <input
+          id="e-size"
+          type="text"
+          inputmode="decimal"
+          placeholder="Size"
+          aria-label="Size"
+          required
+        />
+        <select id="e-unit" aria-label="Unit"></select>
+        <button type="submit" class="primary">Save price</button>
+      </form>
+      <p id="check" data-dash-private class="check"></p>
+    </section>
+  </div>
+  <p id="error" class="error" hidden></p>
+</div>

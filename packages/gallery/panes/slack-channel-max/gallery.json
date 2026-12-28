@@ -1,0 +1,22 @@
+{
+  "order": 3615,
+  "plan": "max",
+  "extends": "slack-channel",
+  "summary": "Several Slack channels as tabs: read the latest messages, open threads and post as your bot.",
+  "tags": ["slack", "chat", "messages", "team", "threads"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Connect.",
+      "text": "Create a Slack app in your workspace with the bot scopes channels:history, channels:read, users:read and chat:write (groups:* for private channels), install it, invite the bot and save its xoxb- token."
+    },
+    {
+      "head": "Read.",
+      "text": "List up to 8 channels in settings. Only the open tab is asked for its 30 latest messages, every 3 minutes, so more tabs don't cost more calls. Open a thread to read its replies."
+    },
+    {
+      "head": "Post.",
+      "text": "Type in the box and press Enter or Post to send a message to the open channel as your bot. Shift+Enter adds a new line."
+    }
+  ]
+}

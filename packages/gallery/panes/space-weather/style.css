@@ -1,0 +1,146 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  overflow: auto;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+  container-type: size;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+}
+
+header span {
+  white-space: nowrap;
+}
+
+header span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.now {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kp {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#kp {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  text-align: right;
+}
+
+.chip {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.chip.storm {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.gauge {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 3px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.gauge span {
+  border-radius: 3px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.gauge span.on {
+  background: #c9f24d;
+}
+
+.gauge span.on.storm {
+  background: #3f5800;
+}
+
+.scale-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -4px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.next {
+  margin: 0;
+}
+
+.aurora {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: auto;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.aurora strong {
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.status {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+@container (max-height: 300px) {
+  #kp {
+    font-size: 32px;
+  }
+
+  .scale-row,
+  #needs {
+    display: none;
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Esports hub",
+  "description": "Live and upcoming matches, recent results with scores, and running and upcoming tournaments with standings for one esports game, from PandaScore. Follow one team if you like.",
+  "size": {
+    "default": [7, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "game": {
+      "type": "select",
+      "label": "Game",
+      "options": [
+        "League of Legends",
+        "Counter-Strike",
+        "Dota 2",
+        "Valorant",
+        "Rocket League",
+        "Overwatch",
+        "Rainbow Six Siege",
+        "Call of Duty",
+        "PUBG",
+        "Mobile Legends",
+        "EA Sports FC"
+      ],
+      "default": "League of Legends"
+    },
+    "team": {
+      "type": "string",
+      "label": "Only this team (name or acronym), or empty for all",
+      "default": ""
+    },
+    "tiers": {
+      "type": "select",
+      "label": "Tournament tiers",
+      "options": ["All tiers", "S and A", "S, A and B"],
+      "default": "All tiers"
+    }
+  },
+  "secrets": {
+    "PANDASCORE_TOKEN": {
+      "label": "PandaScore access token (the free Fixtures plan is enough)",
+      "hosts": ["api.pandascore.co"],
+      "required": true
+    }
+  },
+  "network": ["api.pandascore.co"]
+}

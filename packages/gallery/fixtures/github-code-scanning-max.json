@@ -1,0 +1,854 @@
+{
+  "props": {
+    "repos": ["acme/web", "acme/api"]
+  },
+  "responses": [
+    {
+      "match": ["api.github.com/repos/acme/web/code-scanning/alerts", "state=open"],
+      "json": [
+        {
+          "number": 41,
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/41",
+          "html_url": "https://github.com/acme/web/security/code-scanning/41",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/sql-injection",
+            "severity": "error",
+            "description": "Database query built from user-controlled sources",
+            "name": "js/sql-injection",
+            "tags": ["security", "external/cwe/cwe-089"],
+            "security_severity_level": "critical"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Database query built from user-controlled sources."
+            },
+            "location": {
+              "path": "src/server/db/orders.ts",
+              "start_line": 17,
+              "end_line": 17,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/41/instances"
+        },
+        {
+          "number": 37,
+          "created_at": "__AGO_12d__",
+          "updated_at": "__AGO_12d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/37",
+          "html_url": "https://github.com/acme/web/security/code-scanning/37",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/path-injection",
+            "severity": "error",
+            "description": "Uncontrolled data used in path expression",
+            "name": "js/path-injection",
+            "tags": ["security", "external/cwe/cwe-022"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Uncontrolled data used in path expression."
+            },
+            "location": {
+              "path": "src/server/files.ts",
+              "start_line": 28,
+              "end_line": 28,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/37/instances"
+        },
+        {
+          "number": 33,
+          "created_at": "__AGO_20d__",
+          "updated_at": "__AGO_20d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/33",
+          "html_url": "https://github.com/acme/web/security/code-scanning/33",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/reflected-xss",
+            "severity": "error",
+            "description": "Reflected cross-site scripting",
+            "name": "js/reflected-xss",
+            "tags": ["security", "external/cwe/cwe-079"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Reflected cross-site scripting."
+            },
+            "location": {
+              "path": "src/pages/search.tsx",
+              "start_line": 39,
+              "end_line": 39,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/33/instances"
+        },
+        {
+          "number": 29,
+          "created_at": "__AGO_33d__",
+          "updated_at": "__AGO_33d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/29",
+          "html_url": "https://github.com/acme/web/security/code-scanning/29",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/insecure-randomness",
+            "severity": "warning",
+            "description": "Insecure randomness",
+            "name": "js/insecure-randomness",
+            "tags": ["security", "external/cwe/cwe-338"],
+            "security_severity_level": "medium"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Insecure randomness."
+            },
+            "location": {
+              "path": "src/lib/token.ts",
+              "start_line": 50,
+              "end_line": 50,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/29/instances"
+        },
+        {
+          "number": 44,
+          "created_at": "__AGO_1d__",
+          "updated_at": "__AGO_1d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/44",
+          "html_url": "https://github.com/acme/web/security/code-scanning/44",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/unused-local-variable",
+            "severity": "note",
+            "description": "Unused variable, import, function or class",
+            "name": "js/unused-local-variable",
+            "tags": ["maintainability"]
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Unused variable, import, function or class."
+            },
+            "location": {
+              "path": "src/lib/format.ts",
+              "start_line": 72,
+              "end_line": 72,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/44/instances"
+        },
+        {
+          "number": 26,
+          "created_at": "__AGO_45d__",
+          "updated_at": "__AGO_45d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/26",
+          "html_url": "https://github.com/acme/web/security/code-scanning/26",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/regex/missing-regexp-anchor",
+            "severity": "warning",
+            "description": "Missing regular expression anchor",
+            "name": "js/regex/missing-regexp-anchor",
+            "tags": ["security", "external/cwe/cwe-020"],
+            "security_severity_level": "medium"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Missing regular expression anchor."
+            },
+            "location": {
+              "path": "src/lib/urls.ts",
+              "start_line": 94,
+              "end_line": 94,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/26/instances"
+        }
+      ]
+    },
+    {
+      "match": ["api.github.com/repos/acme/web/code-scanning/alerts", "sort=updated"],
+      "json": [
+        {
+          "number": 39,
+          "created_at": "__AGO_10d__",
+          "updated_at": "__AGO_4d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/39",
+          "html_url": "https://github.com/acme/web/security/code-scanning/39",
+          "state": "fixed",
+          "fixed_at": "__AGO_4d__",
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/missing-rate-limiting",
+            "severity": "warning",
+            "description": "Missing rate limiting",
+            "name": "js/missing-rate-limiting",
+            "tags": ["security", "external/cwe/cwe-770"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "fixed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Missing rate limiting."
+            },
+            "location": {
+              "path": "src/server/routes/login.ts",
+              "start_line": 61,
+              "end_line": 61,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/39/instances"
+        },
+        {
+          "number": 35,
+          "created_at": "__AGO_25d__",
+          "updated_at": "__AGO_15d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/35",
+          "html_url": "https://github.com/acme/web/security/code-scanning/35",
+          "state": "fixed",
+          "fixed_at": "__AGO_15d__",
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/clear-text-logging",
+            "severity": "error",
+            "description": "Clear-text logging of sensitive information",
+            "name": "js/clear-text-logging",
+            "tags": ["security", "external/cwe/cwe-312"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "fixed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Clear-text logging of sensitive information."
+            },
+            "location": {
+              "path": "src/server/logger.ts",
+              "start_line": 83,
+              "end_line": 83,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/35/instances"
+        },
+        {
+          "number": 30,
+          "created_at": "__AGO_40d__",
+          "updated_at": "__AGO_30d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/30",
+          "html_url": "https://github.com/acme/web/security/code-scanning/30",
+          "state": "dismissed",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": "__AGO_30d__",
+          "dismissed_reason": "won't fix",
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/incomplete-sanitization",
+            "severity": "warning",
+            "description": "Incomplete string escaping or encoding",
+            "name": "js/incomplete-sanitization",
+            "tags": ["security", "external/cwe/cwe-116"],
+            "security_severity_level": "low"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "dismissed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Incomplete string escaping or encoding."
+            },
+            "location": {
+              "path": "src/lib/escape.ts",
+              "start_line": 105,
+              "end_line": 105,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/30/instances"
+        },
+        {
+          "number": 21,
+          "created_at": "__AGO_70d__",
+          "updated_at": "__AGO_50d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/21",
+          "html_url": "https://github.com/acme/web/security/code-scanning/21",
+          "state": "fixed",
+          "fixed_at": "__AGO_50d__",
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/reflected-xss",
+            "severity": "error",
+            "description": "Reflected cross-site scripting",
+            "name": "js/reflected-xss",
+            "tags": ["security", "external/cwe/cwe-079"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "fixed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Reflected cross-site scripting."
+            },
+            "location": {
+              "path": "src/pages/search.tsx",
+              "start_line": 39,
+              "end_line": 39,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/21/instances"
+        },
+        {
+          "number": 18,
+          "created_at": "__AGO_80d__",
+          "updated_at": "__AGO_62d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/18",
+          "html_url": "https://github.com/acme/web/security/code-scanning/18",
+          "state": "fixed",
+          "fixed_at": "__AGO_62d__",
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/path-injection",
+            "severity": "error",
+            "description": "Uncontrolled data used in path expression",
+            "name": "js/path-injection",
+            "tags": ["security", "external/cwe/cwe-022"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "fixed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Uncontrolled data used in path expression."
+            },
+            "location": {
+              "path": "src/server/files.ts",
+              "start_line": 28,
+              "end_line": 28,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/18/instances"
+        },
+        {
+          "number": 41,
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/41",
+          "html_url": "https://github.com/acme/web/security/code-scanning/41",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/sql-injection",
+            "severity": "error",
+            "description": "Database query built from user-controlled sources",
+            "name": "js/sql-injection",
+            "tags": ["security", "external/cwe/cwe-089"],
+            "security_severity_level": "critical"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Database query built from user-controlled sources."
+            },
+            "location": {
+              "path": "src/server/db/orders.ts",
+              "start_line": 17,
+              "end_line": 17,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/41/instances"
+        },
+        {
+          "number": 37,
+          "created_at": "__AGO_12d__",
+          "updated_at": "__AGO_12d__",
+          "url": "https://api.github.com/repos/acme/web/code-scanning/alerts/37",
+          "html_url": "https://github.com/acme/web/security/code-scanning/37",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/path-injection",
+            "severity": "error",
+            "description": "Uncontrolled data used in path expression",
+            "name": "js/path-injection",
+            "tags": ["security", "external/cwe/cwe-022"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Uncontrolled data used in path expression."
+            },
+            "location": {
+              "path": "src/server/files.ts",
+              "start_line": 28,
+              "end_line": 28,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/web/code-scanning/alerts/37/instances"
+        }
+      ]
+    },
+    {
+      "match": ["api.github.com/repos/acme/api/code-scanning/alerts", "state=open"],
+      "json": [
+        {
+          "number": 12,
+          "created_at": "__AGO_6d__",
+          "updated_at": "__AGO_6d__",
+          "url": "https://api.github.com/repos/acme/api/code-scanning/alerts/12",
+          "html_url": "https://github.com/acme/api/security/code-scanning/12",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/missing-rate-limiting",
+            "severity": "warning",
+            "description": "Missing rate limiting",
+            "name": "js/missing-rate-limiting",
+            "tags": ["security", "external/cwe/cwe-770"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Missing rate limiting."
+            },
+            "location": {
+              "path": "src/server/routes/login.ts",
+              "start_line": 61,
+              "end_line": 61,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/api/code-scanning/alerts/12/instances"
+        },
+        {
+          "number": 9,
+          "created_at": "__AGO_52d__",
+          "updated_at": "__AGO_52d__",
+          "url": "https://api.github.com/repos/acme/api/code-scanning/alerts/9",
+          "html_url": "https://github.com/acme/api/security/code-scanning/9",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/incomplete-sanitization",
+            "severity": "warning",
+            "description": "Incomplete string escaping or encoding",
+            "name": "js/incomplete-sanitization",
+            "tags": ["security", "external/cwe/cwe-116"],
+            "security_severity_level": "low"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Incomplete string escaping or encoding."
+            },
+            "location": {
+              "path": "src/lib/escape.ts",
+              "start_line": 105,
+              "end_line": 105,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/api/code-scanning/alerts/9/instances"
+        }
+      ]
+    },
+    {
+      "match": ["api.github.com/repos/acme/api/code-scanning/alerts", "sort=updated"],
+      "json": [
+        {
+          "number": 10,
+          "created_at": "__AGO_30d__",
+          "updated_at": "__AGO_8d__",
+          "url": "https://api.github.com/repos/acme/api/code-scanning/alerts/10",
+          "html_url": "https://github.com/acme/api/security/code-scanning/10",
+          "state": "fixed",
+          "fixed_at": "__AGO_8d__",
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/clear-text-logging",
+            "severity": "error",
+            "description": "Clear-text logging of sensitive information",
+            "name": "js/clear-text-logging",
+            "tags": ["security", "external/cwe/cwe-312"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "fixed",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Clear-text logging of sensitive information."
+            },
+            "location": {
+              "path": "src/server/logger.ts",
+              "start_line": 83,
+              "end_line": 83,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/api/code-scanning/alerts/10/instances"
+        },
+        {
+          "number": 12,
+          "created_at": "__AGO_6d__",
+          "updated_at": "__AGO_6d__",
+          "url": "https://api.github.com/repos/acme/api/code-scanning/alerts/12",
+          "html_url": "https://github.com/acme/api/security/code-scanning/12",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/missing-rate-limiting",
+            "severity": "warning",
+            "description": "Missing rate limiting",
+            "name": "js/missing-rate-limiting",
+            "tags": ["security", "external/cwe/cwe-770"],
+            "security_severity_level": "high"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Missing rate limiting."
+            },
+            "location": {
+              "path": "src/server/routes/login.ts",
+              "start_line": 61,
+              "end_line": 61,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/api/code-scanning/alerts/12/instances"
+        },
+        {
+          "number": 9,
+          "created_at": "__AGO_52d__",
+          "updated_at": "__AGO_52d__",
+          "url": "https://api.github.com/repos/acme/api/code-scanning/alerts/9",
+          "html_url": "https://github.com/acme/api/security/code-scanning/9",
+          "state": "open",
+          "fixed_at": null,
+          "dismissed_by": null,
+          "dismissed_at": null,
+          "dismissed_reason": null,
+          "dismissed_comment": null,
+          "rule": {
+            "id": "js/incomplete-sanitization",
+            "severity": "warning",
+            "description": "Incomplete string escaping or encoding",
+            "name": "js/incomplete-sanitization",
+            "tags": ["security", "external/cwe/cwe-116"],
+            "security_severity_level": "low"
+          },
+          "tool": {
+            "name": "CodeQL",
+            "guid": null,
+            "version": "2.23.3"
+          },
+          "most_recent_instance": {
+            "ref": "refs/heads/main",
+            "analysis_key": ".github/workflows/codeql.yml:analyze",
+            "environment": "{\"language\":\"javascript-typescript\"}",
+            "category": "/language:javascript-typescript",
+            "state": "open",
+            "commit_sha": "39406e42cb832f683daa691dd652a8dc36ee8930",
+            "message": {
+              "text": "Incomplete string escaping or encoding."
+            },
+            "location": {
+              "path": "src/lib/escape.ts",
+              "start_line": 105,
+              "end_line": 105,
+              "start_column": 7,
+              "end_column": 31
+            },
+            "classifications": []
+          },
+          "instances_url": "https://api.github.com/repos/acme/api/code-scanning/alerts/9/instances"
+        }
+      ]
+    }
+  ]
+}

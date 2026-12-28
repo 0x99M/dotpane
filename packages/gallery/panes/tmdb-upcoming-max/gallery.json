@@ -1,0 +1,22 @@
+{
+  "order": 1105,
+  "plan": "max",
+  "extends": "tmdb-upcoming",
+  "summary": "Upcoming movies, trending movies and TV today or this week, and a watchlist you keep.",
+  "tags": ["movies", "tv", "tmdb", "entertainment", "watchlist"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Browse.",
+      "text": "Tabs show upcoming movies and TMDB's trending movies and TV shows, today or this week. Each tab asks TMDB when you open it, at most once an hour, with your token as a placeholder."
+    },
+    {
+      "head": "Save.",
+      "text": "The star on a poster adds it to your watchlist, which is kept in the pane's storage with its poster and date."
+    },
+    {
+      "head": "Watch.",
+      "text": "In the watchlist you tick what you have seen or remove it; unseen titles come first, the soonest release at the top."
+    }
+  ]
+}

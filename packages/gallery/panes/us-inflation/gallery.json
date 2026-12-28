@@ -1,0 +1,22 @@
+{
+  "order": 4818,
+  "plan": "pro",
+  "summary": "The US 12-month CPI inflation rate, this month's change, and core, food, energy and shelter.",
+  "note": "A BLS API key has to be renewed every year.",
+  "tags": ["inflation", "economy", "cpi", "bls", "prices", "finance", "usa"],
+  "refresh": "Every 12 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Twice a day the pane asks the BLS Public Data API for six CPI-U series over the last two years, with your free BLS key as a placeholder the server fills in."
+    },
+    {
+      "head": "Work out.",
+      "text": "It compares the newest month's index with the same month a year before for the 12-month rate, and with the month before (seasonally adjusted) for the monthly change."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is all-items inflation. Below are core (without food and energy), food, energy and shelter, each over 12 months."
+    }
+  ]
+}

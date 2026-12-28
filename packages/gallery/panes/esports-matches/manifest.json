@@ -1,0 +1,38 @@
+{
+  "name": "Esports matches",
+  "description": "The next matches for one esports game from PandaScore: who plays whom, when, in which league and how many games.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "game": {
+      "type": "select",
+      "label": "Game",
+      "options": [
+        "League of Legends",
+        "Counter-Strike",
+        "Dota 2",
+        "Valorant",
+        "Rocket League",
+        "Overwatch",
+        "Rainbow Six Siege",
+        "Call of Duty",
+        "PUBG",
+        "Mobile Legends",
+        "EA Sports FC"
+      ],
+      "default": "League of Legends"
+    },
+    "topTiers": {
+      "type": "boolean",
+      "label": "Only S and A tier tournaments",
+      "default": false
+    }
+  },
+  "secrets": {
+    "PANDASCORE_TOKEN": {
+      "label": "PandaScore access token (the free Fixtures plan is enough)",
+      "hosts": ["api.pandascore.co"],
+      "required": true
+    }
+  },
+  "network": ["api.pandascore.co"]
+}

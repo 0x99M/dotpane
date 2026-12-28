@@ -1,0 +1,39 @@
+<div class="pane">
+  <div class="bar">
+    <select id="mode" aria-label="Question type">
+      <option value="pick">Pick the capital</option>
+      <option value="type">Type the capital</option>
+      <option value="reverse">Name the country</option>
+      <option value="review">Review my misses</option>
+    </select>
+    <span id="streak" class="muted"></span>
+  </div>
+  <div class="layout">
+    <div class="quiz">
+      <div class="ask">
+        <span id="lead" class="muted"></span>
+        <b id="prompt"></b>
+        <span id="where" class="chip"></span>
+      </div>
+      <div id="choices" class="choices" role="group" aria-label="Answers"></div>
+      <form id="typed" class="typed" hidden>
+        <input
+          id="answer"
+          maxlength="40"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Capital city"
+          aria-label="Capital city"
+        />
+        <button type="submit" class="primary">Check</button>
+        <button id="skip" type="button">Skip</button>
+      </form>
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+    <aside class="progress" aria-label="Progress by continent">
+      <b>Known</b>
+      <ul id="continents"></ul>
+      <button id="reset" type="button" class="small">Reset progress</button>
+    </aside>
+  </div>
+</div>

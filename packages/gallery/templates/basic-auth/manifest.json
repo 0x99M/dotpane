@@ -1,0 +1,21 @@
+{
+  "name": "Jira: who am I",
+  "description": "Checks a Jira Cloud email and API token by asking Jira who they belong to.",
+  "size": { "default": [3, 2], "min": [3, 2] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Jira site (your-team, from your-team.atlassian.net)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "JIRA_EMAIL": {
+      "label": "Atlassian account email",
+      "hosts": ["*.atlassian.net"],
+      "required": true
+    },
+    "JIRA_TOKEN": { "label": "Atlassian API token", "hosts": ["*.atlassian.net"], "required": true }
+  },
+  "network": ["*.atlassian.net"]
+}

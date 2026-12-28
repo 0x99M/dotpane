@@ -1,0 +1,21 @@
+{
+  "order": 1202,
+  "plan": "pro",
+  "summary": "The open merge requests of a GitLab project, the longest waiting first.",
+  "tags": ["gitlab", "devops", "code-review"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitLab.com for the open merge requests of the project in its settings, oldest first, with your token as a placeholder."
+    },
+    {
+      "head": "Mark.",
+      "text": "Drafts and merge requests with conflicts get a mark, so the ones that can move are easy to spot."
+    },
+    {
+      "head": "Wait.",
+      "text": "Each row shows who opened it, the branch it targets, its comment count and how long it has waited."
+    }
+  ]
+}

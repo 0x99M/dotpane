@@ -1,0 +1,21 @@
+{
+  "order": 1514,
+  "plan": "pro",
+  "summary": "A GitHub project as a board: a column per status with each item's title, number and assignees.",
+  "tags": ["github", "projects", "kanban", "devops", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "With no owner or number set, the pane opens your most recently updated open project. Set an owner and number to show any project your token can read."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one GraphQL call reads the project's Status options and up to 100 items, with your token as a placeholder."
+    },
+    {
+      "head": "Board.",
+      "text": "Each status becomes a column in the project's own order, with issues, pull requests and drafts as cards. Closed items are struck through."
+    }
+  ]
+}

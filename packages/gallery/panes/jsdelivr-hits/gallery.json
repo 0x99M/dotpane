@@ -1,0 +1,21 @@
+{
+  "order": 3104,
+  "plan": "pro",
+  "summary": "CDN hits for an npm package or GitHub repo on jsDelivr, with the change and a daily sparkline.",
+  "tags": ["jsdelivr", "cdn", "npm", "javascript", "stats", "devops"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks jsDelivr's public stats API (data.jsdelivr.com) for the package in its settings. No key is needed; the answer is cached for an hour."
+    },
+    {
+      "head": "Why slowly.",
+      "text": "jsDelivr adds up its numbers once a day, about two days behind, so asking more often would show nothing new."
+    },
+    {
+      "head": "Show.",
+      "text": "The big number is the hits in the period, with the change on the period before, a sparkline of each day, the package's rank and the bandwidth served."
+    }
+  ]
+}

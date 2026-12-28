@@ -1,0 +1,106 @@
+{
+  "responses": [
+    {
+      "match": ["api.brevo.com/v3/emailCampaigns?status=sent"],
+      "json": {
+        "campaigns": [
+          {
+            "id": 42,
+            "name": "November newsletter",
+            "subject": "What's new this month",
+            "type": "classic",
+            "status": "sent",
+            "scheduledAt": "__AGO_3d__",
+            "testSent": false,
+            "header": "[DEFAULT_HEADER]",
+            "footer": "[DEFAULT_FOOTER]",
+            "sender": { "name": "Example News", "id": 1, "email": "news@example.com" },
+            "replyTo": "news@example.com",
+            "toField": "{{contact.FIRSTNAME}}",
+            "htmlContent": "",
+            "tag": "newsletter",
+            "inlineImageActivation": false,
+            "mirrorActive": true,
+            "recipients": { "lists": [2], "exclusionLists": [] },
+            "statistics": {
+              "globalStats": {
+                "uniqueClicks": 412,
+                "clickers": 455,
+                "complaints": 1,
+                "delivered": 6830,
+                "sent": 6871,
+                "softBounces": 29,
+                "hardBounces": 12,
+                "uniqueViews": 2980,
+                "trackableViews": 2710,
+                "trackableViewsRate": 39.68,
+                "estimatedViews": 3120,
+                "unsubscriptions": 17,
+                "viewed": 4430,
+                "deferred": 0
+              },
+              "campaignStats": [],
+              "mirrorClick": 23,
+              "remaining": 0,
+              "linksStats": {},
+              "statsByDomain": {},
+              "statsByDevice": {},
+              "statsByBrowser": {}
+            },
+            "createdAt": "__AGO_5d__",
+            "modifiedAt": "__AGO_3d__",
+            "sentDate": "__AGO_3d__"
+          },
+          {
+            "id": 41,
+            "name": "Black week early access",
+            "subject": "You're in early",
+            "type": "classic",
+            "status": "sent",
+            "scheduledAt": "__AGO_12d__",
+            "testSent": false,
+            "header": "[DEFAULT_HEADER]",
+            "footer": "[DEFAULT_FOOTER]",
+            "sender": { "name": "Example News", "id": 1, "email": "news@example.com" },
+            "replyTo": "news@example.com",
+            "toField": "",
+            "htmlContent": "",
+            "tag": "promo",
+            "inlineImageActivation": false,
+            "mirrorActive": true,
+            "recipients": { "lists": [2, 5], "exclusionLists": [] },
+            "statistics": {
+              "globalStats": {
+                "uniqueClicks": 690,
+                "clickers": 741,
+                "complaints": 2,
+                "delivered": 7012,
+                "sent": 7060,
+                "softBounces": 31,
+                "hardBounces": 17,
+                "uniqueViews": 3400,
+                "trackableViews": 3120,
+                "trackableViewsRate": 44.5,
+                "estimatedViews": 3590,
+                "unsubscriptions": 24,
+                "viewed": 5210,
+                "deferred": 0
+              },
+              "campaignStats": [],
+              "mirrorClick": 30,
+              "remaining": 0,
+              "linksStats": {},
+              "statsByDomain": {},
+              "statsByDevice": {},
+              "statsByBrowser": {}
+            },
+            "createdAt": "__AGO_14d__",
+            "modifiedAt": "__AGO_12d__",
+            "sentDate": "__AGO_12d__"
+          }
+        ],
+        "count": 27
+      }
+    }
+  ]
+}

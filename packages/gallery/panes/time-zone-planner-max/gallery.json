@@ -1,0 +1,22 @@
+{
+  "order": 113,
+  "plan": "max",
+  "extends": "time-zone-planner",
+  "summary": "A meeting planner: 24-hour bands per city, working hours shaded, pick an hour to see it everywhere.",
+  "tags": ["time", "time-zones", "meetings", "remote-work", "planner"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Line up.",
+      "text": "Each city gets a band of 24 hours lined up under your own day, so one column is one moment everywhere. Day changes are named."
+    },
+    {
+      "head": "Shade.",
+      "text": "Working hours from the settings are lime and the night is dark. Columns where everyone is at work are marked, and the longest stretch is named."
+    },
+    {
+      "head": "Pick.",
+      "text": "Click an hour to list it in every city, or choose another day to plan around a daylight saving change."
+    }
+  ]
+}

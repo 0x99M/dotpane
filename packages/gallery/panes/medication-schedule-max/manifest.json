@@ -1,0 +1,15 @@
+{
+  "name": "Medication log",
+  "description": "Your own medicine reminder list with a history of every tick: a grid of the last 14 or 30 days for each medicine, a count of what is left that goes down as you tick, the day it runs out and a refill-soon mark, and a CSV export. A plain log: it gives no advice. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "refillDays": {
+      "type": "number",
+      "label": "Mark refill soon when this many days are left",
+      "default": 7,
+      "min": 1,
+      "max": 60
+    }
+  },
+  "network": []
+}

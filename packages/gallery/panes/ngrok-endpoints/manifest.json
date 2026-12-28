@@ -1,0 +1,13 @@
+{
+  "name": "ngrok endpoints",
+  "description": "The endpoints online on your ngrok account: public URL, where each forwards to, agent or cloud, region and how long it has been up.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "secrets": {
+    "NGROK_API_KEY": {
+      "label": "ngrok API key",
+      "hosts": ["api.ngrok.com"],
+      "required": true
+    }
+  },
+  "network": ["api.ngrok.com"]
+}

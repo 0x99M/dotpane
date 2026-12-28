@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span class="title" id="repo" data-dash-private>Discussion desk</span>
+    <span id="summary"></span>
+  </header>
+  <dl class="stats">
+    <div>
+      <dt>Discussions</dt>
+      <dd id="total">–</dd>
+    </div>
+    <div>
+      <dt>Unanswered</dt>
+      <dd id="unanswered">–</dd>
+    </div>
+    <div>
+      <dt>Answer rate</dt>
+      <dd id="rate">–</dd>
+    </div>
+    <div>
+      <dt>Unanswered, 7 days</dt>
+      <dd id="week">–</dd>
+    </div>
+  </dl>
+  <div class="tabs" role="tablist" aria-label="Discussions">
+    <button type="button" role="tab" id="tab-latest" aria-selected="true">Latest</button>
+    <button type="button" role="tab" id="tab-unanswered" aria-selected="false">Unanswered</button>
+  </div>
+  <div role="group" id="cats" class="cats" aria-label="Filter by category"></div>
+  <ol id="list" role="tabpanel" aria-labelledby="tab-latest"></ol>
+  <p id="note" role="status"></p>
+</div>

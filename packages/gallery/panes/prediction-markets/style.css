@@ -1,0 +1,136 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+  white-space: nowrap;
+}
+
+.title {
+  color: var(--dash-text, #17191c);
+  font-weight: 800;
+}
+
+#what {
+  overflow: hidden;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+ul {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li + li {
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.market {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 52px;
+  gap: 2px 10px;
+  width: 100%;
+  padding: 7px 2px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.market:hover .q {
+  text-decoration: underline;
+}
+
+.market:focus-visible {
+  outline: 2px solid #3f5800;
+  outline-offset: 1px;
+}
+
+.q {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-weight: 700;
+}
+
+.prob {
+  grid-row: span 2;
+  align-self: center;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.prob small {
+  display: block;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.bar {
+  height: 5px;
+  margin: 3px 0;
+  border-radius: 3px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: #c9f24d;
+  box-shadow: inset 0 0 0 1px #3f5800;
+}
+
+.meta {
+  grid-column: 1;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 8px 0;
+  color: var(--dash-muted, #555d6a);
+}
+
+footer {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+footer.error {
+  color: #a3261b;
+  font-weight: 700;
+}

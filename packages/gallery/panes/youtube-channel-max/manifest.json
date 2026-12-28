@@ -1,0 +1,28 @@
+{
+  "name": "YouTube studio board",
+  "description": "A YouTube channel's latest videos with their views, its subscriber and view growth over 30 days, and how it compares with other channels.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "channels": {
+      "type": "string[]",
+      "label": "Channels: handles (@name) or IDs (UC…); the first is yours",
+      "default": ["@YouTube", "@GoogleDevelopers"]
+    },
+    "videos": {
+      "type": "number",
+      "label": "Latest videos to list",
+      "default": 10,
+      "min": 3,
+      "max": 25
+    }
+  },
+  "secrets": {
+    "YOUTUBE_API_KEY": {
+      "label": "YouTube Data API v3 key",
+      "hosts": ["www.googleapis.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["www.googleapis.com"]
+}

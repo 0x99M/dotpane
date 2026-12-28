@@ -1,0 +1,34 @@
+<div class="pane">
+  <section class="side" aria-label="Notes">
+    <div class="find">
+      <input
+        id="search"
+        type="search"
+        placeholder="Search notes"
+        aria-label="Search notes"
+        autocomplete="off"
+      />
+      <button id="new" type="button">New</button>
+    </div>
+    <ul id="list" data-dash-private></ul>
+    <p id="count" class="muted"></p>
+  </section>
+  <section id="sheet" class="sheet" aria-label="Note">
+    <div class="tools">
+      <button id="mode" type="button">Edit</button>
+      <div id="colours" class="colours" role="group" aria-label="Colour"></div>
+      <button id="pin" type="button" aria-pressed="false">Pin</button>
+      <button id="delete" type="button">Delete</button>
+      <span id="status" class="muted" aria-live="polite"></span>
+    </div>
+    <textarea
+      id="text"
+      data-dash-private
+      maxlength="8000"
+      aria-label="Note text"
+      placeholder="# Title&#10;Write here. **bold**, *italic*, - lists, [links](https://example.com)"
+      hidden
+    ></textarea>
+    <div id="view" data-dash-private class="view"></div>
+  </section>
+</div>

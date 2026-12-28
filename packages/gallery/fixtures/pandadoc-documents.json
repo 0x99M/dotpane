@@ -1,0 +1,51 @@
+{
+  "responses": [
+    {
+      "match": ["api.pandadoc.com/public/v1/documents?status=1&"],
+      "json": {
+        "results": [
+          {
+            "id": "XjV64iXRJMerjSpk428QSF",
+            "name": "Website redesign proposal",
+            "status": "document.sent",
+            "date_created": "__AGO_9d__",
+            "date_modified": "__AGO_8d__",
+            "date_sent": "__AGO_8d__",
+            "date_completed": null,
+            "expiration_date": "__IN_3d__",
+            "version": "2"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.pandadoc.com/public/v1/documents?status=5&"],
+      "json": {
+        "results": [
+          {
+            "id": "f9CbJKS4ZAs6nU629cuowb",
+            "name": "Digital Marketing Proposal",
+            "status": "document.viewed",
+            "date_created": "__AGO_3d__",
+            "date_modified": "__AGO_1d__",
+            "date_sent": "__AGO_2d__",
+            "date_completed": null,
+            "expiration_date": "__IN_40d__",
+            "version": "2"
+          },
+          {
+            "id": "VFU2v7oq3ZiKCHD936eoHg",
+            "name": "Annual support contract",
+            "status": "document.viewed",
+            "date_created": "__AGO_6h__",
+            "date_modified": "__AGO_2h__",
+            "date_sent": "__AGO_5h__",
+            "date_completed": null,
+            "expiration_date": null,
+            "version": "2"
+          }
+        ]
+      }
+    }
+  ]
+}

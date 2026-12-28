@@ -1,0 +1,2403 @@
+{
+  "props": {
+    "currency": "Euro (EUR)"
+  },
+  "storage": {
+    "holdings": [
+      {
+        "id": "h1",
+        "m": "XAU",
+        "q": 2,
+        "u": "oz",
+        "paid": 5200,
+        "n": "Two 1 oz coins"
+      },
+      {
+        "id": "h2",
+        "m": "XAG",
+        "q": 500,
+        "u": "g",
+        "paid": 410,
+        "n": "Bar"
+      }
+    ]
+  },
+  "responses": [
+    {
+      "match": ["api.gold-api.com/price/XAU/EUR"],
+      "json": {
+        "currency": "EUR",
+        "currencySymbol": "\u20ac",
+        "exchangeRate": 0.9086,
+        "name": "Gold",
+        "price": 3518.79884,
+        "symbol": "XAU",
+        "updatedAt": "__AGO_2m__",
+        "updatedAtReadable": "a few minutes ago"
+      }
+    },
+    {
+      "match": ["api.gold-api.com/price/XAG/EUR"],
+      "json": {
+        "currency": "EUR",
+        "currencySymbol": "\u20ac",
+        "exchangeRate": 0.9086,
+        "name": "Silver",
+        "price": 43.30842,
+        "symbol": "XAG",
+        "updatedAt": "__AGO_2m__",
+        "updatedAtReadable": "a few minutes ago"
+      }
+    },
+    {
+      "match": ["api.gold-api.com/price/XPT/EUR"],
+      "json": {
+        "currency": "EUR",
+        "currencySymbol": "\u20ac",
+        "exchangeRate": 0.9086,
+        "name": "Platinum",
+        "price": 1298.3894,
+        "symbol": "XPT",
+        "updatedAt": "__AGO_2m__",
+        "updatedAtReadable": "a few minutes ago"
+      }
+    },
+    {
+      "match": ["api.gold-api.com/price/XPD/EUR"],
+      "json": {
+        "currency": "EUR",
+        "currencySymbol": "\u20ac",
+        "exchangeRate": 0.9086,
+        "name": "Palladium",
+        "price": 887.47505,
+        "symbol": "XPD",
+        "updatedAt": "__AGO_2m__",
+        "updatedAtReadable": "a few minutes ago"
+      }
+    },
+    {
+      "match": ["api.gold-api.com/history", "symbol=XAU"],
+      "json": [
+        {
+          "day": "__AGO_200d__",
+          "avg_price": 2638.8
+        },
+        {
+          "day": "__AGO_199d__",
+          "avg_price": 2633.86
+        },
+        {
+          "day": "__AGO_198d__",
+          "avg_price": 2671.87
+        },
+        {
+          "day": "__AGO_197d__",
+          "avg_price": 2640.96
+        },
+        {
+          "day": "__AGO_194d__",
+          "avg_price": 2689.0
+        },
+        {
+          "day": "__AGO_193d__",
+          "avg_price": 2684.12
+        },
+        {
+          "day": "__AGO_192d__",
+          "avg_price": 2670.28
+        },
+        {
+          "day": "__AGO_191d__",
+          "avg_price": 2705.51
+        },
+        {
+          "day": "__AGO_190d__",
+          "avg_price": 2681.04
+        },
+        {
+          "day": "__AGO_187d__",
+          "avg_price": 2725.13
+        },
+        {
+          "day": "__AGO_186d__",
+          "avg_price": 2707.35
+        },
+        {
+          "day": "__AGO_185d__",
+          "avg_price": 2714.78
+        },
+        {
+          "day": "__AGO_184d__",
+          "avg_price": 2742.84
+        },
+        {
+          "day": "__AGO_183d__",
+          "avg_price": 2775.54
+        },
+        {
+          "day": "__AGO_180d__",
+          "avg_price": 2747.25
+        },
+        {
+          "day": "__AGO_179d__",
+          "avg_price": 2759.94
+        },
+        {
+          "day": "__AGO_178d__",
+          "avg_price": 2793.02
+        },
+        {
+          "day": "__AGO_177d__",
+          "avg_price": 2820.6
+        },
+        {
+          "day": "__AGO_176d__",
+          "avg_price": 2801.91
+        },
+        {
+          "day": "__AGO_173d__",
+          "avg_price": 2808.09
+        },
+        {
+          "day": "__AGO_172d__",
+          "avg_price": 2853.43
+        },
+        {
+          "day": "__AGO_171d__",
+          "avg_price": 2796.53
+        },
+        {
+          "day": "__AGO_170d__",
+          "avg_price": 2857.79
+        },
+        {
+          "day": "__AGO_169d__",
+          "avg_price": 2825.19
+        },
+        {
+          "day": "__AGO_166d__",
+          "avg_price": 2833.47
+        },
+        {
+          "day": "__AGO_165d__",
+          "avg_price": 2837.71
+        },
+        {
+          "day": "__AGO_164d__",
+          "avg_price": 2856.91
+        },
+        {
+          "day": "__AGO_163d__",
+          "avg_price": 2898.03
+        },
+        {
+          "day": "__AGO_162d__",
+          "avg_price": 2860.24
+        },
+        {
+          "day": "__AGO_159d__",
+          "avg_price": 2906.35
+        },
+        {
+          "day": "__AGO_158d__",
+          "avg_price": 2916.47
+        },
+        {
+          "day": "__AGO_157d__",
+          "avg_price": 2903.97
+        },
+        {
+          "day": "__AGO_156d__",
+          "avg_price": 2922.35
+        },
+        {
+          "day": "__AGO_155d__",
+          "avg_price": 2894.43
+        },
+        {
+          "day": "__AGO_152d__",
+          "avg_price": 2912.35
+        },
+        {
+          "day": "__AGO_151d__",
+          "avg_price": 2928.76
+        },
+        {
+          "day": "__AGO_150d__",
+          "avg_price": 2968.49
+        },
+        {
+          "day": "__AGO_149d__",
+          "avg_price": 2956.66
+        },
+        {
+          "day": "__AGO_148d__",
+          "avg_price": 2954.68
+        },
+        {
+          "day": "__AGO_145d__",
+          "avg_price": 2992.39
+        },
+        {
+          "day": "__AGO_144d__",
+          "avg_price": 2989.01
+        },
+        {
+          "day": "__AGO_143d__",
+          "avg_price": 2984.08
+        },
+        {
+          "day": "__AGO_142d__",
+          "avg_price": 3025.83
+        },
+        {
+          "day": "__AGO_141d__",
+          "avg_price": 3025.1
+        },
+        {
+          "day": "__AGO_138d__",
+          "avg_price": 3010.46
+        },
+        {
+          "day": "__AGO_137d__",
+          "avg_price": 3040.59
+        },
+        {
+          "day": "__AGO_136d__",
+          "avg_price": 3043.13
+        },
+        {
+          "day": "__AGO_135d__",
+          "avg_price": 3074.84
+        },
+        {
+          "day": "__AGO_134d__",
+          "avg_price": 3070.33
+        },
+        {
+          "day": "__AGO_131d__",
+          "avg_price": 3056.22
+        },
+        {
+          "day": "__AGO_130d__",
+          "avg_price": 3113.44
+        },
+        {
+          "day": "__AGO_129d__",
+          "avg_price": 3055.81
+        },
+        {
+          "day": "__AGO_128d__",
+          "avg_price": 3084.12
+        },
+        {
+          "day": "__AGO_127d__",
+          "avg_price": 3115.42
+        },
+        {
+          "day": "__AGO_124d__",
+          "avg_price": 3088.64
+        },
+        {
+          "day": "__AGO_123d__",
+          "avg_price": 3119.94
+        },
+        {
+          "day": "__AGO_122d__",
+          "avg_price": 3092.3
+        },
+        {
+          "day": "__AGO_121d__",
+          "avg_price": 3145.64
+        },
+        {
+          "day": "__AGO_120d__",
+          "avg_price": 3159.04
+        },
+        {
+          "day": "__AGO_117d__",
+          "avg_price": 3162.98
+        },
+        {
+          "day": "__AGO_116d__",
+          "avg_price": 3192.07
+        },
+        {
+          "day": "__AGO_115d__",
+          "avg_price": 3155.51
+        },
+        {
+          "day": "__AGO_114d__",
+          "avg_price": 3190.68
+        },
+        {
+          "day": "__AGO_113d__",
+          "avg_price": 3189.11
+        },
+        {
+          "day": "__AGO_110d__",
+          "avg_price": 3206.38
+        },
+        {
+          "day": "__AGO_109d__",
+          "avg_price": 3202.99
+        },
+        {
+          "day": "__AGO_108d__",
+          "avg_price": 3238.69
+        },
+        {
+          "day": "__AGO_107d__",
+          "avg_price": 3252.94
+        },
+        {
+          "day": "__AGO_106d__",
+          "avg_price": 3222.7
+        },
+        {
+          "day": "__AGO_103d__",
+          "avg_price": 3255.82
+        },
+        {
+          "day": "__AGO_102d__",
+          "avg_price": 3214.9
+        },
+        {
+          "day": "__AGO_101d__",
+          "avg_price": 3271.01
+        },
+        {
+          "day": "__AGO_100d__",
+          "avg_price": 3272.9
+        },
+        {
+          "day": "__AGO_99d__",
+          "avg_price": 3306.17
+        },
+        {
+          "day": "__AGO_96d__",
+          "avg_price": 3311.23
+        },
+        {
+          "day": "__AGO_95d__",
+          "avg_price": 3274.94
+        },
+        {
+          "day": "__AGO_94d__",
+          "avg_price": 3289.03
+        },
+        {
+          "day": "__AGO_93d__",
+          "avg_price": 3317.56
+        },
+        {
+          "day": "__AGO_92d__",
+          "avg_price": 3272.36
+        },
+        {
+          "day": "__AGO_89d__",
+          "avg_price": 3325.58
+        },
+        {
+          "day": "__AGO_88d__",
+          "avg_price": 3308.18
+        },
+        {
+          "day": "__AGO_87d__",
+          "avg_price": 3310.16
+        },
+        {
+          "day": "__AGO_86d__",
+          "avg_price": 3311.55
+        },
+        {
+          "day": "__AGO_85d__",
+          "avg_price": 3374.68
+        },
+        {
+          "day": "__AGO_82d__",
+          "avg_price": 3341.44
+        },
+        {
+          "day": "__AGO_81d__",
+          "avg_price": 3357.09
+        },
+        {
+          "day": "__AGO_80d__",
+          "avg_price": 3374.81
+        },
+        {
+          "day": "__AGO_79d__",
+          "avg_price": 3419.99
+        },
+        {
+          "day": "__AGO_78d__",
+          "avg_price": 3361.71
+        },
+        {
+          "day": "__AGO_75d__",
+          "avg_price": 3410.07
+        },
+        {
+          "day": "__AGO_74d__",
+          "avg_price": 3424.4
+        },
+        {
+          "day": "__AGO_73d__",
+          "avg_price": 3457.99
+        },
+        {
+          "day": "__AGO_72d__",
+          "avg_price": 3458.88
+        },
+        {
+          "day": "__AGO_71d__",
+          "avg_price": 3468.73
+        },
+        {
+          "day": "__AGO_68d__",
+          "avg_price": 3438.64
+        },
+        {
+          "day": "__AGO_67d__",
+          "avg_price": 3456.1
+        },
+        {
+          "day": "__AGO_66d__",
+          "avg_price": 3457.5
+        },
+        {
+          "day": "__AGO_65d__",
+          "avg_price": 3507.41
+        },
+        {
+          "day": "__AGO_64d__",
+          "avg_price": 3519.73
+        },
+        {
+          "day": "__AGO_61d__",
+          "avg_price": 3470.5
+        },
+        {
+          "day": "__AGO_60d__",
+          "avg_price": 3478.7
+        },
+        {
+          "day": "__AGO_59d__",
+          "avg_price": 3489.46
+        },
+        {
+          "day": "__AGO_58d__",
+          "avg_price": 3495.65
+        },
+        {
+          "day": "__AGO_57d__",
+          "avg_price": 3523.01
+        },
+        {
+          "day": "__AGO_54d__",
+          "avg_price": 3550.2
+        },
+        {
+          "day": "__AGO_53d__",
+          "avg_price": 3528.53
+        },
+        {
+          "day": "__AGO_52d__",
+          "avg_price": 3512.54
+        },
+        {
+          "day": "__AGO_51d__",
+          "avg_price": 3554.04
+        },
+        {
+          "day": "__AGO_50d__",
+          "avg_price": 3555.88
+        },
+        {
+          "day": "__AGO_47d__",
+          "avg_price": 3591.13
+        },
+        {
+          "day": "__AGO_46d__",
+          "avg_price": 3630.59
+        },
+        {
+          "day": "__AGO_45d__",
+          "avg_price": 3614.09
+        },
+        {
+          "day": "__AGO_44d__",
+          "avg_price": 3605.1
+        },
+        {
+          "day": "__AGO_43d__",
+          "avg_price": 3620.06
+        },
+        {
+          "day": "__AGO_40d__",
+          "avg_price": 3643.56
+        },
+        {
+          "day": "__AGO_39d__",
+          "avg_price": 3595.43
+        },
+        {
+          "day": "__AGO_38d__",
+          "avg_price": 3675.35
+        },
+        {
+          "day": "__AGO_37d__",
+          "avg_price": 3671.06
+        },
+        {
+          "day": "__AGO_36d__",
+          "avg_price": 3685.5
+        },
+        {
+          "day": "__AGO_33d__",
+          "avg_price": 3697.26
+        },
+        {
+          "day": "__AGO_32d__",
+          "avg_price": 3667.63
+        },
+        {
+          "day": "__AGO_31d__",
+          "avg_price": 3674.31
+        },
+        {
+          "day": "__AGO_30d__",
+          "avg_price": 3654.25
+        },
+        {
+          "day": "__AGO_29d__",
+          "avg_price": 3707.38
+        },
+        {
+          "day": "__AGO_26d__",
+          "avg_price": 3674.79
+        },
+        {
+          "day": "__AGO_25d__",
+          "avg_price": 3681.3
+        },
+        {
+          "day": "__AGO_24d__",
+          "avg_price": 3699.99
+        },
+        {
+          "day": "__AGO_23d__",
+          "avg_price": 3701.9
+        },
+        {
+          "day": "__AGO_22d__",
+          "avg_price": 3723.92
+        },
+        {
+          "day": "__AGO_19d__",
+          "avg_price": 3716.27
+        },
+        {
+          "day": "__AGO_18d__",
+          "avg_price": 3717.59
+        },
+        {
+          "day": "__AGO_17d__",
+          "avg_price": 3737.29
+        },
+        {
+          "day": "__AGO_16d__",
+          "avg_price": 3738.84
+        },
+        {
+          "day": "__AGO_15d__",
+          "avg_price": 3768.69
+        },
+        {
+          "day": "__AGO_12d__",
+          "avg_price": 3756.14
+        },
+        {
+          "day": "__AGO_11d__",
+          "avg_price": 3839.71
+        },
+        {
+          "day": "__AGO_10d__",
+          "avg_price": 3822.07
+        },
+        {
+          "day": "__AGO_9d__",
+          "avg_price": 3785.54
+        },
+        {
+          "day": "__AGO_8d__",
+          "avg_price": 3801.12
+        },
+        {
+          "day": "__AGO_5d__",
+          "avg_price": 3828.13
+        },
+        {
+          "day": "__AGO_4d__",
+          "avg_price": 3835.77
+        },
+        {
+          "day": "__AGO_3d__",
+          "avg_price": 3819.54
+        },
+        {
+          "day": "__AGO_2d__",
+          "avg_price": 3892.87
+        },
+        {
+          "day": "__AGO_1d__",
+          "avg_price": 3912.42
+        }
+      ]
+    },
+    {
+      "match": ["api.gold-api.com/history", "symbol=XAG"],
+      "json": [
+        {
+          "day": "__AGO_200d__",
+          "avg_price": 30.18
+        },
+        {
+          "day": "__AGO_199d__",
+          "avg_price": 30.28
+        },
+        {
+          "day": "__AGO_198d__",
+          "avg_price": 30.07
+        },
+        {
+          "day": "__AGO_197d__",
+          "avg_price": 30.17
+        },
+        {
+          "day": "__AGO_194d__",
+          "avg_price": 30.61
+        },
+        {
+          "day": "__AGO_193d__",
+          "avg_price": 30.64
+        },
+        {
+          "day": "__AGO_192d__",
+          "avg_price": 31.14
+        },
+        {
+          "day": "__AGO_191d__",
+          "avg_price": 30.73
+        },
+        {
+          "day": "__AGO_190d__",
+          "avg_price": 30.72
+        },
+        {
+          "day": "__AGO_187d__",
+          "avg_price": 31.67
+        },
+        {
+          "day": "__AGO_186d__",
+          "avg_price": 31.44
+        },
+        {
+          "day": "__AGO_185d__",
+          "avg_price": 31.24
+        },
+        {
+          "day": "__AGO_184d__",
+          "avg_price": 31.63
+        },
+        {
+          "day": "__AGO_183d__",
+          "avg_price": 31.32
+        },
+        {
+          "day": "__AGO_180d__",
+          "avg_price": 31.97
+        },
+        {
+          "day": "__AGO_179d__",
+          "avg_price": 32.4
+        },
+        {
+          "day": "__AGO_178d__",
+          "avg_price": 32.4
+        },
+        {
+          "day": "__AGO_177d__",
+          "avg_price": 32.36
+        },
+        {
+          "day": "__AGO_176d__",
+          "avg_price": 32.11
+        },
+        {
+          "day": "__AGO_173d__",
+          "avg_price": 32.45
+        },
+        {
+          "day": "__AGO_172d__",
+          "avg_price": 32.38
+        },
+        {
+          "day": "__AGO_171d__",
+          "avg_price": 32.95
+        },
+        {
+          "day": "__AGO_170d__",
+          "avg_price": 32.85
+        },
+        {
+          "day": "__AGO_169d__",
+          "avg_price": 33.13
+        },
+        {
+          "day": "__AGO_166d__",
+          "avg_price": 33.03
+        },
+        {
+          "day": "__AGO_165d__",
+          "avg_price": 33.04
+        },
+        {
+          "day": "__AGO_164d__",
+          "avg_price": 33.59
+        },
+        {
+          "day": "__AGO_163d__",
+          "avg_price": 33.82
+        },
+        {
+          "day": "__AGO_162d__",
+          "avg_price": 33.8
+        },
+        {
+          "day": "__AGO_159d__",
+          "avg_price": 34.03
+        },
+        {
+          "day": "__AGO_158d__",
+          "avg_price": 34.13
+        },
+        {
+          "day": "__AGO_157d__",
+          "avg_price": 34.15
+        },
+        {
+          "day": "__AGO_156d__",
+          "avg_price": 33.82
+        },
+        {
+          "day": "__AGO_155d__",
+          "avg_price": 34.14
+        },
+        {
+          "day": "__AGO_152d__",
+          "avg_price": 34.27
+        },
+        {
+          "day": "__AGO_151d__",
+          "avg_price": 34.09
+        },
+        {
+          "day": "__AGO_150d__",
+          "avg_price": 34.17
+        },
+        {
+          "day": "__AGO_149d__",
+          "avg_price": 34.47
+        },
+        {
+          "day": "__AGO_148d__",
+          "avg_price": 34.54
+        },
+        {
+          "day": "__AGO_145d__",
+          "avg_price": 35.16
+        },
+        {
+          "day": "__AGO_144d__",
+          "avg_price": 35.47
+        },
+        {
+          "day": "__AGO_143d__",
+          "avg_price": 35.13
+        },
+        {
+          "day": "__AGO_142d__",
+          "avg_price": 35.63
+        },
+        {
+          "day": "__AGO_141d__",
+          "avg_price": 35.77
+        },
+        {
+          "day": "__AGO_138d__",
+          "avg_price": 36.0
+        },
+        {
+          "day": "__AGO_137d__",
+          "avg_price": 35.59
+        },
+        {
+          "day": "__AGO_136d__",
+          "avg_price": 35.55
+        },
+        {
+          "day": "__AGO_135d__",
+          "avg_price": 35.64
+        },
+        {
+          "day": "__AGO_134d__",
+          "avg_price": 35.7
+        },
+        {
+          "day": "__AGO_131d__",
+          "avg_price": 35.97
+        },
+        {
+          "day": "__AGO_130d__",
+          "avg_price": 36.42
+        },
+        {
+          "day": "__AGO_129d__",
+          "avg_price": 36.75
+        },
+        {
+          "day": "__AGO_128d__",
+          "avg_price": 36.79
+        },
+        {
+          "day": "__AGO_127d__",
+          "avg_price": 36.56
+        },
+        {
+          "day": "__AGO_124d__",
+          "avg_price": 36.97
+        },
+        {
+          "day": "__AGO_123d__",
+          "avg_price": 37.19
+        },
+        {
+          "day": "__AGO_122d__",
+          "avg_price": 36.64
+        },
+        {
+          "day": "__AGO_121d__",
+          "avg_price": 37.24
+        },
+        {
+          "day": "__AGO_120d__",
+          "avg_price": 37.55
+        },
+        {
+          "day": "__AGO_117d__",
+          "avg_price": 37.7
+        },
+        {
+          "day": "__AGO_116d__",
+          "avg_price": 37.76
+        },
+        {
+          "day": "__AGO_115d__",
+          "avg_price": 37.6
+        },
+        {
+          "day": "__AGO_114d__",
+          "avg_price": 37.42
+        },
+        {
+          "day": "__AGO_113d__",
+          "avg_price": 38.06
+        },
+        {
+          "day": "__AGO_110d__",
+          "avg_price": 37.91
+        },
+        {
+          "day": "__AGO_109d__",
+          "avg_price": 38.42
+        },
+        {
+          "day": "__AGO_108d__",
+          "avg_price": 38.67
+        },
+        {
+          "day": "__AGO_107d__",
+          "avg_price": 38.23
+        },
+        {
+          "day": "__AGO_106d__",
+          "avg_price": 38.32
+        },
+        {
+          "day": "__AGO_103d__",
+          "avg_price": 39.09
+        },
+        {
+          "day": "__AGO_102d__",
+          "avg_price": 38.97
+        },
+        {
+          "day": "__AGO_101d__",
+          "avg_price": 38.54
+        },
+        {
+          "day": "__AGO_100d__",
+          "avg_price": 38.58
+        },
+        {
+          "day": "__AGO_99d__",
+          "avg_price": 38.69
+        },
+        {
+          "day": "__AGO_96d__",
+          "avg_price": 39.66
+        },
+        {
+          "day": "__AGO_95d__",
+          "avg_price": 39.66
+        },
+        {
+          "day": "__AGO_94d__",
+          "avg_price": 39.12
+        },
+        {
+          "day": "__AGO_93d__",
+          "avg_price": 39.85
+        },
+        {
+          "day": "__AGO_92d__",
+          "avg_price": 40.09
+        },
+        {
+          "day": "__AGO_89d__",
+          "avg_price": 40.04
+        },
+        {
+          "day": "__AGO_88d__",
+          "avg_price": 39.84
+        },
+        {
+          "day": "__AGO_87d__",
+          "avg_price": 40.11
+        },
+        {
+          "day": "__AGO_86d__",
+          "avg_price": 39.8
+        },
+        {
+          "day": "__AGO_85d__",
+          "avg_price": 39.77
+        },
+        {
+          "day": "__AGO_82d__",
+          "avg_price": 40.96
+        },
+        {
+          "day": "__AGO_81d__",
+          "avg_price": 40.74
+        },
+        {
+          "day": "__AGO_80d__",
+          "avg_price": 40.7
+        },
+        {
+          "day": "__AGO_79d__",
+          "avg_price": 41.19
+        },
+        {
+          "day": "__AGO_78d__",
+          "avg_price": 40.79
+        },
+        {
+          "day": "__AGO_75d__",
+          "avg_price": 41.48
+        },
+        {
+          "day": "__AGO_74d__",
+          "avg_price": 41.53
+        },
+        {
+          "day": "__AGO_73d__",
+          "avg_price": 41.0
+        },
+        {
+          "day": "__AGO_72d__",
+          "avg_price": 41.13
+        },
+        {
+          "day": "__AGO_71d__",
+          "avg_price": 41.26
+        },
+        {
+          "day": "__AGO_68d__",
+          "avg_price": 41.47
+        },
+        {
+          "day": "__AGO_67d__",
+          "avg_price": 41.9
+        },
+        {
+          "day": "__AGO_66d__",
+          "avg_price": 41.66
+        },
+        {
+          "day": "__AGO_65d__",
+          "avg_price": 41.91
+        },
+        {
+          "day": "__AGO_64d__",
+          "avg_price": 41.7
+        },
+        {
+          "day": "__AGO_61d__",
+          "avg_price": 42.75
+        },
+        {
+          "day": "__AGO_60d__",
+          "avg_price": 42.28
+        },
+        {
+          "day": "__AGO_59d__",
+          "avg_price": 42.47
+        },
+        {
+          "day": "__AGO_58d__",
+          "avg_price": 42.69
+        },
+        {
+          "day": "__AGO_57d__",
+          "avg_price": 43.1
+        },
+        {
+          "day": "__AGO_54d__",
+          "avg_price": 42.87
+        },
+        {
+          "day": "__AGO_53d__",
+          "avg_price": 43.47
+        },
+        {
+          "day": "__AGO_52d__",
+          "avg_price": 43.13
+        },
+        {
+          "day": "__AGO_51d__",
+          "avg_price": 43.24
+        },
+        {
+          "day": "__AGO_50d__",
+          "avg_price": 43.32
+        },
+        {
+          "day": "__AGO_47d__",
+          "avg_price": 43.06
+        },
+        {
+          "day": "__AGO_46d__",
+          "avg_price": 43.59
+        },
+        {
+          "day": "__AGO_45d__",
+          "avg_price": 43.4
+        },
+        {
+          "day": "__AGO_44d__",
+          "avg_price": 43.3
+        },
+        {
+          "day": "__AGO_43d__",
+          "avg_price": 44.23
+        },
+        {
+          "day": "__AGO_40d__",
+          "avg_price": 43.82
+        },
+        {
+          "day": "__AGO_39d__",
+          "avg_price": 44.23
+        },
+        {
+          "day": "__AGO_38d__",
+          "avg_price": 44.59
+        },
+        {
+          "day": "__AGO_37d__",
+          "avg_price": 44.49
+        },
+        {
+          "day": "__AGO_36d__",
+          "avg_price": 44.34
+        },
+        {
+          "day": "__AGO_33d__",
+          "avg_price": 44.8
+        },
+        {
+          "day": "__AGO_32d__",
+          "avg_price": 44.93
+        },
+        {
+          "day": "__AGO_31d__",
+          "avg_price": 45.26
+        },
+        {
+          "day": "__AGO_30d__",
+          "avg_price": 44.62
+        },
+        {
+          "day": "__AGO_29d__",
+          "avg_price": 45.2
+        },
+        {
+          "day": "__AGO_26d__",
+          "avg_price": 45.12
+        },
+        {
+          "day": "__AGO_25d__",
+          "avg_price": 45.24
+        },
+        {
+          "day": "__AGO_24d__",
+          "avg_price": 45.87
+        },
+        {
+          "day": "__AGO_23d__",
+          "avg_price": 45.66
+        },
+        {
+          "day": "__AGO_22d__",
+          "avg_price": 45.81
+        },
+        {
+          "day": "__AGO_19d__",
+          "avg_price": 46.29
+        },
+        {
+          "day": "__AGO_18d__",
+          "avg_price": 46.55
+        },
+        {
+          "day": "__AGO_17d__",
+          "avg_price": 46.12
+        },
+        {
+          "day": "__AGO_16d__",
+          "avg_price": 46.39
+        },
+        {
+          "day": "__AGO_15d__",
+          "avg_price": 46.36
+        },
+        {
+          "day": "__AGO_12d__",
+          "avg_price": 46.63
+        },
+        {
+          "day": "__AGO_11d__",
+          "avg_price": 46.92
+        },
+        {
+          "day": "__AGO_10d__",
+          "avg_price": 46.74
+        },
+        {
+          "day": "__AGO_9d__",
+          "avg_price": 46.92
+        },
+        {
+          "day": "__AGO_8d__",
+          "avg_price": 46.94
+        },
+        {
+          "day": "__AGO_5d__",
+          "avg_price": 47.73
+        },
+        {
+          "day": "__AGO_4d__",
+          "avg_price": 47.54
+        },
+        {
+          "day": "__AGO_3d__",
+          "avg_price": 47.83
+        },
+        {
+          "day": "__AGO_2d__",
+          "avg_price": 47.99
+        },
+        {
+          "day": "__AGO_1d__",
+          "avg_price": 47.3
+        }
+      ]
+    },
+    {
+      "match": ["api.gold-api.com/history", "symbol=XPT"],
+      "json": [
+        {
+          "day": "__AGO_200d__",
+          "avg_price": 941.34
+        },
+        {
+          "day": "__AGO_199d__",
+          "avg_price": 952.47
+        },
+        {
+          "day": "__AGO_198d__",
+          "avg_price": 952.6
+        },
+        {
+          "day": "__AGO_197d__",
+          "avg_price": 939.08
+        },
+        {
+          "day": "__AGO_194d__",
+          "avg_price": 946.0
+        },
+        {
+          "day": "__AGO_193d__",
+          "avg_price": 955.79
+        },
+        {
+          "day": "__AGO_192d__",
+          "avg_price": 949.72
+        },
+        {
+          "day": "__AGO_191d__",
+          "avg_price": 956.02
+        },
+        {
+          "day": "__AGO_190d__",
+          "avg_price": 954.57
+        },
+        {
+          "day": "__AGO_187d__",
+          "avg_price": 975.74
+        },
+        {
+          "day": "__AGO_186d__",
+          "avg_price": 980.87
+        },
+        {
+          "day": "__AGO_185d__",
+          "avg_price": 985.98
+        },
+        {
+          "day": "__AGO_184d__",
+          "avg_price": 971.0
+        },
+        {
+          "day": "__AGO_183d__",
+          "avg_price": 986.66
+        },
+        {
+          "day": "__AGO_180d__",
+          "avg_price": 992.7
+        },
+        {
+          "day": "__AGO_179d__",
+          "avg_price": 982.85
+        },
+        {
+          "day": "__AGO_178d__",
+          "avg_price": 1002.92
+        },
+        {
+          "day": "__AGO_177d__",
+          "avg_price": 1007.41
+        },
+        {
+          "day": "__AGO_176d__",
+          "avg_price": 991.96
+        },
+        {
+          "day": "__AGO_173d__",
+          "avg_price": 1016.94
+        },
+        {
+          "day": "__AGO_172d__",
+          "avg_price": 1006.0
+        },
+        {
+          "day": "__AGO_171d__",
+          "avg_price": 1010.6
+        },
+        {
+          "day": "__AGO_170d__",
+          "avg_price": 1025.26
+        },
+        {
+          "day": "__AGO_169d__",
+          "avg_price": 1023.9
+        },
+        {
+          "day": "__AGO_166d__",
+          "avg_price": 1014.82
+        },
+        {
+          "day": "__AGO_165d__",
+          "avg_price": 1023.89
+        },
+        {
+          "day": "__AGO_164d__",
+          "avg_price": 1028.41
+        },
+        {
+          "day": "__AGO_163d__",
+          "avg_price": 1026.49
+        },
+        {
+          "day": "__AGO_162d__",
+          "avg_price": 1025.37
+        },
+        {
+          "day": "__AGO_159d__",
+          "avg_price": 1035.71
+        },
+        {
+          "day": "__AGO_158d__",
+          "avg_price": 1048.25
+        },
+        {
+          "day": "__AGO_157d__",
+          "avg_price": 1033.08
+        },
+        {
+          "day": "__AGO_156d__",
+          "avg_price": 1048.94
+        },
+        {
+          "day": "__AGO_155d__",
+          "avg_price": 1048.52
+        },
+        {
+          "day": "__AGO_152d__",
+          "avg_price": 1045.13
+        },
+        {
+          "day": "__AGO_151d__",
+          "avg_price": 1055.52
+        },
+        {
+          "day": "__AGO_150d__",
+          "avg_price": 1065.41
+        },
+        {
+          "day": "__AGO_149d__",
+          "avg_price": 1065.01
+        },
+        {
+          "day": "__AGO_148d__",
+          "avg_price": 1055.98
+        },
+        {
+          "day": "__AGO_145d__",
+          "avg_price": 1086.98
+        },
+        {
+          "day": "__AGO_144d__",
+          "avg_price": 1084.37
+        },
+        {
+          "day": "__AGO_143d__",
+          "avg_price": 1091.58
+        },
+        {
+          "day": "__AGO_142d__",
+          "avg_price": 1071.55
+        },
+        {
+          "day": "__AGO_141d__",
+          "avg_price": 1078.15
+        },
+        {
+          "day": "__AGO_138d__",
+          "avg_price": 1079.53
+        },
+        {
+          "day": "__AGO_137d__",
+          "avg_price": 1101.36
+        },
+        {
+          "day": "__AGO_136d__",
+          "avg_price": 1090.44
+        },
+        {
+          "day": "__AGO_135d__",
+          "avg_price": 1089.15
+        },
+        {
+          "day": "__AGO_134d__",
+          "avg_price": 1099.31
+        },
+        {
+          "day": "__AGO_131d__",
+          "avg_price": 1119.65
+        },
+        {
+          "day": "__AGO_130d__",
+          "avg_price": 1119.66
+        },
+        {
+          "day": "__AGO_129d__",
+          "avg_price": 1107.14
+        },
+        {
+          "day": "__AGO_128d__",
+          "avg_price": 1106.65
+        },
+        {
+          "day": "__AGO_127d__",
+          "avg_price": 1129.74
+        },
+        {
+          "day": "__AGO_124d__",
+          "avg_price": 1127.73
+        },
+        {
+          "day": "__AGO_123d__",
+          "avg_price": 1133.69
+        },
+        {
+          "day": "__AGO_122d__",
+          "avg_price": 1119.57
+        },
+        {
+          "day": "__AGO_121d__",
+          "avg_price": 1121.12
+        },
+        {
+          "day": "__AGO_120d__",
+          "avg_price": 1140.73
+        },
+        {
+          "day": "__AGO_117d__",
+          "avg_price": 1140.89
+        },
+        {
+          "day": "__AGO_116d__",
+          "avg_price": 1133.63
+        },
+        {
+          "day": "__AGO_115d__",
+          "avg_price": 1159.9
+        },
+        {
+          "day": "__AGO_114d__",
+          "avg_price": 1153.98
+        },
+        {
+          "day": "__AGO_113d__",
+          "avg_price": 1161.06
+        },
+        {
+          "day": "__AGO_110d__",
+          "avg_price": 1148.46
+        },
+        {
+          "day": "__AGO_109d__",
+          "avg_price": 1172.43
+        },
+        {
+          "day": "__AGO_108d__",
+          "avg_price": 1152.82
+        },
+        {
+          "day": "__AGO_107d__",
+          "avg_price": 1177.55
+        },
+        {
+          "day": "__AGO_106d__",
+          "avg_price": 1168.53
+        },
+        {
+          "day": "__AGO_103d__",
+          "avg_price": 1172.62
+        },
+        {
+          "day": "__AGO_102d__",
+          "avg_price": 1181.11
+        },
+        {
+          "day": "__AGO_101d__",
+          "avg_price": 1194.16
+        },
+        {
+          "day": "__AGO_100d__",
+          "avg_price": 1177.9
+        },
+        {
+          "day": "__AGO_99d__",
+          "avg_price": 1176.38
+        },
+        {
+          "day": "__AGO_96d__",
+          "avg_price": 1195.05
+        },
+        {
+          "day": "__AGO_95d__",
+          "avg_price": 1189.21
+        },
+        {
+          "day": "__AGO_94d__",
+          "avg_price": 1187.93
+        },
+        {
+          "day": "__AGO_93d__",
+          "avg_price": 1191.85
+        },
+        {
+          "day": "__AGO_92d__",
+          "avg_price": 1191.07
+        },
+        {
+          "day": "__AGO_89d__",
+          "avg_price": 1202.72
+        },
+        {
+          "day": "__AGO_88d__",
+          "avg_price": 1208.36
+        },
+        {
+          "day": "__AGO_87d__",
+          "avg_price": 1210.59
+        },
+        {
+          "day": "__AGO_86d__",
+          "avg_price": 1226.32
+        },
+        {
+          "day": "__AGO_85d__",
+          "avg_price": 1215.02
+        },
+        {
+          "day": "__AGO_82d__",
+          "avg_price": 1228.51
+        },
+        {
+          "day": "__AGO_81d__",
+          "avg_price": 1221.44
+        },
+        {
+          "day": "__AGO_80d__",
+          "avg_price": 1228.87
+        },
+        {
+          "day": "__AGO_79d__",
+          "avg_price": 1221.55
+        },
+        {
+          "day": "__AGO_78d__",
+          "avg_price": 1230.87
+        },
+        {
+          "day": "__AGO_75d__",
+          "avg_price": 1231.14
+        },
+        {
+          "day": "__AGO_74d__",
+          "avg_price": 1255.05
+        },
+        {
+          "day": "__AGO_73d__",
+          "avg_price": 1252.05
+        },
+        {
+          "day": "__AGO_72d__",
+          "avg_price": 1243.62
+        },
+        {
+          "day": "__AGO_71d__",
+          "avg_price": 1254.64
+        },
+        {
+          "day": "__AGO_68d__",
+          "avg_price": 1275.91
+        },
+        {
+          "day": "__AGO_67d__",
+          "avg_price": 1253.23
+        },
+        {
+          "day": "__AGO_66d__",
+          "avg_price": 1277.33
+        },
+        {
+          "day": "__AGO_65d__",
+          "avg_price": 1268.01
+        },
+        {
+          "day": "__AGO_64d__",
+          "avg_price": 1272.37
+        },
+        {
+          "day": "__AGO_61d__",
+          "avg_price": 1290.13
+        },
+        {
+          "day": "__AGO_60d__",
+          "avg_price": 1279.01
+        },
+        {
+          "day": "__AGO_59d__",
+          "avg_price": 1284.95
+        },
+        {
+          "day": "__AGO_58d__",
+          "avg_price": 1292.99
+        },
+        {
+          "day": "__AGO_57d__",
+          "avg_price": 1304.57
+        },
+        {
+          "day": "__AGO_54d__",
+          "avg_price": 1292.07
+        },
+        {
+          "day": "__AGO_53d__",
+          "avg_price": 1309.78
+        },
+        {
+          "day": "__AGO_52d__",
+          "avg_price": 1308.32
+        },
+        {
+          "day": "__AGO_51d__",
+          "avg_price": 1308.56
+        },
+        {
+          "day": "__AGO_50d__",
+          "avg_price": 1303.76
+        },
+        {
+          "day": "__AGO_47d__",
+          "avg_price": 1309.28
+        },
+        {
+          "day": "__AGO_46d__",
+          "avg_price": 1302.45
+        },
+        {
+          "day": "__AGO_45d__",
+          "avg_price": 1307.26
+        },
+        {
+          "day": "__AGO_44d__",
+          "avg_price": 1307.81
+        },
+        {
+          "day": "__AGO_43d__",
+          "avg_price": 1331.52
+        },
+        {
+          "day": "__AGO_40d__",
+          "avg_price": 1323.39
+        },
+        {
+          "day": "__AGO_39d__",
+          "avg_price": 1322.87
+        },
+        {
+          "day": "__AGO_38d__",
+          "avg_price": 1322.77
+        },
+        {
+          "day": "__AGO_37d__",
+          "avg_price": 1349.5
+        },
+        {
+          "day": "__AGO_36d__",
+          "avg_price": 1352.91
+        },
+        {
+          "day": "__AGO_33d__",
+          "avg_price": 1353.83
+        },
+        {
+          "day": "__AGO_32d__",
+          "avg_price": 1343.69
+        },
+        {
+          "day": "__AGO_31d__",
+          "avg_price": 1344.83
+        },
+        {
+          "day": "__AGO_30d__",
+          "avg_price": 1348.92
+        },
+        {
+          "day": "__AGO_29d__",
+          "avg_price": 1356.77
+        },
+        {
+          "day": "__AGO_26d__",
+          "avg_price": 1354.21
+        },
+        {
+          "day": "__AGO_25d__",
+          "avg_price": 1366.1
+        },
+        {
+          "day": "__AGO_24d__",
+          "avg_price": 1362.53
+        },
+        {
+          "day": "__AGO_23d__",
+          "avg_price": 1387.98
+        },
+        {
+          "day": "__AGO_22d__",
+          "avg_price": 1390.81
+        },
+        {
+          "day": "__AGO_19d__",
+          "avg_price": 1384.11
+        },
+        {
+          "day": "__AGO_18d__",
+          "avg_price": 1376.5
+        },
+        {
+          "day": "__AGO_17d__",
+          "avg_price": 1402.94
+        },
+        {
+          "day": "__AGO_16d__",
+          "avg_price": 1383.53
+        },
+        {
+          "day": "__AGO_15d__",
+          "avg_price": 1387.53
+        },
+        {
+          "day": "__AGO_12d__",
+          "avg_price": 1382.9
+        },
+        {
+          "day": "__AGO_11d__",
+          "avg_price": 1398.12
+        },
+        {
+          "day": "__AGO_10d__",
+          "avg_price": 1403.7
+        },
+        {
+          "day": "__AGO_9d__",
+          "avg_price": 1407.09
+        },
+        {
+          "day": "__AGO_8d__",
+          "avg_price": 1399.33
+        },
+        {
+          "day": "__AGO_5d__",
+          "avg_price": 1416.94
+        },
+        {
+          "day": "__AGO_4d__",
+          "avg_price": 1402.36
+        },
+        {
+          "day": "__AGO_3d__",
+          "avg_price": 1413.62
+        },
+        {
+          "day": "__AGO_2d__",
+          "avg_price": 1410.09
+        },
+        {
+          "day": "__AGO_1d__",
+          "avg_price": 1423.11
+        }
+      ]
+    },
+    {
+      "match": ["api.gold-api.com/history", "symbol=XPD"],
+      "json": [
+        {
+          "day": "__AGO_200d__",
+          "avg_price": 949.44
+        },
+        {
+          "day": "__AGO_199d__",
+          "avg_price": 949.08
+        },
+        {
+          "day": "__AGO_198d__",
+          "avg_price": 955.66
+        },
+        {
+          "day": "__AGO_197d__",
+          "avg_price": 954.09
+        },
+        {
+          "day": "__AGO_194d__",
+          "avg_price": 962.48
+        },
+        {
+          "day": "__AGO_193d__",
+          "avg_price": 961.26
+        },
+        {
+          "day": "__AGO_192d__",
+          "avg_price": 966.45
+        },
+        {
+          "day": "__AGO_191d__",
+          "avg_price": 964.39
+        },
+        {
+          "day": "__AGO_190d__",
+          "avg_price": 965.82
+        },
+        {
+          "day": "__AGO_187d__",
+          "avg_price": 969.83
+        },
+        {
+          "day": "__AGO_186d__",
+          "avg_price": 958.62
+        },
+        {
+          "day": "__AGO_185d__",
+          "avg_price": 957.25
+        },
+        {
+          "day": "__AGO_184d__",
+          "avg_price": 972.52
+        },
+        {
+          "day": "__AGO_183d__",
+          "avg_price": 953.34
+        },
+        {
+          "day": "__AGO_180d__",
+          "avg_price": 966.85
+        },
+        {
+          "day": "__AGO_179d__",
+          "avg_price": 965.06
+        },
+        {
+          "day": "__AGO_178d__",
+          "avg_price": 951.31
+        },
+        {
+          "day": "__AGO_177d__",
+          "avg_price": 969.67
+        },
+        {
+          "day": "__AGO_176d__",
+          "avg_price": 971.06
+        },
+        {
+          "day": "__AGO_173d__",
+          "avg_price": 965.2
+        },
+        {
+          "day": "__AGO_172d__",
+          "avg_price": 967.75
+        },
+        {
+          "day": "__AGO_171d__",
+          "avg_price": 969.64
+        },
+        {
+          "day": "__AGO_170d__",
+          "avg_price": 954.18
+        },
+        {
+          "day": "__AGO_169d__",
+          "avg_price": 963.15
+        },
+        {
+          "day": "__AGO_166d__",
+          "avg_price": 962.95
+        },
+        {
+          "day": "__AGO_165d__",
+          "avg_price": 970.67
+        },
+        {
+          "day": "__AGO_164d__",
+          "avg_price": 970.06
+        },
+        {
+          "day": "__AGO_163d__",
+          "avg_price": 970.64
+        },
+        {
+          "day": "__AGO_162d__",
+          "avg_price": 965.13
+        },
+        {
+          "day": "__AGO_159d__",
+          "avg_price": 972.52
+        },
+        {
+          "day": "__AGO_158d__",
+          "avg_price": 967.75
+        },
+        {
+          "day": "__AGO_157d__",
+          "avg_price": 968.07
+        },
+        {
+          "day": "__AGO_156d__",
+          "avg_price": 957.44
+        },
+        {
+          "day": "__AGO_155d__",
+          "avg_price": 952.92
+        },
+        {
+          "day": "__AGO_152d__",
+          "avg_price": 955.53
+        },
+        {
+          "day": "__AGO_151d__",
+          "avg_price": 960.88
+        },
+        {
+          "day": "__AGO_150d__",
+          "avg_price": 955.05
+        },
+        {
+          "day": "__AGO_149d__",
+          "avg_price": 972.04
+        },
+        {
+          "day": "__AGO_148d__",
+          "avg_price": 965.71
+        },
+        {
+          "day": "__AGO_145d__",
+          "avg_price": 967.56
+        },
+        {
+          "day": "__AGO_144d__",
+          "avg_price": 967.61
+        },
+        {
+          "day": "__AGO_143d__",
+          "avg_price": 968.96
+        },
+        {
+          "day": "__AGO_142d__",
+          "avg_price": 964.61
+        },
+        {
+          "day": "__AGO_141d__",
+          "avg_price": 953.44
+        },
+        {
+          "day": "__AGO_138d__",
+          "avg_price": 972.09
+        },
+        {
+          "day": "__AGO_137d__",
+          "avg_price": 971.03
+        },
+        {
+          "day": "__AGO_136d__",
+          "avg_price": 965.43
+        },
+        {
+          "day": "__AGO_135d__",
+          "avg_price": 966.26
+        },
+        {
+          "day": "__AGO_134d__",
+          "avg_price": 969.22
+        },
+        {
+          "day": "__AGO_131d__",
+          "avg_price": 955.72
+        },
+        {
+          "day": "__AGO_130d__",
+          "avg_price": 971.35
+        },
+        {
+          "day": "__AGO_129d__",
+          "avg_price": 960.2
+        },
+        {
+          "day": "__AGO_128d__",
+          "avg_price": 956.16
+        },
+        {
+          "day": "__AGO_127d__",
+          "avg_price": 960.68
+        },
+        {
+          "day": "__AGO_124d__",
+          "avg_price": 971.68
+        },
+        {
+          "day": "__AGO_123d__",
+          "avg_price": 959.61
+        },
+        {
+          "day": "__AGO_122d__",
+          "avg_price": 972.1
+        },
+        {
+          "day": "__AGO_121d__",
+          "avg_price": 977.65
+        },
+        {
+          "day": "__AGO_120d__",
+          "avg_price": 966.56
+        },
+        {
+          "day": "__AGO_117d__",
+          "avg_price": 964.23
+        },
+        {
+          "day": "__AGO_116d__",
+          "avg_price": 966.55
+        },
+        {
+          "day": "__AGO_115d__",
+          "avg_price": 971.38
+        },
+        {
+          "day": "__AGO_114d__",
+          "avg_price": 973.4
+        },
+        {
+          "day": "__AGO_113d__",
+          "avg_price": 970.0
+        },
+        {
+          "day": "__AGO_110d__",
+          "avg_price": 970.85
+        },
+        {
+          "day": "__AGO_109d__",
+          "avg_price": 957.81
+        },
+        {
+          "day": "__AGO_108d__",
+          "avg_price": 959.52
+        },
+        {
+          "day": "__AGO_107d__",
+          "avg_price": 962.07
+        },
+        {
+          "day": "__AGO_106d__",
+          "avg_price": 973.52
+        },
+        {
+          "day": "__AGO_103d__",
+          "avg_price": 963.58
+        },
+        {
+          "day": "__AGO_102d__",
+          "avg_price": 969.78
+        },
+        {
+          "day": "__AGO_101d__",
+          "avg_price": 956.96
+        },
+        {
+          "day": "__AGO_100d__",
+          "avg_price": 958.16
+        },
+        {
+          "day": "__AGO_99d__",
+          "avg_price": 963.08
+        },
+        {
+          "day": "__AGO_96d__",
+          "avg_price": 972.71
+        },
+        {
+          "day": "__AGO_95d__",
+          "avg_price": 973.26
+        },
+        {
+          "day": "__AGO_94d__",
+          "avg_price": 972.96
+        },
+        {
+          "day": "__AGO_93d__",
+          "avg_price": 964.1
+        },
+        {
+          "day": "__AGO_92d__",
+          "avg_price": 969.43
+        },
+        {
+          "day": "__AGO_89d__",
+          "avg_price": 968.47
+        },
+        {
+          "day": "__AGO_88d__",
+          "avg_price": 968.6
+        },
+        {
+          "day": "__AGO_87d__",
+          "avg_price": 960.59
+        },
+        {
+          "day": "__AGO_86d__",
+          "avg_price": 978.71
+        },
+        {
+          "day": "__AGO_85d__",
+          "avg_price": 962.63
+        },
+        {
+          "day": "__AGO_82d__",
+          "avg_price": 981.01
+        },
+        {
+          "day": "__AGO_81d__",
+          "avg_price": 980.12
+        },
+        {
+          "day": "__AGO_80d__",
+          "avg_price": 958.82
+        },
+        {
+          "day": "__AGO_79d__",
+          "avg_price": 969.18
+        },
+        {
+          "day": "__AGO_78d__",
+          "avg_price": 977.67
+        },
+        {
+          "day": "__AGO_75d__",
+          "avg_price": 981.37
+        },
+        {
+          "day": "__AGO_74d__",
+          "avg_price": 969.38
+        },
+        {
+          "day": "__AGO_73d__",
+          "avg_price": 965.25
+        },
+        {
+          "day": "__AGO_72d__",
+          "avg_price": 963.96
+        },
+        {
+          "day": "__AGO_71d__",
+          "avg_price": 981.19
+        },
+        {
+          "day": "__AGO_68d__",
+          "avg_price": 964.31
+        },
+        {
+          "day": "__AGO_67d__",
+          "avg_price": 973.04
+        },
+        {
+          "day": "__AGO_66d__",
+          "avg_price": 962.87
+        },
+        {
+          "day": "__AGO_65d__",
+          "avg_price": 971.87
+        },
+        {
+          "day": "__AGO_64d__",
+          "avg_price": 981.94
+        },
+        {
+          "day": "__AGO_61d__",
+          "avg_price": 963.07
+        },
+        {
+          "day": "__AGO_60d__",
+          "avg_price": 979.19
+        },
+        {
+          "day": "__AGO_59d__",
+          "avg_price": 972.01
+        },
+        {
+          "day": "__AGO_58d__",
+          "avg_price": 980.92
+        },
+        {
+          "day": "__AGO_57d__",
+          "avg_price": 976.72
+        },
+        {
+          "day": "__AGO_54d__",
+          "avg_price": 965.96
+        },
+        {
+          "day": "__AGO_53d__",
+          "avg_price": 981.59
+        },
+        {
+          "day": "__AGO_52d__",
+          "avg_price": 972.07
+        },
+        {
+          "day": "__AGO_51d__",
+          "avg_price": 961.39
+        },
+        {
+          "day": "__AGO_50d__",
+          "avg_price": 960.98
+        },
+        {
+          "day": "__AGO_47d__",
+          "avg_price": 972.62
+        },
+        {
+          "day": "__AGO_46d__",
+          "avg_price": 971.75
+        },
+        {
+          "day": "__AGO_45d__",
+          "avg_price": 968.36
+        },
+        {
+          "day": "__AGO_44d__",
+          "avg_price": 964.67
+        },
+        {
+          "day": "__AGO_43d__",
+          "avg_price": 969.5
+        },
+        {
+          "day": "__AGO_40d__",
+          "avg_price": 969.1
+        },
+        {
+          "day": "__AGO_39d__",
+          "avg_price": 981.43
+        },
+        {
+          "day": "__AGO_38d__",
+          "avg_price": 961.93
+        },
+        {
+          "day": "__AGO_37d__",
+          "avg_price": 979.51
+        },
+        {
+          "day": "__AGO_36d__",
+          "avg_price": 981.66
+        },
+        {
+          "day": "__AGO_33d__",
+          "avg_price": 965.1
+        },
+        {
+          "day": "__AGO_32d__",
+          "avg_price": 984.04
+        },
+        {
+          "day": "__AGO_31d__",
+          "avg_price": 979.13
+        },
+        {
+          "day": "__AGO_30d__",
+          "avg_price": 983.63
+        },
+        {
+          "day": "__AGO_29d__",
+          "avg_price": 969.41
+        },
+        {
+          "day": "__AGO_26d__",
+          "avg_price": 971.58
+        },
+        {
+          "day": "__AGO_25d__",
+          "avg_price": 972.15
+        },
+        {
+          "day": "__AGO_24d__",
+          "avg_price": 986.41
+        },
+        {
+          "day": "__AGO_23d__",
+          "avg_price": 976.91
+        },
+        {
+          "day": "__AGO_22d__",
+          "avg_price": 971.65
+        },
+        {
+          "day": "__AGO_19d__",
+          "avg_price": 973.47
+        },
+        {
+          "day": "__AGO_18d__",
+          "avg_price": 969.98
+        },
+        {
+          "day": "__AGO_17d__",
+          "avg_price": 964.75
+        },
+        {
+          "day": "__AGO_16d__",
+          "avg_price": 966.09
+        },
+        {
+          "day": "__AGO_15d__",
+          "avg_price": 983.33
+        },
+        {
+          "day": "__AGO_12d__",
+          "avg_price": 970.72
+        },
+        {
+          "day": "__AGO_11d__",
+          "avg_price": 986.03
+        },
+        {
+          "day": "__AGO_10d__",
+          "avg_price": 970.04
+        },
+        {
+          "day": "__AGO_9d__",
+          "avg_price": 970.51
+        },
+        {
+          "day": "__AGO_8d__",
+          "avg_price": 976.34
+        },
+        {
+          "day": "__AGO_5d__",
+          "avg_price": 969.06
+        },
+        {
+          "day": "__AGO_4d__",
+          "avg_price": 973.45
+        },
+        {
+          "day": "__AGO_3d__",
+          "avg_price": 987.19
+        },
+        {
+          "day": "__AGO_2d__",
+          "avg_price": 985.59
+        },
+        {
+          "day": "__AGO_1d__",
+          "avg_price": 983.98
+        }
+      ]
+    }
+  ]
+}

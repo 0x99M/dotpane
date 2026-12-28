@@ -1,0 +1,86 @@
+{
+  "responses": [
+    {
+      "match": ["api.trakt.tv/users/sean/watching"],
+      "json": {
+        "expires_at": "__IN_25m__",
+        "started_at": "__AGO_20m__",
+        "action": "scrobble",
+        "type": "episode",
+        "episode": {
+          "season": 2,
+          "number": 3,
+          "title": "Beauty Pageant",
+          "ids": { "trakt": 255, "tvdb": 797575, "imdb": null, "tmdb": 397633 }
+        },
+        "show": {
+          "title": "Parks and Recreation",
+          "year": 2009,
+          "ids": {
+            "trakt": 4,
+            "slug": "parks-and-recreation",
+            "tvdb": 84912,
+            "imdb": "tt1266020",
+            "tmdb": 8592
+          }
+        }
+      }
+    },
+    {
+      "match": ["api.trakt.tv/users/sean/history"],
+      "headers": {
+        "x-pagination-page": "1",
+        "x-pagination-limit": "10",
+        "x-pagination-page-count": "38",
+        "x-pagination-item-count": "377"
+      },
+      "json": [
+        {
+          "id": 1982347,
+          "watched_at": "__AGO_3h__",
+          "action": "checkin",
+          "type": "episode",
+          "episode": {
+            "season": 2,
+            "number": 1,
+            "title": "Pawnee Zoo",
+            "ids": { "trakt": 251, "tvdb": 797571, "imdb": null, "tmdb": 397629 }
+          },
+          "show": {
+            "title": "Parks and Recreation",
+            "year": 2009,
+            "ids": {
+              "trakt": 4,
+              "slug": "parks-and-recreation",
+              "tvdb": 84912,
+              "imdb": "tt1266020",
+              "tmdb": 8592
+            }
+          }
+        },
+        {
+          "id": 1982346,
+          "watched_at": "__AGO_2d__",
+          "action": "scrobble",
+          "type": "movie",
+          "movie": {
+            "title": "The Dark Knight",
+            "year": 2008,
+            "ids": { "trakt": 4, "slug": "the-dark-knight-2008", "imdb": "tt0468569", "tmdb": 155 }
+          }
+        },
+        {
+          "id": 1982348,
+          "watched_at": "__AGO_5d__",
+          "action": "watch",
+          "type": "movie",
+          "movie": {
+            "title": "TRON: Legacy",
+            "year": 2010,
+            "ids": { "trakt": 1, "slug": "tron-legacy-2010", "imdb": "tt1104001", "tmdb": 20526 }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 4621,
+  "plan": "max",
+  "extends": "league-table-maker",
+  "summary": "Whole leagues: a generated fixture list, scores by matchday, a table with form and season stats.",
+  "tags": ["sports", "league", "table", "fixtures", "standings", "football", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Fixtures.",
+      "text": "Type 2 to 20 teams and pick once or home and away. The pane makes a round-robin fixture list by matchday, where every team plays once a round and an odd team out rests."
+    },
+    {
+      "head": "Scores.",
+      "text": "Step through the matchdays and type each score. A cleared score takes the match out of the table again."
+    },
+    {
+      "head": "Table.",
+      "text": "The table sorts by points, goal difference and goals scored, shows each team's last five results, and can be cut to home or away games only. Points for a win and a draw are yours to set."
+    },
+    {
+      "head": "Stats.",
+      "text": "Season stats show goals per game, home and away win shares, the best attack and defence, the biggest win, the longest winning run and a chart of goals by matchday. Saved in the pane's storage; nothing is sent."
+    }
+  ]
+}

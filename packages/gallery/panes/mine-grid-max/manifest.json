@@ -1,0 +1,14 @@
+{
+  "name": "Mine field",
+  "description": "The hidden-mines logic grid in three sizes, with flags, a safe opening on your first click, quick-open on numbers, a timer, your five best times per size and win streaks.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "size": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["Small", "Medium", "Large"],
+      "default": "Medium"
+    }
+  },
+  "network": []
+}

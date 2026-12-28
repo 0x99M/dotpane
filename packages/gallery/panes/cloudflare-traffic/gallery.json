@@ -1,0 +1,20 @@
+{
+  "order": 510,
+  "summary": "Today's requests and visitors for a Cloudflare zone, with cache share, threats and an hourly line.",
+  "tags": ["cloudflare", "analytics", "traffic", "devops", "cdn"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane looks up the zone for the domain in its settings, or your first zone, with your API token as a placeholder."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one GraphQL Analytics call asks for today's totals (UTC) and the requests of each hour so far."
+    },
+    {
+      "head": "Show.",
+      "text": "Requests and unique visitors in big numbers, the share served from Cloudflare's cache, threats stopped, and a line of requests per hour."
+    }
+  ]
+}

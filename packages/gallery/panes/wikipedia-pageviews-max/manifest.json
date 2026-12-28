@@ -1,0 +1,24 @@
+{
+  "name": "Page views compared",
+  "description": "Compare how many people read up to five Wikipedia articles, day by day or month by month over up to two years, on a linear or log scale, with totals, peaks and shares, plus the most read articles of the latest day. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 5] },
+  "props": {
+    "articles": {
+      "type": "string[]",
+      "label": "Article titles (up to 5)",
+      "default": ["Albert Einstein", "Isaac Newton", "Marie Curie"]
+    },
+    "language": {
+      "type": "string",
+      "label": "Wikipedia language code, such as en, de or ja",
+      "default": "en"
+    },
+    "range": {
+      "type": "select",
+      "label": "Starting range",
+      "options": ["30 days", "90 days", "1 year", "2 years"],
+      "default": "90 days"
+    }
+  },
+  "network": ["wikimedia.org"]
+}

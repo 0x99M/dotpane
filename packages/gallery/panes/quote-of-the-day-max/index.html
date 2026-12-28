@@ -1,0 +1,41 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Show">
+      <button type="button" role="tab" data-tab="today">Today</button>
+      <button type="button" role="tab" data-tab="favourites">
+        Favourites <span id="favcount"></span>
+      </button>
+      <button type="button" role="tab" data-tab="mine">Mine</button>
+      <button type="button" role="tab" data-tab="history">History</button>
+    </div>
+    <label class="pick"
+      ><span class="sr">Topic</span
+      ><select id="topic"></select
+    ></label>
+  </header>
+  <section id="today" class="view">
+    <p id="label" class="muted"></p>
+    <figure>
+      <blockquote id="text"></blockquote>
+      <figcaption><span id="author"></span> <span id="work" class="work"></span></figcaption>
+    </figure>
+    <div class="actions">
+      <button type="button" id="fav" aria-pressed="false">♡ Favourite</button>
+      <button type="button" id="another">Another</button>
+      <button type="button" id="back" hidden>Back to today</button>
+    </div>
+  </section>
+  <section id="favourites" class="view" hidden><ol id="favlist" class="list"></ol></section>
+  <section id="mine" class="view" hidden>
+    <form id="add" class="add">
+      <label for="newtext" class="muted">Quote</label>
+      <textarea id="newtext" rows="2" maxlength="400"></textarea>
+      <label for="newauthor" class="muted">Author</label>
+      <input id="newauthor" maxlength="80" autocomplete="off" />
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ol id="minelist" class="list"></ol>
+  </section>
+  <section id="history" class="view" hidden><ol id="histlist" class="list"></ol></section>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,29 @@
+<div class="pane">
+  <div class="inputs">
+    <div class="pick">
+      <label for="fg">Text</label>
+      <input id="fg-pick" type="color" aria-label="Pick the text colour" />
+      <input id="fg" type="text" spellcheck="false" autocomplete="off" maxlength="7" />
+    </div>
+    <button id="swap" type="button" class="quiet" aria-label="Swap the two colours" title="Swap">
+      ⇄
+    </button>
+    <div class="pick">
+      <label for="bg">Background</label>
+      <input id="bg-pick" type="color" aria-label="Pick the background colour" />
+      <input id="bg" type="text" spellcheck="false" autocomplete="off" maxlength="7" />
+    </div>
+  </div>
+  <div id="sample" class="sample">
+    <b>Large text, 24 px</b>
+    <span>Normal text at 14 px, as most body copy is set.</span>
+    <i class="ui" aria-hidden="true">Button</i>
+  </div>
+  <div class="result">
+    <div class="ratio">
+      <strong id="ratio">-</strong>
+      <span id="verdict"></span>
+    </div>
+    <ul id="checks" class="checks"></ul>
+  </div>
+</div>

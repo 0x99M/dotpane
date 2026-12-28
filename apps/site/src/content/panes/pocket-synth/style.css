@@ -1,0 +1,95 @@
+/* Dark like a small instrument, whatever the theme. */
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 14px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: #1a1c1f;
+  color: #fff;
+  border-radius: var(--dash-radius, 8px);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.title {
+  flex: 1;
+  padding-left: 6px;
+  font-size: 12.5px;
+  color: #b9bfc8;
+}
+
+.waves {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #2a2d33;
+}
+
+.waves button {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #b9bfc8;
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.waves button[aria-pressed='true'],
+.pads button.on {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.readout {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 0 6px;
+}
+
+#note {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+#hz {
+  font-size: 12.5px;
+  color: #b9bfc8;
+  font-variant-numeric: tabular-nums;
+}
+
+.pads {
+  flex: 1;
+  min-height: 44px;
+  display: flex;
+  gap: 6px;
+}
+
+.pads button {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 0 10px;
+  border: 0;
+  border-radius: 12px;
+  background: #2a2d33;
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}

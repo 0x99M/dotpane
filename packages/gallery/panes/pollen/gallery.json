@@ -1,0 +1,21 @@
+{
+  "order": 4412,
+  "plan": "pro",
+  "summary": "Today's grass, tree and weed pollen levels at a place, from Google's Pollen API.",
+  "tags": ["pollen", "allergy", "weather", "google", "earth"],
+  "refresh": "Every 3 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 3 hours the pane asks the Google Maps Platform Pollen API for today's forecast at the coordinates in settings, with your API key as a placeholder. Google bills the key's project."
+    },
+    {
+      "head": "Rate.",
+      "text": "Grass, tree and weed pollen each get Google's Universal Pollen Index from 0 (none) to 5 (very high), drawn as five segments in Google's colours."
+    },
+    {
+      "head": "Show.",
+      "text": "Types that are out of season are marked, and the plants with the highest index today, such as birch or ragweed, are listed below."
+    }
+  ]
+}

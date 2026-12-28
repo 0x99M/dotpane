@@ -1,0 +1,20 @@
+{
+  "name": "SQL formatter",
+  "description": "Paste a messy query and format it: one clause per line, each column or condition on its own line, subqueries and CASE indented, keywords in upper or lower case. Unclosed strings and brackets are pointed out. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "keywords": {
+      "type": "select",
+      "label": "Keywords",
+      "options": ["UPPER", "lower"],
+      "default": "UPPER"
+    },
+    "indent": {
+      "type": "select",
+      "label": "Indent",
+      "options": ["2 spaces", "4 spaces", "Tab"],
+      "default": "2 spaces"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Discussions",
+  "description": "The latest active discussions of a GitHub repository, with their category, author, comment count and whether a question has an answer.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "vercel/next.js" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Discussions read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

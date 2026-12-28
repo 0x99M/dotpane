@@ -1,0 +1,47 @@
+<div class="pane">
+  <div id="head" class="guild">
+    <span class="initial" aria-hidden="true">?</span>
+    <div>
+      <p id="name" class="name">Open Collective</p>
+      <p id="sub" class="sub"></p>
+    </div>
+  </div>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Balance</span><span id="balance" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Received · 12 months</span
+      ><span id="received" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Spent · 12 months</span
+      ><span id="spent" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Contributors</span
+      ><span id="backers" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-Income" aria-selected="true">Income</button>
+    <button type="button" role="tab" id="tab-Backers" aria-selected="false">Backers</button>
+    <button type="button" role="tab" id="tab-Tiers" aria-selected="false">Tiers</button>
+    <button type="button" role="tab" id="tab-Expenses" aria-selected="false">Expenses</button>
+  </div>
+  <section id="income" class="view chart">
+    <svg
+      id="bars"
+      data-dash-private
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Money received per month"
+    >
+      <g id="bar-g"></g>
+    </svg>
+    <div id="labels" class="labels months"></div>
+  </section>
+  <ul id="list" class="list view people" data-dash-private hidden></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

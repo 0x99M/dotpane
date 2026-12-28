@@ -1,0 +1,20 @@
+{
+  "order": 614,
+  "summary": "Open HubSpot deals by pipeline stage, with the count and amount in each.",
+  "tags": ["hubspot", "crm", "sales", "pipeline"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Stages.",
+      "text": "Once an hour the pane reads your deal pipelines and their stages from HubSpot, with your private app token as a placeholder."
+    },
+    {
+      "head": "Search.",
+      "text": "Every 10 minutes it searches the pipeline's deals that are not in a closed stage, 200 at a time."
+    },
+    {
+      "head": "Add up.",
+      "text": "Deals are counted and their amounts added per stage, in pipeline order, with a bar for each stage's share."
+    }
+  ]
+}

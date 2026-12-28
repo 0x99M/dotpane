@@ -1,0 +1,23 @@
+{
+  "order": 3015,
+  "plan": "max",
+  "extends": "snyk-issues",
+  "summary": "Snyk issues per project with severity bars, a daily trend, and fixable issues per project.",
+  "note": "Snyk’s API is only on its Enterprise plan, so this pane needs a Snyk Enterprise account.",
+  "tags": ["snyk", "security", "devops", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks Snyk's REST API for the organization's projects with their latest issue counts, and for up to 100 open issues: two calls (three the first time, to find the organization), with your token as a placeholder."
+    },
+    {
+      "head": "Trend.",
+      "text": "Snyk gives no history here, so the pane saves the organization's totals once a day in its own storage and draws the last 180 days: all open issues, and critical plus high."
+    },
+    {
+      "head": "Drill in.",
+      "text": "Projects are sorted by their worst issues. Pick one to list its open issues, and turn on Only fixable to see what Snyk can upgrade or patch."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <strong id="range">This month</strong>
+    <span id="summary" class="summary"></span>
+    <button id="prev" type="button" aria-label="A week earlier">‹</button>
+    <button id="today" type="button">Today</button>
+    <button id="next" type="button" aria-label="A week later">›</button>
+  </header>
+  <div class="chart" id="chart">
+    <div class="scale" id="scale" aria-hidden="true"></div>
+    <ul id="rows" class="rows" data-dash-private></ul>
+  </div>
+  <p id="empty" class="empty" hidden>No tasks yet. Add one below.</p>
+  <form id="add" class="add">
+    <label class="sr" for="name">Task</label>
+    <input id="name" data-dash-private maxlength="60" autocomplete="off" placeholder="New task" />
+    <label class="sr" for="start">Start</label>
+    <input id="start" type="date" required />
+    <label class="sr" for="days">Days</label>
+    <input id="days" type="number" min="1" max="365" value="5" required />
+    <button type="submit">Add</button>
+  </form>
+</div>

@@ -1,0 +1,21 @@
+{
+  "name": "Baserow workbench",
+  "description": "A Baserow table with search, a field filter, sorting and paging, and a form that adds a new row.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "tableId": {
+      "type": "string",
+      "label": "Table ID (empty: the token's first table)",
+      "default": ""
+    },
+    "search": { "type": "string", "label": "Start with this search", "default": "" }
+  },
+  "secrets": {
+    "BASEROW_TOKEN": {
+      "label": "Baserow database token",
+      "hosts": ["api.baserow.io"],
+      "required": true
+    }
+  },
+  "network": ["api.baserow.io"]
+}

@@ -1,0 +1,253 @@
+{
+  "responses": [
+    {
+      "match": ["api.cloudflare.com/client/v4/zones?"],
+      "json": {
+        "result": [
+          {
+            "id": "023e105f4ecef8ad9ca31a8372d0c353",
+            "name": "example.com",
+            "status": "active",
+            "paused": false,
+            "type": "full",
+            "development_mode": 0,
+            "name_servers": ["bob.ns.cloudflare.com", "lola.ns.cloudflare.com"],
+            "original_name_servers": ["ns1.example.net", "ns2.example.net"],
+            "original_registrar": null,
+            "original_dnshost": null,
+            "modified_on": "__AGO_30d__",
+            "created_on": "__AGO_400d__",
+            "activated_on": "__AGO_399d__",
+            "meta": {
+              "step": 2,
+              "custom_certificate_quota": 0,
+              "page_rule_quota": 3,
+              "phishing_detected": false
+            },
+            "owner": {
+              "id": null,
+              "type": "user",
+              "email": null
+            },
+            "account": {
+              "id": "01a7362d577a6c3019a474fd6f485823",
+              "name": "Example Account"
+            },
+            "tenant": {
+              "id": null,
+              "name": null
+            },
+            "tenant_unit": {
+              "id": null
+            },
+            "permissions": ["#zone:read", "#analytics:read"],
+            "plan": {
+              "id": "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "name": "Free Website",
+              "price": 0,
+              "currency": "USD",
+              "frequency": "",
+              "is_subscribed": false,
+              "can_subscribe": false,
+              "legacy_id": "free",
+              "legacy_discount": false,
+              "externally_managed": false
+            }
+          }
+        ],
+        "result_info": {
+          "page": 1,
+          "per_page": 50,
+          "total_pages": 1,
+          "count": 1,
+          "total_count": 1
+        },
+        "success": true,
+        "errors": [],
+        "messages": []
+      }
+    },
+    {
+      "match": ["api.cloudflare.com/client/v4/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "viewer": {
+            "zones": [
+              {
+                "today": [
+                  {
+                    "sum": {
+                      "requests": 21415,
+                      "cachedRequests": 13277,
+                      "threats": 37,
+                      "pageViews": 4497
+                    },
+                    "uniq": {
+                      "uniques": 2318
+                    }
+                  }
+                ],
+                "hours": [
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_18h__"
+                    },
+                    "sum": {
+                      "requests": 379
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_17h__"
+                    },
+                    "sum": {
+                      "requests": 392
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_16h__"
+                    },
+                    "sum": {
+                      "requests": 637
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_15h__"
+                    },
+                    "sum": {
+                      "requests": 712
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_14h__"
+                    },
+                    "sum": {
+                      "requests": 807
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_13h__"
+                    },
+                    "sum": {
+                      "requests": 916
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_12h__"
+                    },
+                    "sum": {
+                      "requests": 1028
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_11h__"
+                    },
+                    "sum": {
+                      "requests": 1135
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_10h__"
+                    },
+                    "sum": {
+                      "requests": 1429
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_9h__"
+                    },
+                    "sum": {
+                      "requests": 1499
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_8h__"
+                    },
+                    "sum": {
+                      "requests": 1541
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_7h__"
+                    },
+                    "sum": {
+                      "requests": 1549
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_6h__"
+                    },
+                    "sum": {
+                      "requests": 1520
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_5h__"
+                    },
+                    "sum": {
+                      "requests": 1654
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_4h__"
+                    },
+                    "sum": {
+                      "requests": 1552
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_3h__"
+                    },
+                    "sum": {
+                      "requests": 1419
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_2h__"
+                    },
+                    "sum": {
+                      "requests": 1261
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_1h__"
+                    },
+                    "sum": {
+                      "requests": 1085
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "datetime": "__AGO_0h__"
+                    },
+                    "sum": {
+                      "requests": 900
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "errors": null
+      }
+    }
+  ]
+}

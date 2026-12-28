@@ -1,0 +1,21 @@
+{
+  "name": "Coda table editor",
+  "description": "A Coda table you can work in: filter and sort its rows, click a cell to change it, and add new rows. Formula columns stay read-only.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "docId": {
+      "type": "string",
+      "label": "Doc ID (the part after _d in the doc URL)",
+      "default": ""
+    },
+    "table": { "type": "string", "label": "Table or view (name or ID)", "default": "" }
+  },
+  "secrets": {
+    "CODA_TOKEN": {
+      "label": "Coda API token (Account settings, API settings; read and write)",
+      "hosts": ["coda.io"],
+      "required": true
+    }
+  },
+  "network": ["coda.io"]
+}

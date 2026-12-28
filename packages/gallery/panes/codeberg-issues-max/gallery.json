@@ -1,0 +1,22 @@
+{
+  "order": 3005,
+  "plan": "max",
+  "extends": "codeberg-issues",
+  "summary": "Codeberg issues with label filters, milestone progress, and comment and close buttons.",
+  "tags": ["codeberg", "forgejo", "issues", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Codeberg's Forgejo API for the latest 50 open issues and the open milestones of the repository: two calls, with your access token as a placeholder."
+    },
+    {
+      "head": "Filter.",
+      "text": "The most used labels become filter chips. Each open milestone shows how much of it is done and when it is due; choose one to see only its issues."
+    },
+    {
+      "head": "Act.",
+      "text": "Open an issue to write a comment, or to close it. Closing asks you to confirm first."
+    }
+  ]
+}

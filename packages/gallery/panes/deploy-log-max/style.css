@@ -1,0 +1,241 @@
+/* A terminal look on purpose, like the Pro pane: dark in any theme. */
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px 6px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: #1a1c1f;
+  color: #e8eaed;
+  border-radius: var(--dash-radius, 8px);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+#log:focus-visible {
+  outline: 2px solid #c9f24d;
+  outline-offset: 1px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.tabs button {
+  min-height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: #2b2e33;
+  color: #b9bfc8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tabs button::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 999px;
+  background: #555d6a;
+  vertical-align: 1px;
+}
+
+.tabs button[data-status='running']::before,
+.tabs button[data-status='queued']::before {
+  background: #e3b341;
+}
+
+.tabs button[data-status='succeeded']::before,
+.tabs button[data-status='finished']::before {
+  background: #c9f24d;
+}
+
+.tabs button[data-status='failed']::before {
+  background: #ff8a80;
+}
+
+.tabs button[aria-selected='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.status {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #2b2e33;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c9f24d;
+}
+
+.status[data-status='running'],
+.status[data-status='queued'] {
+  color: #e3b341;
+}
+
+.status[data-status='failed'] {
+  color: #ff8a80;
+}
+
+.muted {
+  color: #b9bfc8;
+  font-size: 12px;
+}
+
+#started {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.follow {
+  min-height: 26px;
+  padding: 0 10px;
+  border: 1px solid #3a3e45;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.follow[aria-pressed='false'] {
+  border-color: #e3b341;
+  color: #e3b341;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.levels {
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 7px;
+  background: #2b2e33;
+}
+
+.levels button {
+  min-height: 24px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #b9bfc8;
+  font-size: 12px;
+}
+
+.levels button[aria-pressed='true'] {
+  background: #3a3e45;
+  color: #fff;
+}
+
+.levels b {
+  font-variant-numeric: tabular-nums;
+}
+
+[data-level='warn'] b {
+  color: #e3b341;
+}
+
+[data-level='err'] b {
+  color: #ff8a80;
+}
+
+#search {
+  flex: 1;
+  min-width: 100px;
+  min-height: 26px;
+  padding: 0 8px;
+  border: 1px solid #3a3e45;
+  border-radius: 6px;
+  background: #111315;
+  color: #e8eaed;
+  font: inherit;
+  font-size: 12px;
+}
+
+#log {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 20px;
+  white-space: pre;
+}
+
+.num {
+  display: inline-block;
+  min-width: 4ch;
+  margin-right: 10px;
+  color: #555d6a;
+  text-align: right;
+  user-select: none;
+}
+
+mark {
+  border-radius: 2px;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.cmd {
+  color: #fff;
+}
+
+.ok {
+  color: #c9f24d;
+}
+
+.warn {
+  color: #e3b341;
+}
+
+.err {
+  color: #ff8a80;
+}
+
+.info {
+  color: #b9bfc8;
+}
+
+.empty {
+  padding: 12px 0;
+  color: #8a919c;
+  font-family: var(--dash-font, system-ui, sans-serif);
+  white-space: normal;
+}
+
+#note {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

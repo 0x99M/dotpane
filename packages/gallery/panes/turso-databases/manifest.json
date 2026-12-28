@@ -1,0 +1,20 @@
+{
+  "name": "Turso databases",
+  "description": "The databases of a Turso organization with group and primary region, and this month's rows read, rows written and storage for each one and in total.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "org": {
+      "type": "string",
+      "label": "Organization slug (empty: your first organization)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TURSO_TOKEN": {
+      "label": "Turso Platform API token",
+      "hosts": ["api.turso.tech"],
+      "required": true
+    }
+  },
+  "network": ["api.turso.tech"]
+}

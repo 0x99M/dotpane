@@ -1,0 +1,23 @@
+<div class="pane">
+  <div id="reader" class="reader">
+    <div class="word" aria-live="off">
+      <span id="pre"></span><b id="pivot"></b><span id="post"></span>
+    </div>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="controls">
+      <button id="back" type="button" aria-label="Back one sentence">⏮</button>
+      <button id="play" type="button" class="primary">Play</button>
+      <button id="slower" type="button" aria-label="Slower">−</button>
+      <span id="speed" class="speed"></span>
+      <button id="faster" type="button" aria-label="Faster">+</button>
+      <button id="edit" type="button">Text</button>
+    </div>
+  </div>
+  <form id="editor" class="editor" hidden>
+    <textarea id="text" maxlength="20000" aria-label="Text to read"></textarea>
+    <div class="controls">
+      <span id="words" class="muted"></span>
+      <button type="submit" class="primary">Read this</button>
+    </div>
+  </form>
+</div>

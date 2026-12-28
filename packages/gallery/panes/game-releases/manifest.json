@@ -1,0 +1,28 @@
+{
+  "name": "Upcoming games",
+  "description": "The most anticipated video games coming out soon, from RAWG, in release order with their platforms. Needs your free RAWG API key.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "platform": {
+      "type": "select",
+      "label": "Platform",
+      "options": ["All platforms", "PC", "PlayStation", "Xbox", "Nintendo", "iOS", "Android"],
+      "default": "All platforms"
+    },
+    "window": {
+      "type": "select",
+      "label": "Coming out within",
+      "options": ["30 days", "90 days", "180 days"],
+      "default": "90 days"
+    }
+  },
+  "secrets": {
+    "RAWG_KEY": {
+      "label": "RAWG API key",
+      "hosts": ["api.rawg.io"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.rawg.io"]
+}

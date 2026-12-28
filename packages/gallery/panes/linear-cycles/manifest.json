@@ -1,0 +1,20 @@
+{
+  "name": "Linear cycle",
+  "description": "A Linear team's current cycle: how much is done against how much time has gone, the scope split into done, started and to do, issues closed and days left.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "team": {
+      "type": "string",
+      "label": "Team key, like ENG (empty: the first team with a cycle running)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "LINEAR_KEY": {
+      "label": "Linear personal API key",
+      "hosts": ["api.linear.app"],
+      "required": true
+    }
+  },
+  "network": ["api.linear.app"]
+}

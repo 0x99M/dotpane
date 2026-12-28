@@ -1,0 +1,18 @@
+<div class="pane">
+  <div class="algos" role="radiogroup" aria-label="Hash">
+    <button type="button" role="radio" data-algo="SHA-1">SHA-1</button>
+    <button type="button" role="radio" data-algo="SHA-256">SHA-256</button>
+    <button type="button" role="radio" data-algo="SHA-512">SHA-512</button>
+  </div>
+  <textarea
+    id="text"
+    spellcheck="false"
+    placeholder="Type or paste text to hash"
+    aria-label="Text to hash"
+  ></textarea>
+  <output id="out" class="out" aria-live="polite"></output>
+  <div class="bar">
+    <span id="meta" class="meta"></span>
+    <button id="copy" type="button" class="primary">Copy</button>
+  </div>
+</div>

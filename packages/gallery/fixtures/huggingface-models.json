@@ -1,0 +1,94 @@
+{
+  "responses": [
+    {
+      "match": ["huggingface.co/api/whoami-v2"],
+      "json": {
+        "type": "user",
+        "id": "64b7f0a1c2d3e4f5a6b7c8d9",
+        "name": "example-user",
+        "fullname": "Example User",
+        "isPro": false,
+        "avatarUrl": "/avatars/example.svg",
+        "orgs": [],
+        "emailVerified": true
+      }
+    },
+    {
+      "match": ["huggingface.co/api/models?author=example-user"],
+      "json": [
+        {
+          "_id": "621ffdc136468d709f180294",
+          "id": "example-user/all-MiniLM-L6-v2",
+          "lastModified": "__AGO_32d__",
+          "likes": 6130,
+          "private": false,
+          "downloads": 171152694,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f1802ec",
+          "id": "example-user/paraphrase-multilingual-MiniLM-L12-v2",
+          "lastModified": "__AGO_13d__",
+          "likes": 1507,
+          "private": false,
+          "downloads": 25762316,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f180297",
+          "id": "example-user/all-mpnet-base-v2",
+          "lastModified": "__AGO_33d__",
+          "likes": 1405,
+          "private": true,
+          "downloads": 20043396,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f1802ed",
+          "id": "example-user/paraphrase-multilingual-mpnet-base-v2",
+          "lastModified": "__AGO_13d__",
+          "likes": 554,
+          "private": false,
+          "downloads": 9183946,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f180292",
+          "id": "example-user/all-MiniLM-L12-v2",
+          "lastModified": "__AGO_33d__",
+          "likes": 353,
+          "private": false,
+          "downloads": 2618599,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f180295",
+          "id": "example-user/all-distilroberta-v1",
+          "lastModified": "__AGO_36d__",
+          "likes": 56,
+          "private": false,
+          "downloads": 1959972,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f1802eb",
+          "id": "example-user/paraphrase-mpnet-base-v2",
+          "lastModified": "__AGO_40d__",
+          "likes": 60,
+          "private": false,
+          "downloads": 1927829,
+          "pipeline_tag": "sentence-similarity"
+        },
+        {
+          "_id": "621ffdc136468d709f1802b1",
+          "id": "example-user/distiluse-base-multilingual-cased-v1",
+          "lastModified": "__AGO_12d__",
+          "likes": 146,
+          "private": false,
+          "downloads": 1720994,
+          "pipeline_tag": "sentence-similarity"
+        }
+      ]
+    }
+  ]
+}

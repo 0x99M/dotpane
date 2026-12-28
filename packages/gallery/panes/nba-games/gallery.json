@@ -1,0 +1,21 @@
+{
+  "order": 4604,
+  "plan": "pro",
+  "summary": "Today's NBA games: tip-off times, live scores with the quarter and clock, and finals.",
+  "tags": ["sports", "basketball", "nba", "scores", "live"],
+  "refresh": "Every 2 minutes during games",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane asks balldontlie for the games on today's date in US Eastern time, the NBA's own calendar, with your free API key as a placeholder."
+    },
+    {
+      "head": "Follow.",
+      "text": "While a game is live it asks again every 2 minutes; otherwise every 10 minutes. That stays far inside the free plan's 5 requests a minute, at about 8,000 calls a month."
+    },
+    {
+      "head": "Read.",
+      "text": "Live games come first with the quarter and clock, then upcoming ones with the tip-off in your time zone, then finals. Your team, if you set one, is marked and put on top."
+    }
+  ]
+}

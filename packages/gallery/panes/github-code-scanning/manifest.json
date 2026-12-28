@@ -1,0 +1,16 @@
+{
+  "name": "Code scanning",
+  "description": "The open code scanning alerts of a GitHub repository (CodeQL and other tools), counted by severity, with the rule, the file and line, and how long each has been open.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "" }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Code scanning alerts read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

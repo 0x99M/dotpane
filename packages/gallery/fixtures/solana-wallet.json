@@ -1,0 +1,68 @@
+{
+  "responses": [
+    {
+      "match": ["api.helius.xyz/v1/wallet/86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY/balances"],
+      "json": {
+        "balances": [
+          {
+            "mint": "So11111111111111111111111111111111111111111",
+            "symbol": "SOL",
+            "name": "Solana",
+            "balance": 1.5,
+            "decimals": 9,
+            "pricePerToken": 145.32,
+            "usdValue": 217.98,
+            "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin",
+            "balance": 1000.5,
+            "decimals": 6,
+            "pricePerToken": 1.0,
+            "usdValue": 1000.5,
+            "logoUri": "https://example.com/usdc-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+            "symbol": "JitoSOL",
+            "name": "Jito Staked SOL",
+            "balance": 35.688813508,
+            "decimals": 9,
+            "pricePerToken": 56.47943,
+            "usdValue": 2015.6838854339217,
+            "logoUri": "https://example.com/jitosol-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+            "symbol": "Bonk",
+            "name": "Bonk",
+            "balance": 2500000,
+            "decimals": 5,
+            "pricePerToken": 1.92271e-5,
+            "usdValue": 48.06775,
+            "logoUri": "https://example.com/bonk-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "7Xq8wXyXVqfBPPqVJjPDwG9zN5wCVxBYZ6z7vPYBzr6F",
+            "symbol": "",
+            "name": "",
+            "balance": 120,
+            "decimals": 6,
+            "pricePerToken": null,
+            "usdValue": null,
+            "logoUri": null,
+            "tokenProgram": "token-2022"
+          }
+        ],
+        "totalUsdValue": 3282.23,
+        "pagination": { "page": 1, "limit": 100, "hasMore": false }
+      }
+    }
+  ]
+}

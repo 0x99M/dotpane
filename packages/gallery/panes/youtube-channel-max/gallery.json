@@ -1,0 +1,22 @@
+{
+  "order": 1109,
+  "plan": "max",
+  "extends": "youtube-channel",
+  "summary": "Latest videos with views, 30-day subscriber growth, and a side-by-side of several channels.",
+  "tags": ["youtube", "video", "creators", "social", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the YouTube Data API for each channel's statistics and the first channel's latest uploads with their views, with your API key as a placeholder."
+    },
+    {
+      "head": "Track.",
+      "text": "Once a day it keeps each channel's subscribers and views in the pane's storage, so the Growth tab draws the last 30 days and shows the change."
+    },
+    {
+      "head": "Compare.",
+      "text": "The Compare tab lines up every channel from the settings with bars for subscribers and their 30-day change."
+    }
+  ]
+}

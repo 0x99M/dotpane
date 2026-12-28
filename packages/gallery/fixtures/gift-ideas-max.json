@@ -1,0 +1,68 @@
+{
+  "storage": {
+    "gifts": [
+      {
+        "id": 1,
+        "idea": "Pottery class voucher",
+        "person": "Mum",
+        "occasion": "Mum's birthday",
+        "price": 65,
+        "state": "bought"
+      },
+      {
+        "id": 2,
+        "idea": "Flowers",
+        "person": "Mum",
+        "occasion": "Mum's birthday",
+        "price": 30,
+        "state": "idea"
+      },
+      {
+        "id": 3,
+        "idea": "Board game",
+        "person": "Sam",
+        "occasion": "Holidays",
+        "price": 45,
+        "state": "wrapped"
+      },
+      {
+        "id": 4,
+        "idea": "Gardening gloves",
+        "person": "Mum",
+        "occasion": "Holidays",
+        "price": 20,
+        "state": "idea"
+      },
+      {
+        "id": 5,
+        "idea": "Train set",
+        "person": "Leo",
+        "occasion": "Holidays",
+        "price": 80,
+        "state": "idea"
+      },
+      {
+        "id": 6,
+        "idea": "Running watch strap",
+        "person": "Sam",
+        "occasion": "Anniversary",
+        "price": 35,
+        "state": "given"
+      },
+      {
+        "id": 7,
+        "idea": "Book about trains",
+        "person": "Leo",
+        "occasion": "",
+        "price": 12,
+        "state": "idea"
+      }
+    ],
+    "occasions": [
+      { "name": "Mum's birthday", "date": "__IN_9d__", "yearly": true, "budget": 100 },
+      { "name": "Holidays", "date": "2025-12-24", "yearly": true, "budget": 150 },
+      { "name": "Anniversary", "date": "__AGO_20d__", "yearly": true, "budget": 50 }
+    ],
+    "budgets": { "Mum": 120, "Sam": 100, "Leo": 80 }
+  }
+}

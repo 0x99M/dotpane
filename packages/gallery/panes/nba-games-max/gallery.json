@@ -1,0 +1,27 @@
+{
+  "order": 4605,
+  "plan": "max",
+  "extends": "nba-games",
+  "summary": "A day-by-day NBA scoreboard and your team's season: record, splits, streak, margins and next games.",
+  "note": "Standings need balldontlie’s paid plan; on the free plan the pane shows games without them.",
+  "tags": ["sports", "basketball", "nba", "scores", "schedule", "standings"],
+  "refresh": "Every 2 minutes during games",
+  "steps": [
+    {
+      "head": "Scoreboard.",
+      "text": "Today's games on the NBA's US Eastern calendar, every 2 minutes while one is live and every 10 otherwise. Step to earlier or later days to see results and schedules."
+    },
+    {
+      "head": "Your team.",
+      "text": "Every 30 minutes one call fetches your team's whole season: the pane works out the record, home and road splits, last 10, streak and points for and against, and charts each game's margin."
+    },
+    {
+      "head": "Standings.",
+      "text": "If your balldontlie plan includes standings (GOAT), the conference tables appear, checked hourly. On the free plan the pane says so once and stops asking."
+    },
+    {
+      "head": "Budget.",
+      "text": "About 10,000 calls a month with the pane open all day, never more than 3 in a minute, so the free plan's 5 requests a minute is enough."
+    }
+  ]
+}

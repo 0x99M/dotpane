@@ -1,0 +1,125 @@
+---
+// Example pane: a deploy log that replays line by line (PaneTerminal.dc.html).
+const lines: [string, string][] = [
+  ['$ deploy api --env staging', 'var(--on-dark)'],
+  ['building image…', 'var(--on-dark-2)'],
+  ['✓ built in 48 s', 'var(--lime)'],
+  ['running migrations…', 'var(--on-dark-2)'],
+  ['✓ 7 migrations applied', 'var(--lime)'],
+  ['health check /healthz', 'var(--on-dark-2)'],
+  ['✓ 200 in 31 ms', 'var(--lime)'],
+  ['✓ live', 'var(--lime)'],
+];
+---
+
+<article aria-label="Deploy log" class="pm" data-pane="terminal">
+  <div class="pm-top">
+    <span class="pm-title">Deploy log</span>
+    <button type="button" class="pm-run">Run again</button>
+  </div>
+  <div class="pm-log">
+    {
+      lines.map(([text, color]) => (
+        <div class="pm-line" style={`color: ${color}`}>
+          {text}
+        </div>
+      ))
+    }
+    <div aria-hidden="true" class="pm-cursor"></div>
+  </div>
+</article>
+
+<style>
+  .pm {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: var(--code-bg);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.14);
+    overflow: hidden;
+    color: var(--on-dark-1);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .pm-top {
+    display: flex;
+    align-items: center;
+    padding: 4px 6px 0 18px;
+  }
+  .pm-title {
+    flex: 1;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--on-dark-2);
+  }
+  .pm-run {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--lime);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .pm-log {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0 18px 12px;
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 21px;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .pm-line {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .pm-cursor {
+    color: var(--lime);
+  }
+</style>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="terminal"]')) {
+    const button = pane.querySelector<HTMLButtonElement>('.pm-run');
+    const cursor = pane.querySelector('.pm-cursor');
+    const lines = [...pane.querySelectorAll<HTMLElement>('.pm-line')];
+    let timer: ReturnType<typeof setInterval> | undefined;
+    const show = (n: number): void => {
+      lines.forEach((l, i) => {
+        l.hidden = i >= n;
+      });
+      const running = n < lines.length;
+      if (cursor) cursor.textContent = running ? '▍' : '';
+      if (button) button.textContent = running ? 'Running…' : 'Run again';
+    };
+    button?.addEventListener('click', () => {
+      clearInterval(timer);
+      if (reduce.matches) {
+        show(lines.length);
+        return;
+      }
+      let shown = 1;
+      show(shown);
+      timer = setInterval(() => {
+        shown += 1;
+        if (shown >= lines.length) clearInterval(timer);
+        show(Math.min(shown, lines.length));
+      }, 420);
+    });
+  }
+</script>

@@ -1,0 +1,14 @@
+{
+  "name": "Anagram",
+  "description": "Unscramble a word from a built-in list of about 240 everyday words. Shuffle the letters, skip a hard one, and keep a count of the words you solve.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "length": {
+      "type": "select",
+      "label": "Word length",
+      "options": ["Any", "4–5 letters", "6 letters", "7–8 letters"],
+      "default": "Any"
+    }
+  },
+  "network": []
+}

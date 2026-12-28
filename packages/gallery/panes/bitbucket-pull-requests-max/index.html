@@ -1,0 +1,16 @@
+<div class="pane">
+  <header>
+    <span class="title">Review queue</span>
+    <span id="summary"></span>
+  </header>
+  <div class="tabs" role="tablist" aria-label="Review state">
+    <button type="button" role="tab" data-tab="all" aria-selected="true">All</button>
+    <button type="button" role="tab" data-tab="waiting" aria-selected="false">Waiting</button>
+    <button type="button" role="tab" data-tab="approved" aria-selected="false">Approved</button>
+    <button type="button" role="tab" data-tab="changes" aria-selected="false">Changes</button>
+    <button type="button" role="tab" data-tab="draft" aria-selected="false">Drafts</button>
+  </div>
+  <div id="repos" data-dash-private class="repos"></div>
+  <ol id="list" role="tabpanel" aria-label="Pull requests"></ol>
+  <p id="note" role="status"></p>
+</div>

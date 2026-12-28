@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+.sn-more summary{list-style:none}
+.sn-more summary::-webkit-details-marker{display:none}
+@container sn (max-width: 860px){
+.sn-links,.sn-signin{display:none!important}
+.sn-more{display:block!important}
+}
+</style>
+</helmet>
+<header style="position: relative; z-index: 20; container-type: inline-size; container-name: sn; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 600; line-height: 1.4">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 20px">
+<a href="Landing.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 44px; margin-right: auto; color: #1a1c1f; text-decoration: none">
+<svg viewBox="0 0 24 24" role="img" aria-label="Dotpane" style="width: 28px; height: 28px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 19px; font-weight: 800; letter-spacing: -0.02em">dotpane</span>
+</a>
+<nav class="sn-links" aria-label="Site" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.75)">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="4"><a href="{{l.href}}" aria-current="{{l.current}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: {{l.bg}}; color: {{l.fg}}; text-decoration: none">{{l.label}}</a></sc-for>
+</nav>
+<span style="display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 20px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-weight: 700"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #c9f24d"></span>Coming soon</span>
+<details class="sn-more" style="display: none">
+<summary aria-label="Menu" style="width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: #ffffff; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px; fill: none; stroke: #1a1c1f; stroke-width: 2.4; stroke-linecap: round"><path d="M4 8h16M4 16h16"></path></svg></summary>
+<nav aria-label="Site, all pages" style="position: absolute; left: 0; right: 0; top: 100%; margin-top: 8px; display: flex; flex-direction: column; padding: 8px; border-radius: 24px; background: #ffffff; box-shadow: 0 20px 50px rgba(20, 24, 32, 0.18); font-size: 16px">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="4"><a href="{{l.href}}" aria-current="{{l.current}}" style="display: flex; align-items: center; min-height: 50px; padding: 0 16px; border-radius: 16px; background: {{l.rowBg}}; color: #1a1c1f; text-decoration: none">{{l.label}}</a></sc-for>
+</nav>
+</details>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"current":{"editor":"enum","options":["","pricing","docs","panes","blog","security"],"default":""},"$preview":{"width":1200,"height":88}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const current = this.props.current || '';
+    const set = [
+      ['pricing', 'Pricing', 'SitePricing.dc.html'],
+      ['docs', 'Docs', 'SiteDocs.dc.html'],
+      ['blog', 'Blog', 'SiteBlog.dc.html'],
+      ['security', 'Security', 'SiteSecurity.dc.html'],
+    ];
+    return {
+      links: set.map((l) => ({
+        label: l[1],
+        href: l[2],
+        current: l[0] === current ? 'page' : 'false',
+        bg: l[0] === current ? '#1a1c1f' : 'transparent',
+        fg: l[0] === current ? '#ffffff' : '#1a1c1f',
+        rowBg: l[0] === current ? '#f1f3f5' : 'transparent',
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

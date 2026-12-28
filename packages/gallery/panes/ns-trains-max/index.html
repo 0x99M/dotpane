@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="board" aria-selected="true">Departures</button>
+      <button type="button" role="tab" data-tab="trips" aria-selected="false">Trip</button>
+      <button type="button" role="tab" data-tab="disruptions" aria-selected="false">
+        Disruptions <span id="dis-count"></span>
+      </button>
+    </div>
+    <span id="updated"></span>
+  </header>
+  <div id="board" class="view">
+    <h3 id="title" class="subhead">Departures</h3>
+    <ul id="rows" class="list-rows"></ul>
+  </div>
+  <div id="trips" class="view" hidden>
+    <h3 id="trip-title" class="subhead">Trip</h3>
+    <ul id="trip-rows" class="list-rows"></ul>
+  </div>
+  <ul id="disruptions" class="view list" hidden></ul>
+  <p id="note">Loading departures…</p>
+</div>

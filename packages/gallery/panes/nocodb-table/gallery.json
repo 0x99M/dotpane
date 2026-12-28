@@ -1,0 +1,21 @@
+{
+  "order": 3708,
+  "plan": "pro",
+  "summary": "The records of a NocoDB Cloud table or view, display column first, with the next columns as labels.",
+  "tags": ["nocodb", "database", "no-code", "table"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Columns.",
+      "text": "When the pane starts or its settings change, it reads the table's columns from NocoDB Cloud's API to find the display column."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it reads the first records of the table, through the view you chose if any, with your API token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each record shows its display column as the title and the next four columns as labels; links, users and attachments are shown by name."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 618,
+  "summary": "Your upcoming Cal.com bookings with time, attendee and place.",
+  "tags": ["cal-com", "calendar", "meetings", "scheduling"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Cal.com's v2 API for your upcoming bookings, soonest first, with your API key as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the start time and day, the booking's title, the attendees and where it happens; bookings waiting for your confirmation are marked."
+    },
+    {
+      "head": "Soon.",
+      "text": "A booking that starts within the hour gets a lime badge with the minutes left."
+    }
+  ]
+}

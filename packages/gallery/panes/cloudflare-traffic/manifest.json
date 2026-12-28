@@ -1,0 +1,20 @@
+{
+  "name": "Cloudflare traffic",
+  "description": "Today's requests and visitors for a Cloudflare zone, with the share served from cache, threats stopped and requests per hour.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "zone": {
+      "type": "string",
+      "label": "Domain, such as example.com (empty: your first zone)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CLOUDFLARE_TOKEN": {
+      "label": "Cloudflare API token with Zone Read and Analytics Read",
+      "hosts": ["api.cloudflare.com"],
+      "required": true
+    }
+  },
+  "network": ["api.cloudflare.com"]
+}

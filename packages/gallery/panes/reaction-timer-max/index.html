@@ -1,0 +1,44 @@
+<div class="pane">
+  <div class="left">
+    <button id="pad" type="button" class="pad idle">
+      <svg id="shape" class="shape" viewBox="0 0 100 100" aria-hidden="true">
+        <polygon points="50,6 94,50 50,94 6,50"></polygon>
+      </svg>
+      <span id="big" class="big">Start</span>
+      <span id="small" class="small">Click or press Space</span>
+    </button>
+    <div class="opts">
+      <label
+        >Rounds
+        <select id="rounds"></select
+      ></label>
+      <label
+        >Cue
+        <select id="cue"></select
+      ></label>
+    </div>
+  </div>
+  <div class="right">
+    <div class="tiles">
+      <p><span>Round</span><b id="round">–</b></p>
+      <p><span>Average</span><b id="avg">–</b></p>
+      <p><span>Median</span><b id="med">–</b></p>
+      <p><span>Best</span><b id="best">–</b></p>
+    </div>
+    <h2>This session <span id="fs" class="muted"></span></h2>
+    <svg id="bars" class="chart" viewBox="0 0 300 90" role="img" aria-label="No attempts yet"></svg>
+    <h2>
+      Past sessions <span id="alltime" class="muted"></span>
+      <button id="clear" type="button" class="link" hidden>Clear</button>
+    </h2>
+    <svg
+      id="history"
+      class="chart"
+      viewBox="0 0 300 90"
+      role="img"
+      aria-label="No sessions yet"
+    ></svg>
+    <p class="legend"><span class="key avg"></span>average <span class="key bst"></span>best</p>
+  </div>
+  <p id="live" class="sr" aria-live="assertive"></p>
+</div>

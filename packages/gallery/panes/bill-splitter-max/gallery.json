@@ -1,0 +1,26 @@
+{
+  "order": 317,
+  "plan": "max",
+  "extends": "bill-splitter",
+  "summary": "Split a bill item by item, with shared items, tax and tip in proportion, rounding and a summary.",
+  "tags": ["tools", "money", "calculator", "tip", "split", "restaurant"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "List.",
+      "text": "Add the people and the items. Tap names under an item to say who had it; an item nobody is tapped on is shared by everyone."
+    },
+    {
+      "head": "Share.",
+      "text": "Each item is split between the people who had it. Tax and tip are shared in proportion to what each person had, all in whole cents."
+    },
+    {
+      "head": "Round.",
+      "text": "Round each share up to 0.50, 1 or 5 if you like; the pane shows how much rounding adds to the tip."
+    },
+    {
+      "head": "Send.",
+      "text": "Copy summary gives a short text with what each person pays and why. The bill is kept in dash.storage until you start a new one."
+    }
+  ]
+}

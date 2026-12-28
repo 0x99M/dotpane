@@ -1,0 +1,16 @@
+{
+  "name": "Invoice Ninja unpaid",
+  "description": "Your unpaid Invoice Ninja invoices (hosted at invoicing.co): what is still owed, what is overdue, and each invoice's client, balance and due date.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "currency": { "type": "string", "label": "Currency code for amounts", "default": "USD" }
+  },
+  "secrets": {
+    "INVOICE_NINJA_TOKEN": {
+      "label": "Invoice Ninja API token (invoicing.co)",
+      "hosts": ["invoicing.co"],
+      "required": true
+    }
+  },
+  "network": ["invoicing.co"]
+}

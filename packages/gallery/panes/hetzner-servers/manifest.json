@@ -1,0 +1,13 @@
+{
+  "name": "Hetzner servers",
+  "description": "The servers of a Hetzner Cloud project: whether each is running, its location, type, cores, memory, public address and monthly price, and the total a month.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "HCLOUD_TOKEN": {
+      "label": "Hetzner Cloud API token (read is enough)",
+      "hosts": ["api.hetzner.cloud"],
+      "required": true
+    }
+  },
+  "network": ["api.hetzner.cloud"]
+}

@@ -1,0 +1,19 @@
+<div class="pane">
+  <header>
+    <label>Serves <input id="from" type="number" min="1" max="100" value="4" /></label>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="step" role="group" aria-label="Cooking for">
+      <button type="button" id="less" aria-label="One person fewer">−</button>
+      <output id="to" aria-live="polite">4</output>
+      <button type="button" id="more" aria-label="One person more">+</button>
+    </div>
+    <span id="factor"></span>
+  </header>
+  <ul id="list" data-dash-private></ul>
+  <label class="hide" for="text">Ingredients, one per line</label>
+  <textarea id="text" data-dash-private hidden></textarea>
+  <footer>
+    <span id="note"></span>
+    <button type="button" id="edit">Edit</button>
+  </footer>
+</div>

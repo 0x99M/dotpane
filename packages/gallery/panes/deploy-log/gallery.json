@@ -1,0 +1,26 @@
+{
+  "order": 8,
+  "summary": "The latest lines from a build, as they arrive.",
+  "note": "An example to adapt: it calls api.example.com, an address that doesn't exist. Copy its code into your own pane and point it at your API; it isn't in the app's Gallery.",
+  "example": true,
+  "tags": ["devops", "ci", "logs"],
+  "refresh": "Every 15 seconds",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 seconds the pane asks the build API for the lines after the last one it has, with the token as a placeholder."
+    },
+    {
+      "head": "Add.",
+      "text": "New lines go to the bottom, coloured by how they start, and only the last 200 are kept."
+    },
+    {
+      "head": "Follow.",
+      "text": "The log scrolls to the newest line, unless you have scrolled up to read an earlier one."
+    },
+    {
+      "head": "Restart.",
+      "text": "When the API reports a new deploy, the pane clears the log and reads the new one from its first line."
+    }
+  ]
+}

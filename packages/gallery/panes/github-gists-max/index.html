@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <span class="name">Gist studio</span>
+    <button type="button" id="new" class="new" aria-expanded="false">New gist</button>
+  </header>
+  <div class="body">
+    <ol id="list" class="list" aria-label="Gists"></ol>
+    <section id="preview" class="preview" aria-live="polite">
+      <h2 id="p-title">Pick a gist</h2>
+      <p id="p-meta" class="p-meta"></p>
+      <div id="tabs" class="tabs" role="tablist" aria-label="Files"></div>
+      <pre id="code" data-dash-private class="code" tabindex="0"></pre>
+    </section>
+    <div id="form" class="form" hidden>
+      <h2>New gist</h2>
+      <label>Description <input id="f-desc" type="text" maxlength="200" /></label>
+      <label
+        >File name <input id="f-name" type="text" maxlength="100" placeholder="notes.md"
+      /></label>
+      <label class="grow">Text <textarea id="f-text"></textarea></label>
+      <label class="check"><input id="f-public" type="checkbox" /> Public</label>
+      <div class="buttons">
+        <button type="button" id="f-create" class="go">Create gist</button>
+        <button type="button" id="f-cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+  <p id="note" role="status"></p>
+</div>

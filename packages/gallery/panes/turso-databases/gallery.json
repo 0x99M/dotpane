@@ -1,0 +1,20 @@
+{
+  "order": 3406,
+  "summary": "Your Turso databases with this month's rows read, rows written and storage, each and in total.",
+  "tags": ["turso", "sqlite", "databases", "usage", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Turso Platform API for the databases and this month's usage of your organization, with your token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Three tiles give rows read, rows written and storage in total. Below, each database with its storage, rows, group and primary region, largest first."
+    },
+    {
+      "head": "Warn.",
+      "text": "A red dot marks a database whose reads or writes are blocked, for example after it went over the plan's limits."
+    }
+  ]
+}

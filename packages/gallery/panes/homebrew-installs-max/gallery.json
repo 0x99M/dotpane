@@ -1,0 +1,22 @@
+{
+  "order": 3113,
+  "plan": "max",
+  "extends": "homebrew-installs",
+  "summary": "Several Homebrew formulae and casks compared over 30, 90 or 365 days, with trends and details.",
+  "tags": ["homebrew", "macos", "linux", "stats", "devops", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks Homebrew's public API (formulae.brew.sh) for each formula and cask in its settings. Write cask:name for a cask. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Compare.",
+      "text": "Switch between 30, 90 and 365 days. Each row has a bar, the count and the trend: the last 30 days' daily rate against the 365-day daily rate, so you see what is rising."
+    },
+    {
+      "head": "Drill in.",
+      "text": "Pick a row for its version, license, dependency count, the share of installs people asked for directly, and build errors reported in the last 30 days."
+    }
+  ]
+}

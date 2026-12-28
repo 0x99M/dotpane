@@ -1,0 +1,20 @@
+{
+  "name": "Northflank builds",
+  "description": "The services of a Northflank project with the last 20 builds of the one you pick: status, branch, commit and build time, a chart of build times, and buttons to start a build and restart the service.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project ID (empty: your first project)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NORTHFLANK_TOKEN": {
+      "label": "Northflank API token",
+      "hosts": ["api.northflank.com"],
+      "required": true
+    }
+  },
+  "network": ["api.northflank.com"]
+}

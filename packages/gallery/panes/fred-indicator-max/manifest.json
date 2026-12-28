@@ -1,0 +1,33 @@
+{
+  "name": "Economy board",
+  "description": "Several FRED economic series at once, such as CPI, unemployment, the Fed funds rate, the 10-year Treasury yield and real GDP: a tile per series with its latest value, year-on-year change and sparkline, and a large chart of the one you pick over 1, 5 or 10 years, as levels or year-on-year change. Uses your own free FRED API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "series": {
+      "type": "string[]",
+      "label": "FRED series IDs",
+      "default": ["CPIAUCSL", "UNRATE", "FEDFUNDS", "DGS10", "GDPC1"]
+    },
+    "range": {
+      "type": "select",
+      "label": "Chart range at start",
+      "options": ["1Y", "5Y", "10Y"],
+      "default": "5Y"
+    },
+    "mode": {
+      "type": "select",
+      "label": "Chart shows at start",
+      "options": ["Level", "Year-on-year"],
+      "default": "Level"
+    }
+  },
+  "secrets": {
+    "FRED_KEY": {
+      "label": "FRED API key (free at fred.stlouisfed.org)",
+      "hosts": ["api.stlouisfed.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.stlouisfed.org"]
+}

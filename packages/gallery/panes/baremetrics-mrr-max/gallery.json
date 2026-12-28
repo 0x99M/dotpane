@@ -1,0 +1,22 @@
+{
+  "order": 3517,
+  "plan": "max",
+  "extends": "baremetrics-mrr",
+  "summary": "A year of Baremetrics metrics: charts for MRR, customers, churn and ARPU, and what moved.",
+  "tags": ["baremetrics", "saas", "mrr", "churn", "revenue", "analytics"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Once an hour the pane asks Baremetrics for the summary metrics of every day of the last 12 months, in a single call."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick MRR, customers, user churn, revenue churn or ARPU, and 30 days, 90 days or 12 months; the chart shows the low, the high and today."
+    },
+    {
+      "head": "Explain.",
+      "text": "Movement adds up the period's new customers, reactivations, upgrades, downgrades, cancellations, failed charges, net revenue, refunds and fees."
+    }
+  ]
+}

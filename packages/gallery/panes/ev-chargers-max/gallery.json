@@ -1,0 +1,26 @@
+{
+  "order": 4419,
+  "plan": "max",
+  "extends": "ev-chargers",
+  "summary": "Up to 60 EV chargers around a place on a map, filtered by power and plug, with each connector's details.",
+  "tags": ["ev", "charging", "cars", "energy", "maps"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Open Charge Map for up to 60 charging locations within your radius, with your API key as a placeholder."
+    },
+    {
+      "head": "Filter.",
+      "text": "Buttons keep only locations with at least 7, 22, 50 or 150 kW, or with a Type 2, CCS, CHAdeMO or Tesla connector. The map and the list follow the filters."
+    },
+    {
+      "head": "Map.",
+      "text": "Each location is a dot around your place, lime for 50 kW and up, ink for slower, hollow when reported not working. The rings are at half and full radius."
+    },
+    {
+      "head": "Details.",
+      "text": "Pick a location to see its address, operator, access and cost, and a row per connector with its type, power, count and status. Open it on Open Charge Map from there."
+    }
+  ]
+}

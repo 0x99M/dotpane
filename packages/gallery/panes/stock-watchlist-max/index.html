@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <strong>Watchlist</strong>
+    <span id="updated"></span>
+    <label class="sort">
+      <span>Sort</span>
+      <select id="sort">
+        <option value="own">Your order</option>
+        <option value="best">Best today</option>
+        <option value="worst">Worst today</option>
+        <option value="value">Value held</option>
+      </select>
+    </label>
+    <button type="button" id="edit" aria-expanded="false">Holdings</button>
+  </header>
+  <form id="form" hidden>
+    <div id="fields" data-dash-private></div>
+    <div class="actions">
+      <button type="submit">Save</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+  <ul id="list"></ul>
+  <footer>
+    <span id="total" data-dash-private></span>
+    <span id="note"></span>
+  </footer>
+</div>

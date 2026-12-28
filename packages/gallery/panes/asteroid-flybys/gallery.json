@@ -1,0 +1,21 @@
+{
+  "order": 1912,
+  "plan": "pro",
+  "summary": "The next asteroids to pass Earth, how close in lunar distances, how fast and how big.",
+  "tags": ["space", "asteroids", "nasa", "science", "astronomy"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks NASA JPL's public close-approach API for asteroids and comets passing Earth in the next 60 days. No key is needed."
+    },
+    {
+      "head": "Measure.",
+      "text": "Each row gives the date, the distance in lunar distances (the Moon is 1 LD away) and in kilometres, and the speed relative to Earth."
+    },
+    {
+      "head": "Size.",
+      "text": "When JPL has a measured diameter it is shown; otherwise the pane estimates a size range from the object's brightness."
+    }
+  ]
+}

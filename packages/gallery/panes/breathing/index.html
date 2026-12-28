@@ -1,0 +1,17 @@
+<div class="pane">
+  <svg id="box" viewBox="0 0 120 120" role="img" aria-label="Box breathing guide">
+    <rect x="10" y="10" width="100" height="100" rx="6" class="track"></rect>
+    <line id="side-0" x1="10" y1="110" x2="10" y2="10" class="side"></line>
+    <line id="side-1" x1="10" y1="10" x2="110" y2="10" class="side"></line>
+    <line id="side-2" x1="110" y1="10" x2="110" y2="110" class="side"></line>
+    <line id="side-3" x1="110" y1="110" x2="10" y2="110" class="side"></line>
+    <circle id="lung" cx="60" cy="60" r="18" class="lung"></circle>
+    <text id="count" x="60" y="60" class="count"></text>
+    <circle id="dot" cx="10" cy="110" r="5" class="dot"></circle>
+  </svg>
+  <p id="phase" class="phase" aria-live="polite">Ready when you are</p>
+  <div class="bar">
+    <button id="toggle" type="button" class="primary">Start</button>
+    <span id="cycles" class="cycles"></span>
+  </div>
+</div>

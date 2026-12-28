@@ -1,0 +1,22 @@
+{
+  "order": 1307,
+  "plan": "max",
+  "extends": "supabase-projects",
+  "summary": "Supabase projects with per-service health, API request counts as a chart and edge functions.",
+  "tags": ["supabase", "postgres", "database", "backend", "devops", "monitoring"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your projects and checks the database, auth, REST, realtime, storage and pooler of the project you pick. Paused projects are not checked."
+    },
+    {
+      "head": "Count.",
+      "text": "Every 30 minutes it reads the project's API request counts for the last hour, day or week (your choice in settings) and charts them, split into REST, auth, storage and realtime."
+    },
+    {
+      "head": "List.",
+      "text": "The edge functions of the project come last, with their status, version, JWT check and when each was last deployed."
+    }
+  ]
+}

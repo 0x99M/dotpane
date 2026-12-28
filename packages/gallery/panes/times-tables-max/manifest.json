@@ -1,0 +1,19 @@
+{
+  "name": "Times tables trainer",
+  "description": "Master the times tables: practice that brings back the facts you get wrong or answer slowly, timed rounds with your best score for each length, and a grid of every fact coloured by how well you know it, where one click practises a single table. Kept in the pane, works offline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "upTo": {
+      "type": "select",
+      "label": "Tables up to",
+      "options": ["10", "12"],
+      "default": "12"
+    },
+    "roundSeconds": {
+      "type": "select",
+      "label": "Timed round length",
+      "options": ["30 seconds", "60 seconds", "120 seconds"],
+      "default": "60 seconds"
+    }
+  }
+}

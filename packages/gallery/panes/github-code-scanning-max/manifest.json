@@ -1,0 +1,20 @@
+{
+  "name": "Code scanning triage",
+  "description": "Open code scanning alerts across up to five GitHub repositories in one list, filtered by severity and repository, a 12-week chart of how many were open, and a way to dismiss an alert with a reason.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (owner/repo), up to 5",
+      "default": []
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Code scanning alerts read and write access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

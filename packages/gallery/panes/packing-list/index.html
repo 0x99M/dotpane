@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <strong id="title">Packing list</strong>
+    <span id="count"></span>
+  </header>
+  <div
+    class="bar"
+    role="progressbar"
+    id="bar"
+    aria-label="Packed"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <i id="fill"></i>
+  </div>
+  <p id="change" class="change" hidden>
+    <span id="changetext"></span>
+    <button type="button" id="switch">Use it</button>
+  </p>
+  <ul id="list" data-dash-private></ul>
+  <form class="add" id="add">
+    <label class="hide" for="text">Item</label>
+    <input
+      id="text"
+      data-dash-private
+      maxlength="50"
+      placeholder="Add an item"
+      autocomplete="off"
+    />
+    <button type="submit" aria-label="Add item">+</button>
+  </form>
+  <button type="button" id="reset" class="quiet">Start over</button>
+</div>

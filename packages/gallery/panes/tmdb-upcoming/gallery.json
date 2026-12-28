@@ -1,0 +1,20 @@
+{
+  "order": 1104,
+  "summary": "Movies coming to cinemas soon in your country, with posters, from TMDB.",
+  "tags": ["movies", "tmdb", "entertainment", "fun"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks TMDB for upcoming movies in the country from its settings, with your read access token as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Films already out are dropped and the rest are sorted by release date, the soonest first, with how many days are left."
+    },
+    {
+      "head": "Credit.",
+      "text": "Posters load from TMDB's image server, and the pane shows the TMDB logo and notice their terms ask for."
+    }
+  ]
+}

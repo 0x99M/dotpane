@@ -1,0 +1,20 @@
+{
+  "order": 1108,
+  "summary": "Subscribers, views and video count of a YouTube channel.",
+  "tags": ["youtube", "video", "creators", "social"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks the YouTube Data API for the channel's statistics, with your own API key as a placeholder. Each call costs 1 unit of your daily quota."
+    },
+    {
+      "head": "Find.",
+      "text": "A handle such as @YouTube is looked up with forHandle; an ID starting with UC is looked up directly."
+    },
+    {
+      "head": "Show.",
+      "text": "You see the channel's picture and name, with subscribers, views and videos in short numbers."
+    }
+  ]
+}

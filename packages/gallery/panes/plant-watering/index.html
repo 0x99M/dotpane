@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <strong>Plants</strong>
+    <span id="due"></span>
+  </header>
+  <ul id="list" data-dash-private></ul>
+  <p id="empty" hidden>No plants yet.</p>
+  <button type="button" id="open" class="go">+ Add plant</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Plant</label>
+    <input id="name" data-dash-private maxlength="40" placeholder="Plant, such as Fern" required />
+    <div class="two">
+      <label
+        >Every <input id="every" type="number" min="1" max="90" value="7" required /> days</label
+      >
+      <label class="hide" for="last">Last watered</label>
+      <input id="last" type="date" required />
+    </div>
+    <div class="row">
+      <button type="submit" class="go">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+</div>

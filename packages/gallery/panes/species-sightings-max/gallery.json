@@ -1,0 +1,26 @@
+{
+  "order": 1917,
+  "plan": "max",
+  "extends": "species-sightings",
+  "summary": "Top species near a place, sightings by month, and the latest records with licensed photos.",
+  "tags": ["nature", "wildlife", "biodiversity", "gbif", "science", "photos"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every hour one GBIF call counts the last 12 months of open sightings within your radius by species and by month. No key is needed."
+    },
+    {
+      "head": "Name.",
+      "text": "The eight most recorded species get their common and scientific names from GBIF's species list once; the pane keeps them in its storage."
+    },
+    {
+      "head": "Look.",
+      "text": "The latest sightings show a photo only when the photo's own licence is CC0 or CC BY, with its credit. Click a species to see just its sightings."
+    },
+    {
+      "head": "Credit.",
+      "text": "Only CC0 and CC BY 4.0 records are asked for, and each one names its recorder, licence and dataset, as GBIF asks."
+    }
+  ]
+}

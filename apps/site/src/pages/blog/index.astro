@@ -1,0 +1,236 @@
+---
+// SITE-P05 (docs/design/site/SiteBlog.dc.html). Lists only written posts (SITE-13): the newest
+// is the large card, the rest are rows.
+import Base from '../../layouts/Base.astro';
+import { publishedPosts } from '../../lib/posts.ts';
+import { blog } from '../../lib/schema.ts';
+import { PAGES, formatDate, isoDay } from '../../lib/site.ts';
+
+const meta = PAGES['/blog'];
+const posts = await publishedPosts();
+const [lead, ...rest] = posts;
+const tagBg = { Guide: 'var(--lime-tint)', Build: 'var(--violet-soft-2)', Engineering: 'var(--blue-soft-2)' } as const;
+const schema = [blog(posts.map((p) => ({ path: p.path, title: p.entry.data.heading ?? p.entry.data.title })))];
+---
+
+<Base path="/blog" title={meta.title} description={meta.description} schema={schema} section="blog" gap={64} phoneGap={48}>
+  <div slot="decor" aria-hidden="true" class="glow"></div>
+  <main id="main" class="sb">
+    <header class="sb-head">
+      <div>
+        <h1>Blog</h1>
+        <p class="lead">Guides for people who build their own dashboards: API keys, CORS, sandboxing, and panes worth copying.</p>
+      </div>
+      <a href="/blog/rss.xml" class="rss">
+        <svg viewBox="0 0 24 24" aria-hidden="true"
+          ><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"></path><circle cx="6" cy="18" r="1.4"></circle></svg
+        >RSS feed
+      </a>
+    </header>
+
+    {
+      lead !== undefined && (
+        <a href={lead.path} class="sb-lead">
+          <div class="sb-lead-text">
+            <span class="tag">{lead.entry.data.tag}</span>
+            <h2>{lead.entry.data.heading ?? lead.entry.data.title}</h2>
+            <p>{lead.entry.data.summary}</p>
+          </div>
+          <div class="sb-lead-meta">
+            <time datetime={isoDay(lead.entry.data.date)}>{formatDate(lead.entry.data.date)}</time>
+            <span>{lead.minutes} min read</span>
+            <span class="go">Read the guide</span>
+          </div>
+        </a>
+      )
+    }
+
+    {
+      rest.length > 0 && (
+        <div class="sb-list">
+          {rest.map((p) => (
+            <a href={p.path} class="sb-row">
+              <span class="row-tag" style={`background: ${tagBg[p.entry.data.tag]}`}>
+                {p.entry.data.tag}
+              </span>
+              <span class="row-text">
+                <span class="row-title">{p.entry.data.heading ?? p.entry.data.title}</span>
+                <span class="row-sum">{p.entry.data.summary}</span>
+              </span>
+              <span class="row-meta">
+                <time datetime={isoDay(p.entry.data.date)}>{formatDate(p.entry.data.date)}</time> · {p.minutes} min read
+              </span>
+            </a>
+          ))}
+        </div>
+      )
+    }
+  </main>
+</Base>
+
+<style>
+  .glow {
+    position: absolute;
+    right: -260px;
+    top: -120px;
+    width: 780px;
+    height: 780px;
+    background: radial-gradient(closest-side, rgb(var(--lime-rgb) / 0.7), rgb(var(--lime-rgb) / 0));
+  }
+  .sb {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .sb-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px 40px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+  .lead {
+    margin: 10px 0 0;
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  .rss {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-weight: 700;
+  }
+  .rss svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+  }
+  .rss circle {
+    fill: currentColor;
+    stroke: none;
+  }
+  .sb-lead {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 48px;
+    padding: clamp(26px, 4.4cqi, 48px);
+    border-radius: 36px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    text-decoration: none;
+  }
+  .sb-lead-text {
+    flex: 2 1 420px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .tag {
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .sb-lead h2 {
+    margin: 0;
+    font-size: clamp(26px, 3.8cqi, 44px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.06;
+    text-wrap: balance;
+  }
+  .sb-lead p {
+    margin: 0;
+    max-width: 560px;
+    color: var(--on-dark-3);
+  }
+  .sb-lead-meta {
+    flex: 1 1 200px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 2px;
+    font-size: 14.5px;
+    color: var(--on-dark-3);
+  }
+  .go {
+    margin-top: 10px;
+    color: var(--lime);
+    font-weight: 700;
+  }
+  .sb-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sb-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 22px 26px;
+    border-radius: 24px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+  }
+  .row-tag {
+    flex: 0 0 104px;
+    padding: 4px 0;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+  }
+  .row-text {
+    flex: 1;
+    min-width: 0;
+  }
+  .row-title {
+    display: block;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+  .row-sum {
+    display: block;
+    margin-top: 2px;
+    font-size: 15px;
+    color: var(--secondary);
+  }
+  .row-meta {
+    flex: none;
+    font-size: 14px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  @container (max-width: 560px) {
+    .sb-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .row-tag {
+      flex: none;
+      padding: 4px 12px;
+    }
+  }
+</style>

@@ -1,0 +1,26 @@
+{
+  "order": 513,
+  "plan": "max",
+  "extends": "railway-services",
+  "summary": "Railway services with a deployment timeline each, full history and a Redeploy button.",
+  "tags": ["railway", "deploys", "devops", "hosting", "status", "ci"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GraphQL call with your project token reads the environment's services and its last 60 deployments."
+    },
+    {
+      "head": "Timeline.",
+      "text": "Each service shows its last deployments as coloured squares, oldest to newest: green active, amber building, red failed or crashed."
+    },
+    {
+      "head": "History.",
+      "text": "Pick a service to see each deployment's state, when it started, the commit message and branch, and who started it."
+    },
+    {
+      "head": "Redeploy.",
+      "text": "Redeploy runs Railway's deploymentRedeploy on the latest deployment. Click twice to confirm; the list refreshes after."
+    }
+  ]
+}

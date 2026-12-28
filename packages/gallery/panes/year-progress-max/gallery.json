@@ -1,0 +1,22 @@
+{
+  "order": 103,
+  "plan": "max",
+  "extends": "year-progress",
+  "summary": "Year, quarter, month and week bars, a dot per day of the year, and goals with target dates.",
+  "tags": ["time", "dates", "progress", "goals", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Four bars.",
+      "text": "The pane measures how much of the year, the quarter, the month and the week has passed, and how many days each has left."
+    },
+    {
+      "head": "Every day.",
+      "text": "It draws one dot per day of the year in week columns: days gone in ink, today in lime, goal dates ringed."
+    },
+    {
+      "head": "Goals.",
+      "text": "Add a goal with a target date. It is saved in dash.storage and shows the days left and a bar from the day you added it."
+    }
+  ]
+}

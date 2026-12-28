@@ -1,0 +1,21 @@
+{
+  "order": 812,
+  "plan": "pro",
+  "summary": "One coin's spot price, its 24-hour change and its place in the day's range.",
+  "tags": ["crypto", "bitcoin", "prices", "markets", "coingecko", "finance"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks CoinGecko's markets endpoint for the coin in its settings, with your free Demo API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "It shows the price in your currency, large, and the 24-hour change as an amount and a percentage, marked + or −."
+    },
+    {
+      "head": "Place.",
+      "text": "A bar from the day's low to its high marks where the price is now."
+    }
+  ]
+}

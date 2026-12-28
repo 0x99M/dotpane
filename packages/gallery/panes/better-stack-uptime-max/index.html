@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-tab="monitors" aria-selected="true">Monitors</button>
+      <button type="button" role="tab" data-tab="incidents" aria-selected="false">Incidents</button>
+    </div>
+    <span id="counts"></span>
+  </header>
+  <div id="view-monitors" class="split">
+    <ul id="picker" class="picker" aria-label="Monitors"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="where" data-dash-private class="msg"></p>
+      <h3>Last 30 days</h3>
+      <dl class="stats">
+        <div>
+          <dt>Availability</dt>
+          <dd id="availability">–</dd>
+        </div>
+        <div>
+          <dt>Downtime</dt>
+          <dd id="downtime">–</dd>
+        </div>
+        <div>
+          <dt>Incidents</dt>
+          <dd id="incidents">–</dd>
+        </div>
+        <div>
+          <dt>Longest</dt>
+          <dd id="longest">–</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
+  <ul id="view-incidents" class="list" hidden></ul>
+  <p id="msg" class="msg" hidden></p>
+</div>

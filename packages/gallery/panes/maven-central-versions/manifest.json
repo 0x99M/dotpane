@@ -1,0 +1,18 @@
+{
+  "name": "Maven versions",
+  "description": "The latest version of a Maven Central artifact and its newest releases with their dates, from Google's free Open Source Insights API (deps.dev). No key needed.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "artifact": {
+      "type": "string",
+      "label": "Artifact as group:artifact (such as com.google.guava:guava)",
+      "default": "com.google.guava:guava"
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "List prereleases (alpha, beta, RC, milestones)",
+      "default": false
+    }
+  },
+  "network": ["api.deps.dev"]
+}

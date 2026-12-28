@@ -1,0 +1,22 @@
+{
+  "order": 2013,
+  "plan": "max",
+  "extends": "wanikani-reviews",
+  "summary": "WaniKani reviews now and a 24-hour forecast, kanji left to level up, SRS stages and weak items.",
+  "tags": ["wanikani", "japanese", "learning", "srs", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads WaniKani's summary report with your token as a placeholder and draws the reviews unlocking each hour, with a dashed line for the running total."
+    },
+    {
+      "head": "Dig in.",
+      "text": "Every 3 hours it also reads your level, the kanji passed at it (90% are needed to level up), items per SRS stage, days spent on each level and your weakest items, and keeps them in storage."
+    },
+    {
+      "head": "Practise.",
+      "text": "Weak items are the ones you answer correctly less often than the percent in settings, worst first, with their meaning."
+    }
+  ]
+}

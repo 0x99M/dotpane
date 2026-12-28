@@ -1,0 +1,16 @@
+<div class="pane">
+  <header>
+    <div class="filters" role="group" aria-label="Show">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="approval" aria-pressed="false">Needs approval</button>
+      <button type="button" data-filter="failed" aria-pressed="false">Pipeline failed</button>
+      <button type="button" data-filter="conflict" aria-pressed="false">Conflicts</button>
+      <button type="button" data-filter="ready" aria-pressed="false">Ready</button>
+    </div>
+    <span id="summary"></span>
+  </header>
+  <div id="projects" class="projects" role="group" aria-label="Projects"></div>
+  <ol id="list" aria-label="Merge requests"></ol>
+  <p id="empty" hidden></p>
+  <p id="note" class="note" role="status"></p>
+</div>

@@ -1,0 +1,13 @@
+{
+  "name": "Better Stack monitors",
+  "description": "Your Better Stack Uptime monitors and whether each is up, down, paused or in maintenance, the ones that are down first.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "BETTERSTACK_TOKEN": {
+      "label": "Better Stack Uptime API token",
+      "hosts": ["uptime.betterstack.com"],
+      "required": true
+    }
+  },
+  "network": ["uptime.betterstack.com"]
+}

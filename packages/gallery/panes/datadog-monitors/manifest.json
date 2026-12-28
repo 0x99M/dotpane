@@ -1,0 +1,66 @@
+{
+  "name": "Datadog monitors",
+  "description": "Your Datadog monitors counted by state, with the ones in Alert, Warn or No Data listed first, their type, tags and when each last triggered.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "site": {
+      "type": "select",
+      "label": "Datadog site",
+      "options": [
+        "US1 (datadoghq.com)",
+        "US3 (us3.datadoghq.com)",
+        "US5 (us5.datadoghq.com)",
+        "EU1 (datadoghq.eu)",
+        "AP1 (ap1.datadoghq.com)",
+        "AP2 (ap2.datadoghq.com)",
+        "UK1 (uk1.datadoghq.com)",
+        "US1-FED (ddog-gov.com)",
+        "US2-FED (us2.ddog-gov.com)"
+      ],
+      "default": "US1 (datadoghq.com)"
+    }
+  },
+  "secrets": {
+    "DD_API_KEY": {
+      "label": "Datadog API key",
+      "hosts": [
+        "api.datadoghq.com",
+        "api.us3.datadoghq.com",
+        "api.us5.datadoghq.com",
+        "api.datadoghq.eu",
+        "api.ap1.datadoghq.com",
+        "api.ap2.datadoghq.com",
+        "api.uk1.datadoghq.com",
+        "api.ddog-gov.com",
+        "api.us2.ddog-gov.com"
+      ],
+      "required": true
+    },
+    "DD_APP_KEY": {
+      "label": "Datadog application key (monitors_read)",
+      "hosts": [
+        "api.datadoghq.com",
+        "api.us3.datadoghq.com",
+        "api.us5.datadoghq.com",
+        "api.datadoghq.eu",
+        "api.ap1.datadoghq.com",
+        "api.ap2.datadoghq.com",
+        "api.uk1.datadoghq.com",
+        "api.ddog-gov.com",
+        "api.us2.ddog-gov.com"
+      ],
+      "required": true
+    }
+  },
+  "network": [
+    "api.datadoghq.com",
+    "api.us3.datadoghq.com",
+    "api.us5.datadoghq.com",
+    "api.datadoghq.eu",
+    "api.ap1.datadoghq.com",
+    "api.ap2.datadoghq.com",
+    "api.uk1.datadoghq.com",
+    "api.ddog-gov.com",
+    "api.us2.ddog-gov.com"
+  ]
+}

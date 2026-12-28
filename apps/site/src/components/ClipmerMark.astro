@@ -1,0 +1,27 @@
+---
+// Clipmer's mark, from its public repository (web/public/clipmer-mark.svg), for the shared
+// payment page (/pay, SITE-17) when the transaction is Clipmer's. Decorative: the brand's name
+// is next to it.
+interface Props {
+  size: number;
+}
+const { size } = Astro.props;
+---
+
+<svg
+  viewBox="3.5 1.6 17 20.4"
+  aria-hidden="true"
+  style={`width: ${String(Math.round((size * 17) / 20.4))}px; height: ${String(size)}px; flex: none`}
+>
+  <mask id="dp-clipmer-mark">
+    <rect x="3.5" y="1.6" width="17" height="20.4" fill="#000"></rect>
+    <rect x="3.5" y="4" width="17" height="18" rx="3.2" fill="#fff"></rect>
+    <rect x="8.5" y="1.6" width="7" height="4.6" rx="2.3" fill="#fff"></rect>
+    <rect x="7" y="9.8" width="10" height="1.8" rx="0.9" fill="#000"></rect>
+    <circle cx="8.4" cy="14.3" r="1.15" fill="#000"></circle>
+    <circle cx="12" cy="14.3" r="1.15" fill="#000"></circle>
+    <circle cx="15.6" cy="14.3" r="1.15" fill="#000"></circle>
+    <rect x="7" y="17" width="6.6" height="1.8" rx="0.9" fill="#000"></rect>
+  </mask>
+  <rect x="3.5" y="1.6" width="17" height="20.4" fill="#E95420" mask="url(#dp-clipmer-mark)"></rect>
+</svg>

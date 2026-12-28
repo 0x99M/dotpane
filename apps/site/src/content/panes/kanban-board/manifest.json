@@ -1,0 +1,8 @@
+{
+  "name": "Kanban board",
+  "description": "Cards you can move between columns, kept in pane storage.",
+  "size": { "default": [6, 4], "min": [4, 3] },
+  "props": {
+    "columns": { "type": "string[]", "label": "Columns", "default": ["To do", "Doing", "Done"] }
+  }
+}

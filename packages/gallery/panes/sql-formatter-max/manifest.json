@@ -1,0 +1,32 @@
+{
+  "name": "SQL workbench",
+  "description": "Format or minify SQL for PostgreSQL, MySQL, SQLite, SQL Server or standard SQL, with keyword case, indent and comma style to choose. Coloured output beside your input, the statements and tables it uses, and the line of any unclosed string, comment or bracket. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "dialect": {
+      "type": "select",
+      "label": "Dialect",
+      "options": ["Standard", "PostgreSQL", "MySQL", "SQLite", "SQL Server"],
+      "default": "PostgreSQL"
+    },
+    "keywords": {
+      "type": "select",
+      "label": "Keywords",
+      "options": ["UPPER", "lower", "Keep"],
+      "default": "UPPER"
+    },
+    "indent": {
+      "type": "select",
+      "label": "Indent",
+      "options": ["2 spaces", "4 spaces", "Tab"],
+      "default": "2 spaces"
+    },
+    "commas": {
+      "type": "select",
+      "label": "Commas",
+      "options": ["Trailing", "Leading"],
+      "default": "Trailing"
+    }
+  },
+  "network": []
+}

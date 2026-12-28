@@ -1,0 +1,26 @@
+{
+  "name": "@dotpane/sdk",
+  "version": "0.0.0",
+  "private": true,
+  "description": "In-frame runtime and dash SDK (T-12).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node --conditions=@dotpane/source src/bin/build.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@dotpane/frame-host": "workspace:*",
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "@dotpane/crypto": "workspace:*",
+    "@dotpane/shared": "workspace:*"
+  }
+}

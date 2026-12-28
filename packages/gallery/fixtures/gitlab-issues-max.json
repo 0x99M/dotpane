@@ -1,0 +1,1394 @@
+{
+  "responses": [
+    {
+      "match": ["gitlab.com/api/v4/projects/gitlab-org%2Fcli/issues"],
+      "headers": {
+        "x-total": "265"
+      },
+      "json": [
+        {
+          "id": 209676854,
+          "iid": 8727,
+          "project_id": 34675721,
+          "title": "Report out-of-date installed bundled skills",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_5h__",
+          "updated_at": "__AGO_5h__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 54300820,
+              "name": "agent-experience",
+              "color": "#dc143c",
+              "text_color": "#FFFFFF",
+              "description": "Improves how AI coding agents and other non-interactive callers use glab: structured output, no interactive prompts, stable IDs, small outputs, and clear errors."
+            },
+            {
+              "id": 55623574,
+              "name": "built-with-sf",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "The Software Factory adds this label to each work item that it handles. It is not for work items about the Software Factory."
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 2526326,
+              "name": "workflow::in review",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are undergoing code review by the development team and/or undergoing design review by the UX team https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [
+            {
+              "id": 9003,
+              "username": "quillwright",
+              "name": "Quillwright",
+              "state": "active",
+              "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9003/avatar.png",
+              "web_url": "https://gitlab.com/quillwright"
+            }
+          ],
+          "author": {
+            "id": 9000,
+            "username": "riverstone",
+            "name": "Riverstone",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9000/avatar.png",
+            "web_url": "https://gitlab.com/riverstone"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 11,
+          "merge_requests_count": 3,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8727",
+          "references": {
+            "short": "#8727",
+            "relative": "#8727",
+            "full": "gitlab-org/cli#8727"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 208990439,
+          "iid": 8713,
+          "project_id": 34675721,
+          "title": "Add a --manual policy to glab ci status for manual jobs",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_9h__",
+          "updated_at": "__AGO_9h__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 54300820,
+              "name": "agent-experience",
+              "color": "#dc143c",
+              "text_color": "#FFFFFF",
+              "description": "Improves how AI coding agents and other non-interactive callers use glab: structured output, no interactive prompts, stable IDs, small outputs, and clear errors."
+            },
+            {
+              "id": 55623574,
+              "name": "built-with-sf",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "The Software Factory adds this label to each work item that it handles. It is not for work items about the Software Factory."
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 2526326,
+              "name": "workflow::in review",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are undergoing code review by the development team and/or undergoing design review by the UX team https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9001,
+            "username": "m-ortega",
+            "name": "M Ortega",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9001/avatar.png",
+            "web_url": "https://gitlab.com/m-ortega"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 8,
+          "merge_requests_count": 2,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": "__IN_6d__",
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8713",
+          "references": {
+            "short": "#8713",
+            "relative": "#8713",
+            "full": "gitlab-org/cli#8713"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 208899511,
+          "iid": 8711,
+          "project_id": 34675721,
+          "title": "Remove deprecated commands and aliases in glab v2.0",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_1d__",
+          "updated_at": "__AGO_1d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 3011714,
+              "name": "breaking change",
+              "color": "#ff0000",
+              "text_color": "#FFFFFF",
+              "description": "A backwards-incompatible change that will need to be made with the next major release. See https://docs.gitlab.com/ee/development/contributing/index.html#breaking-changes"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 24287359,
+              "name": "maintenance::removal",
+              "color": "#7f8c8d",
+              "text_color": "#FFFFFF",
+              "description": "Deprecation and removal of a functionality when it's no longer needed"
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 15119514,
+              "name": "type::maintenance",
+              "color": "#330066",
+              "text_color": "#FFFFFF",
+              "description": "Upkeeping efforts and catch-up corrective improvements that are not Feature nor Bugs. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 3011586,
+              "name": "workflow::blocked",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are blocked until another issue has been completed https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9002,
+            "username": "tealfox",
+            "name": "Tealfox",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9002/avatar.png",
+            "web_url": "https://gitlab.com/tealfox"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 0,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8711",
+          "references": {
+            "short": "#8711",
+            "relative": "#8711",
+            "full": "gitlab-org/cli#8711"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 208536918,
+          "iid": 8700,
+          "project_id": 34675721,
+          "title": "Use the instance default OAuth client ID on self-managed and Dedicated",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_2d__",
+          "updated_at": "__AGO_2d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 2526320,
+              "name": "workflow::in dev",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are actively being worked on by a developer https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [
+            {
+              "id": 9006,
+              "username": "owlcode",
+              "name": "Owlcode",
+              "state": "active",
+              "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9006/avatar.png",
+              "web_url": "https://gitlab.com/owlcode"
+            }
+          ],
+          "author": {
+            "id": 9003,
+            "username": "quillwright",
+            "name": "Quillwright",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9003/avatar.png",
+            "web_url": "https://gitlab.com/quillwright"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 3,
+          "merge_requests_count": 1,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8700",
+          "references": {
+            "short": "#8700",
+            "relative": "#8700",
+            "full": "gitlab-org/cli#8700"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 207943604,
+          "iid": 8683,
+          "project_id": 34675721,
+          "title": "Share the context-aware wait and its test hook through cmdutils",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_3d__",
+          "updated_at": "__AGO_3d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 3011693,
+              "name": "maintenance::refactor",
+              "color": "#7f8c8d",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to things that need improvement and that have been left behind due to high velocity of development"
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 55300361,
+              "name": "software-factory",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": null
+            },
+            {
+              "id": 15119514,
+              "name": "type::maintenance",
+              "color": "#330066",
+              "text_color": "#FFFFFF",
+              "description": "Upkeeping efforts and catch-up corrective improvements that are not Feature nor Bugs. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 2526326,
+              "name": "workflow::in review",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are undergoing code review by the development team and/or undergoing design review by the UX team https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9004,
+            "username": "ada-k",
+            "name": "Ada K",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9004/avatar.png",
+            "web_url": "https://gitlab.com/ada-k"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 9,
+          "merge_requests_count": 1,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": "__AGO_3d__",
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8683",
+          "references": {
+            "short": "#8683",
+            "relative": "#8683",
+            "full": "gitlab-org/cli#8683"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 207091807,
+          "iid": 8627,
+          "project_id": 34675721,
+          "title": "Terminal background-colour query blocks every TTY command, up to 5s per query",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_4d__",
+          "updated_at": "__AGO_4d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 54300820,
+              "name": "agent-experience",
+              "color": "#dc143c",
+              "text_color": "#FFFFFF",
+              "description": "Improves how AI coding agents and other non-interactive callers use glab: structured output, no interactive prompts, stable IDs, small outputs, and clear errors."
+            },
+            {
+              "id": 55623574,
+              "name": "built-with-sf",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "The Software Factory adds this label to each work item that it handles. It is not for work items about the Software Factory."
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 26476001,
+              "name": "maintenance::performance",
+              "color": "#7f8c8d",
+              "text_color": "#FFFFFF",
+              "description": "Non-defect performance improvements such as load time for a specific page or component, or run time for a specific process."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 15119514,
+              "name": "type::maintenance",
+              "color": "#330066",
+              "text_color": "#FFFFFF",
+              "description": "Upkeeping efforts and catch-up corrective improvements that are not Feature nor Bugs. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 2526326,
+              "name": "workflow::in review",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues that are undergoing code review by the development team and/or undergoing design review by the UX team https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#build-phase-2-develop--test"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9005,
+            "username": "b-nakamura",
+            "name": "B Nakamura",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9005/avatar.png",
+            "web_url": "https://gitlab.com/b-nakamura"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 6,
+          "merge_requests_count": 1,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8627",
+          "references": {
+            "short": "#8627",
+            "relative": "#8627",
+            "full": "gitlab-org/cli#8627"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 205664469,
+          "iid": 8589,
+          "project_id": 34675721,
+          "title": "1.5 Show specific error messages in work-items-experimental",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_6d__",
+          "updated_at": "__AGO_6d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 2975007,
+              "name": "feature::enhancement",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "User-facing improvements that refine the initial MVC to make it more useful and usable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 12062593,
+              "name": "workflow::validation backlog",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues in a backlog of potential validation opportunities. This label is part of the product development flow https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#validation-phase-1-validation-backlog"
+            }
+          ],
+          "milestone": null,
+          "assignees": [
+            {
+              "id": 9009,
+              "username": "m-ortega",
+              "name": "M Ortega",
+              "state": "active",
+              "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9009/avatar.png",
+              "web_url": "https://gitlab.com/m-ortega"
+            }
+          ],
+          "author": {
+            "id": 9006,
+            "username": "owlcode",
+            "name": "Owlcode",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9006/avatar.png",
+            "web_url": "https://gitlab.com/owlcode"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 3,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8589",
+          "references": {
+            "short": "#8589",
+            "relative": "#8589",
+            "full": "gitlab-org/cli#8589"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 205664465,
+          "iid": 8588,
+          "project_id": 34675721,
+          "title": "1.4 Add --features to work-items-experimental get",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_8d__",
+          "updated_at": "__AGO_8d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 12062593,
+              "name": "workflow::validation backlog",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues in a backlog of potential validation opportunities. This label is part of the product development flow https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#validation-phase-1-validation-backlog"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9007,
+            "username": "juniper",
+            "name": "Juniper",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9007/avatar.png",
+            "web_url": "https://gitlab.com/juniper"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 4,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8588",
+          "references": {
+            "short": "#8588",
+            "relative": "#8588",
+            "full": "gitlab-org/cli#8588"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 205664455,
+          "iid": 8587,
+          "project_id": 34675721,
+          "title": "1.3 Support groups, references and URLs in work-items-experimental get",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_9d__",
+          "updated_at": "__AGO_9d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 12062593,
+              "name": "workflow::validation backlog",
+              "color": "#428bca",
+              "text_color": "#FFFFFF",
+              "description": "Issues in a backlog of potential validation opportunities. This label is part of the product development flow https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/#validation-phase-1-validation-backlog"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9008,
+            "username": "riverstone",
+            "name": "Riverstone",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9008/avatar.png",
+            "web_url": "https://gitlab.com/riverstone"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 3,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8587",
+          "references": {
+            "short": "#8587",
+            "relative": "#8587",
+            "full": "gitlab-org/cli#8587"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 210708289,
+          "iid": 8769,
+          "project_id": 34675721,
+          "title": "Document glab exit codes as a standard contract and enforce it in agent instructions and MR review rules",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_12d__",
+          "updated_at": "__AGO_12d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 54300820,
+              "name": "agent-experience",
+              "color": "#dc143c",
+              "text_color": "#FFFFFF",
+              "description": "Improves how AI coding agents and other non-interactive callers use glab: structured output, no interactive prompts, stable IDs, small outputs, and clear errors."
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 2278655,
+              "name": "documentation",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Epics, issues, and merge requests related to product documentation."
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 15119514,
+              "name": "type::maintenance",
+              "color": "#330066",
+              "text_color": "#FFFFFF",
+              "description": "Upkeeping efforts and catch-up corrective improvements that are not Feature nor Bugs. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            }
+          ],
+          "milestone": null,
+          "assignees": [
+            {
+              "id": 9012,
+              "username": "ada-k",
+              "name": "Ada K",
+              "state": "active",
+              "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9012/avatar.png",
+              "web_url": "https://gitlab.com/ada-k"
+            }
+          ],
+          "author": {
+            "id": 9009,
+            "username": "m-ortega",
+            "name": "M Ortega",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9009/avatar.png",
+            "web_url": "https://gitlab.com/m-ortega"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 1,
+          "merge_requests_count": 1,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8769",
+          "references": {
+            "short": "#8769",
+            "relative": "#8769",
+            "full": "gitlab-org/cli#8769"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 210646254,
+          "iid": 8768,
+          "project_id": 34675721,
+          "title": "Telemetry: instrument the glab duo cli launcher (download, update, launch)",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_15d__",
+          "updated_at": "__AGO_15d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9010,
+            "username": "tealfox",
+            "name": "Tealfox",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9010/avatar.png",
+            "web_url": "https://gitlab.com/tealfox"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 2,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8768",
+          "references": {
+            "short": "#8768",
+            "relative": "#8768",
+            "full": "gitlab-org/cli#8768"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 210646239,
+          "iid": 8767,
+          "project_id": 34675721,
+          "title": "Telemetry: record output format and the names of flags used",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_20d__",
+          "updated_at": "__AGO_20d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9011,
+            "username": "quillwright",
+            "name": "Quillwright",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9011/avatar.png",
+            "web_url": "https://gitlab.com/quillwright"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 2,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8767",
+          "references": {
+            "short": "#8767",
+            "relative": "#8767",
+            "full": "gitlab-org/cli#8767"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 210646222,
+          "iid": 8766,
+          "project_id": 34675721,
+          "title": "Telemetry: detect GitLab Duo CLI and Duo Agent Platform as coding agents",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_24d__",
+          "updated_at": "__AGO_24d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 48592825,
+              "name": "workflow::planning",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": null
+            }
+          ],
+          "milestone": null,
+          "assignees": [
+            {
+              "id": 9015,
+              "username": "juniper",
+              "name": "Juniper",
+              "state": "active",
+              "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9015/avatar.png",
+              "web_url": "https://gitlab.com/juniper"
+            }
+          ],
+          "author": {
+            "id": 9012,
+            "username": "ada-k",
+            "name": "Ada K",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9012/avatar.png",
+            "web_url": "https://gitlab.com/ada-k"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 2,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8766",
+          "references": {
+            "short": "#8766",
+            "relative": "#8766",
+            "full": "gitlab-org/cli#8766"
+          },
+          "severity": "UNKNOWN"
+        },
+        {
+          "id": 210646207,
+          "iid": 8765,
+          "project_id": 34675721,
+          "title": "Telemetry: record execution context (interactive, piped or CI)",
+          "description": "",
+          "state": "opened",
+          "created_at": "__AGO_30d__",
+          "updated_at": "__AGO_30d__",
+          "closed_at": null,
+          "closed_by": null,
+          "labels": [
+            {
+              "id": 2492649,
+              "name": "backend",
+              "color": "#D10069",
+              "text_color": "#FFFFFF",
+              "description": "Issues that require backend work"
+            },
+            {
+              "id": 15126283,
+              "name": "category:gitlab cli",
+              "color": "#6699cc",
+              "text_color": "#FFFFFF",
+              "description": "Issues related to the GitLab CLI category: https://about.gitlab.com/direction/create/gitlab_cli/"
+            },
+            {
+              "id": 51686650,
+              "name": "devops::ai clients",
+              "color": "#e44d2a",
+              "text_color": "#FFFFFF",
+              "description": "Stage level label within AI section"
+            },
+            {
+              "id": 15119512,
+              "name": "feature::addition",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": "Issues or MRs related to the first MVC that gives users a foundation of new capabilities that were previously unavailable. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            },
+            {
+              "id": 51686741,
+              "name": "group::developer clients",
+              "color": "#a8d695",
+              "text_color": "#1F1E24",
+              "description": "AI group within the AI Clients stage."
+            },
+            {
+              "id": 42263609,
+              "name": "section::ai",
+              "color": "#f0ad4e",
+              "text_color": "#1F1E24",
+              "description": ""
+            },
+            {
+              "id": 10230929,
+              "name": "type::feature",
+              "color": "#009966",
+              "text_color": "#FFFFFF",
+              "description": "Any issue/MR that contains work to support the implementation of a feature and/or results in an improvement in the user experience. Read more at https://handbook.gitlab.com/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification"
+            }
+          ],
+          "milestone": null,
+          "assignees": [],
+          "author": {
+            "id": 9013,
+            "username": "b-nakamura",
+            "name": "B Nakamura",
+            "state": "active",
+            "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/9013/avatar.png",
+            "web_url": "https://gitlab.com/b-nakamura"
+          },
+          "type": "ISSUE",
+          "assignee": null,
+          "user_notes_count": 2,
+          "merge_requests_count": 0,
+          "upvotes": 0,
+          "downvotes": 0,
+          "due_date": null,
+          "confidential": false,
+          "discussion_locked": null,
+          "issue_type": "issue",
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/work_items/8765",
+          "references": {
+            "short": "#8765",
+            "relative": "#8765",
+            "full": "gitlab-org/cli#8765"
+          },
+          "severity": "UNKNOWN"
+        }
+      ]
+    }
+  ]
+}

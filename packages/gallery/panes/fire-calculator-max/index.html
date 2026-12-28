@@ -1,0 +1,67 @@
+<div class="pane">
+  <form id="inputs" class="fields" aria-label="You">
+    <label>Age now <input id="age" type="number" min="0" max="100" step="1" /></label>
+    <label>Invested now <input id="have" type="text" inputmode="decimal" /></label>
+    <label>Net income/yr <input id="income" type="text" inputmode="decimal" /></label>
+    <label>Real return % <input id="ret" type="number" min="0" max="20" step="0.1" /></label>
+    <label>Withdrawal % <input id="wr" type="number" min="1" max="10" step="0.1" /></label>
+    <label>Coast to age <input id="coast" type="number" min="1" max="100" step="1" /></label>
+  </form>
+  <p id="error" class="error" hidden></p>
+  <div class="table-box">
+    <table class="scen">
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Spend a year</th>
+          <th>Saves</th>
+          <th>You need</th>
+          <th>Free in</th>
+          <th>Age</th>
+        </tr>
+      </thead>
+      <tbody id="scenarios" data-dash-private></tbody>
+    </table>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="chart">Path</button>
+    <button type="button" role="tab" data-tab="rate">Savings rate</button>
+    <button type="button" role="tab" data-tab="coast">Coast</button>
+  </div>
+  <section id="panel-chart" class="panel">
+    <svg
+      data-dash-private
+      id="chart"
+      class="chart"
+      viewBox="0 0 400 150"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span id="ax0"></span><span id="ax1"></span><span id="ax2"></span></div>
+    <p id="legend" class="legend" data-dash-private></p>
+  </section>
+  <section id="panel-rate" class="panel" hidden>
+    <p class="muted">
+      Years to financial independence by the share of your income you save, starting from what you
+      have invested now.
+    </p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>You save</th>
+            <th>Spend a year</th>
+            <th>You need</th>
+            <th>Free in</th>
+            <th>Age</th>
+          </tr>
+        </thead>
+        <tbody id="rates" data-dash-private></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="panel-coast" class="panel" hidden>
+    <p class="muted" id="coast-note" data-dash-private></p>
+    <ul id="coast-list" class="rows" data-dash-private></ul>
+  </section>
+</div>

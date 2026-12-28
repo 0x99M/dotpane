@@ -1,0 +1,36 @@
+<div class="pane">
+  <header>
+    <strong>Docker Hub images</strong>
+    <span id="note"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Images"></ul>
+    <section class="detail">
+      <h2><span id="name">Loading…</span></h2>
+      <p id="about" class="msg"></p>
+      <dl class="stats">
+        <div>
+          <dt>Pulls</dt>
+          <dd id="pulls">–</dd>
+        </div>
+        <div>
+          <dt>Stars</dt>
+          <dd id="stars">–</dd>
+        </div>
+        <div>
+          <dt id="gain-label">Gained</dt>
+          <dd id="gain">–</dd>
+        </div>
+        <div>
+          <dt>Per day</dt>
+          <dd id="daily">–</dd>
+        </div>
+      </dl>
+      <h3 id="chart-label">Pulls per day</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Pulls per day"></svg>
+      <h3>Latest tags</h3>
+      <ul id="tags" class="events"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

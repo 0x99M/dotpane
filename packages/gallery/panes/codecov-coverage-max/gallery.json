@@ -1,0 +1,26 @@
+{
+  "order": 1211,
+  "plan": "max",
+  "extends": "codecov-coverage",
+  "summary": "Codecov coverage over time on a chart, and coverage per folder and per flag.",
+  "tags": ["codecov", "testing", "devops", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Codecov for the repository's totals, its daily coverage over the chosen period, its folders and its flags: four calls, with your token as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "The line is each day's average coverage. The change since the first day of the period sits next to the big number."
+    },
+    {
+      "head": "Find the gaps.",
+      "text": "Folders are sorted by missed lines, so the biggest gaps come first. Open a folder to see what is inside it; that takes one more call."
+    },
+    {
+      "head": "Flags.",
+      "text": "The Flags tab lists the coverage of each Codecov flag, such as unit and integration tests."
+    }
+  ]
+}

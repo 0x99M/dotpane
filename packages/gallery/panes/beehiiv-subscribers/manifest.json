@@ -1,0 +1,20 @@
+{
+  "name": "beehiiv subscribers",
+  "description": "Your beehiiv newsletter's active subscribers, free and premium, the change since yesterday, and the average open and click rates.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "publicationId": {
+      "type": "string",
+      "label": "Publication ID (Settings → API, starts with pub_)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "BEEHIIV_KEY": {
+      "label": "beehiiv API key",
+      "hosts": ["api.beehiiv.com"],
+      "required": true
+    }
+  },
+  "network": ["api.beehiiv.com"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Calendly upcoming",
+  "description": "Your next scheduled Calendly meetings: when, what, with whom and where.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": { "type": "number", "label": "Meetings to show", "default": 8, "min": 1, "max": 20 }
+  },
+  "secrets": {
+    "CALENDLY_TOKEN": {
+      "label": "Calendly personal access token",
+      "hosts": ["api.calendly.com"],
+      "required": true
+    }
+  },
+  "network": ["api.calendly.com"]
+}

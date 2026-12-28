@@ -1,0 +1,26 @@
+{
+  "order": 1821,
+  "plan": "max",
+  "extends": "game-of-life",
+  "summary": "A Game of Life workbench: pattern library, draw and erase tools, four rules, speed, wrap and a population chart.",
+  "tags": ["fun", "games", "simulation", "cellular-automaton", "patterns"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Build.",
+      "text": "Draw or erase with the mouse or the arrow keys and Enter, or stamp one of twelve classic patterns, from the glider to the Gosper glider gun. R turns the pattern a quarter."
+    },
+    {
+      "head": "Tune.",
+      "text": "Choose a board from 48 by 32 to 160 by 100, Conway's rule or HighLife, Day & Night and Seeds, hard or wrapping edges, and 1 to 60 generations a second."
+    },
+    {
+      "head": "Watch.",
+      "text": "Space plays and pauses, N steps. The generation, live cells and peak are counted, a chart follows the population, and the run pauses when the board dies or settles."
+    },
+    {
+      "head": "Save.",
+      "text": "Save keeps the board, rule and edges in dash.storage, and the pane opens with it next time. Load brings it back after you experiment."
+    }
+  ]
+}

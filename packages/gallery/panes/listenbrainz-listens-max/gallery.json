@@ -1,0 +1,22 @@
+{
+  "order": 2021,
+  "plan": "max",
+  "extends": "listenbrainz-listens",
+  "summary": "Your top artists and albums on ListenBrainz for a range, listens over time, and what's playing.",
+  "tags": ["listenbrainz", "music", "scrobbles", "listening", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads what is playing and your latest listens from ListenBrainz, with your user token as a placeholder."
+    },
+    {
+      "head": "Report.",
+      "text": "Every 3 hours it reads your top artists, top albums and listens over time for the range in settings; ListenBrainz works these out once a day."
+    },
+    {
+      "head": "Show.",
+      "text": "Artists get bars with the favourite in lime, albums their covers from the Cover Art Archive, and the busiest period of the chart is marked in lime."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "PostHog trend",
+  "description": "One saved PostHog trends insight as a line chart: each series' total over the insight's date range, the latest value, and the change against the previous period when the insight compares periods.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "insight": {
+      "type": "string",
+      "label": "Insight short ID from its URL (blank for your latest trends insight)",
+      "default": ""
+    },
+    "project": {
+      "type": "string",
+      "label": "Project ID (@current for the project you last used)",
+      "default": "@current"
+    },
+    "region": {
+      "type": "select",
+      "label": "PostHog Cloud region",
+      "options": ["US (us.posthog.com)", "EU (eu.posthog.com)"],
+      "default": "US (us.posthog.com)"
+    }
+  },
+  "secrets": {
+    "POSTHOG_KEY": {
+      "label": "PostHog personal API key (insight:read)",
+      "hosts": ["us.posthog.com", "eu.posthog.com"],
+      "required": true
+    }
+  },
+  "network": ["us.posthog.com", "eu.posthog.com"]
+}

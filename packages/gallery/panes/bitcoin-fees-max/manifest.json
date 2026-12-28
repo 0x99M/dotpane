@@ -1,0 +1,13 @@
+{
+  "name": "Mempool watch",
+  "description": "Bitcoin's recommended fees, the next projected blocks with their fee ranges, the latest mined blocks with their pool, and the confirmations of one transaction you follow. From mempool.space, no key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "txid": {
+      "type": "string",
+      "label": "Transaction id to follow (64 hex characters, optional)",
+      "default": ""
+    }
+  },
+  "network": ["mempool.space"]
+}

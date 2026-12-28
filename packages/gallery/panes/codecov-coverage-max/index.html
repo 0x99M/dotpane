@@ -1,0 +1,36 @@
+<div class="pane">
+  <header>
+    <span id="repo" data-dash-private>Coverage trends</span>
+    <span id="branch"></span>
+  </header>
+  <div class="body">
+    <section class="trend">
+      <p class="big">
+        <span id="pct">–</span><span class="unit">%</span> <span id="delta" class="delta"></span>
+      </p>
+      <div class="chart">
+        <div class="axis" aria-hidden="true"><span id="y-high"></span><span id="y-low"></span></div>
+        <svg
+          id="chart"
+          viewBox="0 0 300 100"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Coverage chart not loaded yet"
+        >
+          <path id="area" class="area" d=""></path>
+          <polyline id="line" class="line" points=""></polyline>
+        </svg>
+      </div>
+      <p id="range" class="range"></p>
+    </section>
+    <section class="parts">
+      <div class="tabs" role="tablist" aria-label="Coverage by">
+        <button type="button" role="tab" id="tab-folders" aria-selected="true">Folders</button>
+        <button type="button" role="tab" id="tab-flags" aria-selected="false">Flags</button>
+      </div>
+      <div id="crumbs" class="crumbs"></div>
+      <ul id="rows" role="tabpanel" aria-labelledby="tab-folders"></ul>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

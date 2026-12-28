@@ -1,0 +1,44 @@
+<div class="pane">
+  <section class="side">
+    <div class="tabs" role="group" aria-label="Show">
+      <button id="tab-now" type="button" aria-pressed="true">Reading</button>
+      <button id="tab-done" type="button" aria-pressed="false">Finished</button>
+    </div>
+    <div id="now-view" class="view">
+      <ul id="now" class="books"></ul>
+      <p id="now-empty" class="empty" hidden>Add the book you are reading.</p>
+      <form id="form" class="add">
+        <label class="hide" for="book">Title</label>
+        <input id="book" maxlength="80" autocomplete="off" placeholder="Book title" />
+        <label class="hide" for="pages">Pages</label>
+        <input id="pages" type="number" min="1" max="5000" placeholder="Pages" />
+        <button type="submit">Add</button>
+      </form>
+    </div>
+    <div id="done-view" class="view" hidden>
+      <ol id="done" class="books"></ol>
+      <p id="done-empty" class="empty" hidden>Books you finish show up here.</p>
+    </div>
+  </section>
+  <section class="main">
+    <div class="goal">
+      <div class="goal-head">
+        <strong id="goal-text">0 of 12 books</strong>
+        <span id="pace"></span>
+      </div>
+      <div
+        id="goal-bar"
+        class="bar"
+        role="progressbar"
+        aria-label="Yearly goal"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+      >
+        <span id="goal-fill"></span><span id="goal-mark" class="mark"></span>
+      </div>
+    </div>
+    <dl class="stats" id="stats"></dl>
+    <div class="chart"><svg id="chart" role="img" aria-label="Pages read per day"></svg></div>
+  </section>
+</div>

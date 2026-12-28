@@ -1,0 +1,1552 @@
+---
+// SITE-P01, the home page (docs/design/site/Landing.dc.html). Coming-soon wording by default;
+// the live wording is SITE.md §1.
+import LandingDemo from '../components/landing/LandingDemo.astro';
+import WallWindow from '../components/landing/WallWindow.astro';
+import LandingGallery from '../components/landing/LandingGallery.astro';
+import LandingProxy from '../components/landing/LandingProxy.astro';
+import LandingStudio from '../components/landing/LandingStudio.astro';
+import PaneClock from '../components/panes/PaneClock.astro';
+import PaneDonut from '../components/panes/PaneDonut.astro';
+import PaneKanban from '../components/panes/PaneKanban.astro';
+import PanePixels from '../components/panes/PanePixels.astro';
+import PaneStream from '../components/panes/PaneStream.astro';
+import PaneSynth from '../components/panes/PaneSynth.astro';
+import PaneTable from '../components/panes/PaneTable.astro';
+import PaneTerminal from '../components/panes/PaneTerminal.astro';
+import Base from '../layouts/Base.astro';
+import { organization, softwareApplication, website } from '../lib/schema.ts';
+import { APP_URL, CLOSED, CLOSED_ON, LIVE, PAGES, SOURCE_URL, formatDate } from '../lib/site.ts';
+
+const meta = PAGES['/'];
+
+const white = { bg: 'var(--card)', fg: 'var(--ink)', sub: 'var(--muted)' };
+const ink = { bg: 'var(--ink-bg)', fg: 'var(--on-dark)', sub: 'var(--on-dark-2)' };
+const lime = { bg: 'var(--lime)', fg: 'var(--on-accent)', sub: 'var(--on-accent-2)' };
+const tileSet: [string, string, typeof white][] = [
+  ['Weather · Lisbon', '21°', white],
+  ['World clock · Tokyo', '14:32', ink],
+  ['Uptime', '99.98%', white],
+  ['Focus timer', '18:24', lime],
+  ['Converter', '230.35 EUR', white],
+  ['Now playing', 'Lo-fi focus', ink],
+  ['Open pull requests', '7', white],
+  ['Next event', 'Fri 13', lime],
+  ['Tasks today', '2 of 5', white],
+  ['Game of Life', 'Gen 128', ink],
+];
+// Twice, so the marquee loops without a gap.
+const tiles = [...tileSet, ...tileSet];
+
+// Four ways to show a canvas (PRD FR-16 to FR-18, FR-20; owner, 2026-11-20), each with the plans
+// that have it and its docs page. The icons are line drawings in the security section's style.
+const shareWays = [
+  {
+    id: 'picture',
+    plan: 'Every plan',
+    paid: false,
+    title: 'A picture',
+    text: 'A PNG of a canvas or one pane, made in your browser. Private values are blurred before you post it.',
+    link: 'How pictures work',
+    href: '/docs/share-a-picture',
+  },
+  {
+    id: 'link',
+    plan: 'Pro and up',
+    paid: true,
+    title: 'A read-only link',
+    text: 'Anyone with the link sees the canvas live, with no sign-in. Their panes can only repeat calls your own panes made.',
+    link: 'How links work',
+    href: '/docs/read-only-links',
+  },
+  {
+    id: 'people',
+    plan: 'Max and Ultra',
+    paid: true,
+    title: 'People and groups',
+    text: CLOSED
+      ? 'Share with the people you choose. The panes use your keys, or each person adds their own.'
+      : 'Share with the people you choose, on any plan, Free too. The panes use your keys, or each person adds their own.',
+    link: 'How sharing works',
+    href: '/docs/sharing-with-people',
+  },
+  {
+    id: 'tv',
+    plan: 'Every plan',
+    paid: false,
+    title: 'TV mode',
+    text: 'One canvas alone on a wall screen, fitted to it and kept awake. It reloads a stopped pane by itself, so you can leave it running.',
+    link: 'How TV mode works',
+    href: '/docs/tv-mode',
+  },
+] as const;
+
+// The Max plan's additions (OQ-87…OQ-90, and sharing with people, FR-20), as on /pricing.
+const maxFeatures = [
+  {
+    title: 'Max panes',
+    text: 'Every Gallery pane has a Max version: more history, several repos or services at once, and actions with your own key.',
+  },
+  {
+    title: 'AI agents',
+    text: 'Claude Code, Cursor and other agents build canvases and panes for you through Dotpane’s MCP server.',
+  },
+  {
+    title: 'Share with people',
+    text: 'Share a canvas read-only with people and saved groups, on your keys or each person’s own.',
+  },
+  {
+    title: 'Export and import',
+    text: 'Save panes to one file and import them again, or give the file to someone else on Max.',
+  },
+  {
+    title: 'The Gallery’s code',
+    text: 'Open any Gallery pane in the editor and make it yours.',
+  },
+];
+
+// A short, true transcript of what an agent does with the tools (FR-14.3).
+const agentSteps = [
+  ['list_gallery', 'pull requests, stripe'],
+  ['create_canvas', 'Morning'],
+  ['use_gallery_pane', 'Pull requests'],
+  ['use_gallery_pane', 'Stripe balance'],
+  ['create_pane', 'Standup timer · version 1'],
+  ['add_pane_to_canvas', 'x 8, y 0'],
+];
+
+const stats = [
+  { big: '20', text: 'canvases' },
+  { big: '100', text: 'panes of your own' },
+  { big: '50', text: 'keys in the vault' },
+];
+
+const hero = LIVE
+  ? { badge: 'Free plan · no card needed', label: 'Start free', href: APP_URL }
+  : CLOSED
+    ? { badge: 'Closed · the code is on GitHub', label: 'Get the source code', href: SOURCE_URL }
+    : { badge: 'Coming soon', label: 'See pricing', href: '/pricing' };
+const securityButton = LIVE
+  ? { label: 'Start free', href: APP_URL }
+  : { label: 'How it is secured', href: '/security' };
+const finale = LIVE
+  ? {
+      title: 'Start with one pane.',
+      text: 'Start on Free with no card: write your own panes or add them from the Gallery. Pro is $9 a month for more room.',
+      buttons: [
+        { label: 'Start free', href: APP_URL, primary: true },
+        { label: 'See pricing', href: '/pricing', primary: false },
+      ],
+    }
+  : CLOSED
+    ? {
+        title: 'Read how it was built.',
+        text: `The app closed on ${formatDate(new Date(`${CLOSED_ON}T00:00:00Z`))}. The editor, the canvas, the proxy, the key vault and the Gallery are all in the repository.`,
+        buttons: [
+          { label: 'Get the source code', href: SOURCE_URL, primary: true },
+          { label: 'Browse the Gallery', href: '/gallery', primary: false },
+        ],
+      }
+    : {
+      title: 'Opening soon.',
+      text: 'Dotpane is not open yet. When it is, you can start on Free without a card, and Pro is $9 a month.',
+      buttons: [
+        { label: 'See pricing', href: '/pricing', primary: true },
+        { label: 'Read the blog', href: '/blog', primary: false },
+      ],
+    };
+---
+
+<Base
+  path="/"
+  title={meta.title}
+  description={meta.description}
+  schema={CLOSED ? [organization(), website()] : [organization(), website(), softwareApplication()]}
+  gap={128}
+  phoneGap={64}
+>
+  <Fragment slot="decor">
+    <div aria-hidden="true" class="hm-glow hm-glow-lime"></div>
+    <div aria-hidden="true" class="hm-glow hm-glow-violet"></div>
+    <div aria-hidden="true" class="hm-glow hm-glow-blue"></div>
+    <div aria-hidden="true" class="hm-rings">
+      <svg viewBox="0 0 1100 1100"><circle cx="550" cy="550" r="542"></circle><circle cx="550" cy="550" r="470"
+        ></circle></svg>
+    </div>
+  </Fragment>
+
+  <main id="main" class="home">
+    <div class="hm-top">
+      <section id="top" class="hm-hero">
+        <div class="hm-badge"><span aria-hidden="true" class="hm-pulse"></span>{hero.badge}</div>
+        <h1>Write a pane. Drop it on the grid.</h1>
+        <p class="hm-lead">
+          Dotpane is a dotted canvas for small HTML, CSS and JS components. Each one can call your APIs while your keys
+          stay on the server.
+        </p>
+        <div class="hm-cta hm-hero-cta">
+          <a href={hero.href} class="hm-btn hm-btn-dark">{hero.label}</a>
+          <a href="#how" class="hm-btn hm-btn-plain"
+            >See how it works
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="hm-arrow"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"
+              ></path></svg
+            ></a
+          >
+        </div>
+      </section>
+
+      <div id="demo" class="hm-demo">
+        <LandingDemo />
+        {LIVE && <WallWindow />}
+      </div>
+    </div>
+
+    <section id="how" class="hm-sec hm-rise">
+      <h2 class="hm-h2 hm-h2-wide">From an idea to a live pane in three steps.</h2>
+      <div class="hm-steps">
+        <article class="hm-step">
+          <div aria-hidden="true" class="hm-art hm-art-code">
+            <div><span class="k">const</span> res = <span class="k">await</span> dash.<span class="f">fetch</span>(</div>
+            <div>{'  '}<span class="s">'https://api.github.com/zen'</span></div>
+            <div>);</div>
+            <div>out.textContent = <span class="k">await</span> res.<span class="f">text</span>();</div>
+            <div> </div>
+            <div>dash.<span class="f">refresh</span>(<span class="n">60</span>, load);<span class="hm-caret"></span></div>
+          </div>
+          <div class="hm-step-text">
+            <div class="hm-step-n">Step 1</div>
+            <h3>Write it</h3>
+            <p>A pane is plain HTML, CSS and JS. Write it in the built-in editor with a live preview, or start from a template.</p>
+          </div>
+        </article>
+
+        <article class="hm-step">
+          <div aria-hidden="true" class="hm-art hm-art-grid">
+            <div class="hm-resize">
+              <div class="hm-mini">
+                <span class="hm-mini-line"></span>
+                <span class="hm-mini-chip"></span>
+                <svg viewBox="0 0 20 20" class="hm-mini-handle"><path d="M17 5a12 12 0 0 1-12 12"></path></svg>
+              </div>
+            </div>
+          </div>
+          <div class="hm-step-text">
+            <div class="hm-step-n">Step 2</div>
+            <h3>Place it</h3>
+            <p>
+              Drop panes on a dotted grid: a dashboard of 12 columns, or an endless board. Move and resize them; they snap
+              to the dots and never overlap.
+            </p>
+          </div>
+        </article>
+
+        <article class="hm-step">
+          <div aria-hidden="true" class="hm-art hm-art-flow">
+            <span class="hm-node">Pane</span>
+            <span class="hm-wire"><span class="hm-packet"></span></span>
+            <span class="hm-node hm-node-dark"
+              ><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l8-8"></path><path
+                  d="M16 7l2.5 2.5"></path></svg
+              >Dotpane</span
+            >
+            <span class="hm-wire"><span class="hm-packet hm-packet-key"></span></span>
+            <span class="hm-node">API</span>
+          </div>
+          <div class="hm-step-text">
+            <div class="hm-step-n">Step 3</div>
+            <h3>Connect it</h3>
+            <p>Choose one of your keys for the pane. Its calls go through Dotpane’s servers, which add the key.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="studio" class="hm-sec hm-sec-tight hm-rise">
+      <div class="hm-sec-head">
+        <h2 class="hm-h2">Change the code. The pane changes with it.</h2>
+        <p>
+          The editor keeps a live preview beside your code. Props turn one pane into many: the same code with different
+          settings on each canvas. Try it here.
+        </p>
+      </div>
+      <LandingStudio />
+    </section>
+
+    <section id="any" class="hm-sec hm-sec-tight hm-rise">
+      <div class="hm-sec-head">
+        <h2 class="hm-h2">If it runs in a browser, it can be a pane.</h2>
+        <p>
+          Charts, players, timers, forms, small games. A pane is your own code, so you are never limited to a widget
+          catalogue.
+        </p>
+      </div>
+      <div class="hm-show">
+        <div style="flex: 3 1 560px"><PaneKanban /></div>
+        <div style="flex: 1 1 260px"><PaneDonut /></div>
+        <div style="flex: 2 1 400px"><PaneTable /></div>
+        <div style="flex: 1 1 240px"><PaneSynth /></div>
+        <div style="flex: 1 1 240px"><PaneTerminal /></div>
+        <div style="flex: 1 1 190px"><PaneClock /></div>
+        <div style="flex: 2 1 400px"><PaneStream /></div>
+        <div style="flex: 1 1 260px"><PanePixels /></div>
+      </div>
+      <p class="hm-note">These eight are running. Move a card, sort the table, play a note, paint a pixel, pause the live chart.</p>
+      <div aria-hidden="true" class="hm-marquee">
+        <div class="hm-marquee-track">
+          {
+            tiles.map(([label, big, c]) => (
+              <span class="hm-tile" style={`background: ${c.bg}; color: ${c.fg}`}>
+                <span class="hm-tile-label" style={`color: ${c.sub}`}>
+                  {label}
+                </span>
+                <span class="hm-tile-big">{big}</span>
+              </span>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <LandingGallery />
+
+    <section id="share" aria-labelledby="share-title" class="hm-sec hm-sec-tight hm-rise">
+      <div class="hm-sec-head">
+        <h2 id="share-title" class="hm-h2">Share the canvas, not your keys.</h2>
+        <p>
+          Post a picture, send a live link, share with the people you choose, or put a canvas on a wall screen. Viewers
+          look and can’t change anything.
+        </p>
+      </div>
+      <div class="hm-share">
+        {
+          shareWays.map((w) => (
+            <article class="hm-share-card">
+              <div class="hm-share-top">
+                <span class="hm-share-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    {w.id === 'picture' && (
+                      <>
+                        <rect x="3" y="5" width="18" height="14" rx="3" />
+                        <circle cx="8.5" cy="10" r="1.5" />
+                        <path d="M21 15.5l-4.5-4.5L8 19" />
+                      </>
+                    )}
+                    {w.id === 'link' && (
+                      <>
+                        <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" />
+                        <path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" />
+                      </>
+                    )}
+                    {w.id === 'people' && (
+                      <>
+                        <circle cx="9" cy="8.5" r="3.2" />
+                        <path d="M3 19.5a6 6 0 0 1 12 0" />
+                        <circle cx="17.5" cy="9.5" r="2.4" />
+                        <path d="M17.5 14.5a4.6 4.6 0 0 1 3.5 4.5" />
+                      </>
+                    )}
+                    {w.id === 'tv' && (
+                      <>
+                        <rect x="3" y="5" width="18" height="12" rx="2.5" />
+                        <path d="M8 21h8" />
+                        <path d="M12 17v4" />
+                      </>
+                    )}
+                  </svg>
+                </span>
+                {!CLOSED && <span class:list={['hm-plan', w.paid && 'hm-plan-paid']}>{w.plan}</span>}
+              </div>
+              <h3>{w.title}</h3>
+              <p>{w.text}</p>
+              <a href={w.href}>{w.link}</a>
+            </article>
+          ))
+        }
+      </div>
+      <p class="hm-ultra">
+        A pane can also tell you when something needs attention: it keeps an alert in your account, shows a notification,
+        and can post to your own Slack, Discord or ntfy. <a href="/docs/dash-alert">How alerts work</a>.
+      </p>
+    </section>
+
+    <section id="agents" class="hm-agents hm-rise">
+      <div class="hm-agents-copy">
+        <span class="hm-on-max">On Max</span>
+        <h2 class="hm-h2">Ask your AI agent for a canvas.</h2>
+        <p>
+          Dotpane has an MCP server. Connect Claude Code, Cursor or another agent with an access token, then say what you
+          want to see. The agent finds Gallery panes, writes new ones, checks them and places them on a canvas.
+        </p>
+        <ul class="hm-agents-facts">
+          <li>It never sees a key’s value, and you choose which key a pane uses.</li>
+          <li>Tokens read only, or read and build. Nothing can be deleted.</li>
+          <li>Every call is in your activity log, and a token can be revoked at once.</li>
+        </ul>
+        <a href="/docs/mcp" class="hm-btn hm-btn-dark">{CLOSED ? 'How agents connect' : 'Connect an agent'}</a>
+      </div>
+      <figure class="hm-agents-term" aria-label="An agent building a canvas through Dotpane’s MCP server">
+        <pre><code><span class="hm-prompt">&gt;</span> Make me a morning canvas: my open pull requests, the
+  Stripe balance and a standup timer.
+{agentSteps.map(([tool, arg]) => <><span class="hm-tool">{tool}</span> <span class="hm-arg">{arg}</span> <span class="hm-ok">✓</span>{'\n'}</>)}<span class="hm-prompt">●</span> Done. Bind your GitHub and Stripe keys on the canvas
+  and both panes start.</code></pre>
+        <figcaption>An example. Your agent and its words will differ; the tools are the same.</figcaption>
+      </figure>
+    </section>
+
+    {
+      !CLOSED && (
+    <section aria-labelledby="max-title" class="hm-sec hm-sec-tight hm-rise">
+      <div class="hm-sec-head">
+        <h2 id="max-title" class="hm-h2">Max: everything in Pro, and five more things.</h2>
+        <p>$19 a month, with more room than Pro: 300 panes and 300,000 API calls a month. Switch whenever you like.</p>
+      </div>
+      <div class="hm-max">
+        {
+          maxFeatures.map((f) => (
+            <div class="hm-max-card">
+              <h3>{f.title}</h3>
+              <p>{f.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="hm-ultra">
+        Make panes other people want? Ultra, $39 a month, adds the Marketplace: a seller profile, license keys for your
+        own store, and every sale is yours. <a href="/docs/selling-on-the-marketplace">How selling works</a>.
+      </p>
+    </section>
+      )
+    }
+
+    <section id="security" class="hm-security hm-rise">
+      <div aria-hidden="true" class="hm-sec-rings">
+        <svg viewBox="0 0 520 520"><circle cx="260" cy="260" r="252"></circle><circle cx="260" cy="260" r="196"></circle></svg>
+      </div>
+      <div class="hm-security-copy">
+        <h2 class="hm-h2">Your keys never reach a pane.</h2>
+        <p>
+          Pane code is treated as untrusted, including your own. It can ask Dotpane to make a call, and that is all it can do
+          with a key.
+        </p>
+        <a href={securityButton.href} class="hm-btn hm-btn-lime">{securityButton.label}</a>
+      </div>
+      <div class="hm-security-list">
+        <div class="hm-fact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"></rect><path
+              d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg
+          >
+          <div>
+            <h3>An encrypted vault</h3>
+            <p>Your keys are encrypted with AES-256-GCM, and the encryption keys that protect them live in a separate key service.</p>
+          </div>
+        </div>
+        <div class="hm-fact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" class="hm-dotted"
+            ></rect><rect x="9" y="9" width="6" height="6" rx="1.5"></rect></svg
+          >
+          <div>
+            <h3>Sandboxed panes</h3>
+            <p>Every pane runs in a sandboxed frame on its own domain, away from your session and from other panes.</p>
+          </div>
+        </div>
+        <div class="hm-fact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M8.5 12.5l2.5 2.5 4.5-5"
+            ></path></svg
+          >
+          <div>
+            <h3>Only the hosts you allow</h3>
+            <p>
+              A key is sent only to the hosts you list for it. Calls to anything else, or to private addresses, are
+              refused.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="hm-security-proxy"><LandingProxy /></div>
+    </section>
+
+    {
+      !CLOSED && (
+    <section aria-label="What the Pro plan includes" class="hm-stats hm-rise">
+      {
+        stats.map((s) => (
+          <div class="hm-stat">
+            <div class="hm-stat-big">{s.big}</div>
+            <div class="hm-stat-text">{s.text}</div>
+          </div>
+        ))
+      }
+      <div class="hm-stat hm-stat-lime">
+        <div class="hm-stat-big">100,000</div>
+        <div class="hm-stat-text">API calls a month</div>
+      </div>
+      <p class="hm-stats-note">This is what the Pro plan includes. <a href="/pricing">See pricing</a></p>
+    </section>
+      )
+    }
+
+    <section id="start" class="hm-start hm-rise">
+      <div aria-hidden="true" class="hm-start-rings">
+        <svg viewBox="0 0 900 900"><circle cx="450" cy="450" r="442"></circle><circle cx="450" cy="450" r="372"
+          ></circle><circle cx="450" cy="450" r="302"></circle></svg>
+      </div>
+      <div aria-hidden="true" class="hm-start-glow"></div>
+      <h2>{finale.title}</h2>
+      <p>{finale.text}</p>
+      <div class="hm-cta hm-start-cta">
+        {
+          finale.buttons.map((b) => (
+            <a href={b.href} class:list={['hm-btn', b.primary ? 'hm-btn-dark' : 'hm-btn-soft']}>
+              {b.label}
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style is:global>
+  /* The home page's column: 128px between sections, 76px under 900px of page width, 64px under
+     560px; the header sits 44px above the hero (Landing.dc.html). */
+  .st:has(> main.home) {
+    --hm-gap: 128px;
+    --hm-gutter: 24px;
+  }
+  @container (max-width: 900px) {
+    .st:has(> main.home) {
+      --hm-gap: 76px;
+      --hm-gutter: 16px;
+      gap: var(--hm-gap) !important;
+      padding: 0 16px;
+    }
+  }
+  @container (max-width: 560px) {
+    .st:has(> main.home) {
+      --hm-gap: 64px;
+      gap: var(--hm-gap) !important;
+    }
+  }
+
+  @keyframes dp-pop {
+    from {
+      opacity: 0;
+      transform: translateY(18px) scale(0.94);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes dp-rise {
+    from {
+      opacity: 0.35;
+      transform: translateY(28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes dp-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes dp-drift {
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+    50% {
+      transform: translate(46px, -34px);
+    }
+  }
+  @keyframes dp-blink {
+    0%,
+    49% {
+      opacity: 1;
+    }
+    50%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes dp-marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes dp-travel {
+    0% {
+      left: 0;
+      opacity: 0;
+    }
+    12% {
+      opacity: 1;
+    }
+    88% {
+      opacity: 1;
+    }
+    100% {
+      left: 100%;
+      opacity: 0;
+    }
+  }
+  @keyframes dp-resize {
+    0%,
+    18% {
+      width: 33.4%;
+      height: 50%;
+    }
+    45%,
+    68% {
+      width: 66.7%;
+      height: 75%;
+    }
+    95%,
+    100% {
+      width: 33.4%;
+      height: 50%;
+    }
+  }
+  @keyframes dp-pulse {
+    0%,
+    100% {
+      box-shadow: 0 0 0 0 rgb(var(--lime-rgb) / 0.9);
+    }
+    60% {
+      box-shadow: 0 0 0 9px rgb(var(--lime-rgb) / 0);
+    }
+  }
+
+  /* SITE-10: with reduced motion nothing on this page animates. */
+  @media (prefers-reduced-motion: reduce) {
+    .home,
+    .home *,
+    .hm-glow,
+    .hm-rings svg {
+      animation: none !important;
+    }
+  }
+</style>
+
+<style>
+  .hm-glow {
+    position: absolute;
+    border-radius: 50%;
+  }
+  .hm-glow-lime {
+    right: -220px;
+    top: 120px;
+    width: 820px;
+    height: 820px;
+    background: radial-gradient(closest-side, rgb(var(--lime-rgb) / 0.8), rgb(var(--lime-rgb) / 0));
+    animation: dp-drift 19s ease-in-out infinite;
+  }
+  .hm-glow-violet {
+    left: -260px;
+    top: -200px;
+    width: 860px;
+    height: 860px;
+    background: radial-gradient(closest-side, rgb(var(--violet-rgb) / 0.55), rgb(var(--violet-rgb) / 0));
+    animation: dp-drift 23s ease-in-out infinite reverse;
+  }
+  .hm-glow-blue {
+    left: 22%;
+    top: 520px;
+    width: 720px;
+    height: 720px;
+    background: radial-gradient(closest-side, rgb(var(--blue-rgb) / 0.4), rgb(var(--blue-rgb) / 0));
+    animation: dp-drift 27s ease-in-out infinite;
+  }
+  .hm-rings {
+    position: absolute;
+    left: 50%;
+    top: 150px;
+    width: 1100px;
+    height: 1100px;
+    margin-left: -550px;
+  }
+  .hm-rings svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: var(--ink);
+    stroke-opacity: 0.3;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 15;
+    animation: dp-spin 160s linear infinite;
+  }
+
+  .home {
+    display: flex;
+    flex-direction: column;
+    gap: var(--hm-gap);
+    /* The header is 44px above the hero, closer than the gap between sections. */
+    margin-top: calc(44px - var(--hm-gap));
+  }
+  .hm-top {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+  }
+
+  .hm-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    padding-top: 28px;
+    text-align: center;
+  }
+  .hm-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px 8px 12px;
+    border-radius: 999px;
+    background: var(--card);
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 1px 2px rgb(var(--shadow-rgb) / 0.06);
+    animation: dp-pop 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .hm-pulse {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ink-bg);
+    animation: dp-pulse 2.4s ease-out infinite;
+  }
+  h1 {
+    margin: 0;
+    max-width: 900px;
+    font-size: clamp(40px, 6.4cqi, 84px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    text-wrap: balance;
+    animation: dp-pop 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.08s both;
+  }
+  .hm-lead {
+    margin: 0;
+    max-width: 620px;
+    font-size: 19px;
+    color: var(--secondary);
+    text-wrap: pretty;
+    animation: dp-pop 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.16s both;
+  }
+  .hm-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .hm-hero-cta {
+    gap: 8px 18px;
+    animation: dp-pop 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.24s both;
+  }
+  .hm-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 58px;
+    padding: 0 32px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .hm-btn-dark {
+    background: var(--cta-bg);
+    color: var(--cta-text);
+  }
+  .hm-btn-plain {
+    gap: 8px;
+    padding: 0 12px;
+    color: var(--ink);
+  }
+  .hm-btn-soft {
+    padding: 0 28px;
+    background: var(--wash);
+    color: var(--ink);
+  }
+  .hm-btn-lime {
+    align-self: flex-start;
+    min-height: 54px;
+    margin-top: 6px;
+    padding: 0 28px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 15px;
+  }
+  .hm-arrow {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .hm-demo {
+    /* The wall window lies over the demo, out of sight, until it takes its place (OQ-147). */
+    position: relative;
+    animation: dp-pop 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+  }
+
+  .hm-sec {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+  .hm-sec-tight {
+    gap: 32px;
+  }
+  .hm-rise {
+    animation: dp-rise 1ms linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 70%;
+  }
+  .hm-h2 {
+    margin: 0;
+    max-width: 640px;
+    font-size: clamp(30px, 4.2cqi, 52px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+  .hm-h2-wide {
+    max-width: 760px;
+  }
+  .hm-sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px 40px;
+  }
+  .hm-sec-head p {
+    margin: 0;
+    max-width: 420px;
+    color: var(--secondary);
+  }
+
+  .hm-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 16px;
+  }
+  .hm-step {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 14px 14px 26px;
+    border-radius: 30px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .hm-step-text {
+    padding: 0 12px;
+  }
+  .hm-step-n {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .hm-step h3 {
+    margin: 2px 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  .hm-step p {
+    margin: 0;
+    color: var(--secondary);
+  }
+  .hm-art {
+    height: 220px;
+    box-sizing: border-box;
+    border-radius: 20px;
+  }
+  .hm-art-code {
+    padding: 18px 20px;
+    background: var(--code-bg);
+    color: var(--on-dark-1);
+    font-family: var(--mono);
+    font-size: 12.5px;
+    line-height: 22px;
+    white-space: pre;
+    overflow: hidden;
+  }
+  .hm-art-code .k {
+    color: var(--violet);
+  }
+  .hm-art-code .f {
+    color: var(--sky);
+  }
+  .hm-art-code .s {
+    color: var(--lime);
+  }
+  .hm-art-code .n {
+    color: var(--amber);
+  }
+  .hm-caret {
+    display: inline-block;
+    width: 8px;
+    height: 16px;
+    margin-left: 2px;
+    vertical-align: -3px;
+    background: var(--lime);
+    color: var(--on-accent);
+    animation: dp-blink 1.1s steps(1) infinite;
+  }
+  .hm-art-grid {
+    position: relative;
+    background-color: var(--page);
+    background-size: 16.667% 25%;
+    background-image:
+      radial-gradient(circle at 0 0, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 100% 0, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 0 100%, var(--dot) 1.6px, transparent 2.3px),
+      radial-gradient(circle at 100% 100%, var(--dot) 1.6px, transparent 2.3px);
+    overflow: hidden;
+  }
+  .hm-resize {
+    position: absolute;
+    left: 16.667%;
+    top: 25%;
+    width: 33.4%;
+    height: 50%;
+    box-sizing: border-box;
+    padding: 5px;
+    animation: dp-resize 6s cubic-bezier(0.6, 0, 0.3, 1) infinite;
+  }
+  .hm-mini {
+    position: relative;
+    height: 100%;
+    border-radius: 16px;
+    background: var(--card);
+    outline: 2.5px dotted var(--ink);
+    outline-offset: 2px;
+    box-shadow: 0 10px 26px rgb(var(--shadow-rgb) / 0.12);
+  }
+  .hm-mini-line {
+    position: absolute;
+    left: 14px;
+    top: 12px;
+    right: 40%;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--page);
+  }
+  .hm-mini-chip {
+    position: absolute;
+    left: 14px;
+    top: 32px;
+    width: 46px;
+    height: 22px;
+    border-radius: 8px;
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .hm-mini-handle {
+    position: absolute;
+    right: -4px;
+    bottom: -4px;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+  .hm-art-flow {
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    background: var(--page);
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  .hm-node {
+    flex: none;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--card);
+  }
+  .hm-node-dark {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .hm-node-dark svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: var(--lime);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .hm-wire {
+    position: relative;
+    flex: 1;
+    height: 0;
+    border-top: 3px dotted var(--line-strong);
+  }
+  .hm-packet {
+    position: absolute;
+    top: -8px;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    border-radius: 50%;
+    background: var(--ink-bg);
+    animation: dp-travel 2.4s linear infinite;
+  }
+  .hm-packet-key {
+    box-shadow: 0 0 0 4px var(--lime);
+    animation-delay: 1.2s;
+  }
+
+  .hm-show {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .hm-show > div {
+    min-width: 0;
+    height: 260px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hm-note {
+    margin: -8px 0 0;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .hm-marquee {
+    margin: 0 calc(-1 * var(--hm-gutter));
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .hm-marquee-track {
+    width: max-content;
+    white-space: nowrap;
+    font-size: 0;
+    padding: 10px 0 26px;
+    animation: dp-marquee 46s linear infinite;
+  }
+  .hm-tile {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 208px;
+    height: 132px;
+    box-sizing: border-box;
+    margin-right: 14px;
+    padding: 16px 18px;
+    border-radius: 22px;
+    vertical-align: top;
+    box-shadow: 0 8px 24px rgb(var(--shadow-rgb) / 0.07);
+  }
+  .hm-tile-label {
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+  .hm-tile-big {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+
+  .hm-agents {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 56px;
+    align-items: center;
+  }
+  .hm-agents-copy {
+    flex: 1 1 380px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .hm-agents-copy p {
+    margin: 0;
+    max-width: 480px;
+    color: var(--secondary);
+  }
+  .hm-on-max {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--lime-tint);
+    color: var(--lime-text);
+    font-size: 14px;
+    font-weight: 800;
+  }
+  .hm-agents-facts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hm-agents-facts li {
+    position: relative;
+    padding-left: 26px;
+    font-weight: 600;
+  }
+  .hm-agents-facts li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.45em;
+    width: 12px;
+    height: 12px;
+    border-radius: 4px;
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .hm-agents-term {
+    flex: 1 1 420px;
+    min-width: 0;
+    margin: 0;
+    padding: 24px 26px;
+    border-radius: 28px;
+    background: var(--code-bg);
+    color: var(--on-dark-0);
+  }
+  /* Wrapped, not scrolled: a scroll area would need to be reachable by keyboard (axe, SITE-09). */
+  .hm-agents-term pre {
+    margin: 0;
+    font: 500 14px/1.7 'JetBrains Mono', ui-monospace, monospace;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .hm-agents-term figcaption {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--on-dark-2);
+  }
+  .hm-prompt {
+    color: var(--lime);
+    font-weight: 700;
+  }
+  .hm-tool {
+    color: var(--on-dark);
+    font-weight: 700;
+  }
+  .hm-arg {
+    color: var(--on-dark-2);
+  }
+  .hm-ok {
+    color: var(--lime);
+  }
+
+  .hm-share {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hm-share-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 24px 24px 14px;
+    border-radius: 24px;
+    background: var(--card);
+    box-shadow: 0 1px 2px rgb(var(--shadow-rgb) / 0.06), 0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .hm-share-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-self: stretch;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .hm-share-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: var(--wash);
+  }
+  .hm-share-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .hm-plan {
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--wash);
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .hm-plan-paid {
+    background: var(--lime-tint);
+    color: var(--lime-text);
+  }
+  .hm-share-card h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .hm-share-card p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--secondary);
+  }
+  /* The links sit on one line across the row, whatever the lengths above them. */
+  .hm-share-card a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: auto;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  /* Five cards: the first is two wide, so three columns make two full rows. */
+  .hm-max {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hm-ultra {
+    margin: 0;
+    max-width: 760px;
+    color: var(--secondary);
+  }
+  .hm-ultra a {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .hm-max-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: var(--card);
+    box-shadow: 0 1px 2px rgb(var(--shadow-rgb) / 0.06), 0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+  }
+  .hm-max-card:first-child {
+    grid-column: span 2;
+    background: var(--lime);
+    --ink: var(--on-accent);
+    --body: var(--on-accent);
+    --secondary: var(--on-accent-3);
+    --muted: var(--on-accent-3);
+    --ink-rgb: 26 28 31;
+    color: var(--on-accent);
+  }
+  .hm-max-card h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .hm-max-card p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--secondary);
+  }
+  .hm-max-card:first-child p {
+    color: var(--on-accent-2);
+  }
+
+  .hm-security {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 56px;
+    padding: clamp(28px, 5cqi, 64px);
+    border-radius: 40px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    overflow: hidden;
+  }
+  .hm-security.hm-rise {
+    animation-range: entry 0% entry 60%;
+  }
+  .hm-sec-rings {
+    position: absolute;
+    right: -180px;
+    top: -180px;
+    width: 520px;
+    height: 520px;
+  }
+  .hm-sec-rings svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: var(--lime);
+    stroke-opacity: 0.5;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 13;
+    animation: dp-spin 90s linear infinite;
+  }
+  .hm-security-copy {
+    position: relative;
+    flex: 1 1 380px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .hm-security-copy p {
+    margin: 0;
+    max-width: 460px;
+    color: var(--on-dark-3);
+  }
+  .hm-security-list {
+    position: relative;
+    flex: 1 1 380px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .hm-fact {
+    display: flex;
+    gap: 16px;
+    padding: 20px 22px;
+    border-radius: 24px;
+    background: var(--dark);
+  }
+  .hm-fact svg {
+    flex: none;
+    width: 24px;
+    height: 24px;
+    margin-top: 2px;
+    fill: none;
+    stroke: var(--lime);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .hm-dotted {
+    stroke-dasharray: 0.1 4.4;
+  }
+  .hm-fact h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .hm-fact p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--on-dark-3);
+  }
+  .hm-security-proxy {
+    position: relative;
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .hm-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .hm-stat {
+    padding: 24px 26px;
+    border-radius: 28px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .hm-stat-lime {
+    background: var(--lime);
+    --ink: var(--on-accent);
+    --body: var(--on-accent);
+    --secondary: var(--on-accent-3);
+    --muted: var(--on-accent-3);
+    --ink-rgb: 26 28 31;
+    color: var(--on-accent);
+    box-shadow: none;
+  }
+  .hm-stat-big {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+  }
+  .hm-stat-text {
+    margin-top: 6px;
+    color: var(--secondary);
+  }
+  .hm-stat-lime .hm-stat-text {
+    color: var(--on-accent-2);
+  }
+  .hm-stats-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    font-size: 15px;
+    color: var(--secondary);
+  }
+  .hm-stats-note a {
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .hm-start {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: clamp(40px, 7cqi, 88px) 24px;
+    border-radius: 40px;
+    background: var(--card);
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .hm-start.hm-rise {
+    animation-range: entry 0% entry 60%;
+  }
+  .hm-start-rings {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 900px;
+    height: 900px;
+    margin: -450px 0 0 -450px;
+  }
+  .hm-start-rings svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: var(--ink);
+    stroke-opacity: 0.22;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 14;
+    animation: dp-spin 140s linear infinite reverse;
+  }
+  .hm-start-glow {
+    position: absolute;
+    left: 50%;
+    bottom: -380px;
+    width: 760px;
+    height: 760px;
+    margin-left: -380px;
+    background: radial-gradient(closest-side, rgb(var(--lime-rgb) / 0.85), rgb(var(--lime-rgb) / 0));
+    animation: dp-drift 17s ease-in-out infinite;
+  }
+  .hm-start h2 {
+    position: relative;
+    margin: 0;
+    max-width: 720px;
+    font-size: clamp(34px, 5.4cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+  .hm-start p {
+    position: relative;
+    margin: 0;
+    max-width: 500px;
+    color: var(--secondary);
+  }
+  .hm-start-cta {
+    position: relative;
+    gap: 8px;
+  }
+
+  @container (max-width: 900px) {
+    .hm-steps {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hm-step {
+      flex-direction: row;
+      align-items: center;
+      padding: 14px;
+    }
+    .hm-step > .hm-art {
+      flex: 0 0 46%;
+    }
+    .hm-step > .hm-step-text {
+      flex: 1;
+      min-width: 0;
+    }
+    .hm-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .hm-share,
+    .hm-max {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @container (max-width: 560px) {
+    .hm-share,
+    .hm-max {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hm-max-card:first-child {
+      grid-column: auto;
+    }
+    .hm-cta {
+      flex-direction: column;
+      align-items: stretch;
+      align-self: stretch;
+    }
+    .hm-cta > a {
+      justify-content: center;
+    }
+    .hm-step {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 14px 14px 22px;
+    }
+    .hm-step > .hm-art {
+      flex: none;
+    }
+    .hm-show {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      margin: 0 -16px;
+      padding: 4px 16px 14px;
+      scrollbar-width: none;
+    }
+    .hm-show > div {
+      flex: 0 0 86% !important;
+      scroll-snap-align: center;
+    }
+    .hm-stat {
+      padding: 18px 20px;
+    }
+    .hm-stat-big {
+      font-size: 36px;
+    }
+    /* Two by two: "100,000" fits a half-width card at this size. */
+    .hm-stat-lime .hm-stat-big {
+      font-size: 29px;
+      line-height: 1.24;
+    }
+  }
+</style>

@@ -1,0 +1,38 @@
+{
+  "name": "@dotpane/web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "UI + same-origin /api rewrite (Next.js App Router).",
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "dev": "node scripts/pictures.ts && next dev --port 3000",
+    "start": "next start --port ${PORT:-3000}",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dotpane/crypto": "workspace:*",
+    "@dotpane/frame-host": "workspace:*",
+    "@dotpane/sdk": "workspace:*",
+    "@dotpane/shared": "workspace:*",
+    "@tanstack/react-query": "5.107.1",
+    "monaco-editor": "0.57.0",
+    "next": "16.4.5",
+    "radix-ui": "1.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-grid-layout": "2.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/manrope": "5.3.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5"
+  }
+}

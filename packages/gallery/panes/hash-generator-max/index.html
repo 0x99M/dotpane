@@ -1,0 +1,72 @@
+<div class="pane">
+  <div class="head">
+    <div class="tabs" role="tablist" aria-label="Tool">
+      <button type="button" role="tab" data-tab="hash">Hash</button>
+      <button type="button" role="tab" data-tab="hmac">HMAC</button>
+      <button type="button" role="tab" data-tab="compare">Compare</button>
+    </div>
+    <div class="tabs" role="radiogroup" aria-label="Output">
+      <button type="button" role="radio" data-format="Hex">Hex</button>
+      <button type="button" role="radio" data-format="Base64">Base64</button>
+    </div>
+  </div>
+  <p id="nocrypto" class="warn" hidden>
+    This browser has no Web Crypto here, so the pane cannot work out hashes. Compare still works.
+  </p>
+
+  <section data-panel="hash" class="panel">
+    <div class="row">
+      <label for="in-kind">Input is</label>
+      <select id="in-kind">
+        <option value="text">Text (UTF-8)</option>
+        <option value="hex">Hex bytes</option>
+        <option value="b64">Base64 bytes</option>
+      </select>
+      <span id="in-meta" class="meta"></span>
+    </div>
+    <textarea id="in" spellcheck="false" placeholder="Type or paste" aria-label="Input"></textarea>
+    <ul id="hashes" class="hashes"></ul>
+  </section>
+
+  <section data-panel="hmac" class="panel">
+    <div class="row">
+      <label for="key">Key</label>
+      <input id="key" type="password" autocomplete="off" spellcheck="false" />
+      <select id="key-kind" aria-label="Key is">
+        <option value="text">Text</option>
+        <option value="hex">Hex</option>
+      </select>
+      <label class="check"><input id="show-key" type="checkbox" /> Show</label>
+    </div>
+    <div class="row">
+      <label for="mac-algo">Hash</label>
+      <select id="mac-algo">
+        <option>SHA-1</option>
+        <option selected>SHA-256</option>
+        <option>SHA-384</option>
+        <option>SHA-512</option>
+      </select>
+      <span class="meta">The key is never saved.</span>
+    </div>
+    <textarea
+      id="msg"
+      spellcheck="false"
+      placeholder="Message, such as a webhook's raw body"
+      aria-label="Message"
+    ></textarea>
+    <ul id="mac" class="hashes"></ul>
+  </section>
+
+  <section data-panel="compare" class="panel">
+    <input id="a" type="text" spellcheck="false" placeholder="First hash" aria-label="First hash" />
+    <input
+      id="b"
+      type="text"
+      spellcheck="false"
+      placeholder="Second hash"
+      aria-label="Second hash"
+    />
+    <p id="verdict" class="verdict" aria-live="polite"></p>
+    <div id="diff" class="diff"></div>
+  </section>
+</div>

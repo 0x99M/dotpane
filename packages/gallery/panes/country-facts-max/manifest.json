@@ -1,0 +1,10 @@
+{
+  "name": "Countries: compare and quiz",
+  "description": "Put two countries side by side, with bars for population, land area, density, GDP per capita, life expectancy, city dwellers and internet use from the World Bank, or play a flag and capital quiz that keeps your score.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "countryA": { "type": "string", "label": "First country, two-letter code", "default": "FR" },
+    "countryB": { "type": "string", "label": "Second country, two-letter code", "default": "JP" }
+  },
+  "network": ["api.worldbank.org"]
+}

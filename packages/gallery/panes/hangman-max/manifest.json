@@ -1,0 +1,38 @@
+{
+  "name": "Hangman library",
+  "description": "The word-guessing game with ten themed word lists, your own words, three levels, hints and a secret word typed in by a friend. Your record per list and recent words are kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Word list",
+      "options": [
+        "Mixed",
+        "Animals",
+        "Food and drink",
+        "Countries",
+        "World cities",
+        "Science",
+        "Sports",
+        "Music",
+        "Jobs",
+        "Nature",
+        "Around the house",
+        "My words"
+      ],
+      "default": "Mixed"
+    },
+    "level": {
+      "type": "select",
+      "label": "Level",
+      "options": ["Easy", "Normal", "Hard"],
+      "default": "Normal"
+    },
+    "words": {
+      "type": "string[]",
+      "label": "My words (letters and spaces, 3 to 24 characters)",
+      "default": ["dotpane", "dashboard", "dotted grid"]
+    }
+  },
+  "network": []
+}

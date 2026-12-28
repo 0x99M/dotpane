@@ -1,0 +1,75 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="occasions" aria-pressed="true">Occasions</button>
+      <button type="button" data-view="people" aria-pressed="false">People</button>
+      <button type="button" data-view="totals" aria-pressed="false">Totals</button>
+    </div>
+    <span id="status"></span>
+  </header>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add a gift</h2>
+        <label for="idea">Gift</label>
+        <input id="idea" maxlength="60" required />
+        <div class="two">
+          <div>
+            <label for="person">For</label>
+            <input id="person" maxlength="30" list="people" required />
+          </div>
+          <div>
+            <label for="occasion">Occasion</label>
+            <input id="occasion" maxlength="30" list="occasions" />
+          </div>
+        </div>
+        <div class="two">
+          <div>
+            <label for="price">Price</label>
+            <input id="price" type="number" min="0" max="100000" step="0.01" />
+          </div>
+          <div>
+            <label for="state">Status</label>
+            <select id="state">
+              <option value="idea">Idea</option>
+              <option value="bought">Bought</option>
+              <option value="wrapped">Wrapped</option>
+              <option value="given">Given</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+      <form id="oform">
+        <h2>Add an occasion</h2>
+        <div class="two">
+          <div>
+            <label for="oname">Name</label>
+            <input id="oname" maxlength="30" required />
+          </div>
+          <div>
+            <label for="odate">Date</label>
+            <input id="odate" type="date" required />
+          </div>
+        </div>
+        <div class="two">
+          <div>
+            <label for="obudget">Budget</label>
+            <input id="obudget" type="number" min="0" max="1000000" step="1" />
+          </div>
+          <label class="check"><input id="oyearly" type="checkbox" checked /> Every year</label>
+        </div>
+        <div class="row">
+          <button type="submit" class="go">Save occasion</button>
+        </div>
+      </form>
+      <datalist id="people"></datalist>
+      <datalist id="occasions"></datalist>
+    </aside>
+  </div>
+</div>

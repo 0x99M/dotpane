@@ -1,0 +1,20 @@
+<div class="pane">
+  <div class="bar">
+    <span id="score" class="title">0 / 0</span>
+    <button id="toggle" type="button" class="small" aria-pressed="false">Chart</button>
+  </div>
+  <div id="quiz" class="quiz">
+    <div id="code" class="code" role="img" aria-label="Morse code"></div>
+    <input
+      id="guess"
+      maxlength="1"
+      autocomplete="off"
+      autocapitalize="characters"
+      spellcheck="false"
+      placeholder="?"
+      aria-label="The letter"
+    />
+    <p id="status" class="status" aria-live="polite">Type the letter.</p>
+  </div>
+  <div id="chart" class="chart" hidden></div>
+</div>

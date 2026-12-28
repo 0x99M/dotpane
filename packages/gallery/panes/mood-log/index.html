@@ -1,0 +1,19 @@
+<div class="pane">
+  <header>
+    <span>How was today?</span>
+    <span id="day"></span>
+  </header>
+  <div id="faces" class="faces" role="group" aria-label="Today's mood"></div>
+  <label for="note" class="label">Note <span id="status"></span></label>
+  <textarea
+    id="note"
+    data-dash-private
+    maxlength="200"
+    placeholder="What made it so?"
+    rows="2"
+  ></textarea>
+  <div class="week">
+    <span class="label">Last 7 days</span>
+    <div id="week" class="days"></div>
+  </div>
+</div>

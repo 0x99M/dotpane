@@ -1,0 +1,25 @@
+{
+  "name": "Kana trainer",
+  "description": "Learn hiragana and katakana with spaced review: each kana comes back just as you are about to forget it, new ones arrive as you master the old. Three ways to answer (choose the reading, type it, or find the kana for a reading), a chart of every kana coloured by how well you know it, and two weeks of daily practice. Kept in the pane, works offline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "script": {
+      "type": "select",
+      "label": "Kana",
+      "options": ["Hiragana", "Katakana", "Both"],
+      "default": "Hiragana"
+    },
+    "voiced": {
+      "type": "boolean",
+      "label": "Include voiced kana (が, ぱ…)",
+      "default": true
+    },
+    "newAtOnce": {
+      "type": "number",
+      "label": "New kana to learn at a time",
+      "default": 5,
+      "min": 1,
+      "max": 15
+    }
+  }
+}

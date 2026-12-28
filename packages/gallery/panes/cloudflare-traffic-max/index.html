@@ -1,0 +1,52 @@
+<div class="pane">
+  <header>
+    <strong id="zone" data-dash-private>Cloudflare</strong>
+    <span>Last 7 days, UTC</span>
+  </header>
+  <dl class="stats">
+    <div>
+      <dt>Requests</dt>
+      <dd id="requests" data-dash-private>–</dd>
+    </div>
+    <div>
+      <dt>Cache hit ratio</dt>
+      <dd id="cache">–</dd>
+    </div>
+    <div>
+      <dt>Bandwidth</dt>
+      <dd id="bytes" data-dash-private>–</dd>
+    </div>
+    <div>
+      <dt>Threats blocked</dt>
+      <dd id="threats" data-dash-private>–</dd>
+    </div>
+  </dl>
+  <div class="split">
+    <section class="detail">
+      <div class="tabs" role="tablist" aria-label="Chart">
+        <button type="button" role="tab" data-metric="requests" aria-selected="true">
+          Requests
+        </button>
+        <button type="button" role="tab" data-metric="visitors" aria-selected="false">
+          Visitors
+        </button>
+        <button type="button" role="tab" data-metric="threats" aria-selected="false">
+          Threats
+        </button>
+      </div>
+      <svg
+        id="chart"
+        data-dash-private
+        class="chart"
+        role="img"
+        aria-label="Requests per day"
+      ></svg>
+      <ol id="days" class="axis"></ol>
+    </section>
+    <section class="detail">
+      <h3>Top countries</h3>
+      <ol id="countries" class="countries"></ol>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

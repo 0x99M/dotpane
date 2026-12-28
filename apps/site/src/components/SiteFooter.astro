@@ -1,0 +1,156 @@
+---
+// Footer (docs/design/site/SiteFooter.dc.html). Carries the policies, pricing and contact on
+// every page (SITE-12), and the operator's other apps, each opening in a new tab (OQ-162).
+import { CLOSED, CLOSED_ON, MODE, MORE_FROM, OPERATOR, footerColumns, formatDate } from '../lib/site.ts';
+import Logo from './Logo.astro';
+
+const cols = footerColumns(MODE);
+---
+
+<footer class="sf">
+  <div class="sf-top">
+    <div class="sf-brand">
+      <a href="/" class="sf-home">
+        <Logo size={26} />
+        <span class="sf-word">dotpane</span>
+      </a>
+      <p>A dotted canvas for your own HTML, CSS and JS components.</p>
+    </div>
+    {
+      cols.map((c) => (
+        <nav aria-label={c.title} class="sf-col">
+          <div class="sf-title">{c.title}</div>
+          {c.links.map((l) => (
+            <a href={l.href}>{l.label}</a>
+          ))}
+        </nav>
+      ))
+    }
+  </div>
+  <nav aria-labelledby="sf-more-title" class="sf-more">
+    <div id="sf-more-title" class="sf-title">More from {OPERATOR}</div>
+    <ul>
+      {
+        MORE_FROM.map((app) => (
+          <li>
+            <a href={app.href} target="_blank" rel="noopener">
+              {app.name}{' '}
+              <span class="visually-hidden">(opens in a new tab)</span>
+            </a>
+            <span class="sf-line">: {app.line}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  <div class="sf-legal">
+    <span class="sf-copy">© 2026 Dotpane. Operated by {OPERATOR}.</span>
+    {
+      CLOSED ? (
+        <span>The app closed on {formatDate(new Date(`${CLOSED_ON}T00:00:00Z`))}.</span>
+      ) : (
+        <span>Payments are handled by Paddle, our merchant of record.</span>
+      )
+    }
+  </div>
+</footer>
+
+<style>
+  .sf {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 36px 0 40px;
+    border-top: 3px dotted var(--dot);
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .sf-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 48px;
+  }
+  .sf-brand {
+    flex: 2 1 260px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .sf-brand p {
+    margin: 0;
+    max-width: 300px;
+    color: var(--secondary);
+  }
+  .sf-home {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sf-word {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .sf-col {
+    flex: 1 1 130px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .sf-title {
+    padding-bottom: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .sf-col a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sf-col a:hover {
+    text-decoration: underline;
+  }
+  .sf-more ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .sf-more li {
+    min-width: 0;
+  }
+  .sf-more a {
+    display: inline-block;
+    min-height: 44px;
+    line-height: 44px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sf-more a:hover {
+    text-decoration: underline;
+  }
+  .sf-line {
+    color: var(--secondary);
+  }
+  .sf-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    font-size: 13.5px;
+    color: var(--secondary);
+  }
+  .sf-copy {
+    margin-right: auto;
+  }
+</style>

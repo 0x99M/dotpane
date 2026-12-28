@@ -1,0 +1,32 @@
+{
+  "name": "Bill splitter",
+  "description": "Enter the bill, the tip and how many people: see the tip, the total and what each person pays.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "tip": { "type": "number", "label": "Tip % to start with", "default": 15, "min": 0, "max": 50 }
+  },
+  "network": []
+}

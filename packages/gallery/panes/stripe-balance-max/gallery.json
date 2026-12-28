@@ -1,0 +1,22 @@
+{
+  "order": 18,
+  "plan": "max",
+  "extends": "stripe-balance",
+  "summary": "Balance, net money in per day for up to 30 days, where the fees went, and your payouts.",
+  "tags": ["stripe", "payments", "analytics", "payouts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane makes three Stripe calls with your restricted key as a placeholder: the balance, the latest payouts and the new balance transactions."
+    },
+    {
+      "head": "Add up.",
+      "text": "The first time it reads the last 30 days of balance transactions; after that only the ones newer than the last it saw. Each day's net and fees are kept in the pane's storage."
+    },
+    {
+      "head": "Draw.",
+      "text": "A bar per day shows the net money in after fees and refunds, payouts left out. Below, fees by type and the payouts on their way and paid."
+    }
+  ]
+}

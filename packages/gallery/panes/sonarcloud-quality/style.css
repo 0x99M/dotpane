@@ -1,0 +1,137 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 12px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gate {
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.gate.ok {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.gate.fail {
+  background: #c62828;
+  color: #fff;
+}
+
+.failing {
+  margin: 0;
+  padding: 0 0 0 16px;
+  color: #912018;
+  font-size: 12px;
+}
+
+.failing:empty {
+  display: none;
+}
+
+.measures {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  align-content: start;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.tile .v {
+  font-size: 17px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile .l {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rating {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e4e7eb;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 20px;
+  text-align: center;
+}
+
+.rating.rA {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.rating.rB {
+  background: #e3f7a8;
+  color: #3f5800;
+}
+
+.rating.rC {
+  background: #fff1c2;
+  color: #6b4b00;
+}
+
+.rating.rD {
+  background: #fde2dc;
+  color: #912018;
+}
+
+.rating.rE {
+  background: #c62828;
+  color: #fff;
+}
+
+#note {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}

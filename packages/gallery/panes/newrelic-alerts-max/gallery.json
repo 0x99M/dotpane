@@ -1,0 +1,26 @@
+{
+  "order": 3303,
+  "plan": "max",
+  "extends": "newrelic-alerts",
+  "summary": "New Relic issues you can acknowledge or resolve, entity health, and a chart of your own NRQL query.",
+  "tags": ["new-relic", "monitoring", "alerts", "observability", "nrql", "devops", "on-call"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one NerdGraph call to New Relic's US or EU host fetches open issues, alerting entities and your NRQL query as a time series, with your user key as a placeholder."
+    },
+    {
+      "head": "Chart.",
+      "text": "The NRQL query in settings is drawn over the range you pick, with its latest and highest values. Leave out FACET; the pane adds SINCE and TIMESERIES when missing."
+    },
+    {
+      "head": "Health.",
+      "text": "The Entities tab lists every entity in Critical or Warning first, then the healthy ones, each with its type and whether it still reports data."
+    },
+    {
+      "head": "Act.",
+      "text": "Ack and Resolve on an issue run New Relic's issue mutations after a second click. The user key needs permission to manage issues."
+    }
+  ]
+}

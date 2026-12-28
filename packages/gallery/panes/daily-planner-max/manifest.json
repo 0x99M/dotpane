@@ -1,0 +1,19 @@
+{
+  "name": "Week planner",
+  "description": "Plan a whole week: top three priorities, a timed schedule and notes for each day, with the week at a glance and unfinished priorities carried over to the next day. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "clock": {
+      "type": "select",
+      "label": "Clock",
+      "options": ["24-hour", "12-hour"],
+      "default": "24-hour"
+    },
+    "weekStart": {
+      "type": "select",
+      "label": "Week starts on",
+      "options": ["Monday", "Sunday"],
+      "default": "Monday"
+    }
+  }
+}

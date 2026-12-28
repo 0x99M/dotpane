@@ -1,0 +1,26 @@
+{
+  "order": 419,
+  "plan": "max",
+  "extends": "vercel-deployments",
+  "summary": "Each Vercel project's production and preview state, build times and failed deployments.",
+  "tags": ["vercel", "devops", "deploys", "ci", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Vercel's REST API for the 50 newest deployments of your account or team, with your token as a placeholder."
+    },
+    {
+      "head": "Projects.",
+      "text": "Each project gets a card with the state of its latest production and preview deployments, and how many recent ones failed."
+    },
+    {
+      "head": "Build times.",
+      "text": "A bar per finished build shows how long it took, oldest to newest, with failed builds in red and a dashed line at the median."
+    },
+    {
+      "head": "Deployments.",
+      "text": "The list shows every deployment with its URL to copy; failed ones are highlighted with Vercel's error message. Errors only hides the rest."
+    }
+  ]
+}

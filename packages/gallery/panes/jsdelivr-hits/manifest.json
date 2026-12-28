@@ -1,0 +1,25 @@
+{
+  "name": "jsDelivr hits",
+  "description": "How many times the jsDelivr CDN served an npm package or a GitHub repository in the last week, month or year, with the change on the period before, its rank and a daily sparkline. From jsDelivr's free public stats API; no key needed.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "package": {
+      "type": "string",
+      "label": "npm package, or owner/repo for GitHub",
+      "default": "jquery"
+    },
+    "source": {
+      "type": "select",
+      "label": "Where the files come from",
+      "options": ["npm", "GitHub"],
+      "default": "npm"
+    },
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["Last week", "Last month", "Last year"],
+      "default": "Last month"
+    }
+  },
+  "network": ["data.jsdelivr.com"]
+}

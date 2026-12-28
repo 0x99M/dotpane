@@ -1,0 +1,155 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 10px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+#new {
+  min-height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+  font-weight: 800;
+}
+
+#new:hover {
+  background: color-mix(in srgb, var(--dash-text, #1a1c1f) 93%, var(--dash-surface, #fff));
+}
+
+button:focus-visible {
+  outline: 2px solid var(--dash-accent, #2456d3);
+  outline-offset: 1px;
+}
+
+.wrap {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.board {
+  width: min(100cqw, 100cqh);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(9, 1fr);
+  gap: 2px;
+  container-type: inline-size;
+}
+
+.cell {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 22%;
+  background: #e3f7a8;
+  box-shadow: inset 0 -2px 0 rgba(26, 28, 31, 0.16);
+  font-size: max(9px, 6.4cqw);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.cell.hid:hover {
+  background: #c9f24d;
+}
+
+.cell.open {
+  background: var(--dash-bg, #f1f3f5);
+  box-shadow: none;
+  cursor: default;
+}
+
+.cell:focus-visible {
+  outline: 2px solid #1a1c1f;
+  outline-offset: -1px;
+}
+
+.n1 {
+  color: #2456d3;
+}
+
+.n2 {
+  color: #3f5800;
+}
+
+.n3 {
+  color: #b3261e;
+}
+
+.n4 {
+  color: #5b3aa8;
+}
+
+.n5 {
+  color: #8a4b00;
+}
+
+.n6 {
+  color: #00716b;
+}
+
+.n7,
+.n8 {
+  color: #1a1c1f;
+}
+
+.cell.mine::after {
+  content: '';
+  display: block;
+  width: 44%;
+  aspect-ratio: 1;
+  margin: auto;
+  border-radius: 50%;
+  background: var(--dash-text, #1a1c1f);
+  box-shadow: 0 0 0 2px #c9f24d;
+}
+
+.cell.boom {
+  background: #b3261e;
+}
+
+.board.won .cell.hid {
+  background: #c9f24d;
+}
+
+.record {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  text-align: center;
+}

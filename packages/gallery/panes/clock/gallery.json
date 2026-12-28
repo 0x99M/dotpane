@@ -1,0 +1,20 @@
+{
+  "order": 9,
+  "summary": "The current time, redrawn every second.",
+  "tags": ["productivity", "time"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Format.",
+      "text": "The pane reads the time with Intl.DateTimeFormat, in the time zone from its props, or in yours when that is empty."
+    },
+    {
+      "head": "Draw.",
+      "text": "It turns the hours, minutes and seconds into rotations of three SVG lines and writes the time below them."
+    },
+    {
+      "head": "Tick.",
+      "text": "A setTimeout waits for the start of the next second, because dash.refresh runs at most every 15 seconds."
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+{
+  "responses": [
+    {
+      "match": ["api.openchargemap.io/v3/poi/", "maxresults=10"],
+      "json": [
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.com/charge",
+            "IsPrivateIndividual": false,
+            "ID": 3296,
+            "Title": "Example Charge Network",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": true,
+            "IsMembershipRequired": false,
+            "IsAccessKeyRequired": false,
+            "ID": 5,
+            "Title": "Public - Pay At Location"
+          },
+          "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": true,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210000,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210000",
+          "DataProviderID": 1,
+          "OperatorID": 3296,
+          "UsageTypeID": 5,
+          "AddressInfo": {
+            "ID": 220000,
+            "Title": "Trafalgar Square Car Park",
+            "AddressLine1": "Spring Gardens",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "WC2N 5DN",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.5094,
+            "Longitude": -0.1308,
+            "Distance": 0.3046,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300000,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 22,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 4
+            },
+            {
+              "ID": 300001,
+              "ConnectionTypeID": 33,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-3 Configuration FF",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 33,
+                "Title": "CCS (Type 2)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 3,
+              "Level": {
+                "ID": 3,
+                "Title": "Level 3:  High (Over 40kW)",
+                "Comments": "40KW and Higher",
+                "IsFastChargeCapable": true
+              },
+              "PowerKW": 50,
+              "CurrentTypeID": 30,
+              "CurrentType": {
+                "Description": "Direct Current",
+                "ID": 30,
+                "Title": "DC"
+              },
+              "Quantity": 1
+            }
+          ],
+          "NumberOfPoints": 5,
+          "StatusTypeID": 50,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200,
+          "UsageCost": "\u00a30.79/kWh"
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.org/ev",
+            "IsPrivateIndividual": false,
+            "ID": 3534,
+            "Title": "Example Rapid",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+          },
+          "StatusType": {
+            "IsOperational": false,
+            "IsUserSelectable": true,
+            "ID": 100,
+            "Title": "Not Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": false,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210003,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210003",
+          "DataProviderID": 1,
+          "OperatorID": 3534,
+          "UsageTypeID": 4,
+          "AddressInfo": {
+            "ID": 220003,
+            "Title": "Soho Street Charger",
+            "AddressLine1": "Greek Street",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "W1D 4DQ",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.5134,
+            "Longitude": -0.1348,
+            "Distance": 0.8254,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300030,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 100,
+              "StatusType": {
+                "IsOperational": false,
+                "IsUserSelectable": true,
+                "ID": 100,
+                "Title": "Not Operational"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 7,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 2
+            }
+          ],
+          "NumberOfPoints": 2,
+          "StatusTypeID": 100,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.org/ev",
+            "IsPrivateIndividual": false,
+            "ID": 3534,
+            "Title": "Example Rapid",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+          },
+          "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": true,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210001,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210001",
+          "DataProviderID": 1,
+          "OperatorID": 3534,
+          "UsageTypeID": 4,
+          "AddressInfo": {
+            "ID": 220001,
+            "Title": "Covent Garden Garage",
+            "AddressLine1": "Parker Street",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "WC2B 5PW",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.5144,
+            "Longitude": -0.1238,
+            "Distance": 0.8271,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300010,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 7,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 6
+            }
+          ],
+          "NumberOfPoints": 6,
+          "StatusTypeID": 50,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.com/charge",
+            "IsPrivateIndividual": false,
+            "ID": 3296,
+            "Title": "Example Charge Network",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": false,
+            "IsMembershipRequired": true,
+            "IsAccessKeyRequired": true,
+            "ID": 4,
+            "Title": "Public - Membership Required"
+          },
+          "StatusType": {
+            "IsUserSelectable": true,
+            "ID": 0,
+            "Title": "Unknown"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": false,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210004,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210004",
+          "DataProviderID": 1,
+          "OperatorID": 3296,
+          "UsageTypeID": 4,
+          "AddressInfo": {
+            "ID": 220004,
+            "Title": "South Bank Hotel",
+            "AddressLine1": "Belvedere Road",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "SE1 7GP",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.5034,
+            "Longitude": -0.1158,
+            "Distance": 0.9432,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300040,
+              "ConnectionTypeID": 30,
+              "ConnectionType": {
+                "FormalName": "Tesla Connector",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 30,
+                "Title": "Tesla (Model S/X)"
+              },
+              "StatusTypeID": 0,
+              "StatusType": {
+                "IsUserSelectable": true,
+                "ID": 0,
+                "Title": "Unknown"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 11,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 2
+            },
+            {
+              "ID": 300041,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 0,
+              "StatusType": {
+                "IsUserSelectable": true,
+                "ID": 0,
+                "Title": "Unknown"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 22,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 2
+            }
+          ],
+          "NumberOfPoints": 4,
+          "StatusTypeID": 0,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200,
+          "UsageCost": "Free for guests"
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.com/charge",
+            "IsPrivateIndividual": false,
+            "ID": 3296,
+            "Title": "Example Charge Network",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": true,
+            "IsMembershipRequired": false,
+            "IsAccessKeyRequired": false,
+            "ID": 5,
+            "Title": "Public - Pay At Location"
+          },
+          "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": true,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210002,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210002",
+          "DataProviderID": 1,
+          "OperatorID": 3296,
+          "UsageTypeID": 5,
+          "AddressInfo": {
+            "ID": 220002,
+            "Title": "Westminster Rapid Hub",
+            "AddressLine1": "Horseferry Road",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "SW1P 2AF",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.4964,
+            "Longitude": -0.1318,
+            "Distance": 1.2555,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300020,
+              "ConnectionTypeID": 33,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-3 Configuration FF",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 33,
+                "Title": "CCS (Type 2)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 3,
+              "Level": {
+                "ID": 3,
+                "Title": "Level 3:  High (Over 40kW)",
+                "Comments": "40KW and Higher",
+                "IsFastChargeCapable": true
+              },
+              "PowerKW": 150,
+              "CurrentTypeID": 30,
+              "CurrentType": {
+                "Description": "Direct Current",
+                "ID": 30,
+                "Title": "DC"
+              },
+              "Quantity": 4
+            },
+            {
+              "ID": 300021,
+              "ConnectionTypeID": 2,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-3 Configuration AA",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 2,
+                "Title": "CHAdeMO"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 3,
+              "Level": {
+                "ID": 3,
+                "Title": "Level 3:  High (Over 40kW)",
+                "Comments": "40KW and Higher",
+                "IsFastChargeCapable": true
+              },
+              "PowerKW": 50,
+              "CurrentTypeID": 30,
+              "CurrentType": {
+                "Description": "Direct Current",
+                "ID": 30,
+                "Title": "DC"
+              },
+              "Quantity": 1
+            }
+          ],
+          "NumberOfPoints": 5,
+          "StatusTypeID": 50,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200,
+          "UsageCost": "\u00a30.85/kWh"
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.com/charge",
+            "IsPrivateIndividual": false,
+            "ID": 3296,
+            "Title": "Example Charge Network",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": true,
+            "IsMembershipRequired": false,
+            "IsAccessKeyRequired": false,
+            "ID": 5,
+            "Title": "Public - Pay At Location"
+          },
+          "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": true,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210006,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210006",
+          "DataProviderID": 1,
+          "OperatorID": 3296,
+          "UsageTypeID": 5,
+          "AddressInfo": {
+            "ID": 220006,
+            "Title": "Holborn Library",
+            "AddressLine1": "Theobalds Road",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "WC1X 8PA",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.5194,
+            "Longitude": -0.1388,
+            "Distance": 1.538,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300060,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 7,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 2
+            }
+          ],
+          "NumberOfPoints": 2,
+          "StatusTypeID": 50,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200,
+          "UsageCost": "\u00a30.45/kWh"
+        },
+        {
+          "DataProvider": {
+            "WebsiteURL": "http://openchargemap.org",
+            "Comments": "",
+            "DataProviderStatusType": {
+              "IsProviderEnabled": true,
+              "ID": 1,
+              "Title": "Manual Data Entry"
+            },
+            "IsRestrictedEdit": false,
+            "IsOpenDataLicensed": true,
+            "IsApprovedImport": true,
+            "License": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "ID": 1,
+            "Title": "Open Charge Map Contributors"
+          },
+          "OperatorInfo": {
+            "WebsiteURL": "https://example.org/ev",
+            "IsPrivateIndividual": false,
+            "ID": 3534,
+            "Title": "Example Rapid",
+            "IsRestrictedEdit": false
+          },
+          "UsageType": {
+            "IsPayAtLocation": true,
+            "IsMembershipRequired": false,
+            "IsAccessKeyRequired": false,
+            "ID": 5,
+            "Title": "Public - Pay At Location"
+          },
+          "StatusType": {
+            "IsOperational": true,
+            "IsUserSelectable": true,
+            "ID": 50,
+            "Title": "Operational"
+          },
+          "SubmissionStatus": {
+            "IsLive": true,
+            "ID": 200,
+            "Title": "Submission Published"
+          },
+          "IsRecentlyVerified": true,
+          "DateLastVerified": "__AGO_12d__",
+          "ID": 210005,
+          "UUID": "4F2A1C3E-0000-4000-8000-000000210005",
+          "DataProviderID": 1,
+          "OperatorID": 3534,
+          "UsageTypeID": 5,
+          "AddressInfo": {
+            "ID": 220005,
+            "Title": "Victoria Coach Station",
+            "AddressLine1": "Buckingham Palace Road",
+            "Town": "London",
+            "StateOrProvince": "Greater London",
+            "Postcode": "SW1W 9TP",
+            "CountryID": 1,
+            "Country": {
+              "ID": 1,
+              "ISOCode": "GB",
+              "ContinentCode": "EU",
+              "Title": "United Kingdom"
+            },
+            "Latitude": 51.4944,
+            "Longitude": -0.1468,
+            "Distance": 1.9564,
+            "DistanceUnit": 1
+          },
+          "Connections": [
+            {
+              "ID": 300050,
+              "ConnectionTypeID": 33,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-3 Configuration FF",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 33,
+                "Title": "CCS (Type 2)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 3,
+              "Level": {
+                "ID": 3,
+                "Title": "Level 3:  High (Over 40kW)",
+                "Comments": "40KW and Higher",
+                "IsFastChargeCapable": true
+              },
+              "PowerKW": 120,
+              "CurrentTypeID": 30,
+              "CurrentType": {
+                "Description": "Direct Current",
+                "ID": 30,
+                "Title": "DC"
+              },
+              "Quantity": 2
+            },
+            {
+              "ID": 300051,
+              "ConnectionTypeID": 25,
+              "ConnectionType": {
+                "FormalName": "IEC 62196-2 Type 2",
+                "IsDiscontinued": false,
+                "IsObsolete": false,
+                "ID": 25,
+                "Title": "Type 2 (Socket Only)"
+              },
+              "StatusTypeID": 50,
+              "StatusType": {
+                "IsOperational": true,
+                "IsUserSelectable": true,
+                "ID": 50,
+                "Title": "Operational"
+              },
+              "LevelID": 2,
+              "Level": {
+                "ID": 2,
+                "Title": "Level 2 : Medium (Over 2kW)",
+                "Comments": "Over 2 kW, usually non-domestic socket type",
+                "IsFastChargeCapable": false
+              },
+              "PowerKW": 22,
+              "CurrentTypeID": 20,
+              "CurrentType": {
+                "Description": "Alternating Current - Three Phase",
+                "ID": 20,
+                "Title": "AC (Three-Phase)"
+              },
+              "Quantity": 2
+            }
+          ],
+          "NumberOfPoints": 4,
+          "StatusTypeID": 50,
+          "DateLastStatusUpdate": "__AGO_3d__",
+          "DataQualityLevel": 1,
+          "DateCreated": "__AGO_400d__",
+          "SubmissionStatusTypeID": 200,
+          "UsageCost": "\u00a30.75/kWh"
+        }
+      ]
+    }
+  ]
+}

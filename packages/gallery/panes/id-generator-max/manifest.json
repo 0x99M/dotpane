@@ -1,0 +1,21 @@
+{
+  "name": "ID factory",
+  "description": "Make up to 1,000 IDs at once: UUID v4 and v7, ULID, Nano ID with any alphabet, hex or Base62 tokens. Format them (case, hyphens, braces, URN) and wrap them as lines, CSV, a JSON array or an SQL IN list, then copy all. See the odds of a repeat, and inspect any ID to read its version and the time inside it. Settings are kept in pane storage; IDs are never saved or sent.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "kind": {
+      "type": "select",
+      "label": "Kind of ID",
+      "options": ["UUID v4", "UUID v7", "ULID", "Nano ID", "Hex token", "Base62 token"],
+      "default": "UUID v7"
+    },
+    "count": {
+      "type": "number",
+      "label": "How many",
+      "min": 1,
+      "max": 1000,
+      "default": 10
+    }
+  },
+  "network": []
+}

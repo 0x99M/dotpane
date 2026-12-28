@@ -1,0 +1,11 @@
+---
+// Renders its content with every <pre> and <table> focusable (src/lib/focusable-blocks.ts), and in
+// coming-soon mode without links to unpublished pages (SITE-08).
+import { unlinkUnpublished } from '../lib/content.ts';
+import { focusableBlocks } from '../lib/focusable-blocks.ts';
+import { MODE } from '../lib/site.ts';
+
+const html = unlinkUnpublished(focusableBlocks(await Astro.slots.render('default')), MODE);
+---
+
+<Fragment set:html={html} />

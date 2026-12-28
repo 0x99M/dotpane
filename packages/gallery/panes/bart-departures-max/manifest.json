@@ -1,0 +1,28 @@
+{
+  "name": "BART board",
+  "description": "Real-time BART departures from up to six stations side by side, with a line filter, the current service advisories and the elevators that are out of service. Uses your free BART API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "Station codes or names (up to 6, such as EMBR or Rockridge)",
+      "default": ["EMBR", "MONT", "12TH"]
+    },
+    "perStation": {
+      "type": "number",
+      "label": "Destinations per station",
+      "default": 4,
+      "min": 1,
+      "max": 10
+    }
+  },
+  "secrets": {
+    "BART_KEY": {
+      "label": "BART API key (free at api.bart.gov)",
+      "hosts": ["api.bart.gov"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.bart.gov"]
+}

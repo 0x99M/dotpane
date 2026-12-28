@@ -1,0 +1,22 @@
+{
+  "order": 4405,
+  "plan": "max",
+  "extends": "wildfires",
+  "summary": "A week of NASA FIRMS fire detections on a map around a place, a bar per day and the fires grouped by place.",
+  "tags": ["wildfires", "nasa", "satellite", "earth", "fire", "map"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks NASA FIRMS for seven days of hotspots in a box around your place, in two calls (FIRMS gives at most five days per call), with your map key as a placeholder."
+    },
+    {
+      "head": "Map.",
+      "text": "Every detection within your radius becomes a dot around the centre: red for the last day, orange for up to three days, pale for older. Bigger dots burn with more radiative power."
+    },
+    {
+      "head": "Group.",
+      "text": "Detections within 3 km of each other are grouped into one fire, listed nearest first with its size, peak power and when it was last seen. Click a day's bar to see only that day."
+    }
+  ]
+}

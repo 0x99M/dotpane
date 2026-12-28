@@ -1,0 +1,22 @@
+{
+  "order": 3407,
+  "plan": "max",
+  "extends": "turso-databases",
+  "summary": "Turso usage against your plan's quotas, rows read per database, and each database's top queries.",
+  "tags": ["turso", "sqlite", "databases", "usage", "cloud", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane reads your organization's databases and usage, and the top queries of the database you pick. The plan, its quotas and the groups are read once an hour."
+    },
+    {
+      "head": "Measure.",
+      "text": "Meters show rows read, rows written, storage and databases against the plan's quotas; a meter turns red from 90%. Bars rank databases by rows read, the picked one in lime."
+    },
+    {
+      "head": "Dig in.",
+      "text": "Pick a database for its rows, storage and bytes synced, its group's locations and version, and its top queries with the rows each one read and wrote."
+    }
+  ]
+}

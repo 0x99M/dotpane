@@ -1,0 +1,22 @@
+{
+  "order": 4413,
+  "plan": "max",
+  "extends": "pollen",
+  "summary": "Five days of pollen by type and by plant from Google's Pollen API, with a photo and facts for each plant.",
+  "tags": ["pollen", "allergy", "weather", "google", "earth", "plants"],
+  "refresh": "Every 3 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 3 hours the pane asks the Google Maps Platform Pollen API for five days at the coordinates in settings, with plant descriptions, using your API key as a placeholder. One call a time; Google bills the key's project."
+    },
+    {
+      "head": "Grid.",
+      "text": "Rows are grass, tree and weed pollen and then each plant; columns are the days. Each cell holds the Universal Pollen Index from 0 to 5 in Google's colour. A dash means no index, usually out of season."
+    },
+    {
+      "head": "Plants.",
+      "text": "Click a plant to see Google's photo of it, its family, its season and how to recognise it."
+    }
+  ]
+}

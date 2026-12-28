@@ -1,0 +1,474 @@
+{
+  "responses": [
+    {
+      "match": ["api.stripe.com/v1/subscriptions", "status=active"],
+      "json": {
+        "object": "list",
+        "data": [
+          {
+            "id": "sub_example000001",
+            "object": "subscription",
+            "billing_cycle_anchor": 1786000000,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": 1786000000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000001",
+                  "object": "subscription_item",
+                  "created": 1786000000,
+                  "price": {
+                    "id": "price_examplemonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "livemode": false,
+                    "product": "prod_example00001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 1900,
+                    "unit_amount_decimal": "1900"
+                  },
+                  "quantity": 1,
+                  "subscription": "sub_example000001"
+                }
+              ],
+              "has_more": false,
+              "url": "/v1/subscription_items?subscription=sub_example000001"
+            },
+            "livemode": false,
+            "status": "active"
+          },
+          {
+            "id": "sub_example000002",
+            "object": "subscription",
+            "billing_cycle_anchor": 1780000000,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": 1780000000,
+            "currency": "usd",
+            "customer": "cus_example0000002",
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000002",
+                  "object": "subscription_item",
+                  "created": 1780000000,
+                  "price": {
+                    "id": "price_exampleyear",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "livemode": false,
+                    "product": "prod_example00001",
+                    "recurring": {
+                      "interval": "year",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 19000,
+                    "unit_amount_decimal": "19000"
+                  },
+                  "quantity": 1,
+                  "subscription": "sub_example000002"
+                }
+              ],
+              "has_more": false,
+              "url": "/v1/subscription_items?subscription=sub_example000002"
+            },
+            "livemode": false,
+            "status": "active"
+          },
+          {
+            "id": "sub_example000003",
+            "object": "subscription",
+            "billing_cycle_anchor": 1789000000,
+            "cancel_at_period_end": false,
+            "canceled_at": null,
+            "collection_method": "charge_automatically",
+            "created": 1789000000,
+            "currency": "usd",
+            "customer": "cus_example0000003",
+            "ended_at": null,
+            "items": {
+              "object": "list",
+              "data": [
+                {
+                  "id": "si_example000003",
+                  "object": "subscription_item",
+                  "created": 1789000000,
+                  "price": {
+                    "id": "price_examplemonth",
+                    "object": "price",
+                    "active": true,
+                    "billing_scheme": "per_unit",
+                    "currency": "usd",
+                    "livemode": false,
+                    "product": "prod_example00001",
+                    "recurring": {
+                      "interval": "month",
+                      "interval_count": 1,
+                      "usage_type": "licensed"
+                    },
+                    "type": "recurring",
+                    "unit_amount": 900,
+                    "unit_amount_decimal": "900"
+                  },
+                  "quantity": 3,
+                  "subscription": "sub_example000003"
+                }
+              ],
+              "has_more": false,
+              "url": "/v1/subscription_items?subscription=sub_example000003"
+            },
+            "livemode": false,
+            "status": "active"
+          }
+        ],
+        "has_more": false,
+        "url": "/v1/subscriptions"
+      }
+    },
+    {
+      "match": ["api.stripe.com/v1/events"],
+      "json": {
+        "object": "list",
+        "data": [
+          {
+            "id": "evt_example0000000000000001",
+            "object": "event",
+            "api_version": "2025-10-29.clover",
+            "created": 1789100000,
+            "data": {
+              "object": {
+                "id": "sub_example000004",
+                "object": "subscription",
+                "billing_cycle_anchor": 1770000000,
+                "cancel_at_period_end": false,
+                "canceled_at": 1789100000,
+                "collection_method": "charge_automatically",
+                "created": 1770000000,
+                "currency": "usd",
+                "customer": "cus_example0000004",
+                "ended_at": 1789100000,
+                "items": {
+                  "object": "list",
+                  "data": [
+                    {
+                      "id": "si_example000004",
+                      "object": "subscription_item",
+                      "created": 1770000000,
+                      "price": {
+                        "id": "price_examplemonth",
+                        "object": "price",
+                        "active": true,
+                        "billing_scheme": "per_unit",
+                        "currency": "usd",
+                        "livemode": false,
+                        "product": "prod_example00001",
+                        "recurring": {
+                          "interval": "month",
+                          "interval_count": 1,
+                          "usage_type": "licensed"
+                        },
+                        "type": "recurring",
+                        "unit_amount": 1900,
+                        "unit_amount_decimal": "1900"
+                      },
+                      "quantity": 1,
+                      "subscription": "sub_example000004"
+                    }
+                  ],
+                  "has_more": false,
+                  "url": "/v1/subscription_items?subscription=sub_example000004"
+                },
+                "livemode": false,
+                "status": "canceled"
+              }
+            },
+            "livemode": false,
+            "pending_webhooks": 0,
+            "request": {
+              "id": null,
+              "idempotency_key": null
+            },
+            "type": "customer.subscription.deleted"
+          },
+          {
+            "id": "evt_example0000000000000002",
+            "object": "event",
+            "api_version": "2025-10-29.clover",
+            "created": 1789000000,
+            "data": {
+              "object": {
+                "id": "sub_example000003",
+                "object": "subscription",
+                "billing_cycle_anchor": 1789000000,
+                "cancel_at_period_end": false,
+                "canceled_at": null,
+                "collection_method": "charge_automatically",
+                "created": 1789000000,
+                "currency": "usd",
+                "customer": "cus_example0000003",
+                "ended_at": null,
+                "items": {
+                  "object": "list",
+                  "data": [
+                    {
+                      "id": "si_example000003",
+                      "object": "subscription_item",
+                      "created": 1789000000,
+                      "price": {
+                        "id": "price_examplemonth",
+                        "object": "price",
+                        "active": true,
+                        "billing_scheme": "per_unit",
+                        "currency": "usd",
+                        "livemode": false,
+                        "product": "prod_example00001",
+                        "recurring": {
+                          "interval": "month",
+                          "interval_count": 1,
+                          "usage_type": "licensed"
+                        },
+                        "type": "recurring",
+                        "unit_amount": 900,
+                        "unit_amount_decimal": "900"
+                      },
+                      "quantity": 3,
+                      "subscription": "sub_example000003"
+                    }
+                  ],
+                  "has_more": false,
+                  "url": "/v1/subscription_items?subscription=sub_example000003"
+                },
+                "livemode": false,
+                "status": "active"
+              }
+            },
+            "livemode": false,
+            "pending_webhooks": 0,
+            "request": {
+              "id": "req_example0001",
+              "idempotency_key": null
+            },
+            "type": "customer.subscription.created"
+          }
+        ],
+        "has_more": false,
+        "url": "/v1/events"
+      }
+    },
+    {
+      "match": ["api.stripe.com/v1/charges"],
+      "json": {
+        "object": "list",
+        "data": [
+          {
+            "id": "ch_example0000000000000001",
+            "object": "charge",
+            "amount": 1900,
+            "amount_captured": 1900,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "maya@example.com",
+              "name": "Maya",
+              "phone": null
+            },
+            "captured": true,
+            "created": 1789100000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000002",
+            "object": "charge",
+            "amount": 2700,
+            "amount_captured": 2700,
+            "amount_refunded": 900,
+            "billing_details": {
+              "email": "ben@example.com",
+              "name": "Ben",
+              "phone": null
+            },
+            "captured": true,
+            "created": 1788000000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000003",
+            "object": "charge",
+            "amount": 19000,
+            "amount_captured": 19000,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "cleo@example.com",
+              "name": "Cleo",
+              "phone": null
+            },
+            "captured": true,
+            "created": 1784000000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000004",
+            "object": "charge",
+            "amount": 1900,
+            "amount_captured": 1900,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "dev@example.com",
+              "name": "Dev",
+              "phone": null
+            },
+            "captured": true,
+            "created": 1781000000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000005",
+            "object": "charge",
+            "amount": 1900,
+            "amount_captured": 0,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "sam@example.com",
+              "name": "Sam",
+              "phone": null
+            },
+            "captured": false,
+            "created": 1789050000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": "card_declined",
+            "failure_message": "Your card has insufficient funds.",
+            "livemode": false,
+            "outcome": {
+              "network_status": "declined_by_network",
+              "reason": "insufficient_funds",
+              "risk_level": "normal",
+              "seller_message": "The bank returned the decline code `insufficient_funds`.",
+              "type": "issuer_declined"
+            },
+            "paid": false,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "refunded": false,
+            "status": "failed"
+          }
+        ],
+        "has_more": false,
+        "url": "/v1/charges"
+      }
+    }
+  ]
+}

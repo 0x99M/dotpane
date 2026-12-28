@@ -1,0 +1,14 @@
+{
+  "name": "Shortcut sprint",
+  "description": "Your Shortcut stories with a state menu on each, and the running iteration: points and stories done against the time gone, whether you are on pace, and the iteration after it.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "SHORTCUT_TOKEN": {
+      "label": "Shortcut API token (Settings, Your account, API tokens)",
+      "hosts": ["api.app.shortcut.com"],
+      "required": true
+    }
+  },
+  "network": ["api.app.shortcut.com"]
+}

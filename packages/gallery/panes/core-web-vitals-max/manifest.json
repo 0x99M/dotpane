@@ -1,0 +1,32 @@
+{
+  "name": "Web Vitals history",
+  "description": "Core Web Vitals of a site or page for phones and desktops side by side, and up to 40 weeks of history for each metric (LCP, INP, CLS, FCP and TTFB) charted against Google's good and poor thresholds, with the share of good visits. From the Chrome UX Report API and History API with your own free Google API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "target": {
+      "type": "string",
+      "label": "Site or page address (https://…)",
+      "default": "https://web.dev"
+    },
+    "scope": {
+      "type": "select",
+      "label": "Measure",
+      "options": ["Whole site", "This page only"],
+      "default": "Whole site"
+    },
+    "history": {
+      "type": "select",
+      "label": "History for",
+      "options": ["Phones", "Desktops", "All devices"],
+      "default": "Phones"
+    }
+  },
+  "secrets": {
+    "CRUX_API_KEY": {
+      "label": "Google API key with the Chrome UX Report API enabled",
+      "hosts": ["chromeuxreport.googleapis.com"],
+      "required": true
+    }
+  },
+  "network": ["chromeuxreport.googleapis.com"]
+}

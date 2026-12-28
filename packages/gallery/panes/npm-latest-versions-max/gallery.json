@@ -1,0 +1,22 @@
+{
+  "order": 1219,
+  "plan": "max",
+  "extends": "npm-latest-versions",
+  "summary": "npm packages with release history, deprecation notes, dist-tags and weekly downloads.",
+  "tags": ["npm", "javascript", "dependencies", "releases", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "List.",
+      "text": "Every hour the pane asks npm's public registry for the latest version, publish date and weekly downloads of each package. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "History.",
+      "text": "For the package you pick, deps.dev (Google's open source insights) gives every version with its publish date and any deprecation note; npm gives its dist-tags and a year of daily downloads."
+    },
+    {
+      "head": "Read it.",
+      "text": "Bars count releases per month over two years, split into stable and prerelease. The line is weekly downloads. The latest releases are listed with deprecated ones marked and their reason."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Postmark delivery",
+  "description": "Your Postmark server's outbound email for the last 7 or 30 days: emails sent, bounce rate, spam complaint rate and open rate.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "props": {
+    "days": {
+      "type": "select",
+      "label": "Period",
+      "options": ["7 days", "30 days"],
+      "default": "30 days"
+    }
+  },
+  "secrets": {
+    "POSTMARK_TOKEN": {
+      "label": "Postmark server API token",
+      "hosts": ["api.postmarkapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api.postmarkapp.com"]
+}

@@ -1,0 +1,52 @@
+<div class="pane">
+  <div class="cards">
+    <div><span>Most a year</span><b id="best-pay" data-dash-private></b></div>
+    <div class="good">
+      <span>Most per hour of your time</span><b id="best-hour" data-dash-private></b>
+    </div>
+    <div><span>Least time commuting</span><b id="best-commute" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="offers">Offers</button>
+    <button type="button" role="tab" data-tab="chart">Pay mix</button>
+    <button type="button" role="tab" data-tab="convert">Convert</button>
+  </div>
+  <section id="panel-offers" class="panel">
+    <div class="scroll">
+      <table class="grid">
+        <thead id="names" data-dash-private></thead>
+        <tbody id="results" data-dash-private class="results"></tbody>
+        <tbody id="inputs" data-dash-private></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="panel-chart" class="panel" hidden>
+    <ul id="mix" data-dash-private class="mix" aria-label="What each offer pays in a year"></ul>
+    <p class="legend">
+      <span><i class="key"></i>Base</span>
+      <span><i class="key lime"></i>Bonus</span>
+      <span><i class="key pale"></i>Equity</span>
+      <span><i class="key grey"></i>Match and benefits</span>
+    </p>
+    <p class="muted">Commuting costs are taken off the total in the Offers table.</p>
+  </section>
+  <section id="panel-convert" class="panel" hidden>
+    <div class="fields">
+      <label>Pay <input id="c-amount" data-dash-private type="text" inputmode="decimal" /></label>
+      <label
+        >Per
+        <select id="c-per">
+          <option value="hour">Hour</option>
+          <option value="day">Day</option>
+          <option value="week">Week</option>
+          <option value="month">Month</option>
+          <option value="year">Year</option>
+        </select>
+      </label>
+      <label>Hours a week <input id="c-hours" type="number" min="1" max="100" step="0.5" /></label>
+      <label>Paid weeks <input id="c-weeks" type="number" min="1" max="53" step="1" /></label>
+    </div>
+    <ul id="c-out" data-dash-private class="convert" aria-label="Pay for each period"></ul>
+  </section>
+  <p class="muted">All amounts are before tax.</p>
+</div>

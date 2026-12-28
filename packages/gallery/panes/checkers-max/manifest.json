@@ -1,0 +1,38 @@
+{
+  "name": "Checkers club",
+  "description": "Checkers against a computer with four levels, or two players on one screen. Choose required or optional captures and short or flying kings, take moves back, ask for a hint, follow the numbered move list and keep a record per level.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "mode": {
+      "type": "select",
+      "label": "Who plays",
+      "options": ["Against the computer", "Two players"],
+      "default": "Against the computer"
+    },
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "captures": {
+      "type": "select",
+      "label": "Captures",
+      "options": ["Required", "Optional"],
+      "default": "Required"
+    },
+    "kings": {
+      "type": "select",
+      "label": "Kings",
+      "options": ["Short", "Flying"],
+      "default": "Short"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts against the computer",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    }
+  },
+  "network": []
+}

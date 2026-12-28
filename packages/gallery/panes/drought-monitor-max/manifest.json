@@ -1,0 +1,19 @@
+{
+  "name": "Drought history",
+  "description": "Years of the US Drought Monitor for a state: a chart of the area in each drought category week by week, the contiguous US for comparison, the Drought Severity and Coverage Index, and how this week compares with a month, a season and a year ago. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "state": {
+      "type": "string",
+      "label": "US state, as a name or two-letter code",
+      "default": "California"
+    },
+    "years": {
+      "type": "select",
+      "label": "Period to start with",
+      "options": ["1 year", "2 years", "5 years", "10 years"],
+      "default": "5 years"
+    }
+  },
+  "network": ["usdmdataservices.unl.edu"]
+}

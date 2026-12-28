@@ -1,0 +1,43 @@
+<div class="pane">
+  <div class="fields">
+    <label
+      >Income a year <input id="income" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label
+      >Debts a month <input id="debts" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label
+      >Down payment <input id="down" data-dash-private type="text" inputmode="decimal"
+    /></label>
+    <label>Rate % <input id="rate" type="number" min="0" max="30" step="0.05" /></label>
+    <label
+      >Term
+      <select id="years">
+        <option value="10">10 years</option>
+        <option value="15">15 years</option>
+        <option value="20">20 years</option>
+        <option value="25">25 years</option>
+        <option value="30">30 years</option>
+      </select>
+    </label>
+  </div>
+  <div class="hero">
+    <span>A home up to about</span>
+    <b id="price" data-dash-private></b>
+  </div>
+  <dl>
+    <div>
+      <dt>Loan</dt>
+      <dd id="loan" data-dash-private></dd>
+    </div>
+    <div>
+      <dt>Each month</dt>
+      <dd id="monthly" data-dash-private></dd>
+    </div>
+    <div>
+      <dt>Limited by</dt>
+      <dd id="limit"></dd>
+    </div>
+  </dl>
+  <p id="error" class="error" hidden></p>
+</div>

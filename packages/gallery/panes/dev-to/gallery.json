@@ -1,0 +1,21 @@
+{
+  "order": 912,
+  "summary": "The newest DEV (dev.to) articles for a tag, with reading time, reactions and comments.",
+  "note": "DEV’s API terms allow personal use only.",
+  "tags": ["news", "dev-to", "programming", "reading"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the DEV API for articles with the tag in its settings, with your own DEV API key as a placeholder. DEV's terms cover personal use, so the calls are yours."
+    },
+    {
+      "head": "Sort.",
+      "text": "It puts the newest article first and keeps the latest 15."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row links to the article and shows the author, reading time, reactions, comments and how long ago it was published."
+    }
+  ]
+}

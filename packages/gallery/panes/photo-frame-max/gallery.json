@@ -1,0 +1,22 @@
+{
+  "order": 1119,
+  "plan": "max",
+  "extends": "photo-frame",
+  "summary": "A slideshow with captions and dates, albums by time of day, shuffle and Ken Burns.",
+  "tags": ["photos", "images", "slideshow", "album", "fun"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Caption.",
+      "text": "Each line in the settings is a https link, then optionally | a caption | a date. The caption and the date are shown over the picture."
+    },
+    {
+      "head": "Schedule.",
+      "text": "Give a separate album for morning, afternoon, evening or night. Each minute the pane checks the clock and switches album when the time of day changes."
+    },
+    {
+      "head": "Move.",
+      "text": "Shuffle mixes the order on every round, and the Ken Burns effect slowly zooms and pans each picture. The browser loads the pictures; no calls go through Dotpane."
+    }
+  ]
+}

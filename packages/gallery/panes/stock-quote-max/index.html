@@ -1,0 +1,47 @@
+<div class="pane">
+  <header>
+    <img id="logo" alt="" hidden />
+    <div class="who">
+      <strong id="name">AAPL</strong>
+      <span id="meta"></span>
+    </div>
+    <div class="quote">
+      <span id="price">–</span>
+      <span id="change"></span>
+    </div>
+  </header>
+  <div class="body">
+    <section class="chart">
+      <div class="bar">
+        <div class="tabs" role="group" aria-label="Chart range">
+          <button type="button" data-range="1M">1M</button>
+          <button type="button" data-range="3M">3M</button>
+          <button type="button" data-range="100 d">100 d</button>
+        </div>
+        <span id="perf"></span>
+      </div>
+      <div class="plot">
+        <svg
+          id="chart"
+          viewBox="0 0 400 160"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Daily closing prices"
+        >
+          <path id="area"></path>
+          <path id="line"></path>
+        </svg>
+        <span id="hi" class="axis"></span>
+        <span id="lo" class="axis"></span>
+      </div>
+      <div class="dates"><span id="from"></span><span id="to"></span></div>
+      <p id="chartNote" class="note"></p>
+    </section>
+    <aside>
+      <dl id="facts"></dl>
+      <h3>News this week</h3>
+      <ul id="news"></ul>
+    </aside>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

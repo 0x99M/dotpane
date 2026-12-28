@@ -1,0 +1,14 @@
+{
+  "name": "Month calendar",
+  "description": "A month calendar with today marked and ISO week numbers.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "weekStart": {
+      "type": "select",
+      "label": "Weeks start on",
+      "options": ["Monday", "Sunday"],
+      "default": "Monday"
+    },
+    "weekNumbers": { "type": "boolean", "label": "Show ISO week numbers", "default": true }
+  }
+}

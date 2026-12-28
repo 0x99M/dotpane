@@ -1,0 +1,495 @@
+---
+// SITE-P17 (docs/design/site/SiteCheckout.dc.html, SiteCheckoutPhone.dc.html). Published in
+// both modes, noindex, without SiteNav and SiteFooter (SITE.md §2).
+//
+// The app sends a signed-in user here as `/checkout?txn=<id>&plan=pro|max|ultra` after creating the
+// Paddle transaction on the server (customer and user id set there), and this page opens that
+// transaction inline. The plan names the order card until Paddle reports the price (OQ-87).
+// Paddle's own links arrive as `?_ptxn=<id>`, which Paddle.js opens by
+// itself. Without either, the page explains where to subscribe. With the PADDLE_* build
+// variables unset (src/lib/paddle.ts) there is no Paddle script at all and the page says
+// payments are not open yet. Paddle.js is the only third-party script on the site (SITE-07);
+// its CSP is widened on this address alone (src/server/static.ts).
+import Logo from '../../components/Logo.astro';
+import Base from '../../layouts/Base.astro';
+import { periodText } from '../../lib/checkout.ts';
+import { PADDLE, PADDLE_SCRIPT } from '../../lib/paddle.ts';
+import { APP_ACCOUNT_URL, PAYMENT_PAGES, SITE_URL } from '../../lib/site.ts';
+
+// Each plan's own limits (LR-26); TC-SITE-028 keeps them equal to packages/shared.
+const items = {
+  pro: [
+    '20 canvases',
+    '100 panes',
+    '50 keys',
+    '100,000 API calls a month',
+    'Refresh as often as every 15 seconds',
+  ],
+  max: [
+    '50 canvases',
+    '300 panes',
+    '100 keys',
+    '300,000 API calls a month',
+    'Refresh as often as every 15 seconds',
+  ],
+  ultra: [
+    '100 canvases',
+    '600 panes',
+    '200 keys',
+    '600,000 API calls a month',
+    'Refresh as often as every 5 seconds',
+  ],
+} as const;
+// Without JavaScript the monthly price shows, as on /pricing.
+const monthly = periodText('monthly');
+---
+
+<Base path="/checkout" title={PAYMENT_PAGES['/checkout'].title} description="" noindex bare gap={36} phoneGap={28}>
+  {PADDLE !== undefined && <script is:inline slot="head" src={PADDLE_SCRIPT} />}
+
+  <header class="top">
+    <a href="/" class="brand">
+      <Logo size={28} />
+      <span>dotpane</span>
+    </a>
+    <a href="/pricing" class="back">Back to pricing</a>
+  </header>
+
+  <main id="main" class="co">
+    <section aria-label="Your order" class="order">
+      <h1 data-plan-title>Dotpane Pro</h1>
+      <div role="group" aria-label="Billing period" class="period" data-period hidden>
+        <button type="button" aria-pressed="true" data-pick="monthly">Monthly</button>
+        <button type="button" aria-pressed="false" data-pick="yearly">Yearly · 2 months free</button>
+      </div>
+      <div aria-live="polite" class="price-block">
+        <div class="price">
+          <span class="amount" data-amount>{monthly.price}</span>
+          <span class="per" data-per>{monthly.per}</span>
+        </div>
+        <span class="note" data-note>{monthly.note}</span>
+      </div>
+      <noscript><p class="note">Or $90 a year, which is $7.50 a month.</p></noscript>
+      <ul class="ticks">
+        {
+          (['pro', 'max', 'ultra'] as const).flatMap((plan) =>
+            items[plan].map((text) => (
+              <li data-plan-item={plan} hidden={plan !== 'pro'}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5" />
+                </svg>
+                <span>{text}</span>
+              </li>
+            )),
+          )
+        }
+        <li data-max-only hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+          <span>The code of Gallery panes, to open and change</span>
+        </li>
+        <li data-ultra-only hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+          <span>Sell your panes on the Marketplace, and keep every sale</span>
+        </li>
+      </ul>
+      <p class="terms">
+        <span data-renews>{monthly.renews}</span> Cancel any time in Settings, under Plan and billing. Refunds for 14 days after
+        a payment.
+      </p>
+    </section>
+
+    <section aria-label="Payment" class="pay">
+      <h2>Payment</h2>
+      {
+        PADDLE !== undefined ? (
+          <div
+            class="slot"
+            data-checkout
+            data-paddle-env={PADDLE.env}
+            data-paddle-token={PADDLE.token}
+            data-price-pro-monthly={PADDLE.prices.pro.monthly}
+            data-price-pro-yearly={PADDLE.prices.pro.yearly}
+            data-price-max-monthly={PADDLE.prices.max.monthly}
+            data-price-max-yearly={PADDLE.prices.max.yearly}
+            data-price-ultra-monthly={PADDLE.prices.ultra.monthly}
+            data-price-ultra-yearly={PADDLE.prices.ultra.yearly}
+            data-success-url={`${SITE_URL}/thank-you`}
+          >
+            <div class="dp-checkout-frame" data-frame />
+            <div class="message" data-message>
+              <strong data-message-title>Subscribe from your account</strong>
+              <span data-message-text>
+                To subscribe, sign in to Dotpane, open Settings, then Plan and billing, and choose a plan there.
+              </span>
+              <a href={APP_ACCOUNT_URL} class="cta" data-message-link>
+                Open Plan and billing
+              </a>
+              <noscript>
+                <span>Paddle’s checkout needs JavaScript. Turn it on and reload this page.</span>
+              </noscript>
+            </div>
+          </div>
+        ) : (
+          <div class="slot">
+            <div class="message">
+              <strong>Payments are not open yet</strong>
+              <span>Dotpane is not taking payments yet, so nothing can be charged here.</span>
+            </div>
+          </div>
+        )
+      }
+      <p class="terms">
+        Payments are handled by Paddle, our merchant of record. By paying you agree to the <a
+          href="/terms">Terms</a
+        >, the <a href="/privacy">Privacy Policy</a> and the <a href="/refund">Refund Policy</a>.
+      </p>
+    </section>
+  </main>
+</Base>
+
+<script>
+  // The period switch, and Paddle's inline checkout when the build has Paddle (SITE.md §5).
+  import {
+    PLAN_TITLES,
+    paddleOpensItself,
+    periodText,
+    planFrom,
+    priceOf,
+    transactionFrom,
+    type Period,
+    type Plan,
+    type Prices,
+  } from '../../lib/checkout.ts';
+
+  interface PaddleEvent {
+    name?: string;
+    data?: { items?: { price_id?: string }[] };
+  }
+  interface PaddleJs {
+    Environment: { set(env: string): void };
+    Initialize(options: Record<string, unknown>): void;
+    Checkout: {
+      open(options: { transactionId: string }): void;
+      updateItems(items: { priceId: string; quantity: number }[]): void;
+    };
+  }
+
+  const group = document.querySelector<HTMLElement>('[data-period]');
+  const amount = document.querySelector<HTMLElement>('[data-amount]');
+  const per = document.querySelector<HTMLElement>('[data-per]');
+  const note = document.querySelector<HTMLElement>('[data-note]');
+  const renews = document.querySelector<HTMLElement>('[data-renews]');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-period] button[data-pick]')];
+  const title = document.querySelector<HTMLElement>('[data-plan-title]');
+  const maxOnly = document.querySelector<HTMLElement>('[data-max-only]');
+  const ultraOnly = document.querySelector<HTMLElement>('[data-ultra-only]');
+  const planItems = [...document.querySelectorAll<HTMLElement>('[data-plan-item]')];
+  let plan: Plan = planFrom(location.search);
+
+  const show = (period: Period): void => {
+    const text = periodText(period, plan);
+    if (title) title.textContent = PLAN_TITLES[plan];
+    // Ultra has everything in Max, so Max's line shows for both.
+    if (maxOnly) maxOnly.hidden = plan === 'pro';
+    if (ultraOnly) ultraOnly.hidden = plan !== 'ultra';
+    for (const li of planItems) li.hidden = li.dataset['planItem'] !== plan;
+    if (amount) amount.textContent = text.price;
+    if (per) per.textContent = text.per;
+    if (note) note.textContent = text.note;
+    if (renews) renews.textContent = text.renews;
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset['pick'] === period));
+  };
+
+  const slot = document.querySelector<HTMLElement>('[data-checkout]');
+  const paddle = (window as unknown as { Paddle?: PaddleJs }).Paddle;
+  let checkoutOpen = false;
+  let prices: Prices = {
+    pro: { monthly: '', yearly: '' },
+    max: { monthly: '', yearly: '' },
+    ultra: { monthly: '', yearly: '' },
+  };
+  // The plan the app named, before Paddle loads (the monthly price, as without JavaScript).
+  show('monthly');
+
+  if (slot && paddle) {
+    const d = slot.dataset;
+    prices = {
+      pro: { monthly: d['priceProMonthly'] ?? '', yearly: d['priceProYearly'] ?? '' },
+      max: { monthly: d['priceMaxMonthly'] ?? '', yearly: d['priceMaxYearly'] ?? '' },
+      ultra: { monthly: d['priceUltraMonthly'] ?? '', yearly: d['priceUltraYearly'] ?? '' },
+    };
+    const frame = slot.querySelector<HTMLElement>('[data-frame]');
+    const message = slot.querySelector<HTMLElement>('[data-message]');
+    const txn = transactionFrom(location.search);
+    const say = (heading: string, body: string, withLink: boolean): void => {
+      const title = slot.querySelector('[data-message-title]');
+      const text = slot.querySelector('[data-message-text]');
+      const link = slot.querySelector<HTMLElement>('[data-message-link]');
+      if (title) title.textContent = heading;
+      if (text) text.textContent = body;
+      if (link) link.hidden = !withLink;
+      if (message) message.hidden = false;
+    };
+    const byPaddle = paddleOpensItself(location.search);
+
+    if (d['paddleEnv'] === 'sandbox') paddle.Environment.set('sandbox');
+    paddle.Initialize({
+      token: d['paddleToken'],
+      checkout: {
+        settings: {
+          displayMode: 'inline',
+          frameTarget: 'dp-checkout-frame',
+          frameInitialHeight: 450,
+          frameStyle: 'width: 100%; min-width: 312px; background-color: transparent; border: none;',
+          successUrl: d['successUrl'],
+          theme: 'light',
+          // LR-17: the email can't be changed in the form; Paddle would make a new customer for it.
+          allowLogout: false,
+          locale: 'en',
+        },
+      },
+      eventCallback: (event: PaddleEvent) => {
+        if (event.name === 'checkout.error') {
+          say('The checkout could not load', 'Go back to Settings, Plan and billing, and choose the plan again.', true);
+          return;
+        }
+        if (event.name !== 'checkout.loaded' && event.name !== 'checkout.updated') return;
+        checkoutOpen = true;
+        // Paddle drew the frame inside this page: the explanation goes.
+        if (message && frame && frame.childElementCount > 0) message.hidden = true;
+        const found = priceOf(event.data?.items?.[0]?.price_id, prices);
+        if (found) {
+          plan = found.plan;
+          show(found.period);
+        }
+      },
+    });
+
+    if (txn !== undefined && !byPaddle) {
+      // Paddle draws its own loading state in the frame.
+      if (message) message.hidden = true;
+      paddle.Checkout.open({ transactionId: txn });
+    } else if (byPaddle) {
+      say('Loading the checkout', 'Paddle’s payment form appears in a moment.', false);
+    }
+  }
+
+  for (const b of buttons) {
+    b.addEventListener('click', () => {
+      const period: Period = b.dataset['pick'] === 'yearly' ? 'yearly' : 'monthly';
+      show(period);
+      const priceId = prices[plan][period];
+      if (checkoutOpen && paddle && priceId !== '') paddle.Checkout.updateItems([{ priceId, quantity: 1 }]);
+    });
+  }
+  if (group) group.hidden = false;
+</script>
+
+<style>
+  .top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin-right: auto;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .brand span {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .co {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 48px;
+  }
+  .order {
+    flex: 1 1 340px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    border-radius: 32px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .period {
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--dark);
+  }
+  .period[hidden] {
+    display: none;
+  }
+  .period button {
+    flex: 1;
+    min-height: 46px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--on-dark);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .period button[aria-pressed='true'] {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .price-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .price {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .amount {
+    font-size: 54px;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1;
+  }
+  .per,
+  .note {
+    color: var(--on-dark-3);
+  }
+  .note {
+    margin: 0;
+    font-size: 14.5px;
+  }
+  .ticks {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 15px;
+  }
+  .ticks li {
+    display: flex;
+    gap: 12px;
+  }
+  .ticks svg {
+    flex: none;
+    width: 19px;
+    height: 19px;
+    margin-top: 2px;
+    fill: none;
+    stroke: var(--lime);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .order .terms {
+    padding-top: 16px;
+    border-top: 1px solid var(--dark-3);
+    color: var(--on-dark-3);
+  }
+  .terms {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--secondary);
+  }
+  .pay {
+    flex: 1.3 1 400px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 30px;
+    border-radius: 32px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .slot {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .message {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 24px;
+    border: 3px dotted var(--dot);
+    border-radius: 22px;
+    background: var(--wash-3);
+    text-align: center;
+  }
+  .message[hidden],
+  .cta[hidden] {
+    display: none;
+  }
+  .message strong {
+    font-size: 17px;
+  }
+  .message span {
+    max-width: 340px;
+    font-size: 14.5px;
+    color: var(--secondary);
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    margin-top: 6px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  @container (max-width: 560px) {
+    .order,
+    .pay {
+      padding: 24px 20px;
+    }
+  }
+</style>

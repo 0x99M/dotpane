@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong id="pet" data-dash-private>Biscuit</strong>
+    <span id="day"></span>
+  </header>
+  <div class="taps">
+    <button type="button" id="fed" class="tap"></button>
+    <button type="button" id="walked" class="tap"></button>
+  </div>
+  <ul id="log" data-dash-private aria-label="Today"></ul>
+  <h3>Coming up</h3>
+  <ul id="dates" data-dash-private></ul>
+  <form id="form" class="line">
+    <label class="hide" for="what">Date for</label>
+    <input id="what" data-dash-private maxlength="30" placeholder="Vet, flea…" required />
+    <label class="hide" for="when">Date</label>
+    <input id="when" type="date" required />
+    <button type="submit" aria-label="Add date">+</button>
+  </form>
+</div>

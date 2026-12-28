@@ -1,0 +1,13 @@
+{
+  "name": "HN jobs",
+  "description": "Job posts from this month's Hacker News \"Who is hiring?\" thread that mention a word, newest first, with company, role and place; open one with a click. From the HN Algolia search API; no key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "word": {
+      "type": "string",
+      "label": "Word to look for (such as typescript)",
+      "default": "typescript"
+    }
+  },
+  "network": ["hn.algolia.com"]
+}

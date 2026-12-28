@@ -1,0 +1,97 @@
+{
+  "responses": [
+    {
+      "match": ["app.bsky.feed.getAuthorFeed", "actor=bsky.app"],
+      "json": {
+        "feed": [
+          {
+            "post": {
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n27yge3hys24",
+              "cid": "bafyreien3mpjguvh7yrpcsopqnjusaqfz5urlpl5rad2iaxa55zaa4e6dm",
+              "author": {
+                "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                "handle": "bsky.app",
+                "displayName": "Bluesky",
+                "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka"
+              },
+              "record": {
+                "$type": "app.bsky.feed.post",
+                "text": "I heard Bluesky gets all its breaking news from Flavor Flav",
+                "createdAt": "__AGO_2h__",
+                "langs": ["en"]
+              },
+              "replyCount": 169,
+              "repostCount": 666,
+              "likeCount": 7386,
+              "quoteCount": 46,
+              "indexedAt": "__AGO_2h__",
+              "embed": {
+                "$type": "app.bsky.embed.record#view"
+              }
+            }
+          },
+          {
+            "post": {
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n25midjy722x",
+              "cid": "bafyreicfd43rkyg4r6bunaxzhoma22nxjrcb2rar2ymskgkzk4jnwu45oq",
+              "author": {
+                "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                "handle": "bsky.app",
+                "displayName": "Bluesky",
+                "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka"
+              },
+              "record": {
+                "$type": "app.bsky.feed.post",
+                "text": "The moderation inbox is now available to all users! Read this thread to learn more:",
+                "createdAt": "__AGO_1d__",
+                "langs": ["en"]
+              },
+              "replyCount": 70,
+              "repostCount": 253,
+              "likeCount": 1836,
+              "quoteCount": 29,
+              "indexedAt": "__AGO_1d__",
+              "embed": {
+                "$type": "app.bsky.embed.record#view"
+              }
+            }
+          },
+          {
+            "post": {
+              "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n22yg6lg2k2f",
+              "cid": "bafyreibu7nij5fidh2dx7ljpypstqetii3q7333it52w3l3uekrpbuj5rq",
+              "author": {
+                "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                "handle": "bsky.app",
+                "displayName": "Bluesky",
+                "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka"
+              },
+              "record": {
+                "$type": "app.bsky.feed.post",
+                "text": "Rolling out now: a new notifications screen.\n\nFilter by type (replies, follows, post alerts) or see only people you follow. Similar notifications are now grouped, so there’s less noise and the important ones stand out.\n\nWant more control? Head to Settings > Notifications.",
+                "createdAt": "__AGO_3d__",
+                "langs": ["en"]
+              },
+              "replyCount": 193,
+              "repostCount": 385,
+              "likeCount": 2631,
+              "quoteCount": 133,
+              "indexedAt": "__AGO_3d__",
+              "embed": {
+                "$type": "app.bsky.embed.images#view",
+                "images": [
+                  {
+                    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreidzepcnqoulesvkdth6qfayrmwc4ovirli27ervs72r4msrvlxnu4",
+                    "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreidzepcnqoulesvkdth6qfayrmwc4ovirli27ervs72r4msrvlxnu4",
+                    "alt": "Screenshots from the redesigned notifications, showing the \"all\" tab and the \"follows\" tab. Four users have liked a post that says, \"delivered a pizza in 29 minutes. do not ask about the other one.\" A user named \"Y.T.\"—demonstrating the new reply format that shows you a snippet of what's being replied to—replies, \"lmao you crashed the car. I delivered the pizza.\" (It's a Snow Crash joke.)"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "cursor": "2026-11-10T23:24:22.82Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Times tables",
+  "description": "A multiplication drill: answer one question after another from the tables you choose, and keep your score and best streak in the pane. Works offline.",
+  "size": { "default": [3, 4], "min": [2, 3] },
+  "props": {
+    "table": {
+      "type": "select",
+      "label": "Table",
+      "options": [
+        "All up to 10",
+        "All up to 12",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "default": "All up to 10"
+    }
+  }
+}

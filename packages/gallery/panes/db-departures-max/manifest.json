@@ -1,0 +1,32 @@
+{
+  "name": "DB station boards",
+  "description": "Departure and arrival boards for up to three German railway stations side by side, with live delays, platform changes and cancellations, a filter for long-distance, regional and S-Bahn trains, and each board's on-time share. Uses your free DB API Marketplace keys (Timetables API).",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "Station names or EVA numbers (up to 3)",
+      "default": ["8011160", "8000105", "8000261"]
+    },
+    "perStation": {
+      "type": "number",
+      "label": "Trains per board",
+      "default": 8,
+      "min": 3,
+      "max": 20
+    }
+  },
+  "secrets": {
+    "DB_CLIENT_ID": {
+      "label": "DB API Marketplace Client ID (developers.deutschebahn.com)",
+      "hosts": ["apis.deutschebahn.com"],
+      "required": true
+    },
+    "DB_API_KEY": {
+      "label": "DB API Marketplace API key (subscribed to Timetables)",
+      "hosts": ["apis.deutschebahn.com"],
+      "required": true
+    }
+  },
+  "network": ["apis.deutschebahn.com"]
+}

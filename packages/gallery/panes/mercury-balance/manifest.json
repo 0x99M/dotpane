@@ -1,0 +1,21 @@
+{
+  "name": "Mercury balance",
+  "description": "Your Mercury business bank balance: the total across your checking and savings accounts and each account with its available and current balance. Uses a read-only Mercury API token from your own account.",
+  "size": { "default": [3, 3], "min": [3, 2] },
+  "props": {
+    "measure": {
+      "type": "select",
+      "label": "Big number",
+      "options": ["Available balance", "Current balance"],
+      "default": "Available balance"
+    }
+  },
+  "secrets": {
+    "MERCURY_TOKEN": {
+      "label": "Mercury read-only API token (starts with secret-token:)",
+      "hosts": ["api.mercury.com"],
+      "required": true
+    }
+  },
+  "network": ["api.mercury.com"]
+}

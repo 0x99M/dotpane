@@ -1,0 +1,35 @@
+<div class="pane">
+  <div class="fields">
+    <label>Amount <input id="amount" type="text" inputmode="decimal" /></label>
+    <label>Rate % a year <input id="rate" type="number" min="0" max="100" step="0.1" /></label>
+    <label>Years <input id="years" type="number" min="1" max="100" step="1" /></label>
+    <label
+      >Interest added
+      <select id="often">
+        <option value="1">Yearly</option>
+        <option value="4">Quarterly</option>
+        <option value="12">Monthly</option>
+        <option value="365">Daily</option>
+      </select>
+    </label>
+  </div>
+  <div class="hero">
+    <span id="after">Grows to</span>
+    <b id="final"></b>
+  </div>
+  <dl>
+    <div>
+      <dt>Interest earned</dt>
+      <dd id="interest"></dd>
+    </div>
+    <div>
+      <dt>Effective yearly rate</dt>
+      <dd id="apy"></dd>
+    </div>
+    <div>
+      <dt>Doubles in about</dt>
+      <dd id="double"></dd>
+    </div>
+  </dl>
+  <p id="error" class="error" hidden></p>
+</div>

@@ -1,0 +1,56 @@
+{
+  "name": "Service status",
+  "description": "Whether a popular service is up, from its public status page: the overall state, components with problems and open incidents.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "service": {
+      "type": "select",
+      "label": "Service",
+      "options": [
+        "GitHub",
+        "Cloudflare",
+        "Vercel",
+        "OpenAI",
+        "Claude",
+        "Netlify",
+        "DigitalOcean",
+        "npm",
+        "Discord",
+        "Bitbucket",
+        "Twilio",
+        "Supabase",
+        "Sentry",
+        "Dropbox",
+        "Figma",
+        "Zoom",
+        "Fly.io",
+        "Render",
+        "CircleCI",
+        "Docker"
+      ],
+      "default": "GitHub"
+    }
+  },
+  "network": [
+    "www.githubstatus.com",
+    "www.cloudflarestatus.com",
+    "www.vercel-status.com",
+    "status.openai.com",
+    "status.claude.com",
+    "www.netlifystatus.com",
+    "status.digitalocean.com",
+    "status.npmjs.org",
+    "discordstatus.com",
+    "bitbucket.status.atlassian.com",
+    "status.twilio.com",
+    "status.supabase.com",
+    "status.sentry.io",
+    "status.dropbox.com",
+    "status.figma.com",
+    "www.zoomstatus.com",
+    "status.flyio.net",
+    "status.render.com",
+    "status.circleci.com",
+    "www.dockerstatus.com"
+  ]
+}

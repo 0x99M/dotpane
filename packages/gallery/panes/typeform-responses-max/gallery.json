@@ -1,0 +1,26 @@
+{
+  "order": 3509,
+  "plan": "max",
+  "extends": "typeform-responses",
+  "summary": "Typeform responses per day, answer charts per question and finishing time, for any of your forms.",
+  "tags": ["typeform", "forms", "surveys", "responses", "analytics"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Choose.",
+      "text": "Pick a form in the pane's header. The list holds your 10 most recently edited forms, or the form IDs you set."
+    },
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane reads up to 1,000 completed responses from the last 30 days; the form's questions are read once an hour."
+    },
+    {
+      "head": "Chart.",
+      "text": "Trend draws responses per day. Answers shows each choice, yes/no, rating and number question as bars with shares and averages."
+    },
+    {
+      "head": "Read on.",
+      "text": "Latest lists the newest responses with their first answers; the tiles add today, the last 7 days and the median time to finish."
+    }
+  ]
+}

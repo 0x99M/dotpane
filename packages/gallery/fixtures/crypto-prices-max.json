@@ -1,0 +1,132 @@
+{
+  "storage": {
+    "holdings": {
+      "bitcoin": 0.25,
+      "ethereum": 3
+    },
+    "alerts": {
+      "bitcoin": {
+        "below": 65000
+      },
+      "solana": {
+        "above": 120
+      }
+    }
+  },
+  "responses": [
+    {
+      "match": [
+        "api.coingecko.com/api/v3/coins/markets",
+        "ids=bitcoin,ethereum,solana,cardano",
+        "sparkline=true"
+      ],
+      "json": [
+        {
+          "id": "bitcoin",
+          "symbol": "btc",
+          "name": "Bitcoin",
+          "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+          "current_price": 64668,
+          "market_cap": 1300381952955,
+          "market_cap_rank": 1,
+          "total_volume": 49337670074,
+          "high_24h": 65980,
+          "low_24h": 62081,
+          "price_change_24h": -1048.072175768175,
+          "price_change_percentage_24h": -1.59485,
+          "last_updated": "__AGO_3m__",
+          "sparkline_in_7d": {
+            "price": [
+              75683.1952, 73981.5038, 75092.3342, 74415.0432, 74217.3865, 74658.5979, 74728.4763,
+              74944.9171, 75004.1511, 74740.4697, 74448.3725, 73703.5701, 73210.3699, 73805.3886,
+              73528.1279, 73859.9532, 73715.7975, 73738.8097, 74451.1112, 74324.6877, 73618.2076,
+              73520.3141, 73418.4579, 72430.2222, 71849.3906, 71487.24, 70886.9818, 68061.8715,
+              69040.7082, 69507.4519, 68880.481, 68337.0594, 68233.8075, 67160.2682, 67362.9177,
+              66786.8048, 65845.0136, 64373.8382, 62612.0913, 64506.1577, 65321.2283, 65425.2235
+            ]
+          },
+          "price_change_percentage_24h_in_currency": -1.59485,
+          "price_change_percentage_7d_in_currency": -14.8017
+        },
+        {
+          "id": "ethereum",
+          "symbol": "eth",
+          "name": "Ethereum",
+          "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+          "current_price": 1815.15,
+          "market_cap": 221760818036,
+          "market_cap_rank": 2,
+          "total_volume": 19471460972,
+          "high_24h": 1840.7,
+          "low_24h": 1713.65,
+          "price_change_24h": -15.64375442271512,
+          "price_change_percentage_24h": -0.85448,
+          "last_updated": "__AGO_3m__",
+          "sparkline_in_7d": {
+            "price": [
+              2228.5064, 2122.2374, 2140.8559, 2127.4881, 2107.0703, 2123.5092, 2124.3013,
+              2127.4017, 2124.2742, 2123.3563, 2102.4402, 2064.9741, 2026.7421, 2055.6303,
+              2052.1857, 2069.0703, 2056.2292, 2055.922, 2089.4534, 2068.9966, 2048.5574, 2044.7247,
+              2044.3824, 2010.4366, 2015.0445, 2015.2825, 2010.2534, 1909.245, 1939.95, 1966.0228,
+              1936.546, 1926.9211, 1926.3245, 1903.7081, 1912.2576, 1892.0262, 1841.7101, 1770.5496,
+              1729.1944, 1800.6275, 1821.6312, 1830.698
+            ]
+          },
+          "price_change_percentage_24h_in_currency": -0.85448,
+          "price_change_percentage_7d_in_currency": -18.6978
+        },
+        {
+          "id": "solana",
+          "symbol": "sol",
+          "name": "Solana",
+          "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+          "current_price": 71.21,
+          "market_cap": 42111896161,
+          "market_cap_rank": 7,
+          "total_volume": 5022062224,
+          "high_24h": 73.18,
+          "low_24h": 67.55,
+          "price_change_24h": -1.1771385560191021,
+          "price_change_percentage_24h": -1.6261,
+          "last_updated": "__AGO_3m__",
+          "sparkline_in_7d": {
+            "price": [
+              89.0665, 85.7093, 87.7358, 86.5962, 86.3806, 86.7028, 86.565, 86.3837, 86.2118,
+              86.209, 85.5123, 84.0797, 82.263, 83.3123, 83.1382, 83.3053, 83.513, 84.4912, 85.2803,
+              84.4814, 83.0289, 82.8099, 83.05, 81.353, 81.5926, 81.331, 81.2478, 78.4729, 79.9723,
+              81.4466, 79.8788, 78.6144, 76.9786, 75.9148, 75.9073, 75.4776, 72.778, 69.8311,
+              67.8563, 70.7947, 71.6926, 72.6407
+            ]
+          },
+          "price_change_percentage_24h_in_currency": -1.6261,
+          "price_change_percentage_7d_in_currency": -19.7627
+        },
+        {
+          "id": "cardano",
+          "symbol": "ada",
+          "name": "Cardano",
+          "image": "https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090",
+          "current_price": 0.153283,
+          "market_cap": 5757358940,
+          "market_cap_rank": 18,
+          "total_volume": 444599140,
+          "high_24h": 0.156509,
+          "low_24h": 0.142913,
+          "price_change_24h": -0.001200403796429911,
+          "price_change_percentage_24h": -0.77705,
+          "last_updated": "__AGO_3m__",
+          "sparkline_in_7d": {
+            "price": [
+              0.179, 0.1727, 0.1775, 0.1749, 0.1755, 0.1794, 0.1784, 0.1776, 0.1771, 0.1788, 0.178,
+              0.1761, 0.1722, 0.1741, 0.175, 0.1753, 0.1757, 0.1774, 0.1793, 0.1768, 0.1731, 0.1723,
+              0.1737, 0.1704, 0.1715, 0.1732, 0.1742, 0.1682, 0.1707, 0.1735, 0.171, 0.1684, 0.1671,
+              0.1649, 0.164, 0.1607, 0.1557, 0.1473, 0.1438, 0.1499, 0.153, 0.1553
+            ]
+          },
+          "price_change_percentage_24h_in_currency": -0.77705,
+          "price_change_percentage_7d_in_currency": -14.5396
+        }
+      ]
+    }
+  ]
+}

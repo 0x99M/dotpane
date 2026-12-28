@@ -1,0 +1,26 @@
+{
+  "order": 4613,
+  "plan": "max",
+  "extends": "esports-matches",
+  "summary": "Live and next matches, results with scores, and tournaments with standings for one game.",
+  "tags": ["esports", "sports", "games", "schedule", "results", "pandascore"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks PandaScore for running and upcoming matches; every 30 minutes it also fetches results and tournaments. About 13,000 calls a month, open all day."
+    },
+    {
+      "head": "Follow.",
+      "text": "Type a team's name or acronym in settings and the pane looks up its ID once, then shows only that team's matches. A tier setting hides smaller tournaments."
+    },
+    {
+      "head": "Watch.",
+      "text": "Live matches show the score so far and a Watch button that opens the official stream. Results show the final score with the winner in bold."
+    },
+    {
+      "head": "Standings.",
+      "text": "Open a tournament to see its standings, fetched only when you ask and kept for 10 minutes."
+    }
+  ]
+}

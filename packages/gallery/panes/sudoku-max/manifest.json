@@ -1,0 +1,19 @@
+{
+  "name": "Sudoku studio",
+  "description": "Number puzzles in four difficulty levels, made in the pane, with pencil marks, hints, undo, a timer and your best and average times per level.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "difficulty": {
+      "type": "select",
+      "label": "Difficulty of a new puzzle",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "autoCheck": {
+      "type": "boolean",
+      "label": "Show mistakes as you type",
+      "default": false
+    }
+  },
+  "network": []
+}

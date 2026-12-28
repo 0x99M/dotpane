@@ -1,0 +1,22 @@
+{
+  "order": 4505,
+  "plan": "max",
+  "extends": "cta-trains",
+  "summary": "Arrivals at up to four CTA stations, a line filter, every 'L' line's status and the active rail alerts.",
+  "tags": ["transit", "chicago", "cta", "travel", "commute", "trains", "alerts"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 3 minutes one Train Tracker call brings the arrivals for all your stations, with your free key added by the server."
+    },
+    {
+      "head": "Filter.",
+      "text": "Each station gets a card with the next trains per line and destination. Tap a line's chip to hide or show it on every card."
+    },
+    {
+      "head": "Lines and alerts.",
+      "text": "Every 15 minutes the pane also reads the CTA's public line status and rail alerts (no key needed); alerts for your lines and stations come first."
+    }
+  ]
+}

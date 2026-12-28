@@ -1,0 +1,1026 @@
+{
+  "storage": {
+    "history": {
+      "library/nginx": {
+        "first": {
+          "at": "__AGO_12d__",
+          "pulls": 13537579248
+        },
+        "points": [
+          ["__AGO_12d__", 13537979248],
+          ["__AGO_11d__", 13542779248],
+          ["__AGO_10d__", 13547579248],
+          ["__AGO_9d__", 13552379248],
+          ["__AGO_8d__", 13557179248],
+          ["__AGO_7d__", 13561979248],
+          ["__AGO_6d__", 13566779248],
+          ["__AGO_5d__", 13571579248],
+          ["__AGO_4d__", 13576379248],
+          ["__AGO_3d__", 13581179248],
+          ["__AGO_2d__", 13585979248],
+          ["__AGO_1d__", 13590779248]
+        ]
+      },
+      "library/redis": {
+        "first": {
+          "at": "__AGO_3d__",
+          "pulls": 11670335334
+        },
+        "points": [
+          ["__AGO_3d__", 11670335334],
+          ["__AGO_2d__", 11673235334],
+          ["__AGO_1d__", 11676335334]
+        ]
+      }
+    }
+  },
+  "responses": [
+    {
+      "match": ["hub.docker.com/v2/repositories/library/nginx/tags"],
+      "json": {
+        "count": 1381,
+        "next": "https://hub.docker.com/v2/repositories/library/nginx/tags?ordering=last_updated&page=2&page_size=10",
+        "previous": null,
+        "results": [
+          {
+            "creator": 1156886,
+            "id": 1235098774,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bb8f722b4be005fcd7827816a136ab779fd40185d85b5171be915cc7fc0575c7",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26063362,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:cabc376da5e431a034e124343f6e81007c885c4a3edb0b8107cabefc15864e9e",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26371182,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              }
+            ],
+            "last_updated": "__AGO_2d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "stable-alpine3.24",
+            "repository": 21171,
+            "full_size": 26063362,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_2d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:901e593c95dc85f5a729f5765516321366ef4ac401821431d408897e95287d0a"
+          },
+          {
+            "creator": 2215,
+            "id": 2255508,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bb8f722b4be005fcd7827816a136ab779fd40185d85b5171be915cc7fc0575c7",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26063362,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:cabc376da5e431a034e124343f6e81007c885c4a3edb0b8107cabefc15864e9e",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26371182,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              }
+            ],
+            "last_updated": "__AGO_3d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "stable-alpine",
+            "repository": 21171,
+            "full_size": 26063362,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_3d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:901e593c95dc85f5a729f5765516321366ef4ac401821431d408897e95287d0a"
+          },
+          {
+            "creator": 1156886,
+            "id": 1235098217,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:697b0b156c70b91130853fd0675c6be36665939d5f93dce2686be04b4c3f98a8",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26343335,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bd0d324b73443ce81a472507eb64eace8d399382b41bb9a9c6bfcfc4604caaf9",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26714768,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              }
+            ],
+            "last_updated": "__AGO_4d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "mainline-alpine3.24",
+            "repository": 21171,
+            "full_size": 26343335,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_4d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72"
+          },
+          {
+            "creator": 2215,
+            "id": 2255517,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:697b0b156c70b91130853fd0675c6be36665939d5f93dce2686be04b4c3f98a8",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26343335,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bd0d324b73443ce81a472507eb64eace8d399382b41bb9a9c6bfcfc4604caaf9",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26714768,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              }
+            ],
+            "last_updated": "__AGO_5d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "mainline-alpine",
+            "repository": 21171,
+            "full_size": 26343335,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_5d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72"
+          },
+          {
+            "creator": 1156886,
+            "id": 1235097899,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:697b0b156c70b91130853fd0675c6be36665939d5f93dce2686be04b4c3f98a8",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26343335,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bd0d324b73443ce81a472507eb64eace8d399382b41bb9a9c6bfcfc4604caaf9",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26714768,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              }
+            ],
+            "last_updated": "__AGO_6d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "alpine3.24",
+            "repository": 21171,
+            "full_size": 26343335,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_6d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72"
+          },
+          {
+            "creator": 2215,
+            "id": 2255519,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:697b0b156c70b91130853fd0675c6be36665939d5f93dce2686be04b4c3f98a8",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26343335,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:bd0d324b73443ce81a472507eb64eace8d399382b41bb9a9c6bfcfc4604caaf9",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 26714768,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              }
+            ],
+            "last_updated": "__AGO_7d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "alpine",
+            "repository": 21171,
+            "full_size": 26343335,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_7d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["hub.docker.com/v2/repositories/library/redis/tags"],
+      "json": {
+        "count": 1240,
+        "next": "https://hub.docker.com/v2/repositories/library/redis/tags?ordering=last_updated&page=2&page_size=6",
+        "previous": null,
+        "results": [
+          {
+            "creator": 1156886,
+            "id": 1400423787,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:dac8e2d30282f001f571aff0f1c41c53e96d93960c2ea0e4a107b33a28aaa61f",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 58688861,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:1225166eaa65777e89115e951538c7a42d78a1bb30eb637a8a1432a83588ca7a",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 51084470,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              }
+            ],
+            "last_updated": "__AGO_2d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "8.12-rc3-trixie",
+            "repository": 21187,
+            "full_size": 58688861,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_2d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:43d1219d7e05be03416036fcd2f1eba0dd30f9cf1b0571553a9ffad31128ab69"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400423742,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:4bb52c6f51456131db28c5d5447af96fffb32398078ae02f87b23ae5e101e651",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 42672393,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:f5c785e93ae0102ddd8f4bece12bc4f01686392dbe13b31da221df29078640f0",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 21751845,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              }
+            ],
+            "last_updated": "__AGO_3d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "8.12-rc3-alpine3.23",
+            "repository": 21187,
+            "full_size": 42672393,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_3d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:35d3c7f5b7a224bb899b0bdb58c9204f8ee6d8dd499ec17b9a95e26e950584d9"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400423696,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:4bb52c6f51456131db28c5d5447af96fffb32398078ae02f87b23ae5e101e651",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 42672393,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:f5c785e93ae0102ddd8f4bece12bc4f01686392dbe13b31da221df29078640f0",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 21751845,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              }
+            ],
+            "last_updated": "__AGO_4d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "8.12-rc3-alpine",
+            "repository": 21187,
+            "full_size": 42672393,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_4d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:35d3c7f5b7a224bb899b0bdb58c9204f8ee6d8dd499ec17b9a95e26e950584d9"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400423273,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:dac8e2d30282f001f571aff0f1c41c53e96d93960c2ea0e4a107b33a28aaa61f",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 58688861,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:1225166eaa65777e89115e951538c7a42d78a1bb30eb637a8a1432a83588ca7a",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 51084470,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              }
+            ],
+            "last_updated": "__AGO_5d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "8.12-rc3",
+            "repository": 21187,
+            "full_size": 58688861,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_5d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:43d1219d7e05be03416036fcd2f1eba0dd30f9cf1b0571553a9ffad31128ab69"
+          },
+          {
+            "creator": 1156886,
+            "id": 947946817,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:35b3979c49e47dd206645bf8416fad4f93dd7527f925a6426a2594cf16bf6e63",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 34094399,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:ed40051502fbbde0d0f70ebd87212baece7fddf1ab72bd6f2717b6638d295ee6",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 19565811,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              }
+            ],
+            "last_updated": "__AGO_6d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "alpine3.22",
+            "repository": 21187,
+            "full_size": 34094399,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_6d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:ff72f74e4f471df79ed920aa8bbc35efe72ff8a1f8acdc50aad5dbb9b14a4034"
+          },
+          {
+            "creator": 1156886,
+            "id": 1367525613,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:b85e284e14f616937c8e94a5d0374a6cfa6eb4bc5d6ab4ce59e38eca2fcec476",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 37890008,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:e27149a3f3e0edb01617329252bada02a64fa541f12d1014ceb4eed1471d85d1",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 19009832,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              }
+            ],
+            "last_updated": "__AGO_7d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "8.8.4-alpine3.23",
+            "repository": 21187,
+            "full_size": 37890008,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_7d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:1273af45b299d2b8b60d0e400d90aa6c2c5b1794f01d6a7ca60ff3ba6e65efb5"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["hub.docker.com/v2/repositories/library/postgres/tags"],
+      "json": {
+        "count": 1469,
+        "next": "https://hub.docker.com/v2/repositories/library/postgres/tags?ordering=last_updated&page=2&page_size=6",
+        "previous": null,
+        "results": [
+          {
+            "creator": 1156886,
+            "id": 1400519802,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:8a7b3318a33b4c4b366d3ada884d5339d719114e837f0d43776835ff01dec927",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 164204505,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:53a11dcbddf11216d8b2bd3bd01ece52210e4295cdf0226502cce9a4f62962b1",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 177063953,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_2d__"
+              }
+            ],
+            "last_updated": "__AGO_2d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15.20-trixie",
+            "repository": 21185,
+            "full_size": 164204505,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_2d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:2663a9f0fde52de94f5dad3603a1942359f49472f1017c1a6d64f66bfedacb40"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400519709,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:675e329d71b3d00534e50356ad068fa95d7bdd9c68f498f17a016ae19990d85e",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 115405662,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:5f844700bb5be20867def6b9fa5aa9d18d72368306572018b8a828b7e050115d",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 118091924,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_3d__"
+              }
+            ],
+            "last_updated": "__AGO_3d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15.20-alpine3.24",
+            "repository": 21185,
+            "full_size": 115405662,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_3d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:23799e521dee9265a8b388ecf3bc0f1eaa34b95be67f5a76af4f8f6adb44c720"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400519558,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:675e329d71b3d00534e50356ad068fa95d7bdd9c68f498f17a016ae19990d85e",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 115405662,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:5f844700bb5be20867def6b9fa5aa9d18d72368306572018b8a828b7e050115d",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 118091924,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_4d__"
+              }
+            ],
+            "last_updated": "__AGO_4d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15.20-alpine",
+            "repository": 21185,
+            "full_size": 115405662,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_4d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:23799e521dee9265a8b388ecf3bc0f1eaa34b95be67f5a76af4f8f6adb44c720"
+          },
+          {
+            "creator": 1156886,
+            "id": 1400519482,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:8a7b3318a33b4c4b366d3ada884d5339d719114e837f0d43776835ff01dec927",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 164204505,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:53a11dcbddf11216d8b2bd3bd01ece52210e4295cdf0226502cce9a4f62962b1",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 177063953,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_5d__"
+              }
+            ],
+            "last_updated": "__AGO_5d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15.20",
+            "repository": 21185,
+            "full_size": 164204505,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_5d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:2663a9f0fde52de94f5dad3603a1942359f49472f1017c1a6d64f66bfedacb40"
+          },
+          {
+            "creator": 1156886,
+            "id": 952966125,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:8a7b3318a33b4c4b366d3ada884d5339d719114e837f0d43776835ff01dec927",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 164204505,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:53a11dcbddf11216d8b2bd3bd01ece52210e4295cdf0226502cce9a4f62962b1",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 177063953,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_6d__"
+              }
+            ],
+            "last_updated": "__AGO_6d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15-trixie",
+            "repository": 21185,
+            "full_size": 164204505,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_6d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:2663a9f0fde52de94f5dad3603a1942359f49472f1017c1a6d64f66bfedacb40"
+          },
+          {
+            "creator": 1156886,
+            "id": 1202053026,
+            "images": [
+              {
+                "architecture": "amd64",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:675e329d71b3d00534e50356ad068fa95d7bdd9c68f498f17a016ae19990d85e",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 115405662,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              },
+              {
+                "architecture": "ppc64le",
+                "features": "",
+                "variant": null,
+                "digest": "sha256:5f844700bb5be20867def6b9fa5aa9d18d72368306572018b8a828b7e050115d",
+                "os": "linux",
+                "os_features": "",
+                "os_version": null,
+                "size": 118091924,
+                "status": "active",
+                "last_pulled": "__AGO_5m__",
+                "last_pushed": "__AGO_7d__"
+              }
+            ],
+            "last_updated": "__AGO_7d__",
+            "last_updater": 1156886,
+            "last_updater_username": "doijanky",
+            "name": "15-alpine3.24",
+            "repository": 21185,
+            "full_size": 115405662,
+            "v2": true,
+            "tag_status": "active",
+            "tag_last_pulled": "__AGO_5m__",
+            "tag_last_pushed": "__AGO_7d__",
+            "media_type": "application/vnd.oci.image.index.v1+json",
+            "content_type": "image",
+            "digest": "sha256:23799e521dee9265a8b388ecf3bc0f1eaa34b95be67f5a76af4f8f6adb44c720"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["hub.docker.com/v2/repositories/library/nginx/"],
+      "json": {
+        "user": "library",
+        "name": "nginx",
+        "namespace": "library",
+        "repository_type": "image",
+        "status": 1,
+        "status_description": "active",
+        "description": "Official build of Nginx.",
+        "is_private": false,
+        "is_automated": false,
+        "star_count": 21422,
+        "pull_count": 13595579248,
+        "last_updated": "__AGO_2d__",
+        "last_modified": "__AGO_25d__",
+        "date_registered": "2014-06-05T19:14:45Z",
+        "collaborator_count": 0,
+        "affiliation": null,
+        "hub_user": "stackbrew",
+        "has_starred": false,
+        "full_description": "# Quick reference\n\n-\t**Maintained by**:  \n\t[the NGINX Docker Maintainers](https://github.com/nginx/docker-nginx)\n\n-\t**Where to get help**:  \n\t[the Docker Community Slack](https://dockr.ly/comm-slack), [Server Fault](https://serverfault.com/help/on-topic), [Unix & Linux](https://unix.stackexchange.co",
+        "permissions": {
+          "read": true,
+          "write": false,
+          "admin": false
+        },
+        "media_types": [
+          "application/octet-stream",
+          "application/vnd.docker.container.image.v1+json",
+          "application/vnd.docker.distribution.manifest.list.v2+json",
+          "application/vnd.docker.distribution.manifest.v1+prettyjws",
+          "application/vnd.oci.image.index.v1+json"
+        ],
+        "content_types": ["unrecognized", "image"],
+        "categories": [
+          {
+            "name": "Web servers",
+            "slug": "web-servers"
+          }
+        ],
+        "immutable_tags_settings": {
+          "enabled": false,
+          "rules": [".*"]
+        },
+        "storage_size": 260603801776,
+        "source": null
+      }
+    },
+    {
+      "match": ["hub.docker.com/v2/repositories/library/redis/"],
+      "json": {
+        "user": "library",
+        "name": "redis",
+        "namespace": "library",
+        "repository_type": "image",
+        "status": 1,
+        "status_description": "active",
+        "description": "Redis is the world\u2019s fastest data platform for caching, vector search, and NoSQL databases.",
+        "is_private": false,
+        "is_automated": false,
+        "star_count": 13635,
+        "pull_count": 11679335334,
+        "last_updated": "__AGO_2d__",
+        "last_modified": "__AGO_25d__",
+        "date_registered": "2014-06-05T20:04:50Z",
+        "collaborator_count": 0,
+        "affiliation": null,
+        "hub_user": "stackbrew",
+        "has_starred": false,
+        "full_description": "# Quick reference\n\n-\t**Maintained by**:  \n\t[Redis LTD](https://redis.io/)\n\n-\t**Where to get help**:  \n\t[the Docker Community Slack](https://dockr.ly/comm-slack), [Server Fault](https://serverfault.com/help/on-topic), [Unix & Linux](https://unix.stackexchange.com/help/on-topic), or [Stack Overflow](h",
+        "permissions": {
+          "read": true,
+          "write": false,
+          "admin": false
+        },
+        "media_types": [
+          "application/octet-stream",
+          "application/vnd.docker.container.image.v1+json",
+          "application/vnd.docker.distribution.manifest.list.v2+json",
+          "application/vnd.docker.distribution.manifest.v1+prettyjws",
+          "application/vnd.oci.image.index.v1+json"
+        ],
+        "content_types": ["unrecognized", "image"],
+        "categories": [
+          {
+            "name": "Databases & storage",
+            "slug": "databases-and-storage"
+          }
+        ],
+        "immutable_tags_settings": {
+          "enabled": false,
+          "rules": [".*"]
+        },
+        "storage_size": 170300601172,
+        "source": null
+      }
+    },
+    {
+      "match": ["hub.docker.com/v2/repositories/library/postgres/"],
+      "json": {
+        "user": "library",
+        "name": "postgres",
+        "namespace": "library",
+        "repository_type": "image",
+        "status": 1,
+        "status_description": "active",
+        "description": "The PostgreSQL object-relational database system provides reliability and data integrity.",
+        "is_private": false,
+        "is_automated": false,
+        "star_count": 15056,
+        "pull_count": 12461845934,
+        "last_updated": "__AGO_2d__",
+        "last_modified": "__AGO_25d__",
+        "date_registered": "2014-06-05T20:01:35Z",
+        "collaborator_count": 0,
+        "affiliation": null,
+        "hub_user": "stackbrew",
+        "has_starred": false,
+        "full_description": "**Note:** the description for this image is longer than the Hub length limit of 25000, so has been trimmed.  The full description can be found at [https://github.com/docker-library/docs/tree/master/postgres/README.md](https://github.com/docker-library/docs/tree/master/postgres/README.md).  See also ",
+        "permissions": {
+          "read": true,
+          "write": false,
+          "admin": false
+        },
+        "media_types": [
+          "application/octet-stream",
+          "application/vnd.docker.container.image.v1+json",
+          "application/vnd.docker.distribution.manifest.list.v2+json",
+          "application/vnd.docker.distribution.manifest.v1+prettyjws",
+          "application/vnd.oci.image.index.v1+json"
+        ],
+        "content_types": ["unrecognized", "image"],
+        "categories": [
+          {
+            "name": "Databases & storage",
+            "slug": "databases-and-storage"
+          }
+        ],
+        "immutable_tags_settings": {
+          "enabled": false,
+          "rules": [".*"]
+        },
+        "storage_size": 1943190015990,
+        "source": null
+      }
+    }
+  ]
+}

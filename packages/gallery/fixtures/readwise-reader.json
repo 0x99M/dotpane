@@ -1,0 +1,115 @@
+{
+  "responses": [
+    {
+      "match": ["readwise.io/api/v3/list/", "location=new"],
+      "json": {
+        "count": 37,
+        "nextPageCursor": "01gkqtdz9xr2xfbzm4yv1q2c3e",
+        "results": [
+          {
+            "id": "01gwfvp9pyaabcdgmx14f6ha0",
+            "url": "https://read.readwise.io/new/read/01gwfvp9pyaabcdgmx14f6ha0",
+            "source_url": "https://example.com/blog/the-quiet-inbox",
+            "title": "The quiet inbox",
+            "author": "Ada Example",
+            "source": "Reader RSS",
+            "category": "rss",
+            "location": "new",
+            "tags": {},
+            "site_name": "example.com",
+            "word_count": 1820,
+            "reading_time": "7 mins",
+            "listening_time": null,
+            "created_at": "__AGO_3h__",
+            "updated_at": "__AGO_3h__",
+            "published_date": "__TODAY__",
+            "notes": "",
+            "summary": "Why fewer, slower inputs make better reading.",
+            "image_url": "https://example.com/images/inbox.png",
+            "parent_id": null,
+            "highlight_offset": null,
+            "highlight_location": null,
+            "reading_progress": 0.35,
+            "first_opened_at": "__AGO_2h__",
+            "last_opened_at": "__AGO_2h__",
+            "saved_at": "__AGO_3h__",
+            "last_moved_at": "__AGO_3h__"
+          },
+          {
+            "id": "01gwfvp9pyaabcdgmx14f6hb1",
+            "url": "https://read.readwise.io/new/read/01gwfvp9pyaabcdgmx14f6hb1",
+            "source_url": "https://example.org/newsletter/issue-112",
+            "title": "Issue 112: Small tools, big wins",
+            "author": "Grace Example",
+            "source": "Email",
+            "category": "email",
+            "location": "new",
+            "tags": {},
+            "site_name": "Example Weekly",
+            "word_count": 960,
+            "reading_time": "4 mins",
+            "listening_time": null,
+            "created_at": "__AGO_9h__",
+            "updated_at": "__AGO_9h__",
+            "published_date": "__TODAY__",
+            "notes": "",
+            "summary": "Five tools worth a look this week.",
+            "image_url": null,
+            "parent_id": null,
+            "highlight_offset": null,
+            "highlight_location": null,
+            "reading_progress": 0,
+            "first_opened_at": null,
+            "last_opened_at": null,
+            "saved_at": "__AGO_9h__",
+            "last_moved_at": "__AGO_9h__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["readwise.io/api/v3/list/", "location=later"],
+      "json": {
+        "count": 112,
+        "nextPageCursor": "01gkqtdz9xr2xfbzm4yv1q2c3f",
+        "results": [
+          {
+            "id": "01gwfvp9pyaabcdgmx14f6hc2",
+            "url": "https://read.readwise.io/later/read/01gwfvp9pyaabcdgmx14f6hc2",
+            "source_url": "https://example.net/papers/attention.pdf",
+            "title": "Notes on attention",
+            "author": "Lin Example",
+            "source": "Upload",
+            "category": "pdf",
+            "location": "later",
+            "tags": {
+              "research": {
+                "name": "research",
+                "type": "manual",
+                "created": 1731400000000
+              }
+            },
+            "site_name": "example.net",
+            "word_count": 8400,
+            "reading_time": "32 mins",
+            "listening_time": null,
+            "created_at": "__AGO_6d__",
+            "updated_at": "__AGO_1d__",
+            "published_date": null,
+            "notes": "",
+            "summary": "",
+            "image_url": null,
+            "parent_id": null,
+            "highlight_offset": null,
+            "highlight_location": null,
+            "reading_progress": 0.1,
+            "first_opened_at": "__AGO_5d__",
+            "last_opened_at": "__AGO_1d__",
+            "saved_at": "__AGO_6d__",
+            "last_moved_at": "__AGO_6d__"
+          }
+        ]
+      }
+    }
+  ]
+}

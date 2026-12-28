@@ -1,0 +1,20 @@
+{
+  "order": 3306,
+  "summary": "Events in one Axiom dataset over time as a bar chart, with an optional APL filter or a query of your own.",
+  "tags": ["axiom", "logs", "apl", "observability", "devops", "chart"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane runs one APL query on your Axiom edge region's query endpoint, with your API token as a placeholder. By default it counts the dataset's events by bin_auto(_time)."
+    },
+    {
+      "head": "Narrow.",
+      "text": "Add a where clause such as toint(status) >= 500 to count only matching events, or paste a whole APL query of your own. Pick the time range and edge region in settings."
+    },
+    {
+      "head": "Read.",
+      "text": "Bars show each time bucket, the latest one in lime. Above them: the total (or the latest value for averages and percentiles) and the peak bucket."
+    }
+  ]
+}

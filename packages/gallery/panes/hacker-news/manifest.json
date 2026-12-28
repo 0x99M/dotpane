@@ -1,0 +1,15 @@
+{
+  "name": "Hacker News",
+  "description": "The top stories on Hacker News right now, with points, comments and a link to the discussion.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": {
+      "type": "number",
+      "label": "Number of stories (3 to 10)",
+      "default": 10,
+      "min": 3,
+      "max": 10
+    }
+  },
+  "network": ["hacker-news.firebaseio.com"]
+}

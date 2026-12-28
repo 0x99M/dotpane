@@ -1,0 +1,26 @@
+{
+  "order": 215,
+  "plan": "max",
+  "extends": "reading-log",
+  "summary": "All your books with finish dates, a pages-per-day chart and a yearly goal.",
+  "tags": ["reading", "books", "personal", "tracking", "goals", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Books.",
+      "text": "Add each book with its number of pages. Type the page you are on to update it; at the last page it moves to Finished with today's date."
+    },
+    {
+      "head": "Pages.",
+      "text": "Every update adds to that day's pages. The chart shows the last 30 days, with this week's total and your daily average."
+    },
+    {
+      "head": "Goal.",
+      "text": "The bar counts the books finished this year against the goal in the settings, and the mark shows where you should be by today."
+    },
+    {
+      "head": "Save.",
+      "text": "Books and 400 days of pages are kept in two dash.storage values, saved a second after the last change."
+    }
+  ]
+}

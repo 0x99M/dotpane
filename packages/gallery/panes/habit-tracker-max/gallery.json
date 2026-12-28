@@ -1,0 +1,26 @@
+{
+  "order": 203,
+  "plan": "max",
+  "extends": "habit-tracker",
+  "summary": "Daily and weekly habits with a year heat map, rates and longest streaks.",
+  "tags": ["habits", "personal", "tracking", "heat-map", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Tick.",
+      "text": "Each habit has a button for each of the last seven days, so a missed tick can be added the next morning. A habit ending in 3/week counts weeks, not days."
+    },
+    {
+      "head": "Count.",
+      "text": "For the chosen habit the pane works out the current and longest streak, and how often you kept it over the last 30 days or 12 weeks."
+    },
+    {
+      "head": "Map.",
+      "text": "The heat map shows a year of days, Monday at the top. On All, each day is as dark as the share of habits you did."
+    },
+    {
+      "head": "Save.",
+      "text": "Ticks are kept in dash.storage for 400 days and saved a second after the last change."
+    }
+  ]
+}

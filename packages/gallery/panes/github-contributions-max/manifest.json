@@ -1,0 +1,20 @@
+{
+  "name": "Contribution stats",
+  "description": "A GitHub contribution calendar with the numbers behind it: current and longest streak, contributions per weekday, this year against the year before month by month, and the repositories you committed to most.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "login": {
+      "type": "string",
+      "label": "GitHub username (empty for the token's owner)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token (no extra access needed)",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

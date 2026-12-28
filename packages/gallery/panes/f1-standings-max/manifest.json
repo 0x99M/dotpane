@@ -1,0 +1,27 @@
+{
+  "name": "F1 season",
+  "description": "A Formula 1 season at a glance, with your own API-Sports key: drivers' and constructors' standings, the season calendar with the next race, and the full result of any finished Grand Prix with grid places gained and the fastest lap. API-Sports' free plan (100 calls a day) may not cover the current season; the pane then says so and you can pick an older one.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "season": {
+      "type": "number",
+      "label": "Season (year, or 0 for this year)",
+      "default": 0,
+      "min": 0,
+      "max": 2100
+    },
+    "driver": {
+      "type": "string",
+      "label": "Driver to highlight (name or three-letter code, optional)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "API_SPORTS_KEY": {
+      "label": "API-Sports key (dashboard.api-football.com)",
+      "hosts": ["v1.formula-1.api-sports.io"],
+      "required": true
+    }
+  },
+  "network": ["v1.formula-1.api-sports.io"]
+}

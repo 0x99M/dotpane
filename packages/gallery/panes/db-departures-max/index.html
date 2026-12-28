@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Board">
+      <button type="button" role="tab" data-kind="dp" aria-selected="true">Departures</button>
+      <button type="button" role="tab" data-kind="ar" aria-selected="false">Arrivals</button>
+    </div>
+    <span id="updated"></span>
+  </header>
+  <div role="group" id="kinds" class="chips" aria-label="Show trains">
+    <button type="button" data-group="long" aria-pressed="true">
+      <i style="background: #a3261b"></i>Long distance
+    </button>
+    <button type="button" data-group="regional" aria-pressed="true"><i></i>Regional</button>
+    <button type="button" data-group="sbahn" aria-pressed="true">
+      <i style="background: #3f5800"></i>S-Bahn
+    </button>
+  </div>
+  <div id="board" class="view cards"></div>
+  <p id="note">Loading boards…</p>
+</div>

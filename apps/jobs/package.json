@@ -1,0 +1,22 @@
+{
+  "name": "@dotpane/jobs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Cron jobs (TDD §18): cleanup and usage rollup. Each runs once and exits.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "start:cleanup": "node dist/bin/cleanup.js",
+    "start:rollup": "node dist/bin/rollup.js"
+  },
+  "dependencies": {
+    "@dotpane/db": "workspace:*",
+    "ioredis": "6.0.0",
+    "pino": "10.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "testcontainers": "12.2.1"
+  }
+}

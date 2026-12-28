@@ -1,0 +1,22 @@
+{
+  "order": 4721,
+  "plan": "max",
+  "extends": "anime-season",
+  "summary": "A week-long anime timetable from Japanese TV with filters, followed shows and summaries.",
+  "tags": ["anime", "tv", "japan", "tvmaze", "schedule", "timetable"],
+  "refresh": "Every 3 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 3 hours the pane reads Japan's TV schedule for the next seven days from TVmaze's keyless API: seven calls, each cached for an hour."
+    },
+    {
+      "head": "Lay out.",
+      "text": "The animated series fill a timetable with a column per day, in your time or Japan time. Filter by genre, by shows new this season or by the ones you follow."
+    },
+    {
+      "head": "Follow.",
+      "text": "Select a show for its channel, genres, rating, summary and this week's episodes. Follow it to highlight it everywhere; up to 50 follows stay in the pane's storage."
+    }
+  ]
+}

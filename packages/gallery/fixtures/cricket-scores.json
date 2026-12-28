@@ -1,0 +1,89 @@
+{
+  "responses": [
+    {
+      "match": ["api.cricapi.com/v1/currentMatches"],
+      "json": {
+        "apikey": "[redacted]",
+        "data": [
+          {
+            "id": "2d448290-d882-4e67-9a4a-f62dfea9a51a",
+            "name": "Western Australia vs New South Wales, Final",
+            "matchType": "odi",
+            "status": "Western Australia won by 18 runs",
+            "venue": "Junction Oval, Melbourne",
+            "date": "2022-03-10",
+            "dateTimeGMT": "2022-03-10T23:30:00",
+            "teams": ["Western Australia", "New South Wales"],
+            "teamInfo": [
+              {
+                "name": "Western Australia",
+                "shortname": "WA",
+                "img": "https://h.cricapi.com/img/icon512.png"
+              },
+              {
+                "name": "New South Wales",
+                "shortname": "NSW",
+                "img": "https://h.cricapi.com/img/icon512.png"
+              }
+            ],
+            "score": [
+              { "r": 207, "w": 10, "o": 46.3, "inning": "Western Australia Inning 1" },
+              { "r": 189, "w": 10, "o": 47.1, "inning": "New South Wales Inning 1" }
+            ],
+            "series_id": "ff5aa3f3-7164-4766-be90-3b64783257a0",
+            "fantasyEnabled": false,
+            "matchStarted": true,
+            "matchEnded": true
+          },
+          {
+            "id": "0b12f428-98ab-4009-831d-493d325bc555",
+            "name": "Sunrisers Hyderabad vs Kolkata Knight Riders, 25th Match",
+            "matchType": "t20",
+            "status": "Sunrisers Hyderabad need 36 runs in 23 balls",
+            "venue": "Brabourne Stadium, Mumbai",
+            "date": "2022-04-15",
+            "dateTimeGMT": "2022-04-15T14:00:00",
+            "teams": ["Sunrisers Hyderabad", "Kolkata Knight Riders"],
+            "score": [
+              { "r": 175, "w": 8, "o": 20, "inning": "Kolkata Knight Riders Inning 1" },
+              { "r": 140, "w": 3, "o": 16.1, "inning": "Sunrisers Hyderabad Inning 1" }
+            ],
+            "series_id": "47b54677-34de-4378-9019-154e82b9cc1a",
+            "fantasyEnabled": true,
+            "matchStarted": true,
+            "matchEnded": false
+          },
+          {
+            "id": "5e2b0bd1-1b3c-4bf2-a4b4-7d0f6d5c3a11",
+            "name": "England vs India, 2nd Test",
+            "matchType": "test",
+            "status": "Day 3: Stumps - India lead by 64 runs",
+            "venue": "Lord's, London",
+            "date": "2022-08-11",
+            "dateTimeGMT": "2022-08-11T10:00:00",
+            "teams": ["England", "India"],
+            "score": [
+              { "r": 364, "w": 10, "o": 126.1, "inning": "India Inning 1" },
+              { "r": 391, "w": 10, "o": 128, "inning": "England Inning 1" },
+              { "r": 91, "w": 2, "o": 30, "inning": "India Inning 2" }
+            ],
+            "series_id": "c75f8952-74d4-416f-b7b4-7da4b4e3ae6e",
+            "fantasyEnabled": true,
+            "matchStarted": true,
+            "matchEnded": false
+          }
+        ],
+        "status": "success",
+        "info": {
+          "hitsToday": 3,
+          "hitsLimit": 100,
+          "credits": 0,
+          "server": 18,
+          "offsetRows": 0,
+          "totalRows": 3,
+          "queryTime": 14.5072
+        }
+      }
+    }
+  ]
+}

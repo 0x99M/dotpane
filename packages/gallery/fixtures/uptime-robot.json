@@ -1,0 +1,90 @@
+{
+  "responses": [
+    {
+      "match": ["api.uptimerobot.com/v2/getMonitors"],
+      "method": "POST",
+      "json": {
+        "stat": "ok",
+        "pagination": {
+          "offset": 0,
+          "limit": 50,
+          "total": 4
+        },
+        "monitors": [
+          {
+            "id": 777749809,
+            "friendly_name": "Website",
+            "url": "https://example.com/",
+            "type": 1,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 2,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0
+          },
+          {
+            "id": 777749810,
+            "friendly_name": "API",
+            "url": "https://api.example.com/health",
+            "type": 2,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 60,
+            "status": 9,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0
+          },
+          {
+            "id": 777749811,
+            "friendly_name": "Mail server",
+            "url": "mail.example.com",
+            "type": 4,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 2,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0
+          },
+          {
+            "id": 777749812,
+            "friendly_name": "Staging",
+            "url": "https://staging.example.com/",
+            "type": 1,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 0,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0
+          }
+        ]
+      }
+    }
+  ]
+}

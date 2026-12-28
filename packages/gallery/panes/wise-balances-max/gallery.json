@@ -1,0 +1,26 @@
+{
+  "order": 2121,
+  "plan": "max",
+  "extends": "wise-balances",
+  "summary": "Wise balances with a total in your currency, recent activity and a rate pair with its history.",
+  "tags": ["wise", "banking", "finance", "currency", "balances", "exchange-rates", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Token.",
+      "text": "Create a read-only personal API token in your Wise account settings under Developer tools (Wise offers these on business accounts) and bind it to the pane. Balance statements are not used; they need extra verification in many regions."
+    },
+    {
+      "head": "Balances.",
+      "text": "Every 10 minutes the pane reads the profile's balances and jars and its 20 latest activities, such as card payments, transfers and conversions."
+    },
+    {
+      "head": "Total.",
+      "text": "Once an hour it asks Wise for today's rate from each of your other currencies to your home currency and adds everything up."
+    },
+    {
+      "head": "Rate pair.",
+      "text": "Once an hour it also reads the daily history of the rate pair in settings and draws it over 30 days, 90 days or a year, with the change over that time."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 4402,
+  "plan": "pro",
+  "summary": "US volcanoes above normal right now, with their colour code and alert level, from the USGS.",
+  "tags": ["volcanoes", "usgs", "science", "earth", "alerts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the USGS Volcano Hazards Program's public notice service for the volcanoes whose level is above normal. No key is needed."
+    },
+    {
+      "head": "Filter.",
+      "text": "Keep All, or pick one observatory in settings, such as Alaska or Hawaii."
+    },
+    {
+      "head": "Show.",
+      "text": "Each volcano gets its aviation colour code, its alert level, its observatory and how long ago the last notice went out. Click one to open that notice on usgs.gov."
+    }
+  ]
+}

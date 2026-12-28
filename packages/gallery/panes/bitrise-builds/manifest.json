@@ -1,0 +1,20 @@
+{
+  "name": "Bitrise builds",
+  "description": "The last 15 builds of a Bitrise app: success, failed, running or aborted, with workflow, branch or pull request, commit message and duration.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "app": {
+      "type": "string",
+      "label": "App title (empty: the most recently built app)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "BITRISE_TOKEN": {
+      "label": "Bitrise personal access token",
+      "hosts": ["api.bitrise.io"],
+      "required": true
+    }
+  },
+  "network": ["api.bitrise.io"]
+}

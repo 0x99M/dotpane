@@ -1,0 +1,28 @@
+<div class="pane">
+  <div class="board-wrap">
+    <div id="board" class="board" role="group" aria-label="Chess board"></div>
+  </div>
+  <aside>
+    <header>
+      <span id="turn" class="turn">Puzzle of the day</span>
+      <span id="rating" class="small"></span>
+    </header>
+    <p id="status" class="status" role="status">Loading the puzzle…</p>
+    <ol id="moves" class="moves" aria-label="Moves played"></ol>
+    <div class="buttons">
+      <button id="hint" type="button">Hint</button>
+      <button id="solve" type="button">Show solution</button>
+      <button id="reset" type="button">Start over</button>
+    </div>
+    <p id="themes" class="small"></p>
+    <p id="game" class="small"></p>
+    <section class="record">
+      <div class="row">
+        <h3>Last 30 days</h3>
+        <span id="streak" class="small"></span>
+      </div>
+      <ol id="days" class="days" aria-label="Days solved"></ol>
+    </section>
+    <a id="open" target="_blank" rel="noopener noreferrer">Open on lichess.org</a>
+  </aside>
+</div>

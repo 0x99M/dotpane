@@ -1,0 +1,21 @@
+# The Railway CLI for deploy.yml, pinned to a release and verified against its published SHA-256
+# (docs/DEPENDENCIES.md). The npm package would download the binary in an unverified postinstall.
+name: railway-cli
+description: Install the pinned Railway CLI
+runs:
+  using: composite
+  steps:
+    - name: Install Railway CLI v5.71.0 (checksum-pinned)
+      shell: bash
+      run: |
+        # GitHub's release CDN sometimes answers 5xx for minutes; retry before failing the gate.
+        curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors -o railway.tgz \
+          https://github.com/railwayapp/cli/releases/download/v5.71.0/railway-v5.71.0-x86_64-unknown-linux-musl.tar.gz
+        echo "2e682fd2ddf8d6fdf9e46d9d99d99646ff0022a6abb0c2bca93011348a269fb9  railway.tgz" | sha256sum -c -
+        mkdir -p "$RUNNER_TEMP/railway-cli"
+        tar xzf railway.tgz -C "$RUNNER_TEMP/railway-cli"
+        rm railway.tgz
+        echo "$RUNNER_TEMP/railway-cli" >> "$GITHUB_PATH"
+    - name: Railway CLI version
+      shell: bash
+      run: railway --version

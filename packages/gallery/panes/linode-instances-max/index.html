@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <strong>Linode monitor</strong>
+    <span id="balance"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Linodes"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <h3 id="cpu-label">CPU, last 24 hours</h3>
+      <svg id="cpu" class="chart" role="img" aria-label="CPU use"></svg>
+      <h3 id="net-label">Public IPv4 network, last 24 hours</h3>
+      <svg id="net" class="chart" role="img" aria-label="Network traffic"></svg>
+      <h3 id="io-label">Disk IO, last 24 hours</h3>
+      <svg id="io" class="chart small" role="img" aria-label="Disk IO"></svg>
+      <h3 id="transfer-label">Network transfer this month</h3>
+      <span class="meter"><span id="transfer" class="fill"></span></span>
+      <p id="actions" class="actions"></p>
+      <p id="note" class="msg" role="status"></p>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

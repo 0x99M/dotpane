@@ -1,0 +1,19 @@
+<div class="pane">
+  <form id="add" class="add">
+    <label class="sr" for="text">New task</label>
+    <input id="text" maxlength="80" autocomplete="off" placeholder="New task" />
+    <label class="sr" for="box">Box</label>
+    <select id="box">
+      <option value="0">Do first</option>
+      <option value="1">Schedule</option>
+      <option value="2">Delegate</option>
+      <option value="3">Drop</option>
+    </select>
+    <button type="submit">Add</button>
+  </form>
+  <div id="grid" class="grid" data-dash-private></div>
+  <footer>
+    <span id="score"></span>
+    <button id="clear" type="button" hidden>Clear done</button>
+  </footer>
+</div>

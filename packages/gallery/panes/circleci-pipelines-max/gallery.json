@@ -1,0 +1,26 @@
+{
+  "order": 1207,
+  "plan": "max",
+  "extends": "circleci-pipelines",
+  "summary": "CircleCI success rates and durations per workflow, recent run times, and rerun from failed.",
+  "tags": ["circleci", "devops", "ci", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Insights.",
+      "text": "Every 30 minutes the pane asks CircleCI Insights for each workflow's success rate, runs, median and p95 duration and credits over the chosen window, and for the recent runs of the picked workflow."
+    },
+    {
+      "head": "Chart.",
+      "text": "A bar per run of the picked workflow, oldest to newest: its height is how long the run took, its colour whether it passed."
+    },
+    {
+      "head": "Pipelines.",
+      "text": "Every 5 minutes it reads the newest pipelines; workflows are fetched only while new or running, and finished ones are kept in storage."
+    },
+    {
+      "head": "Rerun.",
+      "text": "A failed workflow gets a Rerun button. After you confirm, CircleCI reruns it from its failed jobs."
+    }
+  ]
+}

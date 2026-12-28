@@ -1,0 +1,13 @@
+{
+  "name": "Render deploys",
+  "description": "Your Render services with the last 20 deploys of the one you pick: status, trigger, commit and build time, a chart of deploy times, and buttons to deploy, clear the build cache, suspend and resume.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "RENDER_TOKEN": {
+      "label": "Render API key",
+      "hosts": ["api.render.com"],
+      "required": true
+    }
+  },
+  "network": ["api.render.com"]
+}

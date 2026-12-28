@@ -1,0 +1,199 @@
+---
+// The four policies (docs/design/site/SiteLegal.dc.html): one layout, the text is data
+// (src/data/legal.ts). SITE-P09 to SITE-P12.
+import Base from '../layouts/Base.astro';
+import { CLOSED_NOTES, LEGAL, LEGAL_NAV, type LegalKey } from '../data/legal.ts';
+import { organization } from '../lib/schema.ts';
+import { CLOSED, OPERATOR, PAGES, SUPPORT_EMAIL, formatDate, isoDay } from '../lib/site.ts';
+
+interface Props {
+  doc: LegalKey;
+  path: '/terms' | '/privacy' | '/refund' | '/acceptable-use';
+}
+const { doc, path } = Astro.props;
+const meta = PAGES[path];
+const text = LEGAL[doc];
+const updated = new Date(`${meta.updated}T00:00:00Z`);
+---
+
+<Base path={path} title={meta.title} description={meta.description} schema={[organization()]} gap={56} phoneGap={40}>
+  <div class="sl-wrap">
+    <nav class="sl-side" aria-label="Policies">
+      <div class="sl-label">Policies</div>
+      {
+        LEGAL_NAV.map((d) => (
+          <a href={d.href} aria-current={d.key === doc ? 'page' : undefined} class:list={{ on: d.key === doc }}>
+            {d.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <main id="main" class="sl-doc">
+      <header>
+        <h1>{text.title}</h1>
+        <p class="sl-date">Last updated: <time datetime={isoDay(updated)}>{formatDate(updated)}</time></p>
+        <p class="sl-lead">{text.lead}</p>
+      </header>
+      {
+        [...(CLOSED ? [CLOSED_NOTES[doc]] : []), ...text.sections].map((s) => (
+          <section>
+            <h2>{s.heading}</h2>
+            {s.paras.map((p) => (
+              <p>{p}</p>
+            ))}
+            {s.items.length > 0 && (
+              <ul>
+                {s.items.map((i) => (
+                  <li>{i}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))
+      }
+      <footer>
+        <span>Questions about this page: <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></span>
+        <span class="sl-op">Dotpane is operated by {OPERATOR}.</span>
+      </footer>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .sl-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    line-height: 1.6;
+  }
+  .sl-side {
+    flex: 0 0 220px;
+    position: sticky;
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 18px 12px;
+    border-radius: 24px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+    font-size: 14.5px;
+  }
+  .sl-label {
+    padding: 0 12px 4px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .sl-side a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    color: var(--ink);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .sl-side a.on {
+    background: var(--page);
+    font-weight: 700;
+  }
+  .sl-doc {
+    flex: 1;
+    min-width: 0;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: clamp(26px, 4.4cqi, 52px);
+    border-radius: 32px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(32px, 4.6cqi, 52px);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.04;
+  }
+  .sl-date {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  .sl-lead {
+    margin: 0;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  h2 {
+    margin: 8px 0 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  section p {
+    margin: 0;
+    color: var(--body);
+  }
+  ul {
+    margin: 0;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--body);
+  }
+  footer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+    padding: 20px 22px;
+    border-radius: 20px;
+    background: var(--wash);
+    font-size: 15px;
+  }
+  footer a {
+    font-weight: 700;
+  }
+  .sl-op {
+    color: var(--secondary);
+  }
+  @container (max-width: 820px) {
+    .sl-wrap {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .sl-side {
+      position: static;
+      flex: none;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-self: stretch;
+      padding: 6px;
+      border-radius: 26px;
+    }
+    .sl-label {
+      display: none;
+    }
+  }
+  @container (max-width: 560px) {
+    .sl-doc {
+      padding: 26px 22px;
+    }
+  }
+</style>

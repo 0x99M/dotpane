@@ -1,0 +1,26 @@
+{
+  "order": 1315,
+  "plan": "max",
+  "extends": "linode-instances",
+  "summary": "Linodes with 24-hour CPU, network and disk charts, monthly transfer, balance and power buttons.",
+  "tags": ["linode", "akamai", "servers", "cloud", "monitoring", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Linodes; every 20 minutes the picked one's stats and network transfer; every hour your account balance."
+    },
+    {
+      "head": "Chart.",
+      "text": "CPU is shown as a share of all the instance's cores. Network shows incoming IPv4 traffic as the lime area and outgoing as the line; a third chart shows disk IO."
+    },
+    {
+      "head": "Bill.",
+      "text": "The header shows charges accrued this month and your balance or credit. A bar shows this month's transfer against the instance's quota."
+    },
+    {
+      "head": "Act.",
+      "text": "Reboot or shut down a running Linode, or boot an offline one. Each button asks for a second click; the token needs Linodes read/write."
+    }
+  ]
+}

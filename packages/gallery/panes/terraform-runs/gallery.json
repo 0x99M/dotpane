@@ -1,0 +1,16 @@
+{
+  "order": 3416,
+  "summary": "The latest runs of an HCP Terraform workspace with status and planned resource changes.",
+  "tags": ["terraform", "hcp", "infrastructure", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the HCP Terraform API for the last 10 runs of your workspace and their plans, with your API token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows applied, errored, waiting for confirmation or in progress. Each run shows its message, what it would add, change and destroy, and what started it."
+    }
+  ]
+}

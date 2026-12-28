@@ -1,0 +1,18 @@
+<div class="pane">
+  <header>
+    <strong id="title">Coda</strong>
+    <span id="count"></span>
+  </header>
+  <div id="tools" class="bar" hidden>
+    <label class="sr" for="search">Filter rows</label>
+    <input id="search" type="search" placeholder="Filter rows" autocomplete="off" />
+    <label class="sr" for="where">Column to filter</label>
+    <select id="where"></select>
+    <button id="add-toggle" type="button" class="act" aria-expanded="false" aria-controls="add">
+      Add row
+    </button>
+  </div>
+  <form id="add" hidden></form>
+  <div id="body" class="list"></div>
+  <p id="msg" class="msg" hidden></p>
+</div>

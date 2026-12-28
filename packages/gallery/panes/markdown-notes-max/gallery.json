@@ -1,0 +1,26 @@
+{
+  "order": 1605,
+  "plan": "max",
+  "extends": "markdown-notes",
+  "summary": "Up to 60 Markdown notes with search, #tags, tables and task boxes you tick in the preview.",
+  "tags": ["notes", "markdown", "writing", "productivity", "tags", "search"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Write.",
+      "text": "Each note is Markdown with headings, lists, task boxes, quotes, code, links and tables. The first line becomes its title in the list."
+    },
+    {
+      "head": "Find.",
+      "text": "Search matches every word you type across all notes. Write #tags anywhere in a note; the chips above the list filter by tag."
+    },
+    {
+      "head": "Tick.",
+      "text": "Task boxes in the preview can be ticked; the pane flips the [ ] in the source for you. The preview is built from DOM nodes, never HTML strings."
+    },
+    {
+      "head": "Keep.",
+      "text": "Each note is its own dash.storage value, saved 1.5 seconds after you stop typing, with an index of notes and edit times."
+    }
+  ]
+}

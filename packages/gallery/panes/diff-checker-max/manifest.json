@@ -1,0 +1,14 @@
+{
+  "name": "Diff studio",
+  "description": "Compare two texts side by side or as a unified diff, with the changed words marked inside each changed line. Ignore spaces or case, choose how many lines of context to keep, jump from change to change, and copy the result as a patch. Worked out in your browser and kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Side by side", "Unified", "Texts"],
+      "default": "Side by side"
+    }
+  },
+  "network": []
+}

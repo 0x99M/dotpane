@@ -1,0 +1,21 @@
+{
+  "name": "Capitals by continent",
+  "description": "Learn every capital, continent by continent. Pick from four, type the name (accents and small typos forgiven), or go the other way and name the country. Countries you miss come back in a review round, and a bar per continent shows how many you know. All 193 UN members are built in; progress is kept in the pane, works offline.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "continent": {
+      "type": "select",
+      "label": "Start with",
+      "options": [
+        "The whole world",
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "default": "Europe"
+    }
+  }
+}

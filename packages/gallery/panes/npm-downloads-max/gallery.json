@@ -1,0 +1,22 @@
+{
+  "order": 415,
+  "plan": "max",
+  "extends": "npm-downloads",
+  "summary": "Up to five npm packages on a 90-day downloads chart, with their latest versions.",
+  "tags": ["npm", "javascript", "devops", "stats", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks npm's public download counts API for 90 days of each package, and npm's registry search for its latest version. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Smooth.",
+      "text": "Each line is the downloads of the 7 days up to that day, so weekends don't make it jagged."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each package shows its weekly downloads, the change on four weeks earlier and its latest version. The chart is logarithmic by default, so small packages stay visible next to big ones."
+    }
+  ]
+}

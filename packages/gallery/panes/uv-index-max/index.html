@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <span id="title" class="title">UV day planner</span>
+    <span id="date"></span>
+  </header>
+  <div class="body">
+    <section class="main">
+      <p id="summary" class="summary">Loading…</p>
+      <div class="chart">
+        <svg
+          id="chart"
+          viewBox="0 0 480 200"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Hourly UV index"
+        ></svg>
+        <div id="axis" class="axis" aria-hidden="true"></div>
+      </div>
+    </section>
+    <ol id="places" class="list"></ol>
+  </div>
+  <footer>
+    EPA Envirofacts · NWS UV forecast · Low 0–2, Moderate 3–5, High 6–7, Very high 8–10, Extreme 11+
+  </footer>
+</div>

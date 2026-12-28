@@ -1,0 +1,24 @@
+{
+  "name": "Word finder",
+  "description": "Every kind of related word Wordnik knows for a word: rhymes, synonyms, antonyms, words used alike, broader and narrower terms, equivalents and words from the same root. Filter by first letters and length, see the word's syllables, and collect the words you like into a saved list. Uses your own free Wordnik API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "word": { "type": "string", "label": "Word to show first", "default": "light" },
+    "perKind": {
+      "type": "number",
+      "label": "Most words per kind",
+      "default": 40,
+      "min": 5,
+      "max": 100
+    }
+  },
+  "secrets": {
+    "WORDNIK_API_KEY": {
+      "label": "Wordnik API key",
+      "hosts": ["api.wordnik.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.wordnik.com"]
+}

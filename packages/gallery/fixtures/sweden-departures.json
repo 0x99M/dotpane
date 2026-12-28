@@ -1,0 +1,424 @@
+{
+  "responses": [
+    {
+      "match": ["realtime-api.trafiklab.se/v1/departures/740000001"],
+      "json": {
+        "timestamp": "2026-11-17T17:31:12",
+        "query": {
+          "queryTime": "2026-11-17T17:31:00",
+          "query": "740000001"
+        },
+        "stops": [
+          {
+            "id": "1",
+            "name": "Stockholm Centralstation",
+            "lat": 59.331537,
+            "lon": 18.054943,
+            "transport_modes": ["TRAIN", "BUS"],
+            "alerts": []
+          },
+          {
+            "id": "1617",
+            "name": "Stockholm City",
+            "lat": 59.331139,
+            "lon": 18.059447,
+            "transport_modes": ["TRAIN"],
+            "alerts": []
+          },
+          {
+            "id": "12275",
+            "name": "T-Centralen",
+            "lat": 59.33212,
+            "lon": 18.062138,
+            "transport_modes": ["METRO"],
+            "alerts": []
+          }
+        ],
+        "departures": [
+          {
+            "scheduled": "2026-11-17T17:32:12",
+            "realtime": "2026-11-17T17:32:12",
+            "delay": 0,
+            "canceled": false,
+            "route": {
+              "name": null,
+              "designation": "17",
+              "transport_mode_code": 401,
+              "transport_mode": "METRO",
+              "direction": "Skarpnäck",
+              "origin": {
+                "id": "12275",
+                "name": "T-Centralen"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Skarpnäck"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690037",
+              "start_date": "2026-11-17",
+              "technical_number": 101
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "12275",
+              "name": "T-Centralen",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "3"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "3"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:33:12",
+            "realtime": "2026-11-17T17:34:12",
+            "delay": 60,
+            "canceled": false,
+            "route": {
+              "name": null,
+              "designation": "13",
+              "transport_mode_code": 401,
+              "transport_mode": "METRO",
+              "direction": "Norsborg",
+              "origin": {
+                "id": "12275",
+                "name": "T-Centralen"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Norsborg"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690074",
+              "start_date": "2026-11-17",
+              "technical_number": 102
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "12275",
+              "name": "T-Centralen",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "1"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "1"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:35:12",
+            "realtime": "2026-11-17T17:35:12",
+            "delay": 0,
+            "canceled": false,
+            "route": {
+              "name": null,
+              "designation": "43",
+              "transport_mode_code": 100,
+              "transport_mode": "TRAIN",
+              "direction": "Södertälje centrum",
+              "origin": {
+                "id": "1617",
+                "name": "Stockholm City"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Södertälje centrum"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690148",
+              "start_date": "2026-11-17",
+              "technical_number": 104
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "1617",
+              "name": "Stockholm City",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "1"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "1"
+            },
+            "alerts": [
+              {
+                "type": "MAINTENANCE",
+                "title": "Pendeltåg 43: ändrade tider kvällstid",
+                "text": "Pendeltåg 43 går var 30:e minut mellan Stockholm City och Södertälje centrum efter kl 21 på grund av banarbete."
+              }
+            ],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:36:12",
+            "realtime": "2026-11-17T17:36:12",
+            "delay": 0,
+            "canceled": false,
+            "route": {
+              "name": "SJ Snabbtåg",
+              "designation": "540",
+              "transport_mode_code": 100,
+              "transport_mode": "TRAIN",
+              "direction": "Göteborg C",
+              "origin": {
+                "id": "1",
+                "name": "Stockholm Centralstation"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Göteborg C"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690185",
+              "start_date": "2026-11-17",
+              "technical_number": 105
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SJ",
+              "operator": "SJ"
+            },
+            "stop": {
+              "id": "1",
+              "name": "Stockholm Centralstation",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "13"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "15"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:38:12",
+            "realtime": "2026-11-17T17:41:12",
+            "delay": 180,
+            "canceled": false,
+            "route": {
+              "name": null,
+              "designation": "41",
+              "transport_mode_code": 100,
+              "transport_mode": "TRAIN",
+              "direction": "Uppsala C",
+              "origin": {
+                "id": "1617",
+                "name": "Stockholm City"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Uppsala C"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690259",
+              "start_date": "2026-11-17",
+              "technical_number": 107
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "1617",
+              "name": "Stockholm City",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "2"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "2"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:40:12",
+            "realtime": "2026-11-17T17:40:12",
+            "delay": 0,
+            "canceled": false,
+            "route": {
+              "name": null,
+              "designation": "69",
+              "transport_mode_code": 700,
+              "transport_mode": "BUS",
+              "direction": "Blockhusudden",
+              "origin": {
+                "id": "1",
+                "name": "Stockholm Centralstation"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Blockhusudden"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690333",
+              "start_date": "2026-11-17",
+              "technical_number": 109
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "1",
+              "name": "Stockholm Centralstation",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "D"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "D"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:42:12",
+            "realtime": "2026-11-17T17:42:12",
+            "delay": 0,
+            "canceled": false,
+            "route": {
+              "name": "Arlanda Express",
+              "designation": "11",
+              "transport_mode_code": 100,
+              "transport_mode": "TRAIN",
+              "direction": "Arlanda C",
+              "origin": {
+                "id": "1",
+                "name": "Stockholm Centralstation"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Arlanda C"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690407",
+              "start_date": "2026-11-17",
+              "technical_number": 111
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "Arlanda Express",
+              "operator": "Arlanda Express"
+            },
+            "stop": {
+              "id": "1",
+              "name": "Stockholm Centralstation",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "2"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "2"
+            },
+            "alerts": [],
+            "is_realtime": true
+          },
+          {
+            "scheduled": "2026-11-17T17:45:12",
+            "realtime": "2026-11-17T17:45:12",
+            "delay": 0,
+            "canceled": true,
+            "route": {
+              "name": null,
+              "designation": "14",
+              "transport_mode_code": 401,
+              "transport_mode": "METRO",
+              "direction": "Mörby centrum",
+              "origin": {
+                "id": "12275",
+                "name": "T-Centralen"
+              },
+              "destination": {
+                "id": "0",
+                "name": "Mörby centrum"
+              }
+            },
+            "trip": {
+              "trip_id": "141010001327690518",
+              "start_date": "2026-11-17",
+              "technical_number": 114
+            },
+            "agency": {
+              "id": "505000000000000001",
+              "name": "SL",
+              "operator": "SL"
+            },
+            "stop": {
+              "id": "12275",
+              "name": "T-Centralen",
+              "lat": 59.33,
+              "lon": 18.058
+            },
+            "scheduled_platform": {
+              "id": "9022001001001001",
+              "designation": "4"
+            },
+            "realtime_platform": {
+              "id": "9022001001001001",
+              "designation": "4"
+            },
+            "alerts": [],
+            "is_realtime": true
+          }
+        ]
+      }
+    }
+  ]
+}

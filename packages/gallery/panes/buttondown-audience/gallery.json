@@ -1,0 +1,20 @@
+{
+  "order": 612,
+  "summary": "Your Buttondown subscriber count, new sign-ups and how the last email did.",
+  "tags": ["buttondown", "newsletter", "email", "audience"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 15 minutes the pane asks Buttondown's API how many regular subscribers you have, and how many joined in the last 30 days, with your API key as a placeholder."
+    },
+    {
+      "head": "Last email.",
+      "text": "A third call reads your latest sent email and its analytics."
+    },
+    {
+      "head": "Rates.",
+      "text": "Open and click rates are unique opens and clicks divided by successful deliveries."
+    }
+  ]
+}

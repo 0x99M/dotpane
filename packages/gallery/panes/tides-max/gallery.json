@@ -1,0 +1,22 @@
+{
+  "order": 1021,
+  "plan": "max",
+  "extends": "tides",
+  "summary": "48-hour tide curves for several NOAA stations, with highs, lows and water temperature.",
+  "tags": ["tides", "ocean", "noaa", "outdoors", "charts", "weather"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Stations.",
+      "text": "Every 30 minutes the pane asks NOAA's Tides and Currents API, with no key, for the highs and lows at each of your stations. Each tab shows the station's next tide."
+    },
+    {
+      "head": "Curve.",
+      "text": "For the open station it asks for a prediction every 30 minutes over 48 hours, from 6 hours ago, and draws it as a curve with the highs, the lows and a line for now."
+    },
+    {
+      "head": "Water.",
+      "text": "It reads the latest water temperature where the station measures it. Times are in your own time zone; heights are above mean lower low water."
+    }
+  ]
+}

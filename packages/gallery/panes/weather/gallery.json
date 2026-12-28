@@ -1,0 +1,20 @@
+{
+  "order": 1002,
+  "summary": "Current conditions and today's high and low for a city, from OpenWeatherMap.",
+  "tags": ["weather", "forecast", "openweathermap"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The pane looks up the city in its settings with OpenWeatherMap's geocoding API once, and keeps the coordinates in pane storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it asks for the current weather and the next 24 hours of the forecast, with your API key as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "It shows the temperature, the sky, what it feels like, humidity, wind, and today's high and low taken from the forecast."
+    }
+  ]
+}

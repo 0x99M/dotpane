@@ -1,0 +1,471 @@
+{
+  "responses": [
+    {
+      "match": ["backboard.railway.com/graphql/v2"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "projectToken": {
+            "project": {
+              "name": "example-shop"
+            },
+            "environment": {
+              "name": "production",
+              "serviceInstances": {
+                "edges": [
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "serviceName": "web",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003d-cdab-8c75b9187834",
+                        "status": "SUCCESS",
+                        "createdAt": "__AGO_35m__",
+                        "staticUrl": "web-production-3f1a.up.railway.app"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "serviceName": "api",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003e-6be3-062f3862f449",
+                        "status": "DEPLOYING",
+                        "createdAt": "__AGO_2m__",
+                        "staticUrl": "api-production-3f1a.up.railway.app"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "serviceName": "worker",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003f-0a1a-7fe8b7ad705e",
+                        "status": "CRASHED",
+                        "createdAt": "__AGO_300m__",
+                        "staticUrl": null
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "serviceId": "00000000-0000-0002-78dd-e6e5fd29f054",
+                      "serviceName": "Postgres",
+                      "latestDeployment": {
+                        "id": "00000000-0000-003f-a851-f9a236f7ec73",
+                        "status": "SUCCESS",
+                        "createdAt": "__AGO_17280m__",
+                        "staticUrl": null
+                      }
+                    }
+                  }
+                ]
+              },
+              "deployments": {
+                "edges": [
+                  {
+                    "node": {
+                      "id": "00000000-0000-003d-cdab-8c75b9187834",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "SUCCESS",
+                      "createdAt": "__AGO_35m__",
+                      "statusUpdatedAt": "__AGO_32m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "9e3779b1c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Fix cart total rounding",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-007c-d7c6-0c5e70c5e892",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "SUCCESS",
+                      "createdAt": "__AGO_225m__",
+                      "statusUpdatedAt": "__AGO_222m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "3c6ef362c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Bump dependencies",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-007d-75fd-8617f01064a7",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_415m__",
+                      "statusUpdatedAt": "__AGO_412m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "daa66d13c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Retry webhooks on 5xx",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-007e-1434-ffd16f5ae0bc",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "FAILED",
+                      "createdAt": "__AGO_605m__",
+                      "statusUpdatedAt": "__AGO_602m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "78dde6c4c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Cache product images",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-007e-b26c-798aeea55cd1",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_795m__",
+                      "statusUpdatedAt": "__AGO_792m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "17156075c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Split checkout into steps",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-007f-50a3-f3446defd8e6",
+                      "serviceId": "00000000-0000-0000-9e37-79b97f4a7c15",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_985m__",
+                      "statusUpdatedAt": "__AGO_982m__",
+                      "staticUrl": "web-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "b54cda26c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Add order export",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-003e-6be3-062f3862f449",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "DEPLOYING",
+                      "createdAt": "__AGO_2m__",
+                      "statusUpdatedAt": "__AGO_1m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "538453d7c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Fix cart total rounding",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0080-8d12-e6b76c84d110",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "SUCCESS",
+                      "createdAt": "__AGO_192m__",
+                      "statusUpdatedAt": "__AGO_189m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "f1bbcd88c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Bump dependencies",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0081-2b4a-6070ebcf4d25",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_382m__",
+                      "statusUpdatedAt": "__AGO_379m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "8ff34739c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Retry webhooks on 5xx",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0081-c981-da2a6b19c93a",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "FAILED",
+                      "createdAt": "__AGO_572m__",
+                      "statusUpdatedAt": "__AGO_569m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "2e2ac0eac0ffee1234567890abcdef12345678",
+                        "commitMessage": "Cache product images",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0082-67b9-53e3ea64454f",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_762m__",
+                      "statusUpdatedAt": "__AGO_759m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "cc623a9bc0ffee1234567890abcdef12345678",
+                        "commitMessage": "Split checkout into steps",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0083-05f0-cd9d69aec164",
+                      "serviceId": "00000000-0000-0001-3c6e-f372fe94f82a",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_952m__",
+                      "statusUpdatedAt": "__AGO_949m__",
+                      "staticUrl": "api-production-3f1a.up.railway.app",
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "6a99b44cc0ffee1234567890abcdef12345678",
+                        "commitMessage": "Add order export",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-003f-0a1a-7fe8b7ad705e",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "CRASHED",
+                      "createdAt": "__AGO_300m__",
+                      "statusUpdatedAt": "__AGO_297m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "08d12dfdc0ffee1234567890abcdef12345678",
+                        "commitMessage": "Fix cart total rounding",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0084-425f-c1106843b98e",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "SUCCESS",
+                      "createdAt": "__AGO_490m__",
+                      "statusUpdatedAt": "__AGO_487m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "a708a7aec0ffee1234567890abcdef12345678",
+                        "commitMessage": "Bump dependencies",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0084-e097-3ac9e78e35a3",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_680m__",
+                      "statusUpdatedAt": "__AGO_677m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "4540215fc0ffee1234567890abcdef12345678",
+                        "commitMessage": "Retry webhooks on 5xx",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0085-7ece-b48366d8b1b8",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "FAILED",
+                      "createdAt": "__AGO_870m__",
+                      "statusUpdatedAt": "__AGO_867m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "e3779b10c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Cache product images",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0086-1d06-2e3ce6232dcd",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_1060m__",
+                      "statusUpdatedAt": "__AGO_1057m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "81af14c1c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Split checkout into steps",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-0086-bb3d-a7f6656da9e2",
+                      "serviceId": "00000000-0000-0001-daa6-6d2c7ddf743f",
+                      "status": "REMOVED",
+                      "createdAt": "__AGO_1250m__",
+                      "statusUpdatedAt": "__AGO_1247m__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "branch": "main",
+                        "commitHash": "1fe68e72c0ffee1234567890abcdef12345678",
+                        "commitMessage": "Add order export",
+                        "commitAuthor": "Ada Example",
+                        "repo": "example/shop"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  },
+                  {
+                    "node": {
+                      "id": "00000000-0000-003f-a851-f9a236f7ec73",
+                      "serviceId": "00000000-0000-0002-78dd-e6e5fd29f054",
+                      "status": "SUCCESS",
+                      "createdAt": "__AGO_12d__",
+                      "statusUpdatedAt": "__AGO_12d__",
+                      "staticUrl": null,
+                      "canRedeploy": true,
+                      "meta": {
+                        "image": "ghcr.io/railwayapp-templates/postgres-ssl:16"
+                      },
+                      "creator": {
+                        "name": "Ada Example"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

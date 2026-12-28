@@ -1,0 +1,82 @@
+<div class="pane">
+  <div class="cards">
+    <div><span>Saved in all</span><b id="total" data-dash-private></b></div>
+    <div><span>Still to save</span><b id="left" data-dash-private></b></div>
+    <div><span>Needed a month</span><b id="need" data-dash-private></b></div>
+    <div id="fit-card"><span>Your monthly saving</span><b id="fit" data-dash-private></b></div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="goals">Goals</button>
+    <button type="button" role="tab" data-tab="plan">Plan</button>
+    <button type="button" role="tab" data-tab="history">History</button>
+  </div>
+  <section id="panel-goals" class="panel">
+    <ul id="goals" data-dash-private class="rows goals" aria-label="Goals"></ul>
+    <form id="new" class="add">
+      <input
+        id="n-name"
+        data-dash-private
+        type="text"
+        maxlength="40"
+        placeholder="New goal"
+        aria-label="New goal name"
+        required
+      />
+      <input
+        id="n-target"
+        data-dash-private
+        type="text"
+        inputmode="decimal"
+        placeholder="Target"
+        aria-label="Target"
+        required
+      />
+      <input id="n-date" type="date" aria-label="Wanted by" required />
+      <button type="submit" class="primary">Add goal</button>
+    </form>
+  </section>
+  <section id="panel-plan" class="panel" hidden>
+    <form id="plan" class="fields">
+      <label
+        >I can save a month <input id="monthly" data-dash-private type="text" inputmode="decimal"
+      /></label>
+      <label>Interest % a year <input id="rate" type="number" min="0" max="20" step="0.1" /></label>
+    </form>
+    <svg
+      id="timeline"
+      data-dash-private
+      class="timeline"
+      viewBox="0 0 400 100"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span>Now</span><span id="t-mid"></span><span id="t-end"></span></div>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Goal</th>
+            <th>Needs a month</th>
+            <th>Gets</th>
+            <th>Done by</th>
+            <th>Wanted by</th>
+          </tr>
+        </thead>
+        <tbody id="plan-rows" data-dash-private></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="panel-history" class="panel" hidden>
+    <svg
+      id="months"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 400 100"
+      preserveAspectRatio="none"
+      role="img"
+    ></svg>
+    <div class="axis"><span id="m0"></span><span id="m1"></span></div>
+    <ul id="log" data-dash-private class="rows" aria-label="Deposits"></ul>
+  </section>
+  <p id="error" class="error" hidden></p>
+</div>

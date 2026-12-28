@@ -1,0 +1,535 @@
+{
+  "responses": [
+    {
+      "match": ["api.incident.io/v2/incidents?page_size=50"],
+      "json": {
+        "incidents": [
+          {
+            "call_url": "https://meet.example.com/inc-482",
+            "created_at": "__AGO_95m__",
+            "creator": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            },
+            "custom_field_entries": [],
+            "debriefs": [],
+            "duration_metrics": [],
+            "has_debrief": false,
+            "id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "incident_role_assignments": [
+              {
+                "assignee": {
+                  "email": "alex@example.com",
+                  "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+                  "name": "Alex Example",
+                  "role": "responder",
+                  "slack_user_id": "U0GHAVQ804"
+                },
+                "role": {
+                  "created_at": "__AGO_700d__",
+                  "description": "The person currently coordinating the incident",
+                  "id": "01FH5TZRWMNAFB0DZ23FD1TV9L",
+                  "instructions": "Take point on the incident",
+                  "name": "Incident Lead",
+                  "required": true,
+                  "role_type": "lead",
+                  "shortform": "lead",
+                  "updated_at": "__AGO_700d__"
+                }
+              }
+            ],
+            "incident_status": {
+              "category": "live",
+              "created_at": "__AGO_700d__",
+              "description": "A fix is being rolled out.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9C",
+              "name": "Fixing",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "incident_timestamp_values": [],
+            "incident_type": {
+              "create_in_triage": "optional",
+              "created_at": "__AGO_700d__",
+              "description": "Customer facing production outages",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9X",
+              "is_default": true,
+              "name": "Production outage",
+              "private_incidents_only": false,
+              "updated_at": "__AGO_700d__"
+            },
+            "last_activity_at": "__AGO_6m__",
+            "mode": "standard",
+            "name": "Checkout API returning 500s",
+            "permalink": "https://app.incident.io/example/incidents/482",
+            "postmortem_document_ids": [],
+            "reference": "INC-482",
+            "severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues causing **significant impact**. Immediate response needed.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV96",
+              "name": "Critical",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "slack_channel_id": "C07ABCDEF12",
+            "slack_channel_name": "inc-482-checkout",
+            "slack_channel_url": "https://slack.com/app_redirect?team=T1234&channel=C07ABCDEF12",
+            "slack_team_id": "T02A1FSLE8J",
+            "summary": "About 30% of checkout requests fail with a 500 since the 14:05 deploy.",
+            "team_ids": [],
+            "updated_at": "__AGO_6m__",
+            "visibility": "public",
+            "workload_minutes_late": 0,
+            "workload_minutes_sleeping": 0,
+            "workload_minutes_total": 95.5,
+            "workload_minutes_working": 95.5
+          },
+          {
+            "call_url": "https://meet.example.com/inc-481",
+            "created_at": "__AGO_40m__",
+            "creator": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            },
+            "custom_field_entries": [],
+            "debriefs": [],
+            "duration_metrics": [],
+            "has_debrief": false,
+            "id": "01JCXP1A2B3C4D5E6F7G8H9J0K",
+            "incident_role_assignments": [
+              {
+                "role": {
+                  "created_at": "__AGO_700d__",
+                  "description": "The person currently coordinating the incident",
+                  "id": "01FH5TZRWMNAFB0DZ23FD1TV9L",
+                  "instructions": "Take point on the incident",
+                  "name": "Incident Lead",
+                  "required": true,
+                  "role_type": "lead",
+                  "shortform": "lead",
+                  "updated_at": "__AGO_700d__"
+                }
+              }
+            ],
+            "incident_status": {
+              "category": "triage",
+              "created_at": "__AGO_700d__",
+              "description": "Deciding whether this is an incident.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9T",
+              "name": "Triage",
+              "rank": 0,
+              "updated_at": "__AGO_700d__"
+            },
+            "incident_timestamp_values": [],
+            "incident_type": {
+              "create_in_triage": "optional",
+              "created_at": "__AGO_700d__",
+              "description": "Customer facing production outages",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9X",
+              "is_default": true,
+              "name": "Production outage",
+              "private_incidents_only": false,
+              "updated_at": "__AGO_700d__"
+            },
+            "last_activity_at": "__AGO_6m__",
+            "mode": "standard",
+            "name": "Delayed order emails",
+            "permalink": "https://app.incident.io/example/incidents/481",
+            "postmortem_document_ids": [],
+            "reference": "INC-481",
+            "severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues with **moderate impact** to customers.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV95",
+              "name": "Major",
+              "rank": 2,
+              "updated_at": "__AGO_700d__"
+            },
+            "slack_channel_id": "C07ABCDEF12",
+            "slack_channel_name": "inc-481-delayed",
+            "slack_channel_url": "https://slack.com/app_redirect?team=T1234&channel=C07ABCDEF12",
+            "slack_team_id": "T02A1FSLE8J",
+            "summary": "Order confirmation emails arrive up to 20 minutes late.",
+            "team_ids": [],
+            "updated_at": "__AGO_6m__",
+            "visibility": "public",
+            "workload_minutes_late": 0,
+            "workload_minutes_sleeping": 0,
+            "workload_minutes_total": 95.5,
+            "workload_minutes_working": 95.5
+          },
+          {
+            "call_url": "https://meet.example.com/inc-479",
+            "created_at": "__AGO_2d__",
+            "creator": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            },
+            "custom_field_entries": [],
+            "debriefs": [],
+            "duration_metrics": [],
+            "has_debrief": false,
+            "id": "01JCWZ9Y8X7W6V5U4T3S2R1Q0P",
+            "incident_role_assignments": [
+              {
+                "assignee": {
+                  "email": "sam@example.com",
+                  "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                  "name": "Sam Example",
+                  "role": "responder",
+                  "slack_user_id": "U0GHAVQ805"
+                },
+                "role": {
+                  "created_at": "__AGO_700d__",
+                  "description": "The person currently coordinating the incident",
+                  "id": "01FH5TZRWMNAFB0DZ23FD1TV9L",
+                  "instructions": "Take point on the incident",
+                  "name": "Incident Lead",
+                  "required": true,
+                  "role_type": "lead",
+                  "shortform": "lead",
+                  "updated_at": "__AGO_700d__"
+                }
+              }
+            ],
+            "incident_status": {
+              "category": "paused",
+              "created_at": "__AGO_700d__",
+              "description": "Work is on hold.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9P",
+              "name": "Paused",
+              "rank": 2,
+              "updated_at": "__AGO_700d__"
+            },
+            "incident_timestamp_values": [],
+            "incident_type": {
+              "create_in_triage": "optional",
+              "created_at": "__AGO_700d__",
+              "description": "Customer facing production outages",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9X",
+              "is_default": true,
+              "name": "Production outage",
+              "private_incidents_only": false,
+              "updated_at": "__AGO_700d__"
+            },
+            "last_activity_at": "__AGO_6m__",
+            "mode": "standard",
+            "name": "Search results stale for some products",
+            "permalink": "https://app.incident.io/example/incidents/479",
+            "postmortem_document_ids": [],
+            "reference": "INC-479",
+            "severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues with **low impact**.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV94",
+              "name": "Minor",
+              "rank": 1,
+              "updated_at": "__AGO_700d__"
+            },
+            "slack_channel_id": "C07ABCDEF12",
+            "slack_channel_name": "inc-479-search",
+            "slack_channel_url": "https://slack.com/app_redirect?team=T1234&channel=C07ABCDEF12",
+            "slack_team_id": "T02A1FSLE8J",
+            "summary": "The search index is lagging behind catalogue updates.",
+            "team_ids": [],
+            "updated_at": "__AGO_6m__",
+            "visibility": "public",
+            "workload_minutes_late": 0,
+            "workload_minutes_sleeping": 0,
+            "workload_minutes_total": 95.5,
+            "workload_minutes_working": 95.5
+          }
+        ],
+        "pagination_meta": {
+          "page_size": 50
+        }
+      }
+    },
+    {
+      "match": ["api.incident.io/v1/severities"],
+      "json": {
+        "severities": [
+          {
+            "created_at": "__AGO_700d__",
+            "description": "Issues causing **significant impact**. Immediate response needed.",
+            "id": "01FH5TZRWMNAFB0DZ23FD1TV96",
+            "name": "Critical",
+            "rank": 3,
+            "updated_at": "__AGO_700d__"
+          },
+          {
+            "created_at": "__AGO_700d__",
+            "description": "Issues with **moderate impact** to customers.",
+            "id": "01FH5TZRWMNAFB0DZ23FD1TV95",
+            "name": "Major",
+            "rank": 2,
+            "updated_at": "__AGO_700d__"
+          },
+          {
+            "created_at": "__AGO_700d__",
+            "description": "Issues with **low impact**.",
+            "id": "01FH5TZRWMNAFB0DZ23FD1TV94",
+            "name": "Minor",
+            "rank": 1,
+            "updated_at": "__AGO_700d__"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.incident.io/v2/incident_updates", "incident_id=01JCXQ7Y8K9M2N3P4Q5R6S7T8U"],
+      "json": {
+        "incident_updates": [
+          {
+            "created_at": "__AGO_12m__",
+            "id": "01JCXR5A1B2C3D4E5F6G7H8J9K",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "message": "Rollback of the 14:05 deploy is at 60%. Error rate down to 9%.",
+            "new_incident_status": {
+              "category": "live",
+              "created_at": "__AGO_700d__",
+              "description": "A fix is being rolled out.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9C",
+              "name": "Fixing",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "new_severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues causing **significant impact**. Immediate response needed.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV96",
+              "name": "Critical",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "updater": {
+              "user": {
+                "email": "alex@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+                "name": "Alex Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ804"
+              }
+            }
+          },
+          {
+            "created_at": "__AGO_48m__",
+            "id": "01JCXQZ1A2B3C4D5E6F7G8H9J0",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "message": "Cause found: a missing database index in the new payment query. Rolling back.",
+            "new_incident_status": {
+              "category": "live",
+              "created_at": "__AGO_700d__",
+              "description": "We're actively working on this.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9A",
+              "name": "Investigating",
+              "rank": 1,
+              "updated_at": "__AGO_700d__"
+            },
+            "new_severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues causing **significant impact**. Immediate response needed.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV96",
+              "name": "Critical",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "updater": {
+              "user": {
+                "email": "alex@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+                "name": "Alex Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ804"
+              }
+            }
+          },
+          {
+            "created_at": "__AGO_88m__",
+            "id": "01JCXQ8Z9Y8X7W6V5U4T3S2R1Q",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "message": "Raising to Critical: about 30% of checkouts fail.",
+            "new_incident_status": {
+              "category": "live",
+              "created_at": "__AGO_700d__",
+              "description": "We're actively working on this.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9A",
+              "name": "Investigating",
+              "rank": 1,
+              "updated_at": "__AGO_700d__"
+            },
+            "new_severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues causing **significant impact**. Immediate response needed.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV96",
+              "name": "Critical",
+              "rank": 3,
+              "updated_at": "__AGO_700d__"
+            },
+            "updater": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            }
+          },
+          {
+            "created_at": "__AGO_95m__",
+            "id": "01JCXQ7Z0A1B2C3D4E5F6G7H8J",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "message": "Alert from the checkout error-rate monitor.",
+            "new_incident_status": {
+              "category": "live",
+              "created_at": "__AGO_700d__",
+              "description": "We're actively working on this.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV9A",
+              "name": "Investigating",
+              "rank": 1,
+              "updated_at": "__AGO_700d__"
+            },
+            "new_severity": {
+              "created_at": "__AGO_700d__",
+              "description": "Issues with **moderate impact** to customers.",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TV95",
+              "name": "Major",
+              "rank": 2,
+              "updated_at": "__AGO_700d__"
+            },
+            "updater": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            }
+          }
+        ],
+        "pagination_meta": {
+          "page_size": 25
+        }
+      }
+    },
+    {
+      "match": ["api.incident.io/v3/follow_ups", "incident_id=01JCXQ7Y8K9M2N3P4Q5R6S7T8U"],
+      "json": {
+        "follow_ups": [
+          {
+            "assignee": {
+              "email": "alex@example.com",
+              "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+              "name": "Alex Example",
+              "role": "responder",
+              "slack_user_id": "U0GHAVQ804"
+            },
+            "created_at": "__AGO_30m__",
+            "creator": {
+              "user": {
+                "email": "alex@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+                "name": "Alex Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ804"
+              }
+            },
+            "description": "Add the index to the payments table and a migration check in CI.",
+            "id": "01JCXR1F2G3H4J5K6L7M8N9P0Q",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "labels": [],
+            "priority": {
+              "description": "Do this soon",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TVP2",
+              "name": "High",
+              "rank": 2
+            },
+            "status": "outstanding",
+            "title": "Add missing index on payments.created_at",
+            "updated_at": "__AGO_30m__",
+            "category": {
+              "description": "",
+              "id": "01FH5TZRWMNAFB0DZ23FD1TVC1",
+              "name": "Fix",
+              "rank": 1
+            }
+          },
+          {
+            "assignee": {
+              "email": "sam@example.com",
+              "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+              "name": "Sam Example",
+              "role": "responder",
+              "slack_user_id": "U0GHAVQ805"
+            },
+            "created_at": "__AGO_25m__",
+            "creator": {
+              "user": {
+                "email": "alex@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+                "name": "Alex Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ804"
+              }
+            },
+            "description": "",
+            "id": "01JCXR2F2G3H4J5K6L7M8N9P0R",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "labels": [],
+            "status": "outstanding",
+            "title": "Alert on checkout error rate above 2% for 5 minutes",
+            "updated_at": "__AGO_25m__"
+          },
+          {
+            "assignee": {
+              "email": "alex@example.com",
+              "id": "01GBSQF3FHF7FWZQNWGHAVQ804",
+              "name": "Alex Example",
+              "role": "responder",
+              "slack_user_id": "U0GHAVQ804"
+            },
+            "completed_at": "__AGO_10m__",
+            "created_at": "__AGO_40m__",
+            "creator": {
+              "user": {
+                "email": "sam@example.com",
+                "id": "01GBSQF3FHF7FWZQNWGHAVQ805",
+                "name": "Sam Example",
+                "role": "responder",
+                "slack_user_id": "U0GHAVQ805"
+              }
+            },
+            "description": "",
+            "id": "01JCXR3F2G3H4J5K6L7M8N9P0S",
+            "incident_id": "01JCXQ7Y8K9M2N3P4Q5R6S7T8U",
+            "labels": [],
+            "status": "completed",
+            "title": "Freeze deploys to checkout",
+            "updated_at": "__AGO_10m__"
+          }
+        ],
+        "pagination_meta": {
+          "page_size": 50
+        }
+      }
+    }
+  ]
+}

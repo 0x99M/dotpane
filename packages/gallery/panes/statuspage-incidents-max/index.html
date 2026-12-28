@@ -1,0 +1,38 @@
+<div class="pane">
+  <header>
+    <strong id="title">Statuspage desk</strong>
+    <span id="summary"></span>
+  </header>
+  <div role="group" id="counts" class="counts" aria-label="Components by status"></div>
+  <div class="tabs" role="tablist">
+    <button id="tab-open" type="button" role="tab" data-tab="open" aria-selected="true">
+      Open
+    </button>
+    <button type="button" role="tab" data-tab="components" aria-selected="false">Components</button>
+    <button type="button" role="tab" data-tab="history" aria-selected="false">History</button>
+  </div>
+  <div id="chart" class="chart" hidden></div>
+  <ul id="list" class="list" role="tabpanel"></ul>
+  <form id="form" class="form" hidden>
+    <strong id="form-title" class="form-title"></strong>
+    <label>
+      Status
+      <select id="f-status"></select>
+    </label>
+    <label class="wide">
+      Message
+      <textarea id="f-body" rows="3" maxlength="25000" required></textarea>
+    </label>
+    <div id="f-comps" class="wide comps"></div>
+    <label class="check">
+      <input id="f-notify" type="checkbox" />
+      Notify subscribers
+    </label>
+    <div class="buttons">
+      <button id="f-cancel" type="button" class="act">Cancel</button>
+      <button id="f-post" type="submit" class="act primary">Post update</button>
+    </div>
+  </form>
+  <p id="note" class="msg" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,27 @@
+{
+  "name": "Customer.io workspace",
+  "description": "Customer.io in depth: a 30-day chart of emails sent and opened for any running campaign, your segments with their sizes, and your API-triggered broadcasts, which you can send from the pane.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Account region",
+      "options": ["US", "EU"],
+      "default": "US"
+    },
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Campaigns", "Segments", "Broadcasts"],
+      "default": "Campaigns"
+    }
+  },
+  "secrets": {
+    "CUSTOMERIO_KEY": {
+      "label": "Customer.io App API key",
+      "hosts": ["api.customer.io", "api-eu.customer.io"],
+      "required": true
+    }
+  },
+  "network": ["api.customer.io", "api-eu.customer.io"]
+}

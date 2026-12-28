@@ -1,0 +1,42 @@
+<div class="pane">
+  <aside class="side">
+    <div class="find">
+      <input
+        id="search"
+        data-dash-private
+        type="search"
+        placeholder="Search notes"
+        aria-label="Search notes"
+      />
+      <button id="new" type="button" class="primary">New</button>
+    </div>
+    <div role="group" id="tags" class="tags" data-dash-private aria-label="Tags"></div>
+    <ul id="list" class="list" aria-label="Notes" data-dash-private></ul>
+    <small id="count" class="count"></small>
+  </aside>
+  <section class="main">
+    <div id="editor" class="editor">
+      <header>
+        <div class="tabs" role="tablist" aria-label="View">
+          <button type="button" role="tab" data-view="write">Write</button>
+          <button type="button" role="tab" data-view="split">Split</button>
+          <button type="button" role="tab" data-view="preview">Preview</button>
+        </div>
+        <span id="status" class="status" aria-live="polite"></span>
+        <button id="copy" type="button" class="quiet">Copy</button>
+        <button id="delete" type="button" class="quiet danger">Delete</button>
+      </header>
+      <div class="body">
+        <textarea
+          id="src"
+          data-dash-private
+          maxlength="20000"
+          aria-label="Note in Markdown"
+          placeholder="Write in Markdown"
+        ></textarea>
+        <article id="out" class="md" data-dash-private aria-label="Preview"></article>
+      </div>
+    </div>
+    <p id="empty" class="empty" hidden>Pick a note or press New.</p>
+  </section>
+</div>

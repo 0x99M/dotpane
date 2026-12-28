@@ -1,0 +1,65 @@
+{
+  "responses": [
+    {
+      "match": ["api.github.com/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "waiting": {
+            "issueCount": 2,
+            "nodes": [
+              {
+                "number": 812,
+                "title": "Cache the session lookup",
+                "url": "https://github.com/acme/web/pull/812",
+                "isDraft": false,
+                "createdAt": "__AGO_3d__",
+                "additions": 120,
+                "deletions": 14,
+                "reviewDecision": "REVIEW_REQUIRED",
+                "repository": { "nameWithOwner": "acme/web" },
+                "author": { "login": "octocat" },
+                "commits": {
+                  "nodes": [{ "commit": { "statusCheckRollup": { "state": "SUCCESS" } } }]
+                }
+              },
+              {
+                "number": 77,
+                "title": "Retry webhooks with backoff",
+                "url": "https://github.com/acme/api/pull/77",
+                "isDraft": true,
+                "createdAt": "__AGO_5h__",
+                "additions": 48,
+                "deletions": 3,
+                "reviewDecision": null,
+                "repository": { "nameWithOwner": "acme/api" },
+                "author": null,
+                "commits": { "nodes": [{ "commit": { "statusCheckRollup": null } }] }
+              }
+            ]
+          },
+          "mine": {
+            "issueCount": 1,
+            "nodes": [
+              {
+                "number": 815,
+                "title": "Move billing to the new plans",
+                "url": "https://github.com/acme/web/pull/815",
+                "isDraft": false,
+                "createdAt": "__AGO_1d__",
+                "additions": 402,
+                "deletions": 230,
+                "reviewDecision": "CHANGES_REQUESTED",
+                "repository": { "nameWithOwner": "acme/web" },
+                "author": { "login": "you" },
+                "commits": {
+                  "nodes": [{ "commit": { "statusCheckRollup": { "state": "FAILURE" } } }]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

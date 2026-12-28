@@ -1,0 +1,16 @@
+{
+  "order": 3408,
+  "summary": "The services of a Northflank project and whether each is running, building, deploying or failed.",
+  "tags": ["northflank", "deploys", "hosting", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the Northflank API for the services of your project, with your API token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "A dot shows running, in progress or failed, from the latest build and deployment together, with the service type and tags. Failing services come first."
+    }
+  ]
+}

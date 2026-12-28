@@ -1,0 +1,21 @@
+{
+  "order": 1902,
+  "plan": "pro",
+  "summary": "Gauge height and flow at a US river gauge, with a 24-hour chart and the trend.",
+  "tags": ["rivers", "water", "usgs", "science", "outdoors"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks the USGS Water Data API for the last 24 hours of gauge height and flow at your site, with your free key as a placeholder."
+    },
+    {
+      "head": "Read.",
+      "text": "The newest reading becomes the big number. Flow sits below it, in cubic feet per second."
+    },
+    {
+      "head": "Trend.",
+      "text": "The chart draws the day's gauge height. The pane compares the newest reading with the one three hours earlier to say rising, falling or steady."
+    }
+  ]
+}

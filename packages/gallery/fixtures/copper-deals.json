@@ -1,0 +1,85 @@
+{
+  "props": { "email": "owner@example.com" },
+  "responses": [
+    {
+      "match": ["api.copper.com/developer_api/v1/pipelines"],
+      "json": [
+        {
+          "id": 213214,
+          "name": "Sales",
+          "stages": [
+            { "id": 987790, "name": "Qualified", "win_probability": 5 },
+            { "id": 987791, "name": "Follow-up", "win_probability": 10 },
+            { "id": 987792, "name": "Presentation", "win_probability": 20 },
+            { "id": 987793, "name": "Contract Sent", "win_probability": 40 },
+            { "id": 987794, "name": "Negotiation", "win_probability": 80 }
+          ],
+          "type": "opportunity",
+          "is_revenue": false
+        }
+      ]
+    },
+    {
+      "match": ["api.copper.com/developer_api/v1/opportunities/search"],
+      "method": "POST",
+      "json": [
+        {
+          "id": 2827699,
+          "name": "25 Office Chairs (sample)",
+          "assignee_id": null,
+          "close_date": "1/16/2017",
+          "company_id": 9607580,
+          "company_name": "Harbor Supply Co. (sample)",
+          "customer_source_id": 331242,
+          "details": "Opportunities are created for People and Companies that are interested in buying your products or services.",
+          "loss_reason_id": null,
+          "pipeline_id": 213214,
+          "pipeline_is_revenue": false,
+          "pipeline_stage_id": 987793,
+          "pipeline_type": "opportunity",
+          "primary_contact_id": null,
+          "priority": "None",
+          "status": "Open",
+          "tags": [],
+          "interaction_count": 0,
+          "monetary_value": 75000,
+          "win_probability": 40,
+          "date_last_contacted": null,
+          "leads_converted_from": [],
+          "date_lead_created": null,
+          "date_created": 1483988829,
+          "date_modified": 1489018922,
+          "custom_fields": [{ "custom_field_definition_id": 126240, "value": null }]
+        },
+        {
+          "id": 2827700,
+          "name": "500 Keyboards (sample)",
+          "assignee_id": null,
+          "close_date": "12/14/2030",
+          "company_id": 9607581,
+          "company_name": "Bluebird Logistics (sample)",
+          "customer_source_id": null,
+          "details": "Opportunities are created for People and Companies that are interested in buying your products or services.",
+          "loss_reason_id": null,
+          "pipeline_id": 213214,
+          "pipeline_is_revenue": false,
+          "pipeline_stage_id": 987791,
+          "pipeline_type": "opportunity",
+          "primary_contact_id": null,
+          "priority": "None",
+          "status": "Open",
+          "tags": [],
+          "interaction_count": 0,
+          "monetary_value": 50000,
+          "win_probability": 10,
+          "date_last_contacted": null,
+          "leads_converted_from": [],
+          "date_lead_created": null,
+          "date_created": 1483988829,
+          "date_modified": 1496943803,
+          "custom_fields": [{ "custom_field_definition_id": 126240, "value": null }]
+        }
+      ]
+    }
+  ]
+}

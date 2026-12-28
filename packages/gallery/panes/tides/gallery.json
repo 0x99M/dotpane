@@ -1,0 +1,21 @@
+{
+  "order": 1020,
+  "plan": "pro",
+  "summary": "The next high and low tide at a US station, and whether the water is rising or falling.",
+  "tags": ["tides", "ocean", "noaa", "outdoors", "weather"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask NOAA.",
+      "text": "Every 30 minutes the pane asks NOAA's Tides and Currents API, which needs no key, for the high and low tide predictions at your station for the next two days."
+    },
+    {
+      "head": "Next tides.",
+      "text": "It shows the next high and the next low with their heights and how long until each, and whether the water is rising or falling now."
+    },
+    {
+      "head": "Your time.",
+      "text": "Times are shown in your own time zone. Heights are above mean lower low water (MLLW), in feet or metres."
+    }
+  ]
+}

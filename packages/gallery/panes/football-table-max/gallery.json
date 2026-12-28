@@ -1,0 +1,27 @@
+{
+  "order": 4603,
+  "plan": "max",
+  "extends": "football-table",
+  "summary": "Table with home and away splits, every round's fixtures and results, top scorers and your team.",
+  "note": "football-data.org’s free plan covers a fixed set of top competitions.",
+  "tags": ["sports", "football", "soccer", "league-table", "fixtures", "scorers"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks football-data.org for the standings and the season's matches; the top scorers every 30 minutes. About 10,000 calls a month, well inside the free plan's 10 a minute."
+    },
+    {
+      "head": "Table.",
+      "text": "The full table with wins, draws, losses, goals and form. Switch between overall, home and away tables; your team is marked in lime."
+    },
+    {
+      "head": "Rounds.",
+      "text": "Step through the matchdays to see results and kick-off times in your time zone, live games flagged, or list only your team's games for the season."
+    },
+    {
+      "head": "Scorers.",
+      "text": "The top ten scorers with goals, assists and penalties, and a card for your team: position, points, form, last result and next match."
+    }
+  ]
+}

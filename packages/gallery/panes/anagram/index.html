@@ -1,0 +1,25 @@
+<div class="pane">
+  <div class="bar">
+    <span id="score" class="score">0 solved</span>
+    <span id="length" class="muted"></span>
+  </div>
+  <div id="letters" class="letters" role="img" aria-label="Scrambled letters"></div>
+  <form id="form" class="form">
+    <input
+      id="guess"
+      type="text"
+      autocomplete="off"
+      autocapitalize="off"
+      spellcheck="false"
+      maxlength="12"
+      aria-label="Your answer"
+      placeholder="Type the word"
+    />
+    <button type="submit" class="check">Check</button>
+  </form>
+  <p id="status" class="status" aria-live="polite"></p>
+  <div class="actions">
+    <button id="shuffle" type="button">Shuffle</button>
+    <button id="skip" type="button">Skip</button>
+  </div>
+</div>

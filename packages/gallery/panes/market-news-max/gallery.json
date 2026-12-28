@@ -1,0 +1,26 @@
+{
+  "order": 2105,
+  "plan": "max",
+  "extends": "market-news",
+  "summary": "Market and watchlist news from Finnhub with keyword and source filters, summaries and read marks.",
+  "tags": ["news", "markets", "finance", "stocks", "finnhub", "watchlist"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Market.",
+      "text": "Every 10 minutes the pane asks Finnhub's market news for the chosen category (general, forex, crypto or mergers), cached 5 minutes, with your free key as a placeholder."
+    },
+    {
+      "head": "Watchlist.",
+      "text": "Every 30 minutes it asks Finnhub's company news for each watchlist symbol over the last 3 days, then merges the lists and drops duplicates."
+    },
+    {
+      "head": "Filter.",
+      "text": "Type a keyword or pick a source to narrow the list; open a headline to read its summary. Read marks and your keyword are kept in dash.storage."
+    },
+    {
+      "head": "No sentiment.",
+      "text": "Finnhub's news sentiment needs a Premium plan, so this pane leaves it out and stays on the free plan."
+    }
+  ]
+}

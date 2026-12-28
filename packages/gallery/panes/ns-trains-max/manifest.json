@@ -1,0 +1,25 @@
+{
+  "name": "NS travel board",
+  "description": "Departures from a Dutch railway station, the next trips to a destination you choose with transfers, crowding and punctuality, and the active disruptions on the network, yours first. Uses your free NS API key.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "Your station's NS code (such as UT)",
+      "default": "UT"
+    },
+    "to": {
+      "type": "string",
+      "label": "Trip destination's NS code (such as ASD)",
+      "default": "ASD"
+    }
+  },
+  "secrets": {
+    "NS_KEY": {
+      "label": "NS API subscription key (free at apiportal.ns.nl)",
+      "hosts": ["gateway.apiportal.ns.nl"],
+      "required": true
+    }
+  },
+  "network": ["gateway.apiportal.ns.nl"]
+}

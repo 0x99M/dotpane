@@ -1,0 +1,43 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="due" aria-pressed="true">Due</button>
+      <button type="button" data-view="all" aria-pressed="false">All plants</button>
+      <button type="button" data-view="log" aria-pressed="false">History</button>
+    </div>
+    <span id="season"></span>
+    <button type="button" id="all" class="go">Water all due</button>
+  </header>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add a plant</h2>
+        <div class="two">
+          <div>
+            <label for="name">Plant</label>
+            <input id="name" data-dash-private maxlength="40" required />
+          </div>
+          <div>
+            <label for="room">Room</label>
+            <input id="room" data-dash-private maxlength="24" placeholder="Living room" />
+          </div>
+        </div>
+        <fieldset>
+          <legend>Water every … days</legend>
+          <label>Spring <input id="e0" type="number" min="1" max="90" value="7" required /></label>
+          <label>Summer <input id="e1" type="number" min="1" max="90" value="5" required /></label>
+          <label>Autumn <input id="e2" type="number" min="1" max="90" value="8" required /></label>
+          <label>Winter <input id="e3" type="number" min="1" max="90" value="12" required /></label>
+        </fieldset>
+        <label for="last" id="lastlabel">Last watered</label>
+        <input id="last" type="date" />
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</div>

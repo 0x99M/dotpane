@@ -1,0 +1,23 @@
+{
+  "order": 4415,
+  "plan": "max",
+  "extends": "electricity-maps",
+  "summary": "A grid's last 24 hours of carbon intensity and power mix from Electricity Maps, hour by hour.",
+  "note": "Electricity Maps’ free tier is for personal, non-commercial use; other use needs one of its paid plans.",
+  "tags": ["energy", "carbon", "electricity", "climate", "earth", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks Electricity Maps for the zone's carbon intensity history and power breakdown history, the last 24 hours, with your token as a placeholder. Two calls a time."
+    },
+    {
+      "head": "Chart.",
+      "text": "A line draws the carbon intensity hour by hour over a lime area for the share of power from renewables. Click any hour to read it; the newest hour is picked at first."
+    },
+    {
+      "head": "Mix.",
+      "text": "For the picked hour you see what the power used came from, largest first, with clean sources in lime, the fossil-free and renewable shares, and how much came in from each neighbour."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 2002,
+  "plan": "pro",
+  "summary": "The size of your Discogs collection and a random record from it to play next.",
+  "tags": ["discogs", "music", "vinyl", "collection"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Find you.",
+      "text": "The first time, the pane asks Discogs whose token it has, with your personal access token as a placeholder, and keeps the username."
+    },
+    {
+      "head": "Count.",
+      "text": "Every 30 minutes it reads how many records are in your collection's All folder."
+    },
+    {
+      "head": "Pick.",
+      "text": "It then picks one record at random and shows its cover, artist, year, format and label. Another one picks again."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Shopping lists",
+  "description": "Several shopping lists sorted into aisles in the order you walk the shop, items guessed into the right aisle as you type, and the things you buy most offered with one tap. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "aisles": {
+      "type": "string[]",
+      "label": "Aisles, in the order you walk the shop",
+      "default": [
+        "Produce",
+        "Bakery",
+        "Dairy & eggs",
+        "Meat & fish",
+        "Pantry",
+        "Frozen",
+        "Drinks",
+        "Household",
+        "Other"
+      ]
+    },
+    "lists": {
+      "type": "string[]",
+      "label": "Lists to start with (only used while the pane is empty)",
+      "default": ["Groceries", "Hardware store"]
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4711,
+  "plan": "max",
+  "extends": "artic-artwork",
+  "summary": "A wall of Art Institute of Chicago works you can search, sort by colour and keep favourites from.",
+  "tags": ["art", "museum", "chicago", "culture", "colour", "search"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Type words, pick a kind of work or only works on view. One call to the Art Institute's keyless API returns up to 40 public-domain works with all their details, cached for an hour."
+    },
+    {
+      "head": "Sort.",
+      "text": "See them as a wall of thumbnails sorted by the museum's main-colour data, by date or by relevance. With no words, the selection changes each day."
+    },
+    {
+      "head": "Keep.",
+      "text": "Open a work for its full details, description and main colour. Keep saves it to the favourites strip in the pane's storage, up to 60."
+    }
+  ]
+}

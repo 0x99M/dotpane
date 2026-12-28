@@ -1,0 +1,37 @@
+<div class="pane">
+  <div class="fields">
+    <label class="wide">Spending a year <input id="spend" type="text" inputmode="decimal" /></label>
+    <label>Invested now <input id="have" type="text" inputmode="decimal" /></label>
+    <label>Saved a year <input id="save" type="text" inputmode="decimal" /></label>
+  </div>
+  <div class="hero">
+    <span id="hero-label">Financially independent in</span>
+    <b id="years" data-dash-private></b>
+  </div>
+  <div
+    class="bar"
+    role="meter"
+    id="meter"
+    aria-label="Share of the target invested"
+    aria-valuemin="0"
+    aria-valuemax="100"
+  >
+    <i id="fill"></i>
+  </div>
+  <dl>
+    <div>
+      <dt>You need</dt>
+      <dd id="target" data-dash-private></dd>
+    </div>
+    <div>
+      <dt>You have</dt>
+      <dd id="share" data-dash-private></dd>
+    </div>
+    <div>
+      <dt id="age-label">Age then</dt>
+      <dd id="age"></dd>
+    </div>
+  </dl>
+  <p id="error" class="error" hidden></p>
+  <p id="note" class="muted"></p>
+</div>

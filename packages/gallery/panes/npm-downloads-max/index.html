@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <span>Weekly downloads, last 90 days</span>
+    <span id="range"></span>
+  </header>
+  <div class="chart">
+    <div class="axis" id="axis" aria-hidden="true"></div>
+    <svg
+      id="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Weekly downloads of each package"
+    ></svg>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Package</th>
+        <th scope="col">Last 7 days</th>
+        <th scope="col">vs 4 weeks ago</th>
+        <th scope="col">Latest</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p id="note" role="status"></p>
+</div>

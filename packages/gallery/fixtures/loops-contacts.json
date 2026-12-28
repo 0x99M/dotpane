@@ -1,0 +1,45 @@
+{
+  "props": {
+    "emails": ["alex@example.com", "sam@example.org"]
+  },
+  "responses": [
+    {
+      "match": ["app.loops.so/api/v1/lists"],
+      "json": [
+        {
+          "id": "clm2k8j4h6g0f8d6s4a2b0z8",
+          "name": "Product updates",
+          "description": "Monthly product news and release notes",
+          "isPublic": true
+        },
+        {
+          "id": "clm9x7w5v3u1t9s7r5q3p1o9",
+          "name": "Beta testers",
+          "description": null,
+          "isPublic": false
+        }
+      ]
+    },
+    {
+      "match": ["/api/v1/contacts/find?email=alex%40example.com"],
+      "json": [
+        {
+          "id": "clh3k9m2p4q6r8s0t2v4x6z8",
+          "email": "alex@example.com",
+          "firstName": "Alex",
+          "lastName": "Rivera",
+          "source": "API",
+          "subscribed": true,
+          "userGroup": "customers",
+          "userId": "usr_7f8e9d0c1b2a",
+          "mailingLists": { "clm2k8j4h6g0f8d6s4a2b0z8": true, "clm9x7w5v3u1t9s7r5q3p1o9": true },
+          "optInStatus": "accepted"
+        }
+      ]
+    },
+    {
+      "match": ["/api/v1/contacts/find?email=sam%40example.org"],
+      "json": []
+    }
+  ]
+}

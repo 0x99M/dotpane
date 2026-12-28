@@ -1,0 +1,33 @@
+{
+  "name": "Service book",
+  "description": "A service book for up to five cars: what is due by distance and date, with the due day guessed from how much you drive, a history of every service with its cost, and a chart of the last 12 months of spending and the cost per distance. Export as CSV. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "unit": {
+      "type": "select",
+      "label": "Distance in",
+      "options": ["km", "miles"],
+      "default": "km"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR"
+      ],
+      "default": "EUR"
+    }
+  },
+  "network": []
+}

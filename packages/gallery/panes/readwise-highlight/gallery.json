@@ -1,0 +1,21 @@
+{
+  "order": 718,
+  "plan": "pro",
+  "summary": "A random highlight from your Readwise library, a new one each day, with its book.",
+  "tags": ["readwise", "reading", "books", "quotes"],
+  "refresh": "Once a day",
+  "steps": [
+    {
+      "head": "Draw.",
+      "text": "Once a day the pane asks Readwise how many highlights you have, fetches one at random and then its book, with your access token as a placeholder."
+    },
+    {
+      "head": "Keep.",
+      "text": "The day's highlight is kept in dash.storage, so the pane shows the same one all day and checks the date only once an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "The highlight, your note on it, the book's title, author and cover. Another draws a new one now."
+    }
+  ]
+}

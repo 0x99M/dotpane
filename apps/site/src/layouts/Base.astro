@@ -1,0 +1,100 @@
+---
+// The page shell shared by every board in docs/design/site: head metadata (SITE-02 to SITE-04),
+// the clipped full-width page, the 1200px column, header and footer (SITE-12).
+// The page supplies its own <main id="main">.
+import '../styles/global.css';
+
+import ClosedNotice from '../components/ClosedNotice.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { graph, type Node } from '../lib/schema.ts';
+import themeScript from '../scripts/theme.js?url';
+import { CLOSED, OG_IMAGE, SITE_URL, canonical, type Section } from '../lib/site.ts';
+
+interface Props {
+  /** The page's own address, e.g. "/pricing" (canonical, SITE-02). */
+  path: string;
+  title: string;
+  description: string;
+  /** JSON-LD nodes for this page's single graph (SITE-04). Omit for noindex pages. */
+  schema?: Node[];
+  noindex?: boolean;
+  section?: Section;
+  ogType?: 'website' | 'article';
+  /** Space between header, main and footer, in px (design: 56 to 72). */
+  gap?: number;
+  /** The same under 560px of page width. */
+  phoneGap?: number;
+  /** Leave out SiteNav and SiteFooter: the payment pages draw their own header (SITE.md §2). */
+  bare?: boolean;
+}
+
+const {
+  path,
+  title,
+  description,
+  schema = [],
+  noindex = false,
+  section = '',
+  ogType = 'website',
+  gap = 64,
+  phoneGap = 48,
+  bare = false,
+} = Astro.props;
+const url = canonical(path);
+const image = `${SITE_URL}/${OG_IMAGE}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {
+      /* OQ-152: the theme, set before anything is painted. The payment pages draw their own
+         header, have no switch and stay light, so they do not load it. */
+      !bare && <script is:inline src={themeScript} />
+    }
+    <title>{title}</title>
+    {description !== '' && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    <meta property="og:site_name" content="Dotpane" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    {description !== '' && <meta property="og:description" content={description} />}
+    {!noindex && <meta property="og:url" content={url} />}
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Dotpane. Watch everything. Visit nothing. Your numbers, feeds and alerts on one canvas, beside a wall of panes."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#eceef1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Dotpane blog" href="/blog/rss.xml" />
+    <slot name="head" />
+    {schema.length > 0 && <script is:inline type="application/ld+json" set:html={graph(schema)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="page">
+      <slot name="decor" />
+      {!bare && CLOSED && <div class="st"><ClosedNotice /></div>}
+      <div class="st" style={`gap: ${gap}px; --phone-gap: ${phoneGap}px`}>
+        {!bare && <SiteNav current={section} />}
+        <slot />
+        {!bare && <SiteFooter />}
+      </div>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  @container (max-width: 560px) {
+    .st {
+      gap: var(--phone-gap) !important;
+    }
+  }
+</style>

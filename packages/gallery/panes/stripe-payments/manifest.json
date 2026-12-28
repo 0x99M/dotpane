@@ -1,0 +1,22 @@
+{
+  "name": "Stripe payments",
+  "description": "Your latest successful Stripe payments: amount, customer, card and when, with today's total at the top.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "count": {
+      "type": "number",
+      "label": "Payments to show",
+      "default": 10,
+      "min": 3,
+      "max": 50
+    }
+  },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Charges read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

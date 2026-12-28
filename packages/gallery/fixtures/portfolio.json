@@ -1,0 +1,50 @@
+{
+  "storage": {
+    "holdings": [
+      { "symbol": "AAPL", "qty": 10, "cost": 150 },
+      { "symbol": "MSFT", "qty": 4, "cost": 310 },
+      { "symbol": "BINANCE:BTCUSDT", "qty": 0.05, "cost": 42000 }
+    ]
+  },
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/quote?symbol=AAPL"],
+      "json": {
+        "c": 272.41,
+        "d": 2.97,
+        "dp": 1.1023,
+        "h": 273.18,
+        "l": 268.9,
+        "o": 269.35,
+        "pc": 269.44,
+        "t": 1794603600
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/quote?symbol=MSFT"],
+      "json": {
+        "c": 508.12,
+        "d": -4.36,
+        "dp": -0.8507,
+        "h": 513.4,
+        "l": 506.75,
+        "o": 512.9,
+        "pc": 512.48,
+        "t": 1794603600
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/quote?symbol=BINANCE%3ABTCUSDT"],
+      "json": {
+        "c": 64527.3,
+        "d": -971.58,
+        "dp": -1.4834,
+        "h": 66100,
+        "l": 61946.17,
+        "o": 65498.88,
+        "pc": 65498.88,
+        "t": 1794766500
+      }
+    }
+  ]
+}

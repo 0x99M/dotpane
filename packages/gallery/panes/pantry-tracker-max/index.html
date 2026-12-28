@@ -1,0 +1,56 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="All" aria-pressed="true">All</button>
+      <button type="button" data-view="Fridge" aria-pressed="false">Fridge</button>
+      <button type="button" data-view="Freezer" aria-pressed="false">Freezer</button>
+      <button type="button" data-view="Cupboard" aria-pressed="false">Cupboard</button>
+      <button type="button" data-view="buy" aria-pressed="false">To buy</button>
+      <button type="button" data-view="log" aria-pressed="false">History</button>
+    </div>
+    <span id="status"></span>
+  </header>
+  <div class="body">
+    <main id="main" data-dash-private></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add food</h2>
+        <label for="name">Food</label>
+        <input id="name" data-dash-private maxlength="40" required />
+        <div class="two">
+          <div>
+            <label for="where">Kept in</label>
+            <select id="where">
+              <option>Fridge</option>
+              <option>Freezer</option>
+              <option>Cupboard</option>
+            </select>
+          </div>
+          <div>
+            <label for="date">Use by</label>
+            <input id="date" type="date" />
+          </div>
+        </div>
+        <div class="three">
+          <div>
+            <label for="qty">Amount</label>
+            <input id="qty" type="number" min="0" max="999" value="1" required />
+          </div>
+          <div>
+            <label for="unit">Unit</label>
+            <input id="unit" maxlength="12" placeholder="packs" />
+          </div>
+          <div>
+            <label for="low">Low at</label>
+            <input id="low" type="number" min="0" max="99" value="0" required />
+          </div>
+        </div>
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</div>

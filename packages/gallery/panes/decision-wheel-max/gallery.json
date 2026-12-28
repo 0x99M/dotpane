@@ -1,0 +1,26 @@
+{
+  "order": 311,
+  "plan": "max",
+  "extends": "decision-wheel",
+  "summary": "Saved wheels with weighted options, a history of results, and remove-after-pick.",
+  "tags": ["fun", "random", "decision", "wheel", "raffle"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Build.",
+      "text": "Keep up to 20 wheels. Each option has a weight from 1 to 10, its slice grows with it, and the pane shows each option's chance."
+    },
+    {
+      "head": "Spin.",
+      "text": "The winner is drawn by weight with crypto.getRandomValues, then the wheel turns to land on it."
+    },
+    {
+      "head": "Remove.",
+      "text": "Turn on Remove after pick for raffles or turn-taking: each winner leaves the wheel until you put them back."
+    },
+    {
+      "head": "Remember.",
+      "text": "Wheels and the last 100 results are kept in dash.storage. The first wheel follows the pane's settings."
+    }
+  ]
+}

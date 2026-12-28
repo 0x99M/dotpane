@@ -1,0 +1,26 @@
+{
+  "order": 4121,
+  "plan": "max",
+  "extends": "barcode-food",
+  "summary": "Up to six packaged foods side by side by barcode, with ingredients and your watch words marked.",
+  "tags": ["food", "nutrition", "barcode", "upc", "usda", "compare", "groceries"],
+  "refresh": "When you add a product",
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "List barcodes in the settings or add them in the pane, up to six. Every new code is looked up in one search of FoodData Central's branded foods, with your api.data.gov key as a placeholder."
+    },
+    {
+      "head": "Compare.",
+      "text": "Energy, fat, saturated fat, carbs, sugars, added sugars, fibre, protein and sodium per 100 g or per serving. The highest value in each row is marked and every value gets a bar."
+    },
+    {
+      "head": "Read.",
+      "text": "Pick a product to read its ingredients. Words from your watch list, such as syrup or palm oil, are marked there and listed under each product."
+    },
+    {
+      "head": "Keep.",
+      "text": "Products are kept in dash.storage for 30 days, so reopening the pane makes no calls."
+    }
+  ]
+}

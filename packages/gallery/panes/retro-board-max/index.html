@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <strong id="title">Retro</strong>
+    <div class="tabs" role="group" aria-label="Show">
+      <button type="button" data-tab="board" aria-pressed="true">Board</button>
+      <button type="button" data-tab="actions" aria-pressed="false">Actions</button>
+      <button type="button" data-tab="past" aria-pressed="false">Past</button>
+    </div>
+  </header>
+  <section id="v-board" class="view">
+    <div class="bar">
+      <span id="meta" class="meta"></span>
+      <button id="sort" type="button" aria-pressed="false">Sort by votes</button>
+      <button id="finish" type="button">Finish retro</button>
+    </div>
+    <div id="board" class="board"></div>
+  </section>
+  <section id="v-actions" class="view" hidden>
+    <form id="a-add" class="a-add">
+      <label class="sr" for="a-text">New action</label>
+      <input id="a-text" maxlength="140" autocomplete="off" placeholder="New action" />
+      <label class="sr" for="a-owner">Owner</label>
+      <input id="a-owner" maxlength="40" autocomplete="off" placeholder="Owner" />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="actions" class="actions"></ul>
+    <p id="a-empty" class="empty" hidden>No actions yet. Turn a card into one with →.</p>
+  </section>
+  <section id="v-past" class="view" hidden>
+    <svg id="chart" viewBox="0 0 320 96" role="img" aria-label="Cards per retro"></svg>
+    <div id="past" class="past"></div>
+    <p id="p-empty" class="empty" hidden>Finished retros appear here.</p>
+  </section>
+</div>

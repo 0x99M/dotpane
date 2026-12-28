@@ -1,0 +1,21 @@
+{
+  "name": "Props probe",
+  "description": "Renders its props (TC-E2E-020, TC-E2E-021).",
+  "size": {
+    "default": [4, 2]
+  },
+  "props": {
+    "title": {
+      "type": "string",
+      "label": "Title",
+      "default": "Hello"
+    },
+    "count": {
+      "type": "number",
+      "label": "Count",
+      "default": 1,
+      "min": 0,
+      "max": 100
+    }
+  }
+}

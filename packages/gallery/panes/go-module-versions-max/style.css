@@ -1,0 +1,206 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+.title {
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 0;
+  overflow: auto;
+}
+
+.row,
+.axis {
+  display: grid;
+  grid-template-columns: minmax(80px, 1.3fr) minmax(70px, 0.9fr) minmax(90px, 3fr) 30px;
+  gap: 10px;
+  align-items: center;
+}
+
+.row {
+  width: 100%;
+  padding: 3px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.row:hover {
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.row[aria-pressed='true'] {
+  background: #e3f7a8;
+}
+
+.row:focus-visible {
+  outline: 2px solid #3f5800;
+  outline-offset: -2px;
+}
+
+.name,
+.latest {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.name {
+  font-weight: 700;
+}
+
+.latest {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.latest small {
+  color: var(--dash-muted, #555d6a);
+}
+
+.row[aria-pressed='true'] .latest small {
+  color: #3f5800;
+}
+
+.track {
+  width: 100%;
+  height: 20px;
+  border-bottom: 1px solid var(--dash-border, #d5d9df);
+}
+
+.mark {
+  stroke: var(--dash-muted, #555d6a);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.mark.minor {
+  stroke: #1a1c1f;
+  stroke-width: 2;
+}
+
+.mark.newest {
+  stroke: #c9f24d;
+  stroke-width: 4;
+}
+
+.count {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.axis {
+  padding: 0 6px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.ticks {
+  position: relative;
+  height: 14px;
+}
+
+.ticks span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.detail {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 60px;
+  padding-top: 6px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stats {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+ol {
+  flex: 1;
+  min-height: 0;
+  margin: 4px 0 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+  columns: 2 180px;
+  column-gap: 20px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+  break-inside: avoid;
+  font-size: 12px;
+}
+
+li .v {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+li .d {
+  flex-shrink: 0;
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+}
+
+#note {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}

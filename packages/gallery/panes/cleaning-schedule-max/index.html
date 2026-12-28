@@ -1,0 +1,46 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="rooms" aria-pressed="true">Rooms</button>
+      <button type="button" data-view="plan" aria-pressed="false">Plan</button>
+      <button type="button" data-view="history" aria-pressed="false">History</button>
+    </div>
+    <span id="summary"></span>
+  </header>
+  <div class="body">
+    <main id="main"></main>
+    <aside>
+      <form id="form">
+        <h2 id="ftitle">Add a task</h2>
+        <label for="name">Task</label>
+        <input id="name" maxlength="40" required />
+        <div class="two">
+          <div>
+            <label for="room">Room</label>
+            <input id="room" maxlength="24" placeholder="Kitchen" list="rooms" />
+            <datalist id="rooms"></datalist>
+          </div>
+          <div>
+            <label for="who">Who</label>
+            <select id="who"></select>
+          </div>
+          <div>
+            <label for="every">Every … days</label>
+            <input id="every" type="number" min="1" max="365" value="7" required />
+          </div>
+          <div>
+            <label for="mins">Minutes</label>
+            <input id="mins" type="number" min="1" max="240" value="15" required />
+          </div>
+        </div>
+        <label for="last" id="lastlabel">Last done</label>
+        <input id="last" type="date" />
+        <div class="row">
+          <button type="submit" class="go" id="submit">Add</button>
+          <button type="button" id="cancel" hidden>New</button>
+          <button type="button" id="del" class="quiet" hidden>Delete</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</div>

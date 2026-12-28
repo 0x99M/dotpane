@@ -1,0 +1,26 @@
+{
+  "name": "Watchlist with holdings",
+  "description": "Up to six stocks with price, today's change and a sparkline of the last 30 trading days, plus the shares you hold in each with their value and gain or loss. Sort by change or value. Quotes from Finnhub, daily closes from Alpha Vantage, both with your own free keys.",
+  "size": { "default": [6, 5], "min": [4, 3] },
+  "props": {
+    "tickers": {
+      "type": "string[]",
+      "label": "Symbols (up to 6)",
+      "default": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL"]
+    }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    },
+    "ALPHAVANTAGE_KEY": {
+      "label": "Alpha Vantage API key for the sparklines (free at alphavantage.co)",
+      "hosts": ["www.alphavantage.co"],
+      "required": false,
+      "in": "url"
+    }
+  },
+  "network": ["finnhub.io", "www.alphavantage.co"]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Smartsheet sheet",
+  "description": "The rows of a Smartsheet sheet, with the primary column as the title and the next columns as labels. With no sheet ID it shows your most recently changed sheet.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "sheetId": {
+      "type": "string",
+      "label": "Sheet ID (File > Properties; empty: latest changed)",
+      "default": ""
+    },
+    "rows": { "type": "number", "label": "Rows to show", "default": 25, "min": 5, "max": 200 },
+    "host": {
+      "type": "select",
+      "label": "Smartsheet region",
+      "options": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"],
+      "default": "api.smartsheet.com"
+    }
+  },
+  "secrets": {
+    "SMARTSHEET_TOKEN": {
+      "label": "Smartsheet API access token",
+      "hosts": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"],
+      "required": true
+    }
+  },
+  "network": ["api.smartsheet.com", "api.smartsheet.eu", "api.smartsheet.au"]
+}

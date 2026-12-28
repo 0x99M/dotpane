@@ -1,0 +1,67 @@
+<div class="pane">
+  <header>
+    <div class="head">
+      <span class="label">US debt to the penny · <span id="date"></span></span>
+      <strong id="total">–</strong>
+      <span id="exact" class="label"></span>
+    </div>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="Debt">Debt</button>
+      <button type="button" role="tab" data-view="By type">By type</button>
+      <button type="button" role="tab" data-view="Rates">Rates</button>
+    </div>
+  </header>
+
+  <section id="debt" class="view">
+    <div class="bar">
+      <div class="tabs small" role="group" aria-label="Range">
+        <button type="button" data-range="1Y">1Y</button>
+        <button type="button" data-range="5Y">5Y</button>
+        <button type="button" data-range="10Y">10Y</button>
+        <button type="button" data-range="20Y">20Y</button>
+      </div>
+      <span id="perf" class="perf"></span>
+    </div>
+    <div class="plot">
+      <svg
+        id="debtChart"
+        viewBox="0 0 400 160"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Total public debt over time"
+      ></svg>
+      <span id="hi" class="axis top"></span>
+      <span id="lo" class="axis bottom"></span>
+    </div>
+    <div class="dates"><span id="from"></span><span id="to"></span></div>
+    <div class="legend">
+      <span><i class="key total"></i>Total</span>
+      <span><i class="key public"></i>Held by the public</span>
+    </div>
+  </section>
+
+  <section id="types" class="view" hidden>
+    <p id="typesHead" class="label"></p>
+    <ul id="typeList" class="types"></ul>
+  </section>
+
+  <section id="rates" class="view" hidden>
+    <div class="ratesBody">
+      <div class="plot">
+        <svg
+          id="rateChart"
+          viewBox="0 0 400 160"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Average interest rates by security type"
+        ></svg>
+        <span id="rhi" class="axis top"></span>
+        <span id="rlo" class="axis bottom"></span>
+      </div>
+      <ul id="rateList" class="rateList"></ul>
+    </div>
+    <div class="dates"><span id="rfrom"></span><span id="rto"></span></div>
+  </section>
+
+  <p id="note" class="note">Loading…</p>
+</div>

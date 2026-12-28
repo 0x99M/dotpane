@@ -1,0 +1,26 @@
+{
+  "order": 3821,
+  "plan": "max",
+  "extends": "retro-board",
+  "summary": "Retros with votes, action items that carry over, and a history of past retros.",
+  "tags": ["retro", "teams", "agile", "meetings", "actions", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Collect.",
+      "text": "Type cards into the three columns, then vote with the + button on each card. Sort by votes to talk about the most popular first."
+    },
+    {
+      "head": "Act.",
+      "text": "Turn a card into an action item, or add one by hand, and give it an owner. Open actions stay on the Actions tab until they are ticked, across retros."
+    },
+    {
+      "head": "Finish.",
+      "text": "Finish the retro, with a second press to confirm, to save it to Past with its top cards and clear the board. Past shows a chart of cards per retro."
+    },
+    {
+      "head": "Keep.",
+      "text": "The board, actions and the last 12 retros are kept in dash.storage and saved a second after the last change."
+    }
+  ]
+}

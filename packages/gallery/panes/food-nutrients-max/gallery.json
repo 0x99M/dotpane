@@ -1,0 +1,26 @@
+{
+  "order": 4119,
+  "plan": "max",
+  "extends": "food-nutrients",
+  "summary": "Four foods side by side, nutrient by nutrient, and a food diary with daily totals and a 7-day chart.",
+  "tags": ["food", "nutrition", "calories", "usda", "compare", "diary"],
+  "refresh": "When you search",
+  "steps": [
+    {
+      "head": "Compare.",
+      "text": "Each food in the settings is searched in FoodData Central's reference foods. Pick the right match above each column; every row's highest value is marked and drawn as a bar."
+    },
+    {
+      "head": "Log.",
+      "text": "On Today, find a food, set the grams and add it. Its nutrients are copied into the diary, so the totals need no further calls."
+    },
+    {
+      "head": "Total.",
+      "text": "Today's energy is shown against your target, with protein, carbs, fat, fibre, sugars and sodium, and a chart of the last 7 days."
+    },
+    {
+      "head": "Keep.",
+      "text": "The diary and your columns are kept in dash.storage; days older than 30 are dropped."
+    }
+  ]
+}

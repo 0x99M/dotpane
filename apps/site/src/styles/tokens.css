@@ -1,0 +1,293 @@
+/*
+ * The site's colours, each named once (OQ-152). A page is light unless the visitor chose Dark or
+ * "Match my device" with the switch in the header: `data-theme` on <html> is `dark`, `system`, or
+ * absent (light). The two dark blocks hold the same values; src/styles/tokens.test.ts keeps them
+ * equal, keeps every token in both themes, and keeps hard-coded colours out of the other files.
+ *
+ * Three kinds of token, by what happens in the dark theme:
+ *   - surfaces, text and lines swap (a white card becomes a dark one, dark text a light one);
+ *   - what is dark in both themes stays (code, terminals, dark panels, and the text on them);
+ *   - the accent and what is written on it stay (lime with dark text).
+ */
+:root {
+  /* Surfaces */
+  --page: #eceef1;
+  --card: #ffffff;
+  --wash: #f1f3f5;
+  --wash-2: #f4f5f7;
+  --wash-3: #f6f7f9;
+  --stage: #e3e6ea;
+  /* Text on those surfaces */
+  --ink: #1a1c1f;
+  --body: #24272c;
+  --secondary: #3d434d;
+  --muted: #5b6270;
+  /* Lines and the grid's dots */
+  --line: #e4e7eb;
+  --line-1: #e8eaee;
+  --line-2: #dfe2e6;
+  --line-3: #c3c8d0;
+  --line-4: #c9d2dd;
+  --line-5: #c5cad2;
+  --line-strong: #8d94a0;
+  --dot: #aab0ba;
+  --dot-2: #b4bac3;
+  --dot-3: #7d8490;
+  --picture-edge: transparent;
+  /* The dark fill of buttons, chips and the current menu entry, and what is written on dark */
+  --ink-bg: #1a1c1f;
+  /* The page's main button ("Start free"): ink in light; lime in dark, where an ink fill is
+     only a little lighter than the page and the button would not stand out (OQ-152). */
+  --cta-bg: #1a1c1f;
+  --cta-text: #ffffff;
+  --on-dark: #ffffff;
+  --on-dark-0: #e3e6ea;
+  --on-dark-1: #e8eaed;
+  --on-dark-2: #b9bfc8;
+  --on-dark-3: #c9ced6;
+  --on-dark-4: #9aa1ab;
+  /* Surfaces that are dark in both themes: code, terminals, dark panels */
+  --code-bg: #1a1c1f;
+  --dark: #26292e;
+  --dark-1: #1f2226;
+  --dark-2: #2a2d33;
+  --dark-3: #3a3e45;
+  /* The accent, and what is written on it (dark in both themes) */
+  --lime: #c9f24d;
+  --on-accent: #1a1c1f;
+  --on-accent-2: #2a3300;
+  --on-accent-3: #3d434d;
+  --on-accent-stage: #e3e6ea;
+  --lime-deep: #a6cf2e;
+  --lime-deep-2: #8fb62a;
+  --lime-deep-3: #8fbf14;
+  --lime-deep-4: #7a9a12;
+  --lime-tint: #e3f7a8;
+  --lime-ink: #2a3300;
+  --lime-text: #3f5800;
+  --lime-text-2: #2f4200;
+  /* Other colours: decoration, tags and states */
+  --violet: #b79cff;
+  --violet-deep: #9b7dff;
+  --violet-soft: #f1ecff;
+  --violet-soft-2: #dcd0ff;
+  --violet-soft-3: #e2d8ff;
+  --violet-ink: #3b2a7a;
+  --blue: #6d9bff;
+  --sky: #8fb4ff;
+  --blue-soft: #dbe6ff;
+  --blue-soft-2: #d5e3ff;
+  --blue-soft-3: #cfe0ff;
+  --blue-ink: #1a2a55;
+  --blue-ink-2: #16337a;
+  --amber: #ffb86b;
+  --amber-soft: #fff6d6;
+  --amber-soft-2: #fdf3dc;
+  --amber-ink: #8a5a00;
+  --green-soft: #e6f4ea;
+  --green-ink: #166c2f;
+  --red-soft: #fdecea;
+  --red-ink: #912018;
+  --red-dark: #5a1f1b;
+  --red-pale: #ffd9d4;
+  --red-pale-2: #ffb4a8;
+  /* The same colours as red, green and blue parts, for shadows and see-through fills */
+  --shadow-rgb: 20 24 32;
+  --card-rgb: 255 255 255;
+  --ink-rgb: 26 28 31;
+  --on-dark-rgb: 255 255 255;
+  --dark-rgb: 26 28 31;
+  --lime-rgb: 201 242 77;
+  --violet-rgb: 183 156 255;
+  --blue-rgb: 109 155 255;
+  --black-rgb: 0 0 0;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  /* Surfaces */
+  --page: #111316;
+  --card: #1a1d21;
+  --wash: #24282d;
+  --wash-2: #20242a;
+  --wash-3: #1e2227;
+  --stage: #15181b;
+  /* Text on those surfaces */
+  --ink: #f2f3f5;
+  --body: #e6e8eb;
+  --secondary: #c9ced6;
+  --muted: #a3a9b3;
+  /* Lines and the grid's dots */
+  --line: #2e3338;
+  --line-1: #2e3338;
+  --line-2: #30353b;
+  --line-3: #454c55;
+  --line-4: #414851;
+  --line-5: #454c55;
+  --line-strong: #6b727d;
+  --dot: #3b4149;
+  --dot-2: #353b43;
+  --dot-3: #59606a;
+  --picture-edge: #3b4149;
+  /* The dark fill of buttons, chips and the current menu entry, and what is written on dark */
+  --ink-bg: #343a41;
+  --cta-bg: #c9f24d;
+  --cta-text: #1a1c1f;
+  --on-dark: #ffffff;
+  --on-dark-0: #e3e6ea;
+  --on-dark-1: #e8eaed;
+  --on-dark-2: #b9bfc8;
+  --on-dark-3: #c9ced6;
+  --on-dark-4: #9aa1ab;
+  /* Surfaces that are dark in both themes: code, terminals, dark panels */
+  --code-bg: #0c0e10;
+  --dark: #26292e;
+  --dark-1: #1f2226;
+  --dark-2: #2a2d33;
+  --dark-3: #3a3e45;
+  /* The accent, and what is written on it (dark in both themes) */
+  --lime: #c9f24d;
+  --on-accent: #1a1c1f;
+  --on-accent-2: #2a3300;
+  --on-accent-3: #3d434d;
+  --on-accent-stage: #e3e6ea;
+  --lime-deep: #a6cf2e;
+  --lime-deep-2: #8fb62a;
+  --lime-deep-3: #8fbf14;
+  --lime-deep-4: #7a9a12;
+  --lime-tint: #2f3a12;
+  --lime-ink: #dff59a;
+  --lime-text: #b8e04a;
+  --lime-text-2: #cdea73;
+  /* Other colours: decoration, tags and states */
+  --violet: #b79cff;
+  --violet-deep: #9b7dff;
+  --violet-soft: #2a2440;
+  --violet-soft-2: #33295a;
+  --violet-soft-3: #2e2650;
+  --violet-ink: #dcd0ff;
+  --blue: #6d9bff;
+  --sky: #8fb4ff;
+  --blue-soft: #1c2a4d;
+  --blue-soft-2: #1f2e52;
+  --blue-soft-3: #1c2a4d;
+  --blue-ink: #cfe0ff;
+  --blue-ink-2: #cfe0ff;
+  --amber: #ffb86b;
+  --amber-soft: #3a3011;
+  --amber-soft-2: #3a3011;
+  --amber-ink: #f2c66b;
+  --green-soft: #16301f;
+  --green-ink: #8fe0a8;
+  --red-soft: #3d1a17;
+  --red-ink: #ffb4a8;
+  --red-dark: #5a1f1b;
+  --red-pale: #ffd9d4;
+  --red-pale-2: #ffb4a8;
+  /* The same colours as red, green and blue parts, for shadows and see-through fills */
+  --shadow-rgb: 0 0 0;
+  --card-rgb: 26 29 33;
+  --ink-rgb: 242 243 245;
+  --on-dark-rgb: 255 255 255;
+  --dark-rgb: 26 28 31;
+  --lime-rgb: 201 242 77;
+  --violet-rgb: 183 156 255;
+  --blue-rgb: 109 155 255;
+  --black-rgb: 0 0 0;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    /* Surfaces */
+    --page: #111316;
+    --card: #1a1d21;
+    --wash: #24282d;
+    --wash-2: #20242a;
+    --wash-3: #1e2227;
+    --stage: #15181b;
+    /* Text on those surfaces */
+    --ink: #f2f3f5;
+    --body: #e6e8eb;
+    --secondary: #c9ced6;
+    --muted: #a3a9b3;
+    /* Lines and the grid's dots */
+    --line: #2e3338;
+    --line-1: #2e3338;
+    --line-2: #30353b;
+    --line-3: #454c55;
+    --line-4: #414851;
+    --line-5: #454c55;
+    --line-strong: #6b727d;
+    --dot: #3b4149;
+    --dot-2: #353b43;
+    --dot-3: #59606a;
+    --picture-edge: #3b4149;
+    /* The dark fill of buttons, chips and the current menu entry, and what is written on dark */
+    --ink-bg: #343a41;
+    --cta-bg: #c9f24d;
+    --cta-text: #1a1c1f;
+    --on-dark: #ffffff;
+    --on-dark-0: #e3e6ea;
+    --on-dark-1: #e8eaed;
+    --on-dark-2: #b9bfc8;
+    --on-dark-3: #c9ced6;
+    --on-dark-4: #9aa1ab;
+    /* Surfaces that are dark in both themes: code, terminals, dark panels */
+    --code-bg: #0c0e10;
+    --dark: #26292e;
+    --dark-1: #1f2226;
+    --dark-2: #2a2d33;
+    --dark-3: #3a3e45;
+    /* The accent, and what is written on it (dark in both themes) */
+    --lime: #c9f24d;
+    --on-accent: #1a1c1f;
+    --on-accent-2: #2a3300;
+    --on-accent-3: #3d434d;
+    --on-accent-stage: #e3e6ea;
+    --lime-deep: #a6cf2e;
+    --lime-deep-2: #8fb62a;
+    --lime-deep-3: #8fbf14;
+    --lime-deep-4: #7a9a12;
+    --lime-tint: #2f3a12;
+    --lime-ink: #dff59a;
+    --lime-text: #b8e04a;
+    --lime-text-2: #cdea73;
+    /* Other colours: decoration, tags and states */
+    --violet: #b79cff;
+    --violet-deep: #9b7dff;
+    --violet-soft: #2a2440;
+    --violet-soft-2: #33295a;
+    --violet-soft-3: #2e2650;
+    --violet-ink: #dcd0ff;
+    --blue: #6d9bff;
+    --sky: #8fb4ff;
+    --blue-soft: #1c2a4d;
+    --blue-soft-2: #1f2e52;
+    --blue-soft-3: #1c2a4d;
+    --blue-ink: #cfe0ff;
+    --blue-ink-2: #cfe0ff;
+    --amber: #ffb86b;
+    --amber-soft: #3a3011;
+    --amber-soft-2: #3a3011;
+    --amber-ink: #f2c66b;
+    --green-soft: #16301f;
+    --green-ink: #8fe0a8;
+    --red-soft: #3d1a17;
+    --red-ink: #ffb4a8;
+    --red-dark: #5a1f1b;
+    --red-pale: #ffd9d4;
+    --red-pale-2: #ffb4a8;
+    /* The same colours as red, green and blue parts, for shadows and see-through fills */
+    --shadow-rgb: 0 0 0;
+    --card-rgb: 26 29 33;
+    --ink-rgb: 242 243 245;
+    --on-dark-rgb: 255 255 255;
+    --dark-rgb: 26 28 31;
+    --lime-rgb: 201 242 77;
+    --violet-rgb: 183 156 255;
+    --blue-rgb: 109 155 255;
+    --black-rgb: 0 0 0;
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,35 @@
+<div class="pane">
+  <header>
+    <span id="who">Contributions</span>
+    <span id="total"></span>
+  </header>
+  <svg id="calendar" viewBox="0 0 640 100" role="img" aria-label="Contribution calendar"></svg>
+  <div class="cards">
+    <section>
+      <h2>Streaks</h2>
+      <p class="big" id="current">–</p>
+      <p class="sub" id="current-sub">current streak</p>
+      <p class="mid" id="longest">–</p>
+      <p class="sub" id="longest-sub">longest this year</p>
+    </section>
+    <section>
+      <h2>By weekday</h2>
+      <svg
+        id="weekdays"
+        viewBox="0 0 140 70"
+        role="img"
+        aria-label="Contributions per weekday"
+      ></svg>
+    </section>
+    <section>
+      <h2><span class="now">Last 12 months</span> vs <span class="then">the year before</span></h2>
+      <svg id="months" viewBox="0 0 240 70" role="img" aria-label="Contributions per month"></svg>
+    </section>
+    <section>
+      <h2>Top repositories</h2>
+      <ol id="repos"></ol>
+      <p class="sub" id="kinds"></p>
+    </section>
+  </div>
+  <p id="note" role="status"></p>
+</div>

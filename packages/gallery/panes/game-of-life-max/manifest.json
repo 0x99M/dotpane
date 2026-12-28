@@ -1,0 +1,47 @@
+{
+  "name": "Life lab",
+  "description": "Conway's Game of Life and three related rules on boards up to 160 by 100: a library of classic patterns to stamp and rotate, draw and erase tools, wrap or hard edges, a speed slider, generation and population counters with a population chart, and a saved board in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "board": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["48×32", "72×48", "108×72", "160×100"],
+      "default": "72×48"
+    },
+    "rule": {
+      "type": "select",
+      "label": "Rule",
+      "options": ["Life B3/S23", "HighLife B36/S23", "Day & Night B3678/S34678", "Seeds B2/S"],
+      "default": "Life B3/S23"
+    },
+    "pattern": {
+      "type": "select",
+      "label": "Pattern on a new board",
+      "options": [
+        "Gosper glider gun",
+        "Glider",
+        "Lightweight spaceship",
+        "Middleweight spaceship",
+        "Blinker",
+        "Toad",
+        "Beacon",
+        "Pulsar",
+        "Pentadecathlon",
+        "R-pentomino",
+        "Acorn",
+        "Diehard"
+      ],
+      "default": "Gosper glider gun"
+    },
+    "wrap": { "type": "boolean", "label": "Edges wrap around", "default": false },
+    "speed": {
+      "type": "number",
+      "label": "Generations per second",
+      "default": 12,
+      "min": 1,
+      "max": 60
+    }
+  },
+  "network": []
+}

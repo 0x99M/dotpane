@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <strong>Meeting cost</strong>
+    <span id="state">Not started</span>
+  </header>
+  <div class="live">
+    <output id="cost" class="cost" data-dash-private>0</output>
+    <span id="elapsed" class="elapsed">0:00:00</span>
+  </div>
+  <p id="pace" class="pace" data-dash-private></p>
+  <div class="fields">
+    <label>People <input id="people" type="number" min="1" max="500" step="1" value="6" /></label>
+    <label
+      >Rate per hour
+      <input id="rate" data-dash-private type="number" min="0" max="10000" step="1" value="75"
+    /></label>
+  </div>
+  <div class="buttons">
+    <button id="go" type="button" class="primary">Start</button>
+    <button id="reset" type="button">Reset</button>
+  </div>
+</div>

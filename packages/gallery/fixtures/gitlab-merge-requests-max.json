@@ -1,0 +1,178 @@
+{
+  "responses": [
+    {
+      "match": ["gitlab.com/api/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "projects": {
+            "nodes": [
+              {
+                "fullPath": "gitlab-org/cli",
+                "mergeRequests": {
+                  "count": 102,
+                  "nodes": [
+                    {
+                      "iid": "2879",
+                      "title": "chore: update the examples for the glab issue list command",
+                      "draft": false,
+                      "createdAt": "__AGO_21d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/cli/-/merge_requests/2879",
+                      "author": {
+                        "username": "example-dev"
+                      },
+                      "approved": false,
+                      "approvalsLeft": 2,
+                      "approvalsRequired": 2,
+                      "headPipeline": {
+                        "status": "SUCCESS"
+                      },
+                      "detailedMergeStatus": "DISCUSSIONS_NOT_RESOLVED",
+                      "conflicts": false,
+                      "userNotesCount": 19
+                    },
+                    {
+                      "iid": "2950",
+                      "title": "fix: Only send masked_and_hidden when --hidden flag is set",
+                      "draft": false,
+                      "createdAt": "__AGO_9d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/cli/-/merge_requests/2950",
+                      "author": {
+                        "username": "a.lee"
+                      },
+                      "approved": true,
+                      "approvalsLeft": 0,
+                      "approvalsRequired": 0,
+                      "headPipeline": null,
+                      "detailedMergeStatus": "DISCUSSIONS_NOT_RESOLVED",
+                      "conflicts": false,
+                      "userNotesCount": 10
+                    },
+                    {
+                      "iid": "3050",
+                      "title": "feat: add token_command for dynamic token fetching",
+                      "draft": false,
+                      "createdAt": "__AGO_2d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/cli/-/merge_requests/3050",
+                      "author": {
+                        "username": "renovate-bot"
+                      },
+                      "approved": false,
+                      "approvalsLeft": 2,
+                      "approvalsRequired": 2,
+                      "headPipeline": {
+                        "status": "SUCCESS"
+                      },
+                      "detailedMergeStatus": "REQUESTED_CHANGES",
+                      "conflicts": true,
+                      "userNotesCount": 18
+                    },
+                    {
+                      "iid": "3255",
+                      "title": "feat(todo): show the group on group-scoped to-do items",
+                      "draft": false,
+                      "createdAt": "__AGO_6h__",
+                      "webUrl": "https://gitlab.com/gitlab-org/cli/-/merge_requests/3255",
+                      "author": {
+                        "username": "m.ortiz"
+                      },
+                      "approved": false,
+                      "approvalsLeft": 1,
+                      "approvalsRequired": 1,
+                      "headPipeline": {
+                        "status": "SUCCESS"
+                      },
+                      "detailedMergeStatus": "REQUESTED_CHANGES",
+                      "conflicts": false,
+                      "userNotesCount": 48
+                    }
+                  ]
+                }
+              },
+              {
+                "fullPath": "gitlab-org/gitlab-runner",
+                "mergeRequests": {
+                  "count": 100,
+                  "nodes": [
+                    {
+                      "iid": "6051",
+                      "title": "Draft: fix: improve error message for wrong arch",
+                      "draft": true,
+                      "createdAt": "__AGO_21d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/6051",
+                      "author": {
+                        "username": "example-dev"
+                      },
+                      "approved": false,
+                      "approvalsLeft": 1,
+                      "approvalsRequired": 1,
+                      "headPipeline": null,
+                      "detailedMergeStatus": "DRAFT_STATUS",
+                      "conflicts": false,
+                      "userNotesCount": 2
+                    },
+                    {
+                      "iid": "6395",
+                      "title": "go: Update module github.com/aws/aws-sdk-go-v2/config to v1.32.9",
+                      "draft": false,
+                      "createdAt": "__AGO_9d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/6395",
+                      "author": {
+                        "username": "a.lee"
+                      },
+                      "approved": true,
+                      "approvalsLeft": 0,
+                      "approvalsRequired": 1,
+                      "headPipeline": null,
+                      "detailedMergeStatus": "CONFLICT",
+                      "conflicts": false,
+                      "userNotesCount": 5
+                    },
+                    {
+                      "iid": "6548",
+                      "title": "fix(docker-network): cleanup network on failed inspect network",
+                      "draft": false,
+                      "createdAt": "__AGO_2d__",
+                      "webUrl": "https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/6548",
+                      "author": {
+                        "username": "renovate-bot"
+                      },
+                      "approved": false,
+                      "approvalsLeft": 1,
+                      "approvalsRequired": 1,
+                      "headPipeline": {
+                        "status": "SUCCESS"
+                      },
+                      "detailedMergeStatus": "NOT_APPROVED",
+                      "conflicts": true,
+                      "userNotesCount": 46
+                    },
+                    {
+                      "iid": "6685",
+                      "title": "go: Update module github.com/minio/minio-go/v7 to v7.0.100",
+                      "draft": false,
+                      "createdAt": "__AGO_6h__",
+                      "webUrl": "https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/6685",
+                      "author": {
+                        "username": "m.ortiz"
+                      },
+                      "approved": true,
+                      "approvalsLeft": 0,
+                      "approvalsRequired": 1,
+                      "headPipeline": {
+                        "status": "FAILED"
+                      },
+                      "detailedMergeStatus": "CONFLICT",
+                      "conflicts": false,
+                      "userNotesCount": 9
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

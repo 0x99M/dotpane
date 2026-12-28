@@ -1,0 +1,180 @@
+---
+// Example pane: a live requests chart that pauses on demand (PaneStream.dc.html). The data
+// is a local random walk; nothing is fetched.
+import { frame, startWalk } from '../landing/stream.ts';
+
+const first = frame(startWalk().pts);
+---
+
+<article aria-label="Live requests" class="pr" data-pane="stream">
+  <div class="pr-top">
+    <span aria-hidden="true" class="pr-dot"></span>
+    <span class="pr-title">Requests per second, live</span>
+    <button type="button" class="pr-toggle" aria-pressed="false">Pause</button>
+  </div>
+  <div class="pr-numbers">
+    <span class="pr-current">{first.current}</span>
+    <span class="pr-peak">peak <span class="pr-peak-n">{first.peak}</span></span>
+  </div>
+  <div class="pr-chart">
+    <svg viewBox="0 0 400 110" preserveAspectRatio="none" role="img" aria-label="A line chart of the last minute of requests">
+      <path d="M0 28 L400 28 M0 56 L400 56 M0 84 L400 84" class="pr-grid"></path>
+      <path d={first.area} class="pr-area"></path>
+      <path d={first.line} class="pr-line"></path>
+    </svg>
+  </div>
+</article>
+
+<style>
+  .pr {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .pr-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px 0 18px;
+  }
+  .pr-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--lime-deep-3);
+    color: var(--on-accent);
+  }
+  .pr.paused .pr-dot {
+    background: var(--line-3);
+  }
+  .pr-title {
+    flex: 1;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .pr-toggle {
+    min-width: 76px;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .pr-numbers {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 0 18px;
+  }
+  .pr-current {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-peak {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-chart {
+    flex: 1;
+    min-height: 0;
+    padding-top: 8px;
+  }
+  .pr-chart svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .pr-grid {
+    fill: none;
+    stroke: var(--page);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .pr-area {
+    fill: var(--lime);
+    fill-opacity: 0.5;
+  }
+  .pr-line {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.25;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+</style>
+
+<script>
+  import { advance, frame, startWalk } from '../landing/stream.ts';
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="stream"]')) {
+    const walk = startWalk();
+    const toggle = pane.querySelector<HTMLButtonElement>('.pr-toggle');
+    const area = pane.querySelector('.pr-area');
+    const line = pane.querySelector('.pr-line');
+    const current = pane.querySelector('.pr-current');
+    const peak = pane.querySelector('.pr-peak-n');
+    // Reduced motion: start paused, so nothing moves until the visitor asks.
+    let paused = reduce;
+    let visible = false;
+    let timer: ReturnType<typeof setInterval> | undefined;
+
+    const draw = (): void => {
+      const f = frame(walk.pts);
+      area?.setAttribute('d', f.area);
+      line?.setAttribute('d', f.line);
+      if (current) current.textContent = String(f.current);
+      if (peak) peak.textContent = String(f.peak);
+    };
+    const schedule = (): void => {
+      clearInterval(timer);
+      if (!paused && visible) {
+        timer = setInterval(() => {
+          advance(walk);
+          draw();
+        }, 800);
+      }
+    };
+    const render = (): void => {
+      pane.classList.toggle('paused', paused);
+      if (toggle) {
+        toggle.textContent = paused ? 'Resume' : 'Pause';
+        toggle.setAttribute('aria-pressed', String(paused));
+      }
+      schedule();
+    };
+    toggle?.addEventListener('click', () => {
+      paused = !paused;
+      render();
+    });
+    new IntersectionObserver(([entry]) => {
+      visible = entry?.isIntersecting ?? false;
+      schedule();
+    }).observe(pane);
+    render();
+  }
+</script>

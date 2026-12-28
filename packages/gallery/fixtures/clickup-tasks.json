@@ -1,0 +1,283 @@
+{
+  "responses": [
+    {
+      "match": ["api.clickup.com/api/v2/user"],
+      "json": {
+        "user": {
+          "id": 183,
+          "username": "Avery Example",
+          "email": "avery@example.com",
+          "color": "#7b68ee",
+          "profilePicture": null,
+          "initials": "AE",
+          "week_start_day": 1,
+          "global_font_support": false,
+          "timezone": "Europe/London"
+        }
+      }
+    },
+    {
+      "match": ["api.clickup.com/api/v2/team/9015123456/task?"],
+      "json": {
+        "tasks": [
+          {
+            "id": "86b2x1abc",
+            "custom_id": null,
+            "name": "Fix checkout rounding error",
+            "text_content": "",
+            "description": "",
+            "status": {
+              "id": "sc901512_inprogress",
+              "status": "in progress",
+              "color": "#5f55ee",
+              "orderindex": 1,
+              "type": "custom"
+            },
+            "orderindex": "1.00000000000000000000000000000000",
+            "date_created": "1794326400000",
+            "date_updated": "1794636000000",
+            "date_closed": null,
+            "date_done": null,
+            "archived": false,
+            "creator": {
+              "id": 183,
+              "username": "Avery Example",
+              "color": "#7b68ee",
+              "email": "avery@example.com",
+              "profilePicture": null
+            },
+            "assignees": [
+              {
+                "id": 183,
+                "username": "Avery Example",
+                "color": "#7b68ee",
+                "initials": "AE",
+                "email": "avery@example.com",
+                "profilePicture": null
+              }
+            ],
+            "watchers": [],
+            "checklists": [],
+            "tags": [],
+            "parent": null,
+            "priority": {
+              "id": "1",
+              "priority": "urgent",
+              "color": "#f50000",
+              "orderindex": "1"
+            },
+            "due_date": "1794686400000",
+            "start_date": null,
+            "points": null,
+            "time_estimate": null,
+            "time_spent": 5400000,
+            "custom_fields": [],
+            "dependencies": [],
+            "linked_tasks": [],
+            "team_id": "9015123456",
+            "url": "https://app.clickup.com/t/86b2x1abc",
+            "permission_level": "create",
+            "list": {
+              "id": "901500111333",
+              "name": "Bugs",
+              "access": true
+            },
+            "project": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "folder": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "space": {
+              "id": "901500050"
+            }
+          },
+          {
+            "id": "86b2x1abd",
+            "custom_id": null,
+            "name": "Write API docs for webhooks",
+            "text_content": "",
+            "description": "",
+            "status": {
+              "id": "sc901512_todo",
+              "status": "to do",
+              "color": "#87909e",
+              "orderindex": 0,
+              "type": "open"
+            },
+            "orderindex": "1.00000000000000000000000000000000",
+            "date_created": "1794326400000",
+            "date_updated": "1794636000000",
+            "date_closed": null,
+            "date_done": null,
+            "archived": false,
+            "creator": {
+              "id": 183,
+              "username": "Avery Example",
+              "color": "#7b68ee",
+              "email": "avery@example.com",
+              "profilePicture": null
+            },
+            "assignees": [
+              {
+                "id": 183,
+                "username": "Avery Example",
+                "color": "#7b68ee",
+                "initials": "AE",
+                "email": "avery@example.com",
+                "profilePicture": null
+              }
+            ],
+            "watchers": [],
+            "checklists": [],
+            "tags": [],
+            "parent": null,
+            "priority": {
+              "id": "2",
+              "priority": "high",
+              "color": "#ffcc00",
+              "orderindex": "2"
+            },
+            "due_date": "1795032000000",
+            "start_date": null,
+            "points": null,
+            "time_estimate": null,
+            "time_spent": null,
+            "custom_fields": [],
+            "dependencies": [],
+            "linked_tasks": [],
+            "team_id": "9015123456",
+            "url": "https://app.clickup.com/t/86b2x1abd",
+            "permission_level": "create",
+            "list": {
+              "id": "901500111222",
+              "name": "Sprint 42",
+              "access": true
+            },
+            "project": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "folder": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "space": {
+              "id": "901500050"
+            }
+          },
+          {
+            "id": "86b2x1abe",
+            "custom_id": null,
+            "name": "Review onboarding copy",
+            "text_content": "",
+            "description": "",
+            "status": {
+              "id": "sc901512_review",
+              "status": "review",
+              "color": "#f8ae00",
+              "orderindex": 2,
+              "type": "custom"
+            },
+            "orderindex": "1.00000000000000000000000000000000",
+            "date_created": "1794326400000",
+            "date_updated": "1794636000000",
+            "date_closed": null,
+            "date_done": null,
+            "archived": false,
+            "creator": {
+              "id": 183,
+              "username": "Avery Example",
+              "color": "#7b68ee",
+              "email": "avery@example.com",
+              "profilePicture": null
+            },
+            "assignees": [
+              {
+                "id": 183,
+                "username": "Avery Example",
+                "color": "#7b68ee",
+                "initials": "AE",
+                "email": "avery@example.com",
+                "profilePicture": null
+              }
+            ],
+            "watchers": [],
+            "checklists": [],
+            "tags": [],
+            "parent": null,
+            "priority": null,
+            "due_date": null,
+            "start_date": null,
+            "points": null,
+            "time_estimate": null,
+            "time_spent": 1800000,
+            "custom_fields": [],
+            "dependencies": [],
+            "linked_tasks": [],
+            "team_id": "9015123456",
+            "url": "https://app.clickup.com/t/86b2x1abe",
+            "permission_level": "create",
+            "list": {
+              "id": "901500111222",
+              "name": "Sprint 42",
+              "access": true
+            },
+            "project": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "folder": {
+              "id": "901500100",
+              "name": "Product",
+              "hidden": false,
+              "access": true
+            },
+            "space": {
+              "id": "901500050"
+            }
+          }
+        ],
+        "last_page": true
+      }
+    },
+    {
+      "match": ["api.clickup.com/api/v2/team"],
+      "json": {
+        "teams": [
+          {
+            "id": "9015123456",
+            "name": "Example Inc",
+            "color": "#536cfe",
+            "avatar": null,
+            "members": [
+              {
+                "user": {
+                  "id": 183,
+                  "username": "Avery Example",
+                  "email": "avery@example.com",
+                  "color": "#7b68ee",
+                  "profilePicture": null,
+                  "initials": "AE",
+                  "role": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

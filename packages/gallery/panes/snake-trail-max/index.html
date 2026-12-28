@@ -1,0 +1,59 @@
+<div class="pane">
+  <div class="play">
+    <header>
+      <span id="score">Score 0</span>
+      <span id="length">Length 3</span>
+      <span id="time">0:00</span>
+    </header>
+    <div id="wrap" class="wrap">
+      <canvas id="board" role="img" aria-label="Snake board"></canvas>
+      <p id="message" class="message" aria-live="polite">Press Start or an arrow key</p>
+    </div>
+    <footer>
+      <button id="start" type="button" class="start">Start</button>
+      <div class="pad" role="group" aria-label="Steer">
+        <button type="button" data-dir="left" aria-label="Left">←</button>
+        <button type="button" data-dir="up" aria-label="Up">↑</button>
+        <button type="button" data-dir="down" aria-label="Down">↓</button>
+        <button type="button" data-dir="right" aria-label="Right">→</button>
+      </div>
+    </footer>
+  </div>
+  <aside>
+    <div class="controls">
+      <label
+        >Speed
+        <select id="speed"></select
+      ></label>
+      <label
+        >Board
+        <select id="boardSize"></select
+      ></label>
+      <label
+        >Edges
+        <select id="edges"></select
+      ></label>
+      <label
+        >Obstacles
+        <select id="layout"></select
+      ></label>
+      <label class="check"><input id="speedUp" type="checkbox" /> Speed up as it grows</label>
+    </div>
+    <table class="scores">
+      <caption>
+        Top ten
+        <span id="played"></span>
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">Score</th>
+          <th scope="col">Setup</th>
+          <th scope="col">Date</th>
+        </tr>
+      </thead>
+      <tbody id="scores"></tbody>
+    </table>
+    <p id="none" class="none">No rounds yet.</p>
+  </aside>
+</div>

@@ -1,0 +1,14 @@
+{
+  "name": "Rijksmuseum painting",
+  "description": "A public-domain painting from the Rijksmuseum in Amsterdam each day, from the museum's open data, with its maker, date and materials. No key needed.",
+  "size": { "default": [4, 5], "min": [3, 3] },
+  "props": {
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["Any", "1500s", "1600s (Golden Age)", "1700s", "1800s"],
+      "default": "1600s (Golden Age)"
+    }
+  },
+  "network": ["data.rijksmuseum.nl"]
+}

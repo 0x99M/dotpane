@@ -1,0 +1,43 @@
+{
+  "storage": {
+    "pets": {
+      "sel": 1,
+      "pets": [
+        {
+          "id": 1,
+          "name": "Biscuit",
+          "kind": "Dog",
+          "meals": 2,
+          "log": [
+            { "t": "__AGO_2d__", "k": "walk", "m": 45, "n": "Park" },
+            { "t": "__AGO_1d__", "k": "feed", "m": 0, "n": "" },
+            { "t": "__AGO_20h__", "k": "walk", "m": 30, "n": "" },
+            { "t": "__AGO_3h__", "k": "walk", "m": 25, "n": "" },
+            { "t": "__AGO_2h__", "k": "feed", "m": 0, "n": "" },
+            { "t": "__AGO_1h__", "k": "meds", "m": 0, "n": "Ear drops" }
+          ],
+          "weights": [
+            { "d": "2026-01-10", "kg": 12.4 },
+            { "d": "2026-04-02", "kg": 12.9 },
+            { "d": "2026-07-15", "kg": 13.1 },
+            { "d": "2026-10-20", "kg": 12.8 }
+          ],
+          "dates": [
+            { "id": 1, "name": "Flea treatment", "d": "__TODAY__", "every": 1 },
+            { "id": 2, "name": "Vaccination", "d": "2027-03-04", "every": 12 },
+            { "id": 3, "name": "Worming", "d": "2026-12-20", "every": 3 }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Mochi",
+          "kind": "Cat",
+          "meals": 3,
+          "log": [{ "t": "__AGO_4h__", "k": "feed", "m": 0, "n": "" }],
+          "weights": [{ "d": "2026-09-01", "kg": 4.2 }],
+          "dates": []
+        }
+      ]
+    }
+  }
+}

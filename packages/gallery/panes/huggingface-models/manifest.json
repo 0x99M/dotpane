@@ -1,0 +1,20 @@
+{
+  "name": "Hugging Face models",
+  "description": "Your models on the Hugging Face Hub (or any account's), with their downloads over the last 30 days, likes, task and when they last changed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "author": {
+      "type": "string",
+      "label": "Account or organization (empty for the token's own account)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "HF_TOKEN": {
+      "label": "Hugging Face access token (read)",
+      "hosts": ["huggingface.co"],
+      "required": true
+    }
+  },
+  "network": ["huggingface.co"]
+}

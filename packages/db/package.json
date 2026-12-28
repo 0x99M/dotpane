@@ -1,0 +1,37 @@
+{
+  "name": "@dotpane/db",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Drizzle schema, migrations, repositories (T-06).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "@dotpane/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./testing": {
+      "@dotpane/source": "./src/testing/index.ts",
+      "types": "./dist/testing/index.d.ts",
+      "default": "./dist/testing/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "migrate": "node --conditions=@dotpane/source src/bin/migrate.ts"
+  },
+  "dependencies": {
+    "@dotpane/crypto": "workspace:*",
+    "@dotpane/shared": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1",
+    "uuidv7": "1.2.1"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "12.2.1",
+    "@types/pg": "8.23.1",
+    "drizzle-kit": "0.31.11",
+    "testcontainers": "12.2.1"
+  }
+}

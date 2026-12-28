@@ -1,0 +1,26 @@
+{
+  "order": 813,
+  "plan": "max",
+  "extends": "crypto-spot",
+  "summary": "A coin's price across exchanges: spreads, the gap between them, volume and a 24-hour chart.",
+  "tags": ["crypto", "bitcoin", "exchanges", "spread", "charts", "coingecko", "finance"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks CoinGecko, with your Demo API key, for the tickers of the coin on the active tab. Its 24-hour chart is fetched at most once an hour."
+    },
+    {
+      "head": "Pick.",
+      "text": "It keeps the pairs in your quote currency on the exchanges in settings, and drops any CoinGecko marks as stale or anomalous."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each exchange shows its last price, how far it is from the average, its bid-ask spread and 24-hour volume. The tightest spread is highlighted."
+    },
+    {
+      "head": "Chart.",
+      "text": "Above the table, the last 24 hours of the coin's price are drawn as an SVG area with the day's low, high and change."
+    }
+  ]
+}

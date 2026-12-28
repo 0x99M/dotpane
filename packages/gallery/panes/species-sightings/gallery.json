@@ -1,0 +1,21 @@
+{
+  "order": 1916,
+  "plan": "pro",
+  "summary": "Recent wildlife and plant sightings near a place, from GBIF's open records.",
+  "tags": ["nature", "wildlife", "biodiversity", "gbif", "science", "outdoors"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks GBIF for sightings of the last 30 days within your radius of the place in settings. No key is needed."
+    },
+    {
+      "head": "Filter.",
+      "text": "Only records under CC0 or CC BY 4.0 are asked for, so every one shown may be reused. Each row names who recorded it and its licence, as GBIF asks."
+    },
+    {
+      "head": "Order.",
+      "text": "GBIF can't sort by date, so the pane reads the newest page of results and puts the latest sighting first."
+    }
+  ]
+}

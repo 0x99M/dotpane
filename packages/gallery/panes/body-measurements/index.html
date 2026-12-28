@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <span class="title">Body log</span>
+    <span id="when"></span>
+  </header>
+  <div class="now">
+    <div id="weight" data-dash-private>–</div>
+    <div id="waist" data-dash-private></div>
+  </div>
+  <dl>
+    <div>
+      <dt>Since a week ago</dt>
+      <dd id="week" data-dash-private>–</dd>
+    </div>
+    <div>
+      <dt>Since a month ago</dt>
+      <dd id="month" data-dash-private>–</dd>
+    </div>
+  </dl>
+  <svg
+    id="spark"
+    data-dash-private
+    viewBox="0 0 200 40"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Weight over 30 days"
+  ></svg>
+  <div id="form" role="group" aria-label="Log today">
+    <label
+      ><span id="wLabel">Weight</span>
+      <input id="wIn" type="number" step="0.1" min="0" inputmode="decimal" required
+    /></label>
+    <label
+      ><span id="zLabel">Waist</span>
+      <input id="zIn" type="number" step="0.1" min="0" inputmode="decimal"
+    /></label>
+    <button type="button" id="saveBtn">Save</button>
+  </div>
+</div>

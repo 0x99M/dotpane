@@ -1,0 +1,25 @@
+{
+  "name": "Sydney trip planner",
+  "description": "The next public transport trips between two Sydney or NSW stops, with every train, metro, bus, ferry and walk on a timeline and live delays, plus real-time departures at the first stop and the current alerts for both. Uses your free Transport for NSW Open Data API key.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "from": {
+      "type": "string",
+      "label": "From stop ID (200060 is Central Station)",
+      "default": "200060"
+    },
+    "to": {
+      "type": "string",
+      "label": "To stop ID (200020 is Circular Quay)",
+      "default": "200020"
+    }
+  },
+  "secrets": {
+    "TFNSW_KEY": {
+      "label": "Transport for NSW API key (free at opendata.transport.nsw.gov.au)",
+      "hosts": ["api.transport.nsw.gov.au"],
+      "required": true
+    }
+  },
+  "network": ["api.transport.nsw.gov.au"]
+}

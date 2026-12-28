@@ -1,0 +1,26 @@
+{
+  "order": 911,
+  "plan": "max",
+  "extends": "wikipedia-featured",
+  "summary": "Wikipedia's front page in a pane: featured article, most read with trends, picture of the day, news.",
+  "tags": ["wikipedia", "reading", "daily", "learning", "news"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "One call.",
+      "text": "Once an hour the pane reads today's front-page feed from Wikipedia's public REST API. Every tab comes from that one answer, so switching tabs costs no calls. No key is needed."
+    },
+    {
+      "head": "Most read.",
+      "text": "Yesterday's most-read articles, each with a five-day trend line of its page views."
+    },
+    {
+      "head": "Picture.",
+      "text": "The picture of the day with its description, author, licence and a link to the file page."
+    },
+    {
+      "head": "The news.",
+      "text": "The In the news stories as plain text, each linked to its main article. Text comes from Wikipedia under CC BY-SA."
+    }
+  ]
+}

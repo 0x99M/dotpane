@@ -1,0 +1,22 @@
+{
+  "order": 1305,
+  "plan": "max",
+  "extends": "render-services",
+  "summary": "Render deploy history with build times, plus Deploy, Clear cache, Suspend and Resume buttons.",
+  "tags": ["render", "deploys", "hosting", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your Render services and the last 20 deploys of the service you pick. Other services load when you click them."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show how long each finished deploy took, oldest on the left; failed ones are red and the latest is lime. The list gives status, trigger, commit and time."
+    },
+    {
+      "head": "Act.",
+      "text": "Deploy the latest commit, clear the build cache and deploy, or suspend and resume the service. Every button asks for a second click first."
+    }
+  ]
+}

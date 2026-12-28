@@ -1,0 +1,40 @@
+<div class="pane">
+  <header>
+    <strong id="title" data-dash-private>BugSnag triage</strong>
+    <span id="summary"></span>
+  </header>
+  <section class="top">
+    <figure class="card">
+      <figcaption>Events, last 7 days <b id="week" data-dash-private></b></figcaption>
+      <svg
+        id="chart"
+        class="chart"
+        viewBox="0 0 280 60"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Events per 6 hours over the last 7 days"
+      ></svg>
+    </figure>
+    <figure class="card">
+      <figcaption>Stability</figcaption>
+      <b id="stab" class="stab"></b>
+      <span id="stab-note" class="note"></span>
+      <svg
+        id="stab-line"
+        class="spark"
+        viewBox="0 0 100 24"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Daily stability over the last 30 days"
+      ></svg>
+    </figure>
+  </section>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="open" aria-selected="true">Open</button>
+    <button type="button" role="tab" data-tab="for_review" aria-selected="false">For review</button>
+    <button type="button" role="tab" data-tab="snoozed" aria-selected="false">Snoozed</button>
+  </div>
+  <ul id="list" class="list" role="tabpanel"></ul>
+  <p id="note" class="msg" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

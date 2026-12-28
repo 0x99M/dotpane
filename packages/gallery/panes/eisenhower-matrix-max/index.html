@@ -1,0 +1,51 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="Show">
+      <button type="button" data-view="matrix" aria-pressed="true">Matrix</button>
+      <button type="button" data-view="done" aria-pressed="false">Done</button>
+      <button type="button" data-view="history" aria-pressed="false">History</button>
+    </div>
+    <span id="score"></span>
+  </header>
+  <section id="matrix" class="view">
+    <form id="add" class="add">
+      <label class="sr" for="text">New task</label>
+      <input id="text" maxlength="80" autocomplete="off" placeholder="New task" />
+      <label class="sr" for="box">Box</label>
+      <select id="box">
+        <option value="0">Do first</option>
+        <option value="1">Schedule</option>
+        <option value="2">Delegate</option>
+        <option value="3">Drop</option>
+      </select>
+      <label class="sr" for="due">Due date</label>
+      <input id="due" type="date" />
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <div class="frame">
+      <span class="axis top a1">Urgent</span>
+      <span class="axis top a2">Not urgent</span>
+      <span class="axis side a3">Important</span>
+      <span class="axis side a4">Not important</span>
+      <div id="grid" class="grid" data-dash-private></div>
+    </div>
+    <div id="bar" class="bar" hidden>
+      <span id="bar-text" data-dash-private></span>
+      <span class="moves" id="moves"></span>
+      <button id="finish" type="button" class="primary">Done</button>
+      <button id="remove" type="button" class="danger">Delete</button>
+      <button id="close" type="button" aria-label="Close">×</button>
+    </div>
+  </section>
+  <section id="done" class="view" hidden>
+    <ul id="done-list" class="done-list" data-dash-private></ul>
+    <p id="done-empty" class="muted">Ticked tasks land here, with the day you finished them.</p>
+  </section>
+  <section id="history" class="view" hidden>
+    <div class="chart-wrap">
+      <svg id="chart" class="chart" role="img" aria-label="Tasks done per week by box"></svg>
+    </div>
+    <ul id="legend" class="legend"></ul>
+    <dl id="facts" class="facts"></dl>
+  </section>
+</div>

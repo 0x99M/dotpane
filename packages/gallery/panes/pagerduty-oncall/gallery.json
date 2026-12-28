@@ -1,0 +1,20 @@
+{
+  "order": 520,
+  "summary": "Who is on call right now in PagerDuty, per escalation policy, and until when.",
+  "tags": ["pagerduty", "on-call", "incidents", "devops", "sre"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks PagerDuty's REST API who is on call now, with your API key as a placeholder in the Token header."
+    },
+    {
+      "head": "Group.",
+      "text": "On-calls are grouped by escalation policy; the first level is the person who gets paged."
+    },
+    {
+      "head": "Show.",
+      "text": "Each policy shows that person, their schedule, when their shift ends, and who is at the next levels."
+    }
+  ]
+}

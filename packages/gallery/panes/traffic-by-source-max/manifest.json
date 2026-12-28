@@ -1,0 +1,22 @@
+{
+  "name": "Traffic explorer",
+  "description": "A site's Plausible stats against the period before: visitors, pageviews, bounce rate and visit duration, visitors per day, and the top sources, campaigns, countries, devices or pages with their change.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "site": { "type": "string", "label": "Site (as in Plausible)", "default": "example.com" },
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["7d", "14d", "30d", "90d"],
+      "default": "30d"
+    }
+  },
+  "secrets": {
+    "PLAUSIBLE_KEY": {
+      "label": "Plausible Stats API key",
+      "hosts": ["plausible.io"],
+      "required": true
+    }
+  },
+  "network": ["plausible.io"]
+}

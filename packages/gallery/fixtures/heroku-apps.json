@@ -1,0 +1,189 @@
+{
+  "responses": [
+    {
+      "match": ["api.heroku.com/apps/shop-api/dynos"],
+      "json": [
+        {
+          "attach_url": null,
+          "command": "node dist/server.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd01",
+          "name": "web.1",
+          "release": { "id": "01234567-89ab-cdef-0123-456789abce01", "version": 142 },
+          "app": { "name": "shop-api", "id": "01234567-89ab-cdef-0123-456789abcf01" },
+          "size": "Standard-1X",
+          "state": "up",
+          "type": "web",
+          "updated_at": "__AGO_2h__"
+        },
+        {
+          "attach_url": null,
+          "command": "node dist/server.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd02",
+          "name": "web.2",
+          "release": { "id": "01234567-89ab-cdef-0123-456789abce01", "version": 142 },
+          "app": { "name": "shop-api", "id": "01234567-89ab-cdef-0123-456789abcf01" },
+          "size": "Standard-1X",
+          "state": "up",
+          "type": "web",
+          "updated_at": "__AGO_2h__"
+        },
+        {
+          "attach_url": null,
+          "command": "node dist/worker.js",
+          "created_at": "__AGO_2h__",
+          "id": "01234567-89ab-cdef-0123-456789abcd03",
+          "name": "worker.1",
+          "release": { "id": "01234567-89ab-cdef-0123-456789abce01", "version": 142 },
+          "app": { "name": "shop-api", "id": "01234567-89ab-cdef-0123-456789abcf01" },
+          "size": "Standard-1X",
+          "state": "crashed",
+          "type": "worker",
+          "updated_at": "__AGO_12m__"
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/shop-web/dynos"],
+      "json": [
+        {
+          "attach_url": null,
+          "command": "npm start",
+          "created_at": "__AGO_1d__",
+          "id": "01234567-89ab-cdef-0123-456789abcd11",
+          "name": "web.1",
+          "release": { "id": "01234567-89ab-cdef-0123-456789abce11", "version": 87 },
+          "app": { "name": "shop-web", "id": "01234567-89ab-cdef-0123-456789abcf11" },
+          "size": "Basic",
+          "state": "up",
+          "type": "web",
+          "updated_at": "__AGO_1d__"
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/docs-preview/dynos"],
+      "json": [
+        {
+          "attach_url": null,
+          "command": "bundle exec puma -C config/puma.rb",
+          "created_at": "__AGO_6d__",
+          "id": "01234567-89ab-cdef-0123-456789abcd21",
+          "name": "web.1",
+          "release": { "id": "01234567-89ab-cdef-0123-456789abce21", "version": 12 },
+          "app": { "name": "docs-preview", "id": "01234567-89ab-cdef-0123-456789abcf21" },
+          "size": "Eco",
+          "state": "idle",
+          "type": "web",
+          "updated_at": "__AGO_5h__"
+        }
+      ]
+    },
+    {
+      "match": ["api.heroku.com/apps/legacy-cron/dynos"],
+      "json": []
+    },
+    {
+      "match": ["api.heroku.com/apps"],
+      "json": [
+        {
+          "acm": true,
+          "archived_at": null,
+          "buildpack_provided_description": "Node.js",
+          "build_stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "created_at": "__AGO_400d__",
+          "generation": { "id": "01234567-89ab-cdef-0123-456789abcd98", "name": "cedar" },
+          "git_url": "https://git.heroku.com/shop-api.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf01",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "shop-api",
+          "owner": { "email": "ops@example.com", "id": "01234567-89ab-cdef-0123-456789abcd97" },
+          "organization": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "team": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "region": { "id": "01234567-89ab-cdef-0123-456789abcd95", "name": "eu" },
+          "released_at": "__AGO_2h__",
+          "repo_size": null,
+          "slug_size": 52428800,
+          "space": null,
+          "stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "updated_at": "__AGO_2h__",
+          "web_url": "https://shop-api-3f9a2b1c4d5e.herokuapp.com/"
+        },
+        {
+          "acm": true,
+          "archived_at": null,
+          "buildpack_provided_description": "Node.js",
+          "build_stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "created_at": "__AGO_300d__",
+          "generation": { "id": "01234567-89ab-cdef-0123-456789abcd98", "name": "cedar" },
+          "git_url": "https://git.heroku.com/shop-web.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf11",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "shop-web",
+          "owner": { "email": "ops@example.com", "id": "01234567-89ab-cdef-0123-456789abcd97" },
+          "organization": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "team": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "region": { "id": "01234567-89ab-cdef-0123-456789abcd95", "name": "eu" },
+          "released_at": "__AGO_1d__",
+          "repo_size": null,
+          "slug_size": 31457280,
+          "space": null,
+          "stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "updated_at": "__AGO_1d__",
+          "web_url": "https://shop-web-8a7b6c5d4e3f.herokuapp.com/"
+        },
+        {
+          "acm": false,
+          "archived_at": null,
+          "buildpack_provided_description": "Ruby/Rack",
+          "build_stack": { "id": "01234567-89ab-cdef-0123-456789abcd94", "name": "heroku-22" },
+          "created_at": "__AGO_200d__",
+          "generation": { "id": "01234567-89ab-cdef-0123-456789abcd98", "name": "cedar" },
+          "git_url": "https://git.heroku.com/docs-preview.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf21",
+          "internal_routing": false,
+          "maintenance": false,
+          "name": "docs-preview",
+          "owner": { "email": "dev@example.com", "id": "01234567-89ab-cdef-0123-456789abcd93" },
+          "organization": null,
+          "team": null,
+          "region": { "id": "01234567-89ab-cdef-0123-456789abcd92", "name": "us" },
+          "released_at": "__AGO_6d__",
+          "repo_size": null,
+          "slug_size": 41943040,
+          "space": null,
+          "stack": { "id": "01234567-89ab-cdef-0123-456789abcd94", "name": "heroku-22" },
+          "updated_at": "__AGO_5h__",
+          "web_url": "https://docs-preview-1b2c3d4e5f6a.herokuapp.com/"
+        },
+        {
+          "acm": false,
+          "archived_at": null,
+          "buildpack_provided_description": "Python",
+          "build_stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "created_at": "__AGO_500d__",
+          "generation": { "id": "01234567-89ab-cdef-0123-456789abcd98", "name": "cedar" },
+          "git_url": "https://git.heroku.com/legacy-cron.git",
+          "id": "01234567-89ab-cdef-0123-456789abcf31",
+          "internal_routing": false,
+          "maintenance": true,
+          "name": "legacy-cron",
+          "owner": { "email": "ops@example.com", "id": "01234567-89ab-cdef-0123-456789abcd97" },
+          "organization": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "team": { "id": "01234567-89ab-cdef-0123-456789abcd96", "name": "acme" },
+          "region": { "id": "01234567-89ab-cdef-0123-456789abcd92", "name": "us" },
+          "released_at": "__AGO_40d__",
+          "repo_size": null,
+          "slug_size": 20971520,
+          "space": null,
+          "stack": { "id": "01234567-89ab-cdef-0123-456789abcd99", "name": "heroku-24" },
+          "updated_at": "__AGO_20d__",
+          "web_url": "https://legacy-cron-9f8e7d6c5b4a.herokuapp.com/"
+        }
+      ]
+    }
+  ]
+}

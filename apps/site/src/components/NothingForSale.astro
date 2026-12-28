@@ -1,0 +1,73 @@
+---
+// OQ-169: /pricing, /checkout and /thank-you once the app is off. The addresses stay, because
+// posts, docs and old emails point at them, and say that nothing is sold. noindex.
+import Base from '../layouts/Base.astro';
+import { PAGES, PAYMENT_PAGES, SOURCE_URL, SUPPORT_EMAIL } from '../lib/site.ts';
+
+interface Props {
+  path: '/pricing' | '/checkout' | '/thank-you';
+}
+const { path } = Astro.props;
+const title = path === '/pricing' ? PAGES[path].title : PAYMENT_PAGES[path].title;
+---
+
+<Base path={path} title={title} description="" noindex bare={path !== '/pricing'} gap={56} phoneGap={48}>
+  <main id="main" class="nfs">
+    <h1>Nothing is for sale here.</h1>
+    <p>
+      The Dotpane app has closed. No plan is sold and nobody is charged. For a question about a past payment, write to{' '}
+      <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+    </p>
+    <nav aria-label="Useful pages">
+      <a href="/" class="primary">Home</a>
+      <a href={SOURCE_URL}>Source code</a>
+      <a href="/refund">Refund policy</a>
+    </nav>
+  </main>
+</Base>
+
+<style>
+  .nfs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px 0;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(36px, 5.6cqi, 64px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+  p {
+    margin: 0;
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  p a {
+    color: inherit;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 6px;
+  }
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  nav a.primary {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+</style>

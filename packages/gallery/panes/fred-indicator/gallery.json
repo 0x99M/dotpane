@@ -1,0 +1,21 @@
+{
+  "order": 2112,
+  "plan": "pro",
+  "summary": "The latest value of a FRED series, like unemployment or CPI, with its recent and yearly change.",
+  "tags": ["economy", "finance", "fred", "macro", "inflation", "unemployment"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the St. Louis Fed's FRED API for the last two years of the series in its settings, with your free FRED key as a placeholder the server fills in."
+    },
+    {
+      "head": "Describe.",
+      "text": "Once a day it also reads the series' title, units and frequency, and keeps them in dash.storage."
+    },
+    {
+      "head": "Show.",
+      "text": "The newest value is shown large, with the change since the release before it and since the release closest to a year earlier. Pick Change from a year ago to see the yearly per cent change instead, as for inflation."
+    }
+  ]
+}

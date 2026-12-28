@@ -1,0 +1,31 @@
+{
+  "name": "Job offer compare",
+  "description": "Three job offers side by side before tax: base, bonus, equity, sign-on, retirement match and benefits, less commuting costs. See the total a year, the first year, the hours lost to commuting and what each pays per hour of your time, a chart of the pay mix, and a pay converter. Kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

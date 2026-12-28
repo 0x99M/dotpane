@@ -1,0 +1,62 @@
+<div class="pane">
+  <header>
+    <label class="pick">
+      <span class="sr">Routine</span>
+      <select id="pick"></select>
+    </label>
+    <button id="sound" type="button" class="chip" aria-pressed="true">Sound</button>
+    <button id="edit" type="button" class="chip">Copy</button>
+    <button id="new" type="button" class="chip">New</button>
+  </header>
+  <section class="player" aria-label="Player">
+    <svg id="ring" class="ring" viewBox="0 0 120 120" role="img" aria-label="Step progress">
+      <circle class="track" cx="60" cy="60" r="52"></circle>
+      <circle id="arc" class="arc" cx="60" cy="60" r="52" transform="rotate(-90 60 60)"></circle>
+      <text id="ringTime" class="big" x="60" y="62">0:00</text>
+      <text id="ringSide" class="small" x="60" y="82"></text>
+    </svg>
+    <div class="info">
+      <div id="name"></div>
+      <p id="switch" class="switch" hidden>Switch sides</p>
+      <p id="how"></p>
+    </div>
+    <div class="controls">
+      <button id="back" type="button">Back</button>
+      <button id="play" type="button" class="primary">Start</button>
+      <button id="skip" type="button">Skip</button>
+    </div>
+    <div
+      id="bar"
+      class="bar"
+      role="progressbar"
+      aria-label="Routine"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <span id="fill"></span>
+    </div>
+    <div id="routineTime" class="muted"></div>
+  </section>
+  <section id="side" class="side" aria-label="Steps and streak">
+    <ol id="list"></ol>
+    <dl id="stats" class="stats"></dl>
+    <svg id="cal" class="cal" role="img" aria-label="Last four weeks"></svg>
+  </section>
+  <section id="editor" class="side editor" aria-label="Edit routine" hidden>
+    <label>
+      Name
+      <input id="ename" type="text" maxlength="40" autocomplete="off" />
+    </label>
+    <label class="grow">
+      Steps, one per line: a name, its seconds, and "each side" to run it left and right
+      <textarea id="elines" spellcheck="false"></textarea>
+    </label>
+    <p id="eerr" class="err" role="alert"></p>
+    <div class="row">
+      <button id="esave" type="button" class="primary">Save</button>
+      <button id="edelete" type="button">Delete</button>
+      <button id="ecancel" type="button">Cancel</button>
+    </div>
+  </section>
+</div>

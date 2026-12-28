@@ -1,0 +1,19 @@
+{
+  "name": "Top apps",
+  "description": "The App Store's top free, paid or grossing iPhone apps in a country, from Apple's public chart feed. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "country": {
+      "type": "string",
+      "label": "Country code, such as us, gb, de or jp",
+      "default": "us"
+    },
+    "chart": {
+      "type": "select",
+      "label": "Chart",
+      "options": ["Top free", "Top paid", "Top grossing"],
+      "default": "Top free"
+    }
+  },
+  "network": ["itunes.apple.com"]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Clockify today",
+  "description": "The time you tracked in Clockify today, by project, and the timer that is running now.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Where your Clockify workspace's data is kept",
+      "options": ["Global", "EU (Germany)", "USA", "UK", "Australia"],
+      "default": "Global"
+    }
+  },
+  "secrets": {
+    "CLOCKIFY_KEY": {
+      "label": "Clockify API key (Profile settings → API)",
+      "hosts": [
+        "api.clockify.me",
+        "euc1.clockify.me",
+        "use2.clockify.me",
+        "euw2.clockify.me",
+        "apse2.clockify.me"
+      ],
+      "required": true
+    }
+  },
+  "network": [
+    "api.clockify.me",
+    "euc1.clockify.me",
+    "use2.clockify.me",
+    "euw2.clockify.me",
+    "apse2.clockify.me"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 707,
+  "plan": "max",
+  "extends": "airtable-records",
+  "summary": "An Airtable table grouped by a field, with counts and sums per group and fields you edit in place.",
+  "tags": ["airtable", "database", "spreadsheet", "productivity", "summary"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every hour, or every 15 or 5 minutes if your plan allows, the pane reads up to 300 records of the table or view, with your token as a placeholder."
+    },
+    {
+      "head": "Sum.",
+      "text": "Records are grouped by a field such as Status. The summary shows each group's count and the sum of a number field, with a bar and a total."
+    },
+    {
+      "head": "Edit.",
+      "text": "In the records tab, click a value to change it. The pane saves it with Airtable's typecast, so a new select option or a number typed as text works."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-quiz" aria-selected="true">Quiz</button>
+      <button type="button" role="tab" id="tab-learn" aria-selected="false">Learn</button>
+    </div>
+    <select id="region" aria-label="Region">
+      <option>The whole world</option>
+      <option>Africa</option>
+      <option>The Americas</option>
+      <option>Asia and Oceania</option>
+      <option>Europe</option>
+    </select>
+  </div>
+
+  <section id="view-quiz" class="view">
+    <div class="bar">
+      <select id="mode" aria-label="Game">
+        <option value="flag">Flag → country</option>
+        <option value="country">Country → flag</option>
+        <option value="sprint">60-second sprint</option>
+      </select>
+      <span id="clock" class="clock"></span>
+    </div>
+    <p id="stats" class="muted line"></p>
+    <div id="stage" class="stage" aria-live="polite"></div>
+    <div id="choices" class="choices" role="group" aria-label="Answers"></div>
+    <button id="start" type="button" class="primary" hidden>Start 60 s</button>
+    <p id="status" class="status" aria-live="polite"></p>
+  </section>
+
+  <section id="view-learn" class="view" hidden>
+    <div class="bar">
+      <input
+        id="find"
+        type="search"
+        maxlength="30"
+        placeholder="Find a country"
+        aria-label="Find a country"
+      />
+      <span id="count" class="muted"></span>
+    </div>
+    <div id="gallery" class="gallery"></div>
+  </section>
+</div>

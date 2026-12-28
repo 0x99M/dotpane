@@ -1,0 +1,69 @@
+{
+  "props": {
+    "link": "https://airtable.com/appHlKm3NnPp1Qr4s/tblXyZa12bCdEf345/viwGhIj67kLmN890p",
+    "sumField": "Budget"
+  },
+  "responses": [
+    {
+      "match": ["api.airtable.com/v0/appHlKm3NnPp1Qr4s/tblXyZa12bCdEf345", "pageSize=100"],
+      "json": {
+        "records": [
+          {
+            "id": "rec560UJdUtocSouk",
+            "createdTime": "2026-10-28T19:11:56.000Z",
+            "fields": {
+              "Name": "Launch the spring newsletter",
+              "Status": "In progress",
+              "Owner": {
+                "id": "usrL2PNC5o3H4lBEi",
+                "email": "avery@example.com",
+                "name": "Avery Example"
+              },
+              "Due": "2026-11-20",
+              "Budget": 1200,
+              "Tags": ["Marketing", "Email"]
+            }
+          },
+          {
+            "id": "rec3lbPRG4aVqkeOQ",
+            "createdTime": "2026-10-30T08:02:11.000Z",
+            "fields": {
+              "Name": "Refresh the pricing page",
+              "Status": "Todo",
+              "Owner": {
+                "id": "usrQ8xRb2KtW9mZcD",
+                "email": "sam@example.com",
+                "name": "Sam Example"
+              },
+              "Budget": 450
+            }
+          },
+          {
+            "id": "recGdGTqTfMvJRmFA",
+            "createdTime": "2026-11-02T14:30:00.000Z",
+            "fields": {
+              "Name": "Customer interviews",
+              "Status": "Done",
+              "Due": "2026-11-08",
+              "Budget": 300
+            }
+          },
+          {
+            "id": "recA7bKpQ2wXe9TnL",
+            "createdTime": "2026-11-03T10:00:00.000Z",
+            "fields": {
+              "Name": "Hire a designer",
+              "Status": "In progress",
+              "Budget": 5000.5
+            }
+          },
+          {
+            "id": "recZ4cVyH8mPj3RsK",
+            "createdTime": "2026-11-04T10:00:00.000Z",
+            "fields": { "Name": "Draft the onboarding emails" }
+          }
+        ]
+      }
+    }
+  ]
+}

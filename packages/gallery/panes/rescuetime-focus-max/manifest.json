@@ -1,0 +1,14 @@
+{
+  "name": "RescueTime week",
+  "description": "Today's RescueTime pulse with your top categories and activities, and two weeks of logged hours split into productive, neutral and distracting time.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "RESCUETIME_KEY": {
+      "label": "RescueTime API key",
+      "hosts": ["www.rescuetime.com"],
+      "required": true
+    }
+  },
+  "network": ["www.rescuetime.com"]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 3120,
+  "plan": "pro",
+  "summary": "A site's Core Web Vitals from real Chrome users: LCP, INP and CLS, rated, with a pass or fail.",
+  "note": "The Chrome UX Report has data only for sites and pages with enough Chrome visitors.",
+  "tags": ["web-performance", "core-web-vitals", "google", "seo", "devops"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Create a free API key in Google Cloud with the Chrome UX Report API turned on and add it to your vault. Google allows 150 calls a minute per project at no cost."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the Chrome UX Report API for the site or page in its settings, with your key as a placeholder. Google updates the numbers once a day."
+    },
+    {
+      "head": "Rate.",
+      "text": "Each metric shows its 75th percentile over the last 28 days, rated against Google's thresholds, with a bar of how many visits were good, needed improvement or were poor. All three good means it passes."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Notion database",
+  "description": "The rows of a Notion database as a list, the most recently edited first, with a few of their properties.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "database": {
+      "type": "string",
+      "label": "Database link or ID (share the database with your integration)",
+      "default": ""
+    },
+    "properties": {
+      "type": "string[]",
+      "label": "Properties to show under each title (empty: the first two)",
+      "default": []
+    },
+    "sort": {
+      "type": "select",
+      "label": "Order",
+      "options": ["Last edited", "Created", "Title"],
+      "default": "Last edited"
+    }
+  },
+  "secrets": {
+    "NOTION_TOKEN": {
+      "label": "Notion internal integration secret",
+      "hosts": ["api.notion.com"],
+      "required": true
+    }
+  },
+  "network": ["api.notion.com"]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 4512,
+  "plan": "pro",
+  "summary": "A German station's departure board: planned times with live delays, platform changes and cancellations.",
+  "tags": ["transit", "germany", "deutsche-bahn", "trains", "travel", "commute"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Once an hour the pane reads the station's timetable for this hour and the next from DB's Timetables API, with your free keys added by the server."
+    },
+    {
+      "head": "Changes.",
+      "text": "Every 3 minutes it asks for the live changes and lays them over the plan: new times, platform changes and cancelled trains."
+    },
+    {
+      "head": "Show.",
+      "text": "Each train shows its line, destination, first stops, planned time, delay and platform, with a changed platform highlighted."
+    }
+  ]
+}

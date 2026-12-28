@@ -1,0 +1,26 @@
+{
+  "name": "Research impact",
+  "description": "An author's or a topic's research record from OpenAlex: totals, h-index, a chart of citations or works per year, the newest and the most cited works, and frequent co-authors. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "kind": {
+      "type": "select",
+      "label": "Follow",
+      "options": ["Author", "Topic"],
+      "default": "Author"
+    },
+    "search": {
+      "type": "string",
+      "label": "Author name or topic words",
+      "default": "Jennifer Doudna"
+    },
+    "years": {
+      "type": "number",
+      "label": "Years in the chart",
+      "min": 5,
+      "max": 30,
+      "default": 15
+    }
+  },
+  "network": ["api.openalex.org"]
+}

@@ -1,0 +1,217 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 6px;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+}
+
+.who {
+  min-width: 0;
+}
+
+p {
+  margin: 0;
+}
+
+.name {
+  font-weight: 800;
+}
+
+.muted,
+h2,
+footer,
+dt {
+  color: var(--dash-muted, #555d6a);
+}
+
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 12px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.seg button {
+  padding: 3px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.seg [aria-pressed='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  overflow: auto;
+}
+
+section {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+svg {
+  flex: 1;
+  min-height: 100px;
+  width: 100%;
+}
+
+svg .area {
+  fill: #e3f7a8;
+}
+
+svg .line {
+  fill: none;
+  stroke: var(--dash-text, #1a1c1f);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+svg .last {
+  fill: #c9f24d;
+  stroke: var(--dash-text, #1a1c1f);
+}
+
+svg text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+.game {
+  display: grid;
+  gap: 4px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.player {
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.player .who {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player.me .who {
+  font-weight: 800;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--dash-text, #1a1c1f);
+  border-radius: 50%;
+}
+
+.dot.white {
+  background: #fff;
+}
+
+.dot.black {
+  background: #1a1c1f;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.outcome {
+  font-weight: 700;
+}
+
+.badge {
+  justify-self: start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.puzzles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+  gap: 6px;
+  margin: 0;
+}
+
+.puzzles div {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.puzzles div:first-child {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.puzzles div:first-child dt {
+  color: #3f5800;
+}
+
+dt {
+  font-size: 11px;
+}
+
+dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.msg {
+  margin: 0;
+  text-align: center;
+  color: var(--dash-muted, #555d6a);
+}
+
+footer {
+  font-size: 11px;
+}

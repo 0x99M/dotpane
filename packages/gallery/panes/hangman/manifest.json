@@ -1,0 +1,14 @@
+{
+  "name": "Hangman",
+  "description": "Guess the hidden word one letter at a time before the drawing is finished. Words come from a built-in list of about 380, and your wins, losses and streak are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "length": {
+      "type": "select",
+      "label": "Word length",
+      "options": ["Any", "4–5 letters", "6–7 letters", "8 letters or more"],
+      "default": "Any"
+    }
+  },
+  "network": []
+}

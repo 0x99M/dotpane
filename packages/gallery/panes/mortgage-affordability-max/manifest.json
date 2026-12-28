@@ -1,0 +1,45 @@
+{
+  "name": "Home budget",
+  "description": "What a home could cost once property tax, insurance, HOA, mortgage insurance under 20% down and closing costs are counted. Check any price against the 28% and 36% income rules, see how the rate changes what you could afford, and watch your equity grow. A rough guide, not a lender's offer. Kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "front": {
+      "type": "number",
+      "label": "Housing limit, % of gross income",
+      "default": 28,
+      "min": 10,
+      "max": 60
+    },
+    "back": {
+      "type": "number",
+      "label": "All debts limit, % of gross income",
+      "default": 36,
+      "min": 10,
+      "max": 60
+    }
+  },
+  "network": []
+}

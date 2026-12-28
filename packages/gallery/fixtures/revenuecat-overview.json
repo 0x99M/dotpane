@@ -1,0 +1,82 @@
+{
+  "props": {
+    "projectId": "proj1ab2c3d4"
+  },
+  "responses": [
+    {
+      "match": ["api.revenuecat.com/v2/projects/proj1ab2c3d4/metrics/overview"],
+      "json": {
+        "object": "overview_metrics",
+        "metrics": [
+          {
+            "object": "overview_metric",
+            "id": "active_trials",
+            "name": "Active Trials",
+            "description": "Active Trials",
+            "unit": "#",
+            "period": "P0D",
+            "value": 48,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_subscriptions",
+            "name": "Active Subscriptions",
+            "description": "Active Subscriptions",
+            "unit": "#",
+            "period": "P0D",
+            "value": 612,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "mrr",
+            "name": "MRR",
+            "description": "MRR",
+            "unit": "$",
+            "period": "P28D",
+            "value": 4821.37,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "revenue",
+            "name": "Revenue",
+            "description": "Revenue",
+            "unit": "$",
+            "period": "P28D",
+            "value": 5190.12,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "new_customers",
+            "name": "New Customers",
+            "description": "New Customers",
+            "unit": "#",
+            "period": "P28D",
+            "value": 1340,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_users",
+            "name": "Active Users",
+            "description": "Active Users",
+            "unit": "#",
+            "period": "P28D",
+            "value": 9875,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          }
+        ],
+        "currency": "USD"
+      }
+    }
+  ]
+}

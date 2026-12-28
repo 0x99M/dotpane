@@ -1,0 +1,13 @@
+{
+  "name": "PandaDoc board",
+  "description": "Your recent PandaDoc documents as a status board, from draft to signed, with signing speed and documents about to expire, and a waiting list where you see who still has to sign and send them a reminder.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "secrets": {
+    "PANDADOC_KEY": {
+      "label": "PandaDoc API key",
+      "hosts": ["api.pandadoc.com"],
+      "required": true
+    }
+  },
+  "network": ["api.pandadoc.com"]
+}

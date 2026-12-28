@@ -1,0 +1,26 @@
+{
+  "order": 409,
+  "plan": "max",
+  "extends": "github-releases",
+  "summary": "Releases of up to five repositories on a timeline, with their notes and download counts.",
+  "tags": ["github", "devops", "releases", "charts"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks GitHub for the 5 newest releases of each repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Timeline.",
+      "text": "Each repository gets a lane on a timeline of the last 90 days, a dot per release; hollow dots are pre-releases."
+    },
+    {
+      "head": "Read.",
+      "text": "Pick a release to read its notes. Markdown is shown as plain text, never as HTML, so notes cannot run code in the pane."
+    },
+    {
+      "head": "Downloads.",
+      "text": "The release's files are listed with how many times each was downloaded."
+    }
+  ]
+}

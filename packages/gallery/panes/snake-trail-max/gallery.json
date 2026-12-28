@@ -1,0 +1,26 @@
+{
+  "order": 1813,
+  "plan": "max",
+  "extends": "snake-trail",
+  "summary": "Snake with four speeds, three boards, wrap-around edges, obstacle layouts, bonus seeds and a top-ten table.",
+  "tags": ["fun", "games", "arcade", "snake", "high-scores"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Pick a speed, a board size, solid or wrap-around edges and an obstacle layout: pillars, a box with doors, or scattered rocks."
+    },
+    {
+      "head": "Play.",
+      "text": "Arrow keys, WASD, a swipe or the on-screen buttons steer; Space pauses. The game also pauses when the pane loses focus."
+    },
+    {
+      "head": "Bonus.",
+      "text": "Every fifth seed brings a lime diamond worth five points for a short while. With speed-up on, each seed makes the trail a little faster."
+    },
+    {
+      "head": "Rank.",
+      "text": "Your ten best rounds, with their setup and date, are kept in dash.storage, and a new entry is highlighted."
+    }
+  ]
+}

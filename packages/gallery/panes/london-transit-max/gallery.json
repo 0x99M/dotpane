@@ -1,0 +1,22 @@
+{
+  "order": 1919,
+  "plan": "max",
+  "extends": "london-transit",
+  "summary": "Live arrivals at your station plus status and disruption details for five TfL modes.",
+  "tags": ["transit", "london", "tfl", "tube", "travel", "commute", "arrivals"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Arrivals.",
+      "text": "Every 3 minutes the pane asks TfL for the arrivals at your station, with your free app key as a placeholder, and counts them down to the minute in between."
+    },
+    {
+      "head": "Status.",
+      "text": "Every 10 minutes it reads the status of the Tube, Elizabeth line, DLR, Overground and Trams in one call. Chips filter by mode and count the lines with problems."
+    },
+    {
+      "head": "Details.",
+      "text": "Click a line to read TfL's reason and when the disruption started and should end. Data is Powered by TfL Open Data."
+    }
+  ]
+}

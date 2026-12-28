@@ -1,0 +1,62 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >Board
+        <select id="size"></select
+      ></label>
+      <label
+        >First
+        <select id="first"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Your move</p>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="board" class="board" role="group" aria-label="Reversi board"></div>
+    </div>
+    <p class="info">
+      <span class="you">You <b id="d-you">2</b></span>
+      <span class="cpu">Computer <b id="d-cpu">2</b></span>
+      <span id="think" class="think"></span>
+    </p>
+  </section>
+  <aside class="side" aria-label="Record and moves">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Draws">D</th>
+          <th scope="col" title="Best winning margin">Best</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Your lead</h2>
+    <svg
+      id="chart"
+      class="chart"
+      viewBox="0 0 120 40"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Your disc lead after each move"
+    ></svg>
+    <h2>Moves</h2>
+    <ol id="moves" class="moves"></ol>
+    <p id="no-moves" class="muted">No moves yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

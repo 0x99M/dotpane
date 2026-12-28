@@ -1,0 +1,125 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.primary,
+.quiet {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.primary {
+  margin-left: auto;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.quiet {
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+}
+
+.grid-wrap {
+  flex: 1 1 50%;
+  min-height: 0;
+  overflow: auto;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+}
+
+.grid {
+  border-collapse: collapse;
+  min-width: 100%;
+}
+
+.grid th,
+.grid td {
+  padding: 0;
+  border-right: 1px solid var(--dash-border, #d5d9df);
+  border-bottom: 1px solid var(--dash-border, #d5d9df);
+}
+
+.grid th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.grid input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 80px;
+  padding: 5px 8px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12.5px;
+}
+
+.grid th input {
+  font-weight: 800;
+}
+
+.grid input:focus {
+  outline: 2px solid #3f5800;
+  outline-offset: -2px;
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.out {
+  flex: 1 1 40%;
+  min-height: 0;
+  margin: 0;
+  padding: 8px 10px;
+  overflow: auto;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  font:
+    500 12px/1.5 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  white-space: pre;
+}
+
+.status {
+  margin: 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.offscreen {
+  position: fixed;
+  top: -100px;
+  opacity: 0;
+}

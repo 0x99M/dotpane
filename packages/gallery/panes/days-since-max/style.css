@@ -1,0 +1,205 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+}
+
+input {
+  min-width: 0;
+  min-height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  font: inherit;
+}
+
+#dname {
+  flex: 1 1 140px;
+}
+
+button {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+form button,
+button.armed {
+  border-color: transparent;
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 10px;
+}
+
+.grid {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  align-content: start;
+  gap: 8px;
+  overflow: auto;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 8px;
+}
+
+.card.on {
+  border-color: #1a1c1f;
+  box-shadow: inset 3px 0 0 #c9f24d;
+}
+
+.card .name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card .days {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.card .meta,
+.resets,
+#msg,
+#empty {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.detail {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  overflow: auto;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.dhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.dhead strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.delete {
+  flex: none;
+  min-height: 24px;
+  color: #a3261b;
+  font-size: 12px;
+}
+
+.detail svg {
+  flex: none;
+  width: 100%;
+  max-height: 120px;
+}
+
+.detail svg .bar {
+  fill: #1a1c1f;
+  opacity: 0.7;
+}
+
+.detail svg .best {
+  fill: #3f5800;
+}
+
+.detail svg .now {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+}
+
+.detail svg line {
+  stroke: #1a1c1f;
+}
+
+.detail svg text {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+.resets {
+  margin: 0;
+  padding-left: 16px;
+}
+
+#msg,
+#empty {
+  margin: 0;
+}
+
+#msg:empty,
+[hidden] {
+  display: none !important;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 460px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    overflow: auto;
+  }
+}

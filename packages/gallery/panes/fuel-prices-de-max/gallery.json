@@ -1,0 +1,22 @@
+{
+  "order": 4421,
+  "plan": "max",
+  "extends": "fuel-prices-de",
+  "summary": "All stations near a place in Germany with E5, E10 and diesel side by side, and a week of the lowest price.",
+  "tags": ["fuel", "petrol", "germany", "cars", "prices", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks Tankerkönig for every station within your radius with all three prices, in one call, with your API key as a placeholder. The prices come from the MTS-K."
+    },
+    {
+      "head": "Compare.",
+      "text": "Tiles show the cheapest open station for E5, E10 and diesel. The table lists every station with its three prices, sorted by the fuel you pick, cheapest in lime and closed ones greyed."
+    },
+    {
+      "head": "Record.",
+      "text": "Each time it loads, the pane keeps the lowest open price of each fuel in its storage, for up to seven days, and charts it. Prices often swing during the day; the chart shows when they were low."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 1310,
+  "summary": "The servers of a Hetzner Cloud project with state, location, type, address and monthly price.",
+  "tags": ["hetzner", "servers", "cloud", "devops", "hosting"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks the Hetzner Cloud API for the servers of the project your token belongs to, with the token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each server has a dot for its state (running, off, starting), its location, server type, cores, memory and public IPv4 address."
+    },
+    {
+      "head": "Add up.",
+      "text": "The header counts running servers and adds up the gross monthly price of each server type at its location."
+    }
+  ]
+}

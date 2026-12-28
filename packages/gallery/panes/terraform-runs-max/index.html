@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <strong>Terraform workspaces</strong>
+    <span id="summary" data-dash-private></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Workspaces"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <p class="actions">
+        <button id="apply" type="button" class="act">Apply</button>
+        <button id="discard" type="button" class="act">Discard</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <h3 id="chart-label">Planned changes per run</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Planned changes per run"></svg>
+      <ul id="runs" class="events" aria-label="Runs"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

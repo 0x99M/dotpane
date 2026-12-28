@@ -1,0 +1,25 @@
+{
+  "name": "Terraform runs",
+  "description": "The last 10 runs of an HCP Terraform workspace: applied, errored, waiting for confirmation or in progress, with the planned additions, changes and destructions.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "organization": {
+      "type": "string",
+      "label": "Organization (empty: your first one)",
+      "default": ""
+    },
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: the most recently changed)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TFC_TOKEN": {
+      "label": "HCP Terraform user or team API token",
+      "hosts": ["app.terraform.io"],
+      "required": true
+    }
+  },
+  "network": ["app.terraform.io"]
+}

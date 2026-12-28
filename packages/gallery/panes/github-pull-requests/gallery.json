@@ -1,0 +1,20 @@
+{
+  "order": 3,
+  "summary": "Open pull requests in a repository, the longest waiting first.",
+  "tags": ["github", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks GitHub's REST API for the open pull requests of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Order.",
+      "text": "The oldest comes first, so whatever has waited longest for a review is at the top."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the number, the title, who opened it, how long ago, and a Draft mark for drafts."
+    }
+  ]
+}

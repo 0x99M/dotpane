@@ -1,0 +1,24 @@
+<div class="pane">
+  <table class="grid">
+    <thead>
+      <tr>
+        <td></td>
+        <th scope="col">Read</th>
+        <th scope="col">Write</th>
+        <th scope="col">Run</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="mode">
+    <label class="octal"
+      >Octal <input id="octal" type="text" inputmode="numeric" maxlength="4" spellcheck="false"
+    /></label>
+    <code id="symbolic" class="symbolic" aria-label="Symbolic mode"></code>
+  </div>
+  <p id="error" class="error" aria-live="polite"></p>
+  <div class="cmd">
+    <code id="command"></code>
+    <button id="copy" type="button" class="quiet">Copy</button>
+  </div>
+</div>

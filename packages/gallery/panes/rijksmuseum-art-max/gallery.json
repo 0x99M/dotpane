@@ -1,0 +1,22 @@
+{
+  "order": 4715,
+  "plan": "max",
+  "extends": "rijksmuseum-art",
+  "summary": "Explore the Rijksmuseum by maker: works on a timeline, full records and favourites.",
+  "tags": ["art", "museum", "rijksmuseum", "culture", "search", "timeline"],
+  "refresh": "Once a day",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Type a maker, title words or both and pick a kind of work. One call to the Rijksmuseum's keyless open data finds up to 100 works with images."
+    },
+    {
+      "head": "Load.",
+      "text": "The pane reads the records 12 at a time, each one call cached for an hour, and places the works on a timeline by year."
+    },
+    {
+      "head": "Read.",
+      "text": "Select a work for its date, kind, materials, depicted people, object number and the museum's description (in Dutch). Keep public-domain works in a favourites strip in the pane's storage."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+<div class="pane">
+  <section class="calc" aria-label="Calculator">
+    <header>
+      <strong>Race planner</strong>
+      <span id="unitName"></span>
+    </header>
+    <div class="find" role="group" aria-label="Work out">
+      <button type="button" data-find="dist">Distance</button>
+      <button type="button" data-find="time">Time</button>
+      <button type="button" data-find="pace">Pace</button>
+    </div>
+    <div class="fields">
+      <label for="dist" id="distLabel">Distance</label>
+      <input id="dist" inputmode="decimal" autocomplete="off" placeholder="10" />
+      <label for="time">Time</label>
+      <input id="time" autocomplete="off" placeholder="h:mm:ss" />
+      <label for="pace" id="paceLabel">Pace</label>
+      <input id="pace" autocomplete="off" placeholder="m:ss" />
+    </div>
+    <div class="races" id="races" role="group" aria-label="Race distances"></div>
+    <div class="result" role="status">
+      <div id="big">--</div>
+      <div id="sub"></div>
+    </div>
+    <button type="button" id="save" class="primary">Save result</button>
+  </section>
+  <section class="side">
+    <div class="tabs" role="group" aria-label="Show">
+      <button type="button" data-tab="splits">Splits</button>
+      <button type="button" data-tab="predict">Estimates</button>
+      <button type="button" data-tab="saved">Saved</button>
+    </div>
+    <div class="view" id="splits">
+      <label class="inline"
+        >Plan
+        <select id="plan">
+          <option value="0">Even pace</option>
+          <option value="0.01">Negative split, 1%</option>
+          <option value="0.02">Negative split, 2%</option>
+          <option value="0.03">Negative split, 3%</option>
+        </select>
+      </label>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" id="splitUnit">Km</th>
+              <th scope="col">Pace</th>
+              <th scope="col">Elapsed</th>
+            </tr>
+          </thead>
+          <tbody id="splitRows"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="view" id="predict" hidden>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Race</th>
+              <th scope="col">Time</th>
+              <th scope="col">Pace</th>
+            </tr>
+          </thead>
+          <tbody id="predictRows"></tbody>
+        </table>
+      </div>
+      <p class="note">
+        Estimates from Riegel's formula, T2 = T1 × (D2 / D1)^1.06. A rough guide that works best
+        between 3 km and the marathon, for distances you have trained for.
+      </p>
+    </div>
+    <div class="view" id="saved" hidden>
+      <svg id="chart" role="img" aria-label="Pace of saved results"></svg>
+      <ul class="scroll" id="savedList"></ul>
+      <p class="note" id="savedEmpty">Save a result to keep it here.</p>
+    </div>
+  </section>
+</div>

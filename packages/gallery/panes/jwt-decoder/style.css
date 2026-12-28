@@ -1,0 +1,135 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+textarea {
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+  height: 64px;
+  min-height: 40px;
+  padding: 6px 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font:
+    500 11.5px/1.4 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  word-break: break-all;
+  resize: vertical;
+}
+
+.status {
+  margin: 0;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status.ok {
+  color: #3f5800;
+}
+
+.status.bad {
+  color: #b42318;
+  white-space: normal;
+}
+
+.out {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: auto;
+}
+
+h2 {
+  margin: 0 0 4px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.json {
+  margin: 0;
+  padding: 6px 8px;
+  overflow: auto;
+  border-radius: 6px;
+  background: var(--dash-bg, #f1f3f5);
+  font:
+    500 12px/1.45 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+}
+
+.json:empty {
+  display: none;
+}
+
+.json .k {
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+.json .s {
+  color: #3f5800;
+}
+
+.json .n {
+  color: #8a4b00;
+}
+
+.json .b {
+  color: #5b3cc4;
+}
+
+.times {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 0 0 6px;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.times li {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.times li.ok {
+  background: #e3f7a8;
+}
+
+.times li.bad {
+  background: #fdecea;
+  color: #7a1b12;
+}
+
+.times li.warn {
+  background: #fff4d6;
+  color: #6b4a00;
+}

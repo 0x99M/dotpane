@@ -1,0 +1,135 @@
+{
+  "responses": [
+    {
+      "match": ["api.harvestapp.com/v2/users/me"],
+      "json": {
+        "id": 1782959,
+        "first_name": "Ada",
+        "last_name": "Example",
+        "email": "ada@example.com",
+        "telephone": "",
+        "timezone": "Eastern Time (US & Canada)",
+        "has_access_to_all_future_projects": false,
+        "is_contractor": false,
+        "is_active": true,
+        "weekly_capacity": 126000,
+        "default_hourly_rate": 100.0,
+        "cost_rate": 50.0,
+        "roles": ["Founder"],
+        "access_roles": ["administrator"],
+        "avatar_url": "https://example.com/avatar.png",
+        "created_at": "2026-01-06T19:20:46Z",
+        "updated_at": "2026-01-08T21:03:46Z"
+      }
+    },
+    {
+      "match": ["api.harvestapp.com/v2/time_entries", "user_id=1782959"],
+      "json": {
+        "time_entries": [
+          {
+            "id": 636709355,
+            "spent_date": "__TODAY__",
+            "user": {
+              "id": 1782959,
+              "name": "Ada Example"
+            },
+            "client": {
+              "id": 5735774,
+              "name": "ABC Corp",
+              "currency": "USD"
+            },
+            "project": {
+              "id": 14307913,
+              "name": "Marketing Website",
+              "code": "MW"
+            },
+            "task": {
+              "id": 8083365,
+              "name": "Graphic Design"
+            },
+            "user_assignment": {
+              "id": 125068554,
+              "is_project_manager": false,
+              "is_active": true
+            },
+            "task_assignment": {
+              "id": 155505153,
+              "billable": true,
+              "is_active": true
+            },
+            "hours": 1.25,
+            "rounded_hours": 1.25,
+            "notes": "Hero section styling",
+            "is_locked": false,
+            "is_closed": false,
+            "is_billed": false,
+            "timer_started_at": "__AGO_75m__",
+            "started_time": null,
+            "ended_time": null,
+            "is_running": true,
+            "billable": true,
+            "budgeted": false,
+            "billable_rate": 100.0,
+            "cost_rate": 50.0,
+            "created_at": "__AGO_75m__",
+            "updated_at": "__AGO_1m__"
+          },
+          {
+            "id": 636708723,
+            "spent_date": "__TODAY__",
+            "user": {
+              "id": 1782959,
+              "name": "Ada Example"
+            },
+            "client": {
+              "id": 5735776,
+              "name": "123 Industries",
+              "currency": "EUR"
+            },
+            "project": {
+              "id": 14308069,
+              "name": "Online Store - Phase 1",
+              "code": "OS1"
+            },
+            "task": {
+              "id": 8083369,
+              "name": "Research"
+            },
+            "user_assignment": {
+              "id": 125068553,
+              "is_project_manager": true,
+              "is_active": true
+            },
+            "task_assignment": {
+              "id": 155505016,
+              "billable": true,
+              "is_active": true
+            },
+            "hours": 2.5,
+            "rounded_hours": 2.5,
+            "notes": "Competitor checkout flows",
+            "is_locked": false,
+            "is_closed": false,
+            "is_billed": false,
+            "timer_started_at": null,
+            "started_time": null,
+            "ended_time": null,
+            "is_running": false,
+            "billable": true,
+            "budgeted": false,
+            "billable_rate": 100.0,
+            "cost_rate": 50.0,
+            "created_at": "__AGO_5h__",
+            "updated_at": "__AGO_2h__"
+          }
+        ],
+        "per_page": 100,
+        "total_pages": 1,
+        "total_entries": 2,
+        "next_page": null,
+        "previous_page": null,
+        "page": 1
+      }
+    }
+  ]
+}

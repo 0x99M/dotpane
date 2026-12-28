@@ -1,0 +1,186 @@
+---
+// Example pane: a deploys table sorted by any column (PaneTable.dc.html).
+const pills: Record<string, [string, string, number]> = {
+  Live: ['var(--green-soft)', 'var(--green-ink)', 2],
+  Building: ['var(--amber-soft-2)', 'var(--amber-ink)', 1],
+  Failed: ['var(--red-soft)', 'var(--red-ink)', 0],
+};
+const data = [
+  { service: 'api', status: 'Live', secs: 48, took: '48 s', age: 2, when: '2 min ago' },
+  { service: 'web', status: 'Live', secs: 92, took: '1 m 32 s', age: 14, when: '14 min ago' },
+  { service: 'usercontent', status: 'Live', secs: 37, took: '37 s', age: 60, when: '1 h ago' },
+  { service: 'jobs', status: 'Building', secs: 21, took: '21 s', age: 0, when: 'Just now' },
+  { service: 'egress', status: 'Failed', secs: 12, took: '12 s', age: 180, when: '3 h ago' },
+];
+const rows = [...data]
+  .sort((a, b) => a.age - b.age)
+  .map((r) => {
+    const pill = pills[r.status] ?? ['var(--line)', 'var(--ink)', 0];
+    return { ...r, bg: pill[0], fg: pill[1], rank: pill[2] };
+  });
+const cols = [
+  ['service', 'Service'],
+  ['status', 'Status'],
+  ['secs', 'Took'],
+  ['age', 'Deployed'],
+] as const;
+---
+
+<article aria-label="Deploys" class="pt" data-pane="table">
+  <div class="pt-head"><span>Deploys</span><span>Sorted by <span class="pt-by">deployed</span></span></div>
+  <div class="pt-scroll">
+    <div class="pt-table">
+      <div class="pt-row pt-heads">
+        {
+          cols.map(([key, label]) => (
+            <button type="button" class:list={['pt-sort', { on: key === 'age' }]} data-key={key} data-label={label} aria-label={`Sort by ${label}`}>
+              {label}
+              <span aria-hidden="true" class="pt-arrow">
+                {key === 'age' ? '↑' : ''}
+              </span>
+            </button>
+          ))
+        }
+      </div>
+      <div class="pt-body">
+        {
+          rows.map((r) => (
+            <div class="pt-row pt-line" data-service={r.service} data-status={r.rank} data-secs={r.secs} data-age={r.age}>
+              <span class="pt-service">{r.service}</span>
+              <span class="pt-cell">
+                <span class="pt-pill" style={`background: ${r.bg}; color: ${r.fg}`}>
+                  {r.status}
+                </span>
+              </span>
+              <span class="pt-cell pt-muted pt-num">{r.took}</span>
+              <span class="pt-cell pt-muted">{r.when}</span>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</article>
+
+<style>
+  .pt {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .pt-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 18px 2px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .pt-scroll {
+    flex: 1;
+    min-height: 0;
+    padding: 0 8px 6px;
+    overflow: auto;
+  }
+  .pt-table {
+    min-width: 400px;
+  }
+  .pt-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) 96px 86px 92px;
+    align-items: center;
+  }
+  .pt-line {
+    min-height: 33px;
+    border-top: 1px solid var(--page);
+  }
+  .pt-sort {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 44px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+  .pt-sort.on {
+    color: var(--ink);
+  }
+  .pt-arrow {
+    font-size: 11px;
+  }
+  .pt-service {
+    padding: 0 10px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .pt-cell {
+    padding: 0 10px;
+  }
+  .pt-muted {
+    color: var(--muted);
+  }
+  .pt-num {
+    font-variant-numeric: tabular-nums;
+  }
+  .pt-pill {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+</style>
+
+<script>
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="table"]')) {
+    let key = 'age';
+    let dir = 1;
+    const body = pane.querySelector<HTMLElement>('.pt-body');
+    const by = pane.querySelector('.pt-by');
+    pane.addEventListener('click', (e) => {
+      const head = (e.target as Element).closest<HTMLElement>('.pt-sort');
+      if (!head || !body) return;
+      const next = head.dataset['key'] ?? 'age';
+      dir = next === key ? -dir : 1;
+      key = next;
+      const value = (row: HTMLElement): string | number => {
+        const raw = row.dataset[key] ?? '';
+        return key === 'service' ? raw : Number(raw);
+      };
+      const rows = [...body.querySelectorAll<HTMLElement>('.pt-line')];
+      rows.sort((a, b) => (value(a) < value(b) ? -1 : value(a) > value(b) ? 1 : 0) * dir);
+      body.append(...rows);
+      for (const h of pane.querySelectorAll<HTMLElement>('.pt-sort')) {
+        const on = h === head;
+        h.classList.toggle('on', on);
+        const arrow = h.querySelector('.pt-arrow');
+        if (arrow) arrow.textContent = on ? (dir === 1 ? '↑' : '↓') : '';
+      }
+      if (by) by.textContent = (head.dataset['label'] ?? '').toLowerCase();
+    });
+  }
+</script>

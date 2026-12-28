@@ -1,0 +1,21 @@
+{
+  "order": 308,
+  "plan": "pro",
+  "summary": "Roll up to 12 dice, d4 to d100, with a short tumble and the total.",
+  "tags": ["fun", "games", "dice", "random"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Choose how many dice and which kind, from d4 to d100."
+    },
+    {
+      "head": "Roll.",
+      "text": "Press Roll, click the tray, or press R or Space. Each die is drawn with crypto.getRandomValues, so every face is equally likely."
+    },
+    {
+      "head": "Read.",
+      "text": "The faces tumble for half a second, then settle on the result with the total below. d6 dice show pips."
+    }
+  ]
+}

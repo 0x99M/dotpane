@@ -1,0 +1,22 @@
+{
+  "order": 1421,
+  "plan": "max",
+  "extends": "mailerlite-subscribers",
+  "summary": "MailerLite sign-ups per month for a year, your groups and your latest campaigns with open and click rates.",
+  "tags": ["mailerlite", "newsletter", "email", "subscribers", "campaigns", "growth"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane makes four MailerLite calls with your API token as a placeholder: the active count, this month's sign-ups, your groups and your sent campaigns."
+    },
+    {
+      "head": "Remember.",
+      "text": "Each finished month's sign-ups are counted once and kept in the pane's storage, so a year of growth costs no extra calls after the first run."
+    },
+    {
+      "head": "Switch.",
+      "text": "Growth shows a bar per month, this month in lime. Groups and Campaigns list open and click rates, with a bar for the open rate."
+    }
+  ]
+}

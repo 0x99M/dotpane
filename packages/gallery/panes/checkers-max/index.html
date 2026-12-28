@@ -1,0 +1,56 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Play
+        <select id="mode"></select
+      ></label>
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >Captures
+        <select id="captures"></select
+      ></label>
+      <label
+        >Kings
+        <select id="kings"></select
+      ></label>
+      <label
+        >First
+        <select id="first"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Your move</p>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="board" class="board" role="group" aria-label="Checkers board, 8 by 8"></div>
+    </div>
+    <p class="info"><b id="count">Lime 12 · Ink 12</b> <span id="think"></span></p>
+  </section>
+  <aside class="side" aria-label="Record and moves">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Draws">D</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Moves</h2>
+    <ol id="moves" class="moves"></ol>
+    <p id="no-moves" class="muted">No moves yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

@@ -1,0 +1,38 @@
+<div class="pane">
+  <label class="field">
+    <span>Bill</span>
+    <input
+      id="bill"
+      data-dash-private
+      type="text"
+      inputmode="decimal"
+      placeholder="0.00"
+      value="84.50"
+    />
+  </label>
+  <div class="field">
+    <span id="tip-label">Tip</span>
+    <div id="tips" class="tips" role="group" aria-labelledby="tip-label"></div>
+  </div>
+  <div class="field row">
+    <span>People</span>
+    <div class="stepper">
+      <button id="less" type="button" aria-label="One person fewer">−</button>
+      <output id="people" aria-live="polite">2</output>
+      <button id="more" type="button" aria-label="One person more">+</button>
+    </div>
+  </div>
+  <div class="result">
+    <div class="each"><span>Each pays</span><b id="each" data-dash-private></b></div>
+    <dl>
+      <div>
+        <dt>Tip</dt>
+        <dd id="tip-amount" data-dash-private></dd>
+      </div>
+      <div>
+        <dt>Total</dt>
+        <dd id="total" data-dash-private></dd>
+      </div>
+    </dl>
+  </div>
+</div>

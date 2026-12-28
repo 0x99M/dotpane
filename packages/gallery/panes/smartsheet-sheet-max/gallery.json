@@ -1,0 +1,22 @@
+{
+  "order": 3705,
+  "plan": "max",
+  "extends": "smartsheet-sheet",
+  "summary": "A Smartsheet sheet with a summary and charts per dropdown column, and cell editing in place.",
+  "tags": ["smartsheet", "spreadsheet", "tracker", "chart", "project-management"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads up to 200 rows of the sheet from Smartsheet's API in your region, with your access token as a placeholder."
+    },
+    {
+      "head": "Sum up.",
+      "text": "The Summary tab counts rows, the share of ticked boxes in the first checkbox column, dates already past, and draws a bar chart for each dropdown column."
+    },
+    {
+      "head": "Edit.",
+      "text": "On the Rows tab, Edit opens the row's text, date, dropdown and checkbox cells; Save sends only the changed cells back to Smartsheet. Formula cells stay read-only."
+    }
+  ]
+}

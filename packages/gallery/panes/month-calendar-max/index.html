@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <button id="prev" type="button" aria-label="Previous year">‹</button>
+    <strong id="year" aria-live="polite">Year</strong>
+    <button id="next" type="button" aria-label="Next year">›</button>
+    <button id="today" type="button">This year</button>
+    <span id="count"></span>
+  </header>
+  <div class="body">
+    <div id="months" class="months"></div>
+    <aside aria-label="Holidays">
+      <h2>Holidays</h2>
+      <form id="form">
+        <label class="sr" for="hdate">Date</label>
+        <input id="hdate" name="date" type="date" />
+        <label class="sr" for="hname">Name</label>
+        <input
+          id="hname"
+          data-dash-private
+          name="name"
+          maxlength="40"
+          autocomplete="off"
+          placeholder="Name"
+        />
+        <label class="check"><input name="yearly" type="checkbox" checked /> Every year</label>
+        <button type="submit">Add</button>
+      </form>
+      <p id="msg" role="status"></p>
+      <ul id="hols" data-dash-private></ul>
+      <p id="nohols">None yet. Click a day to mark it, or add a holiday above.</p>
+    </aside>
+  </div>
+</div>

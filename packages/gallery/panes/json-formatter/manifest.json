@@ -1,0 +1,14 @@
+{
+  "name": "JSON formatter",
+  "description": "Paste JSON to check it as you type: a clear message with the line and column where it breaks, or a summary when it is valid. Format or minify it in place; numbers stay exactly as written. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "indent": {
+      "type": "select",
+      "label": "Indent",
+      "options": ["2 spaces", "4 spaces", "Tab"],
+      "default": "2 spaces"
+    }
+  },
+  "network": []
+}

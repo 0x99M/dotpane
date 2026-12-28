@@ -1,0 +1,26 @@
+{
+  "order": 1521,
+  "plan": "max",
+  "extends": "habitica-tasks",
+  "summary": "Play Habitica from a pane: HP, XP and mana bars, and score dailies, to-dos and habits.",
+  "tags": ["habitica", "habits", "tasks", "productivity", "games", "streaks"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane reads your stats and your tasks from Habitica's API v3 with your user ID and API token: two calls."
+    },
+    {
+      "head": "Stats.",
+      "text": "Bars show health, experience to the next level and mana, with your level, class and gold."
+    },
+    {
+      "head": "Score.",
+      "text": "Tick a daily or to-do, or press + or − on a habit, and the pane scores it. Habitica's answer updates the bars at once; tick again to undo."
+    },
+    {
+      "head": "Streaks.",
+      "text": "Dailies show their streak and checklist progress, to-dos their due date, and each tab its count."
+    }
+  ]
+}

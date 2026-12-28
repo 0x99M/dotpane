@@ -1,0 +1,28 @@
+{
+  "name": "Cricket scorecards",
+  "description": "Current cricket matches from CricketData.org beside a full scorecard for the one you pick: toss, every innings, batting with dismissals, strike rates, bowling figures, extras and totals. Uses your free CricketData API key.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "format": {
+      "type": "select",
+      "label": "Format",
+      "options": ["All", "Test", "ODI", "T20"],
+      "default": "All"
+    },
+    "every": {
+      "type": "select",
+      "label": "Refresh every (the free plan allows 100 calls a day)",
+      "options": ["30 minutes", "1 hour", "2 hours"],
+      "default": "1 hour"
+    }
+  },
+  "secrets": {
+    "CRICAPI_KEY": {
+      "label": "CricketData.org API key (free plan: 100 calls a day)",
+      "hosts": ["api.cricapi.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.cricapi.com"]
+}

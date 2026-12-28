@@ -1,0 +1,42 @@
+<div class="pane">
+  <div class="row" id="lookup">
+    <input
+      id="code"
+      type="text"
+      inputmode="numeric"
+      autocomplete="off"
+      maxlength="20"
+      placeholder="Barcode digits"
+      aria-label="Barcode digits"
+    />
+    <button type="button" class="go">Look up</button>
+  </div>
+  <div id="product" hidden>
+    <div class="title">
+      <strong id="name"></strong>
+      <span id="brand"></span>
+    </div>
+    <div class="energy">
+      <span id="kcal">--</span>
+      <span id="serving"></span>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Nutrient</th>
+            <th scope="col" id="perServing">Serving</th>
+            <th scope="col" id="per100">100 g</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <details>
+        <summary>Ingredients</summary>
+        <p id="ingredients"></p>
+      </details>
+    </div>
+  </div>
+  <p id="msg" hidden></p>
+  <footer id="source">USDA FoodData Central</footer>
+</div>

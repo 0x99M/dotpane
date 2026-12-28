@@ -1,0 +1,26 @@
+{
+  "order": 4619,
+  "plan": "max",
+  "extends": "tournament-bracket",
+  "summary": "Several tournaments in one pane: single or double elimination brackets and round robins with standings.",
+  "tags": ["sports", "tournament", "bracket", "round-robin", "games", "standings"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Name a tournament, pick single elimination, double elimination or round robin, and type 2 to 16 entrants (3 or more for double elimination). Keep as many tournaments as you like and switch between them."
+    },
+    {
+      "head": "Play.",
+      "text": "In a bracket, click each winner: in double elimination a first loss drops them to the losers bracket, and the grand final gets a decider if the losers-bracket side wins. In a round robin, type the scores of each round."
+    },
+    {
+      "head": "Read.",
+      "text": "Placings show the champion, runner-up and third; a round robin gets a live standings table with points, wins, draws and score difference."
+    },
+    {
+      "head": "Keep.",
+      "text": "Each tournament is saved in the pane's storage a second after a change. Nothing is sent anywhere."
+    }
+  ]
+}

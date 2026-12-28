@@ -1,0 +1,18 @@
+{
+  "name": "Swiss connections",
+  "description": "The next Swiss public transport connections from A to B, with changes, platforms, delays, each leg on a timeline and the expected crowding, plus the departure board at A. From the free Swiss public transport API; no key needed.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "from": {
+      "type": "string",
+      "label": "From (stop, station or address)",
+      "default": "Zürich HB"
+    },
+    "to": {
+      "type": "string",
+      "label": "To (stop, station or address)",
+      "default": "Bern"
+    }
+  },
+  "network": ["transport.opendata.ch"]
+}

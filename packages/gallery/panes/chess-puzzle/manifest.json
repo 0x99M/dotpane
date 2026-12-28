@@ -1,0 +1,9 @@
+{
+  "name": "Daily chess puzzle",
+  "description": "Lichess's puzzle of the day on a board, from the side to move, with its rating, themes and the solution one click away. No key needed.",
+  "size": { "default": [4, 5], "min": [3, 4] },
+  "props": {
+    "coordinates": { "type": "boolean", "label": "Show board coordinates", "default": true }
+  },
+  "network": ["lichess.org"]
+}

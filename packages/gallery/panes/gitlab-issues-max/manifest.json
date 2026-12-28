@@ -1,0 +1,35 @@
+{
+  "name": "GitLab issue board",
+  "description": "A board of a GitLab.com project's open issues, one column per label you choose plus one for the rest, where you can move an issue between columns, assign it to yourself or close it.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project path (group/project) or ID",
+      "default": "gitlab-org/cli"
+    },
+    "columns": {
+      "type": "string[]",
+      "label": "Column labels, in order (up to 6)",
+      "default": [
+        "workflow::validation backlog",
+        "workflow::in dev",
+        "workflow::in review",
+        "workflow::blocked"
+      ]
+    },
+    "hideRest": {
+      "type": "boolean",
+      "label": "Hide issues without a column label",
+      "default": false
+    }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the api scope",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 4410,
+  "plan": "pro",
+  "summary": "Today's UV index forecast for a US ZIP code from the EPA, with its peak, category and hours.",
+  "tags": ["uv", "sun", "weather", "epa", "earth", "usa"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the EPA's Envirofacts service for the daily and hourly UV index forecasts of the ZIP code in settings. They are made by the National Weather Service; no key is needed."
+    },
+    {
+      "head": "Rate.",
+      "text": "The day's peak gets the EPA's category, from Low (0–2) to Extreme (11+), in the EPA's colours."
+    },
+    {
+      "head": "Show.",
+      "text": "A strip of bars shows each hour of the forecast and which hours reach 3 or more. When the EPA has issued a UV Alert for the area, the pane says so."
+    }
+  ]
+}

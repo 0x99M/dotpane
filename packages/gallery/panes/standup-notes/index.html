@@ -1,0 +1,36 @@
+<div class="pane">
+  <header>
+    <strong id="day">Standup</strong>
+    <span id="status"></span>
+  </header>
+  <div class="box">
+    <div class="head">
+      <label for="yesterday">Yesterday</label>
+      <button id="carry" type="button" hidden>Use last plan</button>
+    </div>
+    <textarea
+      id="yesterday"
+      data-dash-private
+      maxlength="1500"
+      placeholder="What I got done"
+    ></textarea>
+  </div>
+  <div class="box">
+    <div class="head"><label for="today">Today</label></div>
+    <textarea
+      id="today"
+      data-dash-private
+      maxlength="1500"
+      placeholder="What I plan to do"
+    ></textarea>
+  </div>
+  <div class="box blockers">
+    <div class="head"><label for="blockers">Blockers</label></div>
+    <textarea
+      id="blockers"
+      data-dash-private
+      maxlength="1500"
+      placeholder="Anything in my way"
+    ></textarea>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+{
+  "order": 4811,
+  "plan": "max",
+  "extends": "ipo-calendar",
+  "summary": "Upcoming, recent and filed IPOs with filters, and how recent IPOs trade against their IPO price.",
+  "tags": ["ipo", "stocks", "markets", "calendar", "performance", "chart", "finance", "finnhub"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks Finnhub's IPO calendar for the window from 30 or 90 days back to the days ahead, with your free Finnhub key as a placeholder."
+    },
+    {
+      "head": "Price.",
+      "text": "For the 12 latest priced IPOs it also asks Finnhub for today's price, at most once an hour each: 13 calls an hour, far below Finnhub's free limit of 60 a minute."
+    },
+    {
+      "head": "Compare.",
+      "text": "Recent shows each IPO's price, today's price and the change on a chart, with the average and how many trade above their IPO price."
+    },
+    {
+      "head": "Filter.",
+      "text": "Pick an exchange and a smallest deal size in settings. Tabs switch between Upcoming, Recent and Filed."
+    }
+  ]
+}

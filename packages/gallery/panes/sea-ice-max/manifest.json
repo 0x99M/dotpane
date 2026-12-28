@@ -1,0 +1,21 @@
+{
+  "name": "Sea ice years",
+  "description": "Arctic and Antarctic sea ice from the NSIDC Sea Ice Index: this year's daily extent against last year, a year you pick and the 1981–2010 average, and last month's extent in every year since 1979 as bars above or below the average. No key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "hemisphere": {
+      "type": "select",
+      "label": "Hemisphere to start with",
+      "options": ["Arctic", "Antarctic"],
+      "default": "Arctic"
+    },
+    "compareYear": {
+      "type": "number",
+      "label": "Year to compare with (1979 or later)",
+      "default": 2012,
+      "min": 1979,
+      "max": 2100
+    }
+  },
+  "network": ["nsidc.org"]
+}

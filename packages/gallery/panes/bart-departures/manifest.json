@@ -1,0 +1,79 @@
+{
+  "name": "BART departures",
+  "description": "Real-time BART departures from one Bay Area station, one row per destination with the next three trains, their platform, train length and delay, counted down in minutes. Uses your free BART API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "select",
+      "label": "Station",
+      "options": [
+        "12th St./Oakland City Center",
+        "16th St./Mission",
+        "19th St./Oakland",
+        "24th St./Mission",
+        "Antioch",
+        "Ashby",
+        "Balboa Park",
+        "Bay Fair",
+        "Berryessa/North San Jose",
+        "Castro Valley",
+        "Civic Center/UN Plaza",
+        "Coliseum",
+        "Colma",
+        "Concord",
+        "Daly City",
+        "Downtown Berkeley",
+        "Dublin/Pleasanton",
+        "El Cerrito del Norte",
+        "El Cerrito Plaza",
+        "Embarcadero",
+        "Fremont",
+        "Fruitvale",
+        "Glen Park",
+        "Hayward",
+        "Lafayette",
+        "Lake Merritt",
+        "MacArthur",
+        "Millbrae",
+        "Milpitas",
+        "Montgomery St.",
+        "North Berkeley",
+        "North Concord/Martinez",
+        "Oakland International Airport (OAK)",
+        "Orinda",
+        "Pittsburg Center",
+        "Pittsburg/Bay Point",
+        "Pleasant Hill/Contra Costa Centre",
+        "Powell St.",
+        "Richmond",
+        "Rockridge",
+        "San Bruno",
+        "San Francisco International Airport (SFO)",
+        "San Leandro",
+        "South Hayward",
+        "South San Francisco",
+        "Union City",
+        "Walnut Creek",
+        "Warm Springs/South Fremont",
+        "West Dublin/Pleasanton",
+        "West Oakland"
+      ],
+      "default": "Embarcadero"
+    },
+    "direction": {
+      "type": "select",
+      "label": "Direction",
+      "options": ["Both", "North", "South"],
+      "default": "Both"
+    }
+  },
+  "secrets": {
+    "BART_KEY": {
+      "label": "BART API key (free at api.bart.gov)",
+      "hosts": ["api.bart.gov"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.bart.gov"]
+}

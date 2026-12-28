@@ -1,0 +1,49 @@
+<div class="pane">
+  <form id="search" class="bar" role="search">
+    <input id="maker" type="search" placeholder="Maker" aria-label="Maker" />
+    <input
+      id="words"
+      type="search"
+      placeholder="Title words (Dutch or English)"
+      aria-label="Title words"
+    />
+    <select id="type" aria-label="Kind of work">
+      <option value="">Any kind</option>
+      <option value="painting">Paintings</option>
+      <option value="drawing">Drawings</option>
+      <option value="print">Prints</option>
+      <option value="photograph">Photographs</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+  <svg
+    id="timeline"
+    class="timeline"
+    viewBox="0 0 600 44"
+    role="img"
+    aria-label="Works by year"
+  ></svg>
+  <div class="body">
+    <div class="left">
+      <p id="count" class="small"></p>
+      <ul id="grid" class="grid" aria-label="Works"></ul>
+      <button id="more" type="button" class="more" hidden>Load 12 more</button>
+    </div>
+    <aside id="detail" aria-live="polite">
+      <div class="frame"><img id="d-img" alt="" hidden /></div>
+      <h2 id="d-title" lang="nl">–</h2>
+      <p id="d-maker" class="small"></p>
+      <dl id="d-facts"></dl>
+      <p id="d-desc" class="desc" lang="nl"></p>
+      <div class="actions">
+        <button id="fav" type="button" aria-pressed="false" hidden>♡ Keep</button>
+        <a id="d-link" target="_blank" rel="noopener noreferrer" hidden>rijksmuseum.nl</a>
+      </div>
+    </aside>
+  </div>
+  <section class="favs">
+    <h3 id="favs-title">Favourites</h3>
+    <ul id="favs"></ul>
+  </section>
+  <p id="msg" class="msg" hidden></p>
+</div>

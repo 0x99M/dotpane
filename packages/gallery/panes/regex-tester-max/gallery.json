@@ -1,0 +1,26 @@
+{
+  "order": 1609,
+  "plan": "max",
+  "extends": "regex-tester",
+  "summary": "Regex matches with a groups table, a replace preview, saved patterns and a cheat sheet.",
+  "tags": ["regex", "developer", "tools", "text", "replace"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Match.",
+      "text": "Type a pattern and pick flags (g, i, m, s, u, y). Matches are marked in the text as you type, using your browser's own RegExp engine."
+    },
+    {
+      "head": "Groups.",
+      "text": "The Groups tab lists each match with where it starts and every capturing group, numbered and named, so you can see what $1 or $<year> will hold."
+    },
+    {
+      "head": "Replace.",
+      "text": "Write a replacement with $1, $<name>, $& and the other $ forms, and see the result with each replaced part marked. Copy it when it looks right."
+    },
+    {
+      "head": "Keep.",
+      "text": "Save patterns by name, start from examples, or click a token in the cheat sheet to insert it. Patterns and text are kept in dash.storage."
+    }
+  ]
+}

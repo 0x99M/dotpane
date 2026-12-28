@@ -1,0 +1,20 @@
+{
+  "order": 4204,
+  "summary": "Look up an English word in Wiktionary and read its meanings by part of speech.",
+  "tags": ["language", "dictionary", "words", "learning", "wiktionary"],
+  "refresh": "On open and when you look up a word",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "The pane asks Wiktionary's keyless REST API for the word in its settings when it opens, and for any word you type. Answers are cached for an hour."
+    },
+    {
+      "head": "Clean.",
+      "text": "Wiktionary sends each meaning as a small piece of HTML; the pane parses it without running anything and keeps only the text."
+    },
+    {
+      "head": "Show.",
+      "text": "English meanings are grouped by part of speech, with as many per group as the settings say and a count of the rest."
+    }
+  ]
+}

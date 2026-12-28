@@ -1,0 +1,62 @@
+<div class="pane" data-kind="ready">
+  <section class="side">
+    <header>
+      <strong>Workouts</strong>
+      <button id="add" type="button" class="link">New</button>
+    </header>
+    <ul id="workouts" class="list"></ul>
+    <header>
+      <strong>This week</strong>
+      <span id="week"></span>
+    </header>
+    <svg id="days" role="img" aria-label="Minutes this week"></svg>
+    <ul id="log" class="list log"></ul>
+  </section>
+  <section class="main" id="timerView">
+    <header>
+      <strong id="phase">Ready</strong>
+      <span id="where"></span>
+    </header>
+    <div class="dial" role="timer" aria-label="Time left in this interval">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="track" cx="60" cy="60" r="52"></circle>
+        <circle id="ring" class="ring" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <div class="inside">
+        <span id="time">0:00</span>
+        <span id="move"></span>
+      </div>
+    </div>
+    <p id="next"></p>
+    <div class="bar" aria-hidden="true"><span id="fill"></span></div>
+    <p id="left"></p>
+    <div class="buttons">
+      <button id="start" type="button" class="primary">Start</button>
+      <button id="skip" type="button">Skip</button>
+      <button id="reset" type="button">Reset</button>
+      <button id="edit" type="button">Edit</button>
+      <button id="sound" type="button" aria-pressed="true">Sound</button>
+    </div>
+  </section>
+  <div class="main editor" id="editor" role="group" aria-labelledby="editTitle" hidden>
+    <header>
+      <strong id="editTitle">Edit workout</strong>
+    </header>
+    <div class="grid">
+      <label class="wide">Name <input id="fName" maxlength="40" required /></label>
+      <label>Warm-up (s) <input id="fWarm" type="number" min="0" max="1800" /></label>
+      <label>Cool-down (s) <input id="fCool" type="number" min="0" max="1800" /></label>
+      <label>Work (s) <input id="fWork" type="number" min="5" max="3600" /></label>
+      <label>Rest (s) <input id="fRest" type="number" min="0" max="3600" /></label>
+      <label>Rounds <input id="fRounds" type="number" min="1" max="20" /></label>
+      <label class="wide"
+        >Moves, one per line <textarea id="fMoves" rows="4" maxlength="600"></textarea>
+      </label>
+    </div>
+    <div class="buttons">
+      <button type="button" id="saveWorkout" class="primary">Save</button>
+      <button type="button" id="cancel">Cancel</button>
+      <button type="button" id="remove">Delete</button>
+    </div>
+  </div>
+</div>

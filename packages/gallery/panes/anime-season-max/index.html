@@ -1,0 +1,31 @@
+<div class="pane">
+  <div class="bar">
+    <select id="genre" aria-label="Genre"></select>
+    <label class="check"><input id="new" type="checkbox" /> New this season</label>
+    <label class="check"><input id="mine" type="checkbox" /> Followed only</label>
+    <select id="zone" aria-label="Time zone">
+      <option value="local">Your time</option>
+      <option value="jst">Japan time</option>
+    </select>
+    <span id="count" class="small"></span>
+  </div>
+  <div role="group" id="week" class="week" aria-label="This week's anime"></div>
+  <section id="detail" class="detail" aria-live="polite" hidden>
+    <img id="d-img" alt="" />
+    <div class="grow">
+      <h2 id="d-name"></h2>
+      <p id="d-meta" class="small"></p>
+      <p id="d-eps" class="eps"></p>
+      <p id="d-summary" class="summary"></p>
+    </div>
+    <div class="actions">
+      <button id="follow" type="button" aria-pressed="false">☆ Follow</button>
+      <a id="d-link" target="_blank" rel="noopener noreferrer">TVmaze</a>
+    </div>
+  </section>
+  <p id="msg" class="msg">Loading…</p>
+  <footer>
+    <span>Japanese TV schedule · animated series</span>
+    <a href="https://www.tvmaze.com/" target="_blank" rel="noopener noreferrer">Data: TVmaze</a>
+  </footer>
+</div>

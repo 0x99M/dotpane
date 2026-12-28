@@ -1,0 +1,19 @@
+{
+  "name": "ID generator",
+  "description": "Random IDs at a click: UUID v4, time-ordered UUID v7, ULID or Nano ID, from your browser's cryptographic random generator, with a copy button and the last few you made. Nothing is saved or sent.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "kind": {
+      "type": "select",
+      "label": "Kind of ID",
+      "options": ["UUID v4", "UUID v7", "ULID", "Nano ID"],
+      "default": "UUID v4"
+    },
+    "upper": {
+      "type": "boolean",
+      "label": "Upper case (UUIDs)",
+      "default": false
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4411,
+  "plan": "max",
+  "extends": "uv-index",
+  "summary": "Hourly UV forecasts for up to six US ZIP codes, charted in EPA colours and compared side by side.",
+  "tags": ["uv", "sun", "weather", "epa", "earth", "usa", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the EPA's Envirofacts service for the daily and hourly UV forecasts of each ZIP code in settings, up to six. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "The picked place gets a bar per hour, coloured by the EPA category from Low to Extreme, with lines at 3, 6, 8 and 11."
+    },
+    {
+      "head": "Compare.",
+      "text": "A list puts every place side by side: the day's peak and category, how many hours reach 3 or more and 6 or more, and whether the EPA issued a UV Alert. Click a place to chart it."
+    }
+  ]
+}

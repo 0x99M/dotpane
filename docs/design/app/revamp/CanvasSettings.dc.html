@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Canvas settings dialog</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; width: 1240px; height: 960px; display: flex; align-items: center; justify-content: center; background-color: #9a9da3; background-image: radial-gradient(#7d8087 1.2px, transparent 1.2px); background-size: 28px 28px; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+<div role="dialog" aria-label="Canvas settings" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; width: 600px; padding: 32px; background: #ffffff; border-radius: 28px; box-shadow: 0 2px 6px rgba(20,24,32,0.05), 0 30px 80px rgba(20,24,32,0.3)">
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Canvas settings</h2>
+<button type="button" aria-label="Close" style="display: flex; align-items: center; justify-content: center; flex: none; width: 40px; height: 40px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<label for="cs-name" style="font-size: 13px; font-weight: 800">Name</label>
+<input id="cs-name" type="text" value="Home dashboard" style="box-sizing: border-box; width: 100%; height: 48px; padding: 0 16px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit">
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 800">Kind</h3>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<label style="display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 16px; background: #ffffff; outline: 2px solid #1a1c1f; outline-offset: -2px; cursor: pointer">
+<span aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; flex: none; width: 56px; height: 44px"><span style="background: #1a1c1f; border-radius: 3px"></span><span style="background: #1a1c1f; border-radius: 3px"></span><span style="background: #1a1c1f; border-radius: 3px"></span><span style="grid-column: span 2; background: #1a1c1f; border-radius: 3px"></span><span style="background: #1a1c1f; border-radius: 3px"></span></span>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="display: flex; align-items: center; gap: 8px; font-weight: 800"><input type="radio" name="cs-kind" checked style="width: 16px; height: 16px; margin: 0; accent-color: #1a1c1f">Dashboard</span><span style="color: #5b6270; font-size: 13px">A grid that fits your screen and stacks on a phone.</span></span>
+</label>
+<label style="display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 16px; background: #ffffff; outline: 1px solid #e4e7eb; outline-offset: -1px; cursor: pointer">
+<span aria-hidden="true" style="position: relative; flex: none; width: 56px; height: 44px; border-radius: 6px; background-image: radial-gradient(#aab0ba 1px, transparent 1px); background-size: 8px 8px"><span style="position: absolute; left: 2px; top: 4px; width: 20px; height: 14px; background: #8d94a0; border-radius: 3px"></span><span style="position: absolute; left: 30px; top: 12px; width: 22px; height: 12px; background: #8d94a0; border-radius: 3px"></span><span style="position: absolute; left: 12px; top: 28px; width: 16px; height: 12px; background: #8d94a0; border-radius: 3px"></span></span>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="display: flex; align-items: center; gap: 8px; font-weight: 800"><input type="radio" name="cs-kind" style="width: 16px; height: 16px; margin: 0; accent-color: #1a1c1f">Board</span><span style="color: #5b6270; font-size: 13px">An endless canvas: put panes anywhere, zoom out.</span></span>
+</label>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 800">Grid</h3>
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="color: #5b6270; font-size: 13px; font-weight: 600">Columns</span>
+<div role="group" aria-label="Columns" style="display: flex; gap: 2px; padding: 4px; border-radius: 9999px; background: #f1f3f5">
+<button type="button" disabled aria-describedby="cs-why" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: transparent; color: #8d94a0; font: inherit; font-size: 13px; font-weight: 700; text-decoration: line-through; cursor: not-allowed">Few · 6</button>
+<button type="button" aria-pressed="{{c12on}}" onClick="{{pick12}}" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: {{c12bg}}; color: {{c12fg}}; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Normal · 12</button>
+<button type="button" aria-pressed="{{c24on}}" onClick="{{pick24}}" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: {{c24bg}}; color: {{c24fg}}; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Many · 24</button>
+<button type="button" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Other…</button>
+</div>
+</div>
+
+<p id="cs-why" style="margin: -4px 0 0; color: #8a5a00; font-size: 12px; font-weight: 600; text-align: right">6 columns isn’t possible: a pane on this canvas is 8 columns wide.</p>
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="color: #5b6270; font-size: 13px; font-weight: 600">Row height</span>
+<div role="group" aria-label="Row height" style="display: flex; gap: 2px; padding: 4px; border-radius: 9999px; background: #f1f3f5">
+<button type="button" aria-pressed="{{r48on}}" onClick="{{pick48}}" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: {{r48bg}}; color: {{r48fg}}; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Short · 48</button>
+<button type="button" aria-pressed="{{r64on}}" onClick="{{pick64}}" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: {{r64bg}}; color: {{r64fg}}; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Normal · 64</button>
+<button type="button" aria-pressed="{{r96on}}" onClick="{{pick96}}" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: {{r96bg}}; color: {{r96fg}}; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Tall · 96</button>
+<button type="button" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Other…</button>
+</div>
+</div>
+
+<div aria-hidden="true" style="position: relative; height: 156px; overflow: hidden; border-radius: 16px; background-color: #eceef1; background-image: radial-gradient(#6f7783 1.5px, transparent 1.9px); background-size: {{colW}} {{rowH}}; background-position: {{dotX}} {{dotY}}">
+<div style="position: absolute; left: 0; top: 0; box-sizing: border-box; width: {{paneW}}; height: {{paneH}}; padding: 3px"><div style="box-sizing: border-box; height: 100%; background: #ffffff; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.08), 0 6px 16px rgba(20,24,32,0.08)"></div></div>
+</div>
+<p style="margin: 0; color: #5b6270; font-size: 13px">Each dot is a corner of the grid. The white block is a pane 4 columns wide and 3 rows tall. Panes keep their size in columns and rows, so more columns makes each one narrower.</p>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid #e4e7eb">
+<button type="button" style="height: 44px; padding: 0 4px; border: 0; background: transparent; color: #b42318; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Delete canvas…</button>
+<div style="display: flex; align-items: center; gap: 8px">
+<button type="button" style="height: 44px; padding: 0 18px; border: 0; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Cancel</button>
+<button type="button" style="height: 44px; padding: 0 22px; border: 0; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Save</button>
+</div>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1240,"height":960}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const cols = s.cols ?? 12;
+const row = s.row ?? 64;
+const inner = 536;
+const colPx = inner / cols;
+const rowPx = row / 2;
+const on = (yes) => (yes ? '#1a1c1f' : 'transparent');
+const fg = (yes) => (yes ? '#ffffff' : '#1a1c1f');
+const pressed = (yes) => (yes ? 'true' : 'false');
+return {
+colW: colPx + 'px',
+rowH: rowPx + 'px',
+paneW: colPx * 4 + 'px',
+paneH: rowPx * 3 + 'px',
+dotX: colPx / -2 + 'px',
+dotY: rowPx / -2 + 'px',
+c6bg: on(cols === 6), c6fg: fg(cols === 6), c6on: pressed(cols === 6),
+c12bg: on(cols === 12), c12fg: fg(cols === 12), c12on: pressed(cols === 12),
+c24bg: on(cols === 24), c24fg: fg(cols === 24), c24on: pressed(cols === 24),
+r48bg: on(row === 48), r48fg: fg(row === 48), r48on: pressed(row === 48),
+r64bg: on(row === 64), r64fg: fg(row === 64), r64on: pressed(row === 64),
+r96bg: on(row === 96), r96fg: fg(row === 96), r96on: pressed(row === 96),
+pick6: () => this.setState({ cols: 6 }),
+pick12: () => this.setState({ cols: 12 }),
+pick24: () => this.setState({ cols: 24 }),
+pick48: () => this.setState({ row: 48 }),
+pick64: () => this.setState({ row: 64 }),
+pick96: () => this.setState({ row: 96 }),
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "order": 119,
+  "plan": "max",
+  "extends": "moon-phase",
+  "summary": "The Moon for your place: moonrise and moonset, the next main phases and a month of phases.",
+  "tags": ["moon", "astronomy", "sky", "calendar", "moonrise"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Your sky.",
+      "text": "Set a place's latitude, longitude and time zone. The pane computes the Moon's position there with orbital formulas in your browser."
+    },
+    {
+      "head": "Rise and set.",
+      "text": "It steps through the day in 10-minute steps to find moonrise and moonset, allowing for parallax and refraction, to about a minute."
+    },
+    {
+      "head": "The month.",
+      "text": "Each day of the month gets a small Moon and its lit share; new, quarter and full moons show their time. Click a day for its details."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "NocoDB table",
+  "description": "The records of a NocoDB Cloud table, or one of its views, with the display column as the title and the next columns as labels.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "tableId": {
+      "type": "string",
+      "label": "Table ID (from the table's API snippets)",
+      "default": ""
+    },
+    "viewId": { "type": "string", "label": "View ID (empty: the default view)", "default": "" },
+    "rows": { "type": "number", "label": "Records to show", "default": 25, "min": 5, "max": 200 }
+  },
+  "secrets": {
+    "NOCODB_TOKEN": {
+      "label": "NocoDB API token (Account > Tokens)",
+      "hosts": ["app.nocodb.com"],
+      "required": true
+    }
+  },
+  "network": ["app.nocodb.com"]
+}

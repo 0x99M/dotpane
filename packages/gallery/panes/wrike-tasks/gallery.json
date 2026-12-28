@@ -1,0 +1,21 @@
+{
+  "order": 3702,
+  "plan": "pro",
+  "summary": "The active Wrike tasks assigned to you, the soonest due first, with importance and due dates.",
+  "tags": ["wrike", "tasks", "productivity", "project-management"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find you.",
+      "text": "The first time, the pane asks Wrike's API for your own contact and keeps its ID in the pane's storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks your Wrike data centre for the active tasks you are responsible for, with your permanent token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Tasks are sorted by due date with late ones in red, each with its importance, its start date and how long it is planned to take."
+    }
+  ]
+}

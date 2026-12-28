@@ -1,0 +1,8 @@
+{
+  "name": "IOU ledger",
+  "description": "Keep track of who owes you and whom you owe: log money lent or borrowed with a note, see each person's running balance and settle up when it is paid back. Kept in pane storage; nothing leaves your browser.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "currency": { "type": "string", "label": "Currency code, such as USD or EUR", "default": "USD" }
+  }
+}

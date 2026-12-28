@@ -1,0 +1,30 @@
+<div class="pane">
+  <section class="roller" aria-label="Roller">
+    <form id="form" class="form">
+      <input
+        id="notation"
+        type="text"
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="Dice notation, such as 2d6+3"
+      />
+      <button type="submit" class="roll">Roll</button>
+    </form>
+    <div id="quick" class="quick" role="group" aria-label="Quick dice"></div>
+    <p id="error" class="error" role="alert" hidden></p>
+    <div id="tray" class="tray" aria-hidden="true"></div>
+    <p class="total"><b id="total">–</b><span id="detail"></span></p>
+  </section>
+  <section class="side">
+    <h3>Chance of each total <span id="exact"></span></h3>
+    <svg id="chart" class="chart" viewBox="0 0 300 110" preserveAspectRatio="none" role="img"></svg>
+    <div class="axis"><span id="min"></span><span id="mean"></span><span id="max"></span></div>
+    <p id="odds" class="odds"></p>
+    <h3>
+      History
+      <button id="clear" type="button" class="link">Clear</button>
+    </h3>
+    <ol id="history" class="history"></ol>
+    <p id="no-history" class="empty">Your rolls are kept here.</p>
+  </section>
+</div>

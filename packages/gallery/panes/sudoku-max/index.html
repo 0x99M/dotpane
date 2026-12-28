@@ -1,0 +1,40 @@
+<div class="pane">
+  <div class="bar">
+    <select id="level" aria-label="Difficulty"></select>
+    <span id="time" class="time" role="timer" aria-label="Time taken">0:00</span>
+    <span id="status" class="status" aria-live="polite"></span>
+    <button id="pause" type="button" aria-pressed="false">Pause</button>
+    <button id="new" type="button" class="dark">New</button>
+  </div>
+  <div class="main">
+    <div class="wrap">
+      <div id="board" class="board" role="group" aria-label="Sudoku grid, 9 by 9"></div>
+      <p id="paused" class="paused" hidden>Paused</p>
+    </div>
+    <div class="side">
+      <div class="tools">
+        <button id="notes" type="button" aria-pressed="false" title="Notes mode (N)">Notes</button>
+        <button id="undo" type="button" title="Undo (U)">Undo</button>
+        <button id="hint" type="button" title="Hint (H)">Hint</button>
+        <button id="check" type="button">Check</button>
+        <button id="fill" type="button">All notes</button>
+      </div>
+      <div id="pad" class="pad" role="group" aria-label="Numbers"></div>
+      <p id="info" class="info"></p>
+      <table class="stats">
+        <caption>
+          Your record
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Level</th>
+            <th scope="col">Won</th>
+            <th scope="col">Best</th>
+            <th scope="col">Avg</th>
+          </tr>
+        </thead>
+        <tbody id="stats"></tbody>
+      </table>
+    </div>
+  </div>
+</div>

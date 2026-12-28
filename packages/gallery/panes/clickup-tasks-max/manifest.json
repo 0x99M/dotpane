@@ -1,0 +1,20 @@
+{
+  "name": "ClickUp workload",
+  "description": "Your open ClickUp tasks with the time you tracked on each this week, a breakdown by list, and status changes from the pane.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "workspace": {
+      "type": "string",
+      "label": "Workspace name (empty: your first)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CLICKUP_TOKEN": {
+      "label": "ClickUp personal API token (pk_…)",
+      "hosts": ["api.clickup.com"],
+      "required": true
+    }
+  },
+  "network": ["api.clickup.com"]
+}

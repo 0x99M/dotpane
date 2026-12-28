@@ -1,0 +1,26 @@
+{
+  "name": "Stripe cash flow",
+  "description": "Your Stripe balance with net money in per day for up to 30 days, where the fees went, the next payout and the recent ones.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "days": {
+      "type": "select",
+      "label": "Days in the chart",
+      "options": ["14 days", "30 days"],
+      "default": "30 days"
+    },
+    "currency": {
+      "type": "string",
+      "label": "Currency such as usd, or empty for your largest balance",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "STRIPE_KEY": {
+      "label": "Stripe restricted key with Balance and Payouts read access",
+      "hosts": ["api.stripe.com"],
+      "required": true
+    }
+  },
+  "network": ["api.stripe.com"]
+}

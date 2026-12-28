@@ -1,0 +1,27 @@
+<div class="pane">
+  <header>
+    <label class="hide" for="q">Search</label>
+    <input id="q" type="search" placeholder="Search things" maxlength="40" />
+    <span id="count"></span>
+  </header>
+  <div id="rooms" class="rooms" role="group" aria-label="Room"></div>
+  <div id="list" class="list"></div>
+  <p id="empty" hidden>Nothing here yet.</p>
+  <button type="button" id="open" class="go">+ Add thing</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Thing</label>
+    <input id="name" maxlength="50" placeholder="Thing, such as Cordless drill" required />
+    <div class="two">
+      <label class="hide" for="room">Room</label>
+      <input id="room" list="roomlist" maxlength="24" placeholder="Room" required />
+      <datalist id="roomlist"></datalist>
+      <label>× <input id="qty" type="number" min="1" max="9999" value="1" /></label>
+    </div>
+    <label class="hide" for="note">Note</label>
+    <input id="note" maxlength="60" placeholder="Where exactly (optional)" />
+    <div class="row">
+      <button type="submit" class="go">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+</div>

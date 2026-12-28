@@ -1,0 +1,26 @@
+{
+  "order": 4319,
+  "plan": "max",
+  "extends": "climate-anomaly",
+  "summary": "Temperature anomalies since 1850 by year, as warming stripes and month by month, with ranks and trend.",
+  "tags": ["science", "climate", "temperature", "noaa", "chart"],
+  "refresh": "Every 12 hours",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "Twice a day the pane reads NOAA's Climate at a Glance monthly series for the region and surface you pick, one call each. NOAA updates it once a month. No key is needed."
+    },
+    {
+      "head": "Years.",
+      "text": "Bars give each year's average difference from 1901–2000 with a 10-year average line; the current year shows as partial. Stripes paint the same years from cool to warm."
+    },
+    {
+      "head": "Months.",
+      "text": "The Months view draws this year month by month against the five years before it and the warmest value on record for each month."
+    },
+    {
+      "head": "Rank.",
+      "text": "Tiles give the latest month and its rank, the warmest year, the year so far, and the warming trend per decade over the last 50 years."
+    }
+  ]
+}

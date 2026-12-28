@@ -1,0 +1,14 @@
+{
+  "name": "Motion tasks",
+  "description": "Your open Motion tasks in the order Motion scheduled them, with priority, project, length and deadline.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "MOTION_KEY": {
+      "label": "Motion API key (Settings > API)",
+      "hosts": ["api.usemotion.com"],
+      "required": true
+    }
+  },
+  "network": ["api.usemotion.com"]
+}

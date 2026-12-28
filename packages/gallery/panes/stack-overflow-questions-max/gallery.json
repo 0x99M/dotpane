@@ -1,0 +1,23 @@
+{
+  "order": 3115,
+  "plan": "max",
+  "extends": "stack-overflow-questions",
+  "summary": "Up to four Stack Overflow tags at once: newest, unanswered and top questions, with new ones marked.",
+  "note": "Without a key, Stack Exchange allows 300 calls a day from one address. Past that, the pane waits until the next day.",
+  "tags": ["stack-overflow", "questions", "developer", "community"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks the public Stack Exchange API for the 30 newest questions of each tag, one call per tag. No key is needed; answers are cached for 20 minutes and the pane waits whenever the API asks it to."
+    },
+    {
+      "head": "Sort.",
+      "text": "Switch between Newest, Unanswered and Top. Each tag shows how many questions came today and how many have no answer; click a tag to see only its questions."
+    },
+    {
+      "head": "Catch up.",
+      "text": "Questions that arrived since you last pressed Mark seen get a lime dot. Click any question to open it on Stack Overflow."
+    }
+  ]
+}

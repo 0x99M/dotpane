@@ -1,0 +1,21 @@
+{
+  "order": 3010,
+  "plan": "pro",
+  "summary": "A GitHub repository's views and clones over 14 days, with unique visitors and a daily chart.",
+  "tags": ["github", "analytics", "devops", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks GitHub's traffic API for the repository's views and clones: two calls, with your token as a placeholder, cached for an hour."
+    },
+    {
+      "head": "Count.",
+      "text": "The two numbers are all views and all clones over the last 14 days, the most GitHub keeps, with the unique visitors and cloners under each."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show each day's views or clones (choose in settings), with the unique count drawn as a line; the busiest day is in lime."
+    }
+  ]
+}

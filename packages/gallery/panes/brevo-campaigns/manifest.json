@@ -1,0 +1,13 @@
+{
+  "name": "Brevo campaigns",
+  "description": "Your latest sent Brevo email campaign with its delivered count, open and click rates and unsubscribes, plus the four campaigns before it.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "BREVO_KEY": {
+      "label": "Brevo API key",
+      "hosts": ["api.brevo.com"],
+      "required": true
+    }
+  },
+  "network": ["api.brevo.com"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DNS records",
+  "description": "Several domains at a glance, and every common record of the one you pick: A, AAAA, CNAME, MX, NS, TXT, CAA and SOA with TTLs, its email setup (SPF and DMARC), DNSSEC, and which records changed since the pane last looked. From Cloudflare's public DNS-over-HTTPS resolver; no key needed.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "domains": {
+      "type": "string[]",
+      "label": "Domains (up to 6)",
+      "default": ["wikipedia.org", "cloudflare.com", "example.com"]
+    }
+  },
+  "network": ["cloudflare-dns.com"]
+}

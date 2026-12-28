@@ -1,0 +1,53 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-practice" aria-selected="true">Practice</button>
+      <button type="button" role="tab" id="tab-chart" aria-selected="false">Chart</button>
+    </div>
+    <select id="mode" aria-label="How to answer">
+      <option value="choose">Kana → reading</option>
+      <option value="type">Type the reading</option>
+      <option value="reverse">Reading → kana</option>
+    </select>
+  </div>
+  <p id="stats" class="stats muted"></p>
+
+  <section id="view-practice" class="practice">
+    <div id="prompt" class="prompt" lang="ja" aria-live="polite"></div>
+    <div id="choices" class="choices" role="group" aria-label="Answers" lang="ja"></div>
+    <form id="typed" class="typed" hidden>
+      <input
+        id="answer"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        maxlength="4"
+        placeholder="Reading in rōmaji"
+        aria-label="Reading in rōmaji"
+      />
+      <button type="submit" class="primary">Check</button>
+    </form>
+    <p id="status" class="status" aria-live="polite"></p>
+  </section>
+
+  <section id="view-chart" class="chart" hidden>
+    <div class="bar">
+      <div class="tabs" role="group" aria-label="Chart script">
+        <button type="button" id="chart-hira" aria-pressed="true">ひらがな</button>
+        <button type="button" id="chart-kata" aria-pressed="false">カタカナ</button>
+      </div>
+      <span class="legend muted"
+        ><i class="l0"></i>new <i class="l1"></i>learning <i class="l3"></i>known
+        <i class="l5"></i>mastered</span
+      >
+    </div>
+    <div class="grids">
+      <div id="grid" class="grid" lang="ja"></div>
+      <div class="days">
+        <b>Last 14 days</b>
+        <svg id="days" viewBox="0 0 140 60" role="img" aria-label="Answers per day"></svg>
+        <button id="reset" type="button" class="small">Reset progress</button>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,621 @@
+---
+// SITE-P14 /panes (docs/design/site/SiteGallery.dc.html) and SITE-P15 /panes/<slug>
+// (SitePane.dc.html). Live mode only: in coming-soon mode no path is built, so they answer 404
+// (SITE-08). Each example runs on the page through its demo component; the code shown is the
+// real pane from src/content/panes (TC-RT-033 checks it against dash.d.ts).
+//
+// Where this differs from the boards (SITE.md §4 allows scripts only for the demos and code
+// copying): the filter is radio buttons with CSS, and the four files are four labelled blocks
+// instead of tabs, each with the docs' Copy button. "Use this pane" is "Open Dotpane": Phase 1
+// has no import, so the reader copies the files into a new pane.
+import CodeCopy from '../../components/CodeCopy.astro';
+import PaneClock from '../../components/panes/PaneClock.astro';
+import PaneDonut from '../../components/panes/PaneDonut.astro';
+import PaneKanban from '../../components/panes/PaneKanban.astro';
+import PanePixels from '../../components/panes/PanePixels.astro';
+import PaneStream from '../../components/panes/PaneStream.astro';
+import PaneSynth from '../../components/panes/PaneSynth.astro';
+import PaneTable from '../../components/panes/PaneTable.astro';
+import PaneTerminal from '../../components/panes/PaneTerminal.astro';
+import Base from '../../layouts/Base.astro';
+import { EXAMPLES, TAGS, type Demo, type Example } from '../../lib/examples.ts';
+import { breadcrumbs, itemList, softwareSourceCode } from '../../lib/schema.ts';
+import { APP_URL, CLOSED, DOCS_HOME, OPENED, PAGES, SOURCE_URL } from '../../lib/site.ts';
+
+export function getStaticPaths() {
+  if (!OPENED) return [];
+  return [
+    { params: { slug: undefined }, props: { example: undefined } },
+    ...EXAMPLES.map((example) => ({ params: { slug: example.slug }, props: { example } })),
+  ];
+}
+
+interface Props {
+  example: Example | undefined;
+}
+
+const DEMO: Record<Demo, (props: Record<string, never>) => unknown> = {
+  PaneStream,
+  PaneDonut,
+  PaneTable,
+  PaneTerminal,
+  PaneKanban,
+  PaneClock,
+  PaneSynth,
+  PanePixels,
+};
+// The gallery's card widths, from the board: wide data panes, a wider kanban, small clock.
+const GROW: Record<Demo, string> = {
+  PaneStream: '2 1 480px',
+  PaneDonut: '1 1 280px',
+  PaneTable: '2 1 480px',
+  PaneTerminal: '1 1 280px',
+  PaneKanban: '3 1 560px',
+  PaneClock: '1 1 220px',
+  PaneSynth: '1 1 280px',
+  PanePixels: '1 1 280px',
+};
+
+const { example } = Astro.props;
+const gallery = PAGES['/panes'];
+const bySlug = new Map(EXAMPLES.map((e) => [e.slug, e]));
+const Demo = example === undefined ? undefined : DEMO[example.page.component];
+---
+
+{
+  example === undefined ? (
+    <Base
+      path="/panes"
+      title={gallery.title}
+      description={gallery.description}
+      section="panes"
+      schema={[
+        itemList(EXAMPLES.map((e) => ({ name: e.page.name, path: e.path }))),
+        breadcrumbs([{ name: 'Example panes', path: '/panes' }]),
+      ]}
+    >
+      <div slot="decor" aria-hidden="true" class="glow" />
+      <main id="main" class="gl">
+        <input type="radio" name="tag" id="tag-all" class="tag-input" checked />
+        {Object.keys(TAGS).map((tag) => (
+          <input type="radio" name="tag" id={`tag-${tag}`} class="tag-input" />
+        ))}
+        <header>
+          <h1>Example panes, with their code.</h1>
+          <p class="lead">
+            Every pane here is running on this page. Each one is plain HTML, CSS and JS that you can read, copy and
+            change.
+          </p>
+          <div role="group" aria-label="Filter examples" class="tags">
+            <label for="tag-all">All</label>
+            {Object.entries(TAGS).map(([tag, label]) => (
+              <label for={`tag-${tag}`}>{label}</label>
+            ))}
+          </div>
+        </header>
+
+        <div class="cards">
+          {EXAMPLES.map((e) => {
+            const Card = DEMO[e.page.component];
+            return (
+              <article class="card" data-tag={e.page.tag} style={`flex: ${GROW[e.page.component]}`}>
+                <div class="card-demo">
+                  <Card />
+                </div>
+                <div class="card-text">
+                  <h2>{e.page.name}</h2>
+                  <p>{e.page.summary}</p>
+                  <a href={e.path}>
+                    See the code<span class="sr-only"> of {e.page.name}</span>
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <section class="cta">
+          <div>
+            <h2>Write your own.</h2>
+            <p>A pane is a manifest and three files. The docs take about ten minutes.</p>
+          </div>
+          <div class="cta-buttons">
+            <a class="btn lime" href={DOCS_HOME}>
+              Read the docs
+            </a>
+            <a class="btn dark" href={CLOSED ? SOURCE_URL : APP_URL}>
+              {CLOSED ? 'Source code' : 'Open Dotpane'}
+            </a>
+          </div>
+        </section>
+      </main>
+    </Base>
+  ) : (
+    <Base
+      path={example.path}
+      title={example.title}
+      description={example.page.description}
+      section="panes"
+      gap={56}
+      schema={[
+        softwareSourceCode({ name: example.page.name, description: example.page.description, path: example.path }),
+        breadcrumbs([
+          { name: 'Example panes', path: '/panes' },
+          { name: example.page.name, path: example.path },
+        ]),
+      ]}
+    >
+      <main id="main" class="ex">
+        <header>
+          <nav aria-label="Breadcrumb" class="crumbs">
+            <a href="/panes">Example panes</a> <span aria-hidden="true">/</span> {example.page.name}
+          </nav>
+          <h1>{example.page.name}</h1>
+          <p class="lead">{example.page.intro}</p>
+        </header>
+
+        <section class="top">
+          <div class="stage-wrap">
+            <div class="stage">
+              <div class="stage-pane">{Demo !== undefined && <Demo />}</div>
+            </div>
+            {example.page.demoNote !== null && <p class="note">{example.page.demoNote}</p>}
+          </div>
+          <aside aria-label="About this pane" class="facts">
+            <dl>
+              {example.facts.map((f) => (
+                <div>
+                  <dt>{f.label}</dt>
+                  <dd class={f.code ? 'mono' : undefined}>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p class="facts-how">
+              {CLOSED
+                ? 'The four files below are the whole pane. Dotpane’s editor, SDK and server are in the repository.'
+                : 'Copy the four files below into a new pane in the editor. Every plan can make panes, Free included.'}
+            </p>
+            <a class="btn dark wide" href={CLOSED ? SOURCE_URL : APP_URL}>
+              {CLOSED ? 'Source code' : 'Open Dotpane'}
+            </a>
+          </aside>
+        </section>
+
+        <section class="code" data-copy>
+          <h2>The code</h2>
+          {example.files.map((f) => (
+            <div class="file">
+              <h3>{f.name}</h3>
+              <pre tabindex="0" aria-label={f.name}><code>{f.code}</code></pre>
+            </div>
+          ))}
+        </section>
+
+        <section class="how">
+          <h2>How it works</h2>
+          <ol>
+            {example.page.steps.map((s, i) => (
+              <li>
+                <span class="n" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <div>
+                  <strong>{s.head}</strong> <span class="t">{s.text}</span>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="more">
+          <h2>More examples</h2>
+          <div class="more-grid">
+            {example.page.more.map((slug) => {
+              const m = bySlug.get(slug);
+              return (
+                m !== undefined && (
+                  <a href={m.path}>
+                    <span class="m-name">{m.page.name}</span>
+                    <span class="m-text">{m.page.summary}</span>
+                  </a>
+                )
+              );
+            })}
+          </div>
+        </section>
+      </main>
+      <CodeCopy />
+    </Base>
+  )
+}
+
+<style>
+  .glow {
+    position: absolute;
+    right: -240px;
+    top: -80px;
+    width: 760px;
+    height: 760px;
+    background: radial-gradient(closest-side, rgb(var(--violet-rgb) / 0.5), rgb(var(--violet-rgb) / 0));
+  }
+  h1 {
+    margin: 0;
+    max-width: 860px;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  .ex h1 {
+    font-size: clamp(34px, 5cqi, 60px);
+  }
+  .lead {
+    margin: 0;
+    max-width: 640px;
+    font-size: 18px;
+    color: var(--secondary);
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  main {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+  .ex {
+    gap: 48px;
+  }
+  .ex header {
+    gap: 14px;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* Filter: radio buttons ahead of the content, styled through their labels (no script). */
+  /* Zero-size but focusable: the labels are the visible targets. */
+  .tag-input {
+    position: absolute;
+    width: 0;
+    height: 0;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tags label {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  #tag-all:checked ~ header label[for='tag-all'],
+  #tag-data:checked ~ header label[for='tag-data'],
+  #tag-tools:checked ~ header label[for='tag-tools'],
+  #tag-fun:checked ~ header label[for='tag-fun'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  #tag-all:focus-visible ~ header label[for='tag-all'],
+  #tag-data:focus-visible ~ header label[for='tag-data'],
+  #tag-tools:focus-visible ~ header label[for='tag-tools'],
+  #tag-fun:focus-visible ~ header label[for='tag-fun'] {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+  #tag-data:checked ~ .cards .card:not([data-tag='data']),
+  #tag-tools:checked ~ .cards .card:not([data-tag='tools']),
+  #tag-fun:checked ~ .cards .card:not([data-tag='fun']) {
+    display: none;
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 12px 12px 22px;
+    border-radius: 30px;
+    background: rgb(var(--card-rgb) / 0.6);
+  }
+  .card-demo {
+    height: 250px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .card-text {
+    padding: 0 10px;
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .card p {
+    margin: 2px 0 8px;
+    color: var(--secondary);
+  }
+  .card a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px 40px;
+    padding: clamp(28px, 5cqi, 52px);
+    border-radius: 36px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .cta h2 {
+    margin: 0;
+    font-size: clamp(26px, 3.6cqi, 42px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+  }
+  .cta p {
+    margin: 6px 0 0;
+    max-width: 440px;
+    color: var(--on-dark-3);
+  }
+  .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 54px;
+    padding: 0 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .btn.lime {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .btn.dark {
+    background: var(--dark);
+    color: var(--on-dark);
+  }
+  .ex .btn.dark {
+    background: var(--cta-bg);
+    color: var(--cta-text);
+  }
+  .btn.wide {
+    display: flex;
+    margin-top: auto;
+  }
+
+  .crumbs {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--muted);
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .stage-wrap {
+    flex: 3 1 480px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .stage {
+    padding: 28px;
+    border-radius: 30px;
+    background-color: var(--stage);
+    background-size: 48px 48px;
+    background-image:
+      radial-gradient(circle at 0 0, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 100% 0, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 0 100%, var(--dot) 1.5px, transparent 2.2px),
+      radial-gradient(circle at 100% 100%, var(--dot) 1.5px, transparent 2.2px);
+  }
+  .stage-pane {
+    height: 264px;
+    max-width: 580px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .note {
+    margin: 0;
+    padding: 0 6px;
+    font-size: 14px;
+    color: var(--secondary);
+  }
+  .facts {
+    flex: 1 1 260px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px 26px;
+    border-radius: 30px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .facts dl {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .facts dt {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .facts dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .facts dd.mono {
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+  .facts-how {
+    margin: 0;
+    font-size: 14px;
+    color: var(--secondary);
+  }
+
+  section > h2 {
+    margin: 0;
+    font-size: clamp(24px, 3.2cqi, 36px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .code {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .file {
+    border-radius: 28px;
+    background: var(--code-bg);
+    color: var(--on-dark-1);
+    overflow: hidden;
+  }
+  .file h3 {
+    margin: 0;
+    padding: 18px 24px 0;
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--on-dark-2);
+  }
+  .file pre {
+    margin: 0;
+    padding: 12px 24px 24px;
+    font-family: var(--mono);
+    font-size: 13.5px;
+    line-height: 22px;
+    overflow-x: auto;
+  }
+  .file :global(.code-copy) {
+    top: -36px;
+  }
+
+  .how {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 56px;
+  }
+  .how h2 {
+    flex: 1 1 260px;
+  }
+  .how ol {
+    flex: 2 1 480px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .how li {
+    display: flex;
+    gap: 16px;
+    padding: 18px 22px;
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+  }
+  .how .n {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 13.5px;
+    font-weight: 800;
+  }
+  .how strong {
+    font-weight: 700;
+  }
+  .how .t {
+    color: var(--secondary);
+  }
+
+  .more {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .more-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+    gap: 12px;
+  }
+  .more-grid a {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 20px 24px;
+    border-radius: 24px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+  }
+  .m-name {
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .m-text {
+    font-size: 14.5px;
+    color: var(--secondary);
+  }
+</style>

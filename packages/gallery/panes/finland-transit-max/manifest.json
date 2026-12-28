@@ -1,0 +1,33 @@
+{
+  "name": "Finland stops board",
+  "description": "Real-time departures from up to four Finnish public transport stops side by side, with a filter for buses, trams, trains, metro and ferries, and the service alerts for those stops and their lines. From the Digitransit routing API; uses your free Digitransit API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "stops": {
+      "type": "string[]",
+      "label": "Stop IDs (up to 4, such as HSL:1040129)",
+      "default": ["HSL:1040129", "HSL:1140447"]
+    },
+    "region": {
+      "type": "select",
+      "label": "Region",
+      "options": ["HSL (Helsinki region)", "Waltti (other cities)", "Finland (all)"],
+      "default": "HSL (Helsinki region)"
+    },
+    "perStop": {
+      "type": "number",
+      "label": "Departures per stop",
+      "default": 6,
+      "min": 2,
+      "max": 12
+    }
+  },
+  "secrets": {
+    "DIGITRANSIT_KEY": {
+      "label": "Digitransit API key (free at portal-api.digitransit.fi)",
+      "hosts": ["api.digitransit.fi"],
+      "required": true
+    }
+  },
+  "network": ["api.digitransit.fi"]
+}

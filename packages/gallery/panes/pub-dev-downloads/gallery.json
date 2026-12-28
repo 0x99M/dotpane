@@ -1,0 +1,21 @@
+{
+  "order": 3020,
+  "plan": "pro",
+  "summary": "A Dart or Flutter package's downloads over 30 days, likes, pub points and latest version.",
+  "tags": ["dart", "flutter", "pub-dev", "devops", "stats"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks pub.dev's public API for the package's score and its versions: two calls, no key, each cached for an hour."
+    },
+    {
+      "head": "Count.",
+      "text": "The big number is the package's downloads over the last 30 days, as pub.dev counts them. Below are its likes and its pub points out of the maximum."
+    },
+    {
+      "head": "Version.",
+      "text": "The latest stable version is shown at the top, with how long ago it was published and who publishes the package."
+    }
+  ]
+}

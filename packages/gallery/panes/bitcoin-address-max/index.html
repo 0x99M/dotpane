@@ -1,0 +1,33 @@
+<div class="pane">
+  <header>
+    <div>
+      <span class="label">Bitcoin addresses</span>
+      <strong id="total" data-dash-private class="total">–</strong>
+    </div>
+    <span id="tip" class="tip"></span>
+  </header>
+  <div class="body">
+    <ul id="wallets" data-dash-private class="wallets" aria-label="Addresses"></ul>
+    <section class="detail" aria-live="polite">
+      <div class="stats">
+        <div><span>Received</span><b id="received" data-dash-private>–</b></div>
+        <div><span>Sent</span><b id="sent" data-dash-private>–</b></div>
+        <div><span>Transactions</span><b id="count" data-dash-private>–</b></div>
+      </div>
+      <div class="chart">
+        <svg
+          id="chart"
+          data-dash-private
+          viewBox="0 0 300 100"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label="Received and sent per month"
+        ></svg>
+        <div id="months" class="months"></div>
+      </div>
+      <ul id="txs" data-dash-private class="txs" aria-label="Transactions"></ul>
+      <button id="more" type="button" hidden>Load 25 older</button>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

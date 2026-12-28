@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Gallery pane's page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; width: 1270px; height: 900px; padding: 40px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Desktop</h2>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; width: 1190px; height: 790px; padding: 24px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background: #eceef1">
+
+<a href="#gp" style="display: flex; align-items: center; gap: 6px; align-self: flex-start; height: 36px; padding: 0 14px 0 10px; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Gallery</a>
+
+<div id="gp" style="display: flex; gap: 16px; flex: 1; min-height: 0">
+
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: center; height: 400px; padding: 28px; box-sizing: border-box; border-radius: 24px; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 28px 28px"><img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="Todoist today, as it looks with sample tasks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 16px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 16px 40px rgba(20,24,32,0.14)"></div>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; flex: 1; min-height: 0; padding: 22px 24px; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">How it works</h2>
+<ol style="display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; color: #1a1c1f">
+<li style="display: flex; gap: 12px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 9999px; background: #f1f3f5; font-size: 12px; font-weight: 800">1</span><span><strong>Ask.</strong> Every 5 minutes the pane asks Todoist’s API for the tasks matching its filter, “today | overdue” unless you change it.</span></li>
+<li style="display: flex; gap: 12px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 9999px; background: #f1f3f5; font-size: 12px; font-weight: 800">2</span><span><strong>Order.</strong> Overdue tasks come first, then the rest by priority and by time of day.</span></li>
+<li style="display: flex; gap: 12px"><span style="display: flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border-radius: 9999px; background: #f1f3f5; font-size: 12px; font-weight: 800">3</span><span><strong>Show.</strong> Each row has a priority mark, the task, when it is due and its labels.</span></li>
+</ol>
+<p style="margin: 0; color: #5b6270; font-size: 13px">It uses your own Todoist account: that service’s plan, limits and terms apply to you.</p>
+</div>
+</div>
+
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; flex: none; width: 400px; padding: 24px; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em">Todoist today</h1>
+<p style="margin: 0; color: #5b6270">Your Todoist tasks for today and the overdue ones, the most urgent first.</p>
+</div>
+
+<dl style="display: grid; grid-template-columns: 90px 1fr; gap: 8px 12px; margin: 0; font-size: 13px">
+<dt style="color: #5b6270; font-weight: 600">Needs</dt><dd style="margin: 0; font-weight: 600">A Todoist key</dd>
+<dt style="color: #5b6270; font-weight: 600">Calls</dt><dd style="margin: 0; font-weight: 600">api.todoist.com and nothing else</dd>
+<dt style="color: #5b6270; font-weight: 600">Updates</dt><dd style="margin: 0; font-weight: 600">Every 5 minutes</dd></dl>
+
+<section style="display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 1px solid #e4e7eb">
+<h3 style="margin: 0; font-size: 13px; font-weight: 800">Key</h3>
+<label style="display: flex; align-items: center; gap: 10px; flex: none; min-height: 44px; padding: 0 14px; border-radius: 16px; background: #f1f3f5; outline: 2px solid #1a1c1f; outline-offset: -2px; font-weight: 600"><input type="radio" name="gp-key" checked style="width: 18px; height: 18px; accent-color: #1a1c1f">My Todoist key</label>
+<label style="display: flex; align-items: center; gap: 10px; flex: none; min-height: 44px; padding: 0 14px; border-radius: 16px; background: #f1f3f5; font-weight: 600"><input type="radio" name="gp-key" style="width: 18px; height: 18px; accent-color: #1a1c1f">Paste a new key…</label>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<label for="gp-filter" style="font-size: 13px; font-weight: 800">Todoist filter</label>
+<input id="gp-filter" type="text" value="today | overdue" style="box-sizing: border-box; width: 100%; height: 44px; padding: 0 16px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit">
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 8px">
+<label for="gp-canvas" style="font-size: 13px; font-weight: 800">Put it on</label>
+<div style="position: relative">
+<select id="gp-canvas" style="box-sizing: border-box; width: 100%; height: 44px; padding: 0 44px 0 16px; border: 0; border-radius: 16px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-weight: 600; appearance: none; -webkit-appearance: none">
+<option>Home dashboard</option>
+<option>Only My panes, no canvas yet</option>
+</select>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; right: 16px; top: 14px; pointer-events: none"><path d="M6 9l6 6 6-6"></path></svg>
+</div>
+</section>
+
+<button type="button" style="flex: none; height: 48px; margin-top: 4px; border: 0; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-weight: 800; cursor: pointer">Use this pane</button>
+<p style="margin: 0; color: #5b6270; font-size: 12px">On Max: an extended version, and the code to change. <a href="#gp" style="color: #1a1c1f; font-weight: 700">See what Max adds</a></p>
+</div>
+
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1270,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

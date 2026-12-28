@@ -1,0 +1,22 @@
+{
+  "name": "Repo traffic",
+  "description": "Views and clones of a GitHub repository over the last 14 days, with unique visitors and cloners, and a daily chart. Needs push or admin access to the repository.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "repo": { "type": "string", "label": "Repository (owner/repo)", "default": "" },
+    "chart": {
+      "type": "select",
+      "label": "Chart",
+      "options": ["Views", "Clones"],
+      "default": "Views"
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Administration read access to the repository",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

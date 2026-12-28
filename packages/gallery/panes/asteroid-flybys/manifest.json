@@ -1,0 +1,14 @@
+{
+  "name": "Asteroid flybys",
+  "description": "The next close approaches of asteroids and comets to Earth from NASA JPL's close-approach data: when, how close in lunar distances and kilometres, how fast and roughly how big. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "maxLunar": {
+      "type": "select",
+      "label": "Closer than",
+      "options": ["1 lunar distance", "5 lunar distances", "19 lunar distances"],
+      "default": "19 lunar distances"
+    }
+  },
+  "network": ["ssd-api.jpl.nasa.gov"]
+}

@@ -1,0 +1,45 @@
+<div class="pane">
+  <nav id="tabs" role="tablist" aria-label="Coins"></nav>
+  <section class="top">
+    <div class="stats">
+      <div><span class="k">Average</span><b id="avg">–</b></div>
+      <div><span class="k">Gap between exchanges</span><b id="gap">–</b></div>
+      <div><span class="k">Tightest spread</span><b id="tight">–</b></div>
+    </div>
+    <figure>
+      <figcaption><span>Last 24 h</span><span id="day"></span></figcaption>
+      <svg
+        id="chart"
+        viewBox="0 0 300 80"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="24-hour price chart"
+      >
+        <path id="area"></path>
+        <path id="line"></path>
+      </svg>
+      <div class="ends"><span id="lo"></span><span id="hi"></span></div>
+    </figure>
+  </section>
+  <div class="table">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Exchange</th>
+          <th scope="col">Last</th>
+          <th scope="col">vs avg</th>
+          <th scope="col">Spread</th>
+          <th scope="col">Vol (USD)</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="message" hidden></p>
+  </div>
+  <footer>
+    <span id="updated"></span>
+    <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer"
+      >Data by CoinGecko</a
+    >
+  </footer>
+</div>

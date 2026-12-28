@@ -1,0 +1,283 @@
+{
+  "responses": [
+    {
+      "match": ["api.linear.app/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "viewer": {
+            "assignedIssues": {
+              "nodes": [
+                {
+                  "id": "00000000-0000-003d-cdab-8c75b918a86d",
+                  "identifier": "ENG-142",
+                  "title": "Checkout fails for saved cards",
+                  "priority": 1,
+                  "priorityLabel": "Urgent",
+                  "dueDate": "__TODAY__",
+                  "url": "https://linear.app/example/issue/eng-142",
+                  "state": {
+                    "id": "00000000-0000-0001-3c6e-f372fe952863",
+                    "name": "In Progress",
+                    "type": "started",
+                    "color": "#f2c94c"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                    "key": "ENG"
+                  },
+                  "cycle": {
+                    "id": "00000000-0000-000c-5c55-827df1d1e1dd"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003e-6be3-062f38632482",
+                  "identifier": "ENG-139",
+                  "title": "Retry failed webhook deliveries",
+                  "priority": 2,
+                  "priorityLabel": "High",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-139",
+                  "state": {
+                    "id": "00000000-0000-0001-daa6-6d2c7ddfa478",
+                    "name": "In Review",
+                    "type": "started",
+                    "color": "#0f783c"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                    "key": "ENG"
+                  },
+                  "cycle": {
+                    "id": "00000000-0000-000c-5c55-827df1d1e1dd"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003f-0a1a-7fe8b7ada097",
+                  "identifier": "ENG-151",
+                  "title": "Add rate limit headers to API",
+                  "priority": 2,
+                  "priorityLabel": "High",
+                  "dueDate": "__IN_3d__",
+                  "url": "https://linear.app/example/issue/eng-151",
+                  "state": {
+                    "id": "00000000-0000-0000-9e37-79b97f4aac4e",
+                    "name": "Todo",
+                    "type": "unstarted",
+                    "color": "#e2e2e2"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                    "key": "ENG"
+                  },
+                  "cycle": {
+                    "id": "00000000-0000-000c-5c55-827df1d1e1dd"
+                  }
+                },
+                {
+                  "id": "00000000-0000-003f-a851-f9a236f81cac",
+                  "identifier": "ENG-120",
+                  "title": "Flaky test in billing suite",
+                  "priority": 3,
+                  "priorityLabel": "Medium",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-120",
+                  "state": {
+                    "id": "00000000-0000-0000-9e37-79b97f4aac4e",
+                    "name": "Todo",
+                    "type": "unstarted",
+                    "color": "#e2e2e2"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                    "key": "ENG"
+                  },
+                  "cycle": {
+                    "id": "00000000-0000-000c-5c55-827df1d1e1dd"
+                  }
+                },
+                {
+                  "id": "00000000-0000-0040-4689-735bb64298c1",
+                  "identifier": "WEB-88",
+                  "title": "Pricing page copy update",
+                  "priority": 3,
+                  "priorityLabel": "Medium",
+                  "dueDate": "__IN_6d__",
+                  "url": "https://linear.app/example/issue/web-88",
+                  "state": {
+                    "id": "00000000-0000-0013-c6ef-372fe94fb2d9",
+                    "name": "In Progress",
+                    "type": "started",
+                    "color": "#f2c94c"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-cc62-3af878338520",
+                    "key": "WEB"
+                  },
+                  "cycle": null
+                },
+                {
+                  "id": "00000000-0000-0040-e4c0-ed15358d14d6",
+                  "identifier": "WEB-91",
+                  "title": "Dark mode for settings",
+                  "priority": 4,
+                  "priorityLabel": "Low",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/web-91",
+                  "state": {
+                    "id": "00000000-0000-0012-8a80-43bceababaaf",
+                    "name": "Backlog",
+                    "type": "backlog",
+                    "color": "#bec2c8"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-cc62-3af878338520",
+                    "key": "WEB"
+                  },
+                  "cycle": null
+                },
+                {
+                  "id": "00000000-0000-0041-82f8-66ceb4d790eb",
+                  "identifier": "ENG-160",
+                  "title": "Clean up old feature flags",
+                  "priority": 0,
+                  "priorityLabel": "No priority",
+                  "dueDate": null,
+                  "url": "https://linear.app/example/issue/eng-160",
+                  "state": {
+                    "id": "00000000-0000-0002-78dd-e6e5fd2a208d",
+                    "name": "Backlog",
+                    "type": "backlog",
+                    "color": "#bec2c8"
+                  },
+                  "team": {
+                    "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                    "key": "ENG"
+                  },
+                  "cycle": null
+                }
+              ]
+            },
+            "teams": {
+              "nodes": [
+                {
+                  "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+                  "key": "ENG",
+                  "name": "Engineering",
+                  "states": {
+                    "nodes": [
+                      {
+                        "id": "00000000-0000-0002-78dd-e6e5fd2a208d",
+                        "name": "Backlog",
+                        "type": "backlog",
+                        "color": "#bec2c8",
+                        "position": 0
+                      },
+                      {
+                        "id": "00000000-0000-0000-9e37-79b97f4aac4e",
+                        "name": "Todo",
+                        "type": "unstarted",
+                        "color": "#e2e2e2",
+                        "position": 1
+                      },
+                      {
+                        "id": "00000000-0000-0001-3c6e-f372fe952863",
+                        "name": "In Progress",
+                        "type": "started",
+                        "color": "#f2c94c",
+                        "position": 2
+                      },
+                      {
+                        "id": "00000000-0000-0001-daa6-6d2c7ddfa478",
+                        "name": "In Review",
+                        "type": "started",
+                        "color": "#0f783c",
+                        "position": 3
+                      },
+                      {
+                        "id": "00000000-0000-0003-1715-609f7c749ca2",
+                        "name": "Done",
+                        "type": "completed",
+                        "color": "#5e6ad2",
+                        "position": 4
+                      },
+                      {
+                        "id": "00000000-0000-0003-b54c-da58fbbf18b7",
+                        "name": "Canceled",
+                        "type": "canceled",
+                        "color": "#95a2b3",
+                        "position": 5
+                      }
+                    ]
+                  },
+                  "activeCycle": {
+                    "id": "00000000-0000-000c-5c55-827df1d1e1dd",
+                    "number": 42,
+                    "name": null,
+                    "startsAt": "__AGO_8d__",
+                    "endsAt": "__IN_6d__",
+                    "progress": 0.577,
+                    "scopeHistory": [18, 20, 21, 21, 23, 24, 24, 26, 26],
+                    "completedScopeHistory": [0, 2, 4, 5, 8, 10, 11, 14, 15]
+                  }
+                },
+                {
+                  "id": "00000000-0000-0006-cc62-3af878338520",
+                  "key": "WEB",
+                  "name": "Website",
+                  "states": {
+                    "nodes": [
+                      {
+                        "id": "00000000-0000-0012-8a80-43bceababaaf",
+                        "name": "Backlog",
+                        "type": "backlog",
+                        "color": "#bec2c8",
+                        "position": 0
+                      },
+                      {
+                        "id": "00000000-0000-0013-28b7-bd766a0536c4",
+                        "name": "Todo",
+                        "type": "unstarted",
+                        "color": "#e2e2e2",
+                        "position": 1
+                      },
+                      {
+                        "id": "00000000-0000-0013-c6ef-372fe94fb2d9",
+                        "name": "In Progress",
+                        "type": "started",
+                        "color": "#f2c94c",
+                        "position": 2
+                      },
+                      {
+                        "id": "00000000-0000-0014-6526-b0e9689a2eee",
+                        "name": "In Review",
+                        "type": "started",
+                        "color": "#0f783c",
+                        "position": 3
+                      },
+                      {
+                        "id": "00000000-0000-0015-035e-2aa2e7e4ab03",
+                        "name": "Done",
+                        "type": "completed",
+                        "color": "#5e6ad2",
+                        "position": 4
+                      },
+                      {
+                        "id": "00000000-0000-0015-a195-a45c672f2718",
+                        "name": "Canceled",
+                        "type": "canceled",
+                        "color": "#95a2b3",
+                        "position": 5
+                      }
+                    ]
+                  },
+                  "activeCycle": null
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

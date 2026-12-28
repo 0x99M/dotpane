@@ -1,0 +1,180 @@
+{
+  "responses": [
+    {
+      "match": ["api.tally.so/forms?limit=100"],
+      "json": {
+        "items": [
+          {
+            "id": "wMDxQr",
+            "name": "Workshop feedback",
+            "workspaceId": "mRq7Yb",
+            "status": "PUBLISHED",
+            "numberOfSubmissions": 214,
+            "isClosed": false,
+            "payments": [],
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-10-28T14:21:07.000Z"
+          }
+        ],
+        "page": 1,
+        "limit": 100,
+        "total": 1,
+        "hasMore": false
+      }
+    },
+    {
+      "match": ["api.tally.so/forms/wMDxQr/submissions"],
+      "json": {
+        "page": 1,
+        "limit": 500,
+        "hasMore": false,
+        "totalNumberOfSubmissionsPerFilter": { "all": 3, "completed": 2, "partial": 1 },
+        "questions": [
+          {
+            "id": "VPbqKX",
+            "type": "INPUT_TEXT",
+            "title": "What did you like most?",
+            "isTitleModifiedByUser": true,
+            "formId": "wMDxQr",
+            "isDeleted": false,
+            "numberOfResponses": 190,
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-06-02T09:00:00.000Z",
+            "fields": [
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000001",
+                "type": "INPUT_TEXT",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000002",
+                "title": "What did you like most?"
+              }
+            ]
+          },
+          {
+            "id": "Bq8Xn1",
+            "type": "MULTIPLE_CHOICE",
+            "title": "Which session did you attend?",
+            "isTitleModifiedByUser": true,
+            "formId": "wMDxQr",
+            "isDeleted": false,
+            "numberOfResponses": 205,
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-06-02T09:00:00.000Z",
+            "fields": [
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000005",
+                "type": "MULTIPLE_CHOICE_OPTION",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000006",
+                "title": "Morning"
+              },
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000007",
+                "type": "MULTIPLE_CHOICE_OPTION",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000006",
+                "title": "Afternoon"
+              }
+            ]
+          },
+          {
+            "id": "Rt5Lk0",
+            "type": "RATING",
+            "title": "How would you rate it?",
+            "isTitleModifiedByUser": true,
+            "formId": "wMDxQr",
+            "isDeleted": false,
+            "numberOfResponses": 199,
+            "createdAt": "2026-06-02T09:00:00.000Z",
+            "updatedAt": "2026-06-02T09:00:00.000Z",
+            "fields": [
+              {
+                "uuid": "3f2c9a1e-0000-4000-8000-000000000008",
+                "type": "RATING",
+                "blockGroupUuid": "3f2c9a1e-0000-4000-8000-000000000009",
+                "title": "How would you rate it?"
+              }
+            ]
+          }
+        ],
+        "submissions": [
+          {
+            "id": "Lb7oQ2",
+            "formId": "wMDxQr",
+            "isCompleted": true,
+            "submittedAt": "__AGO_25m__",
+            "locale": null,
+            "responses": [
+              {
+                "id": "r1Wg8D",
+                "formId": "wMDxQr",
+                "questionId": "VPbqKX",
+                "respondentId": "Xj4kPa",
+                "submissionId": "Lb7oQ2",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000003",
+                "answer": "The hands-on part",
+                "formattedAnswer": "The hands-on part",
+                "createdAt": "__AGO_25m__",
+                "updatedAt": "__AGO_25m__"
+              },
+              {
+                "id": "r1Wg8E",
+                "formId": "wMDxQr",
+                "questionId": "Bq8Xn1",
+                "respondentId": "Xj4kPa",
+                "submissionId": "Lb7oQ2",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000003",
+                "answer": ["Morning"],
+                "formattedAnswer": "Morning",
+                "createdAt": "__AGO_25m__",
+                "updatedAt": "__AGO_25m__"
+              },
+              {
+                "id": "r1Wg8F",
+                "formId": "wMDxQr",
+                "questionId": "Rt5Lk0",
+                "respondentId": "Xj4kPa",
+                "submissionId": "Lb7oQ2",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000003",
+                "answer": 5,
+                "formattedAnswer": "5",
+                "createdAt": "__AGO_25m__",
+                "updatedAt": "__AGO_25m__"
+              }
+            ]
+          },
+          {
+            "id": "Kq2mR9",
+            "formId": "wMDxQr",
+            "isCompleted": true,
+            "submittedAt": "__AGO_4d__",
+            "locale": "en",
+            "responses": [
+              {
+                "id": "r9Pz1B",
+                "formId": "wMDxQr",
+                "questionId": "Bq8Xn1",
+                "respondentId": "Yh2nQb",
+                "submissionId": "Kq2mR9",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000004",
+                "answer": ["Afternoon"],
+                "formattedAnswer": "Afternoon",
+                "createdAt": "__AGO_4d__",
+                "updatedAt": "__AGO_4d__"
+              },
+              {
+                "id": "r9Pz1C",
+                "formId": "wMDxQr",
+                "questionId": "Rt5Lk0",
+                "respondentId": "Yh2nQb",
+                "submissionId": "Kq2mR9",
+                "sessionUuid": "5d1e8f2a-0000-4000-8000-000000000004",
+                "answer": 4,
+                "formattedAnswer": "4",
+                "createdAt": "__AGO_4d__",
+                "updatedAt": "__AGO_4d__"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

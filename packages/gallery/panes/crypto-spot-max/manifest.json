@@ -1,0 +1,31 @@
+{
+  "name": "Spot spread",
+  "description": "Compare a coin's spot price across exchanges: last price, bid-ask spread, the gap between exchanges and 24-hour volume, with a 24-hour price chart. Switch between up to five coins. From CoinGecko with your free Demo API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "coins": {
+      "type": "string[]",
+      "label": "CoinGecko coin ids, one tab each (up to 5)",
+      "default": ["bitcoin", "ethereum"]
+    },
+    "target": {
+      "type": "select",
+      "label": "Quote currency of the pairs",
+      "options": ["USD", "USDT", "USDC", "EUR", "GBP"],
+      "default": "USD"
+    },
+    "exchanges": {
+      "type": "string[]",
+      "label": "CoinGecko exchange ids to compare",
+      "default": ["gdax", "kraken", "bitstamp", "gemini", "bitfinex", "crypto_com", "bullish_com"]
+    }
+  },
+  "secrets": {
+    "COINGECKO_KEY": {
+      "label": "CoinGecko Demo API key (free at coingecko.com)",
+      "hosts": ["api.coingecko.com"],
+      "required": true
+    }
+  },
+  "network": ["api.coingecko.com"]
+}

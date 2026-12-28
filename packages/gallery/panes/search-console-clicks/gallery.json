@@ -1,0 +1,21 @@
+{
+  "order": 4924,
+  "summary": "A site's Google Search clicks, impressions, click rate and position, with a daily chart and its top queries or pages.",
+  "note": "Needs a Google Cloud service account with the Search Console API on. Add its email as a user of the property in Search Console and store its JSON key file as the key. Google gets a token made from the file, never the file.",
+  "tags": ["google", "search-console", "seo", "analytics", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Sign.",
+      "text": "On Dotpane's server, your service account's key file signs a request for a read-only Search Console token that lasts an hour. The file never leaves Dotpane and never reaches the pane."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane asks the Search Console API twice with that token: once for each day's clicks and impressions, once for the top queries or pages."
+    },
+    {
+      "head": "Show.",
+      "text": "Four numbers for the period (clicks, impressions, click rate and average position), a bar for each day's clicks with the best day in lime, and the top eight queries or pages by clicks."
+    }
+  ]
+}

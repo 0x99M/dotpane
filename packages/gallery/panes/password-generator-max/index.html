@@ -1,0 +1,56 @@
+<div class="pane">
+  <div class="top">
+    <div class="tabs" role="tablist" aria-label="Kind">
+      <button type="button" role="tab" id="tab-password" data-mode="Password">Password</button>
+      <button type="button" role="tab" id="tab-passphrase" data-mode="Passphrase">
+        Passphrase
+      </button>
+    </div>
+    <button id="again" type="button" class="primary">Generate</button>
+  </div>
+  <div class="body">
+    <form id="opts" class="opts" aria-label="Options">
+      <div id="pw-opts">
+        <label class="field">
+          <span>Length <b id="len-value"></b></span>
+          <input id="len" type="range" min="8" max="64" value="20" />
+        </label>
+        <label><input type="checkbox" id="lower" checked /> a–z</label>
+        <label><input type="checkbox" id="upper" checked /> A–Z</label>
+        <label><input type="checkbox" id="digits" checked /> 0–9</label>
+        <label><input type="checkbox" id="symbols" checked /> Symbols</label>
+        <label><input type="checkbox" id="similar" /> No look-alikes</label>
+      </div>
+      <div id="pp-opts">
+        <label class="field">
+          <span>Words <b id="words-value"></b></span>
+          <input id="words" type="range" min="3" max="10" value="5" />
+        </label>
+        <label class="field">
+          <span>Separator</span>
+          <select id="sep">
+            <option value="-">Hyphen -</option>
+            <option value=" ">Space</option>
+            <option value=".">Dot .</option>
+            <option value="_">Underscore _</option>
+            <option value="">None</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="caps" /> Capitalise</label>
+        <label><input type="checkbox" id="number" /> Add a digit</label>
+      </div>
+      <label class="field">
+        <span>How many</span>
+        <select id="count"></select>
+      </label>
+    </form>
+    <section class="results" aria-label="Results">
+      <div class="strength">
+        <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+        <p id="verdict" class="verdict"></p>
+      </div>
+      <ol id="list" class="list" data-dash-private></ol>
+      <button id="copy-all" type="button" class="link">Copy all</button>
+    </section>
+  </div>
+</div>

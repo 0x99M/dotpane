@@ -1,0 +1,21 @@
+{
+  "name": "itch.io dashboard",
+  "description": "Every game you have on itch.io side by side, with what is new today and a 30-day chart of new views, downloads or purchases built from the totals the pane keeps.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "metric": {
+      "type": "select",
+      "label": "Chart to open with",
+      "options": ["Views", "Downloads", "Purchases"],
+      "default": "Views"
+    }
+  },
+  "secrets": {
+    "ITCH_KEY": {
+      "label": "itch.io API key (Settings › API keys)",
+      "hosts": ["api.itch.io"],
+      "required": true
+    }
+  },
+  "network": ["api.itch.io"]
+}

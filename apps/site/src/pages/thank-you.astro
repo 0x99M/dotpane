@@ -1,0 +1,9 @@
+---
+// The page itself is components/sales/ThankYou.astro; once the app is off this address says that
+// nothing is sold (OQ-169).
+import NothingForSale from '../components/NothingForSale.astro';
+import ThankYou from '../components/sales/ThankYou.astro';
+import { CLOSED } from '../lib/site.ts';
+---
+
+{CLOSED ? <NothingForSale path="/thank-you" /> : <ThankYou />}

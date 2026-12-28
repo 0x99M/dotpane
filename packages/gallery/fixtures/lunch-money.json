@@ -1,0 +1,460 @@
+{
+  "responses": [
+    {
+      "match": ["api.lunchmoney.dev/v2/me"],
+      "json": {
+        "name": "User 1",
+        "email": "penny@example.com",
+        "id": 18328,
+        "account_id": 18221,
+        "budget_name": "🏠 Family budget",
+        "primary_currency": "usd",
+        "api_key_label": "Side project dev key"
+      }
+    },
+    {
+      "match": ["api.lunchmoney.dev/v2/categories"],
+      "json": {
+        "categories": [
+          {
+            "id": 86,
+            "name": "Automobile",
+            "description": "Auto related categories",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": null,
+            "is_group": true,
+            "children": [
+              {
+                "id": 315174,
+                "name": "Fuel",
+                "description": "Fuel and gas expenses",
+                "is_income": false,
+                "exclude_from_budget": false,
+                "exclude_from_totals": false,
+                "updated_at": "2024-02-28T09:49:03.238Z",
+                "created_at": "2024-01-28T09:49:03.238Z",
+                "group_id": 86,
+                "is_group": false,
+                "archived": false,
+                "archived_at": null,
+                "order": 1,
+                "collapsed": false
+              },
+              {
+                "id": 315175,
+                "name": "Maintenance",
+                "description": "Car maintenance and repairs",
+                "is_income": false,
+                "exclude_from_budget": false,
+                "exclude_from_totals": false,
+                "updated_at": "2024-02-28T09:49:03.238Z",
+                "created_at": "2024-01-28T09:49:03.238Z",
+                "group_id": 86,
+                "is_group": false,
+                "archived": false,
+                "archived_at": null,
+                "order": 2,
+                "collapsed": false
+              }
+            ],
+            "archived": false,
+            "archived_at": null,
+            "order": 1,
+            "collapsed": false
+          },
+          {
+            "id": 315174,
+            "name": "Fuel",
+            "description": "Fuel and gas expenses",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": 86,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 1,
+            "collapsed": false
+          },
+          {
+            "id": 315177,
+            "name": "Gifts",
+            "description": "Gifts",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 1,
+            "collapsed": false
+          },
+          {
+            "id": 315162,
+            "name": "Groceries",
+            "description": "Grocery shopping",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": 84,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 1,
+            "collapsed": false
+          },
+          {
+            "id": 315163,
+            "name": "Dining Out",
+            "description": "Restaurants and dining out",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": 84,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 2,
+            "collapsed": false
+          },
+          {
+            "id": 315175,
+            "name": "Maintenance",
+            "description": "Car maintenance and repairs",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": 86,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 2,
+            "collapsed": false
+          },
+          {
+            "id": 84,
+            "name": "Food",
+            "description": null,
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": null,
+            "is_group": true,
+            "children": [
+              {
+                "id": 315162,
+                "name": "Groceries",
+                "description": "Grocery shopping",
+                "is_income": false,
+                "exclude_from_budget": false,
+                "exclude_from_totals": false,
+                "updated_at": "2024-02-28T09:49:03.238Z",
+                "created_at": "2024-01-28T09:49:03.238Z",
+                "group_id": 84,
+                "is_group": false,
+                "archived": false,
+                "archived_at": null,
+                "order": 1,
+                "collapsed": false
+              },
+              {
+                "id": 315163,
+                "name": "Dining Out",
+                "description": "Restaurants and dining out",
+                "is_income": false,
+                "exclude_from_budget": false,
+                "exclude_from_totals": false,
+                "updated_at": "2024-02-28T09:49:03.238Z",
+                "created_at": "2024-01-28T09:49:03.238Z",
+                "group_id": 84,
+                "is_group": false,
+                "archived": false,
+                "archived_at": null,
+                "order": 2,
+                "collapsed": false
+              },
+              {
+                "id": 315164,
+                "name": "Snacks",
+                "description": "Snacks and small meals",
+                "is_income": false,
+                "exclude_from_budget": false,
+                "exclude_from_totals": false,
+                "updated_at": "2024-02-28T09:49:03.238Z",
+                "created_at": "2024-01-28T09:49:03.238Z",
+                "group_id": 84,
+                "is_group": false,
+                "archived": false,
+                "archived_at": null,
+                "order": 3,
+                "collapsed": false
+              }
+            ],
+            "archived": false,
+            "archived_at": null,
+            "order": 3,
+            "collapsed": false
+          },
+          {
+            "id": 315164,
+            "name": "Snacks",
+            "description": "Snacks and small meals",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": 84,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 3,
+            "collapsed": false
+          },
+          {
+            "id": 315628,
+            "name": "Home Supplies",
+            "description": null,
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-03-06T20:11:36.146Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 4,
+            "collapsed": false
+          },
+          {
+            "id": 78,
+            "name": "Interest Income",
+            "description": null,
+            "is_income": true,
+            "exclude_from_budget": true,
+            "exclude_from_totals": true,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 5,
+            "collapsed": false
+          },
+          {
+            "id": 83,
+            "name": "Rent",
+            "description": "Monthly Rent",
+            "is_income": false,
+            "exclude_from_budget": false,
+            "exclude_from_totals": false,
+            "updated_at": "2024-02-28T09:49:03.225Z",
+            "created_at": "2024-01-28T09:49:03.225Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 6,
+            "collapsed": false
+          },
+          {
+            "id": 82,
+            "name": "Transfer",
+            "description": "Credit card payments and other transfers",
+            "is_income": false,
+            "exclude_from_budget": true,
+            "exclude_from_totals": true,
+            "updated_at": "2024-02-28T09:49:03.225Z",
+            "created_at": "2024-01-28T09:49:03.225Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 7,
+            "collapsed": false
+          },
+          {
+            "id": 88,
+            "name": "W2 Income",
+            "description": null,
+            "is_income": true,
+            "exclude_from_budget": false,
+            "exclude_from_totals": true,
+            "updated_at": "2024-02-28T09:49:03.238Z",
+            "created_at": "2024-01-28T09:49:03.238Z",
+            "group_id": null,
+            "is_group": false,
+            "archived": false,
+            "archived_at": null,
+            "order": 8,
+            "collapsed": false
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.lunchmoney.dev/v2/summary", "include_totals=true"],
+      "json": {
+        "aligned": true,
+        "categories": [
+          {
+            "category_id": 315174,
+            "totals": {
+              "other_activity": 142.37,
+              "recurring_activity": 0,
+              "budgeted": 150,
+              "available": 7.63,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315177,
+            "totals": {
+              "other_activity": 65.0,
+              "recurring_activity": 0,
+              "budgeted": null,
+              "available": null,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315162,
+            "totals": {
+              "other_activity": 486.12,
+              "recurring_activity": 0,
+              "budgeted": 500,
+              "available": 13.88,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315163,
+            "totals": {
+              "other_activity": 231.4,
+              "recurring_activity": 0,
+              "budgeted": 200,
+              "available": -31.4,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315175,
+            "totals": {
+              "other_activity": 0,
+              "recurring_activity": 0,
+              "budgeted": 300,
+              "available": 300,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315164,
+            "totals": {
+              "other_activity": 38.75,
+              "recurring_activity": 0,
+              "budgeted": null,
+              "available": null,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 315628,
+            "totals": {
+              "other_activity": 88.19,
+              "recurring_activity": 0,
+              "budgeted": 100,
+              "available": 11.81,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 83,
+            "totals": {
+              "other_activity": 0,
+              "recurring_activity": 850,
+              "budgeted": 850,
+              "available": 0,
+              "recurring_remaining": 0,
+              "recurring_expected": 850
+            }
+          },
+          {
+            "category_id": 88,
+            "totals": {
+              "other_activity": -1250.84,
+              "recurring_activity": 0,
+              "budgeted": 400,
+              "available": 400,
+              "recurring_remaining": 1250.84,
+              "recurring_expected": 1250.84
+            }
+          },
+          {
+            "category_id": 86,
+            "totals": {
+              "other_activity": 0,
+              "recurring_activity": 0,
+              "budgeted": null,
+              "available": null,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          },
+          {
+            "category_id": 84,
+            "totals": {
+              "other_activity": 0,
+              "recurring_activity": 0,
+              "budgeted": null,
+              "available": null,
+              "recurring_remaining": 0,
+              "recurring_expected": 0
+            }
+          }
+        ],
+        "totals": {
+          "inflow": {
+            "other_activity": -1250.84,
+            "recurring_activity": 0,
+            "uncategorized": 0,
+            "uncategorized_count": 0,
+            "uncategorized_recurring": 0
+          },
+          "outflow": {
+            "other_activity": 1051.83,
+            "recurring_activity": 850,
+            "uncategorized": 23.5,
+            "uncategorized_count": 2,
+            "uncategorized_recurring": 0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "responses": [
+    {
+      "match": ["healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/flips/"],
+      "json": [
+        {
+          "timestamp": "__AGO_3h__",
+          "up": 0
+        },
+        {
+          "timestamp": "__AGO_6d__",
+          "up": 1
+        },
+        {
+          "timestamp": "__AGO_7d__",
+          "up": 0
+        },
+        {
+          "timestamp": "__AGO_19d__",
+          "up": 1
+        },
+        {
+          "timestamp": "__AGO_20d__",
+          "up": 0
+        }
+      ]
+    },
+    {
+      "match": ["healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/pings/"],
+      "json": {
+        "pings": [
+          {
+            "type": "fail",
+            "date": "__AGO_27h__",
+            "n": 412,
+            "scheme": "https",
+            "remote_addr": "203.0.113.7",
+            "method": "POST",
+            "ua": "curl/8.5.0",
+            "rid": "6f7a2b1c-0d9e-4f8a-9b7c-1a2b3c4d5e6f",
+            "duration": 412.3,
+            "exitstatus": 1,
+            "body_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/pings/412/body"
+          },
+          {
+            "type": "start",
+            "date": "__AGO_1647m__",
+            "n": 411,
+            "scheme": "https",
+            "remote_addr": "203.0.113.7",
+            "method": "GET",
+            "ua": "curl/8.5.0",
+            "rid": "6f7a2b1c-0d9e-4f8a-9b7c-1a2b3c4d5e6f",
+            "body_url": null
+          },
+          {
+            "type": "success",
+            "date": "__AGO_2d__",
+            "n": 410,
+            "scheme": "https",
+            "remote_addr": "203.0.113.7",
+            "method": "POST",
+            "ua": "curl/8.5.0",
+            "rid": "1d2e3f4a-5b6c-4d7e-8f9a-0b1c2d3e4f5a",
+            "duration": 381.9,
+            "exitstatus": 0,
+            "body_url": null
+          },
+          {
+            "type": "start",
+            "date": "__AGO_2887m__",
+            "n": 409,
+            "scheme": "https",
+            "remote_addr": "203.0.113.7",
+            "method": "GET",
+            "ua": "curl/8.5.0",
+            "rid": "1d2e3f4a-5b6c-4d7e-8f9a-0b1c2d3e4f5a",
+            "body_url": null
+          },
+          {
+            "type": "success",
+            "date": "__AGO_3d__",
+            "n": 408,
+            "scheme": "https",
+            "remote_addr": "203.0.113.7",
+            "method": "POST",
+            "ua": "curl/8.5.0",
+            "rid": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+            "duration": 377.0,
+            "exitstatus": 0,
+            "body_url": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["healthchecks.io/api/v3/checks/"],
+      "json": {
+        "checks": [
+          {
+            "name": "Nightly backups",
+            "slug": "nightly-backups",
+            "tags": "prod db",
+            "desc": "pg_dump to object storage",
+            "grace": 900,
+            "n_pings": 412,
+            "status": "down",
+            "started": false,
+            "last_ping": "__AGO_27h__",
+            "next_ping": "__AGO_3h__",
+            "manual_resume": false,
+            "methods": "",
+            "subject": "",
+            "subject_fail": "",
+            "start_kw": "",
+            "success_kw": "",
+            "failure_kw": "",
+            "filter_subject": false,
+            "filter_body": false,
+            "badge_url": "https://healthchecks.io/b/2/31365bce-8da9-4729-8ff3-aaa71d56b712.svg",
+            "uuid": "31365bce-8da9-4729-8ff3-aaa71d56b712",
+            "ping_url": "https://hc-ping.com/31365bce-8da9-4729-8ff3-aaa71d56b712",
+            "update_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712",
+            "pause_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/pause",
+            "resume_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/resume",
+            "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+            "schedule": "0 3 * * *",
+            "tz": "Europe/Berlin"
+          },
+          {
+            "name": "Queue worker heartbeat",
+            "slug": "queue-worker",
+            "tags": "prod",
+            "desc": "",
+            "grace": 900,
+            "n_pings": 98213,
+            "status": "up",
+            "started": false,
+            "last_ping": "__AGO_2m__",
+            "next_ping": "__IN_3m__",
+            "manual_resume": false,
+            "methods": "",
+            "subject": "",
+            "subject_fail": "",
+            "start_kw": "",
+            "success_kw": "",
+            "failure_kw": "",
+            "filter_subject": false,
+            "filter_body": false,
+            "badge_url": "https://healthchecks.io/b/2/803f680d-e89b-492b-82ef-2be7b774a92d.svg",
+            "uuid": "803f680d-e89b-492b-82ef-2be7b774a92d",
+            "ping_url": "https://hc-ping.com/803f680d-e89b-492b-82ef-2be7b774a92d",
+            "update_url": "https://healthchecks.io/api/v3/checks/803f680d-e89b-492b-82ef-2be7b774a92d",
+            "pause_url": "https://healthchecks.io/api/v3/checks/803f680d-e89b-492b-82ef-2be7b774a92d/pause",
+            "resume_url": "https://healthchecks.io/api/v3/checks/803f680d-e89b-492b-82ef-2be7b774a92d/resume",
+            "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+            "timeout": 300
+          },
+          {
+            "name": "Invoice run",
+            "slug": "invoice-run",
+            "tags": "billing",
+            "desc": "Monthly invoices",
+            "grace": 900,
+            "n_pings": 74,
+            "status": "grace",
+            "started": true,
+            "last_ping": "__AGO_62m__",
+            "next_ping": "__AGO_2m__",
+            "manual_resume": false,
+            "methods": "",
+            "subject": "",
+            "subject_fail": "",
+            "start_kw": "",
+            "success_kw": "",
+            "failure_kw": "",
+            "filter_subject": false,
+            "filter_body": false,
+            "badge_url": "https://healthchecks.io/b/2/5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d.svg",
+            "uuid": "5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d",
+            "ping_url": "https://hc-ping.com/5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d",
+            "update_url": "https://healthchecks.io/api/v3/checks/5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d",
+            "pause_url": "https://healthchecks.io/api/v3/checks/5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d/pause",
+            "resume_url": "https://healthchecks.io/api/v3/checks/5a6b7c8d-9e0f-4a1b-8c2d-3e4f5a6b7c8d/resume",
+            "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+            "timeout": 3600
+          },
+          {
+            "name": "Old cache warmer",
+            "slug": "cache-warmer",
+            "tags": "staging",
+            "desc": "",
+            "grace": 900,
+            "n_pings": 1530,
+            "status": "paused",
+            "started": false,
+            "last_ping": "__AGO_12d__",
+            "next_ping": null,
+            "manual_resume": false,
+            "methods": "",
+            "subject": "",
+            "subject_fail": "",
+            "start_kw": "",
+            "success_kw": "",
+            "failure_kw": "",
+            "filter_subject": false,
+            "filter_body": false,
+            "badge_url": "https://healthchecks.io/b/2/9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a.svg",
+            "uuid": "9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a",
+            "ping_url": "https://hc-ping.com/9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a",
+            "update_url": "https://healthchecks.io/api/v3/checks/9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a",
+            "pause_url": "https://healthchecks.io/api/v3/checks/9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a/pause",
+            "resume_url": "https://healthchecks.io/api/v3/checks/9f8e7d6c-5b4a-4392-8170-6f5e4d3c2b1a/resume",
+            "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+            "timeout": 900
+          }
+        ]
+      }
+    },
+    {
+      "match": ["healthchecks.io/api/v3/checks/", "/pause"],
+      "method": "POST",
+      "json": {
+        "name": "Nightly backups",
+        "slug": "nightly-backups",
+        "tags": "prod db",
+        "desc": "pg_dump to object storage",
+        "grace": 900,
+        "n_pings": 412,
+        "status": "paused",
+        "started": false,
+        "last_ping": "__AGO_27h__",
+        "next_ping": "__AGO_3h__",
+        "manual_resume": false,
+        "methods": "",
+        "subject": "",
+        "subject_fail": "",
+        "start_kw": "",
+        "success_kw": "",
+        "failure_kw": "",
+        "filter_subject": false,
+        "filter_body": false,
+        "badge_url": "https://healthchecks.io/b/2/31365bce-8da9-4729-8ff3-aaa71d56b712.svg",
+        "uuid": "31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "ping_url": "https://hc-ping.com/31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "update_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "pause_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/pause",
+        "resume_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/resume",
+        "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+        "schedule": "0 3 * * *",
+        "tz": "Europe/Berlin"
+      }
+    },
+    {
+      "match": ["healthchecks.io/api/v3/checks/", "/resume"],
+      "method": "POST",
+      "json": {
+        "name": "Nightly backups",
+        "slug": "nightly-backups",
+        "tags": "prod db",
+        "desc": "pg_dump to object storage",
+        "grace": 900,
+        "n_pings": 412,
+        "status": "new",
+        "started": false,
+        "last_ping": "__AGO_27h__",
+        "next_ping": "__AGO_3h__",
+        "manual_resume": false,
+        "methods": "",
+        "subject": "",
+        "subject_fail": "",
+        "start_kw": "",
+        "success_kw": "",
+        "failure_kw": "",
+        "filter_subject": false,
+        "filter_body": false,
+        "badge_url": "https://healthchecks.io/b/2/31365bce-8da9-4729-8ff3-aaa71d56b712.svg",
+        "uuid": "31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "ping_url": "https://hc-ping.com/31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "update_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712",
+        "pause_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/pause",
+        "resume_url": "https://healthchecks.io/api/v3/checks/31365bce-8da9-4729-8ff3-aaa71d56b712/resume",
+        "channels": "4ec5a071-2d08-4baa-898a-eb4eb3cd6941",
+        "schedule": "0 3 * * *",
+        "tz": "Europe/Berlin"
+      }
+    }
+  ]
+}

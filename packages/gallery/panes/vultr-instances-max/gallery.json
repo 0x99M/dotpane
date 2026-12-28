@@ -1,0 +1,26 @@
+{
+  "order": 1313,
+  "plan": "max",
+  "extends": "vultr-instances",
+  "summary": "Vultr balance, pending charges and bandwidth, daily bandwidth per instance, Reboot and Start.",
+  "tags": ["vultr", "servers", "cloud", "devops", "billing", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your instances; every hour your balance, pending charges and account bandwidth; every 30 minutes the picked instance's daily bandwidth."
+    },
+    {
+      "head": "Bill.",
+      "text": "Tiles show your credit or balance due, the charges so far this month, bandwidth used this month and Vultr's projection for the whole month."
+    },
+    {
+      "head": "Chart.",
+      "text": "Paired bars show each day's outgoing (ink) and incoming (lime) traffic, with this month's total against the plan's allowance."
+    },
+    {
+      "head": "Act.",
+      "text": "Reboot a running instance or start a stopped one. Each button asks for a second click first."
+    }
+  ]
+}

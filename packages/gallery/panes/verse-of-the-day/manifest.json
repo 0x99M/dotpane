@@ -1,0 +1,23 @@
+{
+  "name": "Verse of the day",
+  "description": "A well-known Bible verse each day from bible-api.com, in a public-domain translation of your choice such as the World English Bible or the King James Version. No key needed.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "translation": {
+      "type": "select",
+      "label": "Translation",
+      "options": [
+        "World English Bible",
+        "King James Version",
+        "American Standard Version (1901)",
+        "Berean Standard Bible",
+        "Bible in Basic English",
+        "World English Bible, British Edition",
+        "Darby Bible",
+        "Douay-Rheims 1899 American Edition"
+      ],
+      "default": "World English Bible"
+    }
+  },
+  "network": ["bible-api.com"]
+}

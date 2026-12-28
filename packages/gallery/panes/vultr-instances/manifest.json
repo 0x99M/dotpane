@@ -1,0 +1,13 @@
+{
+  "name": "Vultr instances",
+  "description": "Your Vultr cloud instances: whether each is running, stopped or still installing, its region, plan, CPUs, memory, operating system and main address.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "VULTR_KEY": {
+      "label": "Vultr API key (its access control must allow all IPv4)",
+      "hosts": ["api.vultr.com"],
+      "required": true
+    }
+  },
+  "network": ["api.vultr.com"]
+}

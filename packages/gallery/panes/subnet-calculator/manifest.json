@@ -1,0 +1,13 @@
+{
+  "name": "Subnet calculator",
+  "description": "Type an IPv4 address with a prefix or netmask and get its network, broadcast, netmask, wildcard mask, first and last host, usable hosts and what kind of range it is, with the address in binary. Click any value to copy it. Works in your browser.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "network": {
+      "type": "string",
+      "label": "Address and prefix",
+      "default": "192.168.1.10/24"
+    }
+  },
+  "network": []
+}

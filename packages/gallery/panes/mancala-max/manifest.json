@@ -1,0 +1,43 @@
+{
+  "name": "Mancala house",
+  "description": "The sowing game against a computer with four levels, from a quick guesser to a deep alpha-beta search. Choose three to six seeds a pit and the capture and end-of-game rules, take back moves, ask for a hint, and keep a record per level and a log of every move.",
+  "size": { "default": [7, 4], "min": [5, 3] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "seeds": {
+      "type": "select",
+      "label": "Seeds in each pit at the start",
+      "options": ["3", "4", "5", "6"],
+      "default": "4"
+    },
+    "capture": {
+      "type": "select",
+      "label": "Capture when the last seed lands in an empty pit of yours",
+      "options": ["If opposite has seeds", "Always", "Off"],
+      "default": "If opposite has seeds"
+    },
+    "leftovers": {
+      "type": "select",
+      "label": "When a side runs out, the seeds left go",
+      "options": ["To owner", "To last mover"],
+      "default": "To owner"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["Take turns", "You", "Computer"],
+      "default": "Take turns"
+    },
+    "animate": {
+      "type": "boolean",
+      "label": "Show the seeds being sown one by one",
+      "default": true
+    }
+  },
+  "network": []
+}

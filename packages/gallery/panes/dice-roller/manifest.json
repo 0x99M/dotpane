@@ -1,0 +1,15 @@
+{
+  "name": "Dice roller",
+  "description": "Roll up to 12 dice of one kind, from d4 to d100, with a short tumble and the total.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "count": { "type": "number", "label": "Number of dice", "default": 2, "min": 1, "max": 12 },
+    "die": {
+      "type": "select",
+      "label": "Kind of die",
+      "options": ["d4", "d6", "d8", "d10", "d12", "d20", "d100"],
+      "default": "d6"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "US drought",
+  "description": "This week's US Drought Monitor for a state: how much of it is in drought, from abnormally dry (D0) to exceptional drought (D4), and the change from last week. From the National Drought Mitigation Center's data services; no key needed.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "state": {
+      "type": "string",
+      "label": "US state, as a name or two-letter code",
+      "default": "California"
+    }
+  },
+  "network": ["usdmdataservices.unl.edu"]
+}

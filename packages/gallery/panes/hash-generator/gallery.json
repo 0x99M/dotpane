@@ -1,0 +1,21 @@
+{
+  "order": 1616,
+  "plan": "pro",
+  "summary": "SHA-1, SHA-256 or SHA-512 of any text, in hex, as you type.",
+  "tags": ["developer", "hash", "sha256", "crypto", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Encode.",
+      "text": "The text is turned into UTF-8 bytes, so accents and emoji hash the same as on a server."
+    },
+    {
+      "head": "Hash.",
+      "text": "Your browser's crypto.subtle.digest works out the hash you picked. The pane says so if the browser has no Web Crypto."
+    },
+    {
+      "head": "Copy.",
+      "text": "The hash is shown in hex, lower or upper case, with a copy button. The text is never saved or sent anywhere."
+    }
+  ]
+}

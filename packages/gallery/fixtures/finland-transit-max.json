@@ -1,0 +1,240 @@
+{
+  "responses": [
+    {
+      "match": ["api.digitransit.fi/routing/v2/hsl/gtfs/v1"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "s0": {
+            "gtfsId": "HSL:1040129",
+            "name": "Arkadian puisto",
+            "code": "H0014",
+            "platformCode": null,
+            "stoptimesWithoutPatterns": [
+              {
+                "scheduledDeparture": 60,
+                "realtimeDeparture": 90,
+                "departureDelay": 30,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Munkkiniemi",
+                "trip": {
+                  "route": {
+                    "shortName": "4",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 240,
+                "realtimeDeparture": 240,
+                "departureDelay": 0,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Eira",
+                "trip": {
+                  "route": {
+                    "shortName": "1",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 300,
+                "realtimeDeparture": 420,
+                "departureDelay": 120,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Katajanokka",
+                "trip": {
+                  "route": {
+                    "shortName": "4",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 600,
+                "realtimeDeparture": 600,
+                "departureDelay": 0,
+                "realtime": false,
+                "realtimeState": "SCHEDULED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Kauppatori",
+                "trip": {
+                  "route": {
+                    "shortName": "2",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 780,
+                "realtimeDeparture": 780,
+                "departureDelay": 0,
+                "realtime": true,
+                "realtimeState": "CANCELED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Pasila as.",
+                "trip": {
+                  "route": {
+                    "shortName": "7",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 900,
+                "realtimeDeparture": 960,
+                "departureDelay": 60,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Munkkiniemi",
+                "trip": {
+                  "route": {
+                    "shortName": "4",
+                    "mode": "TRAM",
+                    "color": "00985F",
+                    "textColor": null
+                  }
+                }
+              }
+            ],
+            "alerts": [],
+            "routes": [
+              {
+                "shortName": "4",
+                "mode": "TRAM",
+                "alerts": [
+                  {
+                    "alertHeaderText": "Raitiolinja 4, poikkeusreitti 20:00 - 23:00",
+                    "alertDescriptionText": "Raitiolinja 4 kulkee poikkeusreittiä Mannerheimintien ratatöiden vuoksi klo 20:00 - 23:00. Pysäkit Ooppera - Töölön halli eivät ole käytössä.",
+                    "alertSeverityLevel": "WARNING",
+                    "effectiveStartDate": "__UNIX_AGO_1h__",
+                    "effectiveEndDate": "__UNIX_IN_4h__"
+                  }
+                ]
+              },
+              {
+                "shortName": "1",
+                "mode": "TRAM",
+                "alerts": []
+              }
+            ]
+          },
+          "s1": {
+            "gtfsId": "HSL:1140447",
+            "name": "Huopalahti",
+            "code": "H1234",
+            "platformCode": "2",
+            "stoptimesWithoutPatterns": [
+              {
+                "scheduledDeparture": 150,
+                "realtimeDeparture": 150,
+                "departureDelay": 0,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Lentoasema",
+                "trip": {
+                  "route": {
+                    "shortName": "I",
+                    "mode": "RAIL",
+                    "color": "8C4799",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 270,
+                "realtimeDeparture": 330,
+                "departureDelay": 60,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Helsinki",
+                "trip": {
+                  "route": {
+                    "shortName": "P",
+                    "mode": "RAIL",
+                    "color": "8C4799",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 510,
+                "realtimeDeparture": 510,
+                "departureDelay": 0,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Ruoholahti",
+                "trip": {
+                  "route": {
+                    "shortName": "550",
+                    "mode": "BUS",
+                    "color": "007AC9",
+                    "textColor": null
+                  }
+                }
+              },
+              {
+                "scheduledDeparture": 900,
+                "realtimeDeparture": 900,
+                "departureDelay": 0,
+                "realtime": true,
+                "realtimeState": "UPDATED",
+                "serviceDay": "__UNIX_AGO_0s__",
+                "headsign": "Lentoasema",
+                "trip": {
+                  "route": {
+                    "shortName": "I",
+                    "mode": "RAIL",
+                    "color": "8C4799",
+                    "textColor": null
+                  }
+                }
+              }
+            ],
+            "alerts": [
+              {
+                "alertHeaderText": "Pysäkki Huopalahti: hissi epäkunnossa",
+                "alertDescriptionText": "Laituri 2:n hissi on epäkunnossa. Käytä laiturin 1 hissiä ja alikulkua.",
+                "alertSeverityLevel": "INFO",
+                "effectiveStartDate": "__UNIX_AGO_2d__",
+                "effectiveEndDate": "__UNIX_IN_3d__"
+              }
+            ],
+            "routes": [
+              {
+                "shortName": "I",
+                "mode": "RAIL",
+                "alerts": []
+              },
+              {
+                "shortName": "550",
+                "mode": "BUS",
+                "alerts": []
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

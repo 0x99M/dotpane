@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-tab="today" aria-selected="true">Today</button>
+      <button type="button" role="tab" data-tab="projects" aria-selected="false">
+        Week by project
+      </button>
+    </div>
+    <span id="week"></span>
+  </header>
+  <svg id="chart" class="chart" role="img" aria-label="Hours per day"></svg>
+  <div id="view-today" class="list"></div>
+  <div id="view-projects" class="list" hidden></div>
+  <p id="msg" class="msg" hidden></p>
+  <form id="start" hidden>
+    <label class="sr" for="project">Project</label>
+    <select id="project"></select>
+    <label class="sr" for="task">Task</label>
+    <select id="task"></select>
+    <label class="sr" for="notes">Notes</label>
+    <input id="notes" data-dash-private placeholder="Notes" maxlength="500" autocomplete="off" />
+    <button type="submit" class="act">Start timer</button>
+  </form>
+</div>

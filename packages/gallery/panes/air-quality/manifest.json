@@ -1,0 +1,41 @@
+{
+  "name": "Air quality",
+  "description": "PM2.5 and the US air quality index at the nearest monitoring station, with PM10, NO₂ and O₃ when it measures them, from OpenAQ with your own free API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": {
+      "type": "string",
+      "label": "Place name to show (optional)",
+      "default": "London"
+    },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "radius": {
+      "type": "number",
+      "label": "Search radius in km (up to 25)",
+      "default": 10,
+      "min": 1,
+      "max": 25
+    }
+  },
+  "secrets": {
+    "OPENAQ_API_KEY": {
+      "label": "OpenAQ API key (free at explore.openaq.org)",
+      "hosts": ["api.openaq.org"],
+      "required": true
+    }
+  },
+  "network": ["api.openaq.org"]
+}

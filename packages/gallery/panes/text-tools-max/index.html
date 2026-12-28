@@ -1,0 +1,77 @@
+<div class="pane">
+  <div class="tabs" role="tablist" aria-label="Tool">
+    <button type="button" role="tab" data-tab="count">Count</button>
+    <button type="button" role="tab" data-tab="case">Case</button>
+    <button type="button" role="tab" data-tab="encode">Encode</button>
+    <button type="button" role="tab" data-tab="json">JSON</button>
+    <button type="button" role="tab" data-tab="replace">Replace</button>
+  </div>
+  <div id="tools" class="tools">
+    <div data-panel="case" class="actions">
+      <button type="button" data-op="upper">UPPER</button>
+      <button type="button" data-op="lower">lower</button>
+      <button type="button" data-op="title">Title Case</button>
+      <button type="button" data-op="sentence">Sentence case</button>
+      <button type="button" data-op="camel">camelCase</button>
+      <button type="button" data-op="pascal">PascalCase</button>
+      <button type="button" data-op="snake">snake_case</button>
+      <button type="button" data-op="kebab">kebab-case</button>
+      <button type="button" data-op="constant">CONSTANT_CASE</button>
+    </div>
+    <div data-panel="encode" class="actions">
+      <button type="button" data-op="b64e">Base64 encode</button>
+      <button type="button" data-op="b64d">Base64 decode</button>
+      <button type="button" data-op="urle">URL encode</button>
+      <button type="button" data-op="urld">URL decode</button>
+      <button type="button" data-op="htmle">Escape HTML</button>
+    </div>
+    <div data-panel="json" class="actions">
+      <button type="button" data-op="jsonf">Format</button>
+      <button type="button" data-op="jsonm">Minify</button>
+      <button type="button" data-op="jsons">Sort keys</button>
+    </div>
+    <form data-panel="replace" id="replace" class="replace">
+      <input id="find" type="text" placeholder="Find" aria-label="Find" spellcheck="false" />
+      <input
+        id="with"
+        type="text"
+        placeholder="Replace with"
+        aria-label="Replace with"
+        spellcheck="false"
+      />
+      <label><input id="regex" type="checkbox" /> Regex</label>
+      <label><input id="case" type="checkbox" /> Match case</label>
+      <label><input id="word" type="checkbox" /> Whole words</label>
+      <button type="submit">Replace all</button>
+    </form>
+  </div>
+  <div class="work">
+    <textarea
+      id="input"
+      spellcheck="false"
+      placeholder="Paste or type text here"
+      aria-label="Input"
+    ></textarea>
+    <div class="right">
+      <div id="count-view" class="count-view">
+        <dl id="stats" class="stats"></dl>
+        <h3>Most used words</h3>
+        <ol id="top" class="top"></ol>
+      </div>
+      <div id="out-view" class="out-view">
+        <textarea
+          id="output"
+          readonly
+          spellcheck="false"
+          aria-label="Result"
+          placeholder="The result appears here"
+        ></textarea>
+        <div class="out-bar">
+          <span id="status" class="status" aria-live="polite"></span>
+          <button id="use" type="button" class="quiet">Use as input</button>
+          <button id="copy" type="button" class="primary">Copy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

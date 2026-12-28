@@ -1,0 +1,26 @@
+{
+  "name": "Crypto board",
+  "description": "Up to 12 coins with price, 24-hour and 7-day change and a 7-day chart, what your holdings are worth, and price alerts shown in the pane. Holdings and alerts are kept in pane storage. Prices come from CoinGecko with your free Demo API key.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "coins": {
+      "type": "string[]",
+      "label": "CoinGecko coin ids, such as bitcoin (up to 12)",
+      "default": ["bitcoin", "ethereum", "solana", "cardano"]
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": ["usd", "eur", "gbp", "jpy", "cad", "aud", "chf", "inr"],
+      "default": "usd"
+    }
+  },
+  "secrets": {
+    "COINGECKO_KEY": {
+      "label": "CoinGecko Demo API key (free at coingecko.com)",
+      "hosts": ["api.coingecko.com"],
+      "required": true
+    }
+  },
+  "network": ["api.coingecko.com"]
+}

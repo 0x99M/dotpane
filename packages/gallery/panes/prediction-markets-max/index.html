@@ -1,0 +1,44 @@
+<div class="pane">
+  <header>
+    <span class="title">Prediction market watch</span>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-view="watch" aria-selected="true">Watchlist</button>
+      <button type="button" role="tab" data-view="find" aria-selected="false">Find</button>
+    </div>
+  </header>
+  <div class="body">
+    <section class="col">
+      <div id="watch" role="tabpanel" aria-label="Watchlist" class="view">
+        <ul id="watched" class="list"></ul>
+      </div>
+      <div id="find" role="tabpanel" aria-label="Find" class="view" hidden>
+        <form id="search" class="search">
+          <input
+            id="term"
+            type="search"
+            placeholder="Search words, such as rates"
+            aria-label="Search markets"
+            maxlength="100"
+          />
+          <button type="submit">Search</button>
+        </form>
+        <ul id="results" class="list"></ul>
+      </div>
+    </section>
+    <section class="col detail" aria-label="Market">
+      <p id="question" class="question">Pick a market</p>
+      <p class="figures">
+        <span id="prob" class="big">–</span>
+        <span id="moves" class="muted"></span>
+      </p>
+      <div id="plot" class="plot">
+        <svg id="chart" role="img" aria-label="Chance of YES over time"></svg>
+      </div>
+      <p class="facts">
+        <span id="facts" class="muted"></span>
+        <button id="open" type="button">Open on Manifold ↗</button>
+      </p>
+    </section>
+  </div>
+  <footer id="note">Loading Manifold…</footer>
+</div>

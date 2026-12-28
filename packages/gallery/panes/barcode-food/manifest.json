@@ -1,0 +1,20 @@
+{
+  "name": "Barcode food",
+  "description": "Look up a packaged food by its barcode (UPC or EAN) and see its nutrition facts per serving and per 100 g, with the ingredients. Data from USDA FoodData Central's branded foods, mostly US products, with your own free api.data.gov key.",
+  "size": { "default": [4, 5], "min": [3, 4] },
+  "props": {
+    "barcode": {
+      "type": "string",
+      "label": "Barcode digits (UPC or EAN)",
+      "default": "016000275287"
+    }
+  },
+  "secrets": {
+    "FDC_API_KEY": {
+      "label": "api.data.gov API key (free, for FoodData Central)",
+      "hosts": ["api.nal.usda.gov"],
+      "required": true
+    }
+  },
+  "network": ["api.nal.usda.gov"]
+}

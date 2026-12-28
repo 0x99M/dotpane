@@ -1,0 +1,28 @@
+{
+  "name": "Daylight",
+  "description": "Sunrise, sunset, day length and solar noon for a place, with the Sun's position on its arc. Worked out in the browser with NOAA's solar equations, no API.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "place": { "type": "string", "label": "Place name", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude (north positive)",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude (east positive)",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "timeZone": {
+      "type": "string",
+      "label": "Time zone of the place, such as Europe/London (empty for yours)",
+      "default": "Europe/London"
+    },
+    "hour12": { "type": "boolean", "label": "12-hour clock (am/pm)", "default": false }
+  }
+}

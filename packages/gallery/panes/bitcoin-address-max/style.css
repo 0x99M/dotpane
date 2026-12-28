@@ -1,0 +1,275 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  container-type: inline-size;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+header div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.label,
+.tip,
+.note {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.total {
+  overflow: hidden;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tip {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.body {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 14px;
+  min-height: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wallets {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+  overflow: auto;
+}
+
+.wallets button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 8px;
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.wallets button[aria-pressed='true'] {
+  border-color: #1a1c1f;
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.wallets .name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wallets .bal {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.wallets small {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-family: ui-monospace, monospace;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wallets button[aria-pressed='true'] small {
+  color: #3f5800;
+}
+
+.detail {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.stats span {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+.stats b {
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chart {
+  flex: none;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: 56px;
+}
+
+.in-bar {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.out-bar {
+  fill: #1a1c1f;
+}
+
+.base {
+  stroke: var(--dash-border, #d5d9df);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.months {
+  display: flex;
+  justify-content: space-between;
+  color: var(--dash-muted, #555d6a);
+  font-size: 10px;
+}
+
+.txs {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.txs a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 8px;
+  padding: 4px 0;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+  color: inherit;
+  text-decoration: none;
+}
+
+.txs a:hover .amt,
+.txs a:focus-visible .amt {
+  text-decoration: underline;
+}
+
+.amt {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.in .amt {
+  color: #3f5800;
+}
+
+.conf {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.pending .conf {
+  color: #8a5a00;
+  font-weight: 700;
+}
+
+.txs small {
+  color: var(--dash-muted, #555d6a);
+  font-size: 11px;
+}
+
+#more {
+  align-self: center;
+  padding: 3px 12px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+p {
+  margin: 0;
+}
+
+.note {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note.error {
+  color: #b3261e;
+}
+
+@container (max-width: 480px) {
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .wallets {
+    max-height: 84px;
+  }
+
+  .stats,
+  .chart {
+    display: none;
+  }
+}

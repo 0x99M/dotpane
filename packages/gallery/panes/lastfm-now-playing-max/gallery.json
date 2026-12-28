@@ -1,0 +1,22 @@
+{
+  "order": 1103,
+  "plan": "max",
+  "extends": "lastfm-now-playing",
+  "summary": "Top artists and tracks for 7 days or a month, scrobbles per day, and the track playing now.",
+  "tags": ["music", "lastfm", "charts", "fun"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Rank.",
+      "text": "Once an hour the pane asks Last.fm for the user's top 10 artists and tracks for the period, with your API key as a placeholder, and draws them as bars."
+    },
+    {
+      "head": "Count.",
+      "text": "It counts the scrobbles of each day with one small call per day. Finished days are kept in the pane's storage, so only today is asked again."
+    },
+    {
+      "head": "Listen.",
+      "text": "Every 15 minutes it also checks the most recent track, and marks it when Last.fm says it is playing now."
+    }
+  ]
+}

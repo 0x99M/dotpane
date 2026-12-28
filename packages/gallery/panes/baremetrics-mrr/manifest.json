@@ -1,0 +1,20 @@
+{
+  "name": "Baremetrics MRR",
+  "description": "Your monthly recurring revenue from Baremetrics with its change over 30 days and a sparkline, plus active customers, user churn and average revenue per user.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "currency": {
+      "type": "string",
+      "label": "Your Baremetrics reporting currency code",
+      "default": "USD"
+    }
+  },
+  "secrets": {
+    "BAREMETRICS_KEY": {
+      "label": "Baremetrics API key (live, read)",
+      "hosts": ["api.baremetrics.com"],
+      "required": true
+    }
+  },
+  "network": ["api.baremetrics.com"]
+}

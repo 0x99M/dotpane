@@ -1,0 +1,21 @@
+{
+  "order": 210,
+  "plan": "pro",
+  "summary": "A simple to-do list: add items, tick them off, delete them.",
+  "tags": ["tasks", "todo", "personal", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "Type an item and press Enter or Add. New items go to the bottom of the list."
+    },
+    {
+      "head": "Tick.",
+      "text": "Tick the box when it's done; the item is struck through and the count in the corner goes up. The cross deletes it, and Clear done removes every ticked item."
+    },
+    {
+      "head": "Save.",
+      "text": "The list is kept in dash.storage and saved a second after the last change, so it is still there after a reload."
+    }
+  ]
+}

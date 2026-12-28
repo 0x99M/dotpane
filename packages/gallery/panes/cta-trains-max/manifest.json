@@ -1,0 +1,28 @@
+{
+  "name": "CTA 'L' board",
+  "description": "Live 'L' arrivals at up to four CTA stations side by side, with a line filter, the status of every 'L' line and the CTA's active rail alerts, the ones on your lines first. Uses your free CTA Train Tracker API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "stations": {
+      "type": "string[]",
+      "label": "CTA station IDs (up to 4, such as 40380 for Clark/Lake)",
+      "default": ["40380", "41320", "40890"]
+    },
+    "perStation": {
+      "type": "number",
+      "label": "Destinations per station",
+      "default": 4,
+      "min": 1,
+      "max": 10
+    }
+  },
+  "secrets": {
+    "CTA_TRAIN_KEY": {
+      "label": "CTA Train Tracker API key (free at transitchicago.com/developers)",
+      "hosts": ["lapi.transitchicago.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["lapi.transitchicago.com", "www.transitchicago.com"]
+}

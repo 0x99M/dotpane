@@ -1,0 +1,14 @@
+{
+  "name": "Trivia quiz",
+  "description": "Rounds of ten trivia questions from the Open Trivia Database, multiple choice and true or false. Your best round and how many you have got right are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "difficulty": {
+      "type": "select",
+      "label": "Difficulty",
+      "options": ["Any", "Easy", "Medium", "Hard"],
+      "default": "Any"
+    }
+  },
+  "network": ["opentdb.com"]
+}

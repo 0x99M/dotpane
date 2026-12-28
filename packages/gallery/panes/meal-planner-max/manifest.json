@@ -1,0 +1,13 @@
+{
+  "name": "Meal week",
+  "description": "Plan a week of meals from your own recipe library, get the shopping list worked out from the recipes you planned, and repeat last week or a saved week with one click. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "meals": {
+      "type": "string[]",
+      "label": "Meals of the day (up to 4)",
+      "default": ["Breakfast", "Lunch", "Dinner"]
+    }
+  },
+  "network": []
+}

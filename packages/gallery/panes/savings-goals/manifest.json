@@ -1,0 +1,31 @@
+{
+  "name": "Savings goal",
+  "description": "One thing you are saving for, with a target and a date. Log what you put in or take out and see how much is saved and how much to set aside each month to get there in time. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

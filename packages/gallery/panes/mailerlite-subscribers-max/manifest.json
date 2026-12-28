@@ -1,0 +1,21 @@
+{
+  "name": "MailerLite audience",
+  "description": "MailerLite in depth: subscribers who joined each month for a year, your groups with their open and click rates, and your latest campaigns with their results.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Growth", "Groups", "Campaigns"],
+      "default": "Growth"
+    }
+  },
+  "secrets": {
+    "MAILERLITE_KEY": {
+      "label": "MailerLite API token",
+      "hosts": ["connect.mailerlite.com"],
+      "required": true
+    }
+  },
+  "network": ["connect.mailerlite.com"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Paddle subscriptions board",
+  "description": "Paddle subscriptions in depth: MRR and count by plan, past-due customers, what renews in the next 30 days and who churned this month.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "PADDLE_KEY": {
+      "label": "Paddle API key with subscription and customer read access",
+      "hosts": ["api.paddle.com"],
+      "required": true
+    }
+  },
+  "network": ["api.paddle.com"]
+}

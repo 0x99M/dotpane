@@ -1,0 +1,13 @@
+{
+  "name": "Rijksmuseum by maker",
+  "description": "Explore the Rijksmuseum's open collection by maker, kind of work and title words: works on a timeline by year, a detail panel with materials, depicted people and the museum's description, and favourites. No key needed.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "maker": {
+      "type": "string",
+      "label": "Maker, such as Johannes Vermeer or Rembrandt van Rijn",
+      "default": "Johannes Vermeer"
+    }
+  },
+  "network": ["data.rijksmuseum.nl"]
+}

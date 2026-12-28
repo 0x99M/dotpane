@@ -1,0 +1,507 @@
+{
+  "responses": [
+    {
+      "match": ["gitlab.com/api/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "project": {
+            "webUrl": "https://gitlab.com/gitlab-org/cli",
+            "pipelines": {
+              "nodes": [
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3071596016",
+                  "iid": "17766",
+                  "status": "RUNNING",
+                  "ref": "refs/merge-requests/4399/merge",
+                  "sha": "d8d1e57e25ebb64693232614d7e90f0462ca0a19",
+                  "duration": null,
+                  "createdAt": "__AGO_4m__",
+                  "finishedAt": null,
+                  "source": "schedule",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3071562079",
+                  "iid": "17765",
+                  "status": "FAILED",
+                  "ref": "main",
+                  "sha": "d8d1e57e25ebb64693232614d7e90f0462ca0a19",
+                  "duration": 963,
+                  "createdAt": "__AGO_35m__",
+                  "finishedAt": "2026-11-16T01:16:03Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3071435095",
+                  "iid": "17755",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "f35e58c39aacb9db11145ea66c5f66a51bc43b03",
+                  "duration": 980,
+                  "createdAt": "__AGO_2h__",
+                  "finishedAt": "2026-11-16T00:07:37Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3071307590",
+                  "iid": "17748",
+                  "status": "CANCELED",
+                  "ref": "refs/merge-requests/4390/merge",
+                  "sha": "f582917c18d7854366adbe4f18a70ef8364631c0",
+                  "duration": 908,
+                  "createdAt": "__AGO_5h__",
+                  "finishedAt": "2026-11-15T22:46:19Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3070189314",
+                  "iid": "17726",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 49,
+                  "createdAt": "__AGO_1d__",
+                  "finishedAt": "2026-11-15T09:55:00Z",
+                  "source": "security_orchestration_policy",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3069434957",
+                  "iid": "17725",
+                  "status": "SUCCESS",
+                  "ref": "v1.80.0",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 921,
+                  "createdAt": "__AGO_2d__",
+                  "finishedAt": "2026-11-15T01:28:30Z",
+                  "source": "schedule",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3068614018",
+                  "iid": "17724",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 349,
+                  "createdAt": "__AGO_18h__",
+                  "finishedAt": "2026-11-14T16:44:55Z",
+                  "source": "security_orchestration_policy",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3067222784",
+                  "iid": "17720",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 906,
+                  "createdAt": "__AGO_21h__",
+                  "finishedAt": "2026-11-14T01:28:24Z",
+                  "source": "schedule",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3065906695",
+                  "iid": "17705",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "71d2f9135352311e8914c04d6ee9707cf56afc8f",
+                  "duration": 533,
+                  "createdAt": "__AGO_24h__",
+                  "finishedAt": "2026-11-13T18:11:20Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3065370854",
+                  "iid": "17699",
+                  "status": "FAILED",
+                  "ref": "main",
+                  "sha": "6fc7cd48ecea8f4d3d4e8019b4876bd235593ef5",
+                  "duration": 900,
+                  "createdAt": "__AGO_27h__",
+                  "finishedAt": "2026-11-13T15:52:43Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3065040550",
+                  "iid": "17693",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "e41ea34c941cf5df34b22e0005e1eba406eb795f",
+                  "duration": 991,
+                  "createdAt": "__AGO_30h__",
+                  "finishedAt": "2026-11-13T14:40:31Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3063685362",
+                  "iid": "17673",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "59e9ed304fe7601e642132002026b98708e58a42",
+                  "duration": 842,
+                  "createdAt": "__AGO_33h__",
+                  "finishedAt": "2026-11-13T09:01:21Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3063401593",
+                  "iid": "17658",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "3653cc69c381bdfc412b96caef87be607adc15b9",
+                  "duration": 711,
+                  "createdAt": "__AGO_36h__",
+                  "finishedAt": "2026-11-13T07:32:06Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062576483",
+                  "iid": "17619",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "c6e96df6d7fa991ae856efa5d39a8b8e9669177d",
+                  "duration": 599,
+                  "createdAt": "__AGO_39h__",
+                  "finishedAt": "2026-11-13T02:00:26Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062482681",
+                  "iid": "17615",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "cbeda81469faa7bcb77427e602a6a66d4baf8b5f",
+                  "duration": 516,
+                  "createdAt": "__AGO_42h__",
+                  "finishedAt": "2026-11-13T01:21:40Z",
+                  "source": "schedule",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062148654",
+                  "iid": "17594",
+                  "status": "FAILED",
+                  "ref": "main",
+                  "sha": "cbeda81469faa7bcb77427e602a6a66d4baf8b5f",
+                  "duration": 936,
+                  "createdAt": "__AGO_45h__",
+                  "finishedAt": "2026-11-12T23:27:57Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062090412",
+                  "iid": "17592",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "5269e85d0feb44665840b342ba100bddd6a9ee1f",
+                  "duration": 911,
+                  "createdAt": "__AGO_48h__",
+                  "finishedAt": "2026-11-12T23:10:06Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062089898",
+                  "iid": "17591",
+                  "status": "CANCELED",
+                  "ref": "main",
+                  "sha": "85f759e80c5edae6af3d75371116012ea4daf25b",
+                  "duration": 86,
+                  "createdAt": "__AGO_51h__",
+                  "finishedAt": "2026-11-12T22:56:09Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3062001111",
+                  "iid": "17574",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "98ef6d7ce5e2d60d0199bd7c2c45b6cdfc3142f0",
+                  "duration": 950,
+                  "createdAt": "__AGO_54h__",
+                  "finishedAt": "2026-11-12T22:40:04Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3061716742",
+                  "iid": "17564",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "ee1f8c5b6222bd2c863f89b53388f08f866b5ded",
+                  "duration": 897,
+                  "createdAt": "__AGO_57h__",
+                  "finishedAt": "2026-11-12T21:17:02Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3061686552",
+                  "iid": "17563",
+                  "status": "CANCELED",
+                  "ref": "main",
+                  "sha": "c8ffca168b256448b09c94da13ecd1dc82995ece",
+                  "duration": 557,
+                  "createdAt": "__AGO_60h__",
+                  "finishedAt": "2026-11-12T21:02:23Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3061054003",
+                  "iid": "17544",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "746af8ee299caf23d6bf005f38abfa4de826c693",
+                  "duration": 1137,
+                  "createdAt": "__AGO_63h__",
+                  "finishedAt": "2026-11-12T18:27:27Z",
+                  "source": "push",
+                  "user": {
+                    "username": "example-dev"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3060529888",
+                  "iid": "17528",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "50c1fd43df30bbacd34d6ebaaea8b37c19cd91cc",
+                  "duration": 1125,
+                  "createdAt": "__AGO_66h__",
+                  "finishedAt": "2026-11-12T16:38:03Z",
+                  "source": "push",
+                  "user": {
+                    "username": "a.lee"
+                  }
+                },
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3058425770",
+                  "iid": "17506",
+                  "status": "SUCCESS",
+                  "ref": "main",
+                  "sha": "941271f5482bb3edc72de73929c751f62d1b715f",
+                  "duration": 951,
+                  "createdAt": "__AGO_69h__",
+                  "finishedAt": "2026-11-12T09:14:10Z",
+                  "source": "push",
+                  "user": {
+                    "username": "m.ortiz"
+                  }
+                }
+              ]
+            },
+            "latest": {
+              "nodes": [
+                {
+                  "id": "gid://gitlab/Ci::Pipeline/3071596016",
+                  "iid": "17766",
+                  "stages": {
+                    "nodes": [
+                      {
+                        "name": "application-security-testing",
+                        "status": "success",
+                        "jobs": {
+                          "nodes": [
+                            {
+                              "name": "dependency-scanning-profile-0",
+                              "status": "SUCCESS",
+                              "duration": 16
+                            },
+                            {
+                              "name": "gitlab-advanced-sast",
+                              "status": "SUCCESS",
+                              "duration": 197
+                            },
+                            {
+                              "name": "govulncheck",
+                              "status": "SUCCESS",
+                              "duration": 54
+                            },
+                            {
+                              "name": "secret_detection",
+                              "status": "SUCCESS",
+                              "duration": 13
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "checks",
+                        "status": "success",
+                        "jobs": {
+                          "nodes": [
+                            {
+                              "name": "check_args",
+                              "status": "SUCCESS",
+                              "duration": 10
+                            },
+                            {
+                              "name": "check_embed",
+                              "status": "SUCCESS",
+                              "duration": 10
+                            },
+                            {
+                              "name": "check_go_generated_code",
+                              "status": "SUCCESS",
+                              "duration": 64
+                            },
+                            {
+                              "name": "check_go_version",
+                              "status": "SUCCESS",
+                              "duration": 9
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "test",
+                        "status": "running",
+                        "jobs": {
+                          "nodes": [
+                            {
+                              "name": "lint",
+                              "status": "SUCCESS",
+                              "duration": 346
+                            },
+                            {
+                              "name": "lint:comments",
+                              "status": "SUCCESS",
+                              "duration": 29
+                            },
+                            {
+                              "name": "tests:coverage",
+                              "status": "SUCCESS",
+                              "duration": 48
+                            },
+                            {
+                              "name": "tests:integration",
+                              "status": "SUCCESS",
+                              "duration": 196
+                            },
+                            {
+                              "name": "tests:unit",
+                              "status": "RUNNING",
+                              "duration": null
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "build",
+                        "status": "created",
+                        "jobs": {
+                          "nodes": [
+                            {
+                              "name": "build_test",
+                              "status": "CREATED",
+                              "duration": null
+                            },
+                            {
+                              "name": "build_windows: [amd64]",
+                              "status": "CREATED",
+                              "duration": null
+                            },
+                            {
+                              "name": "build_windows: [arm64]",
+                              "status": "CREATED",
+                              "duration": null
+                            },
+                            {
+                              "name": "snapcraft_build_edge",
+                              "status": "CREATED",
+                              "duration": null
+                            },
+                            {
+                              "name": "windows_installer: [amd64, x86_64]",
+                              "status": "CREATED",
+                              "duration": null
+                            },
+                            {
+                              "name": "windows_installer: [arm64, arm64]",
+                              "status": "CREATED",
+                              "duration": null
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "release",
+                        "status": "created",
+                        "jobs": {
+                          "nodes": [
+                            {
+                              "name": "snapcraft_release_edge",
+                              "status": "CREATED",
+                              "duration": null
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

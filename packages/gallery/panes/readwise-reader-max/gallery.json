@@ -1,0 +1,22 @@
+{
+  "order": 1513,
+  "plan": "max",
+  "extends": "readwise-reader",
+  "summary": "Triage Readwise Reader from a pane: Inbox, Later and Shortlist, filtered by type, one click to move.",
+  "tags": ["readwise", "reader", "reading", "read-later", "productivity", "triage"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane reads up to 50 documents each from your Inbox, Later and Shortlist with your Readwise token: three calls."
+    },
+    {
+      "head": "Filter.",
+      "text": "Pick a type (articles, emails, feed items, PDFs, books, tweets, videos) and the counts and lists show only that type. A bar shows the mix of types."
+    },
+    {
+      "head": "Move.",
+      "text": "Each document has buttons to send it to Later, back to the Inbox or to the Archive. The pane updates at once, without reading the lists again."
+    }
+  ]
+}

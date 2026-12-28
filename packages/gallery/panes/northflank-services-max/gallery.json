@@ -1,0 +1,22 @@
+{
+  "order": 3409,
+  "plan": "max",
+  "extends": "northflank-services",
+  "summary": "Northflank build history per service with build times, plus Build and Restart buttons.",
+  "tags": ["northflank", "builds", "deploys", "hosting", "devops", "cloud", "charts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the services of your project and the last 20 builds of the service you pick. Other services load when you click them."
+    },
+    {
+      "head": "Chart.",
+      "text": "Bars show how long each finished build took, oldest on the left; failed ones are red and the latest is lime. The list gives commit message, branch, commit and time."
+    },
+    {
+      "head": "Act.",
+      "text": "Start a build of the latest branch, or restart a running service. Both buttons ask for a second click first."
+    }
+  ]
+}

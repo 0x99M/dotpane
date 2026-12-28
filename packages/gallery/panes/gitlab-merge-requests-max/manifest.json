@@ -1,0 +1,21 @@
+{
+  "name": "Merge queue",
+  "description": "Open merge requests across up to five GitLab.com projects in one list, with approvals, the head pipeline, the merge status and conflicts, and quick filters for what needs approval, what failed and what is ready to merge.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "projects": {
+      "type": "string[]",
+      "label": "Projects (group/project, up to 5)",
+      "default": ["gitlab-org/cli", "gitlab-org/gitlab-runner"]
+    },
+    "hideDrafts": { "type": "boolean", "label": "Hide drafts", "default": false }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the read_api scope",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

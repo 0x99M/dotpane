@@ -1,0 +1,28 @@
+{
+  "name": "Sweden stops board",
+  "description": "Real-time departures from up to three Swedish public transport stops side by side, with a filter for trains, metro, trams, buses and ferries, platform changes, and the deviations that affect your stops and lines. Uses your free Trafiklab Realtime API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "stops": {
+      "type": "string[]",
+      "label": "Stop names or Trafiklab area IDs (up to 3)",
+      "default": ["740000001", "Slussen", "Göteborg Centralstation"]
+    },
+    "perStop": {
+      "type": "number",
+      "label": "Departures per stop",
+      "default": 8,
+      "min": 3,
+      "max": 15
+    }
+  },
+  "secrets": {
+    "TRAFIKLAB_KEY": {
+      "label": "Trafiklab Realtime API key (free at developer.trafiklab.se)",
+      "hosts": ["realtime-api.trafiklab.se"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["realtime-api.trafiklab.se"]
+}

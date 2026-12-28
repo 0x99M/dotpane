@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blog post page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+.sp-body h2{margin:28px 0 0;font-size:28px;font-weight:800;letter-spacing:-0.03em;line-height:1.15}
+.sp-body p{margin:0}
+.sp-body code{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.88em;padding:2px 6px;border-radius:6px;background:#e3e6ea}
+.sp-body pre code{padding:0;background:none;font-size:inherit}
+@container (max-width: 980px){
+.sp-rail{display:none!important}
+}
+@container (max-width: 560px){
+.st{padding:0 16px!important;gap:48px!important}
+.sp-body{font-size:17px!important}
+.sp-table th,.sp-table td{padding:12px 12px!important;font-size:14px!important}
+}
+</style>
+</helmet>
+<div style="position: relative; container-type: inline-size; overflow: hidden; min-height: 100vh; background: #eceef1; color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 16px; font-weight: 500; line-height: 1.5">
+
+<div class="st" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<dc-import name="SiteNav" current="blog" hint-size="100%,88px"></dc-import>
+
+<div style="display: flex; align-items: flex-start; justify-content: center; gap: 56px">
+<main style="flex: 0 1 720px; min-width: 0">
+<article style="display: flex; flex-direction: column; gap: 28px">
+<header style="display: flex; flex-direction: column; gap: 14px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5b6270"><a href="SiteBlog.dc.html" style="color: #5b6270">Blog</a> <span aria-hidden="true">/</span> Guides</nav>
+<h1 style="margin: 0; font-size: clamp(34px, 5cqi, 56px); font-weight: 800; letter-spacing: -0.045em; line-height: 1.04; text-wrap: balance">How to hide an API key in frontend JavaScript</h1>
+<p style="margin: 0; font-size: 14.5px; color: #5b6270">Published <time datetime="2027-01-12">12 January 2027</time> · 7 min read</p>
+</header>
+
+<div class="sp-body" style="display: flex; flex-direction: column; gap: 18px; font-size: 18px; line-height: 1.65; color: #24272c">
+<p style="font-size: 21px; line-height: 1.5; font-weight: 600; color: #1a1c1f">You can’t. Anything your JavaScript can read, every visitor can read too. The fix is to keep the key on a server and have the browser ask that server to make the call.</p>
+<p>This guide explains why the usual tricks do not work, then compares the three ways to keep a key on a server, with what each one costs you.</p>
+
+<h2 id="why">Why the key is always visible</h2>
+<p>The browser has to send the key to the API. To send it, it has to have it. Anyone can open the Network tab in their browser’s developer tools, click the request and read the <code>Authorization</code> header.</p>
+<p>That is why these do not help:</p>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px">
+<li><strong>Environment variables in a frontend build.</strong> A bundler copies the value into the JavaScript file it ships. It is in the file, in plain text.</li>
+<li><strong>Obfuscating or encoding the key.</strong> The request still carries the real key, so the Network tab still shows it.</li>
+<li><strong>Splitting the key across files.</strong> Same request, same header.</li>
+</ul>
+
+<h2 id="options">What works: keep the key on a server</h2>
+<p>The browser calls a server you control. The server adds the key and calls the API. The browser only ever sees the answer.</p>
+<div style="border-radius: 22px; background: #ffffff; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04); overflow-x: auto">
+<table class="sp-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 15.5px; line-height: 1.45">
+<thead><tr><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Option</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">Good for</th><th scope="col" style="padding: 14px 20px; font-size: 13px; color: #5b6270">What it costs you</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-weight: 700">A route in your own backend</th><td style="padding: 14px 20px">An app that already has a server.</td><td style="padding: 14px 20px">Nothing new to run. You write and secure the route.</td></tr>
+<tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-weight: 700">A serverless function</th><td style="padding: 14px 20px">A static site with one or two API calls.</td><td style="padding: 14px 20px">A second deploy target, and you must stop strangers calling it.</td></tr>
+<tr style="border-top: 1px solid #eceef1; vertical-align: top"><th scope="row" style="padding: 14px 20px; font-weight: 700">A hosted tool that holds the key</th><td style="padding: 14px 20px">Private dashboards and internal pages.</td><td style="padding: 14px 20px">You trust a third party with the key. Not for public sites.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="function">A serverless function, in full</h2>
+<p>This one forwards a single, fixed request. It does not accept a URL from the browser, which is what stops it being used to call anything else.</p>
+<pre style="margin: 0; padding: 18px 22px; border-radius: 20px; background: #1a1c1f; color: #e8eaed; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13.5px; line-height: 22px; overflow-x: auto"><code>{{code}}</code></pre>
+
+<h2 id="restrict">Restrict the key anyway</h2>
+<p>A key on a server can still leak, through a log line or a commit. Give it the least it needs: read-only scopes, one project, a spending cap, and an allowed IP range if the provider offers one. Rotate it when someone leaves.</p>
+
+<aside aria-label="Where Dotpane fits" style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px; padding: 26px 28px; border-radius: 28px; background: #c9f24d; font-size: 16.5px; line-height: 1.55">
+<h2 id="dotpane" style="margin: 0; font-size: 22px">Where Dotpane fits</h2>
+<p>Dotpane is the third option, for one case: your own dashboard. You store the key as a secret, list the hosts it may go to, and your panes call the API through Dotpane with a placeholder.</p>
+<p>It is not a way to hide a key on a public website. Only you, signed in, can run your panes.</p>
+<a href="SiteSecurity.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700">How Dotpane handles secrets</a>
+</aside>
+</div>
+
+<section aria-label="Keep reading" style="display: flex; flex-direction: column; gap: 12px; padding-top: 12px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Keep reading</h2>
+<sc-for list="{{related}}" as="r" hint-placeholder-count="3"><a href="SitePost.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; border-radius: 22px; background: #ffffff; color: #1a1c1f; text-decoration: none; box-shadow: 0 6px 20px rgba(20, 24, 32, 0.04)"><span style="font-size: 17px; font-weight: 700">{{r.title}}</span><span style="font-size: 14.5px; color: #3d434d">{{r.text}}</span></a></sc-for>
+</section>
+</article>
+</main>
+
+<nav class="sp-rail" aria-label="In this guide" style="flex: 0 0 200px; position: sticky; top: 20px; display: flex; flex-direction: column; padding-top: 6px; font-size: 14px">
+<div style="padding-bottom: 6px; font-size: 12.5px; font-weight: 700; color: #5b6270">In this guide</div>
+<a href="#why" style="display: flex; align-items: center; min-height: 38px; color: #1a1c1f; text-decoration: none">Why the key is always visible</a>
+<a href="#options" style="display: flex; align-items: center; min-height: 38px; color: #1a1c1f; text-decoration: none">What works</a>
+<a href="#function" style="display: flex; align-items: center; min-height: 38px; color: #1a1c1f; text-decoration: none">A serverless function</a>
+<a href="#restrict" style="display: flex; align-items: center; min-height: 38px; color: #1a1c1f; text-decoration: none">Restrict the key anyway</a>
+<a href="#dotpane" style="display: flex; align-items: center; min-height: 38px; color: #1a1c1f; text-decoration: none">Where Dotpane fits</a>
+</nav>
+</div>
+
+<dc-import name="SiteFooter" hint-size="100%,340px"></dc-import>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      code: [
+        '// api/weather.js',
+        'export default async function handler(request) {',
+        "  const city = new URL(request.url).searchParams.get('city') ?? 'Lisbon';",
+        '',
+        '  const upstream = await fetch(',
+        "    'https://api.example.com/v1/weather?city=' + encodeURIComponent(city),",
+        "    { headers: { authorization: 'Bearer ' + process.env.WEATHER_API_KEY } }",
+        '  );',
+        '',
+        '  return new Response(await upstream.text(), {',
+        '    status: upstream.status,',
+        "    headers: { 'content-type': 'application/json' },",
+        '  });',
+        '}',
+      ].join('\n'),
+      related: [
+        ['CORS error on fetch: what causes it and the ways around it', 'Why the browser blocks the call, and which fix fits which case.'],
+        ['Where to run the dashboard an AI wrote for you', 'You have an HTML file and an API key. Four places to put them.'],
+        ['SSRF protection for a fetch endpoint', 'What to check before your server fetches a URL for someone.'],
+      ].map((r) => ({ title: r[0], text: r[1] })),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "responses": [
+    {
+      "match": ["crates.io/api/v1/crates/serde?include=default_version,downloads"],
+      "json": {
+        "crate": {
+          "id": "serde",
+          "name": "serde",
+          "updated_at": "2026-07-18T23:05:13.266456Z",
+          "created_at": "2014-12-05T20:20:39.487502Z",
+          "downloads": 1726431803,
+          "recent_downloads": 439060622,
+          "default_version": "1.0.229",
+          "num_versions": 316,
+          "yanked": false,
+          "max_version": "0.0.0",
+          "newest_version": "0.0.0",
+          "max_stable_version": null,
+          "description": "A generic serialization/deserialization framework",
+          "homepage": "https://serde.rs",
+          "documentation": "https://docs.rs/serde",
+          "repository": "https://github.com/serde-rs/serde"
+        },
+        "versions": [
+          {
+            "id": 2817185,
+            "crate": "serde",
+            "num": "1.0.229",
+            "created_at": "2026-07-18T23:05:13.266456Z",
+            "updated_at": "2026-07-18T23:05:13.266456Z",
+            "downloads": 261559255,
+            "yanked": false,
+            "license": "MIT OR Apache-2.0",
+            "crate_size": 83669,
+            "rust_version": "1.56",
+            "edition": "2021"
+          }
+        ],
+        "keywords": null,
+        "categories": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<div class="pane">
+  <nav class="side" aria-label="Lists">
+    <ul id="lists"></ul>
+    <form id="new-list" class="add">
+      <label class="hide" for="list-name">New list</label>
+      <input id="list-name" maxlength="40" autocomplete="off" placeholder="New list" />
+      <button type="submit" aria-label="Add list">+</button>
+    </form>
+  </nav>
+  <section class="main">
+    <header>
+      <h2 id="name" data-dash-private>List</h2>
+      <span id="score"></span>
+      <div class="tabs" role="group" aria-label="Show">
+        <button id="tab-open" type="button" aria-pressed="true">List</button>
+        <button id="tab-history" type="button" aria-pressed="false">History</button>
+      </div>
+    </header>
+    <div id="open-view" class="view">
+      <form id="form" class="add">
+        <label class="hide" for="text">New item</label>
+        <input id="text" maxlength="120" autocomplete="off" placeholder="Add an item" />
+        <label class="hide" for="due">Due date (optional)</label>
+        <input id="due" type="date" />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="items" class="items"></ul>
+      <p id="empty" class="empty" hidden>Nothing on this list.</p>
+      <div class="foot">
+        <button id="clear" type="button">Move done to history</button>
+        <button id="drop" type="button">Delete list</button>
+      </div>
+    </div>
+    <div id="history-view" class="view" hidden>
+      <p id="history-sum" class="sum"></p>
+      <ol id="history" class="history"></ol>
+    </div>
+  </section>
+</div>

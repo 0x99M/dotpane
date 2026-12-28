@@ -1,0 +1,24 @@
+{
+  "order": 1,
+  "summary": "Recent deploys, sorted by any column.",
+  "tags": ["github", "devops", "ci"],
+  "refresh": "Every minute",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every minute the pane asks GitHub’s REST API for the last ten runs of the workflow in its props, with the token as a placeholder."
+    },
+    {
+      "head": "Shape.",
+      "text": "It turns each run into a branch, a status, how long it took and when it started."
+    },
+    {
+      "head": "Sort.",
+      "text": "Each column heading is a button: choosing it sorts the rows by that column, and choosing it again reverses the order."
+    },
+    {
+      "head": "Mark.",
+      "text": "The sorted heading gets an aria-sort attribute, and the CSS draws its arrow from that attribute."
+    }
+  ]
+}

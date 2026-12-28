@@ -1,0 +1,21 @@
+{
+  "name": "YouTube channel",
+  "description": "Subscribers, total views and video count of a YouTube channel.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "channel": {
+      "type": "string",
+      "label": "Channel handle (@name) or channel ID (UC…)",
+      "default": "@YouTube"
+    }
+  },
+  "secrets": {
+    "YOUTUBE_API_KEY": {
+      "label": "YouTube Data API v3 key",
+      "hosts": ["www.googleapis.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["www.googleapis.com"]
+}

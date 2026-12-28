@@ -1,0 +1,20 @@
+{
+  "order": 616,
+  "summary": "Your next Calendly meetings with time, invitee and place.",
+  "tags": ["calendly", "calendar", "meetings", "scheduling"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Who.",
+      "text": "On its first run the pane asks Calendly who owns your personal access token and keeps that user's address in its storage."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it asks for your next active events, soonest first, with the token as a placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Invitees.",
+      "text": "For each new event it reads the invitee's name once and remembers it, so later refreshes cost one call."
+    }
+  ]
+}

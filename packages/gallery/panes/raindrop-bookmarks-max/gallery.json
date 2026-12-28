@@ -1,0 +1,22 @@
+{
+  "order": 1511,
+  "plan": "max",
+  "extends": "raindrop-bookmarks",
+  "summary": "Search your Raindrop.io bookmarks, filter by tag, switch collections and save new links.",
+  "tags": ["raindrop", "bookmarks", "reading", "productivity", "search", "tags"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Browse.",
+      "text": "Pick any collection from the menu. Every 5 minutes the pane reads its newest 50 bookmarks; the collection list and the tags are read once an hour."
+    },
+    {
+      "head": "Search.",
+      "text": "Type words, or click one of your most used tags, and the pane asks Raindrop.io's own search, best matches first. Click the tag again to clear it."
+    },
+    {
+      "head": "Save.",
+      "text": "Paste an address, add tags and press Save: the bookmark goes into the collection you are viewing and Raindrop.io fills in its title."
+    }
+  ]
+}

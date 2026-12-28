@@ -1,0 +1,21 @@
+{
+  "name": "Movie night",
+  "description": "Upcoming movies, what is trending today or this week in movies and TV, and your own watchlist, from The Movie Database (TMDB).",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "region": {
+      "type": "string",
+      "label": "Country code for release dates, such as US or GB",
+      "default": "US"
+    },
+    "language": { "type": "string", "label": "Language, such as en-US", "default": "en-US" }
+  },
+  "secrets": {
+    "TMDB_READ_TOKEN": {
+      "label": "TMDB API read access token",
+      "hosts": ["api.themoviedb.org"],
+      "required": true
+    }
+  },
+  "network": ["api.themoviedb.org"]
+}

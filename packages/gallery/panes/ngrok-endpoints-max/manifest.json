@@ -1,0 +1,13 @@
+{
+  "name": "ngrok agents",
+  "description": "Your online ngrok agents with version, OS, IP and the endpoints each one serves, all online endpoints, and your reserved domains with certificate renewal, with buttons to restart or stop an agent.",
+  "size": { "default": [6, 5], "min": [4, 3] },
+  "secrets": {
+    "NGROK_API_KEY": {
+      "label": "ngrok API key",
+      "hosts": ["api.ngrok.com"],
+      "required": true
+    }
+  },
+  "network": ["api.ngrok.com"]
+}

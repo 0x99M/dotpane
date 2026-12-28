@@ -1,0 +1,26 @@
+{
+  "order": 1015,
+  "plan": "max",
+  "extends": "public-holidays",
+  "summary": "A year of public holidays for two countries side by side, long weekends with bridge days, and a calendar.",
+  "tags": ["holidays", "calendar", "dates", "travel", "planning"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks the free Nager.Date API for the year's public holidays and long weekends of both countries in its settings."
+    },
+    {
+      "head": "Compare.",
+      "text": "The Year view lists both countries side by side; days off in both are tinted. Past days fade, and the arrows step through the years."
+    },
+    {
+      "head": "Plan.",
+      "text": "Long weekends show how many days in a row you get, and which bridge days to take off to make one."
+    },
+    {
+      "head": "See it.",
+      "text": "The Calendar view draws all twelve months, with each country's holidays in its own colour. The view you pick is kept in pane storage."
+    }
+  ]
+}

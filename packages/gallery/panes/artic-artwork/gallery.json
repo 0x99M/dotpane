@@ -1,0 +1,21 @@
+{
+  "order": 4710,
+  "plan": "pro",
+  "summary": "A public-domain work from the Art Institute of Chicago each day, with its main colour.",
+  "tags": ["art", "museum", "chicago", "culture", "daily"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Once a day the pane asks the Art Institute of Chicago's keyless API for 10 public-domain works of the kind in its settings, at a place in the results picked by the date."
+    },
+    {
+      "head": "Keep.",
+      "text": "It shows the first one with an image and keeps the pick in the pane's storage until tomorrow, so the hourly check rarely calls out."
+    },
+    {
+      "head": "Show.",
+      "text": "The picture with its title, artist, date, medium and the museum's main-colour dot, a note when it is on view, and a link to its page at artic.edu."
+    }
+  ]
+}

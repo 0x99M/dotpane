@@ -1,0 +1,196 @@
+{
+  "responses": [
+    {
+      "match": ["api.typeform.com/forms?page_size=50"],
+      "json": {
+        "total_items": 2,
+        "page_count": 1,
+        "items": [
+          {
+            "id": "u6nXL7",
+            "title": "Customer feedback survey",
+            "last_updated_at": "2026-10-02T09:12:44.000Z",
+            "created_at": "2026-03-14T11:02:31.000Z",
+            "settings": { "is_public": true },
+            "self": { "href": "https://api.typeform.com/forms/u6nXL7" },
+            "theme": { "href": "https://api.typeform.com/themes/qHWOQ7" },
+            "_links": {
+              "display": "https://example.typeform.com/to/u6nXL7",
+              "responses": "https://api.typeform.com/forms/u6nXL7/responses"
+            }
+          },
+          {
+            "id": "Kq3ZtB",
+            "title": "Event sign-up",
+            "last_updated_at": "2026-08-20T15:40:02.000Z",
+            "created_at": "2026-08-01T08:00:00.000Z",
+            "settings": { "is_public": true },
+            "self": { "href": "https://api.typeform.com/forms/Kq3ZtB" },
+            "theme": { "href": "https://api.typeform.com/themes/qHWOQ7" },
+            "_links": {
+              "display": "https://example.typeform.com/to/Kq3ZtB",
+              "responses": "https://api.typeform.com/forms/Kq3ZtB/responses"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.typeform.com/forms/u6nXL7/responses"],
+      "json": {
+        "total_items": 3,
+        "page_count": 1,
+        "items": [
+          {
+            "landing_id": "21085286190ffad1248d17c4135ee56f",
+            "token": "sample-response-1",
+            "response_id": "21085286190ffad1248d17c4135ee56f",
+            "landed_at": "__AGO_40m__",
+            "submitted_at": "__AGO_37m__",
+            "metadata": { "platform": "other", "browser": "default" },
+            "answers": [
+              {
+                "field": { "id": "JwWggjAKtOkA", "ref": "name_ref", "type": "short_text" },
+                "type": "text",
+                "text": "Lian"
+              },
+              {
+                "field": { "id": "ceIXxpbP3t2q", "ref": "source_ref", "type": "multiple_choice" },
+                "type": "choice",
+                "choice": { "label": "A friend told me" }
+              },
+              {
+                "field": { "id": "k6TP9oLGgHjl", "ref": "score_ref", "type": "opinion_scale" },
+                "type": "number",
+                "number": 9
+              },
+              {
+                "field": { "id": "RUqkXSeXBXSd", "ref": "again_ref", "type": "yes_no" },
+                "type": "boolean",
+                "boolean": true
+              }
+            ],
+            "hidden": {},
+            "calculated": { "score": 0 }
+          },
+          {
+            "landing_id": "610fc266478b41e4927945e20fe54ad2",
+            "token": "sample-response-2",
+            "response_id": "610fc266478b41e4927945e20fe54ad2",
+            "landed_at": "__AGO_2d__",
+            "submitted_at": "__AGO_2d__",
+            "metadata": { "platform": "mobile", "browser": "touch" },
+            "answers": [
+              {
+                "field": { "id": "JwWggjAKtOkA", "ref": "name_ref", "type": "short_text" },
+                "type": "text",
+                "text": "Sam"
+              },
+              {
+                "field": { "id": "ceIXxpbP3t2q", "ref": "source_ref", "type": "multiple_choice" },
+                "type": "choice",
+                "choice": { "label": "Search engine" }
+              },
+              {
+                "field": { "id": "k6TP9oLGgHjl", "ref": "score_ref", "type": "opinion_scale" },
+                "type": "number",
+                "number": 7
+              }
+            ],
+            "hidden": {},
+            "calculated": { "score": 0 }
+          },
+          {
+            "landing_id": "9a1b2c3d4e5f60718293a4b5c6d7e8f9",
+            "token": "sample-response-3",
+            "response_id": "9a1b2c3d4e5f60718293a4b5c6d7e8f9",
+            "landed_at": "__AGO_9d__",
+            "submitted_at": "__AGO_9d__",
+            "metadata": { "platform": "other", "browser": "default" },
+            "answers": [
+              {
+                "field": { "id": "ceIXxpbP3t2q", "ref": "source_ref", "type": "multiple_choice" },
+                "type": "choice",
+                "choice": { "label": "A friend told me" }
+              },
+              {
+                "field": { "id": "RUqkXSeXBXSd", "ref": "again_ref", "type": "yes_no" },
+                "type": "boolean",
+                "boolean": false
+              }
+            ],
+            "hidden": {},
+            "calculated": { "score": 0 }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.typeform.com/forms/u6nXL7"],
+      "json": {
+        "id": "u6nXL7",
+        "type": "form",
+        "title": "Customer feedback survey",
+        "workspace": { "href": "https://api.typeform.com/workspaces/Aw33bz" },
+        "theme": { "href": "https://api.typeform.com/themes/qHWOQ7" },
+        "settings": {
+          "language": "en",
+          "progress_bar": "proportion",
+          "show_progress_bar": true,
+          "is_public": true
+        },
+        "fields": [
+          {
+            "id": "JwWggjAKtOkA",
+            "title": "What's your name?",
+            "ref": "name_ref",
+            "type": "short_text",
+            "validations": { "required": false }
+          },
+          {
+            "id": "Vh3pZbXcM2kQ",
+            "title": "About you",
+            "ref": "about_group",
+            "type": "group",
+            "properties": {
+              "show_button": true,
+              "fields": [
+                {
+                  "id": "ceIXxpbP3t2q",
+                  "title": "How did you hear about us?",
+                  "ref": "source_ref",
+                  "type": "multiple_choice",
+                  "properties": {
+                    "randomize": false,
+                    "allow_multiple_selection": false,
+                    "allow_other_choice": false,
+                    "vertical_alignment": true,
+                    "choices": [
+                      { "id": "nRsGGbhGbZvW", "ref": "friend", "label": "A friend told me" },
+                      { "id": "Bh8uT4gD7aRt", "ref": "search", "label": "Search engine" }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "k6TP9oLGgHjl",
+            "title": "How likely are you to recommend us?",
+            "ref": "score_ref",
+            "type": "opinion_scale",
+            "properties": { "steps": 11, "start_at_one": false }
+          },
+          {
+            "id": "RUqkXSeXBXSd",
+            "title": "Would you come back?",
+            "ref": "again_ref",
+            "type": "yes_no",
+            "properties": {}
+          }
+        ],
+        "_links": { "display": "https://example.typeform.com/to/u6nXL7" }
+      }
+    }
+  ]
+}

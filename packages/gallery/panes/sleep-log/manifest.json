@@ -1,0 +1,14 @@
+{
+  "name": "Sleep log",
+  "description": "Enter when you went to bed and woke up, and see how long you slept last night against your target. Kept in pane storage.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "targetHours": {
+      "type": "number",
+      "label": "Hours of sleep you aim for",
+      "default": 8,
+      "min": 4,
+      "max": 12
+    }
+  }
+}

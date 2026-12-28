@@ -1,0 +1,225 @@
+{
+  "responses": [
+    {
+      "match": ["api.turso.tech/v1/organizations/acme/databases"],
+      "json": {
+        "databases": [
+          {
+            "Name": "shop",
+            "DbId": "0eb771dd-6906-11ee-8553-eaa7715aea01",
+            "Hostname": "shop-acme.aws-eu-west-1.turso.io",
+            "block_reads": false,
+            "block_writes": false,
+            "regions": ["aws-eu-west-1"],
+            "primaryRegion": "aws-eu-west-1",
+            "group": "default",
+            "delete_protection": true,
+            "parent": null
+          },
+          {
+            "Name": "analytics",
+            "DbId": "0eb771dd-6906-11ee-8553-eaa7715aea02",
+            "Hostname": "analytics-acme.aws-eu-west-1.turso.io",
+            "block_reads": false,
+            "block_writes": false,
+            "regions": ["aws-eu-west-1"],
+            "primaryRegion": "aws-eu-west-1",
+            "group": "default",
+            "delete_protection": false,
+            "parent": null
+          },
+          {
+            "Name": "sessions",
+            "DbId": "0eb771dd-6906-11ee-8553-eaa7715aea03",
+            "Hostname": "sessions-acme.aws-us-east-1.turso.io",
+            "block_reads": false,
+            "block_writes": false,
+            "regions": ["aws-us-east-1"],
+            "primaryRegion": "aws-us-east-1",
+            "group": "edge",
+            "delete_protection": false,
+            "parent": null
+          },
+          {
+            "Name": "shop-staging",
+            "DbId": "0eb771dd-6906-11ee-8553-eaa7715aea04",
+            "Hostname": "shop-staging-acme.aws-eu-west-1.turso.io",
+            "block_reads": false,
+            "block_writes": false,
+            "regions": ["aws-eu-west-1"],
+            "primaryRegion": "aws-eu-west-1",
+            "group": "default",
+            "delete_protection": false,
+            "parent": {
+              "id": "0eb771dd-6906-11ee-8553-eaa7715aea01",
+              "name": "shop",
+              "branched_at": "__AGO_9d__"
+            }
+          },
+          {
+            "Name": "legacy-logs",
+            "DbId": "0eb771dd-6906-11ee-8553-eaa7715aea05",
+            "Hostname": "legacy-logs-acme.aws-us-east-1.turso.io",
+            "block_reads": false,
+            "block_writes": true,
+            "regions": ["aws-us-east-1"],
+            "primaryRegion": "aws-us-east-1",
+            "group": "edge",
+            "delete_protection": false,
+            "parent": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.turso.tech/v1/organizations/acme/usage"],
+      "json": {
+        "organization": {
+          "uuid": "fa72ba58-7db3-436b-bcab-14b83eb1dd88",
+          "usage": {
+            "rows_read": 1873400000,
+            "rows_written": 18250000,
+            "databases": 5,
+            "locations": 2,
+            "storage_bytes": 6342000000,
+            "groups": 2,
+            "bytes_synced": 412000000
+          },
+          "databases": [
+            {
+              "uuid": "0eb771dd-6906-11ee-8553-eaa7715aea01",
+              "instances": [
+                {
+                  "uuid": "cd831986-94e5-11ee-a6fe-7a52e1f7759a",
+                  "usage": {
+                    "rows_read": 1210000000,
+                    "rows_written": 9800000,
+                    "storage_bytes": 3120000000,
+                    "bytes_synced": 300000000
+                  }
+                }
+              ],
+              "total": {
+                "rows_read": 1210000000,
+                "rows_written": 9800000,
+                "storage_bytes": 3120000000,
+                "bytes_synced": 300000000
+              }
+            },
+            {
+              "uuid": "0eb771dd-6906-11ee-8553-eaa7715aea02",
+              "instances": [
+                {
+                  "uuid": "cd831986-94e5-11ee-a6fe-7a52e1f7759a",
+                  "usage": {
+                    "rows_read": 512000000,
+                    "rows_written": 4100000,
+                    "storage_bytes": 2640000000,
+                    "bytes_synced": 0
+                  }
+                }
+              ],
+              "total": {
+                "rows_read": 512000000,
+                "rows_written": 4100000,
+                "storage_bytes": 2640000000,
+                "bytes_synced": 0
+              }
+            },
+            {
+              "uuid": "0eb771dd-6906-11ee-8553-eaa7715aea03",
+              "instances": [
+                {
+                  "uuid": "cd831986-94e5-11ee-a6fe-7a52e1f7759a",
+                  "usage": {
+                    "rows_read": 140000000,
+                    "rows_written": 4300000,
+                    "storage_bytes": 96000000,
+                    "bytes_synced": 112000000
+                  }
+                }
+              ],
+              "total": {
+                "rows_read": 140000000,
+                "rows_written": 4300000,
+                "storage_bytes": 96000000,
+                "bytes_synced": 112000000
+              }
+            },
+            {
+              "uuid": "0eb771dd-6906-11ee-8553-eaa7715aea04",
+              "instances": [
+                {
+                  "uuid": "cd831986-94e5-11ee-a6fe-7a52e1f7759a",
+                  "usage": {
+                    "rows_read": 11400000,
+                    "rows_written": 50000,
+                    "storage_bytes": 410000000,
+                    "bytes_synced": 0
+                  }
+                }
+              ],
+              "total": {
+                "rows_read": 11400000,
+                "rows_written": 50000,
+                "storage_bytes": 410000000,
+                "bytes_synced": 0
+              }
+            },
+            {
+              "uuid": "0eb771dd-6906-11ee-8553-eaa7715aea05",
+              "instances": [
+                {
+                  "uuid": "cd831986-94e5-11ee-a6fe-7a52e1f7759a",
+                  "usage": {
+                    "rows_read": 0,
+                    "rows_written": 0,
+                    "storage_bytes": 76000000,
+                    "bytes_synced": 0
+                  }
+                }
+              ],
+              "total": {
+                "rows_read": 0,
+                "rows_written": 0,
+                "storage_bytes": 76000000,
+                "bytes_synced": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["api.turso.tech/v1/organizations"],
+      "json": [
+        {
+          "name": "acme",
+          "slug": "acme",
+          "type": "team",
+          "overages": false,
+          "require_mfa": false,
+          "blocked_reads": false,
+          "blocked_writes": false,
+          "plan_id": "scaler",
+          "plan_timeline": "monthly",
+          "platform": "turso",
+          "restore_enabled": true
+        },
+        {
+          "name": "ana-dev",
+          "slug": "ana-dev",
+          "type": "personal",
+          "overages": false,
+          "require_mfa": false,
+          "blocked_reads": false,
+          "blocked_writes": false,
+          "plan_id": "starter",
+          "plan_timeline": "monthly",
+          "platform": "turso",
+          "restore_enabled": false
+        }
+      ]
+    }
+  ]
+}

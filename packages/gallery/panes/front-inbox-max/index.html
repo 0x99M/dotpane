@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span>Front inboxes</span>
+    <span id="count" data-dash-private></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Open</span><span id="t-open" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Unassigned</span
+      ><span id="t-unassigned" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Waiting over a day</span
+      ><span id="t-day" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Longest wait</span
+      ><span id="t-longest" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-queue" aria-selected="true">Queue</button>
+    <button type="button" role="tab" id="tab-inboxes" aria-selected="false">Inboxes</button>
+    <button type="button" role="tab" id="tab-tags" aria-selected="false">Tags</button>
+    <button type="button" role="tab" id="tab-people" aria-selected="false">Teammates</button>
+  </div>
+  <ol id="list" class="list" data-dash-private role="tabpanel"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

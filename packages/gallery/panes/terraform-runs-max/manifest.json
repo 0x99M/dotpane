@@ -1,0 +1,25 @@
+{
+  "name": "Terraform workspaces",
+  "description": "The workspaces of an HCP Terraform organization with their current run, and for the one you pick the last 20 runs with planned additions, changes and destructions, a chart of them, and Apply and Discard for a run waiting for confirmation.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "organization": {
+      "type": "string",
+      "label": "Organization (empty: your first one)",
+      "default": ""
+    },
+    "workspace": {
+      "type": "string",
+      "label": "Workspace to open first (empty: the most recently changed)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TFC_TOKEN": {
+      "label": "HCP Terraform user or team API token",
+      "hosts": ["app.terraform.io"],
+      "required": true
+    }
+  },
+  "network": ["app.terraform.io"]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ethereum wallets",
+  "description": "Up to five Ethereum addresses at once: ETH balances and their dollar total, the chosen wallet's transactions and token transfers, its ERC-20 token balances and the current gas prices. Uses your own free Etherscan API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "addresses": {
+      "type": "string[]",
+      "label": "Addresses, one per line (optionally \"Name: 0x…\")",
+      "default": [
+        "Ethereum Foundation: 0xde0B295669a9FD93d5F28D9Ec85E40f4cb697BAe",
+        "Deposit contract: 0x00000000219ab540356cBB839Cbe05303d7705Fa"
+      ]
+    },
+    "tab": {
+      "type": "select",
+      "label": "Tab at start",
+      "options": ["Wallets", "Activity", "Tokens", "Gas"],
+      "default": "Wallets"
+    }
+  },
+  "secrets": {
+    "ETHERSCAN_KEY": {
+      "label": "Etherscan API key (free at etherscan.io)",
+      "hosts": ["api.etherscan.io"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.etherscan.io"]
+}

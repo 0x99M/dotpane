@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seller page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div id="sp" style="box-sizing: border-box; width: 1700px; height: 930px; padding: 40px; display: flex; gap: 40px; background: #ffffff; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Desktop: a seller’s public page (the seller and panes are examples)</h2>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; width: 1190px; height: 800px; padding: 20px 95px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background-color: #eceef1; background-image: radial-gradient(#c3c8d0 1.200px, transparent 1.200px); background-size: 24px 24px">
+<div style="display: flex; align-items: center; justify-content: space-between; flex: none"><span style="display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 800"><span aria-hidden="true" style="display: grid; grid-template-columns: 8px 8px; gap: 3px; flex: none"><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 8px; height: 8px; border-radius: 3px; background: currentColor"></span></span>Dotpane</span><a href="#sp" style="display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Marketplace</a></div>
+<div style="display: flex; align-items: center; gap: 22px; flex: none; padding: 28px; background: #ffffff; border-radius: 28px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; flex: none; width: 88px; height: 88px; border-radius: 9999px; background: #1a1c1f; color: #c9f24d; font-size: 34px; font-weight: 800">N</span>
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><h1 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.03em">Northwind Panes</h1><span style="flex: none; padding: 3px 10px; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; white-space: nowrap">@northwind</span></div>
+<p style="margin: 0; max-width: 520px">Small, careful panes for founders: money, time and focus.</p>
+<span style="color: #5b6270; font-size: 13px">3 panes · selling since November 2026</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; flex: none"><button type="button" style="flex: none; height: 52px; padding: 0 20px; border: 0; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; white-space: nowrap; min-width: 220px; font-size: 15px;">Get panes</button><span style="color: #5b6270; font-size: 12px">Opens store.example.com in a new tab</span></div>
+</div>
+<h2 style="margin: 0; flex: none; font-size: 18px; font-weight: 800">Panes by Northwind Panes</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; flex: none">
+<a href="#sp" style="display: flex; flex-direction: column; gap: 10px; padding: 12px 12px 16px; background: #ffffff; border-radius: 24px; color: #1a1c1f; text-decoration: none; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<img src="/_blob/ea6135d84c5edfa70633c3ba855656b3" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 14px; outline: 1px solid #e4e7eb">
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800">Runway</span><span style="flex: none; padding: 3px 10px; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; white-space: nowrap">Paid, with a key</span></span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 13px">How many months of money are left, from your Stripe balance.</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px; font-weight: 600">Reaches api.stripe.com</span>
+</a>
+<a href="#sp" style="display: flex; flex-direction: column; gap: 10px; padding: 12px 12px 16px; background: #ffffff; border-radius: 24px; color: #1a1c1f; text-decoration: none; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 14px; outline: 1px solid #e4e7eb">
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800">Standup timer</span><span style="flex: none; padding: 3px 10px; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; white-space: nowrap">Paid, with a key</span></span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 13px">A timer that keeps each person’s update short.</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px; font-weight: 600">Doesn’t use the internet</span>
+</a>
+<a href="#sp" style="display: flex; flex-direction: column; gap: 10px; padding: 12px 12px 16px; background: #ffffff; border-radius: 24px; color: #1a1c1f; text-decoration: none; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 14px; outline: 1px solid #e4e7eb">
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800">Habit streaks</span><span style="flex: none; padding: 3px 10px; border-radius: 9999px; background: #e3f7a8; color: #1a1c1f; font-size: 12px; font-weight: 700; white-space: nowrap">Free</span></span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 13px">Tick off daily habits and keep the streak going.</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px; font-weight: 600">Doesn’t use the internet</span>
+</a>
+</div>
+<p style="margin: 0; flex: none; color: #5b6270; font-size: 12px">Panes on Dotpane run in a sandbox and can reach only the places each one lists. You buy on the seller’s own store, not on Dotpane.</p>
+</div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Phone</h2>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; width: 390px; height: 800px; padding: 16px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background-color: #eceef1; background-image: radial-gradient(#c3c8d0 1.200px, transparent 1.200px); background-size: 24px 24px">
+<div style="display: flex; align-items: center; justify-content: space-between; flex: none"><span style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 800"><span aria-hidden="true" style="display: grid; grid-template-columns: 8px 8px; gap: 3px; flex: none"><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 6px; height: 6px; margin: 1px; border-radius: 9999px; background: currentColor"></span><span style="width: 8px; height: 8px; border-radius: 3px; background: currentColor"></span></span>Dotpane</span><a href="#sp" style="display: flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font-size: 12px; font-weight: 700; text-decoration: none">Marketplace</a></div>
+<div style="display: flex; flex-direction: column; gap: 12px; flex: none; padding: 20px; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<div style="display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; flex: none; width: 52px; height: 52px; border-radius: 9999px; background: #1a1c1f; color: #c9f24d; font-size: 20px; font-weight: 800">N</span><div style="display: flex; flex-direction: column"><span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Northwind Panes</span><span style="color: #5b6270; font-size: 12px">@northwind · 3 panes</span></div></div>
+<p style="margin: 0; font-size: 13px">Small, careful panes for founders: money, time and focus.</p>
+<button type="button" style="flex: none; height: 48px; padding: 0 20px; border: 0; border-radius: 9999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; white-space: nowrap; ">Get panes</button>
+<span style="color: #5b6270; font-size: 12px; text-align: center">Opens store.example.com in a new tab</span>
+</div>
+<a href="#sp" style="display: flex; flex-direction: column; gap: 10px; flex: none; padding: 12px 12px 16px; background: #ffffff; border-radius: 24px; color: #1a1c1f; text-decoration: none; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+<img src="/_blob/ea6135d84c5edfa70633c3ba855656b3" alt="" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border-radius: 14px; outline: 1px solid #e4e7eb">
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800">Runway</span><span style="flex: none; padding: 3px 10px; border-radius: 9999px; background: #f1f3f5; color: #1a1c1f; font-size: 12px; font-weight: 700; white-space: nowrap">Paid, with a key</span></span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 13px">How many months of money are left, from your Stripe balance.</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px; font-weight: 600">Reaches api.stripe.com</span>
+</a>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1700,"height":930}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "order": 1417,
+  "plan": "max",
+  "extends": "pipedrive-deals",
+  "summary": "Pipedrive pipeline value and weighted value per stage, won and lost this month, rotting deals, move a deal.",
+  "tags": ["pipedrive", "crm", "sales", "deals", "pipeline", "forecast"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the open deals of your pipeline and the ones won or lost since the 1st, with your API token as a placeholder. Stages are read once an hour."
+    },
+    {
+      "head": "Weigh.",
+      "text": "Each stage shows its value and its weighted value (value × the deal's or stage's probability). Deals left in a stage longer than its rotting days are flagged."
+    },
+    {
+      "head": "Move.",
+      "text": "In Open deals, pick another stage for a deal and press Move. Won and lost lists this month's closed deals with the lost reason."
+    }
+  ]
+}

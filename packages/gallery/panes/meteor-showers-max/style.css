@@ -1,0 +1,143 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 10px 8px;
+  overflow: auto;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#year {
+  min-width: 3.2em;
+  font-size: 15px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  padding: 2px 9px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+#place {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scroll {
+  flex: none;
+}
+
+#chart {
+  display: block;
+  width: 100%;
+}
+
+#chart text {
+  font-size: 10px;
+  fill: currentColor;
+}
+
+#chart .axis,
+#chart .lab {
+  fill: var(--dash-muted, #555d6a);
+}
+
+#chart .grid {
+  stroke: var(--dash-border, #d5d9df);
+  stroke-width: 0.5;
+}
+
+#chart .bar {
+  fill: #e3f7a8;
+  stroke: #3f5800;
+  stroke-width: 0.5;
+}
+
+#chart .peak {
+  fill: #c9f24d;
+  stroke: #1a1c1f;
+}
+
+#chart .row {
+  cursor: pointer;
+  outline: none;
+}
+
+#chart .row.pick .name {
+  font-weight: 700;
+}
+
+#chart .row.pick .bar {
+  fill: #c9f24d;
+}
+
+#chart .row:focus-visible .name {
+  text-decoration: underline;
+}
+
+#chart .today {
+  stroke: #1a1c1f;
+  stroke-width: 1;
+  stroke-dasharray: 3 2;
+}
+
+.card {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+h2 {
+  margin: 0;
+  font-size: 15px;
+}
+
+#d-peak {
+  margin: 2px 0 8px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 3px 12px;
+  margin: 0;
+  font-size: 12px;
+}
+
+dt {
+  color: var(--dash-muted, #555d6a);
+}
+
+dd {
+  margin: 0;
+}

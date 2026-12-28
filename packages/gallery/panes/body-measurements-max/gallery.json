@@ -1,0 +1,26 @@
+{
+  "order": 4113,
+  "plan": "max",
+  "extends": "body-measurements",
+  "summary": "Several body measurements with charts, a 7-entry moving average and a goal for each one.",
+  "tags": ["body", "weight", "health", "personal", "tracking", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Pick a date, fill in any of your measurements and press Save. Fields left empty keep what that day already had, so a forgotten entry can be added later."
+    },
+    {
+      "head": "Chart.",
+      "text": "Choose a measurement and a range of 30, 90 or 365 days. Dots are your entries; the dark line is the average of the last seven entries at each point."
+    },
+    {
+      "head": "Goal.",
+      "text": "Set a goal for each measurement. It shows as a dashed line, with how much is still to go and how far you have come since your first entry."
+    },
+    {
+      "head": "Keep.",
+      "text": "Entries and goals are kept in dash.storage for 400 days, in kg and cm; switch to lb and in in the settings. Remove an entry with two clicks."
+    }
+  ]
+}

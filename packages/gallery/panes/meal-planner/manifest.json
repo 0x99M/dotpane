@@ -1,0 +1,13 @@
+{
+  "name": "Meal planner",
+  "description": "Plan the week's meals, day by day. Type what you will eat for each meal; step to the next or last week. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "meals": {
+      "type": "string[]",
+      "label": "Meals of the day (up to 4)",
+      "default": ["Breakfast", "Lunch", "Dinner"]
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,79 @@
+{
+  "props": {
+    "site": "example"
+  },
+  "responses": [
+    {
+      "match": ["example.atlassian.net/rest/api/3/search/jql"],
+      "json": {
+        "issues": [
+          {
+            "key": "WEB-212",
+            "fields": {
+              "summary": "Checkout button does nothing on Safari",
+              "status": {
+                "name": "In Progress",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "priority": {
+                "name": "Highest"
+              },
+              "duedate": "__TODAY__"
+            }
+          },
+          {
+            "key": "WEB-207",
+            "fields": {
+              "summary": "Add a retry to webhook deliveries",
+              "status": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "priority": {
+                "name": "High"
+              },
+              "duedate": null
+            }
+          },
+          {
+            "key": "OPS-88",
+            "fields": {
+              "summary": "Rotate the staging database password",
+              "status": {
+                "name": "In Review",
+                "statusCategory": {
+                  "key": "indeterminate"
+                }
+              },
+              "priority": {
+                "name": "Medium"
+              },
+              "duedate": "2026-11-02"
+            }
+          },
+          {
+            "key": "WEB-199",
+            "fields": {
+              "summary": "Empty state for the reports page",
+              "status": {
+                "name": "To Do",
+                "statusCategory": {
+                  "key": "new"
+                }
+              },
+              "priority": {
+                "name": "Low"
+              },
+              "duedate": null
+            }
+          }
+        ],
+        "isLast": true
+      }
+    }
+  ]
+}

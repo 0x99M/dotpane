@@ -1,0 +1,232 @@
+{
+  "responses": [
+    {
+      "match": ["api.attio.com/v2/objects/deals/attributes/stage/statuses"],
+      "json": {
+        "data": [
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+              "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e1"
+            },
+            "title": "Lead",
+            "is_archived": false,
+            "celebration_enabled": false,
+            "target_time_in_status": null
+          },
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+              "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e2"
+            },
+            "title": "In Progress",
+            "is_archived": false,
+            "celebration_enabled": false,
+            "target_time_in_status": "P0Y0M14DT0H0M0S"
+          },
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+              "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e3"
+            },
+            "title": "Won 🎉",
+            "is_archived": false,
+            "celebration_enabled": true,
+            "target_time_in_status": null
+          },
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+              "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e4"
+            },
+            "title": "Lost",
+            "is_archived": false,
+            "celebration_enabled": false,
+            "target_time_in_status": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.attio.com/v2/objects/deals/records/query"],
+      "method": "POST",
+      "json": {
+        "data": [
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "record_id": "891dcbfc-9141-415d-9b2a-2238a6cc012d"
+            },
+            "created_at": "__AGO_6d__",
+            "web_url": "https://app.attio.com/example/deals/891dcbfc-9141-415d-9b2a-2238a6cc012d",
+            "values": {
+              "name": [
+                {
+                  "active_from": "__AGO_6d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "value": "Northwind annual plan",
+                  "attribute_type": "text"
+                }
+              ],
+              "stage": [
+                {
+                  "active_from": "__AGO_2d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "status": {
+                    "id": {
+                      "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+                      "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+                      "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+                      "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e2"
+                    },
+                    "title": "In Progress",
+                    "is_archived": false,
+                    "celebration_enabled": false,
+                    "target_time_in_status": "P0Y0M14DT0H0M0S"
+                  },
+                  "attribute_type": "status"
+                }
+              ],
+              "value": [
+                {
+                  "active_from": "__AGO_6d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "currency_value": 24000,
+                  "currency_code": "USD",
+                  "attribute_type": "currency"
+                }
+              ]
+            }
+          },
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "record_id": "5a7c9d2e-3b4f-4e6a-8c1d-2f3e4a5b6c7d"
+            },
+            "created_at": "__AGO_20d__",
+            "web_url": "https://app.attio.com/example/deals/5a7c9d2e-3b4f-4e6a-8c1d-2f3e4a5b6c7d",
+            "values": {
+              "name": [
+                {
+                  "active_from": "__AGO_20d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "value": "Harbor Supply pilot",
+                  "attribute_type": "text"
+                }
+              ],
+              "stage": [
+                {
+                  "active_from": "__AGO_1d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "status": {
+                    "id": {
+                      "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+                      "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+                      "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+                      "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e3"
+                    },
+                    "title": "Won 🎉",
+                    "is_archived": false,
+                    "celebration_enabled": true,
+                    "target_time_in_status": null
+                  },
+                  "attribute_type": "status"
+                }
+              ],
+              "value": [
+                {
+                  "active_from": "__AGO_20d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "currency_value": 8500,
+                  "currency_code": "USD",
+                  "attribute_type": "currency"
+                }
+              ]
+            }
+          },
+          {
+            "id": {
+              "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+              "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+              "record_id": "6b8d0e3f-4c5a-4f7b-9d2e-3a4b5c6d7e8f"
+            },
+            "created_at": "__AGO_3d__",
+            "web_url": "https://app.attio.com/example/deals/6b8d0e3f-4c5a-4f7b-9d2e-3a4b5c6d7e8f",
+            "values": {
+              "name": [
+                {
+                  "active_from": "__AGO_3d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "value": "Lakeside Clinic expansion",
+                  "attribute_type": "text"
+                }
+              ],
+              "stage": [
+                {
+                  "active_from": "__AGO_3d__",
+                  "active_until": null,
+                  "created_by_actor": {
+                    "type": "workspace-member",
+                    "id": "50cf242c-7fa3-4cad-87d0-75b1af71c57b"
+                  },
+                  "status": {
+                    "id": {
+                      "workspace_id": "14beef7a-99f7-4534-a87e-70b564330a4c",
+                      "object_id": "97052eb9-e65e-443f-a297-f2d9a4a7f795",
+                      "attribute_id": "41252299-f8c7-4b5e-99c9-4ff8321d2f96",
+                      "status_id": "11f07f01-c10f-4e05-a522-33e050bc52e1"
+                    },
+                    "title": "Lead",
+                    "is_archived": false,
+                    "celebration_enabled": false,
+                    "target_time_in_status": null
+                  },
+                  "attribute_type": "status"
+                }
+              ],
+              "value": []
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

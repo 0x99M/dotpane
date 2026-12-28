@@ -1,0 +1,31 @@
+<div class="pane">
+  <header>
+    <span id="site" data-dash-private class="site">Web Vitals history</span>
+    <span id="period" class="period"></span>
+  </header>
+  <div class="devices">
+    <section id="phone" class="device"></section>
+    <section id="desktop" class="device"></section>
+  </div>
+  <div class="trend">
+    <div class="trend-head">
+      <span class="switch" role="group" aria-label="Metric">
+        <button type="button" data-metric="LCP" aria-pressed="true">LCP</button>
+        <button type="button" data-metric="INP" aria-pressed="false">INP</button>
+        <button type="button" data-metric="CLS" aria-pressed="false">CLS</button>
+        <button type="button" data-metric="FCP" aria-pressed="false">FCP</button>
+        <button type="button" data-metric="TTFB" aria-pressed="false">TTFB</button>
+      </span>
+      <span id="trend-text" class="trend-text"></span>
+    </div>
+    <svg
+      id="chart"
+      viewBox="0 0 300 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="75th percentile per week"
+    ></svg>
+    <p class="axis"><span id="from"></span><span id="history-for"></span><span id="to"></span></p>
+  </div>
+  <p id="note" role="status"></p>
+</div>

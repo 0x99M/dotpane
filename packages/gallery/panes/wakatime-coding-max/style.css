@@ -1,0 +1,146 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats span {
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.stats b {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+#chart {
+  flex: 1 1 100px;
+  min-height: 70px;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.bar {
+  fill: #1a1c1f;
+}
+
+.bar.best {
+  fill: #c9f24d;
+  stroke: #3f5800;
+}
+
+.axis {
+  fill: var(--dash-muted, #555d6a);
+  font-size: 11px;
+  text-anchor: middle;
+}
+
+.value {
+  fill: var(--dash-text, #17191c);
+  font-size: 10px;
+  text-anchor: middle;
+}
+
+.avg {
+  stroke: #3f5800;
+  stroke-dasharray: 4 3;
+}
+
+.base {
+  stroke: var(--dash-border, #d5d9df);
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.tabs button {
+  min-height: 26px;
+  padding: 0 10px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tabs button[aria-selected='true'] {
+  border-color: #c9f24d;
+  background: #c9f24d;
+  color: #1a1c1f;
+  font-weight: 700;
+}
+
+ol {
+  flex: 1 1 80px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 8px;
+  padding: 4px 0;
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.time {
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.meter {
+  grid-column: 1 / 3;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--dash-text, #1a1c1f);
+}
+
+#message {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+}

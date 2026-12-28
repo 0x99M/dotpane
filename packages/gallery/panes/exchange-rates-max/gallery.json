@@ -1,0 +1,22 @@
+{
+  "order": 803,
+  "plan": "max",
+  "extends": "exchange-rates",
+  "summary": "Charts for several currency pairs over 30 days to a year, with change, highs and lows.",
+  "tags": ["finance", "currency", "exchange-rates", "forex", "charts", "money"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every hour the pane asks the free Frankfurter API for a year of daily rates from the euro to every currency in your pairs, in one call. No key is needed."
+    },
+    {
+      "head": "Cross.",
+      "text": "Each pair is worked out from those rates, so GBP/USD or USD/JPY need no extra call. The list shows each pair's last rate, its change over the period and a small line."
+    },
+    {
+      "head": "Chart.",
+      "text": "Pick a pair to chart it over 30, 90 or 180 days or a year, with its high and low. Point at the chart to read the rate on a day, or flip the pair."
+    }
+  ]
+}

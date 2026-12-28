@@ -1,0 +1,451 @@
+{
+  "responses": [
+    {
+      "match": ["api.discogs.com/oauth/identity"],
+      "json": {
+        "id": 1,
+        "username": "example_collector",
+        "resource_url": "https://api.discogs.com/users/example_collector",
+        "consumer_name": "Example Consumer"
+      }
+    },
+    {
+      "match": ["/collection/folders/0/releases", "per_page=100&page=1"],
+      "json": {
+        "pagination": {
+          "page": 1,
+          "pages": 1,
+          "per_page": 100,
+          "items": 8,
+          "urls": {}
+        },
+        "releases": [
+          {
+            "id": 38576601,
+            "instance_id": 2195883775,
+            "date_added": "2026-10-19T12:13:18-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38576601,
+              "title": "My Love Turns To Liquid",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/RTN4-pF4JUfgYoAoYQf2VN7UaB_Rsq4Kr9WzxClj8_s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTc2/NjAxLTE3OTA4NjI1/NzAtMTkwNy5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/cCjN2YlsWNre45ROA82rQ7t-xpXayQZ9BJSOEgrED5k/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTc2/NjAxLTE3OTA4NjI1/NzAtMTkwNy5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Reissue", "Stereo"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Dream 2 Science",
+                  "anv": "",
+                  "join": "",
+                  "id": 35493
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["House", "Deep House"]
+            }
+          },
+          {
+            "id": 37846638,
+            "instance_id": 2193562037,
+            "date_added": "2026-10-12T12:09:31-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 37846638,
+              "title": "Multitrack Reworks Vol. 14 Series 2 ",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/Trb4V1XEN_3Ep6j_Iv6syUsNhtGfdhz8-07SL4tCqlo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ2/NjM4LTE3ODM2OTQ5/MTgtMTg3OS5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/yZ-u8ok1g9g38oMKa1E8GsJQhtDZQVNhITwsJB-JUpQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ2/NjM4LTE3ODM2OTQ5/MTgtMTg3OS5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Stereo"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Smoove",
+                  "anv": "",
+                  "join": "",
+                  "id": 85658
+                }
+              ],
+              "genres": ["Electronic", "Jazz", "Funk / Soul"],
+              "styles": ["Disco", "Jazz-Funk", "Synth-pop"]
+            }
+          },
+          {
+            "id": 38622690,
+            "instance_id": 2192689080,
+            "date_added": "2026-10-10T06:59:46-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38622690,
+              "title": "Roots EP",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/TlU07K1hKytgtZD2eiL_kfT3bHiG5SzMBtIkLK1cq5k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjIy/NjkwLTE3OTEyNzM0/ODUtMzc0Ni5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/kcwelOOWdYLl4vV9vTXEAQ2SqPojnH3nIIzxp6oTrwQ/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjIy/NjkwLTE3OTEyNzM0/ODUtMzc0Ni5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "EP"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "John Beltran",
+                  "anv": "",
+                  "join": "",
+                  "id": 5881
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["Techno"]
+            }
+          },
+          {
+            "id": 38519358,
+            "instance_id": 2189761829,
+            "date_added": "2026-10-01T08:54:29-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38519358,
+              "title": "Do Da Doo",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/9-F1jbbXQNeSwfNb90bTUzTDMSLEcesA6MKVWwlDU4M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/MzU4LTE3OTAyNTk3/NTgtMTc4NS5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/yn2hVnHRiLy1xDR7peLf73lpyQYTbKXORMTjrKYlfjs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/MzU4LTE3OTAyNTk3/NTgtMTc4NS5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Reissue"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Robotman",
+                  "anv": "",
+                  "join": "feat.",
+                  "id": 8916
+                },
+                {
+                  "name": "Marshall Jefferson",
+                  "anv": "",
+                  "join": "",
+                  "id": 1104
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["House", "Acid House"]
+            }
+          },
+          {
+            "id": 38461278,
+            "instance_id": 2189730044,
+            "date_added": "2026-10-01T06:59:57-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38461278,
+              "title": "Found A Cure",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/Rhi6OFgN8cMm2k6LHXb4lhfDbh15FOym1hChyj_PgdI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDYx/Mjc4LTE3OTAzNDU1/NTgtMzgzOC5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/rjD5ofwVoC4iU22rgJxhJmcV-ceXTtxlYwZLVlwzPDs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDYx/Mjc4LTE3OTAzNDU1/NTgtMzgzOC5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\""]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Ashford & Simpson",
+                  "anv": "",
+                  "join": "",
+                  "id": 15875
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["House", "Disco"]
+            }
+          },
+          {
+            "id": 30501805,
+            "instance_id": 2188857762,
+            "date_added": "2026-09-28T08:44:57-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 30501805,
+              "title": "Machine Gun",
+              "year": 1974,
+              "thumb": "https://i.discogs.com/xkD057j4e7DtkV1QhwJHf7DXNj1B1a4BKZi8WGobdTs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTAx/ODA1LTE3MTQwNTcw/NzEtODkzOC5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/Z6zHnKLpe2CLJLXYGGNF07I8R9zAHR8ZMQruCcyT5Kw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTAx/ODA1LTE3MTQwNTcw/NzEtODkzOC5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["7\"", "45 RPM", "Single"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Commodores",
+                  "anv": "The Commodores",
+                  "join": "",
+                  "id": 38563
+                }
+              ],
+              "genres": ["Funk / Soul"],
+              "styles": ["Funk", "Soul", "Disco"]
+            }
+          },
+          {
+            "id": 38400114,
+            "instance_id": 2186917715,
+            "date_added": "2026-09-22T12:20:11-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38400114,
+              "title": "Life On Mars",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/W22F0vHtZa3txfzNdYoCR-KV6NsSzzJgai3awbum_Mk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDAw/MTE0LTE3ODkxMjc1/MzctMTk5Ny5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/sejDsbPKbqQxp_x413zxf1TUou8aXBvZzMzcEEpCOwA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDAw/MTE0LTE3ODkxMjc1/MzctMTk5Ny5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["LP", "Album", "Reissue", "Stereo"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Dexter Wansel",
+                  "anv": "",
+                  "join": "",
+                  "id": 20559
+                }
+              ],
+              "genres": ["Jazz", "Funk / Soul"],
+              "styles": ["Fusion", "Funk", "Disco", "Jazz-Funk"]
+            }
+          },
+          {
+            "id": 38333061,
+            "instance_id": 2186599875,
+            "date_added": "2026-09-21T11:51:38-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 38333061,
+              "title": "Thursday, 2am (Ron Trent Remixes)",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/bjCEaP4JidcE9ZbN11bsJ6zO0R-B0vZ-EKeNS4Prvm8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzMz/MDYxLTE3ODg1MTU0/MzMtNTI3Ny5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/dXkzQcegIgkldYmikS9jlXxF09XMmrvonq0KlSOeE4A/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzMz/MDYxLTE3ODg1MTU0/MzMtNTI3Ny5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Limited Edition", "Reissue"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Satoshi Tomiie",
+                  "anv": "",
+                  "join": "",
+                  "id": 5892
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["House", "Deep House"]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/collection/folders/0/releases", "per_page=1&page"],
+      "json": {
+        "pagination": {
+          "page": 3,
+          "pages": 8,
+          "per_page": 1,
+          "items": 8,
+          "urls": {}
+        },
+        "releases": [
+          {
+            "id": 30501805,
+            "instance_id": 2188857762,
+            "date_added": "2026-09-28T08:44:57-07:00",
+            "rating": 0,
+            "basic_information": {
+              "id": 30501805,
+              "title": "Machine Gun",
+              "year": 1974,
+              "thumb": "https://i.discogs.com/xkD057j4e7DtkV1QhwJHf7DXNj1B1a4BKZi8WGobdTs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTAx/ODA1LTE3MTQwNTcw/NzEtODkzOC5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/Z6zHnKLpe2CLJLXYGGNF07I8R9zAHR8ZMQruCcyT5Kw/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNTAx/ODA1LTE3MTQwNTcw/NzEtODkzOC5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["7\"", "45 RPM", "Single"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Commodores",
+                  "anv": "The Commodores",
+                  "join": "",
+                  "id": 38563
+                }
+              ],
+              "genres": ["Funk / Soul"],
+              "styles": ["Funk", "Soul", "Disco"]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/users/example_collector/collection/folders"],
+      "json": {
+        "folders": [
+          {
+            "id": 0,
+            "name": "All",
+            "count": 8,
+            "resource_url": "https://api.discogs.com/users/example_collector/collection/folders/0"
+          },
+          {
+            "id": 1,
+            "name": "Uncategorized",
+            "count": 8,
+            "resource_url": "https://api.discogs.com/users/example_collector/collection/folders/1"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/users/example_collector/collection/value"],
+      "json": {
+        "maximum": "$412.80",
+        "median": "$186.35",
+        "minimum": "$94.10"
+      }
+    },
+    {
+      "match": ["/users/example_collector/wants"],
+      "json": {
+        "pagination": {
+          "page": 1,
+          "pages": 7,
+          "per_page": 5,
+          "items": 34,
+          "urls": {}
+        },
+        "wants": [
+          {
+            "id": 38576601,
+            "resource_url": "https://api.discogs.com/users/example_collector/wants/38576601",
+            "rating": 0,
+            "date_added": "2026-10-19T12:13:18-07:00",
+            "notes": "",
+            "basic_information": {
+              "id": 38576601,
+              "title": "My Love Turns To Liquid",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/RTN4-pF4JUfgYoAoYQf2VN7UaB_Rsq4Kr9WzxClj8_s/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTc2/NjAxLTE3OTA4NjI1/NzAtMTkwNy5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/cCjN2YlsWNre45ROA82rQ7t-xpXayQZ9BJSOEgrED5k/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTc2/NjAxLTE3OTA4NjI1/NzAtMTkwNy5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Reissue", "Stereo"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Dream 2 Science",
+                  "anv": "",
+                  "join": "",
+                  "id": 35493
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["House", "Deep House"]
+            }
+          },
+          {
+            "id": 37846638,
+            "resource_url": "https://api.discogs.com/users/example_collector/wants/37846638",
+            "rating": 0,
+            "date_added": "2026-10-12T12:09:31-07:00",
+            "notes": "",
+            "basic_information": {
+              "id": 37846638,
+              "title": "Multitrack Reworks Vol. 14 Series 2 ",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/Trb4V1XEN_3Ep6j_Iv6syUsNhtGfdhz8-07SL4tCqlo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ2/NjM4LTE3ODM2OTQ5/MTgtMTg3OS5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/yZ-u8ok1g9g38oMKa1E8GsJQhtDZQVNhITwsJB-JUpQ/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODQ2/NjM4LTE3ODM2OTQ5/MTgtMTg3OS5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "Stereo"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "Smoove",
+                  "anv": "",
+                  "join": "",
+                  "id": 85658
+                }
+              ],
+              "genres": ["Electronic", "Jazz", "Funk / Soul"],
+              "styles": ["Disco", "Jazz-Funk", "Synth-pop"]
+            }
+          },
+          {
+            "id": 38622690,
+            "resource_url": "https://api.discogs.com/users/example_collector/wants/38622690",
+            "rating": 0,
+            "date_added": "2026-10-10T06:59:46-07:00",
+            "notes": "",
+            "basic_information": {
+              "id": 38622690,
+              "title": "Roots EP",
+              "year": 2026,
+              "thumb": "https://i.discogs.com/TlU07K1hKytgtZD2eiL_kfT3bHiG5SzMBtIkLK1cq5k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjIy/NjkwLTE3OTEyNzM0/ODUtMzc0Ni5qcGVn.jpeg",
+              "cover_image": "https://i.discogs.com/kcwelOOWdYLl4vV9vTXEAQ2SqPojnH3nIIzxp6oTrwQ/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjIy/NjkwLTE3OTEyNzM0/ODUtMzc0Ni5qcGVn.jpeg",
+              "formats": [
+                {
+                  "name": "Vinyl",
+                  "qty": "1",
+                  "descriptions": ["12\"", "33 ⅓ RPM", "EP"]
+                }
+              ],
+              "artists": [
+                {
+                  "name": "John Beltran",
+                  "anv": "",
+                  "join": "",
+                  "id": 5881
+                }
+              ],
+              "genres": ["Electronic"],
+              "styles": ["Techno"]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

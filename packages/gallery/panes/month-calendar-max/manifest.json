@@ -1,0 +1,13 @@
+{
+  "name": "Year planner",
+  "description": "All twelve months at a glance, with today marked, days you click marked, and named holidays you add (once or every year) highlighted and listed. Kept in pane storage.",
+  "size": { "default": [8, 6], "min": [5, 5] },
+  "props": {
+    "weekStart": {
+      "type": "select",
+      "label": "Weeks start on",
+      "options": ["Monday", "Sunday"],
+      "default": "Monday"
+    }
+  }
+}

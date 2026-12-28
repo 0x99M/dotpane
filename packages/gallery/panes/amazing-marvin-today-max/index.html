@@ -1,0 +1,26 @@
+<div class="pane">
+  <header>
+    <span id="title">Today's plan</span>
+    <span id="progress"></span>
+  </header>
+  <div class="track"><div id="bar"></div></div>
+  <div id="list"></div>
+  <form id="add">
+    <input
+      id="task"
+      type="text"
+      maxlength="200"
+      placeholder="Add a task for today"
+      aria-label="New task"
+    />
+    <select id="estimate" aria-label="Time estimate">
+      <option value="0">No estimate</option>
+      <option value="15">15 min</option>
+      <option value="30">30 min</option>
+      <option value="60">1 hour</option>
+      <option value="120">2 hours</option>
+    </select>
+    <button type="submit" class="primary">Add</button>
+  </form>
+  <p id="message" hidden></p>
+</div>

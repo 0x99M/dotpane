@@ -1,0 +1,23 @@
+{
+  "order": 4923,
+  "plan": "max",
+  "extends": "jira-issues",
+  "summary": "Your Jira issues by status category, with a menu on each to move it through its workflow.",
+  "note": "Jira Cloud only. Moving an issue acts as your Atlassian account, with its permissions.",
+  "tags": ["jira", "atlassian", "issues", "productivity", "project-management", "sprints"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one call to your Jira site's search API runs the JQL in settings: by default your open issues and those resolved in the last week. Your email and API token are a Basic placeholder filled in on the server."
+    },
+    {
+      "head": "Group.",
+      "text": "Tabs split the issues into To do, In progress and Done, each with its count and share of the total."
+    },
+    {
+      "head": "Move.",
+      "text": "Open an issue's menu and the pane asks Jira which transitions it allows. Pick one and the pane sends it, then refreshes."
+    }
+  ]
+}

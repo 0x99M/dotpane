@@ -1,0 +1,22 @@
+{
+  "name": "Paddle sales report",
+  "description": "Completed Paddle transactions against the period before: sales, earnings, orders and average order per currency, top products by earnings, refunds and a bar per day.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "days": { "type": "number", "label": "Days to count", "default": 30, "min": 1, "max": 90 },
+    "group": {
+      "type": "select",
+      "label": "Rank by",
+      "options": ["product", "price"],
+      "default": "product"
+    }
+  },
+  "secrets": {
+    "PADDLE_KEY": {
+      "label": "Paddle API key with transaction read access",
+      "hosts": ["api.paddle.com"],
+      "required": true
+    }
+  },
+  "network": ["api.paddle.com"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Scientific calculator",
+  "description": "A scientific calculator with trigonometry, logs, powers and factorials, a memory, and a history tape kept in pane storage. Type on the keyboard or click the keys.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "angle": {
+      "type": "select",
+      "label": "Angles in",
+      "options": ["Degrees", "Radians"],
+      "default": "Degrees"
+    }
+  },
+  "network": []
+}

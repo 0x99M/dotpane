@@ -1,0 +1,22 @@
+{
+  "order": 3514,
+  "plan": "pro",
+  "summary": "PandaDoc documents still waiting for a signature, opened or not, oldest first.",
+  "note": "PandaDoc’s API needs a PandaDoc plan that includes API access.",
+  "tags": ["pandadoc", "documents", "e-signature", "sales"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane lists your PandaDoc documents in the Sent and Viewed states, with your API key as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "The documents that have waited longest come first, each marked Viewed or Not opened, with how long ago it was sent."
+    },
+    {
+      "head": "Warn.",
+      "text": "Documents that expire within 7 days are marked so you can chase them in time."
+    }
+  ]
+}

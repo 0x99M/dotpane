@@ -1,0 +1,20 @@
+{
+  "order": 1314,
+  "summary": "Your Linode instances with state, region, plan, CPUs, memory, image and public address.",
+  "tags": ["linode", "akamai", "servers", "cloud", "devops", "hosting"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks the Linode API for your instances, with your personal access token as a placeholder. Read-only access to Linodes is enough."
+    },
+    {
+      "head": "Show.",
+      "text": "Each instance has a dot for its state (running, offline, booting, busy), its region, plan, CPUs, memory, image and first public IPv4 address."
+    },
+    {
+      "head": "Count.",
+      "text": "The header counts how many of your instances are running."
+    }
+  ]
+}

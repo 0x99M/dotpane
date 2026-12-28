@@ -1,0 +1,25 @@
+{
+  "name": "Milestones",
+  "description": "The open milestones of a GitHub repository with a progress bar each: how many issues and pull requests are closed, and when the milestone is due.",
+  "size": { "default": [4, 3], "min": [3, 2] },
+  "props": {
+    "repo": {
+      "type": "string",
+      "label": "Repository (owner/repo)",
+      "default": "microsoft/vscode"
+    },
+    "datedOnly": {
+      "type": "boolean",
+      "label": "Only milestones with a due date",
+      "default": true
+    }
+  },
+  "secrets": {
+    "GITHUB_TOKEN": {
+      "label": "GitHub token with Issues read access",
+      "hosts": ["api.github.com"],
+      "required": true
+    }
+  },
+  "network": ["api.github.com"]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Notion board",
+  "description": "A Notion database as a board grouped by a status or select property, or as a list. Move rows between groups, add rows and filter them.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "database": {
+      "type": "string",
+      "label": "Database link or ID (share the database with your integration)",
+      "default": ""
+    },
+    "groupBy": {
+      "type": "string",
+      "label": "Status or select property to group by (empty: the first one)",
+      "default": ""
+    },
+    "filterBy": {
+      "type": "string",
+      "label": "Property to filter by (empty: the first tag, person or select)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NOTION_TOKEN": {
+      "label": "Notion internal integration secret",
+      "hosts": ["api.notion.com"],
+      "required": true
+    }
+  },
+  "network": ["api.notion.com"]
+}

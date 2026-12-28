@@ -1,0 +1,22 @@
+{
+  "name": "US weather",
+  "description": "The next forecast periods for a place in the United States, from the National Weather Service. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "latitude": {
+      "type": "number",
+      "label": "Latitude (a US place)",
+      "default": 40.7128,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude",
+      "default": -74.006,
+      "min": -180,
+      "max": 180
+    }
+  },
+  "network": ["api.weather.gov"]
+}

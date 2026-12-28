@@ -1,0 +1,26 @@
+{
+  "order": 919,
+  "plan": "max",
+  "extends": "nyt-top-stories",
+  "summary": "A New York Times front page with a tab per section, a Most popular tab and images, on your own key.",
+  "tags": ["news", "nyt", "reading", "headlines"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Key.",
+      "text": "Create a free key at developer.nytimes.com with the Top Stories and Most Popular APIs enabled and bind it to the pane. The server fills it in."
+    },
+    {
+      "head": "Tabs.",
+      "text": "Each section in the settings becomes a tab, plus Most popular for the most viewed stories of the last 1, 7 or 30 days."
+    },
+    {
+      "head": "Front page.",
+      "text": "The lead story gets a large picture and the full abstract; the rest sit in a grid with thumbnails, bylines and ages."
+    },
+    {
+      "head": "Budget.",
+      "text": "Only the open tab is fetched, every 15 minutes: 96 calls a day plus your tab changes, inside the NYT's 500 a day per key."
+    }
+  ]
+}

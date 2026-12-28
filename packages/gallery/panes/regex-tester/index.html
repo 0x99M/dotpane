@@ -1,0 +1,39 @@
+<div class="pane">
+  <div class="pattern">
+    <span aria-hidden="true">/</span>
+    <input
+      id="pattern"
+      spellcheck="false"
+      autocomplete="off"
+      aria-label="Pattern"
+      placeholder="pattern"
+    />
+    <span aria-hidden="true">/</span>
+    <div class="flags" role="group" aria-label="Flags">
+      <button type="button" data-flag="g" title="Global: every match">g</button>
+      <button type="button" data-flag="i" title="Ignore case">i</button>
+      <button type="button" data-flag="m" title="Multiline: ^ and $ at each line">m</button>
+      <button type="button" data-flag="s" title="Dot matches new lines">s</button>
+      <button type="button" data-flag="u" title="Unicode">u</button>
+    </div>
+  </div>
+  <textarea
+    id="text"
+    data-dash-private
+    spellcheck="false"
+    maxlength="20000"
+    aria-label="Test text"
+    placeholder="Text to test"
+  ></textarea>
+  <div
+    role="group"
+    id="view"
+    data-dash-private
+    class="view"
+    aria-label="Text with matches marked"
+  ></div>
+  <div class="foot">
+    <p id="status" class="status" aria-live="polite"></p>
+    <button id="run" type="button" class="primary" hidden>Run anyway</button>
+  </div>
+</div>

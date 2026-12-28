@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1a1c1f}a:hover{color:#000}
+</style>
+</helmet>
+<div style="position: relative; box-sizing: border-box; display: grid; place-items: center; min-height: 100vh; padding: 24px 16px; overflow: hidden; background-color: #eceef1; background-size: 96px 64px; background-image: radial-gradient(circle at 0 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 0, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 0 100%, #aab0ba 1.6px, transparent 2.3px), radial-gradient(circle at 100% 100%, #aab0ba 1.6px, transparent 2.3px); color: #1a1c1f; font-family: Manrope, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.45">
+
+<div aria-hidden="true" style="position: absolute; right: -160px; bottom: -200px; width: 720px; height: 720px; background: radial-gradient(closest-side, rgba(201, 242, 77, 0.8), rgba(201, 242, 77, 0))"></div>
+<div aria-hidden="true" style="position: absolute; left: -200px; top: -240px; width: 760px; height: 760px; background: radial-gradient(closest-side, rgba(183, 156, 255, 0.55), rgba(183, 156, 255, 0))"></div>
+<div aria-hidden="true" style="position: absolute; left: 8%; bottom: -320px; width: 640px; height: 640px; background: radial-gradient(closest-side, rgba(109, 155, 255, 0.45), rgba(109, 155, 255, 0))"></div>
+<svg viewBox="0 0 760 760" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 760px; height: 760px; transform: translate(-50%, -50%); fill: none; stroke: #1a1c1f; stroke-opacity: 0.32; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 0.1 14"><circle cx="380" cy="380" r="372"></circle><circle cx="380" cy="380" r="316"></circle></svg>
+
+<main style="position: relative; width: 100%; max-width: 420px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 34px 30px 28px; border-radius: 32px; background: #ffffff; box-shadow: 0 2px 6px rgba(20, 24, 32, 0.05), 0 30px 80px rgba(20, 24, 32, 0.14)">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg viewBox="0 0 24 24" role="img" aria-label="Dotpane" style="width: 30px; height: 30px; fill: #1a1c1f"><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg>
+<span style="font-size: 19px; font-weight: 700; letter-spacing: -0.02em">dotpane</span>
+</div>
+
+<h1 style="margin: 8px 0 0; font-size: 30px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1">Sign in to Dotpane</h1>
+
+<sc-if value="{{isError}}" hint-placeholder-val="{{false}}">
+<p role="alert" style="margin: 0; padding: 12px 16px; border-radius: 16px; background: #fdecea; color: #912018; font-size: 13.5px; font-weight: 600">Dotpane is invite-only right now. Ask for an invite.</p>
+</sc-if>
+
+<sc-if value="{{isForm}}" hint-placeholder-val="{{true}}">
+<label style="display: flex; flex-direction: column; gap: 6px; margin-top: 4px; font-size: 12px; font-weight: 600; color: #5b6270">Email<input type="email" value="you@example.com" autocomplete="email" style="height: 52px; box-sizing: border-box; padding: 0 16px; border: 0; border-radius: 18px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 600"></label>
+<button onClick="{{send}}" style="min-height: 54px; border: 0; border-radius: 999px; background: #c9f24d; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Email me a link</button>
+</sc-if>
+
+<sc-if value="{{isSent}}" hint-placeholder-val="{{false}}">
+<div role="status" style="display: flex; flex-direction: column; gap: 14px">
+<svg viewBox="0 0 64 64" aria-hidden="true" style="width: 64px; height: 64px; fill: none; stroke: #1a1c1f; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round"><rect x="2" y="2" width="60" height="60" rx="20" style="fill: #c9f24d; stroke: none"></rect><rect x="16" y="22" width="32" height="22" rx="5"></rect><path d="M17 25l15 11 15-11"></path></svg>
+<p style="margin: 0; font-size: 17px; font-weight: 600; letter-spacing: -0.01em">Check your inbox. The link works for 15 minutes.</p>
+<button onClick="{{back}}" style="min-height: 54px; border: 0; border-radius: 999px; background: #f1f3f5; color: #1a1c1f; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Use a different email</button>
+</div>
+</sc-if>
+
+<div aria-hidden="true" style="display: flex; align-items: center; gap: 12px; font-size: 12px; color: #5b6270"><span style="flex: 1; height: 1px; background: #e4e7eb"></span>or<span style="flex: 1; height: 1px; background: #e4e7eb"></span></div>
+<a href="Canvas.dc.html" style="display: grid; place-items: center; min-height: 54px; border-radius: 999px; background: #1a1c1f; color: #ffffff; font-size: 15px; font-weight: 700; text-decoration: none">Continue with GitHub</a>
+</main>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"step":{"editor":"enum","options":["form","sent","invite needed"],"default":"form"},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const step = (this.state && this.state.step) || this.props.step || 'form';
+    return {
+      isForm: step !== 'sent',
+      isError: step === 'invite needed',
+      isSent: step === 'sent',
+      send: () => this.setState({ step: 'sent' }),
+      back: () => this.setState({ step: 'form' }),
+    };
+  }
+}
+</script>
+</body>
+</html>

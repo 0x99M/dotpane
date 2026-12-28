@@ -1,0 +1,19 @@
+{
+  "name": "Subnet planner",
+  "description": "IPv4 and IPv6 subnets in one place: full facts for any CIDR (compressed and expanded IPv6, host ranges, range type, reverse DNS zone), a network split into smaller subnets by prefix or by hosts needed, and a list of networks checked for overlaps, merged into the fewest CIDRs, and searched for the longest match of an address. Works in your browser.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Info", "Split", "Lists"],
+      "default": "Info"
+    },
+    "network": {
+      "type": "string",
+      "label": "Network",
+      "default": "10.0.0.0/16"
+    }
+  },
+  "network": []
+}

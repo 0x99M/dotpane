@@ -1,0 +1,20 @@
+{
+  "order": 1406,
+  "summary": "Lemon Squeezy MRR, subscriptions by status and the next renewals.",
+  "tags": ["lemon-squeezy", "subscriptions", "mrr", "saas", "revenue"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 15 minutes the pane reads your Lemon Squeezy subscriptions, 100 a page, with your API key as a placeholder. Prices and store currencies are read every 6 hours."
+    },
+    {
+      "head": "Add up.",
+      "text": "Each active, past-due or cancelled but still running subscription’s price times its quantity becomes a monthly amount (yearly ÷ 12, weekly × 52 ÷ 12) before tax and discounts: that is your MRR."
+    },
+    {
+      "head": "Show.",
+      "text": "Counts per status sit below, then the next five renewals with the customer, the variant and the date."
+    }
+  ]
+}

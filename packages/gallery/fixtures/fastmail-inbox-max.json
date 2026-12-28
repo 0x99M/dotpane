@@ -1,0 +1,151 @@
+{
+  "responses": [
+    {
+      "match": ["api.fastmail.com/jmap/session"],
+      "json": {
+        "capabilities": {
+          "urn:ietf:params:jmap:core": {
+            "maxSizeUpload": 50000000,
+            "maxConcurrentUpload": 4,
+            "maxSizeRequest": 10000000,
+            "maxConcurrentRequests": 4,
+            "maxCallsInRequest": 50,
+            "maxObjectsInGet": 4096,
+            "maxObjectsInSet": 4096,
+            "collationAlgorithms": ["i;ascii-numeric", "i;ascii-casemap", "i;octet"]
+          },
+          "urn:ietf:params:jmap:mail": {}
+        },
+        "accounts": {
+          "u1a2b3c4d": {
+            "name": "ada@example.com",
+            "isPersonal": true,
+            "isReadOnly": false,
+            "accountCapabilities": { "urn:ietf:params:jmap:mail": {} }
+          }
+        },
+        "primaryAccounts": {
+          "urn:ietf:params:jmap:core": "u1a2b3c4d",
+          "urn:ietf:params:jmap:mail": "u1a2b3c4d"
+        },
+        "username": "ada@example.com",
+        "apiUrl": "https://api.fastmail.com/jmap/api/",
+        "downloadUrl": "https://www.fastmailusercontent.com/jmap/download/{accountId}/{blobId}/{name}?type={type}",
+        "uploadUrl": "https://api.fastmail.com/jmap/upload/{accountId}/",
+        "eventSourceUrl": "https://api.fastmail.com/jmap/event/",
+        "state": "cyrus-0;p-5;vfs-0"
+      }
+    },
+    {
+      "match": ["api.fastmail.com/jmap/api/"],
+      "method": "POST",
+      "json": {
+        "methodResponses": [
+          [
+            "Mailbox/get",
+            {
+              "accountId": "u1a2b3c4d",
+              "state": "J7136",
+              "list": [
+                {
+                  "id": "P-F",
+                  "name": "Inbox",
+                  "role": "inbox",
+                  "unreadEmails": 3,
+                  "totalEmails": 214,
+                  "sortOrder": 1
+                },
+                {
+                  "id": "P2F",
+                  "name": "Archive",
+                  "role": "archive",
+                  "unreadEmails": 0,
+                  "totalEmails": 5120,
+                  "sortOrder": 3
+                },
+                {
+                  "id": "P3F",
+                  "name": "Sent",
+                  "role": "sent",
+                  "unreadEmails": 0,
+                  "totalEmails": 860,
+                  "sortOrder": 5
+                },
+                {
+                  "id": "P4F",
+                  "name": "Newsletters",
+                  "role": null,
+                  "unreadEmails": 12,
+                  "totalEmails": 140,
+                  "sortOrder": 10
+                }
+              ],
+              "notFound": []
+            },
+            "m"
+          ],
+          [
+            "Email/query",
+            {
+              "accountId": "u1a2b3c4d",
+              "queryState": "J7136:0",
+              "canCalculateChanges": true,
+              "position": 0,
+              "ids": ["Mf1d2c3b4", "Mf1d2c3b5", "Mf1d2c3b6"],
+              "total": 214
+            },
+            "e"
+          ],
+          [
+            "Email/get",
+            {
+              "accountId": "u1a2b3c4d",
+              "state": "J7136",
+              "list": [
+                {
+                  "id": "Mf1d2c3b4",
+                  "subject": "Your invoice for November",
+                  "from": [{ "name": "Example Billing", "email": "billing@example.com" }],
+                  "receivedAt": "__AGO_20m__",
+                  "preview": "Hi Ada, your invoice for November is ready. The total is due on the 30th.",
+                  "keywords": {}
+                },
+                {
+                  "id": "Mf1d2c3b5",
+                  "subject": "Lunch on Thursday?",
+                  "from": [{ "name": "Grace Example", "email": "grace@example.org" }],
+                  "receivedAt": "__AGO_3h__",
+                  "preview": "Are you free on Thursday around noon? The new place on the corner opened.",
+                  "keywords": { "$flagged": true }
+                },
+                {
+                  "id": "Mf1d2c3b6",
+                  "subject": "Re: launch checklist",
+                  "from": [{ "name": "", "email": "lin@example.net" }],
+                  "receivedAt": "__AGO_1d__",
+                  "preview": "Added the last two items. Ready when you are.",
+                  "keywords": { "$seen": true }
+                }
+              ],
+              "notFound": []
+            },
+            "g"
+          ],
+          [
+            "Email/query",
+            {
+              "accountId": "u1a2b3c4d",
+              "queryState": "J7136:0",
+              "canCalculateChanges": true,
+              "position": 0,
+              "ids": [],
+              "total": 5
+            },
+            "f"
+          ]
+        ],
+        "sessionState": "cyrus-0;p-5;vfs-0"
+      }
+    }
+  ]
+}

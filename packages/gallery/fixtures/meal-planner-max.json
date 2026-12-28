@@ -1,0 +1,18 @@
+{
+  "storage": {
+    "plan": {
+      "__TODAY__": { "Breakfast": "Porridge", "Lunch": "Leftovers", "Dinner": "Pasta bake" }
+    },
+    "recipes": [
+      {
+        "id": 1,
+        "name": "Pasta bake",
+        "lines": ["200 g pasta", "1 can tomatoes", "100 g cheese", "Basil"]
+      },
+      { "id": 2, "name": "Porridge", "lines": ["80 g oats", "250 ml milk", "1 tbsp honey"] }
+    ],
+    "templates": [
+      { "name": "Busy week", "days": [{ "Dinner": "Pasta bake" }, {}, {}, {}, {}, {}, {}] }
+    ]
+  }
+}

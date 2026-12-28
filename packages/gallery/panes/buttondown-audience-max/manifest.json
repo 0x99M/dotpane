@@ -1,0 +1,13 @@
+{
+  "name": "Newsletter growth",
+  "description": "Your Buttondown newsletter in depth: sign-ups per day for 30 days, and open and click rates for your last 12 emails as a chart and a list.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "secrets": {
+    "BUTTONDOWN_KEY": {
+      "label": "Buttondown API key",
+      "hosts": ["api.buttondown.com"],
+      "required": true
+    }
+  },
+  "network": ["api.buttondown.com"]
+}

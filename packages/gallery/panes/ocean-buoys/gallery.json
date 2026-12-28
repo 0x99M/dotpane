@@ -1,0 +1,21 @@
+{
+  "order": 1914,
+  "plan": "pro",
+  "summary": "Latest wave height, period and wind at a NOAA ocean buoy, in feet and knots or metric.",
+  "tags": ["ocean", "waves", "surf", "noaa", "weather", "science"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the public five-day text file of your NDBC station. No key is needed."
+    },
+    {
+      "head": "Pick.",
+      "text": "Buoys don't measure everything every time, so each value comes from the newest line that has it: waves, period and direction, wind and gusts, water temperature."
+    },
+    {
+      "head": "Show.",
+      "text": "Wave height is the big number, with the period and the direction the waves come from below it, in US or metric units as you choose."
+    }
+  ]
+}

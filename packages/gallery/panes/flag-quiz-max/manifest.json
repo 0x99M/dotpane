@@ -1,0 +1,16 @@
+{
+  "name": "Flag challenge",
+  "description": "Flags three ways: name the country for a flag, find the flag for a country among four, or race through as many as you can in 60 seconds. Flags you miss come back more often, best streaks and sprint scores are kept, and a Learn tab shows every flag with its name. 91 flags drawn by the pane from simple shapes at 3:2; no images, works offline.",
+  "size": {
+    "default": [7, 5],
+    "min": [4, 4]
+  },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Flags from",
+      "options": ["The whole world", "Africa", "The Americas", "Asia and Oceania", "Europe"],
+      "default": "The whole world"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "props": {
+    "wallets": [
+      "Main 86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+      "Savings 11111111111111111111111111111111"
+    ]
+  },
+  "responses": [
+    {
+      "match": ["api.helius.xyz/v1/wallet/86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY/balances"],
+      "json": {
+        "balances": [
+          {
+            "mint": "So11111111111111111111111111111111111111111",
+            "symbol": "SOL",
+            "name": "Solana",
+            "balance": 1.5,
+            "decimals": 9,
+            "pricePerToken": 145.32,
+            "usdValue": 217.98,
+            "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin",
+            "balance": 1000.5,
+            "decimals": 6,
+            "pricePerToken": 1.0,
+            "usdValue": 1000.5,
+            "logoUri": "https://example.com/usdc-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+            "symbol": "JitoSOL",
+            "name": "Jito Staked SOL",
+            "balance": 35.688813508,
+            "decimals": 9,
+            "pricePerToken": 56.47943,
+            "usdValue": 2015.6838854339217,
+            "logoUri": "https://example.com/jitosol-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+            "symbol": "Bonk",
+            "name": "Bonk",
+            "balance": 2500000,
+            "decimals": 5,
+            "pricePerToken": 1.92271e-5,
+            "usdValue": 48.06775,
+            "logoUri": "https://example.com/bonk-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "7Xq8wXyXVqfBPPqVJjPDwG9zN5wCVxBYZ6z7vPYBzr6F",
+            "symbol": "",
+            "name": "",
+            "balance": 120,
+            "decimals": 6,
+            "pricePerToken": null,
+            "usdValue": null,
+            "logoUri": null,
+            "tokenProgram": "token-2022"
+          }
+        ],
+        "totalUsdValue": 3282.23,
+        "pagination": { "page": 1, "limit": 100, "hasMore": false }
+      }
+    },
+    {
+      "match": ["api.helius.xyz/v1/wallet/11111111111111111111111111111111/balances"],
+      "json": {
+        "balances": [
+          {
+            "mint": "So11111111111111111111111111111111111111111",
+            "symbol": "SOL",
+            "name": "Solana",
+            "balance": 12.25,
+            "decimals": 9,
+            "pricePerToken": 145.32,
+            "usdValue": 1780.17,
+            "logoUri": "https://example.com/sol-logo.png",
+            "tokenProgram": "spl-token"
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "name": "USD Coin",
+            "balance": 250,
+            "decimals": 6,
+            "pricePerToken": 1.0,
+            "usdValue": 250,
+            "logoUri": "https://example.com/usdc-logo.png",
+            "tokenProgram": "spl-token"
+          }
+        ],
+        "totalUsdValue": 2030.17,
+        "pagination": { "page": 1, "limit": 100, "hasMore": false }
+      }
+    },
+    {
+      "match": ["api.helius.xyz/v1/wallet/86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY/history"],
+      "json": {
+        "data": [
+          {
+            "signature": "5wHu1qwD7Jsj3xqWjdSEJmYr3Q5f5RjXqjqQJ7jqEj7jqEj7jqEj7jqEj7jqEj7jqE",
+            "timestamp": "__UNIX_AGO_40m__",
+            "slot": 250000000,
+            "fee": 5e-6,
+            "feePayer": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+            "error": null,
+            "balanceChanges": [
+              {
+                "mint": "So11111111111111111111111111111111111111111",
+                "amount": -0.05,
+                "decimals": 9
+              },
+              {
+                "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "amount": 50.0,
+                "decimals": 6
+              }
+            ]
+          },
+          {
+            "signature": "3kPq8uWZ9nYt2Lm4Vx7bR1sD6fG8hJ2kL5mN7pQ9rS1tU3vW5xY7zA9bC2dE4fG6hJ8kL1mN3pQ5rS7tU9vW2",
+            "timestamp": "__UNIX_AGO_7h__",
+            "slot": 249990000,
+            "fee": 5e-6,
+            "feePayer": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+            "error": null,
+            "balanceChanges": [{ "mint": "SOL", "amount": 0.75, "decimals": 9 }]
+          },
+          {
+            "signature": "2gH4jK6lM8nP1qR3sT5uV7wX9yZ2aB4cD6eF8gH1jK3lM5nP7qR9sT2uV4wX6yZ8aB1cD3eF5gH7jK9lM2nP4",
+            "timestamp": "__UNIX_AGO_2d__",
+            "slot": 249900000,
+            "fee": 5e-6,
+            "feePayer": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+            "error": { "InstructionError": [0, "Custom"] },
+            "balanceChanges": [
+              {
+                "mint": "So11111111111111111111111111111111111111111",
+                "amount": -5e-6,
+                "decimals": 9
+              }
+            ]
+          }
+        ],
+        "pagination": {
+          "hasMore": true,
+          "nextCursor": "2gH4jK6lM8nP1qR3sT5uV7wX9yZ2aB4cD6eF8gH1jK3lM5nP7qR9sT2uV4wX6yZ8aB1cD3eF5gH7jK9lM2nP4"
+        }
+      }
+    }
+  ]
+}

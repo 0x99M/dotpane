@@ -1,0 +1,14 @@
+{
+  "name": "Everhour week",
+  "description": "Your Everhour week: hours per day stacked by project, totals per project, and this week's tasks with Start and Stop buttons for the timer.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {},
+  "secrets": {
+    "EVERHOUR_KEY": {
+      "label": "Everhour API key (bottom of your profile page)",
+      "hosts": ["api.everhour.com"],
+      "required": true
+    }
+  },
+  "network": ["api.everhour.com"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 1017,
+  "plan": "max",
+  "extends": "space-weather",
+  "summary": "Kp for the last day and the next three, solar wind, NOAA storm scales and the latest alerts.",
+  "tags": ["space", "aurora", "science", "noaa", "charts"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Kp chart.",
+      "text": "Every 15 minutes the pane reads NOAA's Kp index and forecast and draws a bar per 3 hours: the last day as measured, the next three days as predicted, storm levels in lime."
+    },
+    {
+      "head": "Solar wind.",
+      "text": "It reads the solar wind speed and the magnetic field (Bz and Bt) at L1 and keeps the readings in pane storage, so a trend line grows over the last day."
+    },
+    {
+      "head": "Scales.",
+      "text": "NOAA's R, S and G scales show what is happening now and the chances for today and the next two days, with an aurora estimate for your place."
+    },
+    {
+      "head": "Alerts.",
+      "text": "Every hour it reads SWPC's alerts, watches and warnings and lists the newest; open one to read the full message."
+    }
+  ]
+}

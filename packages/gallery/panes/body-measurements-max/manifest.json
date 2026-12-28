@@ -1,0 +1,18 @@
+{
+  "name": "Body trends",
+  "description": "Log several body measurements for any date and see each one as a chart with a 7-entry moving average over 30, 90 or 365 days, a goal with the distance still to go, and a list of entries you can remove. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "measurements": {
+      "type": "string[]",
+      "label": "Measurements (up to 8; a name with weight is a weight, with % a percentage)",
+      "default": ["Weight", "Waist", "Hips", "Chest", "Arm", "Thigh"]
+    },
+    "units": {
+      "type": "select",
+      "label": "Units",
+      "options": ["kg and cm", "lb and in"],
+      "default": "kg and cm"
+    }
+  }
+}

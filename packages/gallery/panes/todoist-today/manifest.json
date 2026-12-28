@@ -1,0 +1,20 @@
+{
+  "name": "Todoist today",
+  "description": "Your Todoist tasks for today and the overdue ones, the most urgent first.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "filter": {
+      "type": "string",
+      "label": "Todoist filter",
+      "default": "today | overdue"
+    }
+  },
+  "secrets": {
+    "TODOIST_TOKEN": {
+      "label": "Todoist API token (Settings → Integrations → Developer)",
+      "hosts": ["api.todoist.com"],
+      "required": true
+    }
+  },
+  "network": ["api.todoist.com"]
+}

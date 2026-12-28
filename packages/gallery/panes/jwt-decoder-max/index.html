@@ -1,0 +1,76 @@
+<div class="pane">
+  <div class="top">
+    <textarea
+      id="token"
+      data-dash-private
+      spellcheck="false"
+      aria-label="JSON Web Token"
+      placeholder="Paste a JWT here"
+    ></textarea>
+    <div class="life">
+      <p id="status" class="status" aria-live="polite"></p>
+      <p id="countdown" class="countdown"></p>
+      <div class="meter" aria-hidden="true"><span id="fill"></span></div>
+      <small id="span" class="muted"></small>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-tab="claims">Claims</button>
+    <button type="button" role="tab" data-tab="json">JSON</button>
+    <button type="button" role="tab" data-tab="verify">Verify</button>
+    <button type="button" role="tab" data-tab="history">History</button>
+  </div>
+  <section data-panel="claims" class="panel">
+    <table class="claims">
+      <thead>
+        <tr>
+          <th scope="col">Claim</th>
+          <th scope="col">Value</th>
+          <th scope="col">Meaning</th>
+        </tr>
+      </thead>
+      <tbody id="rows" data-dash-private></tbody>
+    </table>
+  </section>
+  <section data-panel="json" class="panel">
+    <div class="bar">
+      <button id="copy-payload" type="button" class="quiet">Copy payload</button>
+      <span id="sig" class="muted"></span>
+    </div>
+    <div class="cols">
+      <pre id="header" data-dash-private class="json" aria-label="Header"></pre>
+      <pre id="payload" data-dash-private class="json" aria-label="Payload"></pre>
+    </div>
+  </section>
+  <section data-panel="verify" class="panel">
+    <p id="v-alg" class="muted"></p>
+    <div id="v-hmac" class="field">
+      <input
+        id="secret"
+        type="password"
+        autocomplete="off"
+        placeholder="Shared secret"
+        aria-label="Shared secret"
+      />
+      <label class="check"><input id="b64" type="checkbox" /> Base64</label>
+    </div>
+    <textarea
+      id="pubkey"
+      class="key"
+      spellcheck="false"
+      aria-label="Public key"
+      placeholder='Public key: PEM (BEGIN PUBLIC KEY), a JWK, or a JWK set {"keys": [...]}'
+    ></textarea>
+    <div class="bar">
+      <button id="verify" type="button" class="primary">Verify signature</button>
+      <span id="v-result" class="result" aria-live="polite"></span>
+    </div>
+  </section>
+  <section data-panel="history" class="panel">
+    <div class="bar">
+      <span id="h-sum" class="muted"></span>
+      <button id="clear" type="button" class="quiet">Clear history</button>
+    </div>
+    <ul id="history" data-dash-private class="history" aria-label="Decoded tokens"></ul>
+  </section>
+</div>

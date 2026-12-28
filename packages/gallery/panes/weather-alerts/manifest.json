@@ -1,0 +1,13 @@
+{
+  "name": "Weather alerts",
+  "description": "The active watches, warnings and advisories from the US National Weather Service for one state, the most severe first, with the area each one covers and when it ends. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "state": {
+      "type": "string",
+      "label": "US state or territory (two-letter code, e.g. TX)",
+      "default": "TX"
+    }
+  },
+  "network": ["api.weather.gov"]
+}

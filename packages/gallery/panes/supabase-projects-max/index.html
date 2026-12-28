@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <strong>Supabase health</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Projects"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <ul id="health" class="tiles" aria-label="Service health"></ul>
+      <h3 id="api-label" data-dash-private>API requests</h3>
+      <dl id="totals" data-dash-private class="stats"></dl>
+      <svg id="chart" data-dash-private class="chart" role="img" aria-label="API requests"></svg>
+      <h3 id="fn-label">Edge functions</h3>
+      <ul id="functions" class="events" aria-label="Edge functions"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

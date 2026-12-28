@@ -1,0 +1,25 @@
+{
+  "name": "Pipeline board",
+  "description": "GitLab.com CI/CD over the last 30 pipelines of a project: a duration chart coloured by result, the success rate and median time, every stage and job of the pipeline you pick, and a button to retry a failed pipeline.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project path (group/project)",
+      "default": "gitlab-org/cli"
+    },
+    "ref": {
+      "type": "string",
+      "label": "Only this branch or tag (empty for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the api scope (read_api if you never retry)",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Gift planner",
+  "description": "Gifts for everyone across the year: each gift's price and whether it is an idea, bought, wrapped or given; a budget per person and per occasion with spent against budget; occasion dates with the days to go; and totals for the year. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "PLN",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

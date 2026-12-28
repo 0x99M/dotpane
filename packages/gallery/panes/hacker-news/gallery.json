@@ -1,0 +1,20 @@
+{
+  "order": 902,
+  "summary": "The top stories on Hacker News, with points, comments and how long ago they were posted.",
+  "tags": ["news", "hacker-news", "tech", "reading"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Rank.",
+      "text": "Every 30 minutes the pane asks the official Hacker News API for the current front-page ranking. No key is needed."
+    },
+    {
+      "head": "Read.",
+      "text": "It then reads the top stories one by one, 10 at most, so a pane open all day stays well inside your monthly calls."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the title linking to the story, its points, a link to the comments, the age and the site it comes from."
+    }
+  ]
+}

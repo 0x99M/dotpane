@@ -1,0 +1,32 @@
+<div class="pane">
+  <header>
+    <img id="avatar" data-dash-private class="avatar" alt="" hidden />
+    <div class="who">
+      <p id="persona" data-dash-private class="name">Steam</p>
+      <p id="state" data-dash-private class="muted"></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Show">
+      <button type="button" role="tab" data-tab="library">Library</button>
+      <button type="button" role="tab" data-tab="achievements">Achievements</button>
+      <button type="button" role="tab" data-tab="friends">Friends <span id="online"></span></button>
+    </div>
+  </header>
+  <section id="library" class="view">
+    <p id="libstats" data-dash-private class="muted"></p>
+    <svg id="chart" data-dash-private role="img" aria-label="Most played games"></svg>
+  </section>
+  <section id="achievements" class="view" hidden>
+    <label class="pick"
+      ><span class="muted">Game</span>
+      <select id="game" data-dash-private></select>
+    </label>
+    <div class="progress"><div id="bar" class="fill"></div></div>
+    <p id="achstats" data-dash-private class="name"></p>
+    <ol id="unlocks" data-dash-private class="rows"></ol>
+  </section>
+  <section id="friends" class="view" hidden>
+    <ol id="people" data-dash-private class="rows"></ol>
+  </section>
+  <p id="msg" class="msg" hidden></p>
+  <footer>Data from Steam</footer>
+</div>

@@ -1,0 +1,15 @@
+{
+  "name": "New exoplanets",
+  "description": "The latest confirmed exoplanets from the NASA Exoplanet Archive: how each was found, its size, orbit and distance, and how many planets are confirmed in all. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "months": {
+      "type": "number",
+      "label": "Discoveries published in the last … months",
+      "min": 1,
+      "max": 24,
+      "default": 6
+    }
+  },
+  "network": ["exoplanetarchive.ipac.caltech.edu"]
+}

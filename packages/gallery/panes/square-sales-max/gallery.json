@@ -1,0 +1,26 @@
+{
+  "order": 3507,
+  "plan": "max",
+  "extends": "square-sales",
+  "summary": "Thirty days of Square sales with a daily chart, top items and a split by location.",
+  "tags": ["square", "payments", "sales", "retail", "analytics"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Load.",
+      "text": "The pane reads your active Square locations, then the completed orders of the last 30 days. The full history is reloaded every 6 hours."
+    },
+    {
+      "head": "Top up.",
+      "text": "Every 10 minutes it only asks for orders closed since the last check and adds them, so the calls stay few."
+    },
+    {
+      "head": "Chart.",
+      "text": "The 30 days view draws sales per day, today in lime and weekends in grey, and names your best day."
+    },
+    {
+      "head": "Split.",
+      "text": "Top items ranks line items by revenue with the quantity sold; Locations compares your shops."
+    }
+  ]
+}

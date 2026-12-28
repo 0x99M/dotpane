@@ -1,0 +1,26 @@
+{
+  "order": 4913,
+  "plan": "max",
+  "extends": "dots-and-boxes",
+  "summary": "Dots and boxes from 3 by 3 to 7 by 7, two players or three computer levels, with undo, hints and your record.",
+  "tags": ["fun", "games", "pencil-game", "strategy", "dots-and-boxes", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set up.",
+      "text": "Pick a board from 3 by 3 to 7 by 7 boxes, then play a friend on the same screen or the computer at Easy, Medium or Hard."
+    },
+    {
+      "head": "Play the endgame.",
+      "text": "Hard counts the chains and loops left. When keeping control is worth it, it leaves you the last two boxes of a chain (four of a loop) so you must open the next one."
+    },
+    {
+      "head": "Help.",
+      "text": "Undo takes back your last line and the computer's reply, or one line in a two-player game. Hint shows the line Hard would draw. Keys: U and H."
+    },
+    {
+      "head": "Record.",
+      "text": "Wins, losses and draws per level, your last 30 games with their scores and a chart of the last 20 margins are kept in dash.storage."
+    }
+  ]
+}

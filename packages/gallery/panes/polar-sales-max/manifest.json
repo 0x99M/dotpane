@@ -1,0 +1,21 @@
+{
+  "name": "Polar revenue board",
+  "description": "Polar revenue, orders, MRR and subscriptions for 7, 30 or 90 days compared with the period before, with your active subscriptions and revenue per product.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["7 days", "30 days", "90 days"],
+      "default": "30 days"
+    }
+  },
+  "secrets": {
+    "POLAR_TOKEN": {
+      "label": "Polar organization token: orders, metrics, subscriptions and products read",
+      "hosts": ["api.polar.sh"],
+      "required": true
+    }
+  },
+  "network": ["api.polar.sh"]
+}

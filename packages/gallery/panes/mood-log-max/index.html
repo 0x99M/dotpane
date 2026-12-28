@@ -1,0 +1,29 @@
+<div class="pane">
+  <section class="edit" aria-label="Day">
+    <header>
+      <span id="day">Today</span>
+      <button id="back" type="button" hidden>Back to today</button>
+    </header>
+    <div id="faces" class="faces" role="group" aria-label="Mood"></div>
+    <div id="tags" class="tags" role="group" aria-label="Tags"></div>
+    <label for="note" class="label">Note <span id="status"></span></label>
+    <textarea id="note" data-dash-private maxlength="280" placeholder="What made it so?"></textarea>
+  </section>
+  <section class="look" aria-label="Last 90 days">
+    <header>
+      <span>Last 90 days</span>
+      <span id="summary"></span>
+    </header>
+    <div id="calendar" class="calendar" role="group" aria-label="Mood calendar, pick a day"></div>
+    <div class="lower">
+      <div class="block">
+        <span class="label">By weekday</span>
+        <svg id="weekdays" role="img" aria-label="Average mood by weekday"></svg>
+      </div>
+      <div class="block">
+        <span class="label">With tags</span>
+        <ul id="tagstats"></ul>
+      </div>
+    </div>
+  </section>
+</div>

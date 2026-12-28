@@ -1,0 +1,20 @@
+{
+  "name": "QR studio",
+  "description": "QR codes for links, text, Wi-Fi networks and contact cards, with your own colours, margin, export size and error correction level (L, M, Q or H). Copy the code as SVG and keep a list of saved codes in pane storage. Nothing is sent anywhere.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "preset": {
+      "type": "select",
+      "label": "Open with",
+      "options": ["Text or link", "Wi-Fi", "Contact"],
+      "default": "Text or link"
+    },
+    "level": {
+      "type": "select",
+      "label": "Error correction to start with",
+      "options": ["L", "M", "Q", "H"],
+      "default": "M"
+    }
+  },
+  "network": []
+}

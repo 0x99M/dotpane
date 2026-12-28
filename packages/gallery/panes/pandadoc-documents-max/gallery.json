@@ -1,0 +1,27 @@
+{
+  "order": 3515,
+  "plan": "max",
+  "extends": "pandadoc-documents",
+  "summary": "PandaDoc documents on a status board, signing speed, and reminders to the people who haven't signed.",
+  "note": "PandaDoc’s API needs a PandaDoc plan that includes API access.",
+  "tags": ["pandadoc", "documents", "e-signature", "sales", "reminders"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Read.",
+      "text": "Every 10 minutes the pane reads your 100 most recently changed PandaDoc documents and sorts them onto a board by status."
+    },
+    {
+      "head": "Measure.",
+      "text": "The tiles count what waits for a signature, what was signed in 30 days, the median days from sending to signing, and what expires soon."
+    },
+    {
+      "head": "Check.",
+      "text": "In Waiting, press Recipients on a document to see who has signed and who hasn't; the details are fetched only then."
+    },
+    {
+      "head": "Remind.",
+      "text": "Press Remind, then Send to confirm: PandaDoc emails a reminder to everyone who still has to act on the document."
+    }
+  ]
+}

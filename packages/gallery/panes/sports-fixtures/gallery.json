@@ -1,0 +1,21 @@
+{
+  "order": 4608,
+  "plan": "pro",
+  "summary": "The next matches of your team, in any sport, with a countdown to the first one.",
+  "tags": ["sports", "football", "fixtures", "schedule", "thesportsdb"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Pick a team.",
+      "text": "Set the team's TheSportsDB ID in the settings: the number in its page address on thesportsdb.com. Football, basketball, hockey, rugby and more all work."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks TheSportsDB for the team's next matches, with your API key as a placeholder in the address."
+    },
+    {
+      "head": "Show.",
+      "text": "The next match is shown big with a countdown; the rest are listed with the date in your time zone, the opponent, home or away and the competition."
+    }
+  ]
+}

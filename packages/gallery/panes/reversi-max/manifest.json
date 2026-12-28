@@ -1,0 +1,31 @@
+{
+  "name": "Reversi master",
+  "description": "Reversi against a look-ahead computer with four levels on a 6×6, 8×8 or 10×10 board. Ask for hints, take moves back, follow the move list and the lead chart, and keep a record per level with your best winning margin.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "level": {
+      "type": "select",
+      "label": "Computer level",
+      "options": ["Easy", "Medium", "Hard", "Expert"],
+      "default": "Medium"
+    },
+    "board": {
+      "type": "select",
+      "label": "Board size",
+      "options": ["6×6", "8×8", "10×10"],
+      "default": "8×8"
+    },
+    "first": {
+      "type": "select",
+      "label": "Who starts",
+      "options": ["You", "Computer", "Take turns"],
+      "default": "Take turns"
+    },
+    "showMoves": {
+      "type": "boolean",
+      "label": "Mark the squares you can play",
+      "default": true
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,26 @@
+{
+  "order": 1807,
+  "plan": "max",
+  "extends": "sliding-puzzle",
+  "summary": "Sliding puzzles from 3 × 3 to 6 × 6, with a picture mode, a timer and best scores for every size.",
+  "tags": ["fun", "games", "puzzle", "sliding-puzzle", "high-scores"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Choose a board from 3 × 3 to 6 × 6, and numbered tiles or a picture to put back together."
+    },
+    {
+      "head": "Shuffle.",
+      "text": "Tiles are shuffled at random, then the pane checks the parity rule and fixes the rare board that could never be solved."
+    },
+    {
+      "head": "Race.",
+      "text": "The timer starts with your first move and pauses while the pane is hidden. Click tiles or use the arrow keys."
+    },
+    {
+      "head": "Keep.",
+      "text": "A game in progress for each size, your best moves and time per size and your last solves are kept in dash.storage."
+    }
+  ]
+}

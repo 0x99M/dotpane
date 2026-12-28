@@ -1,0 +1,23 @@
+<div class="pane">
+  <label class="amount">
+    <span>Amount</span>
+    <input id="amount" type="number" inputmode="decimal" min="0" step="any" />
+  </label>
+  <div class="pair">
+    <label
+      ><span class="sr">From</span
+      ><select id="from" aria-label="From currency"></select
+    ></label>
+    <button type="button" id="swap" aria-label="Swap currencies" title="Swap">⇄</button>
+    <label
+      ><span class="sr">To</span
+      ><select id="to" aria-label="To currency"></select
+    ></label>
+  </div>
+  <output id="result" for="amount from to">–</output>
+  <p id="rate"></p>
+  <footer>
+    Rates from
+    <a href="https://frankfurter.dev" target="_blank" rel="noopener noreferrer">Frankfurter</a>
+  </footer>
+</div>

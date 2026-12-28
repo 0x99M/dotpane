@@ -1,0 +1,96 @@
+{
+  "responses": [
+    {
+      "match": ["api.etherscan.io/v2/api", "action=balance"],
+      "json": { "status": "1", "message": "OK", "result": "172774397764084972158218" }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=txlist"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": [
+          {
+            "blockNumber": "23467053",
+            "blockHash": "0xf5646226f819fbdd6b2f1cb99de6e5d17da3d876ec166e69f4e9736c8ebf7ab4",
+            "timeStamp": "__UNIX_AGO_3h__",
+            "hash": "0xf9db905d77704596d3600816bc70201586cfeec13bcf576320e2f38d6ca851a0",
+            "nonce": "8",
+            "transactionIndex": "184",
+            "from": "0x2449ecef5012f0a0e153b278ef4fcc9625bc4c78",
+            "to": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "value": "250000000000000000",
+            "gas": "21000",
+            "gasPrice": "238744402",
+            "input": "0x",
+            "methodId": "0x",
+            "functionName": "",
+            "contractAddress": "",
+            "cumulativeGasUsed": "22498564",
+            "txreceipt_status": "1",
+            "gasUsed": "21000",
+            "confirmations": "589",
+            "isError": "0"
+          },
+          {
+            "blockNumber": "23466120",
+            "blockHash": "0x0a4e1f2d5d1c6c3a3c0e7d2b9c8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c2d1e0f",
+            "timeStamp": "__UNIX_AGO_1d__",
+            "hash": "0x5c19a95c0000000000000000000000002449ecef5012f0a0e153b278ef4fcc96",
+            "nonce": "412",
+            "transactionIndex": "61",
+            "from": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "to": "0xc5102fe9359fd9a28f877a67e36b0f050d81a3cc",
+            "value": "1500000000000000000",
+            "gas": "73271",
+            "gasPrice": "412044402",
+            "input": "0x5c19a95c0000000000000000000000002449ecef5012f0a0e153b278ef4fcc9625bc4c78",
+            "methodId": "0x5c19a95c",
+            "functionName": "delegate(address to)",
+            "contractAddress": "",
+            "cumulativeGasUsed": "12498564",
+            "txreceipt_status": "1",
+            "gasUsed": "48847",
+            "confirmations": "1522",
+            "isError": "0"
+          },
+          {
+            "blockNumber": "23440311",
+            "blockHash": "0x1b2c3d4e5f60718293a4b5c6d7e8f90112233445566778899aabbccddeeff001",
+            "timeStamp": "__UNIX_AGO_4d__",
+            "hash": "0x8e7d6c5b4a39281706f5e4d3c2b1a0998877665544332211ffeeddccbbaa0099",
+            "nonce": "411",
+            "transactionIndex": "12",
+            "from": "0xde0b295669a9fd93d5f28d9ec85e40f4cb697bae",
+            "to": "0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2",
+            "value": "0",
+            "gas": "60000",
+            "gasPrice": "512044402",
+            "input": "0xa9059cbb",
+            "methodId": "0xa9059cbb",
+            "functionName": "transfer(address _to, uint256 _value)",
+            "contractAddress": "",
+            "cumulativeGasUsed": "998564",
+            "txreceipt_status": "0",
+            "gasUsed": "31022",
+            "confirmations": "27331",
+            "isError": "1"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.etherscan.io/v2/api", "action=ethprice"],
+      "json": {
+        "status": "1",
+        "message": "OK",
+        "result": {
+          "ethbtc": "0.0368322132423383",
+          "ethbtc_timestamp": "1759139509",
+          "ethusd": "4129.30651044757",
+          "ethusd_timestamp": "1759139509"
+        }
+      }
+    }
+  ]
+}

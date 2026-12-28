@@ -1,0 +1,54 @@
+<div class="pane">
+  <header>
+    <span>Stripe subscription trends</span>
+    <span id="mode"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">MRR</span><span id="mrr" data-dash-private class="value">–</span>
+      <span id="mrr-change" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">Active</span><span id="active" data-dash-private class="value">–</span>
+      <span id="arpu" data-dash-private class="label"></span>
+    </div>
+    <div class="tile">
+      <span class="label">New · 30 days</span
+      ><span id="new" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Churned · 30 days</span
+      ><span id="churned" data-dash-private class="value">–</span>
+      <span id="churn-rate" data-dash-private class="label"></span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-trend" aria-selected="true">Trend</button>
+    <button type="button" role="tab" id="tab-plans" aria-selected="false">Plans</button>
+    <button type="button" role="tab" id="tab-trials" aria-selected="false">Trials</button>
+    <button type="button" role="tab" id="tab-risk" aria-selected="false">At risk</button>
+  </div>
+  <section id="view-trend" class="view" role="tabpanel" aria-labelledby="tab-trend">
+    <svg
+      id="line"
+      data-dash-private
+      class="chart"
+      viewBox="0 0 600 100"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="MRR at the end of each month"
+    ></svg>
+    <svg
+      id="moves"
+      data-dash-private
+      class="chart small"
+      viewBox="0 0 600 60"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="New and churned subscriptions per month"
+    ></svg>
+    <div class="axis"><span id="first-month"></span><span id="legend"></span><span>Now</span></div>
+  </section>
+  <ol id="list" class="list" role="tabpanel" hidden></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

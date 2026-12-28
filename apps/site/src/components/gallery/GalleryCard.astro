@@ -1,0 +1,153 @@
+---
+// One Gallery pane as a card (SITE-P20, SITE-P21): its picture with sample data, name, summary,
+// the host it reaches and what it needs. The data-* values feed /gallery's search.
+import { galleryPath, needBadge, shotPath, type GalleryPair } from '../../lib/gallery.ts';
+
+interface Props {
+  pane: GalleryPair;
+  /** Heading level of the pane's name. */
+  level?: 2 | 3;
+}
+
+const { pane, level = 2 } = Astro.props;
+const badge = needBadge(pane);
+const where = pane.hosts[0] ?? 'Runs in your browser';
+// Words to search by that the card doesn't show; /gallery adds the card's own text.
+const text = [...new Set([...pane.tags, ...(pane.max === null ? [] : [pane.max.name])])].join(' ').toLowerCase();
+const Heading = level === 2 ? 'h2' : 'h3';
+---
+
+<li class="gc" data-gallery-card data-cat={pane.category} data-kind={pane.kind} data-text={text}>
+  <a href={galleryPath(pane.slug)} class="gc-link">
+    <span class="gc-pic">
+      <img src={shotPath(pane.slug)} width={pane.width} height={pane.height} loading="lazy" decoding="async" alt="" />
+    </span>
+    <span class="gc-body">
+      <Heading class="gc-name">{pane.name}</Heading>
+      <span class="gc-summary">{pane.summary}</span>
+      <span class="gc-foot">
+        <span class="gc-where">{where}</span>
+        <span class={`gc-badge gc-badge-${badge.tone}`} title={badge.title}>{badge.label}</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<style>
+  .gc {
+    display: flex;
+  }
+  .gc[hidden] {
+    display: none;
+  }
+  .gc-link {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--card);
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+    color: var(--body);
+    text-decoration: none;
+    transition:
+      transform 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+  .gc-link:hover {
+    box-shadow: 0 18px 40px rgb(var(--shadow-rgb) / 0.1);
+    transform: translateY(-3px);
+  }
+  .gc-link:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .gc-pic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: var(--wash-2);
+    background-image: radial-gradient(var(--line-3) 1.2px, transparent 1.3px);
+    background-size: 22px 22px;
+  }
+  .gc-pic img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.12);
+  }
+  .gc-body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px 22px 22px;
+  }
+  .gc-name {
+    margin: 0;
+    color: var(--ink);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .gc-summary {
+    display: -webkit-box;
+    overflow: hidden;
+    color: var(--secondary);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .gc-foot {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 13px;
+  }
+  .gc-where {
+    flex: 1 1 auto;
+    overflow: hidden;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .gc-badge {
+    padding: 4px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .gc-badge-lime {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .gc-badge-tint {
+    background: var(--lime-tint);
+    color: var(--ink);
+  }
+  .gc-badge-blue {
+    background: var(--blue-soft);
+    color: var(--blue-ink);
+  }
+  .gc-badge-plain {
+    background: var(--page);
+    color: var(--body);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gc-link {
+      transition: none;
+    }
+  }
+</style>

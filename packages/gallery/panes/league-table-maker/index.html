@@ -1,0 +1,49 @@
+<div class="pane">
+  <header>
+    <b id="title" data-dash-private></b>
+    <span id="count" class="muted"></span>
+  </header>
+  <div class="tabs" role="tablist" aria-label="View">
+    <button id="tab-table" type="button" role="tab">Table</button>
+    <button id="tab-results" type="button" role="tab">Results</button>
+    <button id="tab-teams" type="button" role="tab">Teams</button>
+  </div>
+  <section id="table" class="panel" role="tabpanel" aria-labelledby="tab-table">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th class="name">Team</th>
+          <th title="Played">P</th>
+          <th title="Won">W</th>
+          <th title="Drawn">D</th>
+          <th title="Lost">L</th>
+          <th class="wide" title="Goals for">GF</th>
+          <th class="wide" title="Goals against">GA</th>
+          <th title="Goal difference">GD</th>
+          <th title="Points">Pts</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+  <section id="results" class="panel" role="tabpanel" aria-labelledby="tab-results" hidden>
+    <form id="add-result" class="score">
+      <select id="home" aria-label="Home team"></select>
+      <input id="hs" type="number" min="0" inputmode="numeric" aria-label="Home goals" />
+      <input id="as" type="number" min="0" inputmode="numeric" aria-label="Away goals" />
+      <select id="away" aria-label="Away team"></select>
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <p id="result-error" class="error" hidden></p>
+    <ul id="list" class="list"></ul>
+    <p id="no-results" class="muted">No results yet.</p>
+  </section>
+  <section id="teams" class="panel" role="tabpanel" aria-labelledby="tab-teams" hidden>
+    <form id="add-team" class="row">
+      <input id="team" type="text" maxlength="40" placeholder="Team name" aria-label="Team name" />
+      <button type="submit" class="primary">Add team</button>
+    </form>
+    <ul id="team-list" class="list"></ul>
+  </section>
+</div>

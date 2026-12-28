@@ -1,0 +1,21 @@
+{
+  "name": "Team fixtures",
+  "description": "The next matches of one team in any sport TheSportsDB covers: the next one big with a countdown, then date, opponent, home or away, competition and venue. Uses your TheSportsDB API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "team": {
+      "type": "string",
+      "label": "TheSportsDB team ID, e.g. 133604 for Arsenal",
+      "default": "133604"
+    }
+  },
+  "secrets": {
+    "THESPORTSDB_KEY": {
+      "label": "TheSportsDB API key (the free key 123 shows only one home match)",
+      "hosts": ["www.thesportsdb.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["www.thesportsdb.com"]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 504,
+  "summary": "Your UptimeRobot monitors, up or down, with the ones in trouble on top.",
+  "tags": ["uptimerobot", "uptime", "monitoring", "devops", "status"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane calls UptimeRobot's getMonitors with your read-only API key as a placeholder in the request body."
+    },
+    {
+      "head": "Sort.",
+      "text": "Monitors that are down or seem down come first, then up, then paused or not yet checked."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the monitor's name, its state, the address it checks and how often. The header counts up and down."
+    }
+  ]
+}

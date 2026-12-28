@@ -1,0 +1,65 @@
+{
+  "name": "Translate",
+  "description": "Translate a piece of text into another language with DeepL and your own DeepL API key (Free or Pro). The pane shows the language it detected, and keeps your last translation.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "target": {
+      "type": "select",
+      "label": "Translate into",
+      "options": [
+        "Arabic (AR)",
+        "Bulgarian (BG)",
+        "Chinese, simplified (ZH-HANS)",
+        "Chinese, traditional (ZH-HANT)",
+        "Czech (CS)",
+        "Danish (DA)",
+        "Dutch (NL)",
+        "English, British (EN-GB)",
+        "English, American (EN-US)",
+        "Estonian (ET)",
+        "Finnish (FI)",
+        "French (FR)",
+        "German (DE)",
+        "Greek (EL)",
+        "Hebrew (HE)",
+        "Hungarian (HU)",
+        "Indonesian (ID)",
+        "Italian (IT)",
+        "Japanese (JA)",
+        "Korean (KO)",
+        "Latvian (LV)",
+        "Lithuanian (LT)",
+        "Norwegian (NB)",
+        "Polish (PL)",
+        "Portuguese, Brazil (PT-BR)",
+        "Portuguese, Portugal (PT-PT)",
+        "Romanian (RO)",
+        "Russian (RU)",
+        "Slovak (SK)",
+        "Slovenian (SL)",
+        "Spanish (ES)",
+        "Spanish, Latin America (ES-419)",
+        "Swedish (SV)",
+        "Thai (TH)",
+        "Turkish (TR)",
+        "Ukrainian (UK)",
+        "Vietnamese (VI)"
+      ],
+      "default": "German (DE)"
+    },
+    "plan": {
+      "type": "select",
+      "label": "DeepL plan of your key",
+      "options": ["Free", "Pro"],
+      "default": "Free"
+    }
+  },
+  "secrets": {
+    "DEEPL_API_KEY": {
+      "label": "DeepL API key",
+      "hosts": ["api-free.deepl.com", "api.deepl.com"],
+      "required": true
+    }
+  },
+  "network": ["api-free.deepl.com", "api.deepl.com"]
+}

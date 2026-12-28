@@ -1,0 +1,43 @@
+<div class="pane">
+  <header>
+    <span id="zone" class="title">Grid mix</span>
+    <span id="hour"></span>
+  </header>
+  <dl class="stats">
+    <div>
+      <dt>Carbon</dt>
+      <dd id="g">–</dd>
+    </div>
+    <div>
+      <dt>Fossil-free</dt>
+      <dd id="ff">–</dd>
+    </div>
+    <div>
+      <dt>Renewable</dt>
+      <dd id="re">–</dd>
+    </div>
+    <div>
+      <dt>Net import</dt>
+      <dd id="imp">–</dd>
+    </div>
+  </dl>
+  <div class="body">
+    <div class="chart">
+      <span id="ymax" class="ymax" aria-hidden="true"></span>
+      <svg
+        id="chart"
+        viewBox="0 0 480 200"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Carbon intensity and renewable share over 24 hours"
+      ></svg>
+      <div id="axis" class="axis" aria-hidden="true"></div>
+      <p id="msg" class="msg" hidden></p>
+    </div>
+    <div class="side">
+      <ol id="mix" class="mix"></ol>
+      <p id="imports" class="imports"></p>
+    </div>
+  </div>
+  <footer>Electricity Maps · gCO₂eq/kWh, life cycle · lime area: renewable share</footer>
+</div>

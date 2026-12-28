@@ -1,0 +1,194 @@
+{
+  "props": {
+    "board": "https://trello.com/b/nC8QJJoZ/product-roadmap"
+  },
+  "responses": [
+    {
+      "match": ["api.trello.com/1/boards/nC8QJJoZ", "cards=open"],
+      "json": {
+        "id": "5abbe4b7ddc1b351ef961414",
+        "name": "Product roadmap",
+        "url": "https://trello.com/b/nC8QJJoZ/product-roadmap",
+        "lists": [
+          {
+            "id": "5abbe4b7ddc1b351ef961415",
+            "name": "To do",
+            "pos": 16384,
+            "closed": false,
+            "idBoard": "5abbe4b7ddc1b351ef961414"
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961416",
+            "name": "Doing",
+            "pos": 32768,
+            "closed": false,
+            "idBoard": "5abbe4b7ddc1b351ef961414"
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961417",
+            "name": "Done",
+            "pos": 49152,
+            "closed": false,
+            "idBoard": "5abbe4b7ddc1b351ef961414"
+          }
+        ],
+        "cards": [
+          {
+            "id": "5abbe4b7ddc1b351ef961430",
+            "name": "Fix the sign-up email",
+            "idList": "5abbe4b7ddc1b351ef961415",
+            "due": "__AGO_1d__",
+            "dueComplete": false,
+            "labels": [
+              {
+                "id": "5abbe4b7ddc1b351ef961420",
+                "idBoard": "5abbe4b7ddc1b351ef961414",
+                "name": "Bug",
+                "color": "red",
+                "uses": 2
+              }
+            ],
+            "idLabels": ["5abbe4b7ddc1b351ef961420"],
+            "idMembers": ["5abbe4b7ddc1b351ef9614a1"],
+            "shortUrl": "https://trello.com/c/AbC48EfG",
+            "pos": 16384,
+            "desc": "",
+            "closed": false,
+            "dateLastActivity": "2026-11-14T09:30:00.000Z",
+            "badges": {
+              "checkItems": 0,
+              "checkItemsChecked": 0,
+              "comments": 1,
+              "attachments": 0
+            }
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961431",
+            "name": "Plan the beta launch",
+            "idList": "5abbe4b7ddc1b351ef961415",
+            "due": "__IN_3d__",
+            "dueComplete": false,
+            "labels": [
+              {
+                "id": "5abbe4b7ddc1b351ef961421",
+                "idBoard": "5abbe4b7ddc1b351ef961414",
+                "name": "Feature",
+                "color": "green",
+                "uses": 2
+              },
+              {
+                "id": "5abbe4b7ddc1b351ef961422",
+                "idBoard": "5abbe4b7ddc1b351ef961414",
+                "name": "",
+                "color": "sky_dark",
+                "uses": 2
+              }
+            ],
+            "idLabels": ["5abbe4b7ddc1b351ef961421", "5abbe4b7ddc1b351ef961422"],
+            "idMembers": ["5abbe4b7ddc1b351ef9614a1", "5abbe4b7ddc1b351ef9614a2"],
+            "shortUrl": "https://trello.com/c/AbC49EfG",
+            "pos": 32768,
+            "desc": "",
+            "closed": false,
+            "dateLastActivity": "2026-11-14T09:30:00.000Z",
+            "badges": {
+              "checkItems": 0,
+              "checkItemsChecked": 0,
+              "comments": 1,
+              "attachments": 0
+            }
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961432",
+            "name": "New onboarding flow",
+            "idList": "5abbe4b7ddc1b351ef961416",
+            "due": null,
+            "dueComplete": false,
+            "labels": [
+              {
+                "id": "5abbe4b7ddc1b351ef961421",
+                "idBoard": "5abbe4b7ddc1b351ef961414",
+                "name": "Feature",
+                "color": "green",
+                "uses": 2
+              }
+            ],
+            "idLabels": ["5abbe4b7ddc1b351ef961421"],
+            "idMembers": ["5abbe4b7ddc1b351ef9614a2"],
+            "shortUrl": "https://trello.com/c/AbC50EfG",
+            "pos": 16384,
+            "desc": "",
+            "closed": false,
+            "dateLastActivity": "2026-11-14T09:30:00.000Z",
+            "badges": {
+              "checkItems": 0,
+              "checkItemsChecked": 0,
+              "comments": 1,
+              "attachments": 0
+            }
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961433",
+            "name": "Write the release notes",
+            "idList": "5abbe4b7ddc1b351ef961417",
+            "due": "__AGO_2d__",
+            "dueComplete": true,
+            "labels": [],
+            "idLabels": [],
+            "idMembers": [],
+            "shortUrl": "https://trello.com/c/AbC51EfG",
+            "pos": 16384,
+            "desc": "",
+            "closed": false,
+            "dateLastActivity": "2026-11-14T09:30:00.000Z",
+            "badges": {
+              "checkItems": 0,
+              "checkItemsChecked": 0,
+              "comments": 1,
+              "attachments": 0
+            }
+          }
+        ],
+        "members": [
+          {
+            "id": "5abbe4b7ddc1b351ef9614a1",
+            "fullName": "Avery Example",
+            "username": "averyexample",
+            "initials": "AE",
+            "avatarUrl": null
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef9614a2",
+            "fullName": "Sam Example",
+            "username": "samexample",
+            "initials": "SE",
+            "avatarUrl": null
+          }
+        ],
+        "labels": [
+          {
+            "id": "5abbe4b7ddc1b351ef961420",
+            "idBoard": "5abbe4b7ddc1b351ef961414",
+            "name": "Bug",
+            "color": "red",
+            "uses": 2
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961421",
+            "idBoard": "5abbe4b7ddc1b351ef961414",
+            "name": "Feature",
+            "color": "green",
+            "uses": 2
+          },
+          {
+            "id": "5abbe4b7ddc1b351ef961422",
+            "idBoard": "5abbe4b7ddc1b351ef961414",
+            "name": "",
+            "color": "sky_dark",
+            "uses": 2
+          }
+        ]
+      }
+    }
+  ]
+}

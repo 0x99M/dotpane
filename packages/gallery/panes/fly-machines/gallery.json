@@ -1,0 +1,20 @@
+{
+  "order": 1302,
+  "summary": "The Machines of a Fly.io app with state, region, size, image and failing health checks.",
+  "tags": ["fly-io", "servers", "cloud", "devops", "hosting"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks the Fly.io Machines API for the Machines of your app, with your token as a placeholder. Leave the app blank to use the first app of the organization."
+    },
+    {
+      "head": "Show.",
+      "text": "Each Machine has a dot for its state (started, stopped, suspended, changing), its region, CPU kind and memory, image tag and when it last changed."
+    },
+    {
+      "head": "Warn.",
+      "text": "A red chip counts the health checks of a Machine that are not passing. The header counts started Machines and regions."
+    }
+  ]
+}

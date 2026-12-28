@@ -1,0 +1,26 @@
+<div class="pane">
+  <header>
+    <strong>Render deploys</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" data-dash-private class="picker" aria-label="Services"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" data-dash-private class="msg"></p>
+      <p class="actions">
+        <button id="deploy" type="button" class="act">Deploy</button>
+        <button id="clear" type="button" class="act">Clear cache &amp; deploy</button>
+        <button id="suspend" type="button" class="act">Suspend</button>
+      </p>
+      <p id="note" class="msg" role="status"></p>
+      <h3 id="chart-label">Build and deploy time</h3>
+      <svg id="chart" class="chart" role="img" aria-label="Deploy times"></svg>
+      <ul id="deploys" data-dash-private class="events" aria-label="Deploys"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

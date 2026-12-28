@@ -1,0 +1,20 @@
+{
+  "order": 3314,
+  "summary": "Open incidents and component statuses of the status page you run on Atlassian Statuspage.",
+  "tags": ["statuspage", "incidents", "status-page", "observability", "on-call", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane reads your page's unresolved incidents, and every 10 minutes its components, from the Statuspage management API with your API key as a placeholder."
+    },
+    {
+      "head": "Pick a page.",
+      "text": "Leave the page ID blank to use the first page of your account, or paste the ID from the page's API info. The header shows the page name."
+    },
+    {
+      "head": "Read.",
+      "text": "Open incidents come first with their impact, status, latest update and age. Below them every component, the ones with problems first."
+    }
+  ]
+}

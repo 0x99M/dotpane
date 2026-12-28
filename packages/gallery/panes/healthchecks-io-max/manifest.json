@@ -1,0 +1,13 @@
+{
+  "name": "Healthchecks log",
+  "description": "Your Healthchecks.io checks with a 30-day up and down timeline and uptime for the one you pick, its status changes, its recent pings with durations, and Pause and Resume buttons.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "HC_KEY": {
+      "label": "Healthchecks.io project API key (full access for pings and pause)",
+      "hosts": ["healthchecks.io"],
+      "required": true
+    }
+  },
+  "network": ["healthchecks.io"]
+}

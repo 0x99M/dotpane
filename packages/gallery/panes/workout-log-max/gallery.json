@@ -1,0 +1,26 @@
+{
+  "order": 217,
+  "plan": "max",
+  "extends": "workout-log",
+  "summary": "A training log with weekly volume charts, personal bests and workout templates.",
+  "tags": ["fitness", "workout", "personal", "tracking", "charts"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Add today's exercises as sets × reps with a weight. A new heaviest weight for an exercise is marked PB as you log it."
+    },
+    {
+      "head": "Volume.",
+      "text": "Pick an exercise to see its volume each week for 12 weeks: sets × reps × weight, or total reps for bodyweight work."
+    },
+    {
+      "head": "Bests.",
+      "text": "The Bests tab lists each exercise's heaviest set, most reps in a set and best week. Templates save today's list and add it again with one press."
+    },
+    {
+      "head": "Save.",
+      "text": "Each month is kept under its own dash.storage key for a year, and only the months that changed are saved."
+    }
+  ]
+}

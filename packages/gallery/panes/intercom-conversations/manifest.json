@@ -1,0 +1,13 @@
+{
+  "name": "Intercom inbox",
+  "description": "Your open Intercom conversations, the customer waiting longest first, with how long each one has waited and whether anyone is assigned.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "secrets": {
+    "INTERCOM_TOKEN": {
+      "label": "Intercom access token with Read conversations access",
+      "hosts": ["api.intercom.io"],
+      "required": true
+    }
+  },
+  "network": ["api.intercom.io"]
+}

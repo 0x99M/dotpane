@@ -1,0 +1,22 @@
+{
+  "name": "Game release radar",
+  "description": "Upcoming and just-released video games from RAWG by platform, grouped by month, with ratings, Metacritic scores, a detail panel (genres, studios, description) and a watchlist with countdowns. Needs your free RAWG API key.",
+  "size": { "default": [8, 6], "min": [5, 4] },
+  "props": {
+    "platform": {
+      "type": "select",
+      "label": "Platform",
+      "options": ["All platforms", "PC", "PlayStation", "Xbox", "Nintendo", "iOS", "Android"],
+      "default": "All platforms"
+    }
+  },
+  "secrets": {
+    "RAWG_KEY": {
+      "label": "RAWG API key",
+      "hosts": ["api.rawg.io"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.rawg.io"]
+}

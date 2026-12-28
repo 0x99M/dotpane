@@ -1,0 +1,25 @@
+{
+  "name": "MBTA departures",
+  "description": "The next departures from an MBTA stop or station in Boston, by route and destination, counted down in minutes from the MBTA's live predictions. Uses your free MBTA V3 API key.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "stop": {
+      "type": "string",
+      "label": "MBTA stop or station ID (such as place-pktrm for Park Street)",
+      "default": "place-pktrm"
+    },
+    "route": {
+      "type": "string",
+      "label": "Only this route (optional, such as Red or 1)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "MBTA_KEY": {
+      "label": "MBTA V3 API key (free at api-v3.mbta.com)",
+      "hosts": ["api-v3.mbta.com"],
+      "required": true
+    }
+  },
+  "network": ["api-v3.mbta.com"]
+}

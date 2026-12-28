@@ -1,0 +1,19 @@
+<div class="pane">
+  <div class="row" id="search" role="search">
+    <input id="q" type="search" aria-label="Food" placeholder="Search a food" maxlength="80" />
+    <input id="grams" type="number" aria-label="Grams" min="1" max="2000" step="1" />
+    <span class="g" aria-hidden="true">g</span>
+    <button type="button" class="go">Find</button>
+  </div>
+  <select id="pick" aria-label="Matching foods" hidden></select>
+  <div id="energy">
+    <span id="kcal">--</span>
+    <span id="per"></span>
+  </div>
+  <div id="bar" role="img" aria-label="Energy split" hidden>
+    <span class="p"></span><span class="c"></span><span class="f"></span>
+  </div>
+  <dl id="facts"></dl>
+  <p id="msg" hidden></p>
+  <footer id="source">USDA FoodData Central</footer>
+</div>

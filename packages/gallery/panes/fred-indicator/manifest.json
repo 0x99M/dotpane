@@ -1,0 +1,27 @@
+{
+  "name": "FRED indicator",
+  "description": "The latest value of one FRED economic series, such as unemployment (UNRATE) or consumer prices (CPIAUCSL), with its change since the previous release and over a year. Uses your own free FRED API key.",
+  "size": { "default": [3, 3], "min": [2, 2] },
+  "props": {
+    "series": {
+      "type": "string",
+      "label": "FRED series ID, such as UNRATE or CPIAUCSL",
+      "default": "UNRATE"
+    },
+    "units": {
+      "type": "select",
+      "label": "Show",
+      "options": ["As published", "Change from a year ago"],
+      "default": "As published"
+    }
+  },
+  "secrets": {
+    "FRED_KEY": {
+      "label": "FRED API key (free at fred.stlouisfed.org)",
+      "hosts": ["api.stlouisfed.org"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.stlouisfed.org"]
+}

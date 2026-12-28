@@ -1,0 +1,107 @@
+{
+  "responses": [
+    {
+      "match": ["api.typeform.com/forms?page_size=1"],
+      "json": {
+        "total_items": 4,
+        "page_count": 4,
+        "items": [
+          {
+            "id": "u6nXL7",
+            "title": "Customer feedback survey",
+            "last_updated_at": "2026-10-02T09:12:44.000Z",
+            "created_at": "2026-03-14T11:02:31.000Z",
+            "settings": { "is_public": true },
+            "self": { "href": "https://api.typeform.com/forms/u6nXL7" },
+            "theme": { "href": "https://api.typeform.com/themes/qHWOQ7" },
+            "_links": {
+              "display": "https://example.typeform.com/to/u6nXL7",
+              "responses": "https://api.typeform.com/forms/u6nXL7/responses"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.typeform.com/forms/u6nXL7/responses"],
+      "json": {
+        "total_items": 128,
+        "page_count": 13,
+        "items": [
+          {
+            "landing_id": "21085286190ffad1248d17c4135ee56f",
+            "token": "sample-response-1",
+            "response_id": "21085286190ffad1248d17c4135ee56f",
+            "landed_at": "__AGO_40m__",
+            "submitted_at": "__AGO_35m__",
+            "metadata": {
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+              "platform": "other",
+              "referer": "https://example.typeform.com/to/u6nXL7",
+              "network_id": "respondent_network_id",
+              "browser": "default"
+            },
+            "answers": [
+              {
+                "field": {
+                  "id": "JwWggjAKtOkA",
+                  "ref": "my_custom_short_text_reference",
+                  "type": "short_text"
+                },
+                "type": "text",
+                "text": "Lian"
+              },
+              {
+                "field": {
+                  "id": "SMEUb7VJz92Q",
+                  "ref": "my_custom_email_reference",
+                  "type": "email"
+                },
+                "type": "email",
+                "email": "lian@example.com"
+              },
+              {
+                "field": {
+                  "id": "ceIXxpbP3t2q",
+                  "ref": "my_custom_multiple_choice_reference",
+                  "type": "multiple_choice"
+                },
+                "type": "choice",
+                "choice": { "label": "A friend told me" }
+              }
+            ],
+            "hidden": {},
+            "calculated": { "score": 2 }
+          },
+          {
+            "landing_id": "610fc266478b41e4927945e20fe54ad2",
+            "token": "sample-response-2",
+            "response_id": "610fc266478b41e4927945e20fe54ad2",
+            "landed_at": "__AGO_3d__",
+            "submitted_at": "__AGO_3d__",
+            "metadata": {
+              "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X)",
+              "platform": "mobile",
+              "referer": "https://example.typeform.com/to/u6nXL7",
+              "network_id": "respondent_network_id",
+              "browser": "touch"
+            },
+            "answers": [
+              {
+                "field": {
+                  "id": "PNe8ZKBK8C2Q",
+                  "ref": "my_custom_picture_choice_reference",
+                  "type": "picture_choice"
+                },
+                "type": "choices",
+                "choices": { "labels": ["New York", "Tokyo"] }
+              }
+            ],
+            "hidden": {},
+            "calculated": { "score": 0 }
+          }
+        ]
+      }
+    }
+  ]
+}

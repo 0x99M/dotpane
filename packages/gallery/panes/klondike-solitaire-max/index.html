@@ -1,0 +1,39 @@
+<div class="pane">
+  <section class="main">
+    <div class="bar">
+      <label class="draw"
+        >Draw
+        <select id="draw">
+          <option value="1">One</option>
+          <option value="3">Three</option>
+        </select></label
+      >
+      <span id="meta" class="meta">Score 0 · Moves 0 · 0:00</span>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New deal</button>
+      </div>
+    </div>
+    <p id="status" class="status" aria-live="polite">Dealing…</p>
+    <div id="table" class="table">
+      <div id="top" class="top"></div>
+      <div id="cols" class="cols"></div>
+    </div>
+  </section>
+  <aside class="side" aria-label="Your record">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <td></td>
+          <th scope="col">Draw 1</th>
+          <th scope="col">Draw 3</th>
+        </tr>
+      </thead>
+      <tbody id="stats"></tbody>
+    </table>
+    <p class="muted">Keys: D draws, U undoes, H hints, Esc lets go of a card.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

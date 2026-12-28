@@ -1,0 +1,22 @@
+{
+  "order": 3717,
+  "plan": "max",
+  "extends": "amazing-marvin-today",
+  "summary": "Your Marvin day by project with overdue tasks, time done and left, Done buttons and quick add.",
+  "tags": ["amazing-marvin", "tasks", "today", "planner", "productivity"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads today's items and the tasks due by today from Marvin's API; your project and category names are read once when it starts."
+    },
+    {
+      "head": "Plan.",
+      "text": "Tasks are grouped by project or category with the estimated time left in each, overdue ones on top, and a bar shows how much of the planned time is done."
+    },
+    {
+      "head": "Act.",
+      "text": "Press ✓ to mark a task done in Marvin, or type a task with an optional estimate and press Add to schedule it for today."
+    }
+  ]
+}

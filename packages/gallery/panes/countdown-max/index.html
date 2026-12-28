@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong>Countdowns</strong>
+    <span id="count"></span>
+  </header>
+  <svg id="timeline" role="img" aria-label="Timeline"></svg>
+  <ul id="list"></ul>
+  <p id="empty" hidden>No events yet. Add one below.</p>
+  <form id="form">
+    <label class="sr" for="cname">Event</label>
+    <input id="cname" name="name" maxlength="60" autocomplete="off" placeholder="Event" />
+    <label class="sr" for="cdate">Date</label>
+    <input id="cdate" name="date" type="date" />
+    <label class="sr" for="ctime">Time (optional)</label>
+    <input id="ctime" name="time" type="time" />
+    <label class="check"><input name="yearly" type="checkbox" /> Every year</label>
+    <button type="submit">Add</button>
+  </form>
+  <p id="msg" role="status"></p>
+</div>

@@ -1,0 +1,47 @@
+<div class="pane">
+  <div class="top">
+    <header id="title">Paddle</header>
+    <select id="currency" aria-label="Currency" disabled></select>
+  </div>
+  <p id="status" class="status" role="status">Loading…</p>
+  <div class="tiles">
+    <div class="tile">
+      <span class="k">Sales</span>
+      <span id="v-sales" class="v" data-dash-private>–</span>
+      <span id="c-sales" class="c" data-dash-private></span>
+    </div>
+    <div class="tile">
+      <span class="k">Earned</span>
+      <span id="v-earned" class="v" data-dash-private>–</span>
+      <span id="c-earned" class="c" data-dash-private></span>
+    </div>
+    <div class="tile">
+      <span class="k">Orders</span>
+      <span id="v-orders" class="v" data-dash-private>–</span>
+      <span id="c-orders" class="c" data-dash-private></span>
+    </div>
+    <div class="tile">
+      <span class="k">Average order</span>
+      <span id="v-aov" class="v" data-dash-private>–</span>
+      <span id="c-aov" class="c" data-dash-private></span>
+    </div>
+  </div>
+  <svg
+    id="chart"
+    data-dash-private
+    viewBox="0 0 300 60"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Loading"
+  ></svg>
+  <div class="lower">
+    <section>
+      <h2 id="top-head">Top products by earnings</h2>
+      <ol id="top" class="list" data-dash-private></ol>
+    </section>
+    <section>
+      <h2>Refunds and adjustments</h2>
+      <dl id="adj" class="adj" data-dash-private></dl>
+    </section>
+  </div>
+</div>

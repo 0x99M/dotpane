@@ -1,0 +1,21 @@
+{
+  "order": 1016,
+  "plan": "pro",
+  "summary": "The planetary Kp index now, the next 24 hours' peak, and an aurora estimate for your place.",
+  "tags": ["space", "aurora", "science", "noaa"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask NOAA.",
+      "text": "Every 15 minutes the pane reads the planetary Kp index from NOAA's Space Weather Prediction Center: the observed 3-hour values and its forecast. No key is needed."
+    },
+    {
+      "head": "Gauge.",
+      "text": "The latest Kp fills a 0 to 9 gauge, with its NOAA storm level (G1 to G5 from Kp 5) and the highest Kp predicted for the next 24 hours."
+    },
+    {
+      "head": "Aurora.",
+      "text": "It turns your latitude and longitude into a geomagnetic latitude and compares it with how far the aurora oval reaches at that Kp. It is an estimate: clouds and daylight decide the rest."
+    }
+  ]
+}

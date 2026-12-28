@@ -1,0 +1,36 @@
+{
+  "name": "Food diary",
+  "description": "A food diary by meal, with calories and protein, carbs and fat for each entry, on any day of the last 60. See the day against your targets, its macro split, a 7-day chart, and add a recent food again with one click. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "kcal": {
+      "type": "number",
+      "label": "Daily target (kcal)",
+      "default": 2000,
+      "min": 500,
+      "max": 10000
+    },
+    "protein": {
+      "type": "number",
+      "label": "Protein target (g)",
+      "default": 120,
+      "min": 0,
+      "max": 1000
+    },
+    "carbs": {
+      "type": "number",
+      "label": "Carbs target (g)",
+      "default": 230,
+      "min": 0,
+      "max": 1500
+    },
+    "fat": {
+      "type": "number",
+      "label": "Fat target (g)",
+      "default": 70,
+      "min": 0,
+      "max": 1000
+    }
+  },
+  "network": []
+}

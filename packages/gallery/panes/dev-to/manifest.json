@@ -1,0 +1,20 @@
+{
+  "name": "DEV articles",
+  "description": "The newest articles on DEV (dev.to) for a tag, with reading time, reactions and comments.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "tag": {
+      "type": "string",
+      "label": "Tag, such as javascript or python",
+      "default": "javascript"
+    }
+  },
+  "secrets": {
+    "DEV_API_KEY": {
+      "label": "DEV API key from dev.to/settings/extensions",
+      "hosts": ["dev.to"],
+      "required": true
+    }
+  },
+  "network": ["dev.to"]
+}

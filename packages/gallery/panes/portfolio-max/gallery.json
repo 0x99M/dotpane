@@ -1,0 +1,26 @@
+{
+  "order": 819,
+  "plan": "max",
+  "extends": "portfolio",
+  "summary": "Holdings with allocation, gain or loss per holding and a chart of daily totals.",
+  "tags": ["stocks", "crypto", "finance", "portfolio", "finnhub", "chart"],
+  "refresh": "Every 15 minutes in market hours",
+  "steps": [
+    {
+      "head": "Enter.",
+      "text": "Add each holding in the pane: symbol, quantity and price paid per unit. Buying more of one averages the price paid. All of it stays in dash.storage."
+    },
+    {
+      "head": "Price.",
+      "text": "Each symbol is priced with Finnhub's quote endpoint and your free key, every 15 minutes while the US market is open and hourly otherwise."
+    },
+    {
+      "head": "Split.",
+      "text": "A donut shows each holding's share of the total, and the table its value and gain or loss in money and per cent."
+    },
+    {
+      "head": "Track.",
+      "text": "Once a day the pane keeps the total in storage, up to 400 days, and draws them as a line, so you see the portfolio grow over time."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Decision wheels",
+  "description": "Several saved wheels with weighted options, a history of what each spin chose, and a mode that takes the winner off the wheel until you reset it.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "title": { "type": "string", "label": "Name of the first wheel", "default": "Lunch" },
+    "options": {
+      "type": "string[]",
+      "label": "Options on the first wheel",
+      "default": ["Pizza", "Sushi", "Tacos", "Salad", "Curry", "Burgers"]
+    }
+  },
+  "network": []
+}

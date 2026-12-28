@@ -1,0 +1,15 @@
+{
+  "name": "Password studio",
+  "description": "Random passwords or passphrases from a built-in word list, several at once, each with its strength in bits and an estimate of how long a guessing attack would take. Nothing is saved or sent.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "mode": {
+      "type": "select",
+      "label": "Open with",
+      "options": ["Password", "Passphrase"],
+      "default": "Passphrase"
+    },
+    "count": { "type": "number", "label": "How many at once", "default": 5, "min": 1, "max": 10 }
+  },
+  "network": []
+}

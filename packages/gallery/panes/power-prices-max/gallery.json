@@ -1,0 +1,27 @@
+{
+  "order": 1909,
+  "plan": "max",
+  "extends": "power-prices",
+  "summary": "A week of day-ahead power prices, the cheapest hours ahead, and what the zone's power came from.",
+  "note": "ENTSO-E gives API tokens on request by email, which can take a few days.",
+  "tags": ["energy", "electricity", "prices", "europe", "entso-e", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane makes two calls to the ENTSO-E Transparency Platform with your free security token: day-ahead prices for the past 6 days, today and tomorrow, and actual generation per type for the past 24 hours."
+    },
+    {
+      "head": "Chart.",
+      "text": "Hourly average prices are drawn as a line with a mark for now, the low, the high and the week's average, one column per day."
+    },
+    {
+      "head": "Plan.",
+      "text": "Pick a length from 1 to 6 hours and the pane finds the cheapest run of hours still ahead, for charging a car or running a dishwasher, and marks it in lime. Your choice is kept in storage."
+    },
+    {
+      "head": "Mix.",
+      "text": "Bars show where the zone's power came from in the past 24 hours (wind, solar, gas, nuclear and more) and the renewable share."
+    }
+  ]
+}

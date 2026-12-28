@@ -1,0 +1,20 @@
+{
+  "order": 808,
+  "summary": "A few stocks with price and today's change, from Finnhub with your own free key.",
+  "tags": ["stocks", "finance", "markets", "finnhub", "watchlist"],
+  "refresh": "Every 15 minutes in market hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "For each symbol in its settings, up to six, the pane asks Finnhub's quote endpoint, with your free Finnhub key as a placeholder."
+    },
+    {
+      "head": "Pace.",
+      "text": "It asks every 15 minutes while the US market is open and hourly otherwise, which keeps six symbols far below Finnhub's free limits."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the symbol, the price and the change since yesterday's close, with an up or down arrow as well as the colour."
+    }
+  ]
+}

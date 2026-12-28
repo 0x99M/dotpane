@@ -1,0 +1,378 @@
+{
+  "responses": [
+    {
+      "match": ["api.hetzner.cloud/v1/servers?"],
+      "json": {
+        "servers": [
+          {
+            "id": 42001,
+            "name": "web-1",
+            "status": "running",
+            "created": "__AGO_220d__",
+            "public_net": {
+              "ipv4": {
+                "id": 43001,
+                "ip": "203.0.113.10",
+                "blocked": false,
+                "dns_ptr": "static.203.0.113.10.clients.your-server.de"
+              },
+              "ipv6": {
+                "id": 44001,
+                "ip": "2001:db8:1234::/64",
+                "blocked": false,
+                "dns_ptr": []
+              },
+              "floating_ips": [],
+              "firewalls": []
+            },
+            "private_net": [],
+            "server_type": {
+              "id": 108,
+              "name": "cpx31",
+              "description": "CPX31",
+              "cores": 4,
+              "memory": 8,
+              "disk": 160,
+              "deprecated": false,
+              "prices": [
+                {
+                  "location": "fsn1",
+                  "price_hourly": {
+                    "net": "0.0171095890",
+                    "gross": "0.0203561644"
+                  },
+                  "price_monthly": {
+                    "net": "12.4900000000",
+                    "gross": "14.8600000000"
+                  },
+                  "included_traffic": 21990232555520,
+                  "price_per_tb_traffic": {
+                    "net": "1.0000000000",
+                    "gross": "1.1900000000"
+                  }
+                }
+              ],
+              "storage_type": "local",
+              "cpu_type": "shared",
+              "category": "shared_vcpu",
+              "architecture": "x86"
+            },
+            "datacenter": {
+              "id": 1,
+              "name": "fsn1-dc14",
+              "description": "Falkenstein DC Park 1",
+              "location": {
+                "id": 1,
+                "name": "fsn1",
+                "description": "Falkenstein DC Park 1",
+                "country": "DE",
+                "city": "Falkenstein",
+                "latitude": 50.47612,
+                "longitude": 12.370071,
+                "network_zone": "eu-central"
+              }
+            },
+            "location": {
+              "id": 1,
+              "name": "fsn1",
+              "description": "Falkenstein DC Park 1",
+              "country": "DE",
+              "city": "Falkenstein",
+              "latitude": 50.47612,
+              "longitude": 12.370071,
+              "network_zone": "eu-central"
+            },
+            "image": {
+              "id": 161547269,
+              "type": "system",
+              "status": "available",
+              "name": "ubuntu-24.04",
+              "description": "Ubuntu 24.04",
+              "image_size": null,
+              "disk_size": 5,
+              "created": "__AGO_600d__",
+              "created_from": null,
+              "bound_to": null,
+              "os_flavor": "ubuntu",
+              "os_version": "24.04",
+              "rapid_deploy": true,
+              "protection": {
+                "delete": false
+              },
+              "deprecated": null,
+              "labels": {},
+              "deleted": null,
+              "architecture": "x86"
+            },
+            "iso": null,
+            "rescue_enabled": false,
+            "locked": false,
+            "backup_window": "22-02",
+            "outgoing_traffic": 657129996288,
+            "ingoing_traffic": 94489280512,
+            "included_traffic": 21990232555520,
+            "protection": {
+              "delete": true,
+              "rebuild": true
+            },
+            "labels": {
+              "env": "prod"
+            },
+            "volumes": [],
+            "load_balancers": [],
+            "primary_disk_size": 160,
+            "placement_group": null
+          },
+          {
+            "id": 42002,
+            "name": "db-1",
+            "status": "running",
+            "created": "__AGO_220d__",
+            "public_net": {
+              "ipv4": {
+                "id": 43002,
+                "ip": "203.0.113.11",
+                "blocked": false,
+                "dns_ptr": "static.203.0.113.11.clients.your-server.de"
+              },
+              "ipv6": {
+                "id": 44002,
+                "ip": "2001:db8:1234::/64",
+                "blocked": false,
+                "dns_ptr": []
+              },
+              "floating_ips": [],
+              "firewalls": []
+            },
+            "private_net": [],
+            "server_type": {
+              "id": 116,
+              "name": "ccx23",
+              "description": "CCX23",
+              "cores": 4,
+              "memory": 16,
+              "disk": 160,
+              "deprecated": false,
+              "prices": [
+                {
+                  "location": "hel1",
+                  "price_hourly": {
+                    "net": "0.0335479452",
+                    "gross": "0.0399178082"
+                  },
+                  "price_monthly": {
+                    "net": "24.4900000000",
+                    "gross": "29.1400000000"
+                  },
+                  "included_traffic": 21990232555520,
+                  "price_per_tb_traffic": {
+                    "net": "1.0000000000",
+                    "gross": "1.1900000000"
+                  }
+                }
+              ],
+              "storage_type": "local",
+              "cpu_type": "dedicated",
+              "category": "shared_vcpu",
+              "architecture": "x86"
+            },
+            "datacenter": {
+              "id": 3,
+              "name": "hel1-dc14",
+              "description": "Helsinki DC Park 1",
+              "location": {
+                "id": 3,
+                "name": "hel1",
+                "description": "Helsinki DC Park 1",
+                "country": "FI",
+                "city": "Helsinki",
+                "latitude": 60.169855,
+                "longitude": 24.938379,
+                "network_zone": "eu-central"
+              }
+            },
+            "location": {
+              "id": 3,
+              "name": "hel1",
+              "description": "Helsinki DC Park 1",
+              "country": "FI",
+              "city": "Helsinki",
+              "latitude": 60.169855,
+              "longitude": 24.938379,
+              "network_zone": "eu-central"
+            },
+            "image": {
+              "id": 161547269,
+              "type": "system",
+              "status": "available",
+              "name": "ubuntu-24.04",
+              "description": "Ubuntu 24.04",
+              "image_size": null,
+              "disk_size": 5,
+              "created": "__AGO_600d__",
+              "created_from": null,
+              "bound_to": null,
+              "os_flavor": "ubuntu",
+              "os_version": "24.04",
+              "rapid_deploy": true,
+              "protection": {
+                "delete": false
+              },
+              "deprecated": null,
+              "labels": {},
+              "deleted": null,
+              "architecture": "x86"
+            },
+            "iso": null,
+            "rescue_enabled": false,
+            "locked": false,
+            "backup_window": "22-02",
+            "outgoing_traffic": 150323855360,
+            "ingoing_traffic": 225485783040,
+            "included_traffic": 21990232555520,
+            "protection": {
+              "delete": true,
+              "rebuild": true
+            },
+            "labels": {
+              "env": "prod"
+            },
+            "volumes": [],
+            "load_balancers": [],
+            "primary_disk_size": 160,
+            "placement_group": null
+          },
+          {
+            "id": 42003,
+            "name": "ci-runner",
+            "status": "off",
+            "created": "__AGO_220d__",
+            "public_net": {
+              "ipv4": {
+                "id": 43003,
+                "ip": "198.51.100.20",
+                "blocked": false,
+                "dns_ptr": "static.198.51.100.20.clients.your-server.de"
+              },
+              "ipv6": {
+                "id": 44003,
+                "ip": "2001:db8:1234::/64",
+                "blocked": false,
+                "dns_ptr": []
+              },
+              "floating_ips": [],
+              "firewalls": []
+            },
+            "private_net": [],
+            "server_type": {
+              "id": 45,
+              "name": "cax21",
+              "description": "CAX21",
+              "cores": 4,
+              "memory": 8,
+              "disk": 80,
+              "deprecated": false,
+              "prices": [
+                {
+                  "location": "ash",
+                  "price_hourly": {
+                    "net": "0.0088904110",
+                    "gross": "0.0105753425"
+                  },
+                  "price_monthly": {
+                    "net": "6.4900000000",
+                    "gross": "7.7200000000"
+                  },
+                  "included_traffic": 21990232555520,
+                  "price_per_tb_traffic": {
+                    "net": "1.0000000000",
+                    "gross": "1.1900000000"
+                  }
+                }
+              ],
+              "storage_type": "local",
+              "cpu_type": "shared",
+              "category": "shared_vcpu",
+              "architecture": "arm"
+            },
+            "datacenter": {
+              "id": 4,
+              "name": "ash-dc14",
+              "description": "Ashburn, VA",
+              "location": {
+                "id": 4,
+                "name": "ash",
+                "description": "Ashburn, VA",
+                "country": "US",
+                "city": "Ashburn, VA",
+                "latitude": 39.045821,
+                "longitude": -77.487073,
+                "network_zone": "us-east"
+              }
+            },
+            "location": {
+              "id": 4,
+              "name": "ash",
+              "description": "Ashburn, VA",
+              "country": "US",
+              "city": "Ashburn, VA",
+              "latitude": 39.045821,
+              "longitude": -77.487073,
+              "network_zone": "us-east"
+            },
+            "image": {
+              "id": 161547269,
+              "type": "system",
+              "status": "available",
+              "name": "ubuntu-24.04",
+              "description": "Ubuntu 24.04",
+              "image_size": null,
+              "disk_size": 5,
+              "created": "__AGO_600d__",
+              "created_from": null,
+              "bound_to": null,
+              "os_flavor": "ubuntu",
+              "os_version": "24.04",
+              "rapid_deploy": true,
+              "protection": {
+                "delete": false
+              },
+              "deprecated": null,
+              "labels": {},
+              "deleted": null,
+              "architecture": "arm"
+            },
+            "iso": null,
+            "rescue_enabled": false,
+            "locked": false,
+            "backup_window": "22-02",
+            "outgoing_traffic": 3221225472,
+            "ingoing_traffic": 42949672960,
+            "included_traffic": 21990232555520,
+            "protection": {
+              "delete": true,
+              "rebuild": true
+            },
+            "labels": {
+              "env": "ci"
+            },
+            "volumes": [],
+            "load_balancers": [],
+            "primary_disk_size": 80,
+            "placement_group": null
+          }
+        ],
+        "meta": {
+          "pagination": {
+            "page": 1,
+            "per_page": 50,
+            "previous_page": null,
+            "next_page": null,
+            "last_page": 1,
+            "total_entries": 3
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 1610,
+  "plan": "pro",
+  "summary": "Unix timestamps to dates and back, in UTC, your time and the zones you pick.",
+  "tags": ["developer", "time", "unix", "timestamp", "time-zones", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Paste.",
+      "text": "Type a Unix timestamp or a date such as 2026-11-16 09:30. A number of 12 digits or more is read as milliseconds, a shorter one as seconds."
+    },
+    {
+      "head": "Read.",
+      "text": "The pane shows the seconds, milliseconds, ISO 8601, UTC, your local time and how long ago or ahead it is, which updates by itself."
+    },
+    {
+      "head": "Zones.",
+      "text": "The time in each zone from the pane settings is listed below, with its UTC offset. Press Now for the current time; the last input is kept in dash.storage."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 505,
+  "plan": "max",
+  "extends": "uptime-robot",
+  "summary": "UptimeRobot monitors with uptime ratios, a response-time chart and recent down events.",
+  "tags": ["uptimerobot", "uptime", "monitoring", "devops", "status", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one getMonitors call asks for all monitors with their logs, response times averaged per 30 minutes, and uptime ratios for 1, 7 and 30 days."
+    },
+    {
+      "head": "Pick.",
+      "text": "The list on the left shows each monitor's state and 30-day uptime; the one that is down comes first and is picked for you."
+    },
+    {
+      "head": "Read.",
+      "text": "On the right: three uptime figures, a chart of the last 24 hours of response times, and recent events with how long each outage lasted and why."
+    }
+  ]
+}

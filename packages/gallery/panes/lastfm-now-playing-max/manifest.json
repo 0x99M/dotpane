@@ -1,0 +1,23 @@
+{
+  "name": "Listening stats",
+  "description": "A Last.fm user's top artists and tracks for the last 7 days or month, scrobbles per day as a chart, and what is playing now.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "user": { "type": "string", "label": "Last.fm username", "default": "rj" },
+    "period": {
+      "type": "select",
+      "label": "Period",
+      "options": ["7 days", "1 month"],
+      "default": "7 days"
+    }
+  },
+  "secrets": {
+    "LASTFM_API_KEY": {
+      "label": "Last.fm API key",
+      "hosts": ["ws.audioscrobbler.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["ws.audioscrobbler.com"]
+}

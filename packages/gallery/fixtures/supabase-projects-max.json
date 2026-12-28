@@ -1,0 +1,320 @@
+{
+  "responses": [
+    {
+      "match": ["/v1/projects/qrstuvwxyzabcdefghij/health"],
+      "json": [
+        {
+          "name": "auth",
+          "healthy": true,
+          "status": "ACTIVE_HEALTHY",
+          "info": {
+            "name": "GoTrue",
+            "version": "v2.177.0",
+            "description": "GoTrue is a user registration and authentication API"
+          }
+        },
+        {
+          "name": "db",
+          "healthy": true,
+          "status": "ACTIVE_HEALTHY"
+        },
+        {
+          "name": "pooler",
+          "healthy": true,
+          "status": "ACTIVE_HEALTHY"
+        },
+        {
+          "name": "realtime",
+          "healthy": true,
+          "status": "ACTIVE_HEALTHY",
+          "info": {
+            "healthy": true,
+            "db_connected": true,
+            "replication_connected": true,
+            "connected_cluster": 3
+          }
+        },
+        {
+          "name": "rest",
+          "healthy": false,
+          "status": "UNHEALTHY",
+          "error": "upstream request timeout"
+        },
+        {
+          "name": "storage",
+          "healthy": true,
+          "status": "ACTIVE_HEALTHY"
+        }
+      ]
+    },
+    {
+      "match": ["/v1/projects/qrstuvwxyzabcdefghij/analytics/endpoints/usage.api-counts"],
+      "json": {
+        "result": [
+          {
+            "timestamp": "__AGO_24h__",
+            "total_auth_requests": 140,
+            "total_realtime_requests": 35,
+            "total_rest_requests": 2600,
+            "total_storage_requests": 410
+          },
+          {
+            "timestamp": "__AGO_23h__",
+            "total_auth_requests": 162,
+            "total_realtime_requests": 40,
+            "total_rest_requests": 3004,
+            "total_storage_requests": 474
+          },
+          {
+            "timestamp": "__AGO_22h__",
+            "total_auth_requests": 182,
+            "total_realtime_requests": 45,
+            "total_rest_requests": 3380,
+            "total_storage_requests": 533
+          },
+          {
+            "timestamp": "__AGO_21h__",
+            "total_auth_requests": 199,
+            "total_realtime_requests": 50,
+            "total_rest_requests": 3703,
+            "total_storage_requests": 584
+          },
+          {
+            "timestamp": "__AGO_20h__",
+            "total_auth_requests": 213,
+            "total_realtime_requests": 53,
+            "total_rest_requests": 3951,
+            "total_storage_requests": 623
+          },
+          {
+            "timestamp": "__AGO_19h__",
+            "total_auth_requests": 221,
+            "total_realtime_requests": 55,
+            "total_rest_requests": 4107,
+            "total_storage_requests": 648
+          },
+          {
+            "timestamp": "__AGO_18h__",
+            "total_auth_requests": 224,
+            "total_realtime_requests": 56,
+            "total_rest_requests": 4160,
+            "total_storage_requests": 656
+          },
+          {
+            "timestamp": "__AGO_17h__",
+            "total_auth_requests": 221,
+            "total_realtime_requests": 55,
+            "total_rest_requests": 4107,
+            "total_storage_requests": 648
+          },
+          {
+            "timestamp": "__AGO_16h__",
+            "total_auth_requests": 213,
+            "total_realtime_requests": 53,
+            "total_rest_requests": 3951,
+            "total_storage_requests": 623
+          },
+          {
+            "timestamp": "__AGO_15h__",
+            "total_auth_requests": 199,
+            "total_realtime_requests": 50,
+            "total_rest_requests": 3703,
+            "total_storage_requests": 584
+          },
+          {
+            "timestamp": "__AGO_14h__",
+            "total_auth_requests": 182,
+            "total_realtime_requests": 45,
+            "total_rest_requests": 3380,
+            "total_storage_requests": 533
+          },
+          {
+            "timestamp": "__AGO_13h__",
+            "total_auth_requests": 162,
+            "total_realtime_requests": 40,
+            "total_rest_requests": 3004,
+            "total_storage_requests": 474
+          },
+          {
+            "timestamp": "__AGO_12h__",
+            "total_auth_requests": 140,
+            "total_realtime_requests": 35,
+            "total_rest_requests": 2600,
+            "total_storage_requests": 410
+          },
+          {
+            "timestamp": "__AGO_11h__",
+            "total_auth_requests": 118,
+            "total_realtime_requests": 30,
+            "total_rest_requests": 2196,
+            "total_storage_requests": 346
+          },
+          {
+            "timestamp": "__AGO_10h__",
+            "total_auth_requests": 98,
+            "total_realtime_requests": 24,
+            "total_rest_requests": 1820,
+            "total_storage_requests": 287
+          },
+          {
+            "timestamp": "__AGO_9h__",
+            "total_auth_requests": 81,
+            "total_realtime_requests": 20,
+            "total_rest_requests": 1497,
+            "total_storage_requests": 236
+          },
+          {
+            "timestamp": "__AGO_8h__",
+            "total_auth_requests": 67,
+            "total_realtime_requests": 17,
+            "total_rest_requests": 1249,
+            "total_storage_requests": 197
+          },
+          {
+            "timestamp": "__AGO_7h__",
+            "total_auth_requests": 59,
+            "total_realtime_requests": 15,
+            "total_rest_requests": 1093,
+            "total_storage_requests": 172
+          },
+          {
+            "timestamp": "__AGO_6h__",
+            "total_auth_requests": 56,
+            "total_realtime_requests": 14,
+            "total_rest_requests": 1040,
+            "total_storage_requests": 164
+          },
+          {
+            "timestamp": "__AGO_5h__",
+            "total_auth_requests": 59,
+            "total_realtime_requests": 15,
+            "total_rest_requests": 1993,
+            "total_storage_requests": 172
+          },
+          {
+            "timestamp": "__AGO_4h__",
+            "total_auth_requests": 67,
+            "total_realtime_requests": 17,
+            "total_rest_requests": 1249,
+            "total_storage_requests": 197
+          },
+          {
+            "timestamp": "__AGO_3h__",
+            "total_auth_requests": 81,
+            "total_realtime_requests": 20,
+            "total_rest_requests": 1497,
+            "total_storage_requests": 236
+          },
+          {
+            "timestamp": "__AGO_2h__",
+            "total_auth_requests": 98,
+            "total_realtime_requests": 24,
+            "total_rest_requests": 1820,
+            "total_storage_requests": 287
+          },
+          {
+            "timestamp": "__AGO_1h__",
+            "total_auth_requests": 118,
+            "total_realtime_requests": 30,
+            "total_rest_requests": 2196,
+            "total_storage_requests": 346
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/v1/projects/qrstuvwxyzabcdefghij/functions"],
+      "json": [
+        {
+          "id": "5c3a1f2e-8b7d-4c6a-9e0f-1a2b3c4d5e6f",
+          "slug": "stripe-webhook",
+          "name": "stripe-webhook",
+          "status": "ACTIVE",
+          "version": 14,
+          "created_at": 1780000000000,
+          "updated_at": 1794600000000,
+          "verify_jwt": false,
+          "import_map": false,
+          "entrypoint_path": "file:///src/index.ts"
+        },
+        {
+          "id": "7e6d5c4b-3a2f-4e1d-8c0b-9a8f7e6d5c4b",
+          "slug": "send-email",
+          "name": "send-email",
+          "status": "ACTIVE",
+          "version": 6,
+          "created_at": 1785000000000,
+          "updated_at": 1794300000000,
+          "verify_jwt": true,
+          "import_map": false,
+          "entrypoint_path": "file:///src/index.ts"
+        },
+        {
+          "id": "9a8b7c6d-5e4f-4a3b-2c1d-0e9f8a7b6c5d",
+          "slug": "resize-image",
+          "name": "resize-image",
+          "status": "THROTTLED",
+          "version": 3,
+          "created_at": 1788000000000,
+          "updated_at": 1792000000000,
+          "verify_jwt": true,
+          "import_map": false,
+          "entrypoint_path": "file:///src/index.ts"
+        }
+      ]
+    },
+    {
+      "match": ["api.supabase.com/v1/projects"],
+      "json": [
+        {
+          "id": "abcdefghijklmnopqrst",
+          "ref": "abcdefghijklmnopqrst",
+          "organization_id": "kxqbwmrnpzfjsdlt",
+          "organization_slug": "acme",
+          "name": "shop-production",
+          "region": "eu-central-1",
+          "created_at": "__AGO_400d__",
+          "status": "ACTIVE_HEALTHY",
+          "database": {
+            "host": "db.abcdefghijklmnopqrst.supabase.co",
+            "version": "17.4.1.054",
+            "postgres_engine": "17",
+            "release_channel": "ga"
+          }
+        },
+        {
+          "id": "qrstuvwxyzabcdefghij",
+          "ref": "qrstuvwxyzabcdefghij",
+          "organization_id": "kxqbwmrnpzfjsdlt",
+          "organization_slug": "acme",
+          "name": "shop-staging",
+          "region": "eu-central-1",
+          "created_at": "__AGO_200d__",
+          "status": "ACTIVE_UNHEALTHY",
+          "database": {
+            "host": "db.qrstuvwxyzabcdefghij.supabase.co",
+            "version": "15.8.1.085",
+            "postgres_engine": "15",
+            "release_channel": "ga"
+          }
+        },
+        {
+          "id": "mnopqrstuvwxyzabcdef",
+          "ref": "mnopqrstuvwxyzabcdef",
+          "organization_id": "hwtvyplgqnzcrbkd",
+          "organization_slug": "jane-example",
+          "name": "weekend-hack",
+          "region": "us-east-1",
+          "created_at": "__AGO_90d__",
+          "status": "INACTIVE",
+          "database": {
+            "host": "db.mnopqrstuvwxyzabcdef.supabase.co",
+            "version": "15.8.1.085",
+            "postgres_engine": "15",
+            "release_channel": "ga"
+          }
+        }
+      ]
+    }
+  ]
+}

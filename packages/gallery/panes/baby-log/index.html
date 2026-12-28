@@ -1,0 +1,39 @@
+<div class="pane">
+  <header>
+    <span id="day">Today</span>
+    <span id="counts"></span>
+  </header>
+  <section class="status">
+    <p id="feedbox">
+      <span class="label">Last feed</span>
+      <strong id="lastfeed" data-dash-private>None yet</strong>
+    </p>
+    <p id="sleepbox">
+      <span class="label" id="sleeplabel">Awake</span>
+      <strong id="sleepnow" data-dash-private>No sleep logged</strong>
+    </p>
+  </section>
+  <div class="actions">
+    <div class="group" role="group" aria-label="Feed">
+      <span class="label">Feed</span>
+      <button type="button" data-feed="L">Left</button>
+      <button type="button" data-feed="R">Right</button>
+      <span class="bottle">
+        <input id="amount" type="number" min="1" max="999" aria-label="Bottle amount" />
+        <button type="button" data-feed="bottle">Bottle</button>
+      </span>
+    </div>
+    <div class="group" role="group" aria-label="Sleep">
+      <span class="label">Sleep</span>
+      <button type="button" id="sleep" class="go">Asleep</button>
+    </div>
+    <div class="group" role="group" aria-label="Nappy">
+      <span class="label">Nappy</span>
+      <button type="button" data-nappy="wet">Wet</button>
+      <button type="button" data-nappy="dirty">Dirty</button>
+      <button type="button" data-nappy="both">Both</button>
+    </div>
+  </div>
+  <ul id="recent" data-dash-private aria-label="Latest entries"></ul>
+  <p id="empty" hidden>Nothing logged yet. Tap a button above.</p>
+</div>

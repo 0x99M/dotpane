@@ -1,0 +1,70 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" data-view="plan" aria-pressed="true">Plan</button>
+      <button type="button" data-view="sched" aria-pressed="false">Schedule</button>
+      <button type="button" data-view="debts" aria-pressed="false">Debts</button>
+    </div>
+    <div class="method" role="group" aria-label="Method">
+      <button type="button" data-method="avalanche" aria-pressed="true">Avalanche</button>
+      <button type="button" data-method="snowball" aria-pressed="false">Snowball</button>
+    </div>
+  </header>
+  <p id="warn" class="warn" hidden></p>
+
+  <section id="v-plan" class="plan">
+    <div class="left">
+      <svg data-dash-private id="chart" role="img" aria-label="Balance over time"></svg>
+      <div class="legend">
+        <span><i class="k-a"></i>Avalanche</span>
+        <span><i class="k-s"></i>Snowball</span>
+      </div>
+      <label class="extra" for="extra">
+        <span>Extra each month <b id="extraval" data-dash-private></b></span>
+        <input id="extra" type="range" min="0" max="1000" step="25" value="0" />
+      </label>
+      <p id="saves" class="saves" data-dash-private></p>
+    </div>
+    <div class="right">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th></th>
+            <th scope="col">Debt-free</th>
+            <th scope="col">Interest</th>
+          </tr>
+        </thead>
+        <tbody id="cmp" data-dash-private></tbody>
+      </table>
+      <ol id="order" class="order" data-dash-private></ol>
+    </div>
+  </section>
+
+  <section id="v-sched" class="sched" hidden>
+    <table>
+      <thead id="shead" data-dash-private></thead>
+      <tbody id="sbody" data-dash-private></tbody>
+    </table>
+  </section>
+
+  <section id="v-debts" class="debts" hidden>
+    <ul id="dlist" class="dlist" data-dash-private></ul>
+    <form id="form">
+      <h2 id="ftitle">Add a debt</h2>
+      <label for="name">Name</label>
+      <input id="name" maxlength="30" required />
+      <div class="three">
+        <label>Left <input id="balance" type="number" min="0" step="0.01" required /></label>
+        <label
+          >Rate % <input id="rate" type="number" min="0" max="100" step="0.01" required
+        /></label>
+        <label>Min/mo <input id="min" type="number" min="0" step="0.01" required /></label>
+      </div>
+      <div class="row">
+        <button type="submit" class="go" id="submit">Add</button>
+        <button type="button" id="cancel" hidden>New</button>
+        <button type="button" id="del" class="quiet" hidden>Delete</button>
+      </div>
+    </form>
+  </section>
+</div>

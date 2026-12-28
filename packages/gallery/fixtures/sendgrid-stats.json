@@ -1,0 +1,59 @@
+{
+  "responses": [
+    {
+      "match": ["api.sendgrid.com/v3/stats?start_date="],
+      "json": [
+        {
+          "date": "__AGO_1d__",
+          "stats": [
+            {
+              "metrics": {
+                "blocks": 2,
+                "bounce_drops": 1,
+                "bounces": 14,
+                "clicks": 512,
+                "deferred": 31,
+                "delivered": 4820,
+                "invalid_emails": 0,
+                "opens": 3104,
+                "processed": 4836,
+                "requests": 4840,
+                "spam_report_drops": 0,
+                "spam_reports": 2,
+                "unique_clicks": 388,
+                "unique_opens": 2011,
+                "unsubscribe_drops": 0,
+                "unsubscribes": 6
+              }
+            }
+          ]
+        },
+        {
+          "date": "__TODAY__",
+          "stats": [
+            {
+              "metrics": {
+                "blocks": 1,
+                "bounce_drops": 0,
+                "bounces": 9,
+                "clicks": 301,
+                "deferred": 12,
+                "delivered": 3175,
+                "invalid_emails": 1,
+                "opens": 1980,
+                "processed": 3190,
+                "requests": 3192,
+                "spam_report_drops": 0,
+                "spam_reports": 1,
+                "unique_clicks": 244,
+                "unique_opens": 1342,
+                "unsubscribe_drops": 0,
+                "unsubscribes": 3
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

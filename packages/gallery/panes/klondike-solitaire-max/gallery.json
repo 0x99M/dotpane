@@ -1,0 +1,26 @@
+{
+  "order": 4903,
+  "plan": "max",
+  "extends": "klondike-solitaire",
+  "summary": "Klondike with draw one or three, scoring, a timer, undo, hints and your record and streaks.",
+  "tags": ["fun", "games", "cards", "solitaire", "patience", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a draw.",
+      "text": "Draw one turns a single card from the stock; draw three turns three and lets you play only the top one. A change applies to the next deal."
+    },
+    {
+      "head": "Score.",
+      "text": "Standard scoring: 10 for a card sent home, 5 for a waste card played to a column or a card turned over, minus 15 for taking one back from home and a cost for each pass through the stock."
+    },
+    {
+      "head": "Get unstuck.",
+      "text": "Undo takes back as many moves as you like. Hint looks for a card to send home, then a move that turns a card over, then the waste, and only then the stock."
+    },
+    {
+      "head": "Keep a record.",
+      "text": "The timer starts at your first move and pauses while the pane is hidden. Games, wins, best time, fewest moves, best score and streaks per draw mode stay in dash.storage."
+    }
+  ]
+}

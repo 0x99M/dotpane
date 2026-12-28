@@ -1,0 +1,18 @@
+{
+  "name": "Semver check",
+  "description": "Does a version satisfy a range? Type a version and an npm-style range (^, ~, x, hyphen, ||, comparators) to get a yes or no, the range spelled out as plain comparators, and why it matches or not, prerelease rule included.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "version": {
+      "type": "string",
+      "label": "Version",
+      "default": "1.4.2"
+    },
+    "range": {
+      "type": "string",
+      "label": "Range",
+      "default": "^1.2.0"
+    }
+  },
+  "network": []
+}

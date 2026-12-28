@@ -1,0 +1,21 @@
+{
+  "order": 4516,
+  "plan": "pro",
+  "summary": "Real-time departures from any Swedish stop: line, destination, platform and minutes.",
+  "tags": ["transit", "sweden", "stockholm", "trafiklab", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks Trafiklab's realtime API for the next hour of departures at your stop, with your free key added by the server."
+    },
+    {
+      "head": "Show.",
+      "text": "Each departure shows its line, destination and platform, with delays, cancellations and service notices marked."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and departed vehicles drop off the list."
+    }
+  ]
+}

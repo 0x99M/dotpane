@@ -1,0 +1,22 @@
+{
+  "order": 4417,
+  "plan": "max",
+  "extends": "sea-ice",
+  "summary": "This year's sea ice against past years and the 1981–2010 average, with last month in every year since 1979.",
+  "tags": ["climate", "sea-ice", "arctic", "antarctic", "nsidc", "earth", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks NSIDC's public Sea Ice Service for the smoothed daily extent of this year, last year and the year in settings, the 1981–2010 daily average, and last month's anomaly for every year. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "The year chart draws the extent day by day, January to December: this year in bold, the other years in grey and the average dashed, with today's figures above it."
+    },
+    {
+      "head": "History.",
+      "text": "A bar per year since 1979 shows how far last month's extent sat above (lime) or below (ink) the 1981–2010 average. Switch between the Arctic and the Antarctic in the pane."
+    }
+  ]
+}

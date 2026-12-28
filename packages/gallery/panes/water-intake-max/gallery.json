@@ -1,0 +1,26 @@
+{
+  "order": 205,
+  "plan": "max",
+  "extends": "water-intake",
+  "summary": "Water in your own cup sizes, a next-glass time from your pace, and 30 days of history.",
+  "tags": ["water", "health", "personal", "tracking", "chart"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Each cup from the settings has its own button, such as Mug 350. Today's drinks are listed with their time and can be removed one by one."
+    },
+    {
+      "head": "Pace.",
+      "text": "Between your first and last glass times, the pane spreads the goal evenly and shows when the next glass is due, or that you are behind."
+    },
+    {
+      "head": "History.",
+      "text": "A bar chart shows the last 30 days against the goal line, with the daily average and how many days met the goal."
+    },
+    {
+      "head": "Save.",
+      "text": "Totals are kept in dash.storage for 60 days and saved a second after the last change."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "order": 4716,
+  "plan": "pro",
+  "summary": "A new public-domain poem every day, short or a sonnet, with its poet.",
+  "tags": ["poetry", "books", "literature", "daily", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Once a day the pane asks PoetryDB's keyless API for one random poem of a length picked by the date, or a 14-line sonnet if you choose that in the settings."
+    },
+    {
+      "head": "Keep.",
+      "text": "The poem stays in the pane's storage until tomorrow, so the hourly check rarely calls out."
+    },
+    {
+      "head": "Read.",
+      "text": "The title, poet and the poem laid out in its stanzas. All poems in PoetryDB are in the public domain."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Semver workbench",
+  "description": "Paste a list of versions to sort them and see which satisfy a range, with the highest match and why each one misses; preview every npm version bump, prerelease ids included; and compare two versions with the kind of change and the rule that orders them.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "tab": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Match", "Bump", "Compare"],
+      "default": "Match"
+    },
+    "range": {
+      "type": "string",
+      "label": "Range",
+      "default": "^2.1.0"
+    },
+    "version": {
+      "type": "string",
+      "label": "Version to bump",
+      "default": "2.4.0"
+    }
+  },
+  "network": []
+}

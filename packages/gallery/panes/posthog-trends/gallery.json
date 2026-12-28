@@ -1,0 +1,20 @@
+{
+  "order": 3312,
+  "summary": "A saved PostHog trends insight as a line chart, with each series' total and latest value.",
+  "tags": ["posthog", "product-analytics", "trends", "analytics", "observability"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Paste the short ID from the insight's URL in settings, or leave it blank and the pane uses the trends insight you changed most recently. Choose the US or EU cloud."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the insight with your personal API key. PostHog returns cached results when they are fresh and only recalculates when they are stale."
+    },
+    {
+      "head": "Read.",
+      "text": "Each series is a line with its total over the insight's date range and its latest value. If the insight compares to the previous period, the change shows next to the total."
+    }
+  ]
+}

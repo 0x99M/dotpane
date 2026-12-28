@@ -1,0 +1,125 @@
+{
+  "responses": [
+    {
+      "match": ["api.linear.app/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "teams": {
+            "nodes": [
+              { "id": "00000000-0000-0006-2e2a-c13ef8e9090b", "key": "ENG", "name": "Engineering" },
+              { "id": "00000000-0000-0006-2e2a-c13ef8e9090c", "key": "DES", "name": "Design" }
+            ]
+          },
+          "team": {
+            "id": "00000000-0000-0006-2e2a-c13ef8e9090b",
+            "key": "ENG",
+            "name": "Engineering",
+            "activeCycle": {
+              "id": "00000000-0000-000c-5c55-827df1d1e1dd",
+              "number": 42,
+              "name": null,
+              "startsAt": "__AGO_6d__",
+              "endsAt": "__IN_8d__",
+              "progress": 0.41,
+              "scopeHistory": [30, 31, 31, 34, 34, 35, 36],
+              "completedScopeHistory": [0, 2, 5, 7, 9, 12, 14],
+              "inProgressScopeHistory": [4, 6, 8, 9, 10, 9, 8],
+              "issueCountHistory": [14, 15, 15, 16, 16, 17, 18],
+              "completedIssueCountHistory": [0, 1, 2, 3, 4, 6, 7],
+              "issues": {
+                "nodes": [
+                  {
+                    "estimate": 3,
+                    "state": { "type": "completed" },
+                    "assignee": { "id": "u1", "displayName": "ada" }
+                  },
+                  {
+                    "estimate": 5,
+                    "state": { "type": "started" },
+                    "assignee": { "id": "u1", "displayName": "ada" }
+                  },
+                  {
+                    "estimate": 2,
+                    "state": { "type": "completed" },
+                    "assignee": { "id": "u2", "displayName": "grace" }
+                  },
+                  {
+                    "estimate": null,
+                    "state": { "type": "unstarted" },
+                    "assignee": { "id": "u2", "displayName": "grace" }
+                  },
+                  {
+                    "estimate": 8,
+                    "state": { "type": "unstarted" },
+                    "assignee": null
+                  },
+                  {
+                    "estimate": 1,
+                    "state": { "type": "canceled" },
+                    "assignee": { "id": "u3", "displayName": "lin" }
+                  }
+                ]
+              }
+            },
+            "next": {
+              "nodes": [
+                {
+                  "id": "00000000-0000-000c-5c55-827df1d1e1de",
+                  "number": 43,
+                  "name": "Billing polish",
+                  "startsAt": "__IN_8d__",
+                  "endsAt": "__IN_22d__",
+                  "issues": {
+                    "nodes": [
+                      {
+                        "identifier": "ENG-160",
+                        "title": "Show invoices in settings",
+                        "estimate": 3,
+                        "assignee": { "displayName": "ada" }
+                      },
+                      {
+                        "identifier": "ENG-161",
+                        "title": "Retry failed card payments",
+                        "estimate": 5,
+                        "assignee": null
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "past": {
+              "nodes": [
+                {
+                  "id": "00000000-0000-000c-5c55-827df1d1e1d9",
+                  "number": 39,
+                  "name": null,
+                  "endsAt": "__AGO_48d__",
+                  "scopeHistory": [26, 28, 30],
+                  "completedScopeHistory": [0, 14, 27]
+                },
+                {
+                  "id": "00000000-0000-000c-5c55-827df1d1e1da",
+                  "number": 40,
+                  "name": null,
+                  "endsAt": "__AGO_34d__",
+                  "scopeHistory": [30, 33, 35],
+                  "completedScopeHistory": [0, 15, 31]
+                },
+                {
+                  "id": "00000000-0000-000c-5c55-827df1d1e1db",
+                  "number": 41,
+                  "name": null,
+                  "endsAt": "__AGO_20d__",
+                  "scopeHistory": [32, 32, 34],
+                  "completedScopeHistory": [0, 12, 29]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "responses": [
+    {
+      "match": ["us-east-1.aws.edge.axiom.co/v1/query/_apl"],
+      "method": "POST",
+      "json": {
+        "format": "tabular",
+        "status": {
+          "elapsedTime": 184213,
+          "minCursor": "0d8q6stroluyo-07c3957e7400015c-0000c875",
+          "maxCursor": "0d8q6stroluyo-07c3957e7400015c-0000d102",
+          "blocksExamined": 12,
+          "blocksCached": 0,
+          "blocksMatched": 0,
+          "rowsExamined": 30525,
+          "rowsMatched": 30525,
+          "numGroups": 0,
+          "isPartial": false,
+          "cacheStatus": 1,
+          "minBlockTime": "__AGO_24h__",
+          "maxBlockTime": "__AGO_1m__"
+        },
+        "tables": [
+          {
+            "name": "0",
+            "sources": [
+              {
+                "name": "http-logs"
+              }
+            ],
+            "fields": [
+              {
+                "name": "_time",
+                "type": "datetime"
+              },
+              {
+                "name": "count_",
+                "type": "integer",
+                "agg": {
+                  "name": "count"
+                }
+              }
+            ],
+            "order": [
+              {
+                "field": "_time",
+                "desc": false
+              }
+            ],
+            "groups": [
+              {
+                "name": "_time"
+              }
+            ],
+            "range": {
+              "field": "_time",
+              "start": "__AGO_24h__",
+              "end": "__AGO_1m__"
+            },
+            "buckets": {
+              "field": "_time",
+              "size": 3600000000000
+            },
+            "columns": [
+              [
+                "__AGO_23h__",
+                "__AGO_22h__",
+                "__AGO_21h__",
+                "__AGO_20h__",
+                "__AGO_19h__",
+                "__AGO_18h__",
+                "__AGO_17h__",
+                "__AGO_16h__",
+                "__AGO_15h__",
+                "__AGO_14h__",
+                "__AGO_13h__",
+                "__AGO_12h__",
+                "__AGO_11h__",
+                "__AGO_10h__",
+                "__AGO_9h__",
+                "__AGO_8h__",
+                "__AGO_7h__",
+                "__AGO_6h__",
+                "__AGO_5h__",
+                "__AGO_4h__",
+                "__AGO_3h__",
+                "__AGO_2h__",
+                "__AGO_1h__",
+                "__AGO_0h__"
+              ],
+              [
+                812, 774, 690, 655, 640, 702, 881, 1204, 1530, 1688, 1745, 1702, 1650, 1712, 1803,
+                1766, 1690, 1588, 1402, 1250, 1104, 980, 902, 431
+              ]
+            ]
+          }
+        ],
+        "datasetNames": ["http-logs"],
+        "fieldsMetaMap": {
+          "http-logs": []
+        }
+      }
+    }
+  ]
+}

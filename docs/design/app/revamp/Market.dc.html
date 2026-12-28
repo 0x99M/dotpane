@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marketplace</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; width: 1700px; height: 1130px; padding: 40px; display: flex; gap: 40px; background: #ffffff; color: #1a1c1f; font-family: Manrope, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; line-height: 1.4">
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Desktop (the panes and sellers shown are examples)</h2>
+<div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; width: 1190px; height: 1020px; padding: 24px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background: #eceef1">
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex: none">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em">Marketplace</h1>
+<p style="margin: 0; color: #5b6270; font-size: 13px">Panes made by other developers. Each one is checked by Dotpane before it is listed.</p>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; flex: none">
+<a href="#mk" style="display: flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 9999px; color: #1a1c1f; font-size: 13px; font-weight: 700; text-decoration: none">Sell your panes</a>
+<button type="button" style="display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px 0 12px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.500" r="4"></circle><path d="M11 12.500l8.500-8.500M16.500 7l2.500 2.500"></path></svg>I have a key</button>
+</div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 10px; flex: none">
+<div style="position: relative; flex: 1">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 18px; top: 16px"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg>
+<input type="search" aria-label="Search the Marketplace" placeholder="Search panes, sellers and topics" style="box-sizing: border-box; width: 100%; height: 52px; padding: 0 18px 0 48px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 15px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05)">
+</div>
+<button type="button" style="display: flex; align-items: center; gap: 6px; flex: none; height: 52px; padding: 0 14px 0 18px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Newest first<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+</div>
+
+<div role="group" aria-label="Narrow the Marketplace" style="display: flex; align-items: center; gap: 6px; flex: none">
+<button type="button" aria-pressed="true" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Everything</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Free</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Paid</button>
+<span style="width: 1px; height: 20px; margin: 0 6px; background: #c8ccd3"></span>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Productivity</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Developer</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Finance</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Time</button>
+<button type="button" aria-pressed="false" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Health</button>
+<button type="button" style="height: 36px; padding: 0 14px; border: 0; border-radius: 9999px; background: transparent; color: #5b6270; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">More topics…</button>
+</div>
+
+<h2 style="margin: 4px 0 -6px; flex: none; font-size: 16px; font-weight: 800">New and updated</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; flex: none">
+
+<a href="#mk" style="display: flex; height: 236px; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 300px; padding: 18px; box-sizing: border-box; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 22px 22px"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="Team kanban, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 12px 30px rgba(20,24,32,0.14)"></span>
+<span style="display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; padding: 22px">
+<span style="display: flex; align-items: center; gap: 8px"><span style="padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span><span style="color: #5b6270; font-size: 12px; font-weight: 600">New this week</span></span>
+<span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Team kanban</span>
+<span style="color: #5b6270; font-size: 13px">Cards the whole team can move between columns, with limits per column.</span>
+<span style="flex: 1"></span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px"><span style="display: flex; align-items: center; gap: 8px; font-weight: 700"><span aria-hidden="true" style="width: 24px; height: 24px; border-radius: 9999px; background: #c9f24d"></span>Northwind Panes</span><span style="color: #5b6270">Calls nothing</span></span>
+</span>
+</a>
+
+<a href="#mk" style="display: flex; height: 236px; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="display: flex; align-items: center; justify-content: center; flex: none; width: 300px; padding: 18px; box-sizing: border-box; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 22px 22px"><img src="/_blob/9a17c0094604e85c46581c887eb0165e" alt="Tasks today, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 12px 30px rgba(20,24,32,0.14)"></span>
+<span style="display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; padding: 22px">
+<span style="display: flex; align-items: center; gap: 8px"><span style="padding: 3px 10px; border-radius: 9999px; background: #e3f7a8; font-size: 12px; font-weight: 700">Free</span><span style="color: #5b6270; font-size: 12px; font-weight: 600">Updated 2 days ago</span></span>
+<span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em">Tasks today</span>
+<span style="color: #5b6270; font-size: 13px">Today’s tasks and the overdue ones from your to-do app, the most urgent first.</span>
+<span style="flex: 1"></span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px"><span style="display: flex; align-items: center; gap: 8px; font-weight: 700"><span aria-hidden="true" style="width: 24px; height: 24px; border-radius: 9999px; background: #b79cff"></span>Paper Tiger</span><span style="color: #5b6270">Calls api.todoist.com</span></span>
+</span>
+</a>
+
+</div>
+
+<div style="display: flex; align-items: baseline; justify-content: space-between; flex: none; margin: 4px 0 -6px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 800">All panes</h2>
+<span style="color: #5b6270; font-size: 13px">8 panes from 3 sellers</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; flex: none">
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="Habit streaks, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Habit streaks</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px; font-size: 12px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9999px; background: #c9f24d"></span>Northwind Panes</span><span style="color: #5b6270">Calls nothing</span></span>
+</a>
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="Focus sessions, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #e3f7a8; font-size: 12px; font-weight: 700">Free</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Focus sessions</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px; font-size: 12px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9999px; background: #ffb36b"></span>Ada Studio</span><span style="color: #5b6270">Calls nothing</span></span>
+</a>
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/d055d4d5b9c19f89ca94dad0b4ed86ce" alt="Month planner, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Month planner</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px; font-size: 12px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9999px; background: #b79cff"></span>Paper Tiger</span><span style="color: #5b6270">Calls nothing</span></span>
+</a>
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="Daily note, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #e3f7a8; font-size: 12px; font-weight: 700">Free</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Daily note</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 6px; font-size: 12px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9999px; background: #ffb36b"></span>Ada Studio</span><span style="color: #5b6270">Calls nothing</span></span>
+</a>
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/1577e2236e484aa04b0929b7f8ad0646" alt="Wall clock, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #e3f7a8; font-size: 12px; font-weight: 700">Free</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Wall clock</span>
+</a>
+
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: #ffffff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 164px; padding: 10px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/e58515d84dcc30860637c29af881db6c" alt="Hydration, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px"><span style="position: absolute; left: 8px; top: 8px; padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span></span>
+<span style="padding: 0 6px; font-size: 15px; font-weight: 800">Hydration</span>
+</a>
+
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; color: #5b6270; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Phone</h2>
+<div id="mk" style="box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; width: 390px; height: 1020px; padding: 0 16px; overflow: hidden; border: 1px solid #e4e7eb; border-radius: 20px; background: #eceef1">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex: none; height: 64px">
+<h1 style="margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.03em">Marketplace</h1>
+<button type="button" aria-label="I have a key" style="display: flex; align-items: center; gap: 6px; height: 44px; padding: 0 14px 0 12px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.500" r="4"></circle><path d="M11 12.500l8.500-8.500M16.500 7l2.500 2.500"></path></svg>I have a key</button>
+</div>
+<div style="position: relative; flex: none">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5b6270" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" style="position: absolute; left: 14px; top: 15px"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.500 4.500"></path></svg>
+<input type="search" aria-label="Search the Marketplace" placeholder="Search panes and sellers" style="box-sizing: border-box; width: 100%; height: 48px; padding: 0 14px 0 40px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit">
+</div>
+<div role="group" aria-label="Narrow the Marketplace" style="display: flex; gap: 6px; flex: none; overflow: hidden">
+<button type="button" aria-pressed="true" style="flex: none; height: 40px; padding: 0 14px; border: 0; border-radius: 9999px; background: #1a1c1f; color: #ffffff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Everything</button>
+<button type="button" aria-pressed="false" style="flex: none; height: 40px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Free</button>
+<button type="button" aria-pressed="false" style="flex: none; height: 40px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Paid</button>
+<button type="button" aria-pressed="false" style="flex: none; height: 40px; padding: 0 14px; border: 0; border-radius: 9999px; background: #ffffff; color: #1a1c1f; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer">Topics</button>
+</div>
+<a href="#mk" style="display: flex; flex-direction: column; flex: none; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="display: flex; align-items: center; justify-content: center; height: 220px; padding: 16px; box-sizing: border-box; background-color: #e3e6ea; background-image: radial-gradient(#aab0ba 1.2px, transparent 1.2px); background-size: 22px 22px"><img src="/_blob/e0dbfab69e7467f1adf171046b956083" alt="Team kanban, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 12px 30px rgba(20,24,32,0.14)"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px">
+<span style="display: flex; align-items: center; gap: 8px"><span style="padding: 3px 10px; border-radius: 9999px; background: #ece5ff; font-size: 12px; font-weight: 700">Paid</span><span style="color: #5b6270; font-size: 12px; font-weight: 600">New this week</span></span>
+<span style="font-size: 18px; font-weight: 800; letter-spacing: -0.02em">Team kanban</span>
+<span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px"><span style="display: flex; align-items: center; gap: 6px; font-weight: 700"><span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 9999px; background: #c9f24d"></span>Northwind Panes</span><span style="color: #5b6270">Calls nothing</span></span>
+</span>
+</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; flex: none">
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #ffffff; border-radius: 18px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 120px; padding: 8px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/dc27ea52f78c1edd362e2769c32ec3f5" alt="Habit streaks, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px"><span style="position: absolute; left: 6px; top: 6px; padding: 2px 8px; border-radius: 9999px; background: #ece5ff; font-size: 11px; font-weight: 700">Paid</span></span>
+<span style="padding: 0 6px; font-size: 14px; font-weight: 800">Habit streaks</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px">Northwind Panes</span>
+</a>
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #ffffff; border-radius: 18px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 120px; padding: 8px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/fa8cd16f4e1b2d26b36c1578d1198945" alt="Focus sessions, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px"><span style="position: absolute; left: 6px; top: 6px; padding: 2px 8px; border-radius: 9999px; background: #e3f7a8; font-size: 11px; font-weight: 700">Free</span></span>
+<span style="padding: 0 6px; font-size: 14px; font-weight: 800">Focus sessions</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px">Ada Studio</span>
+</a>
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #ffffff; border-radius: 18px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 120px; padding: 8px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/d055d4d5b9c19f89ca94dad0b4ed86ce" alt="Month planner, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px"><span style="position: absolute; left: 6px; top: 6px; padding: 2px 8px; border-radius: 9999px; background: #ece5ff; font-size: 11px; font-weight: 700">Paid</span></span>
+<span style="padding: 0 6px; font-size: 14px; font-weight: 800">Month planner</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px">Paper Tiger</span>
+</a>
+<a href="#mk" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #ffffff; border-radius: 18px; box-shadow: 0 1px 2px rgba(20,24,32,0.04), 0 10px 30px rgba(20,24,32,0.05); color: #1a1c1f; text-decoration: none">
+<span style="position: relative; display: flex; align-items: center; justify-content: center; height: 120px; padding: 8px; box-sizing: border-box; border-radius: 12px; background: #f1f3f5"><img src="/_blob/888a7f5662e23f076d59c8e1d748246e" alt="Daily note, as it looks" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px"><span style="position: absolute; left: 6px; top: 6px; padding: 2px 8px; border-radius: 9999px; background: #e3f7a8; font-size: 11px; font-weight: 700">Free</span></span>
+<span style="padding: 0 6px; font-size: 14px; font-weight: 800">Daily note</span>
+<span style="padding: 0 6px; color: #5b6270; font-size: 12px">Ada Studio</span>
+</a>
+</div>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1700,"height":1130}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

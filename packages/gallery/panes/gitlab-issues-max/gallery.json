@@ -1,0 +1,22 @@
+{
+  "order": 3007,
+  "plan": "max",
+  "extends": "gitlab-issues",
+  "summary": "A GitLab issue board by label: move issues between columns, assign them to yourself, close them.",
+  "tags": ["gitlab", "issues", "kanban", "devops"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks GitLab.com for up to 100 open issues of the project, newest first, with your token as a placeholder."
+    },
+    {
+      "head": "Sort.",
+      "text": "Each label in the settings becomes a column, in order; an issue goes in the first column whose label it has. Open holds the rest, unless you hide it."
+    },
+    {
+      "head": "Act.",
+      "text": "Open a card to move it to another column (GitLab swaps the labels), assign it to yourself, or close it after a confirm step."
+    }
+  ]
+}

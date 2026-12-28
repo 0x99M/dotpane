@@ -1,0 +1,26 @@
+{
+  "order": 1905,
+  "plan": "max",
+  "extends": "weather-alerts",
+  "summary": "NWS alerts for a state or a point, grouped by severity, with full text and live countdowns.",
+  "tags": ["weather", "alerts", "nws", "usa", "science"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the public National Weather Service API for the alerts in effect in a state, or at the exact point in settings. No key is needed."
+    },
+    {
+      "head": "Overview.",
+      "text": "A bar shows how many alerts there are at each severity. The chips below it filter the list; your choice is kept in the pane's storage."
+    },
+    {
+      "head": "Count down.",
+      "text": "Alerts are grouped from extreme to minor, each with a countdown to when it ends that the pane keeps current between refreshes."
+    },
+    {
+      "head": "Read.",
+      "text": "Pick an alert to read its headline, the issuing office, onset and end, the full description and the instructions."
+    }
+  ]
+}

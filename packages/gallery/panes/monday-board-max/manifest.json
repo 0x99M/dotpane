@@ -1,0 +1,25 @@
+{
+  "name": "monday.com board desk",
+  "description": "A monday.com board you can work in: every group or every status as its own section, a status menu on each item, and a form to add an item to any group.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "boardId": {
+      "type": "string",
+      "label": "Board ID (the number in the board URL)",
+      "default": ""
+    },
+    "statusColumn": {
+      "type": "string",
+      "label": "Status column ID (empty: the first status column)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "MONDAY_TOKEN": {
+      "label": "monday.com personal API token (Avatar, Developers, My access tokens)",
+      "hosts": ["api.monday.com"],
+      "required": true
+    }
+  },
+  "network": ["api.monday.com"]
+}

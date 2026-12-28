@@ -1,0 +1,44 @@
+<div class="pane">
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-practice" aria-selected="true">Practice</button>
+      <button type="button" role="tab" id="tab-timed" aria-selected="false">Timed round</button>
+      <button type="button" role="tab" id="tab-grid" aria-selected="false">Progress</button>
+    </div>
+    <span id="summary" class="muted"></span>
+  </div>
+
+  <section id="view-drill" class="drill">
+    <div class="bar">
+      <span id="focus" class="muted"></span>
+      <span id="clock" class="clock" aria-live="off"></span>
+    </div>
+    <div id="question" class="question" aria-live="polite"></div>
+    <form id="form" class="form">
+      <input
+        id="answer"
+        type="text"
+        inputmode="numeric"
+        maxlength="3"
+        autocomplete="off"
+        aria-label="Your answer"
+        placeholder="?"
+      />
+      <button type="submit" class="primary">Check</button>
+      <button id="start" type="button" hidden>Start round</button>
+    </form>
+    <p id="status" class="status" aria-live="polite"></p>
+    <div id="rounds-box" class="rounds" hidden>
+      <span class="muted">Recent rounds · best <b id="best"></b></span>
+      <svg id="rounds" viewBox="0 0 240 50" role="img" aria-label="Recent round scores"></svg>
+    </div>
+  </section>
+
+  <section id="view-grid" class="gridview" hidden>
+    <div id="grid" class="grid" role="grid" aria-label="Times table progress"></div>
+    <p class="legend muted">
+      <i class="c0"></i>not yet <i class="c1"></i>needs work <i class="c2"></i>getting there
+      <i class="c3"></i>quick <i class="c4"></i>mastered · click a table to practise it
+    </p>
+  </section>
+</div>

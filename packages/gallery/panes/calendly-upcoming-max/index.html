@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <span>Calendly · this week</span>
+    <span id="updated"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Next 7 days</span><span id="upcoming" class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Cancelled lately</span><span id="cancelled" class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">No-shows (7 days)</span><span id="noshows" class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Met (30 days)</span><span id="held" class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-week" aria-selected="true">Week</button>
+    <button type="button" role="tab" id="tab-cancelled" aria-selected="false">Cancelled</button>
+    <button type="button" role="tab" id="tab-noshows" aria-selected="false">No-shows</button>
+    <button type="button" role="tab" id="tab-types" aria-selected="false">Event types</button>
+  </div>
+  <div id="week" class="week" role="tabpanel" aria-labelledby="tab-week"></div>
+  <ol id="list" class="list" role="tabpanel" hidden></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,39 @@
+<div class="pane">
+  <nav id="tabs" role="tablist" aria-label="Category"></nav>
+  <div class="main">
+    <section class="conv" aria-label="Converter">
+      <div class="row">
+        <input id="value" type="text" inputmode="decimal" value="1" aria-label="Value" />
+        <select id="from" aria-label="From unit"></select>
+      </div>
+      <div class="tools">
+        <button id="swap" type="button" aria-label="Swap the units">⇅ Swap</button>
+        <button id="star" type="button" aria-label="Favourite this pair" aria-pressed="false">
+          ☆
+        </button>
+      </div>
+      <div class="row">
+        <output id="result" for="value from to" aria-live="polite"></output>
+        <select id="to" aria-label="To unit"></select>
+      </div>
+      <label id="ingredient-row" class="ingredient" hidden>
+        Ingredient
+        <select id="ingredient"></select>
+      </label>
+      <p id="rate"></p>
+      <h3>In every unit</h3>
+      <ul id="all" class="all"></ul>
+    </section>
+    <aside>
+      <h3>Favourites</h3>
+      <ul id="favs" class="list"></ul>
+      <p id="no-favs" class="empty">Star a pair to keep it here.</p>
+      <h3>
+        Recent
+        <button id="clear-recent" type="button" class="link">Clear</button>
+      </h3>
+      <ul id="recent" class="list"></ul>
+      <p id="no-recent" class="empty">Conversions you make appear here.</p>
+    </aside>
+  </div>
+</div>

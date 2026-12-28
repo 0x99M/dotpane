@@ -1,0 +1,15 @@
+{
+  "name": "Calorie log",
+  "description": "Note what you eat today with its calories, and see the total, what is left of your daily target and a progress bar. A new day starts empty. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "target": {
+      "type": "number",
+      "label": "Daily target (kcal)",
+      "default": 2000,
+      "min": 500,
+      "max": 10000
+    }
+  },
+  "network": []
+}

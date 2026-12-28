@@ -1,0 +1,42 @@
+{
+  "name": "Axiom event count",
+  "description": "How many events landed in one Axiom dataset over the last hour, day or week, as a bar chart with the total, the peak and the latest bucket. Narrow it with an APL filter, or paste a whole APL query of your own.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "region": {
+      "type": "select",
+      "label": "Axiom edge region",
+      "options": ["US East 1 (AWS)", "EU Central 1 (AWS)"],
+      "default": "US East 1 (AWS)"
+    },
+    "dataset": {
+      "type": "string",
+      "label": "Dataset",
+      "default": "http-logs"
+    },
+    "filter": {
+      "type": "string",
+      "label": "Filter, an APL where clause (e.g. toint(status) >= 500; blank for all)",
+      "default": ""
+    },
+    "range": {
+      "type": "select",
+      "label": "Time range",
+      "options": ["Last hour", "Last 6 hours", "Last 24 hours", "Last 7 days"],
+      "default": "Last 24 hours"
+    },
+    "apl": {
+      "type": "string",
+      "label": "Your own APL query instead (end it with summarize … by bin_auto(_time))",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "AXIOM_TOKEN": {
+      "label": "Axiom API token with query access to the dataset",
+      "hosts": ["us-east-1.aws.edge.axiom.co", "eu-central-1.aws.edge.axiom.co"],
+      "required": true
+    }
+  },
+  "network": ["us-east-1.aws.edge.axiom.co", "eu-central-1.aws.edge.axiom.co"]
+}

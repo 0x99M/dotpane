@@ -1,0 +1,26 @@
+{
+  "order": 4917,
+  "plan": "max",
+  "extends": "nonogram",
+  "summary": "Picture logic puzzles from 5×5 to 15×15 with undo, hints, auto-cross, a timer and best times.",
+  "tags": ["fun", "games", "puzzle", "logic", "nonogram", "stats"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Pick a size.",
+      "text": "Choose 5×5 up to 15×15 and a picture style: mirrored like an icon, smooth shapes, or scattered. Every puzzle is checked to be solvable line by line, so it has one answer."
+    },
+    {
+      "head": "Paint.",
+      "text": "Click or drag to fill, switch to × or right-click to cross out. Once a line's runs match its numbers, the rest of it is crossed for you. Undo takes back a whole stroke."
+    },
+    {
+      "head": "Get unstuck.",
+      "text": "Hint clears a wrong square if there is one, otherwise it fills in a square that one row or column already settles and tells you which."
+    },
+    {
+      "head": "Beat your time.",
+      "text": "The timer starts at your first mark and pauses while the pane is hidden. Solves, best times without hints and average times per size stay in dash.storage."
+    }
+  ]
+}

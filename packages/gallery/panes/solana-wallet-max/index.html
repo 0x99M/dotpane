@@ -1,0 +1,22 @@
+<div class="pane">
+  <header>
+    <div>
+      <p class="title">Solana portfolio</p>
+      <p id="total" data-dash-private class="big">–</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" data-view="holdings" aria-selected="true">Holdings</button>
+      <button type="button" role="tab" data-view="activity" aria-selected="false">Activity</button>
+    </div>
+  </header>
+  <div id="wallets" data-dash-private class="wallets" role="group" aria-label="Wallets"></div>
+  <section id="holdings" class="view" role="tabpanel" aria-label="Holdings">
+    <div id="alloc" data-dash-private class="alloc" role="img" aria-label="Allocation"></div>
+    <ul id="legend" data-dash-private class="legend"></ul>
+    <ul id="tokens" data-dash-private class="list"></ul>
+  </section>
+  <section id="activity" class="view" role="tabpanel" aria-label="Activity" hidden>
+    <ul id="txs" data-dash-private class="list"></ul>
+  </section>
+  <footer id="note">Loading Helius…</footer>
+</div>

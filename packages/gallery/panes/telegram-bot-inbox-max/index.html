@@ -1,0 +1,24 @@
+<div class="pane">
+  <header>
+    <span id="bot" data-dash-private>Telegram bot desk</span>
+    <span id="count"></span>
+  </header>
+  <div class="split">
+    <aside class="side">
+      <ul id="chats" class="chats" aria-label="Chats"></ul>
+    </aside>
+    <section class="main-col">
+      <p id="title" data-dash-private class="main">Pick a chat</p>
+      <ul id="feed" class="feed" aria-live="polite"></ul>
+      <p id="quote" class="quote" hidden>
+        <span id="quote-text" data-dash-private></span>
+        <button id="unquote" type="button" class="act" aria-label="Stop quoting">×</button>
+      </p>
+      <form id="compose" class="compose">
+        <textarea id="text" rows="1" placeholder="Reply as your bot" aria-label="Reply"></textarea>
+        <button id="send" type="submit" class="act primary">Send</button>
+      </form>
+    </section>
+  </div>
+  <p id="note" class="note">Loading…</p>
+</div>

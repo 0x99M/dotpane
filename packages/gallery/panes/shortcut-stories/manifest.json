@@ -1,0 +1,14 @@
+{
+  "name": "Shortcut stories",
+  "description": "The Shortcut stories you own that are not done yet: in progress first, then to do, with type, state, estimate and deadline.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {},
+  "secrets": {
+    "SHORTCUT_TOKEN": {
+      "label": "Shortcut API token (Settings, Your account, API tokens)",
+      "hosts": ["api.app.shortcut.com"],
+      "required": true
+    }
+  },
+  "network": ["api.app.shortcut.com"]
+}

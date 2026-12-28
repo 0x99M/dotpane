@@ -1,0 +1,21 @@
+{
+  "order": 1114,
+  "summary": "Wordnik's word of the day with definitions, an example and its story.",
+  "note": "Wordnik's free Basic API plan is for non-commercial use only. For other uses, see Wordnik's paid plans.",
+  "tags": ["words", "language", "learning", "fun"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Once an hour the pane asks Wordnik for the word of the day, with your own API key as a placeholder."
+    },
+    {
+      "head": "Clean.",
+      "text": "Definitions can hold dictionary markup; the pane strips it and writes plain text, with the dictionary each one comes from."
+    },
+    {
+      "head": "Show.",
+      "text": "You see the word, up to three definitions, an example sentence if you want one, and Wordnik's note about the word. The word links to its page on Wordnik."
+    }
+  ]
+}

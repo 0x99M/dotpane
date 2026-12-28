@@ -1,0 +1,372 @@
+{
+  "responses": [
+    {
+      "match": ["formulae.brew.sh/api/formula/wget.json"],
+      "json": {
+        "name": "wget",
+        "full_name": "wget",
+        "tap": "homebrew/core",
+        "oldnames": [],
+        "aliases": [],
+        "desc": "Internet file retriever",
+        "license": "GPL-3.0-or-later",
+        "homepage": "https://www.gnu.org/software/wget/",
+        "versions": {
+          "stable": "1.25.0",
+          "head": "HEAD",
+          "bottle": true
+        },
+        "revision": 2,
+        "keg_only": false,
+        "build_dependencies": ["pkgconf"],
+        "dependencies": ["libidn2", "libpsl", "openssl@4", "gettext", "libunistring"],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "wget": 30308,
+              "wget --HEAD": 50
+            },
+            "90d": {
+              "wget": 96929,
+              "wget --HEAD": 199
+            },
+            "365d": {
+              "wget": 323163,
+              "wget --HEAD": 611
+            }
+          },
+          "install_on_request": {
+            "30d": {
+              "wget": 30054,
+              "wget --HEAD": 50
+            },
+            "90d": {
+              "wget": 96176,
+              "wget --HEAD": 199
+            },
+            "365d": {
+              "wget": 319222,
+              "wget --HEAD": 611
+            }
+          },
+          "build_error": {
+            "30d": {
+              "wget --HEAD": 11,
+              "wget": 4
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    },
+    {
+      "match": ["formulae.brew.sh/api/formula/node.json"],
+      "json": {
+        "name": "node",
+        "full_name": "node",
+        "tap": "homebrew/core",
+        "oldnames": [],
+        "aliases": ["node.js", "node@26", "nodejs", "npm"],
+        "desc": "Open-source, cross-platform JavaScript runtime environment",
+        "license": "MIT",
+        "homepage": "https://nodejs.org/",
+        "versions": {
+          "stable": "26.13.1",
+          "head": "HEAD",
+          "bottle": true
+        },
+        "revision": 2,
+        "keg_only": false,
+        "build_dependencies": ["pkgconf", "python@3.15", "rust"],
+        "dependencies": [
+          "abseil",
+          "ada-url",
+          "brotli",
+          "c-ares",
+          "hdrhistogram_c",
+          "icu4c@79",
+          "libffi",
+          "libnghttp2",
+          "libuv",
+          "llhttp",
+          "merve",
+          "nbytes",
+          "openssl@4",
+          "simdjson",
+          "simdutf",
+          "sqlite",
+          "uvwasi",
+          "zstd",
+          "highway"
+        ],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "node": 314003,
+              "node --HEAD": 524
+            },
+            "90d": {
+              "node": 718777,
+              "node --HEAD": 1278
+            },
+            "365d": {
+              "node": 3190354,
+              "node --HEAD": 5305
+            }
+          },
+          "install_on_request": {
+            "30d": {
+              "node": 254623,
+              "node --HEAD": 521
+            },
+            "90d": {
+              "node": 579198,
+              "node --HEAD": 1275
+            },
+            "365d": {
+              "node": 2552607,
+              "node --HEAD": 5300
+            }
+          },
+          "build_error": {
+            "30d": {
+              "node": 2589,
+              "node --HEAD": 4
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    },
+    {
+      "match": ["formulae.brew.sh/api/formula/ffmpeg.json"],
+      "json": {
+        "name": "ffmpeg",
+        "full_name": "ffmpeg",
+        "tap": "homebrew/core",
+        "oldnames": [],
+        "aliases": ["ffmpeg@9"],
+        "desc": "Play, record, convert, and stream select audio and video codecs",
+        "license": "GPL-3.0-or-later",
+        "homepage": "https://ffmpeg.org/",
+        "versions": {
+          "stable": "9.0.2",
+          "head": "HEAD",
+          "bottle": true
+        },
+        "revision": 1,
+        "keg_only": false,
+        "build_dependencies": ["pkgconf"],
+        "dependencies": [
+          "dav1d",
+          "lame",
+          "libvmaf",
+          "libvpx",
+          "openssl@4",
+          "opus",
+          "sdl2-compat",
+          "svt-av1",
+          "x264",
+          "x265",
+          "xz"
+        ],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "ffmpeg": 126958,
+              "ffmpeg --HEAD": 293
+            },
+            "90d": {
+              "ffmpeg": 420521,
+              "ffmpeg --HEAD": 934
+            },
+            "365d": {
+              "ffmpeg": 1976769,
+              "ffmpeg --HEAD": 4454
+            }
+          },
+          "install_on_request": {
+            "30d": {
+              "ffmpeg": 116684,
+              "ffmpeg --HEAD": 284
+            },
+            "90d": {
+              "ffmpeg": 387686,
+              "ffmpeg --HEAD": 903
+            },
+            "365d": {
+              "ffmpeg": 1760427,
+              "ffmpeg --HEAD": 4146
+            }
+          },
+          "build_error": {
+            "30d": {
+              "ffmpeg": 445
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    },
+    {
+      "match": ["formulae.brew.sh/api/formula/jq.json"],
+      "json": {
+        "name": "jq",
+        "full_name": "jq",
+        "tap": "homebrew/core",
+        "oldnames": [],
+        "aliases": [],
+        "desc": "Lightweight and flexible command-line JSON processor",
+        "license": "MIT",
+        "homepage": "https://jqlang.github.io/jq/",
+        "versions": {
+          "stable": "1.8.2",
+          "head": "HEAD",
+          "bottle": true
+        },
+        "revision": 0,
+        "keg_only": false,
+        "build_dependencies": [],
+        "dependencies": ["oniguruma"],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "jq": 61817,
+              "jq --HEAD": 40
+            },
+            "90d": {
+              "jq": 173361,
+              "jq --HEAD": 348
+            },
+            "365d": {
+              "jq": 821899,
+              "jq --HEAD": 3559
+            }
+          },
+          "install_on_request": {
+            "30d": {
+              "jq": 55919,
+              "jq --HEAD": 40
+            },
+            "90d": {
+              "jq": 162840,
+              "jq --HEAD": 348
+            },
+            "365d": {
+              "jq": 803058,
+              "jq --HEAD": 3559
+            }
+          },
+          "build_error": {
+            "30d": {
+              "jq": 0
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    },
+    {
+      "match": ["formulae.brew.sh/api/cask/visual-studio-code.json"],
+      "json": {
+        "token": "visual-studio-code",
+        "full_token": "visual-studio-code",
+        "tap": "homebrew/cask",
+        "name": ["Microsoft Visual Studio Code", "VS Code"],
+        "desc": "Open-source code editor",
+        "homepage": "https://code.visualstudio.com/",
+        "version": "1.146.0",
+        "auto_updates": true,
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "visual-studio-code": 35642
+            },
+            "90d": {
+              "visual-studio-code": 90960
+            },
+            "365d": {
+              "visual-studio-code": 481094
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    },
+    {
+      "match": ["formulae.brew.sh/api/cask/firefox.json"],
+      "json": {
+        "token": "firefox",
+        "full_token": "firefox",
+        "tap": "homebrew/cask",
+        "name": ["Mozilla Firefox"],
+        "desc": "Web browser",
+        "homepage": "https://www.mozilla.org/firefox/",
+        "version": "160.0",
+        "auto_updates": true,
+        "deprecated": false,
+        "deprecation_date": null,
+        "deprecation_reason": null,
+        "disabled": false,
+        "disable_date": null,
+        "disable_reason": null,
+        "analytics": {
+          "install": {
+            "30d": {
+              "firefox": 13167
+            },
+            "90d": {
+              "firefox": 33293
+            },
+            "365d": {
+              "firefox": 182009
+            }
+          }
+        },
+        "generated_date": "2026-11-17"
+      }
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "responses": [
+    {
+      "match": [
+        "api.bitbucket.org/2.0/repositories/atlassian/atlassian-connect-express/pullrequests"
+      ],
+      "json": {
+        "values": [
+          {
+            "comment_count": 0,
+            "id": 462,
+            "title": "Make ACE compatible with AWS Lambda by rewriting the JSON5 import statement",
+            "draft": false,
+            "author": {
+              "display_name": "Riley Ames"
+            },
+            "created_on": "__AGO_606d__",
+            "destination": {
+              "branch": {
+                "name": "master"
+              }
+            },
+            "source": {
+              "branch": {
+                "name": "fix/aws-lambda"
+              }
+            },
+            "participants": [
+              {
+                "user": {
+                  "display_name": "Alex Doe",
+                  "uuid": "{00000000-0000-4000-8000-000000000000}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Sam Lee",
+                  "uuid": "{00000000-0000-4000-8000-000000000001}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Kim Park",
+                  "uuid": "{00000000-0000-4000-8000-000000000002}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Jo Ruiz",
+                  "uuid": "{00000000-0000-4000-8000-000000000003}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              }
+            ],
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/atlassian/atlassian-connect-express/pull-requests/462"
+              }
+            }
+          },
+          {
+            "comment_count": 7,
+            "id": 552,
+            "title": "ONECLOUD-13657/add on settings",
+            "draft": true,
+            "author": {
+              "display_name": "Dana Fox"
+            },
+            "created_on": "__AGO_453d__",
+            "destination": {
+              "branch": {
+                "name": "master"
+              }
+            },
+            "source": {
+              "branch": {
+                "name": "ONECLOUD-13657/add-on-settings"
+              }
+            },
+            "participants": [
+              {
+                "user": {
+                  "display_name": "Sam Lee",
+                  "uuid": "{00000001-0000-4000-8000-000000000000}"
+                },
+                "role": "PARTICIPANT",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Kim Park",
+                  "uuid": "{00000001-0000-4000-8000-000000000001}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Jo Ruiz",
+                  "uuid": "{00000001-0000-4000-8000-000000000002}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Ana Silva",
+                  "uuid": "{00000001-0000-4000-8000-000000000003}"
+                },
+                "role": "PARTICIPANT",
+                "approved": false,
+                "state": null
+              }
+            ],
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/atlassian/atlassian-connect-express/pull-requests/552"
+              }
+            }
+          },
+          {
+            "comment_count": 0,
+            "id": 573,
+            "title": "Rovo Dev: Add coding standards as custom instructions for code review",
+            "draft": false,
+            "author": {
+              "display_name": "Casey Kim"
+            },
+            "created_on": "__AGO_201d__",
+            "destination": {
+              "branch": {
+                "name": "master"
+              }
+            },
+            "source": {
+              "branch": {
+                "name": "bot/rovodev-code-reviewer-coding-standards-815bdf7"
+              }
+            },
+            "participants": [
+              {
+                "user": {
+                  "display_name": "Kim Park",
+                  "uuid": "{00000002-0000-4000-8000-000000000000}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Jo Ruiz",
+                  "uuid": "{00000002-0000-4000-8000-000000000001}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": "changes_requested"
+              },
+              {
+                "user": {
+                  "display_name": "Ana Silva",
+                  "uuid": "{00000002-0000-4000-8000-000000000002}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Lee Chan",
+                  "uuid": "{00000002-0000-4000-8000-000000000003}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              }
+            ],
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/atlassian/atlassian-connect-express/pull-requests/573"
+              }
+            }
+          },
+          {
+            "comment_count": 0,
+            "id": 604,
+            "title": "[Renovate] Update dependency prettier to v3.10.1",
+            "draft": false,
+            "author": {
+              "display_name": "renovate-bot"
+            },
+            "created_on": "__AGO_2d__",
+            "destination": {
+              "branch": {
+                "name": "master"
+              }
+            },
+            "source": {
+              "branch": {
+                "name": "renovate/prettier-3.x"
+              }
+            },
+            "participants": [
+              {
+                "user": {
+                  "display_name": "Jo Ruiz",
+                  "uuid": "{00000003-0000-4000-8000-000000000000}"
+                },
+                "role": "REVIEWER",
+                "approved": true,
+                "state": "approved"
+              },
+              {
+                "user": {
+                  "display_name": "Ana Silva",
+                  "uuid": "{00000003-0000-4000-8000-000000000001}"
+                },
+                "role": "REVIEWER",
+                "approved": true,
+                "state": "approved"
+              },
+              {
+                "user": {
+                  "display_name": "Lee Chan",
+                  "uuid": "{00000003-0000-4000-8000-000000000002}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              },
+              {
+                "user": {
+                  "display_name": "Max Roe",
+                  "uuid": "{00000003-0000-4000-8000-000000000003}"
+                },
+                "role": "REVIEWER",
+                "approved": false,
+                "state": null
+              }
+            ],
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/atlassian/atlassian-connect-express/pull-requests/604"
+              }
+            }
+          }
+        ],
+        "size": 4
+      }
+    }
+  ]
+}

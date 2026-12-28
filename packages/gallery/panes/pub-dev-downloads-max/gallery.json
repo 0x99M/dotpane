@@ -1,0 +1,22 @@
+{
+  "order": 3021,
+  "plan": "max",
+  "extends": "pub-dev-downloads",
+  "summary": "Several Dart and Flutter packages compared, with release history and a downloads chart that grows daily.",
+  "tags": ["dart", "flutter", "pub-dev", "devops", "stats", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Compare.",
+      "text": "Every hour the pane asks pub.dev's public API for the score of each package in its settings, up to five, and ranks them by downloads over the last 30 days. No key; answers are cached for an hour."
+    },
+    {
+      "head": "Keep a history.",
+      "text": "pub.dev only gives the current 30-day count, so the pane saves one reading per package per day in its own storage and draws them as a line. The chart fills in as days pass."
+    },
+    {
+      "head": "Releases.",
+      "text": "For the package you pick, one more call reads its versions: releases per year over six years, the average gap between recent releases, and the latest ones with dates."
+    }
+  ]
+}

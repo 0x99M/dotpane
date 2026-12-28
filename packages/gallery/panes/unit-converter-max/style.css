@@ -1,0 +1,273 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+nav button {
+  min-height: 28px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+nav button[aria-selected='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(150px, 2fr);
+  gap: 12px;
+}
+
+.conv,
+aside {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: auto;
+}
+
+aside {
+  padding-left: 12px;
+  border-left: 1px solid var(--dash-border, #d5d9df);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+  align-items: center;
+}
+
+input,
+select {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+#value {
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tools button {
+  min-height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dash-bg, #f1f3f5);
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#star[aria-pressed='true'] {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+output {
+  overflow: hidden;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e3f7a8;
+  color: #1a1c1f;
+  font-size: 17px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ingredient {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dash-muted, #555d6a);
+}
+
+.ingredient[hidden] {
+  display: none;
+}
+
+.ingredient select {
+  flex: 1;
+}
+
+#rate {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 4px 0 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.all {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 2px 8px;
+}
+
+.all button,
+.list .open {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.all button:hover,
+.list .open:hover {
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.all button.on {
+  background: #e3f7a8;
+  color: #1a1c1f;
+}
+
+.num {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.unit,
+.sub {
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.all button.on .unit {
+  color: #3f5800;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+}
+
+.list .open {
+  flex-direction: column;
+  gap: 0;
+}
+
+.line {
+  max-width: 100%;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.x,
+.link {
+  border: 0;
+  background: none;
+  color: var(--dash-muted, #555d6a);
+  font: inherit;
+  cursor: pointer;
+}
+
+.x {
+  min-width: 28px;
+  min-height: 28px;
+  font-size: 16px;
+}
+
+.link {
+  font-size: 11.5px;
+  text-transform: none;
+  letter-spacing: 0;
+  text-decoration: underline;
+}
+
+.empty {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.empty[hidden] {
+  display: none;
+}
+
+@media (max-width: 420px) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  aside {
+    padding: 8px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--dash-border, #d5d9df);
+  }
+}

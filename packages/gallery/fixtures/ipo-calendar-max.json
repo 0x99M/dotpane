@@ -1,0 +1,101 @@
+{
+  "responses": [
+    {
+      "match": ["finnhub.io/api/v1/quote", "symbol=EXRB"],
+      "json": {
+        "c": 24.31,
+        "d": 0.42,
+        "dp": 1.758,
+        "h": 24.9,
+        "l": 23.62,
+        "o": 23.85,
+        "pc": 23.89,
+        "t": 1763150400
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/quote", "symbol=NWHT"],
+      "json": {
+        "c": 4.12,
+        "d": -0.08,
+        "dp": -1.9048,
+        "h": 4.3,
+        "l": 4.05,
+        "o": 4.2,
+        "pc": 4.2,
+        "t": 1763150400
+      }
+    },
+    {
+      "match": ["finnhub.io/api/v1/quote", "symbol=EXRT"],
+      "json": { "c": 0, "d": null, "dp": null, "h": 0, "l": 0, "o": 0, "pc": 0, "t": 0 }
+    },
+    {
+      "match": ["finnhub.io/api/v1/calendar/ipo", "from=", "to="],
+      "json": {
+        "ipoCalendar": [
+          {
+            "date": "__IN_9d__",
+            "exchange": "NASDAQ Global",
+            "name": "EXAMPLE THERAPEUTICS INC.",
+            "numberOfShares": 7650000,
+            "price": "16.00-18.00",
+            "status": "expected",
+            "symbol": "EXTX",
+            "totalSharesValue": 158355000
+          },
+          {
+            "date": "__IN_2d__",
+            "exchange": "NYSE",
+            "name": "EXAMPLE LOGISTICS HOLDINGS INC.",
+            "numberOfShares": 31250000,
+            "price": "20.00-22.00",
+            "status": "expected",
+            "symbol": "EXLG",
+            "totalSharesValue": 790625000
+          },
+          {
+            "date": "__AGO_12d__",
+            "exchange": "NASDAQ Global",
+            "name": "EXAMPLE ROBOTICS INC.",
+            "numberOfShares": 9500000,
+            "price": "18.00",
+            "status": "priced",
+            "symbol": "EXRB",
+            "totalSharesValue": 196650000
+          },
+          {
+            "date": "__AGO_40d__",
+            "exchange": "NASDAQ Global",
+            "name": "NORTHWIND HEALTH TECH CORP",
+            "numberOfShares": 5000000,
+            "price": "5.50",
+            "status": "priced",
+            "symbol": "NWHT",
+            "totalSharesValue": 31625000
+          },
+          {
+            "date": "__AGO_3d__",
+            "exchange": "NYSE",
+            "name": "EXAMPLE REIT TRUST",
+            "numberOfShares": 12000000,
+            "price": "10.00",
+            "status": "priced",
+            "symbol": "EXRT",
+            "totalSharesValue": 138000000
+          },
+          {
+            "date": "__AGO_6d__",
+            "exchange": "NASDAQ Capital",
+            "name": "SAMPLE BIOSCIENCES CORP",
+            "numberOfShares": null,
+            "price": "",
+            "status": "filed",
+            "symbol": "SMPB",
+            "totalSharesValue": null
+          }
+        ]
+      }
+    }
+  ]
+}

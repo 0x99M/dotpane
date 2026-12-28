@@ -1,0 +1,26 @@
+{
+  "order": 17,
+  "plan": "max",
+  "extends": "sortable-table",
+  "summary": "The last 50 workflow runs with success rate, median time, a duration chart, filters and re-run.",
+  "tags": ["github", "devops", "ci", "actions"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one call to GitHub's REST API reads the last 50 runs of the workflow, or of every workflow when the setting is empty, with your token as a placeholder."
+    },
+    {
+      "head": "Measure.",
+      "text": "Of the runs that pass the branch and status filters, it works out the success rate and the median time, and draws each run's time as a bar, oldest first."
+    },
+    {
+      "head": "Sort.",
+      "text": "Every column heading sorts the table, and choosing it again reverses the order."
+    },
+    {
+      "head": "Re-run.",
+      "text": "A failed run has a Re-run failed button. After you confirm, the pane asks GitHub to re-run its failed jobs and says what GitHub answered. This needs Actions write access."
+    }
+  ]
+}

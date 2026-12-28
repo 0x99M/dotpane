@@ -1,0 +1,219 @@
+{
+  "responses": [
+    {
+      "match": ["api.intercom.io/conversations/search"],
+      "method": "POST",
+      "json": {
+        "type": "conversation.list",
+        "conversations": [
+          {
+            "type": "conversation",
+            "id": "1295",
+            "title": null,
+            "created_at": "__UNIX_AGO_5h__",
+            "updated_at": "__UNIX_AGO_3h__",
+            "waiting_since": "__UNIX_AGO_3h__",
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": true,
+            "priority": "not_priority",
+            "admin_assignee_id": 0,
+            "team_assignee_id": null,
+            "source": {
+              "type": "conversation",
+              "id": "3",
+              "delivered_as": "customer_initiated",
+              "subject": "",
+              "body": "<p>Hi! The export button gives me an empty CSV since this morning &amp; I need it for a report.</p>",
+              "author": {
+                "type": "user",
+                "id": "5ba682d23d7cf92bef87bfd4",
+                "name": "Ana Lima",
+                "email": "ana@example.com"
+              }
+            },
+            "contacts": {
+              "type": "contact.list",
+              "contacts": [
+                {
+                  "type": "contact",
+                  "id": "5ba682d23d7cf92bef87bfd4",
+                  "external_id": "70"
+                }
+              ]
+            },
+            "statistics": {
+              "type": "conversation_statistics",
+              "time_to_assignment": null,
+              "time_to_admin_reply": null,
+              "count_reopens": 0,
+              "count_assignments": 0,
+              "count_conversation_parts": 1
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "1301",
+            "title": "Invoice address change",
+            "created_at": "__UNIX_AGO_2d__",
+            "updated_at": "__UNIX_AGO_40m__",
+            "waiting_since": "__UNIX_AGO_40m__",
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": false,
+            "priority": "priority",
+            "admin_assignee_id": 991267460,
+            "team_assignee_id": 5017691,
+            "source": {
+              "type": "email",
+              "id": "4",
+              "delivered_as": "customer_initiated",
+              "subject": "Invoice address change",
+              "body": "<p>Could you put our new address on next month's invoice?</p>",
+              "author": {
+                "type": "user",
+                "id": "5ba682d23d7cf92bef87bfd5",
+                "name": "",
+                "email": "billing@example.org"
+              }
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "1288",
+            "title": null,
+            "created_at": "__UNIX_AGO_1d__",
+            "updated_at": "__UNIX_AGO_20h__",
+            "waiting_since": null,
+            "snoozed_until": null,
+            "open": true,
+            "state": "open",
+            "read": true,
+            "priority": "not_priority",
+            "admin_assignee_id": 991267461,
+            "team_assignee_id": null,
+            "source": {
+              "type": "conversation",
+              "id": "5",
+              "delivered_as": "customer_initiated",
+              "subject": "",
+              "body": "<p>Is there a discount for nonprofits?</p>",
+              "author": {
+                "type": "lead",
+                "id": "5ba682d23d7cf92bef87bfd6",
+                "name": "Sam Okafor",
+                "email": "sam@example.net"
+              }
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "1270",
+            "title": "Refund for annual plan",
+            "created_at": "__UNIX_AGO_3d__",
+            "updated_at": "__UNIX_AGO_1d__",
+            "waiting_since": null,
+            "snoozed_until": "__UNIX_IN_20h__",
+            "open": true,
+            "state": "snoozed",
+            "read": true,
+            "priority": "not_priority",
+            "admin_assignee_id": 991267461,
+            "team_assignee_id": 5017691,
+            "source": {
+              "type": "email",
+              "id": "6",
+              "delivered_as": "customer_initiated",
+              "subject": "Refund for annual plan",
+              "body": "<p>We moved to monthly, can you refund the rest of the year?</p>",
+              "author": {
+                "type": "user",
+                "id": "5ba682d23d7cf92bef87bfd7",
+                "name": "Lee Chen",
+                "email": "lee@example.com"
+              }
+            }
+          }
+        ],
+        "total_count": 4,
+        "pages": {
+          "type": "pages",
+          "page": 1,
+          "per_page": 150,
+          "total_pages": 1
+        }
+      }
+    },
+    {
+      "match": ["api.intercom.io/me"],
+      "json": {
+        "type": "admin",
+        "id": "991267460",
+        "email": "riley@example.com",
+        "name": "Riley Park",
+        "email_verified": true,
+        "app": {
+          "type": "app",
+          "id_code": "abc123de",
+          "name": "Example Co",
+          "created_at": 1700000000,
+          "secure": false,
+          "identity_verification": false,
+          "timezone": "Europe/London",
+          "region": "US"
+        },
+        "avatar": {
+          "type": "avatar",
+          "image_url": null
+        },
+        "has_inbox_seat": true
+      }
+    },
+    {
+      "match": ["api.intercom.io/admins"],
+      "json": {
+        "type": "admin.list",
+        "admins": [
+          {
+            "type": "admin",
+            "id": "991267460",
+            "name": "Riley Park",
+            "email": "riley@example.com",
+            "job_title": "Support lead",
+            "away_mode_enabled": false,
+            "away_mode_reassign": false,
+            "has_inbox_seat": true,
+            "team_ids": [5017691]
+          },
+          {
+            "type": "admin",
+            "id": "991267461",
+            "name": "Jo Rivera",
+            "email": "jo@example.com",
+            "job_title": "Support",
+            "away_mode_enabled": false,
+            "away_mode_reassign": false,
+            "has_inbox_seat": true,
+            "team_ids": [5017691]
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.intercom.io/teams"],
+      "json": {
+        "type": "team.list",
+        "teams": [
+          {
+            "type": "team",
+            "id": "5017691",
+            "name": "Billing",
+            "admin_ids": [991267460, 991267461]
+          }
+        ]
+      }
+    }
+  ]
+}

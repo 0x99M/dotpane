@@ -1,0 +1,20 @@
+{
+  "name": "Netlify deploys",
+  "description": "The latest deploys of a Netlify site: which built, which failed, which are building now, with branch, context and build time.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Site name, domain or ID (empty: your most recently updated site)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "NETLIFY_TOKEN": {
+      "label": "Netlify personal access token",
+      "hosts": ["api.netlify.com"],
+      "required": true
+    }
+  },
+  "network": ["api.netlify.com"]
+}

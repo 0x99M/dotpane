@@ -1,0 +1,3511 @@
+{
+  "responses": [
+    {
+      "match": [
+        "api.deps.dev/v3/systems/maven/packages/com.google.guava%3Aguava/versions/33.8.0-jre"
+      ],
+      "json": {
+        "versionKey": {
+          "system": "MAVEN",
+          "name": "com.google.guava:guava",
+          "version": "33.8.0-jre"
+        },
+        "publishedAt": "2026-11-02T18:06:39Z",
+        "isDefault": true,
+        "isDeprecated": false,
+        "deprecatedReason": "",
+        "licenses": ["Apache-2.0"],
+        "advisoryKeys": [],
+        "links": [
+          {
+            "label": "SOURCE_REPO",
+            "url": "https://github.com/google/guava"
+          },
+          {
+            "label": "ISSUE_TRACKER",
+            "url": "https://github.com/google/guava/issues"
+          },
+          {
+            "label": "HOMEPAGE",
+            "url": "https://github.com/google/guava"
+          }
+        ],
+        "slsaProvenances": [],
+        "attestations": [],
+        "registries": ["https://repo.maven.apache.org/maven2/"],
+        "relatedProjects": [
+          {
+            "projectKey": {
+              "id": "github.com/google/guava"
+            },
+            "relationProvenance": "UNVERIFIED_METADATA",
+            "relationType": "SOURCE_REPO"
+          },
+          {
+            "projectKey": {
+              "id": "github.com/google/guava"
+            },
+            "relationProvenance": "UNVERIFIED_METADATA",
+            "relationType": "ISSUE_TRACKER"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.deps.dev/v3/systems/maven/packages/com.google.guava%3Aguava"],
+      "json": {
+        "packageKey": {
+          "system": "MAVEN",
+          "name": "com.google.guava:guava"
+        },
+        "versions": [
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.0.0-android"
+            },
+            "publishedAt": "2023-05-26T22:16:59Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.0.0-jre"
+            },
+            "publishedAt": "2023-05-26T22:28:52Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.0.1-android"
+            },
+            "publishedAt": "2023-06-08T22:29:12Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.0.1-jre"
+            },
+            "publishedAt": "2023-06-08T22:41:00Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.0-android"
+            },
+            "publishedAt": "2023-06-29T18:40:06Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.0-jre"
+            },
+            "publishedAt": "2023-06-29T18:52:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.1-android"
+            },
+            "publishedAt": "2023-06-30T14:25:48Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.1-jre"
+            },
+            "publishedAt": "2023-06-30T14:37:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.2-android"
+            },
+            "publishedAt": "2023-07-31T21:05:14Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.2-jre"
+            },
+            "publishedAt": "2023-07-31T21:17:30Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.3-android"
+            },
+            "publishedAt": "2023-10-10T20:39:49Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "32.1.3-jre"
+            },
+            "publishedAt": "2023-10-10T20:53:35Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.0.0-android"
+            },
+            "publishedAt": "2023-12-18T20:37:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.0.0-jre"
+            },
+            "publishedAt": "2023-12-18T20:49:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.1.0-android"
+            },
+            "publishedAt": "2024-03-13T18:40:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.1.0-jre"
+            },
+            "publishedAt": "2024-03-13T19:03:39Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.2.0-android"
+            },
+            "publishedAt": "2024-05-01T19:51:29Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.2.0-jre"
+            },
+            "publishedAt": "2024-05-01T20:05:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.2.1-android"
+            },
+            "publishedAt": "2024-05-31T17:52:25Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.2.1-jre"
+            },
+            "publishedAt": "2024-05-31T18:06:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.3.0-android"
+            },
+            "publishedAt": "2024-08-16T22:52:17Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.3.0-jre"
+            },
+            "publishedAt": "2024-08-16T23:08:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.3.1-android"
+            },
+            "publishedAt": "2024-09-23T19:53:24Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.3.1-jre"
+            },
+            "publishedAt": "2024-09-23T20:12:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.0-android"
+            },
+            "publishedAt": "2024-12-16T21:46:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.0-jre"
+            },
+            "publishedAt": "2024-12-16T21:56:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.1-android"
+            },
+            "publishedAt": "2025-03-19T21:47:11Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.1-jre"
+            },
+            "publishedAt": "2025-03-19T21:51:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.2-android"
+            },
+            "publishedAt": "2025-03-19T21:47:05Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.2-jre"
+            },
+            "publishedAt": "2025-03-19T21:51:37Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.3-android"
+            },
+            "publishedAt": "2025-03-19T21:47:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.3-jre"
+            },
+            "publishedAt": "2025-03-19T21:51:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.4-android"
+            },
+            "publishedAt": "2025-03-19T21:47:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.4-jre"
+            },
+            "publishedAt": "2025-03-19T21:51:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.5-android"
+            },
+            "publishedAt": "2025-03-19T21:48:15Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.5-jre"
+            },
+            "publishedAt": "2025-03-19T21:53:37Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.6-android"
+            },
+            "publishedAt": "2025-03-25T15:39:26Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.6-jre"
+            },
+            "publishedAt": "2025-03-25T15:54:30Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.7-android"
+            },
+            "publishedAt": "2025-04-08T12:40:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.7-jre"
+            },
+            "publishedAt": "2025-04-08T12:57:44Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.8-android"
+            },
+            "publishedAt": "2025-04-14T17:15:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.4.8-jre"
+            },
+            "publishedAt": "2025-04-14T17:25:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.5.0-android"
+            },
+            "publishedAt": "2025-09-17T19:58:59Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.5.0-jre"
+            },
+            "publishedAt": "2025-09-17T20:19:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.6.0-android"
+            },
+            "publishedAt": "2026-04-14T18:00:42Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.6.0-jre"
+            },
+            "publishedAt": "2026-04-14T18:13:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.0-android"
+            },
+            "publishedAt": "2026-08-17T13:34:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.0-jre"
+            },
+            "publishedAt": "2026-08-17T13:45:02Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.1-android"
+            },
+            "publishedAt": "2026-08-18T03:22:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.1-jre"
+            },
+            "publishedAt": "2026-08-18T03:33:27Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.2-android"
+            },
+            "publishedAt": "2026-09-29T14:47:28Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.7.2-jre"
+            },
+            "publishedAt": "2026-09-29T14:47:28Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.8.0-android"
+            },
+            "publishedAt": "2026-11-02T18:06:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.google.guava:guava",
+              "version": "33.8.0-jre"
+            },
+            "publishedAt": "2026-11-02T18:06:39Z",
+            "isDefault": true,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.deps.dev/v3/systems/maven/packages/org.springframework.boot%3Aspring-boot"],
+      "json": {
+        "packageKey": {
+          "system": "MAVEN",
+          "name": "org.springframework.boot:spring-boot"
+        },
+        "versions": [
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.5.15"
+            },
+            "publishedAt": "2023-05-18T18:21:34Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.6.15"
+            },
+            "publishedAt": "2023-05-18T20:04:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.10"
+            },
+            "publishedAt": "2023-03-23T09:18:00Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.11"
+            },
+            "publishedAt": "2023-04-20T08:48:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.12"
+            },
+            "publishedAt": "2023-05-18T10:10:41Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.13"
+            },
+            "publishedAt": "2023-06-22T10:32:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.14"
+            },
+            "publishedAt": "2023-07-20T08:14:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.15"
+            },
+            "publishedAt": "2023-08-24T07:53:00Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.16"
+            },
+            "publishedAt": "2023-09-21T07:46:52Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.17"
+            },
+            "publishedAt": "2023-10-19T08:22:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.18"
+            },
+            "publishedAt": "2023-11-23T08:05:27Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.8"
+            },
+            "publishedAt": "2023-01-19T15:09:13Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "2.7.9"
+            },
+            "publishedAt": "2023-02-23T09:12:12Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.10"
+            },
+            "publishedAt": "2023-08-24T09:11:42Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.11"
+            },
+            "publishedAt": "2023-09-21T09:35:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.12"
+            },
+            "publishedAt": "2023-10-19T11:27:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.13"
+            },
+            "publishedAt": "2023-11-23T09:49:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.2"
+            },
+            "publishedAt": "2023-01-20T01:29:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.3"
+            },
+            "publishedAt": "2023-02-23T15:11:15Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.4"
+            },
+            "publishedAt": "2023-03-03T20:56:13Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.5"
+            },
+            "publishedAt": "2023-03-23T11:53:58Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.6"
+            },
+            "publishedAt": "2023-04-20T11:15:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.7"
+            },
+            "publishedAt": "2023-05-18T11:33:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.8"
+            },
+            "publishedAt": "2023-06-22T11:45:07Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.0.9"
+            },
+            "publishedAt": "2023-07-20T10:05:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.0"
+            },
+            "publishedAt": "2023-05-18T23:05:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.1"
+            },
+            "publishedAt": "2023-06-22T13:05:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.10"
+            },
+            "publishedAt": "2024-03-21T08:46:45Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.11"
+            },
+            "publishedAt": "2024-04-18T14:18:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.12"
+            },
+            "publishedAt": "2024-05-23T08:18:52Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.2"
+            },
+            "publishedAt": "2023-07-20T11:00:42Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.3"
+            },
+            "publishedAt": "2023-08-24T10:23:42Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.4"
+            },
+            "publishedAt": "2023-09-21T11:16:10Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.5"
+            },
+            "publishedAt": "2023-10-19T13:05:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.6"
+            },
+            "publishedAt": "2023-11-23T11:58:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.7"
+            },
+            "publishedAt": "2023-12-21T11:15:08Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.8"
+            },
+            "publishedAt": "2024-01-19T05:29:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.1.9"
+            },
+            "publishedAt": "2024-02-22T11:56:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.0"
+            },
+            "publishedAt": "2023-11-23T14:28:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.1"
+            },
+            "publishedAt": "2023-12-21T12:52:44Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.10"
+            },
+            "publishedAt": "2024-09-19T07:28:15Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.11"
+            },
+            "publishedAt": "2024-10-24T09:41:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.12"
+            },
+            "publishedAt": "2024-11-21T09:22:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.2"
+            },
+            "publishedAt": "2024-01-19T19:17:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.3"
+            },
+            "publishedAt": "2024-02-22T20:03:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.4"
+            },
+            "publishedAt": "2024-03-21T11:02:59Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.5"
+            },
+            "publishedAt": "2024-04-18T17:58:00Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.6"
+            },
+            "publishedAt": "2024-05-23T10:29:05Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.7"
+            },
+            "publishedAt": "2024-06-20T08:58:41Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.8"
+            },
+            "publishedAt": "2024-07-18T15:08:05Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.2.9"
+            },
+            "publishedAt": "2024-08-22T15:39:10Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.0"
+            },
+            "publishedAt": "2024-05-23T13:33:49Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.1"
+            },
+            "publishedAt": "2024-06-20T11:03:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.10"
+            },
+            "publishedAt": "2025-03-20T08:52:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.11"
+            },
+            "publishedAt": "2025-04-24T10:47:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.12"
+            },
+            "publishedAt": "2025-05-22T09:34:02Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.13"
+            },
+            "publishedAt": "2025-06-19T08:43:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.2"
+            },
+            "publishedAt": "2024-07-18T17:49:14Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.3"
+            },
+            "publishedAt": "2024-08-22T18:20:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.4"
+            },
+            "publishedAt": "2024-09-19T10:52:29Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.5"
+            },
+            "publishedAt": "2024-10-24T13:20:27Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.6"
+            },
+            "publishedAt": "2024-11-21T12:19:17Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.7"
+            },
+            "publishedAt": "2024-12-19T11:00:12Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.8"
+            },
+            "publishedAt": "2025-01-23T09:46:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.3.9"
+            },
+            "publishedAt": "2025-02-20T11:05:41Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.0"
+            },
+            "publishedAt": "2024-11-21T17:41:28Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.1"
+            },
+            "publishedAt": "2024-12-19T13:40:23Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.10"
+            },
+            "publishedAt": "2025-09-18T10:05:44Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.11"
+            },
+            "publishedAt": "2025-10-23T08:23:13Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.12"
+            },
+            "publishedAt": "2025-11-20T11:11:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.13"
+            },
+            "publishedAt": "2025-12-18T08:48:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.2"
+            },
+            "publishedAt": "2025-01-23T13:03:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.3"
+            },
+            "publishedAt": "2025-02-20T15:47:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.4"
+            },
+            "publishedAt": "2025-03-21T03:21:15Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.5"
+            },
+            "publishedAt": "2025-04-24T14:29:46Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.6"
+            },
+            "publishedAt": "2025-05-22T11:55:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.7"
+            },
+            "publishedAt": "2025-06-19T10:33:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.8"
+            },
+            "publishedAt": "2025-07-24T07:48:28Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.4.9"
+            },
+            "publishedAt": "2025-08-21T08:12:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.0"
+            },
+            "publishedAt": "2025-05-22T21:49:45Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.1"
+            },
+            "publishedAt": "2025-06-19T14:11:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.10"
+            },
+            "publishedAt": "2026-01-22T11:35:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.11"
+            },
+            "publishedAt": "2026-02-19T11:34:23Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.12"
+            },
+            "publishedAt": "2026-03-19T13:25:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.13"
+            },
+            "publishedAt": "2026-03-26T10:12:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.14"
+            },
+            "publishedAt": "2026-04-23T15:49:08Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.15"
+            },
+            "publishedAt": "2026-06-10T19:20:44Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.16"
+            },
+            "publishedAt": "2026-06-25T10:09:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.2"
+            },
+            "publishedAt": "2025-06-19T18:28:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.3"
+            },
+            "publishedAt": "2025-06-20T05:28:24Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.4"
+            },
+            "publishedAt": "2025-07-24T11:05:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.5"
+            },
+            "publishedAt": "2025-08-21T13:26:05Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.6"
+            },
+            "publishedAt": "2025-09-18T12:57:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.7"
+            },
+            "publishedAt": "2025-10-23T12:58:33Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.8"
+            },
+            "publishedAt": "2025-11-20T14:07:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "3.5.9"
+            },
+            "publishedAt": "2025-12-18T11:32:17Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0"
+            },
+            "publishedAt": "2025-11-20T17:57:47Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0-M1"
+            },
+            "publishedAt": "2025-07-24T16:32:03Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0-M2"
+            },
+            "publishedAt": "2025-08-21T22:11:01Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0-M3"
+            },
+            "publishedAt": "2025-09-18T16:53:23Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0-RC1"
+            },
+            "publishedAt": "2025-10-23T19:23:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.0-RC2"
+            },
+            "publishedAt": "2025-11-06T21:13:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.1"
+            },
+            "publishedAt": "2025-12-18T17:34:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.2"
+            },
+            "publishedAt": "2026-01-22T14:25:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.3"
+            },
+            "publishedAt": "2026-02-19T13:46:06Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.4"
+            },
+            "publishedAt": "2026-03-19T12:38:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.5"
+            },
+            "publishedAt": "2026-03-26T09:43:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.6"
+            },
+            "publishedAt": "2026-04-23T15:18:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.7"
+            },
+            "publishedAt": "2026-06-10T18:27:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.8"
+            },
+            "publishedAt": "2026-08-20T12:51:49Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.0.9"
+            },
+            "publishedAt": "2026-10-22T12:04:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0"
+            },
+            "publishedAt": "2026-06-10T17:58:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0-M1"
+            },
+            "publishedAt": "2026-01-22T16:57:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0-M2"
+            },
+            "publishedAt": "2026-02-19T17:45:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0-M3"
+            },
+            "publishedAt": "2026-03-20T02:32:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0-M4"
+            },
+            "publishedAt": "2026-03-26T10:02:33Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.0-RC1"
+            },
+            "publishedAt": "2026-04-23T15:28:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.1"
+            },
+            "publishedAt": "2026-08-20T12:51:48Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.1.2"
+            },
+            "publishedAt": "2026-10-22T12:04:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.2.0-M1"
+            },
+            "publishedAt": "2026-08-20T12:51:49Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.2.0-M2"
+            },
+            "publishedAt": "2026-09-24T08:51:37Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.2.0-RC1"
+            },
+            "publishedAt": "2026-10-22T12:04:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.springframework.boot:spring-boot",
+              "version": "4.2.0-RC2"
+            },
+            "publishedAt": "2026-11-05T12:16:15Z",
+            "isDefault": true,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "api.deps.dev/v3/systems/maven/packages/com.fasterxml.jackson.core%3Ajackson-databind"
+      ],
+      "json": {
+        "packageKey": {
+          "system": "MAVEN",
+          "name": "com.fasterxml.jackson.core:jackson-databind"
+        },
+        "versions": [
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.12.7.2"
+            },
+            "publishedAt": "2024-05-02T20:10:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.13.5"
+            },
+            "publishedAt": "2023-01-23T00:48:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.14.2"
+            },
+            "publishedAt": "2023-01-29T01:31:46Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.14.3"
+            },
+            "publishedAt": "2023-05-05T16:32:41Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.0"
+            },
+            "publishedAt": "2023-04-23T21:43:46Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.0-rc1"
+            },
+            "publishedAt": "2023-03-18T20:37:29Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.0-rc2"
+            },
+            "publishedAt": "2023-03-28T22:57:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.0-rc3"
+            },
+            "publishedAt": "2023-04-14T20:14:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.1"
+            },
+            "publishedAt": "2023-05-16T21:48:17Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.2"
+            },
+            "publishedAt": "2023-05-30T23:27:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.3"
+            },
+            "publishedAt": "2023-10-13T00:20:26Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.15.4"
+            },
+            "publishedAt": "2024-02-15T17:35:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.16.0"
+            },
+            "publishedAt": "2023-11-15T22:38:59Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.16.0-rc1"
+            },
+            "publishedAt": "2023-10-20T22:43:47Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.16.1"
+            },
+            "publishedAt": "2023-12-24T04:30:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.16.2"
+            },
+            "publishedAt": "2024-03-09T18:54:12Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.17.0"
+            },
+            "publishedAt": "2024-03-12T21:53:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.17.0-rc1"
+            },
+            "publishedAt": "2024-02-27T01:48:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.17.1"
+            },
+            "publishedAt": "2024-05-05T02:07:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.17.2"
+            },
+            "publishedAt": "2024-07-05T17:15:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.17.3"
+            },
+            "publishedAt": "2024-11-01T20:33:03Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.0"
+            },
+            "publishedAt": "2024-09-27T01:58:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.0-rc1"
+            },
+            "publishedAt": "2024-08-30T18:19:35Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.1"
+            },
+            "publishedAt": "2024-10-28T23:23:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.10"
+            },
+            "publishedAt": "2026-08-16T03:26:25Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.11"
+            },
+            "publishedAt": "2026-09-20T23:43:03Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.12"
+            },
+            "publishedAt": "2026-10-17T18:26:02Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.2"
+            },
+            "publishedAt": "2024-11-28T01:12:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.3"
+            },
+            "publishedAt": "2025-02-28T23:38:21Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.4"
+            },
+            "publishedAt": "2025-05-07T00:29:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.5"
+            },
+            "publishedAt": "2025-10-28T01:11:26Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.6"
+            },
+            "publishedAt": "2026-02-22T23:29:07Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.7"
+            },
+            "publishedAt": "2026-04-24T20:36:39Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.8"
+            },
+            "publishedAt": "2026-05-29T00:40:39Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.18.9"
+            },
+            "publishedAt": "2026-07-08T00:19:23Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.0"
+            },
+            "publishedAt": "2025-04-24T23:41:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.0-rc2"
+            },
+            "publishedAt": "2025-04-08T01:23:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.1"
+            },
+            "publishedAt": "2025-06-14T01:13:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.2"
+            },
+            "publishedAt": "2025-07-18T17:50:07Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.3"
+            },
+            "publishedAt": "2025-10-29T18:27:59Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.19.4"
+            },
+            "publishedAt": "2025-10-30T00:04:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.20.0"
+            },
+            "publishedAt": "2025-08-28T23:00:39Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.20.0-rc1"
+            },
+            "publishedAt": "2025-08-05T01:01:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.20.1"
+            },
+            "publishedAt": "2025-10-30T23:44:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.20.2"
+            },
+            "publishedAt": "2026-01-19T21:16:34Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.0"
+            },
+            "publishedAt": "2026-01-18T23:06:29Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.1"
+            },
+            "publishedAt": "2026-02-23T01:30:13Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.2"
+            },
+            "publishedAt": "2026-03-20T16:42:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.3"
+            },
+            "publishedAt": "2026-04-28T20:08:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.4"
+            },
+            "publishedAt": "2026-05-29T04:22:05Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.5"
+            },
+            "publishedAt": "2026-07-07T02:10:11Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.6"
+            },
+            "publishedAt": "2026-08-14T22:30:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.7"
+            },
+            "publishedAt": "2026-09-21T17:16:37Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.21.8"
+            },
+            "publishedAt": "2026-10-17T20:16:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.22.0"
+            },
+            "publishedAt": "2026-06-01T00:09:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.22.1"
+            },
+            "publishedAt": "2026-07-07T21:46:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.22.2"
+            },
+            "publishedAt": "2026-08-16T16:35:01Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.22.3"
+            },
+            "publishedAt": "2026-09-21T20:56:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.22.4"
+            },
+            "publishedAt": "2026-10-17T23:15:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "com.fasterxml.jackson.core:jackson-databind",
+              "version": "2.23.0"
+            },
+            "publishedAt": "2026-11-08T00:35:20Z",
+            "isDefault": true,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.deps.dev/v3/systems/maven/packages/org.junit.jupiter%3Ajunit-jupiter-api"],
+      "json": {
+        "packageKey": {
+          "system": "MAVEN",
+          "name": "org.junit.jupiter:junit-jupiter-api"
+        },
+        "versions": [
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.0"
+            },
+            "publishedAt": "2023-07-23T12:52:35Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.0-M1"
+            },
+            "publishedAt": "2023-05-13T12:45:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.0-RC1"
+            },
+            "publishedAt": "2023-07-06T13:12:34Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.0-RC2"
+            },
+            "publishedAt": "2023-07-19T13:48:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.1"
+            },
+            "publishedAt": "2023-11-05T16:49:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.2"
+            },
+            "publishedAt": "2024-02-04T08:35:22Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.3"
+            },
+            "publishedAt": "2024-06-27T14:08:01Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.4"
+            },
+            "publishedAt": "2024-09-24T12:17:33Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.10.5"
+            },
+            "publishedAt": "2024-10-04T12:34:47Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.0"
+            },
+            "publishedAt": "2024-08-14T09:21:33Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.0-M1"
+            },
+            "publishedAt": "2024-04-23T12:48:40Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.0-M2"
+            },
+            "publishedAt": "2024-05-17T14:52:31Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.0-RC1"
+            },
+            "publishedAt": "2024-07-31T11:06:33Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.1"
+            },
+            "publishedAt": "2024-09-25T06:59:46Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.2"
+            },
+            "publishedAt": "2024-10-04T12:56:44Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.3"
+            },
+            "publishedAt": "2024-10-21T13:48:48Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.11.4"
+            },
+            "publishedAt": "2024-12-16T13:08:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.0"
+            },
+            "publishedAt": "2025-02-21T13:26:06Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.0-M1"
+            },
+            "publishedAt": "2025-01-31T16:14:16Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.0-RC1"
+            },
+            "publishedAt": "2025-02-07T14:45:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.0-RC2"
+            },
+            "publishedAt": "2025-02-12T11:23:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.1"
+            },
+            "publishedAt": "2025-03-14T13:09:19Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.12.2"
+            },
+            "publishedAt": "2025-04-11T14:10:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.0"
+            },
+            "publishedAt": "2025-05-30T10:02:23Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.0-M1"
+            },
+            "publishedAt": "2025-03-21T13:26:42Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.0-M2"
+            },
+            "publishedAt": "2025-03-24T06:42:25Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.0-M3"
+            },
+            "publishedAt": "2025-05-02T11:33:50Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.0-RC1"
+            },
+            "publishedAt": "2025-05-16T17:42:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.1"
+            },
+            "publishedAt": "2025-06-07T07:50:13Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.2"
+            },
+            "publishedAt": "2025-06-24T12:27:30Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.3"
+            },
+            "publishedAt": "2025-07-04T12:11:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.13.4"
+            },
+            "publishedAt": "2025-07-21T06:59:18Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.0"
+            },
+            "publishedAt": "2025-09-30T07:16:20Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.0-RC1"
+            },
+            "publishedAt": "2025-09-23T14:12:08Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.1"
+            },
+            "publishedAt": "2025-10-31T14:30:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.2"
+            },
+            "publishedAt": "2026-01-06T15:02:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.3"
+            },
+            "publishedAt": "2026-02-15T12:49:17Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.14.4"
+            },
+            "publishedAt": "2026-04-26T11:20:52Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.9.2"
+            },
+            "publishedAt": "2023-01-10T11:01:47Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "5.9.3"
+            },
+            "publishedAt": "2023-04-26T06:27:58Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0"
+            },
+            "publishedAt": "2025-09-30T08:00:14Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0-M1"
+            },
+            "publishedAt": "2025-06-27T14:32:15Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0-M2"
+            },
+            "publishedAt": "2025-07-22T08:28:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0-RC1"
+            },
+            "publishedAt": "2025-08-20T07:48:14Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0-RC2"
+            },
+            "publishedAt": "2025-08-25T15:28:57Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.0-RC3"
+            },
+            "publishedAt": "2025-09-14T12:08:01Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.1"
+            },
+            "publishedAt": "2025-10-31T17:41:10Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.2"
+            },
+            "publishedAt": "2026-01-06T15:53:25Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.0.3"
+            },
+            "publishedAt": "2026-02-15T13:34:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.0"
+            },
+            "publishedAt": "2026-05-19T17:18:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.0-M1"
+            },
+            "publishedAt": "2025-11-17T17:15:51Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.0-RC1"
+            },
+            "publishedAt": "2026-04-25T11:55:04Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.1"
+            },
+            "publishedAt": "2026-06-28T09:24:48Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.2"
+            },
+            "publishedAt": "2026-07-12T12:28:27Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.1.3"
+            },
+            "publishedAt": "2026-08-07T12:27:00Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.junit.jupiter:junit-jupiter-api",
+              "version": "6.2.0-M1"
+            },
+            "publishedAt": "2026-11-16T02:13:04Z",
+            "isDefault": true,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.deps.dev/v3/systems/maven/packages/org.slf4j%3Aslf4j-api"],
+      "json": {
+        "packageKey": {
+          "system": "MAVEN",
+          "name": "org.slf4j:slf4j-api"
+        },
+        "versions": [
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.10"
+            },
+            "publishedAt": "2023-12-28T20:50:38Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.11"
+            },
+            "publishedAt": "2024-01-08T18:01:53Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.12"
+            },
+            "publishedAt": "2024-02-05T21:32:56Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.13"
+            },
+            "publishedAt": "2024-04-12T14:24:03Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.14"
+            },
+            "publishedAt": "2024-08-06T20:33:36Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.15"
+            },
+            "publishedAt": "2024-08-08T12:59:43Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.16"
+            },
+            "publishedAt": "2024-08-10T09:15:06Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.17"
+            },
+            "publishedAt": "2025-02-25T16:43:12Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.18"
+            },
+            "publishedAt": "2026-05-12T18:34:09Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.19"
+            },
+            "publishedAt": "2026-09-04T10:06:55Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.20"
+            },
+            "publishedAt": "2026-09-23T02:52:54Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.7"
+            },
+            "publishedAt": "2023-03-17T19:36:58Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.8"
+            },
+            "publishedAt": "2023-09-03T15:23:34Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.0.9"
+            },
+            "publishedAt": "2023-09-03T16:14:32Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.1.0-alpha0"
+            },
+            "publishedAt": "2023-12-28T19:41:39Z",
+            "isDefault": false,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          },
+          {
+            "versionKey": {
+              "system": "MAVEN",
+              "name": "org.slf4j:slf4j-api",
+              "version": "2.1.0-alpha1"
+            },
+            "publishedAt": "2024-01-02T19:24:24Z",
+            "isDefault": true,
+            "isDeprecated": false,
+            "deprecatedReason": ""
+          }
+        ]
+      }
+    }
+  ]
+}

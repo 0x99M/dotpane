@@ -1,0 +1,30 @@
+{
+  "order": 4817,
+  "plan": "max",
+  "extends": "prediction-markets",
+  "summary": "A watchlist of Manifold markets with moves since you added them, a chance chart and a search to add more.",
+  "tags": [
+    "prediction-markets",
+    "forecasting",
+    "manifold",
+    "markets",
+    "odds",
+    "watchlist",
+    "charts"
+  ],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Watch.",
+      "text": "The watchlist lives in the pane's storage and starts with the four most traded markets. Find searches Manifold; + Watch adds a market and remembers its chance at that moment."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Manifold's public API for the chances of all watched markets in one call, plus the picked market's details and its bets of the last 7 or 30 days. No key is needed."
+    },
+    {
+      "head": "Chart.",
+      "text": "The bets give the chance over time, drawn as steps, and how far it moved in 24 hours and 7 days. Each watched market also shows its move since you added it."
+    }
+  ]
+}

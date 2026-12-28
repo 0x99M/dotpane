@@ -1,0 +1,22 @@
+{
+  "order": 1309,
+  "plan": "max",
+  "extends": "neon-projects",
+  "summary": "A Neon project's compute hours, storage and transfer, branches by size, computes and operations log.",
+  "tags": ["neon", "postgres", "database", "branches", "devops", "usage"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane reads the project you pick: its usage, branches, computes and last 20 operations. The list of projects is read once an hour."
+    },
+    {
+      "head": "Measure.",
+      "text": "Tiles show compute hours, active hours, storage, data written and data transferred so far this billing period, and how many days until it resets."
+    },
+    {
+      "head": "Explore.",
+      "text": "Branches are sorted by size with a bar each. Computes shows which are active or asleep and their autoscaling range. Operations logs starts, suspends and branch changes with status and duration."
+    }
+  ]
+}

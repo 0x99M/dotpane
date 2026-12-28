@@ -1,0 +1,21 @@
+{
+  "order": 720,
+  "plan": "pro",
+  "summary": "Your upcoming Google Calendar events, read from its secret iCal address, day by day.",
+  "tags": ["google-calendar", "calendar", "events", "productivity"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "Every 15 minutes the pane downloads the calendar's iCal file from calendar.google.com. The private part of the secret address is a placeholder, so it never reaches the pane."
+    },
+    {
+      "head": "Expand.",
+      "text": "It reads the events itself: time zones, all-day events, and repeating events (daily, weekly, monthly, yearly) with their exceptions and moved instances."
+    },
+    {
+      "head": "Show.",
+      "text": "Events for the next 7 days, or as many as you set, grouped by day, with times and places. What is happening now is in lime."
+    }
+  ]
+}

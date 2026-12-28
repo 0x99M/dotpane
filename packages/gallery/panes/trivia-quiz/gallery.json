@@ -1,0 +1,21 @@
+{
+  "order": 4920,
+  "plan": "pro",
+  "summary": "Ten-question trivia rounds from the Open Trivia Database, with your best round and running score.",
+  "tags": ["fun", "games", "trivia", "quiz", "open-trivia-db"],
+  "refresh": "When a round needs questions",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "The pane asks the keyless Open Trivia Database for 50 questions at a time and keeps them in dash.storage, so one call covers five rounds. Nothing is fetched while the pane sits idle."
+    },
+    {
+      "head": "Play.",
+      "text": "Each round has ten questions you have not seen recently. Pick an answer, see the right one, then go on to the next."
+    },
+    {
+      "head": "Score.",
+      "text": "Your best round, rounds played and the share you got right are kept in dash.storage. Questions are from opentdb.com under CC BY-SA 4.0."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "NuGet versions",
+  "description": "Several .NET packages side by side from nuget.org: total downloads, latest version, how many versions and any known vulnerabilities; and for the one you pick, its newest versions with publish dates, downloads, unlisted and deprecated marks. From NuGet's public APIs; no key needed.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "packages": {
+      "type": "string[]",
+      "label": "NuGet package IDs (up to 10)",
+      "default": ["Newtonsoft.Json", "Serilog", "xunit", "Dapper", "Polly"]
+    },
+    "prereleases": {
+      "type": "boolean",
+      "label": "Include prereleases",
+      "default": false
+    }
+  },
+  "network": ["azuresearch-usnc.nuget.org", "azuresearch-ussc.nuget.org", "api.nuget.org"]
+}

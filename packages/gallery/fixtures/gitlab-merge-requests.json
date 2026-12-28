@@ -1,0 +1,85 @@
+{
+  "responses": [
+    {
+      "match": ["gitlab.com/api/v4/projects/gitlab-org%2Fcli/merge_requests"],
+      "headers": { "x-total": "102" },
+      "json": [
+        {
+          "id": 446235387,
+          "iid": 2879,
+          "project_id": 34675721,
+          "title": "chore: update the examples for the glab issue list command",
+          "state": "opened",
+          "created_at": "__AGO_12d__",
+          "updated_at": "__AGO_2d__",
+          "target_branch": "main",
+          "source_branch": "issue-list-examples",
+          "user_notes_count": 19,
+          "author": {
+            "id": 28070988,
+            "username": "a.saini",
+            "name": "A. Saini",
+            "state": "active",
+            "web_url": "https://gitlab.com/a.saini"
+          },
+          "labels": ["documentation"],
+          "draft": false,
+          "work_in_progress": false,
+          "merge_status": "can_be_merged",
+          "detailed_merge_status": "discussions_not_resolved",
+          "has_conflicts": false,
+          "references": { "short": "!2879", "full": "gitlab-org/cli!2879" },
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/merge_requests/2879"
+        },
+        {
+          "id": 455907619,
+          "iid": 2950,
+          "project_id": 34675721,
+          "title": "Draft: fix: only send masked_and_hidden when --hidden is set",
+          "state": "opened",
+          "created_at": "__AGO_4d__",
+          "updated_at": "__AGO_3h__",
+          "target_branch": "main",
+          "source_branch": "fix-hidden-flag",
+          "user_notes_count": 0,
+          "author": {
+            "id": 8420142,
+            "username": "example-dev",
+            "name": "Example Dev",
+            "state": "active",
+            "web_url": "https://gitlab.com/example-dev"
+          },
+          "labels": [],
+          "draft": true,
+          "work_in_progress": true,
+          "merge_status": "cannot_be_merged",
+          "detailed_merge_status": "draft_status",
+          "has_conflicts": true,
+          "references": { "short": "!2950", "full": "gitlab-org/cli!2950" },
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/merge_requests/2950"
+        },
+        {
+          "id": 457001122,
+          "iid": 3011,
+          "project_id": 34675721,
+          "title": "feat: add --output json to mr view",
+          "state": "opened",
+          "created_at": "__AGO_40m__",
+          "updated_at": "__AGO_10m__",
+          "target_branch": "main",
+          "source_branch": "mr-view-json",
+          "user_notes_count": 2,
+          "author": null,
+          "labels": [],
+          "draft": false,
+          "work_in_progress": false,
+          "merge_status": "can_be_merged",
+          "detailed_merge_status": "mergeable",
+          "has_conflicts": false,
+          "references": { "short": "!3011", "full": "gitlab-org/cli!3011" },
+          "web_url": "https://gitlab.com/gitlab-org/cli/-/merge_requests/3011"
+        }
+      ]
+    }
+  ]
+}

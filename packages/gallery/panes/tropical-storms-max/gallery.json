@@ -1,0 +1,26 @@
+{
+  "order": 4407,
+  "plan": "max",
+  "extends": "tropical-storms",
+  "summary": "Active storms on a basin map with their details and full public advisory, or the outlooks when it's quiet.",
+  "tags": ["hurricanes", "storms", "weather", "noaa", "earth", "map"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane reads the National Hurricane Center's status file of active storms. No key is needed."
+    },
+    {
+      "head": "Map.",
+      "text": "Each storm is drawn where it is, from the central Pacific to the Atlantic, with an arrow for where it is heading. Pick one on the map or in the row of names."
+    },
+    {
+      "head": "Read.",
+      "text": "The picked storm shows its wind, pressure, movement, advisory number and whether wind watches or warnings are up, with the text of its latest public advisory below."
+    },
+    {
+      "head": "Quiet days.",
+      "text": "With no active storms, the pane shows the Tropical Weather Outlooks for the Atlantic and the eastern Pacific instead."
+    }
+  ]
+}

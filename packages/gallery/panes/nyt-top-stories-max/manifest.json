@@ -1,0 +1,27 @@
+{
+  "name": "NYT front page",
+  "description": "A New York Times front page for several sections plus the most viewed stories, with images, using your own NYT API key.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "sections": {
+      "type": "string[]",
+      "label": "Sections as tabs (home, world, us, technology, science, …)",
+      "default": ["home", "technology", "science", "world"]
+    },
+    "period": {
+      "type": "select",
+      "label": "Most popular over",
+      "options": ["1 day", "7 days", "30 days"],
+      "default": "1 day"
+    }
+  },
+  "secrets": {
+    "NYT_API_KEY": {
+      "label": "NYT API key (Top Stories and Most Popular APIs enabled)",
+      "hosts": ["api.nytimes.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.nytimes.com"]
+}

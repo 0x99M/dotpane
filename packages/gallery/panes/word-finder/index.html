@@ -1,0 +1,25 @@
+<div class="pane">
+  <form id="form" class="search" role="search">
+    <input
+      id="q"
+      type="search"
+      maxlength="40"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Type a word"
+      aria-label="Word"
+    />
+    <button type="submit" class="primary">Find</button>
+  </form>
+  <div class="tabs" role="tablist" aria-label="Kind of word">
+    <button type="button" role="tab" id="tab-rhyme" aria-selected="true">Rhymes</button>
+    <button type="button" role="tab" id="tab-synonym" aria-selected="false">Synonyms</button>
+  </div>
+  <div id="words" class="words" aria-live="polite"></div>
+  <footer class="foot">
+    <p id="status" class="status">Uses your Wordnik API key from the settings.</p>
+    <a class="credit" href="https://www.wordnik.com/" target="_blank" rel="noopener noreferrer"
+      >Powered by Wordnik</a
+    >
+  </footer>
+</div>

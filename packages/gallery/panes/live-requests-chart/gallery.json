@@ -1,0 +1,26 @@
+{
+  "order": 4,
+  "summary": "Polls a metrics API and draws the last ten minutes as a line.",
+  "note": "An example to adapt: it calls api.example.com, an address that doesn't exist. Copy its code into your own pane and point it at your API; it isn't in the app's Gallery.",
+  "example": true,
+  "tags": ["metrics", "devops", "analytics"],
+  "refresh": "Every 15 seconds",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 seconds the pane calls the metrics API with dash.fetch. The token is a placeholder; Dotpane adds the real one on the server."
+    },
+    {
+      "head": "Keep.",
+      "text": "It keeps the last 40 values, which is ten minutes of history, and starts again when the service prop changes."
+    },
+    {
+      "head": "Draw.",
+      "text": "It turns the values into one SVG path, scaled to the largest value and stretched to the width of the pane."
+    },
+    {
+      "head": "Pause.",
+      "text": "While the pane is hidden, the refresh stops. It catches up once when the pane is shown again."
+    }
+  ]
+}

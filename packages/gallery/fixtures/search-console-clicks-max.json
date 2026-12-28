@@ -1,0 +1,103 @@
+{
+  "props": {
+    "site": "sc-domain:example.com"
+  },
+  "responses": [
+    {
+      "match": [
+        "www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query?fields=rows(keys%2Cclicks%2Cimpressions%2Cctr%2Cposition)"
+      ],
+      "method": "POST",
+      "json": {
+        "rows": [
+          {
+            "keys": ["dashboard for api data"],
+            "clicks": 212,
+            "impressions": 4180,
+            "ctr": 0.0507,
+            "position": 6.2
+          },
+          {
+            "keys": ["dotted grid canvas"],
+            "clicks": 148,
+            "impressions": 2960,
+            "ctr": 0.05,
+            "position": 4.8
+          },
+          {
+            "keys": ["tv dashboard browser"],
+            "clicks": 96,
+            "impressions": 3105,
+            "ctr": 0.0309,
+            "position": 9.1
+          },
+          {
+            "keys": ["api key proxy"],
+            "clicks": 71,
+            "impressions": 2214,
+            "ctr": 0.0321,
+            "position": 11.4
+          },
+          {
+            "keys": ["self made widgets"],
+            "clicks": 64,
+            "impressions": 1873,
+            "ctr": 0.0342,
+            "position": 8.7
+          },
+          {
+            "keys": ["status wall for teams"],
+            "clicks": 39,
+            "impressions": 1502,
+            "ctr": 0.026,
+            "position": 13.3
+          },
+          {
+            "keys": ["grid dashboard builder"],
+            "clicks": 31,
+            "impressions": 1288,
+            "ctr": 0.0241,
+            "position": 15.9
+          },
+          {
+            "keys": ["live numbers on a tv"],
+            "clicks": 24,
+            "impressions": 990,
+            "ctr": 0.0242,
+            "position": 12.2
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query?fields=rows(clicks%2Cimpressions%2Cctr%2Cposition)"
+      ],
+      "method": "POST",
+      "json": {
+        "rows": [
+          {
+            "clicks": 1284,
+            "impressions": 41390,
+            "ctr": 0.031,
+            "position": 12.4
+          }
+        ]
+      }
+    },
+    {
+      "match": [
+        "www.googleapis.com/webmasters/v3/sites/sc-domain%3Aexample.com/searchAnalytics/query?fields=rows(clicks%2Cimpressions)"
+      ],
+      "method": "POST",
+      "json": {
+        "rows": [
+          {
+            "clicks": 1097,
+            "impressions": 38620
+          }
+        ]
+      }
+    }
+  ]
+}

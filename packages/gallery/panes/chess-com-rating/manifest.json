@@ -1,0 +1,9 @@
+{
+  "name": "Chess.com ratings",
+  "description": "A Chess.com player's current ratings in rapid, blitz, bullet and daily chess, with best ratings and win/loss/draw records.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "username": { "type": "string", "label": "Chess.com username", "default": "erik" }
+  },
+  "network": ["api.chess.com"]
+}

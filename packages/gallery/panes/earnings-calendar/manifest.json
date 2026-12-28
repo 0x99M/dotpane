@@ -1,0 +1,21 @@
+{
+  "name": "Earnings calendar",
+  "description": "The next earnings dates for your watchlist, with the time of day and the EPS and revenue estimates, from Finnhub with your free API key.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "symbols": {
+      "type": "string[]",
+      "label": "Symbols to watch",
+      "default": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META"]
+    },
+    "days": { "type": "number", "label": "Days ahead", "default": 90, "min": 7, "max": 120 }
+  },
+  "secrets": {
+    "FINNHUB_KEY": {
+      "label": "Finnhub API key (free at finnhub.io)",
+      "hosts": ["finnhub.io"],
+      "required": true
+    }
+  },
+  "network": ["finnhub.io"]
+}

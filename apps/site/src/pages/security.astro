@@ -1,0 +1,445 @@
+---
+// SITE-P03 (docs/design/site/SiteSecurity.dc.html). Ships no JavaScript. The topics follow TDD §11:
+// what a frame may load is TDD §6.2 (SEC-07, SEC-27, SEC-32), shared canvases are SEC-29 and SEC-31.
+import Base from '../layouts/Base.astro';
+import { breadcrumbs, organization } from '../lib/schema.ts';
+import { PAGES, SECURITY_EMAIL } from '../lib/site.ts';
+
+const meta = PAGES['/security'];
+
+const path = [
+  {
+    n: '1',
+    title: 'The pane asks',
+    text: 'Pane code calls dash.fetch with a placeholder where the key should go. It never holds the key.',
+    code: 'Bearer {{secrets.GITHUB_TOKEN}}',
+  },
+  {
+    n: '2',
+    title: 'Dotpane checks',
+    text: 'The host must be in the pane’s manifest and on the key’s list of allowed hosts. If either check fails, the call is refused.',
+    code: 'PROXY_SECRET_HOST_MISMATCH',
+  },
+  {
+    n: '3',
+    title: 'The key is added',
+    text: 'The key is decrypted on the server for this one call and put into the request.',
+    code: 'authorization: Bearer ghp_••••a1f4',
+  },
+  {
+    n: '4',
+    title: 'The answer returns',
+    text: 'A separate service makes the request. The response is checked for the key’s value before it goes back to the pane.',
+    code: '200 OK · 184 ms',
+  },
+];
+
+const topic = (title: string, lead: string, items: [string, string][]) => ({
+  title,
+  lead,
+  items: items.map(([head, text]) => ({ head, text })),
+});
+
+const topics = [
+  topic('Where your keys live', 'The API keys you store are encrypted and are only ever used on the server.', [
+    [
+      'Encrypted with AES-256-GCM.',
+      'The encryption key that protects them is held by a separate key service, not in the database.',
+    ],
+    [
+      'Bound to your account.',
+      'The encrypted value is tied to your account and its own record. Moved anywhere else, it cannot be decrypted.',
+    ],
+    ['Never shown again.', 'After you save a key, no page and no API returns its value, only a hint of its first and last four characters. You can replace it or delete it.'],
+    ['Kept out of logs.', 'Key values are not written to logs, error messages or caches.'],
+  ]),
+  topic('What a pane can do', 'Each pane runs in a locked-down frame, away from your session and from other panes.', [
+    [
+      'A sandboxed frame.',
+      'Panes run with scripts allowed and nothing else: no access to the page around them, no pop-ups, no form posts.',
+    ],
+    [
+      'A separate domain.',
+      'Panes are served from a different domain from the app, so they cannot read your session cookie.',
+    ],
+    [
+      'A short list of hosts.',
+      'A pane’s API calls go only to the hosts its manifest lists: through Dotpane, or straight from your browser for a call that carries no key. Besides those, your own panes and the Gallery’s can load scripts from jsDelivr, fonts from Google Fonts and pictures from any https address. A pane someone else wrote loads scripts only from Dotpane, pictures only from its listed hosts, and can’t use WebRTC.',
+    ],
+    [
+      'Checked messages.',
+      'Every message a pane sends to the app is validated, size-limited and rate-limited before anything happens.',
+    ],
+    [
+      'Code you didn’t write.',
+      'A pane from the Marketplace, from a file, or on a canvas shared on your own keys is someone else’s code. It can’t read your keys from Dotpane, its pictures load only from the hosts it lists, and it can’t open a connection anywhere else: no inline scripts, no scripts from other sites, no WebRTC. It only reads from its hosts unless you let it change things at one, and your keys go in one header unless you allow more. It still sees what its calls return and can send that to the hosts it lists, and a pane that may write to a service can misuse a key there. Give a key only to panes from people you trust.',
+    ],
+  ]),
+  topic('Rules for outbound calls', 'A call leaves Dotpane only when every rule passes.', [
+    [
+      'Only the hosts you allow.',
+      'A key is sent only to a host that is in the pane’s manifest and on the key’s own list.',
+    ],
+    [
+      'Public addresses only.',
+      'Calls to private, local or internal addresses are refused. The address is checked once and the connection goes to that address.',
+    ],
+    ['No redirects.', 'Redirects are never followed, so a response cannot send your key somewhere else.'],
+    [
+      'Hard limits.',
+      'Ten seconds per call, 2 MB per response, and the calls a minute and a month that your plan sets: 60 a minute on Pro.',
+    ],
+  ]),
+  topic('Your account', 'Sign in with an emailed link. There is no password to leak.', [
+    ['Short-lived links and codes.', 'A sign-in link, and the code in the same email, work once and expire after 15 minutes. A code allows five tries per address in 15 minutes.'],
+    ['Hashed sessions.', 'Session tokens are stored as hashes, in a cookie that scripts cannot read.'],
+    [
+      'Your data only.',
+      'Every request is scoped to the signed-in account. Another account’s canvases, panes and keys do not exist as far as yours can tell.',
+    ],
+  ]),
+  topic(
+    'AI agents (MCP)',
+    'On Max, your own AI agent can build canvases and panes through Dotpane’s MCP server. It gets less than you have.',
+    [
+      [
+        'A token you make, or a sign-in you allow, stored as a hash.',
+        'Read only, or read and build. A token is shown once and expires after 30 or 90 days; a sign-in names the app and where it returns, and lasts 30 days at most. Either can be ended at once, and stops working if you leave Max.',
+      ],
+      [
+        'Never a key’s value.',
+        'Agents see the names of your keys and the hosts each may go to, nothing more. They can’t create or change keys, change their hosts or choose one for a pane: you do that in Dotpane.',
+      ],
+      [
+        'Nothing deleted.',
+        'No tool deletes anything or reads a pane’s saved data. Panes an agent writes are checked like yours, within the same limits.',
+      ],
+      [
+        'Only the agent, never a web page.',
+        'The MCP address accepts only an agent’s token, never your session cookie, and refuses any request a web page sends. Calls are rate limited, and every one is in your activity log.',
+      ],
+    ],
+  ),
+  topic('Shared pane files', 'On Max, panes can be exported to a file and imported again.', [
+    [
+      'Code only.',
+      'An export file holds each pane’s name and four files. Never keys, settings, saved data or canvases.',
+    ],
+    [
+      'Shown before it is added.',
+      'Importing lists every pane in the file and the hosts it can reach. A pane from a file runs like any pane: sandboxed, through the proxy, with only the keys you choose for it.',
+    ],
+  ]),
+  topic(
+    'Shared canvases',
+    'A read-only link, or a share with people you choose, shows a canvas without handing over its keys.',
+    [
+      [
+        'Viewers repeat, they never ask.',
+        'On your keys, a viewer’s pane can only repeat a GET your own pane made in the last week, with the same address and headers. Your key is added on the server, and anything else is refused.',
+      ],
+      [
+        'Limited and counted.',
+        'Answers are shared for at least a minute, a link takes at most 240 calls a minute, and the calls count as yours.',
+      ],
+      [
+        'Nothing of yours changes.',
+        'Viewers can’t edit. Their panes start with empty storage and can’t send alerts, panes from the Marketplace aren’t shown, and a link never shows your name or address.',
+      ],
+      [
+        'On a viewer’s own keys.',
+        'Their panes may only read. The viewer chooses which of their keys to use and approves the hosts the panes call, and a new host waits for a new approval. Their keys never reach a browser either.',
+      ],
+      [
+        'Blurring is a courtesy.',
+        'A viewer’s browser receives what the panes load. Share a canvas only with people you would show that data to.',
+      ],
+    ],
+  ),
+  topic('What we log', 'Enough to show you your usage and to find faults.', [
+    ['For each API call:', 'the time, the pane, the method, the host, the status and how long it took.'],
+    [
+      'Not the contents.',
+      'Request headers and bodies are not logged. Addresses are, query string included, with the placeholder, never the key.',
+    ],
+    [
+      'Tested before every release.',
+      'Each rule on this page has automated tests, and a release does not go out unless they pass.',
+    ],
+  ]),
+];
+---
+
+<Base
+  path="/security"
+  title={meta.title}
+  description={meta.description}
+  section="security"
+  schema={[organization(), breadcrumbs([{ name: 'Security', path: '/security' }])]}
+  gap={72}
+  phoneGap={56}
+>
+  <div slot="decor" aria-hidden="true" class="glow"></div>
+
+  <main id="main" class="sec">
+    <section class="hero">
+      <h1>Your API keys stay on the server.</h1>
+      <p class="lead">
+        A pane is code, and Dotpane treats all pane code as untrusted, including your own. This page explains what a
+        pane can reach, where your keys are kept and what happens on every API call.
+      </p>
+    </section>
+
+    <section class="path">
+      <h2 class="h2">The path of one API call</h2>
+      <ol>
+        {
+          path.map((s) => (
+            <li>
+              <span class="n">{s.n}</span>
+              <h3>{s.title}</h3>
+              <p class="step-text">{s.text}</p>
+              <p class="code">{s.code}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    {
+      topics.map((t) => (
+        <section class="topic">
+          <div class="topic-head">
+            <h2 class="h2">{t.title}</h2>
+            <p>{t.lead}</p>
+          </div>
+          <ul>
+            {t.items.map((i) => (
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M8.5 12.5l2.5 2.5 4.5-5" style="fill: none" />
+                </svg>
+                <div>
+                  <strong>{i.head}</strong> <span class="muted">{i.text}</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <section class="cards">
+      <div class="card card-white">
+        <h2>What Dotpane is not</h2>
+        <p>
+          Dotpane is not a general-purpose proxy, VPN or anonymiser. It only makes calls for the panes of the signed-in
+          owner, to hosts that pane's manifest lists.
+        </p>
+        <a href="/acceptable-use">Read the Acceptable Use Policy</a>
+        <a href="/proxy">Seeing Dotpane-Proxy in your API logs?</a>
+      </div>
+      <div class="card card-lime">
+        <h2>Found a problem?</h2>
+        <p>Email a description and the steps to reproduce it. We read every report and reply to each one.</p>
+        <a href={`mailto:${SECURITY_EMAIL}`}>{SECURITY_EMAIL}</a>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .glow {
+    position: absolute;
+    left: -260px;
+    top: -160px;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(closest-side, rgb(var(--blue-rgb) / 0.4), rgb(var(--blue-rgb) / 0));
+  }
+  .sec {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  h1 {
+    margin: 0;
+    max-width: 900px;
+    font-size: clamp(36px, 5.6cqi, 68px);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+    text-wrap: balance;
+  }
+  .lead {
+    margin: 0;
+    max-width: 640px;
+    font-size: 18px;
+    color: var(--secondary);
+    text-wrap: pretty;
+  }
+  .h2 {
+    margin: 0;
+    font-size: clamp(24px, 3.2cqi, 36px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .path {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: clamp(24px, 4cqi, 44px);
+    border-radius: 36px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .path ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+    gap: 10px;
+  }
+  .path li {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 22px;
+    border-radius: 24px;
+    background: var(--dark);
+  }
+  .n {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: 14px;
+    font-weight: 800;
+  }
+  .path h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .step-text {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--on-dark-3);
+  }
+  .code {
+    margin: auto 0 0;
+    padding-top: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--lime);
+    overflow-wrap: anywhere;
+  }
+  .topic {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 56px;
+  }
+  .topic-head {
+    flex: 1 1 280px;
+    min-width: 0;
+  }
+  .topic-head .h2 {
+    margin: 0 0 8px;
+    text-wrap: balance;
+  }
+  .topic-head p {
+    margin: 0;
+    color: var(--secondary);
+  }
+  .topic ul {
+    flex: 2 1 480px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .topic li {
+    display: flex;
+    gap: 14px;
+    padding: 18px 22px;
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow: 0 6px 20px rgb(var(--shadow-rgb) / 0.04);
+  }
+  .topic svg {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    margin-top: 2px;
+    fill: var(--lime);
+    stroke: var(--ink);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .topic strong {
+    font-weight: 700;
+  }
+  .muted {
+    color: var(--secondary);
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+    gap: 16px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 28px 30px;
+    border-radius: 28px;
+  }
+  .card-white {
+    background: var(--card);
+    box-shadow: 0 10px 30px rgb(var(--shadow-rgb) / 0.05);
+  }
+  .card-lime {
+    background: var(--lime);
+    --ink: var(--on-accent);
+    --body: var(--on-accent);
+    --secondary: var(--on-accent-3);
+    --muted: var(--on-accent-3);
+    --ink-rgb: 26 28 31;
+    color: var(--on-accent);
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .card p {
+    margin: 0;
+    color: var(--secondary);
+  }
+  .card-lime p {
+    color: var(--on-accent-2);
+  }
+  .card a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+</style>

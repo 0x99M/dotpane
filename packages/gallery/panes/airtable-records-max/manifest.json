@@ -1,0 +1,51 @@
+{
+  "name": "Airtable summary",
+  "description": "An Airtable table grouped by a field, with counts and sums per group, and records you can edit in place.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "link": {
+      "type": "string",
+      "label": "Link to the table or view (airtable.com/app…/tbl…/viw…)",
+      "default": ""
+    },
+    "table": {
+      "type": "string",
+      "label": "Table name, if the link has none",
+      "default": ""
+    },
+    "titleField": {
+      "type": "string",
+      "label": "Field shown as the title (empty: Name, or the first field)",
+      "default": ""
+    },
+    "groupBy": {
+      "type": "string",
+      "label": "Field to group by",
+      "default": "Status"
+    },
+    "sumField": {
+      "type": "string",
+      "label": "Number field to add up per group (empty: the first number field)",
+      "default": ""
+    },
+    "editField": {
+      "type": "string",
+      "label": "Field you can edit in the list (empty: the group field)",
+      "default": ""
+    },
+    "every": {
+      "type": "select",
+      "label": "Refresh (the Free plan allows 1,000 API calls a month)",
+      "options": ["Every hour", "Every 15 minutes", "Every 5 minutes"],
+      "default": "Every hour"
+    }
+  },
+  "secrets": {
+    "AIRTABLE_TOKEN": {
+      "label": "Airtable personal access token (data.records:read and write)",
+      "hosts": ["api.airtable.com"],
+      "required": true
+    }
+  },
+  "network": ["api.airtable.com"]
+}

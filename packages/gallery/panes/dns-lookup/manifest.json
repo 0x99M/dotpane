@@ -1,0 +1,13 @@
+{
+  "name": "DNS lookup",
+  "description": "The A, AAAA, MX and TXT records of a domain with their TTLs, and whether its answers are DNSSEC-signed, from Cloudflare's public DNS-over-HTTPS resolver. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "domain": {
+      "type": "string",
+      "label": "Domain (such as wikipedia.org)",
+      "default": "wikipedia.org"
+    }
+  },
+  "network": ["cloudflare-dns.com"]
+}

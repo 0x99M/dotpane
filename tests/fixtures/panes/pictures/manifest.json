@@ -1,0 +1,9 @@
+{
+  "name": "Pictures",
+  "description": "Loads one picture from the host it declares and several from a host it does not.",
+  "size": { "default": [3, 2] },
+  "props": {
+    "who": { "type": "string", "label": "Who is asking", "default": "nobody" }
+  },
+  "network": ["upstream.mock.dotpane.com"]
+}

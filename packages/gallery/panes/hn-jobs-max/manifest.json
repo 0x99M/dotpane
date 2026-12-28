@@ -1,0 +1,31 @@
+{
+  "name": "HN job board",
+  "description": "This month's or last month's Hacker News \"Who is hiring?\" thread as a job board: filter by several words, remote or on-site, and any text you type; read a post in full; star posts to keep them in a saved list. From the HN Algolia search API; no key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "words": {
+      "type": "string[]",
+      "label": "Words to look for",
+      "default": ["typescript", "rust", "python"]
+    },
+    "match": {
+      "type": "select",
+      "label": "A post must mention",
+      "options": ["Any of the words", "Every word"],
+      "default": "Any of the words"
+    },
+    "where": {
+      "type": "select",
+      "label": "Where",
+      "options": ["Anywhere", "Remote only", "On-site only"],
+      "default": "Anywhere"
+    },
+    "month": {
+      "type": "select",
+      "label": "Thread",
+      "options": ["This month", "Last month"],
+      "default": "This month"
+    }
+  },
+  "network": ["hn.algolia.com"]
+}

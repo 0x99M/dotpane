@@ -1,0 +1,90 @@
+{
+  "storage": {
+    "garage": {
+      "sel": 1,
+      "cars": [
+        {
+          "id": 1,
+          "name": "Family estate",
+          "reads": [
+            { "d": "2025-11-02", "km": 69800 },
+            { "d": "2026-01-12", "km": 70100 },
+            { "d": "2026-04-03", "km": 76500 },
+            { "d": "2026-07-19", "km": 80200 },
+            { "d": "2026-10-28", "km": 84210 }
+          ],
+          "services": [
+            { "id": 1, "name": "Oil and filter", "km": 15000, "months": 12 },
+            { "id": 2, "name": "Tyre rotation", "km": 10000, "months": 0 },
+            { "id": 3, "name": "Brake fluid", "km": 0, "months": 24 },
+            { "id": 4, "name": "Inspection", "km": 0, "months": 12 }
+          ],
+          "log": [
+            {
+              "id": 1,
+              "d": "2025-02-20",
+              "what": "Brake fluid",
+              "km": 52000,
+              "cost": 89,
+              "note": "Corner Garage"
+            },
+            {
+              "id": 2,
+              "d": "2026-01-12",
+              "what": "Oil and filter",
+              "km": 70100,
+              "cost": 145.5,
+              "note": "Corner Garage, 5W-30"
+            },
+            {
+              "id": 3,
+              "d": "2026-04-03",
+              "what": "Tyre rotation",
+              "km": 76500,
+              "cost": 40,
+              "note": ""
+            },
+            {
+              "id": 4,
+              "d": "2026-07-19",
+              "what": "Inspection",
+              "km": 80200,
+              "cost": 65,
+              "note": "Passed"
+            },
+            {
+              "id": 5,
+              "d": "2026-09-08",
+              "what": "Wiper blades",
+              "km": 82400,
+              "cost": 32.9,
+              "note": "Did it myself"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "City hatchback",
+          "reads": [
+            { "d": "2026-03-01", "km": 21000 },
+            { "d": "2026-10-01", "km": 25600 }
+          ],
+          "services": [
+            { "id": 1, "name": "Oil and filter", "km": 15000, "months": 12 },
+            { "id": 2, "name": "Inspection", "km": 0, "months": 12 }
+          ],
+          "log": [
+            {
+              "id": 1,
+              "d": "2025-10-10",
+              "what": "Inspection",
+              "km": 20100,
+              "cost": 65,
+              "note": ""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Exoplanet census",
+  "description": "Every confirmed exoplanet from the NASA Exoplanet Archive at a glance: discoveries per year by method as a stacked chart, the newest finds, temperate small planets and the planets of the nearest stars. No key needed.",
+  "size": { "default": [7, 6], "min": [4, 4] },
+  "props": {
+    "months": {
+      "type": "number",
+      "label": "Newest: discoveries published in the last … months",
+      "min": 1,
+      "max": 24,
+      "default": 12
+    },
+    "since": {
+      "type": "number",
+      "label": "Chart starts in year",
+      "min": 1989,
+      "max": 2020,
+      "default": 1995
+    }
+  },
+  "network": ["exoplanetarchive.ipac.caltech.edu"]
+}

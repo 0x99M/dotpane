@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <strong>Rollbar triage</strong>
+    <span id="summary" data-dash-private></span>
+  </header>
+  <section class="hourly" aria-label="Occurrences per hour">
+    <div class="row">
+      <span id="hourly-head">Occurrences per hour</span><span id="peak" data-dash-private></span>
+    </div>
+    <div id="chart" data-dash-private></div>
+  </section>
+  <div
+    role="group"
+    id="counts"
+    data-dash-private
+    class="counts"
+    aria-label="Active items by level"
+  ></div>
+  <div class="tabs" role="tablist">
+    <button id="top-tab" type="button" role="tab" data-tab="top" aria-selected="true">
+      Top, 24 h
+    </button>
+    <button id="active-tab" type="button" role="tab" data-tab="active" aria-selected="false">
+      Active
+    </button>
+  </div>
+  <ul id="list" data-dash-private class="list" role="tabpanel"></ul>
+  <p id="note" class="msg" role="status"></p>
+  <p id="msg" class="msg" hidden></p>
+</div>

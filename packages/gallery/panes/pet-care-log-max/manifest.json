@@ -1,0 +1,14 @@
+{
+  "name": "Pet book",
+  "description": "Care for up to six pets: one-tap feeds, walks with minutes, medicines and grooming, a week grid for each pet, a weight chart, and repeating dates such as vaccinations and flea treatment that roll on when done. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "unit": {
+      "type": "select",
+      "label": "Weight in",
+      "options": ["kg", "lb"],
+      "default": "kg"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,26 @@
+<div class="pane">
+  <header>
+    <strong>Warranties</strong>
+    <span id="sum"></span>
+  </header>
+  <ul id="list"></ul>
+  <p id="empty" hidden>No warranties yet.</p>
+  <button type="button" id="open" class="go">+ Add warranty</button>
+  <form id="form" hidden>
+    <label class="hide" for="name">Thing</label>
+    <input id="name" maxlength="50" placeholder="Thing, such as Washing machine" required />
+    <div class="two">
+      <label class="hide" for="bought">Bought on</label>
+      <input id="bought" type="date" required />
+      <label
+        ><input id="months" type="number" min="1" max="240" value="24" required /> months</label
+      >
+    </div>
+    <label class="hide" for="store">Shop</label>
+    <input id="store" maxlength="40" placeholder="Shop (optional)" />
+    <div class="row">
+      <button type="submit" class="go">Add</button>
+      <button type="button" id="cancel">Cancel</button>
+    </div>
+  </form>
+</div>

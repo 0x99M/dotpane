@@ -1,0 +1,33 @@
+{
+  "name": "Warranty file",
+  "description": "Every warranty with its papers in one place: alerts for warranties about to end, extended cover, where the receipt is, order and serial numbers, support contacts and a log of claims, a timeline of cover, and CSV export. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [6, 4] },
+  "props": {
+    "alertDays": {
+      "type": "select",
+      "label": "Alert this many days before the end",
+      "options": ["30", "60", "90", "120"],
+      "default": "60"
+    },
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR"
+      ],
+      "default": "EUR"
+    }
+  },
+  "network": []
+}

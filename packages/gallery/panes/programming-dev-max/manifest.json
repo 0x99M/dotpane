@@ -1,0 +1,26 @@
+{
+  "name": "programming.dev reader",
+  "description": "programming.dev, a Lemmy community for programmers: Hot, New and Top today, filtered by community, with comment counts and read marks.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "sort": {
+      "type": "select",
+      "label": "List to open first",
+      "options": ["Hot", "New", "Top today"],
+      "default": "Hot"
+    },
+    "communities": {
+      "type": "string[]",
+      "label": "Communities to filter by (names on programming.dev)",
+      "default": ["programming", "rust", "linux", "programmer_humor"]
+    },
+    "count": {
+      "type": "number",
+      "label": "Posts per list (10 to 50)",
+      "default": 25,
+      "min": 10,
+      "max": 50
+    }
+  },
+  "network": ["programming.dev"]
+}

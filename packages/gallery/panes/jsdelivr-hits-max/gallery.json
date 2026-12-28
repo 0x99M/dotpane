@@ -1,0 +1,22 @@
+{
+  "order": 3105,
+  "plan": "max",
+  "extends": "jsdelivr-hits",
+  "summary": "A package's jsDelivr traffic per day, with its top versions and the most requested files of each.",
+  "tags": ["jsdelivr", "cdn", "npm", "javascript", "stats", "charts"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks jsDelivr's public stats API (data.jsdelivr.com) for the package's totals per day and its top versions, and for the files of the version you pick. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Chart.",
+      "text": "One bar per day for the week, month, quarter or year, as hits or as bandwidth, with the change on the period before. The busiest day is in lime."
+    },
+    {
+      "head": "Drill in.",
+      "text": "The ten busiest versions are listed with their share. Pick one to see its most requested files."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 3719,
+  "plan": "max",
+  "extends": "plane-issues",
+  "summary": "A Plane project's open work items with state changes, and the current cycle's progress and days left.",
+  "tags": ["plane", "issues", "cycles", "sprint", "project-management"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads the project's recent work items, its current cycle and that cycle's items from Plane's API; states are read once per settings change."
+    },
+    {
+      "head": "Track.",
+      "text": "The Cycle tab shows the share done, days left, a bar split by state group (done, in progress, to do, backlog, cancelled) and what is still open."
+    },
+    {
+      "head": "Move.",
+      "text": "Pick a new state on any open item and the pane saves it to Plane straight away; items in the current cycle are marked."
+    }
+  ]
+}

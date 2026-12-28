@@ -1,0 +1,14 @@
+{
+  "name": "Page views",
+  "description": "How many people read a Wikipedia article each day over the last month, from the Wikimedia pageviews API: yesterday, the daily average, the busiest day and the change on the week before. No key needed.",
+  "size": { "default": [4, 3], "min": [3, 3] },
+  "props": {
+    "article": { "type": "string", "label": "Article title", "default": "Albert Einstein" },
+    "language": {
+      "type": "string",
+      "label": "Wikipedia language code, such as en, de or ja",
+      "default": "en"
+    }
+  },
+  "network": ["wikimedia.org"]
+}

@@ -1,0 +1,43 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="Output format">
+      <button type="button" role="tab" data-tab="json">JSON</button>
+      <button type="button" role="tab" data-tab="yaml">YAML</button>
+      <button type="button" role="tab" data-tab="toml">TOML</button>
+      <button type="button" role="tab" data-tab="csv">CSV</button>
+    </div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </header>
+  <div class="work">
+    <section class="side">
+      <div class="bar">
+        <span class="label">YAML or JSON</span>
+        <span class="grow"></span>
+        <button id="sample" type="button" class="quiet">Sample</button>
+      </div>
+      <textarea
+        id="input"
+        spellcheck="false"
+        aria-label="YAML or JSON"
+        placeholder="Paste YAML or JSON here"
+      ></textarea>
+    </section>
+    <section class="side">
+      <div class="bar">
+        <span id="out-label" class="label">JSON</span>
+        <select id="doc" aria-label="Document" hidden></select>
+        <select id="indent" aria-label="JSON indent">
+          <option>2 spaces</option>
+          <option>4 spaces</option>
+          <option>Minified</option>
+        </select>
+        <label class="check"><input id="sort" type="checkbox" /> Sort keys</label>
+        <span class="grow"></span>
+        <button id="use" type="button" class="quiet" title="Make this the input">Edit this</button>
+        <button id="copy" type="button" class="primary">Copy</button>
+      </div>
+      <textarea id="output" spellcheck="false" readonly aria-label="Output"></textarea>
+    </section>
+  </div>
+  <ul id="problems" class="problems" aria-label="Problems and notes"></ul>
+</div>

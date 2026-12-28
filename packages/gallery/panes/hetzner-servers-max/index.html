@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <strong>Hetzner monitor</strong>
+    <span id="summary"></span>
+  </header>
+  <div class="split">
+    <ul id="picker" class="picker" aria-label="Servers"></ul>
+    <section class="detail">
+      <h2>
+        <span id="dot" class="dot"></span><span id="name" data-dash-private>Loading…</span
+        ><span id="state" class="chip"></span>
+      </h2>
+      <p id="specs" class="msg" data-dash-private></p>
+      <div class="tabs" role="group" aria-label="Time range">
+        <button type="button" data-range="21600" aria-selected="false">6 h</button>
+        <button type="button" data-range="86400" aria-selected="true">24 h</button>
+        <button type="button" data-range="604800" aria-selected="false">7 d</button>
+      </div>
+      <h3 id="cpu-label">CPU</h3>
+      <svg id="cpu" class="chart" role="img" aria-label="CPU use"></svg>
+      <h3 id="net-label">Public network</h3>
+      <svg id="net" class="chart" role="img" aria-label="Public network"></svg>
+      <h3 id="traffic-label">Traffic this month</h3>
+      <span class="meter"><span id="traffic" class="fill"></span></span>
+      <p id="actions" class="actions"></p>
+      <p id="note" class="msg" role="status"></p>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <span id="pipeline">Pipedrive pipeline</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Open pipeline</span
+      ><span id="t-open" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Weighted</span
+      ><span id="t-weighted" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Won this month</span
+      ><span id="t-won" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Lost this month</span
+      ><span id="t-lost" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Win rate</span><span id="t-rate" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-stages" aria-selected="true">Stages</button>
+    <button type="button" role="tab" id="tab-deals" aria-selected="false">Open deals</button>
+    <button type="button" role="tab" id="tab-closed" aria-selected="false">Won and lost</button>
+  </div>
+  <ol id="list" class="list bars" data-dash-private role="tabpanel"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

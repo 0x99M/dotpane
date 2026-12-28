@@ -1,0 +1,20 @@
+{
+  "order": 518,
+  "summary": "Pull count, stars and last update of any public Docker Hub image.",
+  "tags": ["docker", "containers", "devops", "open-source", "stats"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Name it.",
+      "text": "Type an image in the settings: a bare name like nginx means the official image, otherwise owner/name."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane reads the repository from Docker Hub's public API. No key is needed, and the proxy keeps the answer for an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "The pull count in a big number, then the stars, when the image was last pushed, and its short description."
+    }
+  ]
+}

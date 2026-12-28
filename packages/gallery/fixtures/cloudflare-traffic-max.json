@@ -1,0 +1,557 @@
+{
+  "responses": [
+    {
+      "match": ["api.cloudflare.com/client/v4/zones?"],
+      "json": {
+        "result": [
+          {
+            "id": "023e105f4ecef8ad9ca31a8372d0c353",
+            "name": "example.com",
+            "status": "active",
+            "paused": false,
+            "type": "full",
+            "development_mode": 0,
+            "name_servers": ["bob.ns.cloudflare.com", "lola.ns.cloudflare.com"],
+            "original_name_servers": ["ns1.example.net", "ns2.example.net"],
+            "original_registrar": null,
+            "original_dnshost": null,
+            "modified_on": "__AGO_30d__",
+            "created_on": "__AGO_400d__",
+            "activated_on": "__AGO_399d__",
+            "meta": {
+              "step": 2,
+              "custom_certificate_quota": 0,
+              "page_rule_quota": 3,
+              "phishing_detected": false
+            },
+            "owner": {
+              "id": null,
+              "type": "user",
+              "email": null
+            },
+            "account": {
+              "id": "01a7362d577a6c3019a474fd6f485823",
+              "name": "Example Account"
+            },
+            "tenant": {
+              "id": null,
+              "name": null
+            },
+            "tenant_unit": {
+              "id": null
+            },
+            "permissions": ["#zone:read", "#analytics:read"],
+            "plan": {
+              "id": "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "name": "Free Website",
+              "price": 0,
+              "currency": "USD",
+              "frequency": "",
+              "is_subscribed": false,
+              "can_subscribe": false,
+              "legacy_id": "free",
+              "legacy_discount": false,
+              "externally_managed": false
+            }
+          }
+        ],
+        "result_info": {
+          "page": 1,
+          "per_page": 50,
+          "total_pages": 1,
+          "count": 1,
+          "total_count": 1
+        },
+        "success": true,
+        "errors": [],
+        "messages": []
+      }
+    },
+    {
+      "match": ["api.cloudflare.com/client/v4/graphql"],
+      "method": "POST",
+      "json": {
+        "data": {
+          "viewer": {
+            "zones": [
+              {
+                "days": [
+                  {
+                    "dimensions": {
+                      "date": "__AGO_6d__"
+                    },
+                    "sum": {
+                      "requests": 26510,
+                      "cachedRequests": 17761,
+                      "threats": 106,
+                      "bytes": 1278073610,
+                      "pageViews": 5302,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 10073,
+                          "threats": 10
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 3181,
+                          "threats": 7
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 2385,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 2120,
+                          "threats": 9
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 1590,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1325,
+                          "threats": 8
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 1060,
+                          "threats": 28
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 795,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 265,
+                          "threats": 15
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 795,
+                          "threats": 6
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 2790
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__AGO_5d__"
+                    },
+                    "sum": {
+                      "requests": 20842,
+                      "cachedRequests": 13547,
+                      "threats": 95,
+                      "bytes": 1004813662,
+                      "pageViews": 4168,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 7919,
+                          "threats": 9
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 2501,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 1875,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 1667,
+                          "threats": 8
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 1250,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1042,
+                          "threats": 7
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 833,
+                          "threats": 27
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 625,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 208,
+                          "threats": 14
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 625,
+                          "threats": 5
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 2193
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__AGO_4d__"
+                    },
+                    "sum": {
+                      "requests": 21346,
+                      "cachedRequests": 13447,
+                      "threats": 84,
+                      "bytes": 1029112006,
+                      "pageViews": 4269,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 8111,
+                          "threats": 8
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 2561,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 1921,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 1707,
+                          "threats": 7
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 1280,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1067,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 853,
+                          "threats": 26
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 640,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 213,
+                          "threats": 13
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 640,
+                          "threats": 4
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 2246
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__AGO_3d__"
+                    },
+                    "sum": {
+                      "requests": 29720,
+                      "cachedRequests": 18129,
+                      "threats": 73,
+                      "bytes": 1432830920,
+                      "pageViews": 5944,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 11293,
+                          "threats": 7
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 3566,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 2674,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 2377,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 1783,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1486,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 1188,
+                          "threats": 25
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 891,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 297,
+                          "threats": 12
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 891,
+                          "threats": 3
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 3128
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__AGO_2d__"
+                    },
+                    "sum": {
+                      "requests": 34187,
+                      "cachedRequests": 20170,
+                      "threats": 62,
+                      "bytes": 1648189457,
+                      "pageViews": 6837,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 12991,
+                          "threats": 6
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 4102,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 3076,
+                          "threats": 2
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 2734,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 2051,
+                          "threats": 2
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1709,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 1367,
+                          "threats": 24
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 1025,
+                          "threats": 2
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 341,
+                          "threats": 11
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 1025,
+                          "threats": 2
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 3598
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__AGO_1d__"
+                    },
+                    "sum": {
+                      "requests": 32801,
+                      "cachedRequests": 18696,
+                      "threats": 51,
+                      "bytes": 1581369011,
+                      "pageViews": 6560,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 12464,
+                          "threats": 5
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 3936,
+                          "threats": 2
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 2952,
+                          "threats": 1
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 2624,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 1968,
+                          "threats": 1
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 1640,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 1312,
+                          "threats": 23
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 984,
+                          "threats": 1
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 328,
+                          "threats": 10
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 984,
+                          "threats": 1
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 3452
+                    }
+                  },
+                  {
+                    "dimensions": {
+                      "date": "__TODAY__"
+                    },
+                    "sum": {
+                      "requests": 14560,
+                      "cachedRequests": 8008,
+                      "threats": 40,
+                      "bytes": 701952160,
+                      "pageViews": 2912,
+                      "countryMap": [
+                        {
+                          "clientCountryName": "US",
+                          "requests": 5532,
+                          "threats": 4
+                        },
+                        {
+                          "clientCountryName": "DE",
+                          "requests": 1747,
+                          "threats": 1
+                        },
+                        {
+                          "clientCountryName": "GB",
+                          "requests": 1310,
+                          "threats": 0
+                        },
+                        {
+                          "clientCountryName": "IN",
+                          "requests": 1164,
+                          "threats": 3
+                        },
+                        {
+                          "clientCountryName": "FR",
+                          "requests": 873,
+                          "threats": 0
+                        },
+                        {
+                          "clientCountryName": "NL",
+                          "requests": 728,
+                          "threats": 2
+                        },
+                        {
+                          "clientCountryName": "CN",
+                          "requests": 582,
+                          "threats": 22
+                        },
+                        {
+                          "clientCountryName": "BR",
+                          "requests": 436,
+                          "threats": 0
+                        },
+                        {
+                          "clientCountryName": "T1",
+                          "requests": 145,
+                          "threats": 9
+                        },
+                        {
+                          "clientCountryName": "JP",
+                          "requests": 436,
+                          "threats": 0
+                        }
+                      ]
+                    },
+                    "uniq": {
+                      "uniques": 1532
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "errors": null
+      }
+    }
+  ]
+}

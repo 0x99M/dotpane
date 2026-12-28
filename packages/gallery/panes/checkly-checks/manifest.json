@@ -1,0 +1,25 @@
+{
+  "name": "Checkly checks",
+  "description": "Your Checkly API, browser and uptime checks with the failing and degraded ones first: counts by state, when each last ran and where, its run times and SSL days left. Optionally only checks with one tag.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "account_id": {
+      "type": "string",
+      "label": "Checkly account ID (Account settings, General)",
+      "default": ""
+    },
+    "tag": {
+      "type": "string",
+      "label": "Only checks with this tag (blank for all)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "CHECKLY_API_KEY": {
+      "label": "Checkly API key",
+      "hosts": ["api.checklyhq.com"],
+      "required": true
+    }
+  },
+  "network": ["api.checklyhq.com"]
+}

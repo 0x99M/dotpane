@@ -1,0 +1,26 @@
+{
+  "order": 1621,
+  "plan": "max",
+  "extends": "typing-test",
+  "summary": "Timed, word and passage typing tests with a history chart and a per-key accuracy map.",
+  "tags": ["typing", "wpm", "practice", "keyboard", "heat-map", "game", "personal"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Test.",
+      "text": "Pick 30 or 60 seconds, 25 or 50 common words, or a longer passage, with or without punctuation. The timer starts at your first key."
+    },
+    {
+      "head": "History.",
+      "text": "Each finished test saves its words per minute, raw speed and accuracy. The chart shows your last 30 runs with your best marked."
+    },
+    {
+      "head": "Keys.",
+      "text": "Every key you type is counted. The keyboard map colours each key by accuracy, and Practise weak keys builds a drill from words that use your weakest ones."
+    },
+    {
+      "head": "Keep.",
+      "text": "Runs, key counts and your settings are kept in dash.storage, written once at the end of each test."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "order": 904,
+  "summary": "The newest Hacker News stories that mention your keyword, with how many arrived today.",
+  "tags": ["news", "hacker-news", "alerts", "search"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Every 10 minutes the pane asks the HN Algolia search API for the 20 newest stories that mention the keyword in its settings. No key is needed."
+    },
+    {
+      "head": "Match.",
+      "text": "Typo tolerance is off, so only real mentions come back, and the keyword is highlighted in each title."
+    },
+    {
+      "head": "Count.",
+      "text": "The header counts the stories from the last 24 hours, and a dot marks each of them in the list."
+    }
+  ]
+}

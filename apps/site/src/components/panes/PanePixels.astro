@@ -1,0 +1,229 @@
+---
+// Example pane: a 13 by 8 pixel pad (PanePixels.dc.html). The grid is one control: draw with
+// a pointer, or focus it and use the arrow keys and Space, so it needs no 104 tiny buttons.
+const W = 13;
+const H = 8;
+const rows = ['', '.....XX.XX...', '....XXXXXXX..', '....XXXXXXX..', '.....XXXXX...', '......XXX....', '.......X.....', ''];
+const cells = Array.from({ length: W * H }, (_, i) => {
+  const y = Math.floor(i / W);
+  const x = i % W;
+  if (y === 2 && x === 5) return 'var(--lime)';
+  return rows[y]?.[x] === 'X' ? 'var(--ink)' : '';
+});
+const inks = [
+  ['Ink', 'var(--ink)'],
+  ['Lime', 'var(--lime)'],
+  ['Blue', 'var(--blue)'],
+  ['Violet', 'var(--violet)'],
+] as const;
+---
+
+<article aria-label="Pixel pad" class="pp" data-pane="pixels">
+  <div class="pp-top">
+    <span class="pp-title">Pixel pad</span>
+    <button type="button" class="pp-clear">Clear</button>
+  </div>
+  <div
+    class="pp-grid"
+    role="group"
+    tabindex="0"
+    aria-label="Drawing grid, 13 by 8. Draw with a pointer, or use the arrow keys and Space."
+    aria-roledescription="drawing grid"
+  >
+    {cells.map((c, i) => <span class="pp-cell" data-i={i} style={c === '' ? undefined : `background: ${c}`} />)}
+  </div>
+  <div role="group" aria-label="Colour" class="pp-inks">
+    {
+      inks.map(([name, color], i) => (
+        <button type="button" aria-label={name} aria-pressed={i === 0 ? 'true' : 'false'} class="pp-ink" data-color={color}>
+          <span style={`background: ${color}`} />
+        </button>
+      ))
+    }
+  </div>
+</article>
+
+<style>
+  .pp {
+    height: 100%;
+    min-height: 244px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow-rgb) / 0.04),
+      0 8px 24px rgb(var(--shadow-rgb) / 0.06);
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .pp-top {
+    display: flex;
+    align-items: center;
+    padding: 4px 6px 0 18px;
+  }
+  .pp-title {
+    flex: 1;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .pp-clear {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .pp-grid {
+    width: 221px;
+    max-width: calc(100% - 16px);
+    height: 136px;
+    margin: 0 auto;
+    font-size: 0;
+    line-height: 0;
+    overflow: hidden;
+    touch-action: none;
+    border-radius: 6px;
+    cursor: crosshair;
+  }
+  .pp-cell {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin: 1px;
+    border-radius: 4px;
+    background: var(--page);
+  }
+  .pp-grid:focus-visible .pp-cell.cursor {
+    outline: 2px solid var(--blue);
+    outline-offset: 0;
+  }
+  .pp-inks {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    padding: 0 8px 6px;
+  }
+  .pp-ink {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .pp-ink span {
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+  }
+  .pp-ink[aria-pressed='true'] span {
+    box-shadow:
+      0 0 0 3px var(--card),
+      0 0 0 5px var(--ink);
+  }
+</style>
+
+<script>
+  const W = 13;
+  const H = 8;
+  for (const pane of document.querySelectorAll<HTMLElement>('[data-pane="pixels"]')) {
+    const grid = pane.querySelector<HTMLElement>('.pp-grid');
+    if (!grid) continue;
+    const cells = [...grid.querySelectorAll<HTMLElement>('.pp-cell')];
+    const colors = cells.map((c) => c.style.background);
+    let ink = 'var(--ink)';
+    let cursor = 0;
+    let painting = false;
+
+    const paint = (i: number, color: string): void => {
+      const cell = cells[i];
+      if (!cell) return;
+      colors[i] = color;
+      cell.style.background = color;
+    };
+    const same = (i: number): boolean => {
+      const probe = document.createElement('span');
+      probe.style.background = ink;
+      return colors[i] === probe.style.background;
+    };
+    const toggle = (i: number): void => {
+      paint(i, same(i) ? '' : ink);
+    };
+    const cellAt = (x: number, y: number): number => {
+      const el = document.elementFromPoint(x, y);
+      return el instanceof HTMLElement && el.classList.contains('pp-cell') && grid.contains(el)
+        ? Number(el.dataset['i'])
+        : -1;
+    };
+    const moveCursor = (i: number): void => {
+      cells[cursor]?.classList.remove('cursor');
+      cursor = i;
+      cells[cursor]?.classList.add('cursor');
+    };
+
+    grid.addEventListener('pointerdown', (e) => {
+      const i = cellAt(e.clientX, e.clientY);
+      if (i < 0) return;
+      painting = true;
+      toggle(i);
+      moveCursor(i);
+    });
+    grid.addEventListener('pointermove', (e) => {
+      if (!painting) return;
+      const i = cellAt(e.clientX, e.clientY);
+      if (i >= 0 && !same(i)) paint(i, ink);
+    });
+    for (const end of ['pointerup', 'pointercancel', 'pointerleave'] as const) {
+      grid.addEventListener(end, () => {
+        painting = false;
+      });
+    }
+    grid.addEventListener('focus', () => {
+      moveCursor(cursor);
+    });
+    grid.addEventListener('keydown', (e) => {
+      const x = cursor % W;
+      const y = Math.floor(cursor / W);
+      const moves: Record<string, number> = {
+        ArrowLeft: x > 0 ? cursor - 1 : cursor,
+        ArrowRight: x < W - 1 ? cursor + 1 : cursor,
+        ArrowUp: y > 0 ? cursor - W : cursor,
+        ArrowDown: y < H - 1 ? cursor + W : cursor,
+      };
+      const to = moves[e.key];
+      if (to !== undefined) {
+        moveCursor(to);
+        e.preventDefault();
+      } else if (e.key === ' ' || e.key === 'Enter') {
+        toggle(cursor);
+        e.preventDefault();
+      }
+    });
+
+    pane.querySelector('.pp-clear')?.addEventListener('click', () => {
+      cells.forEach((_, i) => {
+        paint(i, '');
+      });
+    });
+    pane.addEventListener('click', (e) => {
+      const button = (e.target as Element).closest<HTMLElement>('.pp-ink');
+      if (!button) return;
+      ink = button.dataset['color'] ?? ink;
+      for (const b of pane.querySelectorAll('.pp-ink')) b.setAttribute('aria-pressed', String(b === button));
+    });
+  }
+</script>

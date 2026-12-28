@@ -1,0 +1,21 @@
+{
+  "order": 3108,
+  "plan": "pro",
+  "summary": "The latest version of a Maven Central artifact and its newest releases with their dates.",
+  "tags": ["java", "maven", "jvm", "releases", "devops"],
+  "refresh": "Every 6 hours",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 6 hours the pane asks Open Source Insights (api.deps.dev), Google's free index of package registries, for every version of the artifact and when it was published. No key is needed; answers are cached for an hour."
+    },
+    {
+      "head": "Pick.",
+      "text": "The latest is the version Maven Central marks as the release. Alphas, betas, release candidates and milestones are left out unless you turn them on."
+    },
+    {
+      "head": "Show.",
+      "text": "The big line is the latest version and how long ago it came out, with the newest releases below, newest first."
+    }
+  ]
+}

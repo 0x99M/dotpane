@@ -1,0 +1,21 @@
+{
+  "name": "Raindrop bookmarks",
+  "description": "The newest bookmarks in a Raindrop.io collection with their site, address, tags and when you saved them.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "collection": {
+      "type": "string",
+      "label": "Collection ID (0 all, -1 unsorted, or the number in its URL)",
+      "default": "0"
+    },
+    "limit": { "type": "number", "label": "Bookmarks to show", "default": 25, "min": 1, "max": 50 }
+  },
+  "secrets": {
+    "RAINDROP_TOKEN": {
+      "label": "Raindrop.io test token (Settings, Integrations, your app)",
+      "hosts": ["api.raindrop.io"],
+      "required": true
+    }
+  },
+  "network": ["api.raindrop.io"]
+}

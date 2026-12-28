@@ -1,0 +1,21 @@
+{
+  "order": 4502,
+  "plan": "pro",
+  "summary": "Real-time BART departures from one station, by destination, counted down in minutes.",
+  "tags": ["transit", "bart", "bay-area", "travel", "commute", "trains"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks the BART API for the estimated departures at your station, with your free key added by the server."
+    },
+    {
+      "head": "Group.",
+      "text": "One row per destination shows the next three trains, the platform in the line's colour, the train length and any delay."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane, and trains that have left drop off the list."
+    }
+  ]
+}

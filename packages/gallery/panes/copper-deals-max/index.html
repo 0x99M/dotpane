@@ -1,0 +1,30 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>Copper pipeline</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Open pipeline</span
+      ><span id="open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Weighted</span
+      ><span id="weighted" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Closing this month</span
+      ><span id="month" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Quiet 14+ days</span><span id="quiet" class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-stages" aria-selected="true">Stages</button>
+    <button type="button" role="tab" id="tab-soon" aria-selected="false">Closing soon</button>
+    <button type="button" role="tab" id="tab-all" aria-selected="false">All · move stage</button>
+  </div>
+  <ul id="list" class="list" role="tabpanel" aria-labelledby="tab-stages"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

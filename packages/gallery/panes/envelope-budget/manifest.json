@@ -1,0 +1,24 @@
+{
+  "name": "Envelopes",
+  "description": "Envelope budgeting for this month: log income, fill envelopes from it, spend from them and see what is left in each and what is still waiting to be put in an envelope. Kept in pane storage; no network.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "currency": {
+      "type": "string",
+      "label": "Currency (ISO code, such as USD)",
+      "default": "USD"
+    },
+    "envelopes": {
+      "type": "string[]",
+      "label": "Envelopes as Name=monthly plan, such as Groceries=400",
+      "default": [
+        "Rent=1200",
+        "Groceries=400",
+        "Transport=120",
+        "Eating out=150",
+        "Fun=100",
+        "Savings=300"
+      ]
+    }
+  }
+}

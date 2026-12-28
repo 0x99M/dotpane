@@ -1,0 +1,20 @@
+{
+  "name": "Lemon Squeezy revenue",
+  "description": "Thirty days of Lemon Squeezy sales: revenue per day, top products, refunds and how many subscriptions are active.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "storeId": {
+      "type": "string",
+      "label": "Store ID (empty for all your stores)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "LEMON_SQUEEZY_KEY": {
+      "label": "Lemon Squeezy API key",
+      "hosts": ["api.lemonsqueezy.com"],
+      "required": true
+    }
+  },
+  "network": ["api.lemonsqueezy.com"]
+}

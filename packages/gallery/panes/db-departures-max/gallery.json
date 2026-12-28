@@ -1,0 +1,22 @@
+{
+  "order": 4513,
+  "plan": "max",
+  "extends": "db-departures",
+  "summary": "Departure and arrival boards for three German stations, with a train-type filter and on-time share.",
+  "tags": ["transit", "germany", "deutsche-bahn", "trains", "travel", "commute", "punctuality"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Once an hour per station the pane reads DB's timetable for this hour and the next, with your free keys added by the server."
+    },
+    {
+      "head": "Changes.",
+      "text": "Every 3 minutes it refreshes the live changes of one station in turn, so three stations cost no more calls than one."
+    },
+    {
+      "head": "Compare.",
+      "text": "Switch between departures and arrivals, hide long-distance, regional or S-Bahn trains, and see each board's share of trains on time."
+    }
+  ]
+}

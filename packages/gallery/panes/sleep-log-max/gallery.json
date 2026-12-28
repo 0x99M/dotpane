@@ -1,0 +1,26 @@
+{
+  "order": 219,
+  "plan": "max",
+  "extends": "sleep-log",
+  "summary": "30 nights of sleep as a chart, with your average, a consistency score and a target bedtime.",
+  "tags": ["sleep", "health", "personal", "tracking", "charts"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Log.",
+      "text": "Pick the day you woke up, then set bedtime and wake time. Any night can be added or fixed later, or deleted."
+    },
+    {
+      "head": "Chart.",
+      "text": "The last 30 nights are bars of hours slept, against a dashed line at your target. Nights that reach it are lime."
+    },
+    {
+      "head": "Score.",
+      "text": "Consistency is 100 when you go to bed and get up at the same time every night, and falls as the times spread out."
+    },
+    {
+      "head": "Bedtime.",
+      "text": "The target bedtime comes from the settings, or from your usual wake time less your target hours. Nights are kept for 120 days in dash.storage."
+    }
+  ]
+}

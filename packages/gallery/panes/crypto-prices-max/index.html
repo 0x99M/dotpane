@@ -1,0 +1,36 @@
+<div class="pane">
+  <header>
+    <div>
+      <div class="label">Holdings</div>
+      <div id="total" data-dash-private>–</div>
+      <div id="totalChange" class="small" data-dash-private></div>
+    </div>
+    <div class="side small">
+      <span id="currency"></span>
+      <span id="updated"></span>
+    </div>
+  </header>
+  <ul id="alerts" aria-live="polite"></ul>
+  <ul id="list"></ul>
+  <p id="message" hidden></p>
+  <form id="edit" hidden>
+    <strong id="editName"></strong>
+    <label
+      >Holding <input id="amount" type="number" min="0" step="any" inputmode="decimal"
+    /></label>
+    <label
+      >Alert above <input id="above" type="number" min="0" step="any" inputmode="decimal"
+    /></label>
+    <label
+      >Alert below <input id="below" type="number" min="0" step="any" inputmode="decimal"
+    /></label>
+    <button type="submit">Save</button>
+    <button type="button" id="close">Close</button>
+  </form>
+  <footer class="small">
+    <span>Pick a coin to set its holding and alerts.</span>
+    <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer"
+      >Data by CoinGecko</a
+    >
+  </footer>
+</div>

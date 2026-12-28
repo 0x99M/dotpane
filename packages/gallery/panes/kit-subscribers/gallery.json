@@ -1,0 +1,20 @@
+{
+  "order": 610,
+  "summary": "Your Kit subscriber count and its growth over the last 30 days.",
+  "tags": ["kit", "convertkit", "newsletter", "email", "growth"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Count.",
+      "text": "Every 15 minutes the pane asks Kit's V4 API for your active subscribers and their total count, with your API key as a placeholder in the X-Kit-Api-Key header."
+    },
+    {
+      "head": "Grow.",
+      "text": "A second call reads Kit's growth stats for the last 30 days: new subscribers, cancellations and the net change."
+    },
+    {
+      "head": "Show.",
+      "text": "The count is the big number; the growth rate is the net change against the count 30 days ago."
+    }
+  ]
+}

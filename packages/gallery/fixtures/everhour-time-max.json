@@ -1,0 +1,190 @@
+{
+  "responses": [
+    {
+      "match": ["api.everhour.com/users/me"],
+      "json": {
+        "id": 1304,
+        "name": "Avery Example",
+        "email": "avery@example.com",
+        "headline": "Designer",
+        "role": "member",
+        "status": "active",
+        "type": "employee",
+        "createdAt": "2024-08-13 15:27:30",
+        "isEmailVerified": true,
+        "capacity": 144000,
+        "groups": [],
+        "favorite": false,
+        "timezone": 0,
+        "apiKey": "[redacted]",
+        "isSuspended": false,
+        "team": {
+          "id": 2,
+          "name": "Example Studio",
+          "workdays": ["MON", "TUE", "WED", "THU", "FRI"]
+        }
+      }
+    },
+    {
+      "match": ["api.everhour.com/projects"],
+      "json": [
+        {
+          "id": "ev:1234567890",
+          "platform": "ev",
+          "name": "Website redesign",
+          "createdAt": "2026-09-01",
+          "workspaceId": "ev:1",
+          "workspaceName": "Example Studio",
+          "foreign": false,
+          "status": "open",
+          "billing": {
+            "type": "non_billable"
+          },
+          "budget": null
+        },
+        {
+          "id": "ev:1234567891",
+          "platform": "ev",
+          "name": "Brand refresh",
+          "createdAt": "2026-10-03",
+          "workspaceId": "ev:1",
+          "workspaceName": "Example Studio",
+          "foreign": false,
+          "status": "open",
+          "billing": {
+            "type": "hourly"
+          },
+          "budget": null
+        },
+        {
+          "id": "ev:1234567892",
+          "platform": "ev",
+          "name": "Internal",
+          "createdAt": "2026-01-10",
+          "workspaceId": "ev:1",
+          "workspaceName": "Example Studio",
+          "foreign": false,
+          "status": "open",
+          "billing": {
+            "type": "non_billable"
+          },
+          "budget": null
+        }
+      ]
+    },
+    {
+      "match": ["api.everhour.com/users/1304/time?from="],
+      "json": [
+        {
+          "id": 2660155,
+          "time": 5400,
+          "user": 1304,
+          "date": "__TODAY__",
+          "task": {
+            "id": "ev:9876543210",
+            "name": "Homepage wireframes",
+            "projects": ["ev:1234567890"],
+            "status": "open",
+            "time": {
+              "total": 19800,
+              "users": {
+                "1304": 19800
+              }
+            }
+          },
+          "isLocked": false,
+          "isInvoiced": false,
+          "comment": ""
+        },
+        {
+          "id": 2660161,
+          "time": 2700,
+          "user": 1304,
+          "date": "__TODAY__",
+          "task": {
+            "id": "ev:9876543215",
+            "name": "Client call: brand review",
+            "projects": ["ev:1234567891"],
+            "status": "open",
+            "time": {
+              "total": 2700,
+              "users": {
+                "1304": 2700
+              }
+            }
+          },
+          "isLocked": false,
+          "isInvoiced": false,
+          "comment": "Notes sent after the call"
+        },
+        {
+          "id": 2660170,
+          "time": 1800,
+          "user": 1304,
+          "date": "__TODAY__",
+          "task": {
+            "id": "ev:9876543210",
+            "name": "Homepage wireframes",
+            "projects": ["ev:1234567890"],
+            "status": "open"
+          },
+          "isLocked": false,
+          "isInvoiced": false,
+          "comment": ""
+        },
+        {
+          "id": 2660101,
+          "time": 10800,
+          "user": 1304,
+          "date": "2026-11-16",
+          "task": {
+            "id": "ev:9876543220",
+            "name": "Weekly planning",
+            "projects": ["ev:1234567892"],
+            "status": "open"
+          },
+          "isLocked": false,
+          "isInvoiced": false,
+          "comment": ""
+        },
+        {
+          "id": 2660102,
+          "time": 14400,
+          "user": 1304,
+          "date": "2026-11-16",
+          "task": {
+            "id": "ev:9876543210",
+            "name": "Homepage wireframes",
+            "projects": ["ev:1234567890"],
+            "status": "open"
+          },
+          "isLocked": false,
+          "isInvoiced": false,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "match": ["api.everhour.com/timers/current"],
+      "json": {
+        "status": "active",
+        "duration": 1260,
+        "today": 7200,
+        "startedAt": "2026-11-17 13:21:00",
+        "userDate": "__TODAY__",
+        "comment": "",
+        "task": {
+          "id": "ev:9876543212",
+          "name": "Icon set review",
+          "projects": ["ev:1234567890"],
+          "status": "open"
+        },
+        "user": {
+          "id": 1304,
+          "name": "Avery Example"
+        },
+        "website": null
+      }
+    }
+  ]
+}

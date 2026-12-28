@@ -1,0 +1,28 @@
+<div class="pane">
+  <header>
+    <span id="title">Attio pipeline</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile hi">
+      <span class="label">Open pipeline</span
+      ><span id="open" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Open deals</span><span id="deals" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Won</span><span id="won" class="value" data-dash-private>–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Win rate</span><span id="rate" class="value" data-dash-private>–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-stages" aria-selected="true">Stages</button>
+    <button type="button" role="tab" id="tab-open" aria-selected="false">Open deals</button>
+    <button type="button" role="tab" id="tab-won" aria-selected="false">Won</button>
+  </div>
+  <ul id="list" class="list" role="tabpanel" aria-labelledby="tab-stages"></ul>
+  <p id="note" class="note">Loading…</p>
+</div>

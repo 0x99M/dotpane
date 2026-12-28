@@ -1,0 +1,13 @@
+{
+  "name": "Heroku releases",
+  "description": "Your Heroku apps with the dynos, process formation and last 30 releases of the one you pick, a chart of releases per day, and buttons to restart every dyno and switch maintenance mode.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "secrets": {
+    "HEROKU_TOKEN": {
+      "label": "Heroku API key or authorization token",
+      "hosts": ["api.heroku.com"],
+      "required": true
+    }
+  },
+  "network": ["api.heroku.com"]
+}

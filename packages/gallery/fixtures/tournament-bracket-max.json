@@ -1,0 +1,35 @@
+{
+  "storage": {
+    "index": { "ids": ["cup", "ladder"], "current": "cup" },
+    "t-ladder": {
+      "id": "ladder",
+      "name": "Club ladder",
+      "format": "robin",
+      "names": ["Ana", "Ben", "Cleo", "Dev", "Eli"],
+      "third": true,
+      "legs": 1,
+      "picks": {},
+      "scores": { "0-1-4": [3, 1] }
+    },
+    "t-cup": {
+      "id": "cup",
+      "name": "Office cup",
+      "format": "double",
+      "names": ["Lions", "Tigers", "Bears", "Wolves", "Hawks", "Eagles", "Sharks", "Bulls"],
+      "third": true,
+      "legs": 1,
+      "picks": {
+        "W1-0": 0,
+        "W1-1": 0,
+        "W1-2": 1,
+        "W1-3": 0,
+        "W2-0": 0,
+        "W2-1": 1,
+        "W3-0": 0,
+        "L1-0": 0,
+        "L1-1": 1
+      },
+      "scores": {}
+    }
+  }
+}

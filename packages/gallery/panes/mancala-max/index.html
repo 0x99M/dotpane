@@ -1,0 +1,53 @@
+<div class="pane">
+  <section class="main">
+    <div class="controls">
+      <label
+        >Level
+        <select id="level"></select
+      ></label>
+      <label
+        >Seeds
+        <select id="seeds"></select
+      ></label>
+      <label
+        >Capture
+        <select id="capture"></select
+      ></label>
+      <label
+        >Leftovers
+        <select id="leftovers"></select
+      ></label>
+    </div>
+    <div class="bar">
+      <p id="status" class="status" aria-live="polite">Your move</p>
+      <div class="actions">
+        <button id="undo" type="button" aria-keyshortcuts="U">Undo</button>
+        <button id="hint" type="button" aria-keyshortcuts="H">Hint</button>
+        <button id="new" type="button" class="new">New game</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="board" class="board" role="group" aria-label="Mancala board"></div>
+    </div>
+    <p id="think" class="think">The computer has not moved yet.</p>
+  </section>
+  <aside class="side" aria-label="Record and move log">
+    <h2>Record</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Level</th>
+          <th scope="col" title="Wins">W</th>
+          <th scope="col" title="Losses">L</th>
+          <th scope="col" title="Draws">D</th>
+          <th scope="col" title="Best winning margin">Best</th>
+        </tr>
+      </thead>
+      <tbody id="record"></tbody>
+    </table>
+    <h2>Moves</h2>
+    <ol id="log" class="log"></ol>
+    <p id="no-log" class="muted">No moves yet.</p>
+    <button id="reset" type="button" class="reset">Clear record</button>
+  </aside>
+</div>

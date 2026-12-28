@@ -1,0 +1,21 @@
+{
+  "order": 1802,
+  "plan": "pro",
+  "summary": "A new 9×9 number puzzle with a single solution, made in the pane, with a check button.",
+  "tags": ["fun", "games", "puzzle", "sudoku", "logic"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Make.",
+      "text": "The pane fills a grid by randomised backtracking, then removes numbers one at a time, keeping only removals that leave exactly one solution."
+    },
+    {
+      "head": "Fill.",
+      "text": "Click a square or move with the arrow keys, then type 1 to 9 or use the number row. Backspace clears a square."
+    },
+    {
+      "head": "Check.",
+      "text": "Check marks the squares that are wrong so far. The game in progress is kept in dash.storage, so it is still there next time."
+    }
+  ]
+}

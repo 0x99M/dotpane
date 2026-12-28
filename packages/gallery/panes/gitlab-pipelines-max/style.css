@@ -1,0 +1,260 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 8px;
+  overflow: hidden;
+  container-type: inline-size;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+#project {
+  overflow: hidden;
+  color: var(--dash-text, #17191c);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#summary {
+  white-space: nowrap;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+section {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+h2 {
+  margin: 0;
+  overflow: hidden;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bars {
+  flex: 1;
+  min-height: 60px;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #1a1c1f;
+}
+
+.bars button {
+  flex: 1 1 0;
+  min-width: 3px;
+  min-height: 3px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px 2px 0 0;
+  background: var(--dash-border, #d5d9df);
+  cursor: pointer;
+}
+
+.bars button.success {
+  background: #c9f24d;
+  box-shadow: inset 0 0 0 1px #3f5800;
+}
+
+.bars button.failure {
+  background: #c62828;
+}
+
+.bars button.running {
+  background: #f5b700;
+}
+
+.bars button[aria-pressed='true'] {
+  outline: 2px solid #1a1c1f;
+  outline-offset: 1px;
+}
+
+.legend {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  min-height: 26px;
+}
+
+.head h2 {
+  color: var(--dash-text, #17191c);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.actions button {
+  padding: 3px 10px;
+  border: 1px solid #1a1c1f;
+  border-radius: 6px;
+  background: var(--dash-surface, #fff);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.actions button.go {
+  background: var(--dash-text, #1a1c1f);
+  color: var(--dash-surface, #fff);
+}
+
+.actions button:disabled {
+  border-color: var(--dash-border, #d5d9df);
+  cursor: default;
+}
+
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#stages {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.stage {
+  padding: 4px 0 6px;
+  border-top: 1px solid var(--dash-border, #d5d9df);
+}
+
+.stage-name {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr) auto;
+  gap: 6px;
+  align-items: center;
+  padding: 1px 0;
+  font-size: 12px;
+}
+
+.job .name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.job .time {
+  color: var(--dash-muted, #555d6a);
+  font-variant-numeric: tabular-nums;
+}
+
+.mark {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 12px;
+  text-align: center;
+}
+
+.mark.success {
+  background: #c9f24d;
+  color: #1a1c1f;
+}
+
+.mark.failure {
+  background: #c62828;
+  color: #fff;
+}
+
+.mark.running {
+  background: #f5b700;
+  color: #1a1c1f;
+}
+
+.mark.other {
+  background: #e4e7eb;
+  color: #555d6a;
+}
+
+.muted {
+  color: var(--dash-muted, #555d6a);
+  font-weight: 500;
+}
+
+#note {
+  margin: 0;
+  color: var(--dash-muted, #555d6a);
+  font-size: 12px;
+}
+
+#note:empty {
+  display: none;
+}
+
+@container (max-width: 560px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: auto;
+  }
+
+  section {
+    flex: none;
+  }
+
+  .bars {
+    flex: none;
+    height: 70px;
+  }
+
+  #stages {
+    overflow: visible;
+  }
+}

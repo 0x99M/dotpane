@@ -1,0 +1,21 @@
+{
+  "order": 1920,
+  "plan": "pro",
+  "summary": "Next departures from an MBTA stop, by route and destination, in minutes.",
+  "tags": ["transit", "boston", "mbta", "travel", "commute"],
+  "refresh": "Every 2 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 2 minutes the pane asks the MBTA V3 API for live predictions at your stop, with your free key as a placeholder."
+    },
+    {
+      "head": "Group.",
+      "text": "Departures are grouped by route and destination, each row showing the next three in minutes, in the route's own colour."
+    },
+    {
+      "head": "Count.",
+      "text": "Between calls the minutes count down in the pane itself, and trains that have left drop off the list."
+    }
+  ]
+}

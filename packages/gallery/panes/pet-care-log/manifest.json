@@ -1,0 +1,16 @@
+{
+  "name": "Pet care",
+  "description": "Feeds and walks for your pet with one tap each, today's log with times so nobody feeds twice, and the next vet, flea or worming dates. Kept in pane storage.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "pet": { "type": "string", "label": "Pet's name", "default": "Biscuit" },
+    "meals": {
+      "type": "number",
+      "label": "Meals a day",
+      "default": 2,
+      "min": 1,
+      "max": 6
+    }
+  },
+  "network": []
+}

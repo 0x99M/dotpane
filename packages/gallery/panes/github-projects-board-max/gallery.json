@@ -1,0 +1,22 @@
+{
+  "order": 1515,
+  "plan": "max",
+  "extends": "github-projects-board",
+  "summary": "Work a GitHub project board: move items between columns and filter by assignee or type.",
+  "tags": ["github", "projects", "kanban", "devops", "productivity", "board"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 5 minutes one GraphQL call reads who you are, the project's Status options and up to 100 items, with your token."
+    },
+    {
+      "head": "Filter.",
+      "text": "Show everyone's items, only yours, the unassigned ones or one person's, and narrow to issues, pull requests or drafts. Each column shows its share."
+    },
+    {
+      "head": "Move.",
+      "text": "Each card has a menu of columns. Pick one and the pane calls updateProjectV2ItemFieldValue, then moves the card at once."
+    }
+  ]
+}

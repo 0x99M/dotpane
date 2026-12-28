@@ -1,0 +1,35 @@
+{
+  "name": "Envelope book",
+  "description": "Envelope budgeting month after month: income, fills, spending and moves between envelopes, with leftovers rolled into the next month, a 12-month chart per envelope, savings goals with the amount needed each month, and a CSV export. Kept in pane storage; no network.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "currency": {
+      "type": "string",
+      "label": "Currency (ISO code, such as USD)",
+      "default": "USD"
+    },
+    "envelopes": {
+      "type": "string[]",
+      "label": "Envelopes as Name=monthly plan, such as Groceries=400",
+      "default": [
+        "Rent=1200",
+        "Groceries=400",
+        "Transport=120",
+        "Eating out=150",
+        "Fun=100",
+        "Holiday=150",
+        "Savings=300"
+      ]
+    },
+    "rollover": {
+      "type": "select",
+      "label": "At the end of a month",
+      "options": [
+        "Carry leftovers; overspending comes out of Ready to fill",
+        "Carry leftovers and overspending",
+        "Empty the envelopes back into Ready to fill"
+      ],
+      "default": "Carry leftovers; overspending comes out of Ready to fill"
+    }
+  }
+}

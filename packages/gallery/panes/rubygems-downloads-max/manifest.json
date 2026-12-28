@@ -1,0 +1,14 @@
+{
+  "name": "Gem versions",
+  "description": "Up to five Ruby gems side by side (total downloads, latest version, its downloads), and for the gem you pick its release history: downloads per version on a chart, releases per year and the latest releases. From the RubyGems.org API, no key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "gems": {
+      "type": "string[]",
+      "label": "Gems to compare (up to 5)",
+      "default": ["rails", "rack", "puma"]
+    },
+    "prereleases": { "type": "boolean", "label": "Show prereleases", "default": false }
+  },
+  "network": ["rubygems.org"]
+}

@@ -1,0 +1,26 @@
+{
+  "order": 1911,
+  "plan": "max",
+  "extends": "natural-events",
+  "summary": "Open and recently closed natural events on a world map, with category counts and full details.",
+  "tags": ["nasa", "science", "world", "wildfires", "storms", "maps"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane makes two calls to NASA's EONET: events still open and seen in the past 60 days (you can change the window), and events closed in the past 30 days. No key is needed."
+    },
+    {
+      "head": "Filter.",
+      "text": "Tabs switch between open and closed events. Chips filter by category and show how many events each one has. Your choice is kept in the pane's storage."
+    },
+    {
+      "head": "Map.",
+      "text": "Every event is a dot on a world map, lime when it was seen in the past day. Areas such as floods are placed at their centre."
+    },
+    {
+      "head": "Detail.",
+      "text": "Pick an event to see its coordinates, first and last sighting, how its size changed over time, when it closed, and the sources that reported it."
+    }
+  ]
+}

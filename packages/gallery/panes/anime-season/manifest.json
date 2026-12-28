@@ -1,0 +1,9 @@
+{
+  "name": "Anime this season",
+  "description": "The anime series airing on Japanese TV this week, from TVmaze: each show's next episode in your time, its channel, and a mark for new shows of the season. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "onlyNew": { "type": "boolean", "label": "Only shows new this season", "default": false }
+  },
+  "network": ["api.tvmaze.com"]
+}

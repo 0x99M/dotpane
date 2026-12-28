@@ -1,0 +1,14 @@
+{
+  "name": "Four in a row",
+  "description": "Drop discs into a 7 by 6 board and line up four before the computer does. Your wins, losses and draws are kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "first": {
+      "type": "select",
+      "label": "Who starts the first game",
+      "options": ["You", "Computer"],
+      "default": "You"
+    }
+  },
+  "network": []
+}

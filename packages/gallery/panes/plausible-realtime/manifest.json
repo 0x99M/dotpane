@@ -1,0 +1,16 @@
+{
+  "name": "Plausible realtime",
+  "description": "How many people are on your site right now, from Plausible, with today's visitors and pageviews.",
+  "size": { "default": [3, 3], "min": [3, 3] },
+  "props": {
+    "site": { "type": "string", "label": "Site (as in Plausible)", "default": "example.com" }
+  },
+  "secrets": {
+    "PLAUSIBLE_KEY": {
+      "label": "Plausible Stats API key",
+      "hosts": ["plausible.io"],
+      "required": true
+    }
+  },
+  "network": ["plausible.io"]
+}

@@ -1,0 +1,22 @@
+{
+  "order": 4519,
+  "plan": "max",
+  "extends": "sydney-departures",
+  "summary": "Sydney trips from A to B with each leg on a timeline, live departures at A and current alerts.",
+  "tags": ["transit", "sydney", "nsw", "australia", "travel", "commute", "trip-planner"],
+  "refresh": "Every 3 minutes",
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Every 10 minutes the pane asks the Transport for NSW trip planner for the next six trips from A to B, with your free key added by the server."
+    },
+    {
+      "head": "Compare.",
+      "text": "Each trip shows its times, changes and every leg (train, metro, bus, ferry or walk) on a timeline, with live delays."
+    },
+    {
+      "head": "Live.",
+      "text": "Every 3 minutes the Departures tab refreshes the board at A, and every 30 minutes the Alerts tab reads the current alerts for both stops."
+    }
+  ]
+}

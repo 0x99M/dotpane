@@ -1,0 +1,68 @@
+<div class="pane">
+  <header>
+    <strong>Space weather</strong>
+    <span id="updated"></span>
+  </header>
+  <div class="body">
+    <main>
+      <div class="tiles">
+        <div class="tile">
+          <span class="label">Kp now</span>
+          <span class="big"
+            ><strong id="kp">–</strong> <span id="scale" class="chip">G0</span></span
+          >
+          <span id="level" class="muted"></span>
+        </div>
+        <div class="tile">
+          <span class="label">Solar wind</span>
+          <span class="big"><strong id="speed">–</strong> <small>km/s</small></span>
+          <svg
+            id="spark"
+            class="spark"
+            viewBox="0 0 100 24"
+            preserveAspectRatio="none"
+            role="img"
+            aria-label="Solar wind speed trend"
+          ></svg>
+        </div>
+        <div class="tile">
+          <span class="label">Magnetic field</span>
+          <span class="big"><strong id="bz">–</strong> <small>nT Bz</small></span>
+          <span id="bt" class="muted"></span>
+        </div>
+      </div>
+      <figure class="chart">
+        <figcaption>
+          <span>Kp, every 3 hours (UTC)</span>
+          <span class="legend"
+            ><i class="k-obs"></i>measured <i class="k-pred"></i>predicted
+            <i class="k-storm"></i>storm</span
+          >
+        </figcaption>
+        <svg id="chart" role="img" aria-label="Kp index chart"></svg>
+      </figure>
+      <div class="lower">
+        <table class="scales" aria-label="NOAA scales">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Radio</th>
+              <th>Radiation</th>
+              <th>Storms</th>
+            </tr>
+          </thead>
+          <tbody id="scales"></tbody>
+        </table>
+        <p class="aurora">
+          <span id="where" class="label">Aurora</span><strong id="chance"></strong>
+        </p>
+      </div>
+    </main>
+    <aside>
+      <h2>Alerts and watches</h2>
+      <ol id="alerts"></ol>
+      <p id="noalerts" class="muted" hidden>No alerts right now.</p>
+    </aside>
+  </div>
+  <p id="status" class="status" hidden></p>
+</div>

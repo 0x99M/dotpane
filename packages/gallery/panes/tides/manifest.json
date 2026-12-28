@@ -1,0 +1,19 @@
+{
+  "name": "Tides",
+  "description": "The next high and low tides at a US tide station from NOAA's Tides and Currents predictions, whether the water is rising or falling, and the tides after that.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "station": {
+      "type": "string",
+      "label": "NOAA tide station ID (find it on tidesandcurrents.noaa.gov)",
+      "default": "9414290"
+    },
+    "units": {
+      "type": "select",
+      "label": "Heights in",
+      "options": ["feet", "metres"],
+      "default": "feet"
+    }
+  },
+  "network": ["api.tidesandcurrents.noaa.gov"]
+}

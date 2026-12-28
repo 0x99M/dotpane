@@ -1,0 +1,21 @@
+{
+  "order": 1214,
+  "plan": "pro",
+  "summary": "Progress bars for the open milestones of a GitHub repository, with their due dates.",
+  "tags": ["github", "project-management", "progress"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane asks GitHub for the open milestones of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Measure.",
+      "text": "Each bar is the share of the milestone's issues and pull requests that are closed."
+    },
+    {
+      "head": "Due.",
+      "text": "The soonest due milestone comes first; the pane says how many days are left, or how many days late it is. Milestones without a due date are hidden unless you turn that off."
+    }
+  ]
+}

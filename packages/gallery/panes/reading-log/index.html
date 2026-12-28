@@ -1,0 +1,25 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private>Book</span>
+    <span id="pct"></span>
+  </header>
+  <div
+    id="bar"
+    class="bar"
+    role="progressbar"
+    aria-label="Progress"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+  >
+    <span id="fill"></span>
+  </div>
+  <p id="where" class="where"></p>
+  <p class="today"><strong id="today">0</strong> <span id="today-label">pages today</span></p>
+  <form id="form" class="add">
+    <label for="page">I'm on page</label>
+    <input id="page" type="number" min="0" inputmode="numeric" />
+    <button type="submit">Save</button>
+    <button id="ten" type="button">+10</button>
+  </form>
+</div>

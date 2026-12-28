@@ -1,0 +1,2 @@
+ALTER TABLE "panes" ADD CONSTRAINT "panes_write_hosts" CHECK (jsonb_typeof("panes"."write_hosts") = 'array' AND jsonb_array_length("panes"."write_hosts") <= 20);--> statement-breakpoint
+ALTER TABLE "secrets" ADD CONSTRAINT "secrets_placement" CHECK ("secrets"."placement" IN ('header', 'anywhere'));

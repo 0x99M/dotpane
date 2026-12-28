@@ -1,0 +1,21 @@
+{
+  "order": 1904,
+  "plan": "pro",
+  "summary": "Active National Weather Service alerts for a US state, the most severe first.",
+  "tags": ["weather", "alerts", "nws", "usa", "science"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks the public National Weather Service API for the alerts in effect in the state from its settings. No key is needed."
+    },
+    {
+      "head": "Sort.",
+      "text": "Extreme and severe alerts come first, then moderate and minor ones; within a level, the one ending soonest is on top."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the alert type, a severity mark, the counties or zones it covers and when it ends."
+    }
+  ]
+}

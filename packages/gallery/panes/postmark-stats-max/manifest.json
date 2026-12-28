@@ -1,0 +1,21 @@
+{
+  "name": "Postmark streams",
+  "description": "Postmark in depth for 30 days: each message stream's sends, bounce and spam rates, a daily chart of sends and bounces, and the latest bounces, which you can reactivate.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Streams", "Daily", "Bounces"],
+      "default": "Streams"
+    }
+  },
+  "secrets": {
+    "POSTMARK_TOKEN": {
+      "label": "Postmark server API token",
+      "hosts": ["api.postmarkapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api.postmarkapp.com"]
+}

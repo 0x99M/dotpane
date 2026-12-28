@@ -1,0 +1,10 @@
+{
+  "name": "Flashcards",
+  "description": "One deck of flashcards: flip a card, say whether you knew it, and the ones you missed come back until you know them all. Add or delete cards; the deck is kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "shuffle": { "type": "boolean", "label": "Shuffle the cards each round", "default": true },
+    "backFirst": { "type": "boolean", "label": "Show the back first", "default": false }
+  },
+  "network": []
+}

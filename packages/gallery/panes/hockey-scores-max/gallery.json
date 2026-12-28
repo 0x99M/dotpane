@@ -1,0 +1,27 @@
+{
+  "order": 4615,
+  "plan": "max",
+  "extends": "hockey-scores",
+  "summary": "A hockey league day by day, with period scores, standings by division and your team pinned.",
+  "note": "API-Sports’ free plan allows 100 calls a day for each sport and may not cover the current season.",
+  "tags": ["sports", "hockey", "nhl", "scores", "standings", "api-sports"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Games.",
+      "text": "Every 30 minutes the pane asks API-Sports for the day's games with your key as a placeholder. Step back or forward a day to see results and what is coming; each day is one call."
+    },
+    {
+      "head": "Periods.",
+      "text": "Every game shows the score of each period, overtime and shootout, with live games marked by their period."
+    },
+    {
+      "head": "Standings.",
+      "text": "Every 6 hours the standings are asked for once: pick a division or conference to see games played, wins, losses, overtime losses, goals, points and the last five results."
+    },
+    {
+      "head": "Budget.",
+      "text": "Left open all day the pane makes about 52 calls, inside API-Sports' free 100 a day."
+    }
+  ]
+}

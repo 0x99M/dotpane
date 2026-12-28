@@ -1,0 +1,22 @@
+{
+  "order": 3013,
+  "plan": "max",
+  "extends": "github-discussions",
+  "summary": "GitHub discussions in Latest and Unanswered tabs, with category filters and answer rates.",
+  "tags": ["github", "community", "discussions", "support"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask once.",
+      "text": "Every 15 minutes one GitHub GraphQL call reads the 30 latest discussions, the 30 newest open unanswered questions and the repository's categories, with your token as a placeholder."
+    },
+    {
+      "head": "Answer.",
+      "text": "The Unanswered tab lists open questions in Q&A categories, the longest waiting first, so nobody is left without a reply. The header counts them all."
+    },
+    {
+      "head": "Read.",
+      "text": "Category chips narrow either tab. Each row shows comments, upvotes and age, and the summary gives the answer rate of the latest questions."
+    }
+  ]
+}

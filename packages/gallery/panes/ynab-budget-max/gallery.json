@@ -1,0 +1,26 @@
+{
+  "order": 2117,
+  "plan": "max",
+  "extends": "ynab-budget",
+  "summary": "YNAB categories with overspending alerts, accounts and net worth, and a form to add a transaction.",
+  "tags": ["ynab", "budget", "personal-finance", "money", "accounts", "chart"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks YNAB for the current month and your accounts; the monthly totals hourly and the currency format once a day. About 13 of YNAB's 200 calls an hour."
+    },
+    {
+      "head": "Flag.",
+      "text": "Overspent categories and goals that still need money are listed at the top of the Budget tab, which can show all, only overspent or only underfunded categories."
+    },
+    {
+      "head": "Accounts.",
+      "text": "Open accounts are split into budget and tracking accounts with their balances, and add up to your net worth."
+    },
+    {
+      "head": "Add.",
+      "text": "The Add tab sends a new transaction to YNAB (account, category, payee, amount, memo, date), then reloads the month so the category updates."
+    }
+  ]
+}

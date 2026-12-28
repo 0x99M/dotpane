@@ -1,0 +1,21 @@
+{
+  "name": "Resend activity",
+  "description": "Your last 100 Resend emails with filters by status and a search, how many were delivered, opened or bounced, a chart of sends per day, and your sending domains with a button to re-check verification.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "View to open with",
+      "options": ["Emails", "Chart", "Domains"],
+      "default": "Emails"
+    }
+  },
+  "secrets": {
+    "RESEND_KEY": {
+      "label": "Resend API key (full access)",
+      "hosts": ["api.resend.com"],
+      "required": true
+    }
+  },
+  "network": ["api.resend.com"]
+}

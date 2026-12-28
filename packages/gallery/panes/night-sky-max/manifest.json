@@ -1,0 +1,30 @@
+{
+  "name": "Sky chart",
+  "description": "A live chart of your whole sky with the bright stars, three constellations, the ecliptic, the Moon and all seven planets, a time slider for the next 24 hours, and a table of rise, highest and set times. Worked out in the browser, no API.",
+  "size": { "default": [7, 6], "min": [4, 5] },
+  "props": {
+    "place": { "type": "string", "label": "Place name", "default": "London" },
+    "latitude": {
+      "type": "number",
+      "label": "Latitude (north positive)",
+      "default": 51.5074,
+      "min": -90,
+      "max": 90
+    },
+    "longitude": {
+      "type": "number",
+      "label": "Longitude (east positive)",
+      "default": -0.1278,
+      "min": -180,
+      "max": 180
+    },
+    "timeZone": {
+      "type": "string",
+      "label": "Time zone of the place, such as Europe/London (empty for yours)",
+      "default": "Europe/London"
+    },
+    "hour12": { "type": "boolean", "label": "12-hour clock (am/pm)", "default": false },
+    "outer": { "type": "boolean", "label": "Show Uranus and Neptune", "default": true }
+  },
+  "network": []
+}

@@ -1,0 +1,22 @@
+{
+  "order": 3415,
+  "plan": "max",
+  "extends": "ngrok-endpoints",
+  "summary": "Your ngrok agents, endpoints and reserved domains in three tabs, with Restart and Stop per agent.",
+  "tags": ["ngrok", "tunnels", "networking", "domains", "devops", "cloud"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane reads your online agents and endpoints from the ngrok API. Reserved domains are read once an hour."
+    },
+    {
+      "head": "Show.",
+      "text": "Agents show OS, IP, version, region, uptime and the endpoints they serve. Domains show whether an endpoint is using them, their CNAME target and when the certificate renews."
+    },
+    {
+      "head": "Act.",
+      "text": "Restart or stop an agent from the pane. Each button asks for a second click first."
+    }
+  ]
+}

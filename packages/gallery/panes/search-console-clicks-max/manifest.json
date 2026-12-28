@@ -1,0 +1,26 @@
+{
+  "name": "Search Console explorer",
+  "description": "A site's Google Search numbers against the period before, and a table of its queries, pages, countries or devices with clicks, impressions, click rate and position.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "site": {
+      "type": "string",
+      "label": "Property (https://www.example.com/ or sc-domain:example.com)",
+      "default": ""
+    },
+    "days": {
+      "type": "select",
+      "label": "Days",
+      "options": ["7", "28", "90"],
+      "default": "28"
+    }
+  },
+  "secrets": {
+    "GSC_KEY": {
+      "label": "Google Search Console service account key file (the JSON from Google Cloud)",
+      "hosts": ["www.googleapis.com"],
+      "required": true
+    }
+  },
+  "network": ["www.googleapis.com"]
+}

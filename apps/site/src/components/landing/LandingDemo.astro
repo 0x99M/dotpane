@@ -1,0 +1,1713 @@
+---
+// The animated canvas under the hero (docs/design/site/LandingDemo.dc.html). The server sends
+// the canvas in its starting state, so its text is in the HTML (SITE-01). The script below
+// plays the scripted pointer once the demo is in view, hands control to the visitor on any
+// click, and under reduced motion shows the finished canvas without autoplay (SITE-10).
+// Pointer targets are measured from the rendered elements, never hard-coded.
+
+const RANGES = [
+  {
+    label: '24h',
+    total: '1,284',
+    delta: '+4%',
+    ms: 142,
+    line: 'M0 78 L36 70 L73 84 L109 60 L145 66 L182 48 L218 58 L255 40 L291 52 L327 34 L364 44 L400 26',
+  },
+  {
+    label: '7d',
+    total: '42,180',
+    delta: '+12%',
+    ms: 184,
+    line: 'M0 104 L36 98 L73 96 L109 86 L145 82 L182 70 L218 66 L255 52 L291 44 L327 36 L364 22 L400 14',
+  },
+  {
+    label: '30d',
+    total: '168,420',
+    delta: '+31%',
+    ms: 231,
+    line: 'M0 96 L36 100 L73 84 L109 88 L145 70 L182 76 L218 56 L255 60 L291 40 L327 46 L364 26 L400 18',
+  },
+];
+const first = RANGES[0]!;
+const TASKS = [
+  { text: 'Rotate the Stripe key', done: true },
+  { text: 'Review PR #412', done: true },
+  { text: 'Write the launch post', done: false },
+  { text: 'Plan next week', done: false },
+];
+const HOURS = [
+  ['Now', '21°'],
+  ['14', '22°'],
+  ['16', '22°'],
+  ['18', '20°'],
+];
+const TICKS = Array.from({ length: 30 }, (_, i) => i === 17);
+const LIBRARY = [
+  { name: 'API calls', sub: 'Calls your API', tile: 'var(--lime)', pane: 'chart' },
+  { name: 'Focus timer', sub: 'Runs in the browser', tile: 'var(--violet)', pane: 'timer' },
+];
+const CHAPTERS = ['Add', 'Arrange', 'Use'];
+---
+
+<div class="demo" data-demo data-demo-state="idle" data-ranges={JSON.stringify(RANGES)}>
+  <div class="dd" role="group" aria-label="A demo of a Dotpane canvas. A pointer adds two panes, arranges them and uses them.">
+    <div class="dd-in" data-edit="false">
+      <div class="dd-grid" aria-hidden="true"></div>
+      <span class="dd-unit" aria-hidden="true"></span>
+      <div class="dd-p dd-ghost" aria-hidden="true" data-pos="c-small"></div>
+
+      <div class="dd-brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="dd-logo"
+          ><circle cx="6" cy="6" r="2.2"></circle><circle cx="18" cy="6" r="2.2"></circle><circle cx="6" cy="18" r="2.2"
+          ></circle><rect x="12.5" y="12.5" width="9" height="9" rx="2.8"></rect></svg
+        >
+        <span class="dd-home">Home</span>
+        <span class="dd-xl dd-badge" data-badge hidden>Editing</span>
+      </div>
+      <button type="button" class="dd-btn dd-add" data-add aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add pane
+      </button>
+      <button type="button" class="dd-btn dd-edit" data-edit-btn aria-pressed="false">Edit</button>
+
+      <div class="dd-p" data-pos="weather">
+        <div class="dd-c w-card">
+          <div class="dd-lab">Weather · Lisbon</div>
+          <div class="w-row">
+            <span class="w-deg">21°</span>
+            <svg viewBox="0 0 48 48" aria-hidden="true" class="w-sun"
+              ><circle cx="24" cy="24" r="9"></circle><path
+                d="M24 4v5M24 39v5M4 24h5M39 24h5M9.9 9.9l3.5 3.5M34.6 34.6l3.5 3.5M9.9 38.1l3.5-3.5M34.6 13.4l3.5-3.5"
+              ></path></svg
+            >
+          </div>
+          <div class="w-sub">Sunny · feels like 22°</div>
+          <div class="dd-xl w-hours">
+            {
+              HOURS.map(([h, t]) => (
+                <div>
+                  <div class="w-h">{h}</div>
+                  <div class="w-t">{t}</div>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="dd-p" data-pos="tasks">
+        <div class="dd-c t-card">
+          <div class="dd-lab t-head">Today</div>
+          {
+            TASKS.map((t) => (
+              <button type="button" role="checkbox" aria-checked={t.done ? 'true' : 'false'} class="t-row" data-task>
+                <span aria-hidden="true" class="t-box" />
+                <span class="t-text">{t.text}</span>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="dd-p" data-pos="music">
+        <div class="dd-c m-card">
+          <div class="m-top">
+            <svg viewBox="0 0 56 56" aria-hidden="true" class="m-disc"
+              ><circle cx="28" cy="28" r="20"></circle><circle cx="28" cy="28" r="12"></circle></svg
+            >
+            <div class="m-meta">
+              <div class="m-title">Lo-fi focus</div>
+              <div class="m-sub">Playlist · 42 tracks</div>
+            </div>
+            <div aria-hidden="true" class="m-eq"><span></span><span></span><span></span></div>
+          </div>
+          <div class="m-bottom">
+            <div class="m-bar"><div></div></div>
+            <div class="m-times"><span>1:12</span><span>3:40</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dd-p" data-pos="quote">
+        <div class="dd-c q-card">Keep it logically awesome.</div>
+      </div>
+
+      <div class="dd-p" data-pos="uptime">
+        <div class="dd-c u-card">
+          <div class="dd-lab">Uptime, 30 days</div>
+          <div class="u-num">99.98%</div>
+          <div aria-hidden="true" class="u-ticks">
+            {TICKS.map((down) => <span class:list={{ down }} />)}
+          </div>
+        </div>
+      </div>
+
+      <div class="dd-p" data-pos="c-small" data-drag="false" data-chart hidden>
+        <div class="dd-c c-card">
+          <div class="dd-lab c-lab">API calls</div>
+          <div class="dd-range" role="group" aria-label="Range">
+            {
+              RANGES.map((r, i) => (
+                <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-range={i}>
+                  {r.label}
+                </button>
+              ))
+            }
+          </div>
+          <div class="c-nums">
+            <span class="dd-num" data-total>{first.total}</span>
+            <span class="dd-xl c-delta" data-delta>{first.delta}</span>
+          </div>
+          <div class="c-plot">
+            <svg viewBox="0 0 400 120" preserveAspectRatio="none" role="img" aria-label="A line chart of API calls for the chosen range"
+              ><path class="c-area" data-area d={`${first.line} L400 120 L0 120 Z`}></path><path
+                class="c-line"
+                data-line
+                d={first.line}></path></svg
+            >
+          </div>
+          <div class="c-call" data-call>GET /calls?range={first.label} · 200 · {first.ms} ms</div>
+        </div>
+        <button type="button" class="dd-h" aria-label="Resize the API calls pane" data-resize></button>
+      </div>
+
+      <div class="dd-p" data-pos="t-land" data-drag="false" data-timer hidden>
+        <div class="dd-c">
+          <div class="dd-lab c-lab">Focus</div>
+          <div class="dd-ringzone">
+            <div class="r-wrap">
+              <svg viewBox="0 0 124 124" aria-hidden="true" class="r-svg"
+                ><circle cx="62" cy="62" r="54" class="r-bg"></circle><circle cx="62" cy="62" r="54" class="r-fg" data-ring
+                ></circle></svg
+              >
+              <div class="dd-time" data-clock>25:00</div>
+            </div>
+          </div>
+          <button type="button" class="dd-start" aria-pressed="false" data-start>Start</button>
+        </div>
+      </div>
+
+      <div class="dd-menu" role="group" aria-label="Your panes" data-menu hidden>
+        {
+          LIBRARY.map((m) => (
+            <button type="button" data-pick={m.pane}>
+              <span aria-hidden="true" class="mi-tile" style={`background: ${m.tile}`} />
+              <span class="mi-text">
+                <span class="mi-name">{m.name}</span>
+                <span class="mi-sub">{m.sub}</span>
+              </span>
+              <span class="mi-cta" data-cta>
+                Add
+              </span>
+            </button>
+          ))
+        }
+      </div>
+
+      <div class="dd-cur" aria-hidden="true" data-down="false">
+        <span class="dd-ring"></span>
+        <svg class="dd-arrow" viewBox="0 0 24 24"><path d="M4 2L4 19L8.6 14.8L11.6 21.5L14.2 20.3L11.3 13.8L17.5 13.6Z"></path></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="dd-bar" data-bar hidden>
+    <div role="group" aria-label="Demo chapters" class="dd-chips">
+      {
+        CHAPTERS.map((label, i) => (
+          <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-chapter={i}>
+            <span aria-hidden="true" class="chip-n">
+              {i + 1}
+            </span>
+            {label}
+          </button>
+        ))
+      }
+    </div>
+    <p class="dd-caption" data-caption>This is a canvas. Watch, or click anything to take over.</p>
+    <button type="button" class="dd-toggle" data-toggle>Pause</button>
+  </div>
+</div>
+
+<style>
+  @keyframes dd-pop {
+    from {
+      opacity: 0;
+      transform: scale(0.86);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes dd-menu {
+    from {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes dd-click-a {
+    from {
+      opacity: 0.9;
+      transform: scale(0.3);
+    }
+    to {
+      opacity: 0;
+      transform: scale(1.5);
+    }
+  }
+  @keyframes dd-click-b {
+    from {
+      opacity: 0.9;
+      transform: scale(0.3);
+    }
+    to {
+      opacity: 0;
+      transform: scale(1.5);
+    }
+  }
+  @keyframes dd-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes dd-eq {
+    0%,
+    100% {
+      transform: scaleY(0.25);
+    }
+    50% {
+      transform: scaleY(1);
+    }
+  }
+
+  .demo {
+    padding: 10px;
+    border-radius: 36px;
+    background: rgb(var(--card-rgb) / 0.55);
+    box-shadow:
+      0 2px 6px rgb(var(--shadow-rgb) / 0.04),
+      0 40px 100px rgb(var(--shadow-rgb) / 0.14);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .demo [hidden] {
+    display: none !important;
+  }
+  /* Zero specificity, so every class and state rule below wins over it. */
+  :global(:where([data-demo] button)) {
+    font: inherit;
+    color: inherit;
+  }
+
+  .dd {
+    container-type: inline-size;
+    container-name: dd;
+    border-radius: 28px;
+    background: var(--page);
+    overflow: hidden;
+  }
+  .dd-in {
+    position: relative;
+    aspect-ratio: 2 / 1;
+    --u: calc(100cqi / 1160);
+    --dot: var(--dot-2);
+    font-size: calc(var(--u) * 13.5);
+    line-height: 1.35;
+  }
+  .dd-in[data-edit='true'] {
+    --dot: var(--dot-3);
+  }
+  .dd-unit {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: calc(var(--u) * 100);
+    height: 0;
+    visibility: hidden;
+  }
+  .dd-grid {
+    position: absolute;
+    left: 1%;
+    top: 10%;
+    width: 98%;
+    height: 88%;
+    background-size: calc(100% / 12) calc(100% / 6);
+    background-image:
+      radial-gradient(circle at 0 0, var(--dot) calc(var(--u) * 1.7), transparent calc(var(--u) * 2.4)),
+      radial-gradient(circle at 100% 0, var(--dot) calc(var(--u) * 1.7), transparent calc(var(--u) * 2.4)),
+      radial-gradient(circle at 0 100%, var(--dot) calc(var(--u) * 1.7), transparent calc(var(--u) * 2.4)),
+      radial-gradient(circle at 100% 100%, var(--dot) calc(var(--u) * 1.7), transparent calc(var(--u) * 2.4));
+  }
+
+  .dd-p {
+    position: absolute;
+    box-sizing: border-box;
+    padding: calc(var(--u) * 5);
+    transition:
+      left 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+      top 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+      width 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+      height 0.9s cubic-bezier(0.5, 0, 0.2, 1);
+  }
+  .dd-p[data-drag='true'] {
+    z-index: 5;
+  }
+  .dd-ghost {
+    visibility: hidden;
+    pointer-events: none;
+    transition: none;
+  }
+  .dd-c {
+    position: relative;
+    height: 100%;
+    box-sizing: border-box;
+    border-radius: calc(var(--u) * 20);
+    background: var(--card);
+    box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 24) rgb(var(--shadow-rgb) / 0.07);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  [data-chart] > .dd-c,
+  [data-timer] > .dd-c {
+    animation: dd-pop 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  }
+  .dd-in[data-edit='true'] .dd-c {
+    outline: calc(var(--u) * 2.5) dotted var(--ink);
+    outline-offset: calc(var(--u) * 1.5);
+  }
+  .dd-p[data-drag='true'] .dd-c {
+    box-shadow: 0 calc(var(--u) * 22) calc(var(--u) * 50) rgb(var(--shadow-rgb) / 0.24);
+  }
+  .dd-in[data-edit='true'] .dd-p::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: calc(var(--u) * 15);
+    height: calc(var(--u) * 15);
+    border-right: calc(var(--u) * 3.5) solid var(--ink);
+    border-bottom: calc(var(--u) * 3.5) solid var(--ink);
+    border-bottom-right-radius: calc(var(--u) * 14);
+    pointer-events: none;
+  }
+  .dd-h {
+    display: none;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: calc(var(--u) * 34);
+    height: calc(var(--u) * 34);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: nwse-resize;
+  }
+  .dd-in[data-edit='true'] .dd-h {
+    display: block;
+  }
+  .dd-lab {
+    font-size: calc(var(--u) * 12.5);
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .dd-brand {
+    position: absolute;
+    left: 2%;
+    top: 0;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 9);
+  }
+  .dd-logo {
+    width: calc(var(--u) * 22);
+    height: calc(var(--u) * 22);
+    fill: var(--ink);
+  }
+  .dd-home {
+    font-size: calc(var(--u) * 16);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .dd-badge {
+    padding: calc(var(--u) * 3) calc(var(--u) * 10);
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-size: calc(var(--u) * 11.5);
+    font-weight: 700;
+  }
+  .dd-btn {
+    position: absolute;
+    top: 1.8%;
+    height: 6.4%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--u) * 6);
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    font-size: calc(var(--u) * 13.5);
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgb(var(--shadow-rgb) / 0.08);
+  }
+  .dd-add {
+    left: 77.5%;
+    width: 12%;
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .dd-add svg {
+    width: calc(var(--u) * 14);
+    height: calc(var(--u) * 14);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+  .dd-edit {
+    left: 90.5%;
+    width: 8%;
+    background: var(--card);
+  }
+  .dd-edit[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+
+  .w-card {
+    display: flex;
+    flex-direction: column;
+    padding: calc(var(--u) * 13) calc(var(--u) * 16) calc(var(--u) * 12);
+  }
+  .w-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 6);
+  }
+  .w-deg {
+    font-size: calc(var(--u) * 46);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.1;
+  }
+  .w-sun {
+    flex: none;
+    width: calc(var(--u) * 44);
+    height: calc(var(--u) * 44);
+    fill: var(--lime);
+    stroke: var(--ink);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    animation: dd-spin 40s linear infinite;
+  }
+  .w-sun path {
+    fill: none;
+  }
+  .w-sub {
+    font-size: calc(var(--u) * 12.5);
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .w-hours {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: calc(var(--u) * 12);
+    text-align: center;
+  }
+  .w-h {
+    color: var(--muted);
+  }
+  .w-t {
+    font-size: calc(var(--u) * 14);
+    font-weight: 700;
+  }
+
+  .t-card {
+    display: grid;
+    /* The heading row gives up space so each task stays a 24px target at 390px (WCAG 2.5.8). */
+    grid-template-rows: minmax(0, 0.6fr) repeat(4, minmax(24px, 1fr));
+    padding: calc(var(--u) * 4) calc(var(--u) * 8);
+  }
+  .t-head {
+    display: flex;
+    align-items: center;
+    padding: 0 calc(var(--u) * 8);
+  }
+  .t-row {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 9);
+    min-width: 0;
+    padding: 0 calc(var(--u) * 8);
+    border: 0;
+    border-radius: calc(var(--u) * 10);
+    background: transparent;
+    font-size: calc(var(--u) * 13);
+    text-align: left;
+    cursor: pointer;
+  }
+  .t-box {
+    flex: none;
+    width: calc(var(--u) * 16);
+    height: calc(var(--u) * 16);
+    box-sizing: border-box;
+    border: calc(var(--u) * 2) solid var(--ink);
+    border-radius: calc(var(--u) * 5);
+  }
+  .t-text {
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .t-row[aria-checked='true'] {
+    color: var(--muted);
+  }
+  .t-row[aria-checked='true'] .t-box {
+    background: var(--ink-bg);
+  }
+  .t-row[aria-checked='true'] .t-text {
+    text-decoration: line-through;
+  }
+
+  .m-card {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 8);
+    padding: calc(var(--u) * 14);
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .m-top {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 10);
+    min-width: 0;
+  }
+  .m-disc {
+    flex: none;
+    width: calc(var(--u) * 44);
+    height: calc(var(--u) * 44);
+    border-radius: calc(var(--u) * 12);
+    background: var(--lime);
+    color: var(--on-accent);
+    fill: none;
+    stroke: var(--on-accent);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 6;
+    animation: dd-spin 14s linear infinite;
+  }
+  .m-meta {
+    flex: 1;
+    min-width: 0;
+  }
+  .m-title {
+    font-size: calc(var(--u) * 14);
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .m-sub {
+    font-size: calc(var(--u) * 11.5);
+    color: var(--on-dark-2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .m-eq {
+    flex: none;
+    display: flex;
+    align-items: flex-end;
+    gap: calc(var(--u) * 3);
+    height: calc(var(--u) * 22);
+  }
+  .m-eq span {
+    width: calc(var(--u) * 4);
+    height: 100%;
+    border-radius: 2px;
+    background: var(--lime);
+    color: var(--on-accent);
+    transform-origin: bottom;
+    animation: dd-eq 0.9s ease-in-out infinite;
+  }
+  .m-eq span:nth-child(2) {
+    animation-duration: 1.2s;
+    animation-delay: -0.4s;
+  }
+  .m-eq span:nth-child(3) {
+    animation-duration: 0.7s;
+    animation-delay: -0.2s;
+  }
+  .m-bottom {
+    margin-top: auto;
+  }
+  .m-bar {
+    height: calc(var(--u) * 4);
+    border-radius: 999px;
+    background: var(--dark-3);
+    overflow: hidden;
+  }
+  .m-bar div {
+    width: 33%;
+    height: 100%;
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .m-times {
+    display: flex;
+    justify-content: space-between;
+    margin-top: calc(var(--u) * 5);
+    font-size: calc(var(--u) * 11);
+    color: var(--on-dark-2);
+  }
+
+  .q-card {
+    display: flex;
+    align-items: center;
+    padding: 0 calc(var(--u) * 18);
+    background: var(--lime);
+    --ink: var(--on-accent);
+    --body: var(--on-accent);
+    --secondary: var(--on-accent-3);
+    --muted: var(--on-accent-3);
+    --ink-rgb: 26 28 31;
+    color: var(--on-accent);
+    font-size: calc(var(--u) * 18);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .u-card {
+    display: flex;
+    flex-direction: column;
+    padding: calc(var(--u) * 13) calc(var(--u) * 18) calc(var(--u) * 14);
+  }
+  .u-num {
+    margin-top: auto;
+    font-size: calc(var(--u) * 30);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+  .u-ticks {
+    display: flex;
+    gap: calc(var(--u) * 3);
+    margin-top: calc(var(--u) * 8);
+  }
+  .u-ticks span {
+    flex: 1;
+    height: calc(var(--u) * 18);
+    border-radius: calc(var(--u) * 2);
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .u-ticks span.down {
+    background: var(--ink-bg);
+  }
+
+  .c-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .c-lab {
+    padding: calc(var(--u) * 13) calc(var(--u) * 18) 0;
+  }
+  .dd-range {
+    position: absolute;
+    right: 3%;
+    top: 4%;
+    width: 34%;
+    height: 13%;
+    display: flex;
+    gap: calc(var(--u) * 2);
+    box-sizing: border-box;
+    padding: calc(var(--u) * 3);
+    border-radius: 999px;
+    background: var(--wash);
+  }
+  .dd-range button {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-size: calc(var(--u) * 11.5);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .dd-range button[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .c-nums {
+    display: flex;
+    align-items: baseline;
+    gap: calc(var(--u) * 8);
+    padding: calc(var(--u) * 2) calc(var(--u) * 18) 0;
+  }
+  .dd-num {
+    font-size: calc(var(--u) * 30);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .c-delta {
+    padding: calc(var(--u) * 2) calc(var(--u) * 8);
+    border-radius: 999px;
+    background: var(--lime-tint);
+    color: var(--lime-text-2);
+    font-size: calc(var(--u) * 12);
+    font-weight: 700;
+  }
+  .c-plot {
+    flex: 1;
+    min-height: 0;
+    padding-top: calc(var(--u) * 6);
+  }
+  .c-plot svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .c-area {
+    fill: var(--lime);
+    fill-opacity: 0.55;
+  }
+  .c-line {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.25;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .c-call {
+    padding: calc(var(--u) * 5) calc(var(--u) * 18) calc(var(--u) * 10);
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: calc(var(--u) * 10.5);
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .dd-ringzone {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(var(--u) * 34);
+    bottom: 26%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .r-wrap {
+    position: relative;
+    height: 86%;
+    max-height: calc(var(--u) * 170);
+    aspect-ratio: 1;
+  }
+  .r-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+    fill: none;
+    stroke-width: 9;
+    stroke-linecap: round;
+  }
+  .r-bg {
+    stroke: var(--page);
+  }
+  .r-fg {
+    stroke: var(--ink);
+    stroke-dasharray: 339.3;
+    stroke-dashoffset: 0;
+  }
+  .dd-time {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: calc(var(--u) * 30);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .dd-start {
+    position: absolute;
+    left: 20%;
+    right: 20%;
+    bottom: 7%;
+    height: 15%;
+    border: 0;
+    border-radius: 999px;
+    background: var(--lime);
+    color: var(--on-accent);
+    font-size: calc(var(--u) * 14);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .dd-start[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+
+  .dd-menu {
+    position: absolute;
+    z-index: 7;
+    left: 70.5%;
+    top: 10.5%;
+    width: 28%;
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 4);
+    box-sizing: border-box;
+    padding: calc(var(--u) * 6);
+    border-radius: calc(var(--u) * 22);
+    background: var(--card);
+    box-shadow: 0 calc(var(--u) * 20) calc(var(--u) * 50) rgb(var(--shadow-rgb) / 0.2);
+    animation: dd-menu 0.25s ease-out both;
+  }
+  .dd-menu button {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 12);
+    padding: 0 calc(var(--u) * 12);
+    border: 0;
+    border-radius: calc(var(--u) * 16);
+    background: var(--wash);
+    text-align: left;
+    cursor: pointer;
+  }
+  .mi-tile {
+    flex: none;
+    width: calc(var(--u) * 36);
+    height: calc(var(--u) * 36);
+    border-radius: calc(var(--u) * 11);
+  }
+  .mi-text {
+    flex: 1;
+    min-width: 0;
+  }
+  .mi-name {
+    display: block;
+    font-size: calc(var(--u) * 14);
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mi-sub {
+    display: block;
+    font-size: calc(var(--u) * 11.5);
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mi-cta {
+    flex: none;
+    font-size: calc(var(--u) * 12);
+    font-weight: 700;
+  }
+
+  .dd-cur {
+    position: absolute;
+    z-index: 9;
+    left: 62%;
+    top: 48%;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition:
+      left 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+      top 0.9s cubic-bezier(0.5, 0, 0.2, 1),
+      opacity 0.3s;
+  }
+  .dd-cur.now {
+    transition: opacity 0.3s;
+  }
+  .dd-arrow {
+    position: absolute;
+    max-width: none;
+    left: calc(var(--u) * -4.6);
+    top: calc(var(--u) * -2.4);
+    width: calc(var(--u) * 28);
+    height: calc(var(--u) * 28);
+    fill: var(--ink);
+    stroke: var(--on-dark);
+    stroke-width: 1.6;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 calc(var(--u) * 3) calc(var(--u) * 5) rgb(var(--shadow-rgb) / 0.35));
+    transform-origin: 17% 8%;
+    transition: transform 0.15s;
+  }
+  .dd-cur[data-down='true'] .dd-arrow {
+    transform: scale(0.84);
+  }
+  .dd-ring {
+    position: absolute;
+    left: calc(var(--u) * -20);
+    top: calc(var(--u) * -20);
+    width: calc(var(--u) * 40);
+    height: calc(var(--u) * 40);
+    box-sizing: border-box;
+    border: calc(var(--u) * 3) solid var(--ink);
+    border-radius: 50%;
+    opacity: 0;
+  }
+
+  .dd-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    padding: 10px 4px 0;
+  }
+  .dd-chips {
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--card);
+  }
+  .dd-chips button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 16px 0 8px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .chip-n {
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--wash);
+    color: var(--ink);
+    font-size: 12.5px;
+  }
+  .dd-chips button[aria-pressed='true'] {
+    background: var(--ink-bg);
+    color: var(--on-dark);
+  }
+  .dd-chips button[aria-pressed='true'] .chip-n {
+    background: var(--lime);
+    color: var(--on-accent);
+  }
+  .dd-caption {
+    flex: 1 1 240px;
+    min-width: 0;
+    margin: 0;
+    padding: 0 6px;
+    font-size: 15px;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  .dd-toggle {
+    min-height: 44px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--ink-bg);
+    color: var(--on-dark);
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .dd-p[data-pos='weather'] {
+    left: 1%;
+    top: 10%;
+    width: 24.5%;
+    height: 44%;
+  }
+  .dd-p[data-pos='tasks'] {
+    left: 1%;
+    top: 54%;
+    width: 24.5%;
+    height: 44%;
+  }
+  .dd-p[data-pos='music'] {
+    left: 74.5%;
+    top: 10%;
+    width: 24.5%;
+    height: 29.333%;
+  }
+  .dd-p[data-pos='quote'] {
+    left: 25.5%;
+    top: 68.667%;
+    width: 24.5%;
+    height: 29.333%;
+  }
+  .dd-p[data-pos='uptime'] {
+    left: 50%;
+    top: 68.667%;
+    width: 24.5%;
+    height: 29.333%;
+  }
+  .dd-p[data-pos='c-small'] {
+    left: 25.5%;
+    top: 10%;
+    width: 24.5%;
+    height: 44%;
+  }
+  .dd-p[data-pos='c-big'] {
+    left: 25.5%;
+    top: 10%;
+    width: 49%;
+    height: 58.667%;
+  }
+  .dd-p[data-pos='t-land'] {
+    left: 50%;
+    top: 10%;
+    width: 24.5%;
+    height: 58.667%;
+  }
+  .dd-p[data-pos='t-home'] {
+    left: 74.5%;
+    top: 39.333%;
+    width: 24.5%;
+    height: 58.667%;
+  }
+
+  @container dd (max-width: 900px) {
+    .dd-in {
+      aspect-ratio: 3 / 2;
+      --u: calc(100cqi / 860);
+    }
+  }
+  @container dd (max-width: 560px) {
+    .dd-in {
+      aspect-ratio: 5 / 7;
+      --u: calc(100cqi / 360);
+    }
+    .dd-xl {
+      display: none !important;
+    }
+    .dd-grid {
+      left: 2%;
+      top: 11%;
+      width: 96%;
+      height: 87%;
+      background-size: 25% calc(100% / 6);
+    }
+    .dd-brand {
+      height: 11%;
+    }
+    .dd-btn {
+      top: 1.5%;
+      height: 8%;
+    }
+    .dd-add {
+      left: 49%;
+      width: 26%;
+    }
+    .dd-edit {
+      left: 77%;
+      width: 21%;
+    }
+    .dd-menu {
+      left: 30%;
+      top: 11.5%;
+      width: 68%;
+      height: 24%;
+    }
+    .dd-range {
+      top: 6%;
+      width: 44%;
+      height: 24%;
+    }
+    .dd-num {
+      font-size: calc(var(--u) * 22);
+    }
+    .dd-ringzone {
+      top: calc(var(--u) * 30);
+      bottom: 36%;
+    }
+    .dd-time {
+      font-size: calc(var(--u) * 14);
+    }
+    .dd-start {
+      left: 12%;
+      right: 12%;
+      bottom: 8%;
+      height: 24%;
+      font-size: calc(var(--u) * 12.5);
+    }
+    .dd-p[data-pos='weather'] {
+      left: 2%;
+      top: 11%;
+      width: 48%;
+      height: 29%;
+    }
+    .dd-p[data-pos='tasks'] {
+      left: 50%;
+      top: 11%;
+      width: 48%;
+      height: 29%;
+    }
+    .dd-p[data-pos='music'] {
+      left: 50%;
+      top: 69%;
+      width: 48%;
+      height: 29%;
+    }
+    .dd-p[data-pos='quote'],
+    .dd-p[data-pos='uptime'] {
+      display: none;
+    }
+    .dd-p[data-pos='c-small'] {
+      left: 2%;
+      top: 40%;
+      width: 48%;
+      height: 29%;
+    }
+    .dd-p[data-pos='c-big'] {
+      left: 2%;
+      top: 40%;
+      width: 96%;
+      height: 29%;
+    }
+    .dd-p[data-pos='t-land'] {
+      left: 50%;
+      top: 40%;
+      width: 48%;
+      height: 29%;
+    }
+    .dd-p[data-pos='t-home'] {
+      left: 2%;
+      top: 69%;
+      width: 48%;
+      height: 29%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dd-in *,
+    .dd-in *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+<script>
+  type At =
+    | 'rest'
+    | 'edit'
+    | 'add'
+    | 'm1'
+    | 'm2'
+    | 'grab1'
+    | 'grab2'
+    | 'corner1'
+    | 'corner2'
+    | 'range'
+    | 'task'
+    | 'start';
+
+  interface State {
+    mode: 'auto' | 'manual';
+    edit: boolean;
+    menu: boolean;
+    chart: '' | 'small' | 'big';
+    timer: '' | 'land' | 'home';
+    range: number;
+    tasks: boolean[];
+    timerOn: boolean;
+    secs: number;
+    at: At;
+    down: boolean;
+    drag: '' | 'chart' | 'timer';
+    phase: number;
+    caption: string;
+  }
+
+  type Patch = Partial<State> & { click?: true };
+
+  interface Range {
+    label: string;
+    total: string;
+    delta: string;
+    ms: number;
+    line: string;
+  }
+
+  const MANUAL = 'You are in control. Use the canvas, or replay the demo.';
+  // Reduced motion has no replay button: the chapters show each step instead.
+  const STILL = 'Use the canvas, or pick a step to see it.';
+  const FULL = 1500;
+
+  function base(): State {
+    return {
+      mode: 'auto',
+      edit: false,
+      menu: false,
+      chart: '',
+      timer: '',
+      range: 0,
+      tasks: [true, true, false, false],
+      timerOn: false,
+      secs: FULL,
+      at: 'rest',
+      down: false,
+      drag: '',
+      phase: 0,
+      caption: 'This is a canvas. Watch, or click anything to take over.',
+    };
+  }
+
+  // The script: each step is a state patch and how long to hold it (ms).
+  const STEPS: [Patch, number][] = [
+    [base(), 1800],
+    [{ at: 'edit', caption: 'Switch to edit mode.' }, 1000],
+    [{ click: true, edit: true }, 700],
+    [{ at: 'add', caption: 'Add a pane from your library.' }, 900],
+    [{ click: true, menu: true }, 700],
+    // 950, not the design's 800: the pointer takes 900ms to arrive before it clicks.
+    [{ at: 'm1' }, 950],
+    [{ click: true, menu: false, chart: 'small', caption: 'It lands on the first free spot.' }, 1000],
+    [{ at: 'add', caption: 'Add another.' }, 900],
+    [{ click: true, menu: true }, 600],
+    [{ at: 'm2' }, 950],
+    [{ click: true, menu: false, timer: 'land' }, 1100],
+    [{ at: 'grab1', phase: 1, caption: 'Drag a pane where you want it.' }, 1000],
+    [{ down: true, drag: 'timer' }, 350],
+    [{ at: 'grab2', timer: 'home' }, 1100],
+    [{ down: false, drag: '', caption: 'It snaps to the dots.' }, 600],
+    [{ at: 'corner1', caption: 'Resize from the corner.' }, 1000],
+    [{ down: true, drag: 'chart' }, 350],
+    [{ at: 'corner2', chart: 'big' }, 1100],
+    [{ down: false, drag: '', caption: 'The pane redraws to fit.' }, 700],
+    [{ at: 'edit', caption: 'Done editing.' }, 1000],
+    [{ click: true, edit: false }, 800],
+    [{ at: 'range', phase: 2, caption: 'Panes are live. This one calls an API through Dotpane.' }, 1100],
+    [{ click: true, range: 1 }, 1400],
+    [{ at: 'task', caption: 'Each pane keeps its own state.' }, 1100],
+    [{ click: true, tasks: [true, true, true, false] }, 1000],
+    [{ at: 'start', caption: 'And each one runs your own code.' }, 1100],
+    [{ click: true, timerOn: true }, 2600],
+    [{ at: 'rest', caption: 'Your code, your layout, your keys on the server.' }, 2600],
+  ];
+
+  const two = (n: number): string => (n < 10 ? '0' : '') + String(n);
+
+  function q<T extends Element = HTMLElement>(root: ParentNode, sel: string): T {
+    const el = root.querySelector<T>(sel);
+    if (el === null) throw new Error(`demo: missing ${sel}`);
+    return el;
+  }
+
+  class Demo {
+    private s: State = base();
+    private i = 0;
+    private started = false;
+    private userPaused = false;
+    private inView = false;
+    private step: ReturnType<typeof setTimeout> | undefined;
+    private tick: ReturnType<typeof setInterval> | undefined;
+    private clicks = 0;
+    /** Reduced motion: never autoplay; chapters show their state without moving (SITE-10). */
+    private readonly still: boolean;
+    private untouched = true;
+
+    private readonly stage: HTMLElement;
+    private readonly box: HTMLElement;
+    private readonly unit: HTMLElement;
+    private readonly ghost: HTMLElement;
+    private readonly cur: HTMLElement;
+    private readonly ring: HTMLElement;
+    private readonly chart: HTMLElement;
+    private readonly timer: HTMLElement;
+    private readonly menu: HTMLElement;
+    private readonly add: HTMLButtonElement;
+    private readonly editBtn: HTMLButtonElement;
+    private readonly tasks: HTMLButtonElement[];
+    private readonly ranges: HTMLButtonElement[];
+    private readonly picks: HTMLButtonElement[];
+    private readonly chips: HTMLButtonElement[];
+    private readonly data: Range[];
+
+    private readonly root: HTMLElement;
+
+    constructor(root: HTMLElement) {
+      this.root = root;
+      this.data = JSON.parse(root.dataset['ranges'] ?? '[]') as Range[];
+      this.stage = q(root, '.dd-in');
+      this.box = q(root, '.dd');
+      this.unit = q(root, '.dd-unit');
+      this.ghost = q(root, '.dd-ghost');
+      this.cur = q(root, '.dd-cur');
+      this.ring = q(root, '.dd-ring');
+      this.chart = q(root, '[data-chart]');
+      this.timer = q(root, '[data-timer]');
+      this.menu = q(root, '[data-menu]');
+      this.add = q(root, '[data-add]');
+      this.editBtn = q(root, '[data-edit-btn]');
+      this.tasks = [...root.querySelectorAll<HTMLButtonElement>('[data-task]')];
+      this.ranges = [...root.querySelectorAll<HTMLButtonElement>('[data-range]')];
+      this.picks = [...root.querySelectorAll<HTMLButtonElement>('[data-pick]')];
+      this.chips = [...root.querySelectorAll<HTMLButtonElement>('[data-chapter]')];
+      this.wire();
+      q(root, '[data-bar]').hidden = false;
+
+      let still = false;
+      try {
+        still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      } catch {
+        still = false;
+      }
+      this.still = still;
+      if (still) {
+        this.s = { ...base(), mode: 'manual', chart: 'big', timer: 'home', range: 1, phase: 2, caption: STILL };
+        q(root, '[data-toggle]').hidden = true;
+      }
+      this.render();
+      this.place(false);
+
+      new ResizeObserver(() => {
+        this.place(false);
+      }).observe(this.box);
+      new IntersectionObserver(
+        (entries) => {
+          this.inView = entries.some((e) => e.isIntersecting);
+          this.sync();
+        },
+        { threshold: 0.35 },
+      ).observe(this.box);
+      document.addEventListener('visibilitychange', () => {
+        this.sync();
+      });
+    }
+
+    private running(): boolean {
+      return !this.still && this.s.mode === 'auto' && !this.userPaused && this.inView && !document.hidden;
+    }
+
+    /** `data-demo-state` on the root, for tests and for the visitor's assistive tech nothing else. */
+    private mark(): void {
+      let state: string;
+      if (this.s.mode === 'manual') {
+        const finished = this.s.chart === 'big' && this.s.timer === 'home' && this.s.phase === 2;
+        state = this.still && finished && this.untouched ? 'done' : 'visitor';
+      } else if (this.step !== undefined) {
+        state = 'playing';
+      } else {
+        state = this.started ? 'paused' : 'idle';
+      }
+      this.root.dataset['demoState'] = state;
+    }
+
+    /** Start, pause or resume the script to match visibility and the visitor's choice. */
+    private sync(): void {
+      if (this.running()) {
+        if (this.step === undefined) this.play(this.started ? this.i + 1 : 0);
+      } else {
+        this.halt();
+      }
+      this.mark();
+    }
+
+    private halt(): void {
+      clearTimeout(this.step);
+      this.step = undefined;
+    }
+
+    private play(index: number): void {
+      this.halt();
+      const i = index >= STEPS.length ? 0 : index;
+      const [patch, hold] = STEPS[i]!;
+      this.i = i;
+      this.started = true;
+      this.apply(patch);
+      if (this.running()) {
+        this.step = setTimeout(() => {
+          this.step = undefined;
+          this.play(i + 1);
+        }, hold);
+      }
+      this.mark();
+    }
+
+    private jump(chapter: number): void {
+      this.userPaused = false;
+      if (this.still) {
+        const at: Partial<State> =
+          chapter === 0
+            ? {}
+            : chapter === 1
+              ? { edit: true, chart: 'small', timer: 'home' }
+              : { chart: 'big', timer: 'home', range: 1 };
+        this.untouched = false;
+        this.s = { ...base(), ...at, mode: 'manual', phase: chapter, caption: STILL };
+        this.render();
+        this.place(false);
+        return;
+      }
+      if (chapter === 0) {
+        this.s = base();
+        this.started = false;
+      } else {
+        const at: Partial<State> =
+          chapter === 1
+            ? { edit: true, chart: 'small', timer: 'land', phase: 1 }
+            : { chart: 'big', timer: 'home', phase: 2 };
+        this.s = { ...base(), ...at };
+        this.i = chapter === 1 ? 10 : 20;
+        this.started = true;
+      }
+      this.render();
+      this.place(false);
+      this.halt();
+      if (this.running()) this.play(this.started ? this.i + 1 : 0);
+      this.mark();
+    }
+
+    /** The visitor clicked something on the canvas: stop the script and hand over. */
+    private own(patch: Partial<State>): void {
+      this.halt();
+      this.untouched = false;
+      const fix: Partial<State> = { mode: 'manual', down: false, drag: '', caption: this.still ? STILL : MANUAL };
+      if (this.s.timer === 'land') fix.timer = 'home';
+      this.apply({ ...fix, ...patch });
+    }
+
+    private apply(patch: Patch): void {
+      const { click, ...rest } = patch;
+      const moved = rest.at !== undefined && rest.at !== this.s.at;
+      this.s = { ...this.s, ...rest };
+      this.render();
+      if (moved || rest.chart !== undefined || rest.timer !== undefined) this.place(true);
+      if (click === true) {
+        this.clicks += 1;
+        this.ring.style.animation = `${this.clicks % 2 === 1 ? 'dd-click-a' : 'dd-click-b'} 0.55s ease-out both`;
+      }
+    }
+
+    private setTick(): void {
+      if (this.s.timerOn && this.tick === undefined) {
+        this.tick = setInterval(() => {
+          this.s.secs = this.s.secs > 0 ? this.s.secs - 1 : FULL;
+          this.renderClock();
+        }, 1000);
+      } else if (!this.s.timerOn && this.tick !== undefined) {
+        clearInterval(this.tick);
+        this.tick = undefined;
+      }
+    }
+
+    private renderClock(): void {
+      const { secs } = this.s;
+      q(this.timer, '[data-clock]').textContent = `${two(Math.floor(secs / 60))}:${two(secs % 60)}`;
+      q<SVGElement>(this.timer, '[data-ring]').style.strokeDashoffset = ((339.3 * (FULL - secs)) / FULL).toFixed(1);
+    }
+
+    private render(): void {
+      const s = this.s;
+      const manual = s.mode === 'manual';
+      this.stage.dataset['edit'] = String(s.edit);
+      q(this.root, '[data-badge]').hidden = !s.edit;
+      this.add.hidden = !s.edit;
+      this.add.setAttribute('aria-expanded', String(s.menu && s.edit));
+      this.editBtn.setAttribute('aria-pressed', String(s.edit));
+      this.editBtn.textContent = s.edit ? 'Done' : 'Edit';
+      this.menu.hidden = !(s.menu && s.edit);
+      this.picks.forEach((b, i) => {
+        const on = i === 0 ? s.chart !== '' : s.timer !== '';
+        q(b, '[data-cta]').textContent = on ? 'On canvas' : 'Add';
+      });
+      this.tasks.forEach((b, i) => {
+        b.setAttribute('aria-checked', String(s.tasks[i] === true));
+      });
+
+      this.chart.hidden = s.chart === '';
+      this.chart.dataset['pos'] = s.chart === 'big' ? 'c-big' : 'c-small';
+      this.chart.dataset['drag'] = String(s.drag === 'chart');
+      const r = this.data[s.range];
+      if (r !== undefined) {
+        q(this.chart, '[data-total]').textContent = r.total;
+        q(this.chart, '[data-delta]').textContent = r.delta;
+        q(this.chart, '[data-line]').setAttribute('d', r.line);
+        q(this.chart, '[data-area]').setAttribute('d', `${r.line} L400 120 L0 120 Z`);
+        q(this.chart, '[data-call]').textContent = `GET /calls?range=${r.label} · 200 · ${r.ms} ms`;
+      }
+      this.ranges.forEach((b, i) => {
+        b.setAttribute('aria-pressed', String(i === s.range));
+      });
+
+      this.timer.hidden = s.timer === '';
+      this.timer.dataset['pos'] = s.timer === 'land' ? 't-land' : 't-home';
+      this.timer.dataset['drag'] = String(s.drag === 'timer');
+      const start = q(this.timer, '[data-start]');
+      start.setAttribute('aria-pressed', String(s.timerOn));
+      start.textContent = s.timerOn ? 'Pause' : 'Start';
+      this.renderClock();
+      this.setTick();
+
+      this.cur.dataset['down'] = String(s.down);
+      this.cur.style.opacity = manual ? '0' : '1';
+      this.chips.forEach((b, i) => {
+        b.setAttribute('aria-pressed', String((!manual || this.still) && s.phase === i));
+      });
+      q(this.root, '[data-caption]').textContent = s.caption;
+      q(this.root, '[data-toggle]').textContent = manual ? 'Replay demo' : this.userPaused ? 'Play' : 'Pause';
+      this.mark();
+    }
+
+    /** Where a pane will be once it has moved: measured on an invisible copy. */
+    private paneRect(pos: string): DOMRect {
+      this.ghost.dataset['pos'] = pos;
+      return this.ghost.getBoundingClientRect();
+    }
+
+    private center(el: Element): [number, number] {
+      const r = el.getBoundingClientRect();
+      return [r.left + r.width / 2, r.top + r.height / 2];
+    }
+
+    /** The pointer's target in page coordinates. */
+    private target(): [number, number] {
+      const st = this.stage.getBoundingClientRect();
+      const u = this.unit.getBoundingClientRect().width / 100;
+      const phone = st.width <= 560;
+      const grab = (pos: string): [number, number] => {
+        const r = this.paneRect(pos);
+        return [r.left + r.width / 2, r.top + 26 * u];
+      };
+      const corner = (pos: string): [number, number] => {
+        const r = this.paneRect(pos);
+        return [r.right - 7 * u, r.bottom - 7 * u];
+      };
+      switch (this.s.at) {
+        case 'rest':
+          return phone
+            ? [st.left + st.width * 0.52, st.top + st.height * 0.55]
+            : [st.left + st.width * 0.62, st.top + st.height * 0.48];
+        case 'edit':
+          return this.center(this.editBtn);
+        case 'add':
+          return this.center(this.add);
+        case 'm1':
+          return this.center(this.picks[0]!);
+        case 'm2':
+          return this.center(this.picks[1]!);
+        case 'grab1':
+          return grab('t-land');
+        case 'grab2':
+          return grab('t-home');
+        case 'corner1':
+          return corner('c-small');
+        case 'corner2':
+          return corner('c-big');
+        case 'range':
+          return this.center(this.ranges[1]!);
+        case 'task':
+          return this.center(q(this.tasks[2]!, '.t-box'));
+        case 'start':
+          return this.center(q(this.timer, '[data-start]'));
+      }
+    }
+
+    private place(animate: boolean): void {
+      const st = this.stage.getBoundingClientRect();
+      if (st.width === 0) return;
+      const [x, y] = this.target();
+      this.cur.classList.toggle('now', !animate);
+      this.cur.style.left = `${(((x - st.left) / st.width) * 100).toFixed(3)}%`;
+      this.cur.style.top = `${(((y - st.top) / st.height) * 100).toFixed(3)}%`;
+      if (!animate) {
+        void this.cur.offsetWidth;
+        this.cur.classList.remove('now');
+      }
+    }
+
+    private wire(): void {
+      const on = (el: Element, fn: () => void): void => {
+        el.addEventListener('click', fn);
+      };
+      on(this.editBtn, () => {
+        this.own({ edit: !this.s.edit, menu: false });
+      });
+      on(this.add, () => {
+        this.own({ menu: !this.s.menu });
+      });
+      on(this.picks[0]!, () => {
+        this.own({ menu: false, chart: this.s.chart === '' ? 'small' : this.s.chart });
+      });
+      on(this.picks[1]!, () => {
+        this.own({ menu: false, timer: 'home' });
+      });
+      this.tasks.forEach((b, i) => {
+        on(b, () => {
+          const next = this.s.tasks.slice();
+          next[i] = next[i] !== true;
+          this.own({ tasks: next });
+        });
+      });
+      on(q(this.root, '[data-resize]'), () => {
+        this.own({ chart: this.s.chart === 'big' ? 'small' : 'big' });
+      });
+      this.ranges.forEach((b, i) => {
+        on(b, () => {
+          this.own({ range: i });
+        });
+      });
+      on(q(this.timer, '[data-start]'), () => {
+        this.own({ timerOn: !this.s.timerOn });
+      });
+      this.chips.forEach((b, i) => {
+        on(b, () => {
+          this.jump(i);
+        });
+      });
+      on(q(this.root, '[data-toggle]'), () => {
+        if (this.s.mode === 'manual') {
+          this.jump(0);
+        } else {
+          this.userPaused = !this.userPaused;
+          this.render();
+          this.sync();
+        }
+      });
+    }
+  }
+
+  for (const el of document.querySelectorAll<HTMLElement>('[data-demo]')) new Demo(el);
+</script>

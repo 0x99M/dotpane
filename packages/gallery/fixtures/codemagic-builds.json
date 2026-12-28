@@ -1,0 +1,281 @@
+{
+  "responses": [
+    {
+      "match": ["codemagic.io/api/v3/teams/5f8a1c2b3d4e5f6a7b8c9d0e/builds?page_size=15"],
+      "json": {
+        "data": [
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b801",
+            "app_id": "60a0b1c2d3e4f56789abcdef",
+            "workflow": {
+              "id": "ios-release",
+              "source": "file",
+              "name": "iOS release"
+            },
+            "status": "building",
+            "index": 301,
+            "artifacts": [],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_4m__",
+            "priority": 0,
+            "commit": {
+              "hash": "012c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Release 4.12.0",
+              "url": "https://example.com/acme/shop/commit/01"
+            },
+            "branch": "main",
+            "tag": null,
+            "pull_request": null,
+            "app_store_connect_status": null,
+            "started_at": "__AGO_225s__",
+            "finished_at": null
+          },
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b802",
+            "app_id": "60a0b1c2d3e4f56789abcdef",
+            "workflow": {
+              "id": "android-pr",
+              "source": "file",
+              "name": "Android PR"
+            },
+            "status": "failed",
+            "index": 302,
+            "artifacts": [],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_45m__",
+            "priority": 0,
+            "commit": {
+              "hash": "022c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Fix cart badge count",
+              "url": "https://example.com/acme/shop/commit/02"
+            },
+            "branch": "fix/cart",
+            "tag": null,
+            "pull_request": {
+              "number": 221,
+              "source_branch": "fix/cart",
+              "destination_branch": "main"
+            },
+            "app_store_connect_status": null,
+            "started_at": "__AGO_2685s__",
+            "finished_at": "__AGO_2145s__"
+          },
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b803",
+            "app_id": "60a0b1c2d3e4f56789abcd01",
+            "workflow": {
+              "id": "android-release",
+              "source": "file",
+              "name": "Android release"
+            },
+            "status": "finished",
+            "index": 303,
+            "artifacts": [
+              {
+                "name": "courier-release.aab",
+                "size_in_bytes": 41200000,
+                "type": "aab",
+                "short_lived_download_url": "https://example.com/artifacts/courier-release.aab",
+                "version_code": 412,
+                "version_name": "4.12.0"
+              },
+              {
+                "name": "courier-release.apk",
+                "size_in_bytes": 52100000,
+                "type": "apk",
+                "short_lived_download_url": "https://example.com/artifacts/courier-release.apk",
+                "version_code": 412,
+                "version_name": "4.12.0"
+              }
+            ],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_130m__",
+            "priority": 0,
+            "commit": {
+              "hash": "032c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Add proof of delivery photos",
+              "url": "https://example.com/acme/shop/commit/03"
+            },
+            "branch": "main",
+            "tag": null,
+            "pull_request": null,
+            "app_store_connect_status": null,
+            "started_at": "__AGO_7785s__",
+            "finished_at": "__AGO_6965s__"
+          },
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b804",
+            "app_id": "60a0b1c2d3e4f56789abcdef",
+            "workflow": {
+              "id": "ios-release",
+              "source": "file",
+              "name": "iOS release"
+            },
+            "status": "finished",
+            "index": 304,
+            "artifacts": [
+              {
+                "name": "Shop.ipa",
+                "size_in_bytes": 88400000,
+                "type": "ipa",
+                "short_lived_download_url": "https://example.com/artifacts/Shop.ipa",
+                "version_code": 412,
+                "version_name": "4.12.0"
+              },
+              {
+                "name": "Shop.app.dSYM.zip",
+                "size_in_bytes": 120000000,
+                "type": "dsym",
+                "short_lived_download_url": "https://example.com/artifacts/Shop.app.dSYM.zip",
+                "version_code": 412,
+                "version_name": "4.12.0"
+              }
+            ],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_300m__",
+            "priority": 0,
+            "commit": {
+              "hash": "042c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Merge pull request #219",
+              "url": "https://example.com/acme/shop/commit/04"
+            },
+            "branch": "main",
+            "tag": null,
+            "pull_request": null,
+            "app_store_connect_status": null,
+            "started_at": "__AGO_17985s__",
+            "finished_at": "__AGO_16855s__"
+          },
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b805",
+            "app_id": "60a0b1c2d3e4f56789abcd01",
+            "workflow": {
+              "id": "android-pr",
+              "source": "file",
+              "name": "Android PR"
+            },
+            "status": "canceled",
+            "index": 305,
+            "artifacts": [],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_1500m__",
+            "priority": 0,
+            "commit": {
+              "hash": "052c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Offline map tiles",
+              "url": "https://example.com/acme/shop/commit/05"
+            },
+            "branch": "feature/map",
+            "tag": null,
+            "pull_request": {
+              "number": 88,
+              "source_branch": "feature/map",
+              "destination_branch": "main"
+            },
+            "app_store_connect_status": null,
+            "started_at": "__AGO_89985s__",
+            "finished_at": "__AGO_89921s__"
+          },
+          {
+            "id": "6731f0a1b2c3d4e5f6a7b806",
+            "app_id": "60a0b1c2d3e4f56789abcdef",
+            "workflow": {
+              "id": "ios-tests",
+              "source": "file",
+              "name": "iOS tests"
+            },
+            "status": "timeout",
+            "index": 306,
+            "artifacts": [],
+            "labels": [],
+            "release_notes": [],
+            "created_at": "__AGO_2900m__",
+            "priority": 0,
+            "commit": {
+              "hash": "062c1a7e4b3d2c1f0e9d8c7b6a5f4e3d2c1b0a9f",
+              "avatar_url": null,
+              "author_name": "Ana Dev",
+              "author_email": "ana@example.com",
+              "message": "Snapshot tests for checkout",
+              "url": "https://example.com/acme/shop/commit/06"
+            },
+            "branch": "main",
+            "tag": null,
+            "pull_request": null,
+            "app_store_connect_status": null,
+            "started_at": "__AGO_173985s__",
+            "finished_at": "__AGO_170385s__"
+          }
+        ],
+        "page_size": 15,
+        "cursor": null
+      }
+    },
+    {
+      "match": ["codemagic.io/api/v3/user/teams"],
+      "json": {
+        "data": [
+          {
+            "id": "5f8a1c2b3d4e5f6a7b8c9d0e",
+            "name": "Acme mobile",
+            "icon_url": null
+          }
+        ],
+        "page_size": 100,
+        "current_page": 1,
+        "total_pages": 1
+      }
+    },
+    {
+      "match": ["codemagic.io/api/v3/user/apps"],
+      "json": {
+        "data": [
+          {
+            "id": "60a0b1c2d3e4f56789abcdef",
+            "name": "Shop",
+            "icon_url": null,
+            "last_build_id": "6731f0a1b2c3d4e5f6a7b801",
+            "archived": false
+          },
+          {
+            "id": "60a0b1c2d3e4f56789abcd01",
+            "name": "Courier",
+            "icon_url": null,
+            "last_build_id": "6731f0a1b2c3d4e5f6a7b805",
+            "archived": false
+          },
+          {
+            "id": "60a0b1c2d3e4f56789abcd02",
+            "name": "Old kiosk",
+            "icon_url": null,
+            "last_build_id": null,
+            "archived": true
+          }
+        ],
+        "page_size": 100,
+        "current_page": 1,
+        "total_pages": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Habit year",
+  "description": "Up to eight habits, daily or a few times a week, with a year heat map, each habit's rate, and its current and longest streaks. Tick today or any of the last seven days. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "habits": {
+      "type": "string[]",
+      "label": "Habits (up to 8; end with 3/week for a habit that is not daily)",
+      "default": ["Read 20 pages", "Walk 30 minutes", "Gym 3/week", "Call family 1/week"]
+    }
+  }
+}

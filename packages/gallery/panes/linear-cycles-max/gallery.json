@@ -1,0 +1,26 @@
+{
+  "order": 1517,
+  "plan": "max",
+  "extends": "linear-cycles",
+  "summary": "A Linear team's cycles: burn-up with an ideal line, work per person, the next plan and velocity.",
+  "tags": ["linear", "cycles", "sprints", "productivity", "project-management", "charts"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Your teams are read once an hour. Every 5 minutes one GraphQL call reads the chosen team's running cycle, its issues, the next cycle and the cycles of the last four months."
+    },
+    {
+      "head": "Burn-up.",
+      "text": "Scope (dashed) and completed work (filled) day by day, with an ideal line to the end and a mark for today."
+    },
+    {
+      "head": "People.",
+      "text": "Each person's points in the cycle split into done, started and to do. An issue without an estimate counts as one point."
+    },
+    {
+      "head": "Next.",
+      "text": "The next cycle's start date and planned issues, and bars of the points completed in recent cycles with their average."
+    }
+  ]
+}

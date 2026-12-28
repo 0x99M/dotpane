@@ -1,0 +1,26 @@
+{
+  "name": "Lemon Squeezy subscription health",
+  "description": "Your Lemon Squeezy subscriptions in depth: an MRR trend with new and churned per month, MRR by variant, every status, and who cancelled or is about to.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "storeId": {
+      "type": "string",
+      "label": "Store ID (empty for all your stores)",
+      "default": ""
+    },
+    "months": {
+      "type": "select",
+      "label": "Months in the trend",
+      "options": ["6 months", "12 months"],
+      "default": "12 months"
+    }
+  },
+  "secrets": {
+    "LEMON_SQUEEZY_KEY": {
+      "label": "Lemon Squeezy API key",
+      "hosts": ["api.lemonsqueezy.com"],
+      "required": true
+    }
+  },
+  "network": ["api.lemonsqueezy.com"]
+}

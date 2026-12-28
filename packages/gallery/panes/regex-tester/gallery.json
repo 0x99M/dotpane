@@ -1,0 +1,21 @@
+{
+  "order": 1608,
+  "plan": "pro",
+  "summary": "Test a regular expression as you type, with every match marked in the text.",
+  "tags": ["regex", "developer", "tools", "text"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Write a pattern, switch flags g, i, m, s and u on or off, and paste the text to test. Your browser's own RegExp engine does the matching."
+    },
+    {
+      "head": "See.",
+      "text": "Matches are marked in the text below, empty matches as a thin bar. The line underneath counts them and shows the first match's groups."
+    },
+    {
+      "head": "Stay safe.",
+      "text": "Patterns like (a+)+ can run for minutes, so the pane asks before running them. Pattern, flags and text are kept in dash.storage."
+    }
+  ]
+}

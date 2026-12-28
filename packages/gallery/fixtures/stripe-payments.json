@@ -1,0 +1,137 @@
+{
+  "responses": [
+    {
+      "match": ["api.stripe.com/v1/charges"],
+      "json": {
+        "object": "list",
+        "data": [
+          {
+            "id": "ch_example0000000000000001",
+            "object": "charge",
+            "amount": 4900,
+            "amount_captured": 4900,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "maya@example.com",
+              "name": "Maya Patel",
+              "phone": null
+            },
+            "captured": true,
+            "created": 1789000000,
+            "currency": "usd",
+            "customer": "cus_example0000001",
+            "description": "Subscription update",
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "country": "US",
+                "exp_month": 8,
+                "exp_year": 2027,
+                "last4": "4242"
+              },
+              "type": "card"
+            },
+            "receipt_email": "maya@example.com",
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000002",
+            "object": "charge",
+            "amount": 1900,
+            "amount_captured": 1900,
+            "amount_refunded": 500,
+            "billing_details": {
+              "email": "ben@example.org",
+              "name": null,
+              "phone": null
+            },
+            "captured": true,
+            "created": 1788990000,
+            "currency": "usd",
+            "customer": "cus_example0000002",
+            "description": null,
+            "failure_code": null,
+            "failure_message": null,
+            "livemode": false,
+            "outcome": {
+              "network_status": "approved_by_network",
+              "reason": null,
+              "risk_level": "normal",
+              "seller_message": "Payment complete.",
+              "type": "authorized"
+            },
+            "paid": true,
+            "payment_method_details": {
+              "card": {
+                "brand": "mastercard",
+                "country": "GB",
+                "exp_month": 1,
+                "exp_year": 2028,
+                "last4": "4444"
+              },
+              "type": "card"
+            },
+            "receipt_email": null,
+            "refunded": false,
+            "status": "succeeded"
+          },
+          {
+            "id": "ch_example0000000000000003",
+            "object": "charge",
+            "amount": 1900,
+            "amount_captured": 0,
+            "amount_refunded": 0,
+            "billing_details": {
+              "email": "cleo@example.com",
+              "name": "Cleo",
+              "phone": null
+            },
+            "captured": false,
+            "created": 1788980000,
+            "currency": "usd",
+            "customer": "cus_example0000003",
+            "description": null,
+            "failure_code": "card_declined",
+            "failure_message": "Your card was declined.",
+            "livemode": false,
+            "outcome": {
+              "network_status": "declined_by_network",
+              "reason": "generic_decline",
+              "risk_level": "normal",
+              "seller_message": "The bank did not return any further details with this decline.",
+              "type": "issuer_declined"
+            },
+            "paid": false,
+            "payment_method_details": {
+              "card": {
+                "brand": "visa",
+                "country": "US",
+                "exp_month": 3,
+                "exp_year": 2027,
+                "last4": "0002"
+              },
+              "type": "card"
+            },
+            "receipt_email": null,
+            "refunded": false,
+            "status": "failed"
+          }
+        ],
+        "has_more": false,
+        "url": "/v1/charges"
+      }
+    }
+  ]
+}

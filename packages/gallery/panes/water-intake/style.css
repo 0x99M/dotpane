@@ -1,0 +1,99 @@
+.pane {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  font: 500 13px/1.4 var(--dash-font, system-ui, sans-serif);
+  background: var(--dash-surface, #fff);
+  color: var(--dash-text, #17191c);
+  border: 1px solid var(--dash-border, #d5d9df);
+  border-radius: var(--dash-radius, 8px);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 12px;
+  color: var(--dash-muted, #555d6a);
+}
+
+.count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+}
+
+#done {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#goal {
+  color: var(--dash-muted, #555d6a);
+}
+
+.met #goal {
+  color: #3f5800;
+  font-weight: 700;
+}
+
+.glasses {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 6px;
+  overflow: auto;
+}
+
+.glass {
+  width: 16px;
+  height: 22px;
+  border: 2px solid var(--dash-border, #d5d9df);
+  border-top-width: 0;
+  border-radius: 0 0 5px 5px;
+  background: var(--dash-bg, #f1f3f5);
+}
+
+.glass.full {
+  border-color: #3f5800;
+  background: linear-gradient(to top, #c9f24d 80%, transparent 80%);
+}
+
+.glass.extra {
+  border-style: dashed;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dash-bg, #f1f3f5);
+  color: #1a1c1f;
+  font: inherit;
+  font-size: 22px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+#plus {
+  background: #c9f24d;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}

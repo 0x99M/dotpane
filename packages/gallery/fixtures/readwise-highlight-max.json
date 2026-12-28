@@ -1,0 +1,152 @@
+{
+  "responses": [
+    {
+      "match": ["readwise.io/api/v2/review/"],
+      "json": {
+        "review_id": 104842396,
+        "review_url": "https://readwise.io/reviews/104842396",
+        "review_completed": false,
+        "highlights": [
+          {
+            "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+            "title": "Meditations",
+            "author": "Marcus Aurelius",
+            "url": "https://readwise.io/open/59758950",
+            "source_url": null,
+            "source_type": "book",
+            "category": "books",
+            "location_type": "location",
+            "location": 512,
+            "note": "Come back to this on busy days.",
+            "highlighted_at": "2026-09-14T08:30:00Z",
+            "highlight_url": null,
+            "image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "id": 59758950,
+            "api_source": null
+          },
+          {
+            "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+            "title": "On the Shortness of Life",
+            "author": "Seneca",
+            "url": "https://readwise.io/open/59758951",
+            "source_url": null,
+            "source_type": "book",
+            "category": "books",
+            "location_type": "location",
+            "location": 512,
+            "note": "",
+            "highlighted_at": "2026-09-14T08:30:00Z",
+            "highlight_url": null,
+            "image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "id": 59758951,
+            "api_source": null
+          },
+          {
+            "text": "The man who moves a mountain begins by carrying away small stones.",
+            "title": "Analects",
+            "author": "Confucius",
+            "url": "https://readwise.io/open/59758952",
+            "source_url": null,
+            "source_type": "book",
+            "category": "books",
+            "location_type": "location",
+            "location": 512,
+            "note": "",
+            "highlighted_at": "2026-09-14T08:30:00Z",
+            "highlight_url": null,
+            "image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "id": 59758952,
+            "api_source": null
+          }
+        ]
+      }
+    },
+    {
+      "match": ["readwise.io/api/v2/books/"],
+      "json": {
+        "count": 3,
+        "next": null,
+        "previous": null,
+        "results": [
+          {
+            "id": 1776868,
+            "title": "Meditations",
+            "author": "Marcus Aurelius",
+            "category": "books",
+            "source": "kindle",
+            "num_highlights": 33,
+            "last_highlight_at": "2026-10-02T19:12:00Z",
+            "updated": "2026-10-02T19:15:00Z",
+            "cover_image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "highlights_url": "https://readwise.io/bookreview/1776868",
+            "source_url": null,
+            "asin": null,
+            "tags": [],
+            "document_note": ""
+          },
+          {
+            "id": 1776869,
+            "title": "On the Shortness of Life",
+            "author": "Seneca",
+            "category": "books",
+            "source": "kindle",
+            "num_highlights": 21,
+            "last_highlight_at": "2026-10-02T19:12:00Z",
+            "updated": "2026-10-02T19:15:00Z",
+            "cover_image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "highlights_url": "https://readwise.io/bookreview/1776869",
+            "source_url": null,
+            "asin": null,
+            "tags": [],
+            "document_note": ""
+          },
+          {
+            "id": 1776870,
+            "title": "Walden",
+            "author": "Henry David Thoreau",
+            "category": "books",
+            "source": "kindle",
+            "num_highlights": 58,
+            "last_highlight_at": "2026-10-02T19:12:00Z",
+            "updated": "2026-10-02T19:15:00Z",
+            "cover_image_url": "https://readwise-assets.s3.amazonaws.com/static/images/default-book-icon-4.11327a2af05a.png",
+            "highlights_url": "https://readwise.io/bookreview/1776870",
+            "source_url": null,
+            "asin": null,
+            "tags": [],
+            "document_note": ""
+          }
+        ]
+      }
+    },
+    {
+      "match": ["readwise.io/api/v2/highlights/", "book_id="],
+      "json": {
+        "count": 1,
+        "next": null,
+        "previous": null,
+        "results": [
+          {
+            "id": 59758950,
+            "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+            "note": "Come back to this on busy days.",
+            "location": 120,
+            "location_type": "location",
+            "highlighted_at": "2026-10-02T19:12:00Z",
+            "created_at": "2026-10-02T19:15:00Z",
+            "updated": "2026-10-02T19:15:00Z",
+            "url": null,
+            "color": "yellow",
+            "book_id": 1776868,
+            "external_id": null,
+            "end_location": null,
+            "tags": [],
+            "is_favorite": false,
+            "is_discard": false,
+            "readwise_url": "https://readwise.io/open/59758950"
+          }
+        ]
+      }
+    }
+  ]
+}

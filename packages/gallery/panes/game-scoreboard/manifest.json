@@ -1,0 +1,22 @@
+{
+  "name": "Game scoreboard",
+  "description": "Keep score for a board game, card game or backyard match: players with plus and minus buttons, the leader highlighted and a winner when someone reaches the target. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "players": {
+      "type": "string[]",
+      "label": "Players to start with (only used while the board is empty)",
+      "default": ["Ana", "Ben", "Cleo"]
+    },
+    "step": { "type": "number", "label": "Points per tap", "default": 1, "min": 1, "max": 1000 },
+    "target": {
+      "type": "number",
+      "label": "Score that wins the game (0 for none)",
+      "default": 0,
+      "min": 0,
+      "max": 100000
+    },
+    "lowWins": { "type": "boolean", "label": "Lowest score leads (like golf)", "default": false }
+  },
+  "network": []
+}

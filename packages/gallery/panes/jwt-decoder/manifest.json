@@ -1,0 +1,14 @@
+{
+  "name": "JWT decoder",
+  "description": "Paste a JSON Web Token to read its header and claims, with the issue and expiry times in plain words. Decoded in the pane; the token is never saved or sent, and its signature is not checked.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "times": {
+      "type": "select",
+      "label": "Show times as",
+      "options": ["Relative", "Local date", "UTC"],
+      "default": "Relative"
+    }
+  },
+  "network": []
+}

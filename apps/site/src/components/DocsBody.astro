@@ -1,0 +1,14 @@
+---
+// A docs page's rendered Markdown, with what the layout adds at build time: focusable code
+// blocks and tables (SITE-09), a link on every section heading, and the page's code card marked
+// (src/lib/docs-html.ts). In coming-soon mode, links to unpublished pages become text (SITE-08).
+// All of it is in the HTML the server sends (SITE-01).
+import { unlinkUnpublished } from '../lib/content.ts';
+import { docsHtml } from '../lib/docs-html.ts';
+import { focusableBlocks } from '../lib/focusable-blocks.ts';
+import { MODE } from '../lib/site.ts';
+
+const { html } = docsHtml(unlinkUnpublished(focusableBlocks(await Astro.slots.render('default')), MODE));
+---
+
+<Fragment set:html={html} />

@@ -1,0 +1,20 @@
+<div class="pane">
+  <header>
+    <strong id="year">This year</strong>
+    <span id="left"></span>
+  </header>
+  <div id="bars" class="bars"></div>
+  <svg id="dots" role="img" aria-label="A dot for each day of the year"></svg>
+  <section class="goals" aria-label="Goals">
+    <form id="form">
+      <label class="sr" for="gname">Goal</label>
+      <input id="gname" maxlength="60" autocomplete="off" placeholder="New goal" />
+      <label class="sr" for="gdate">Target date</label>
+      <input id="gdate" type="date" />
+      <button type="submit">Add goal</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <ul id="goals"></ul>
+    <p id="nogoals">No goals yet. Add one with a target date.</p>
+  </section>
+</div>

@@ -1,0 +1,21 @@
+{
+  "order": 304,
+  "plan": "pro",
+  "summary": "A basic calculator with brackets and percentages, for mouse or keyboard.",
+  "tags": ["tools", "calculator", "math"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Type.",
+      "text": "Click the keys or use the keyboard: digits, + - * /, brackets, % and Enter. Backspace deletes, Escape clears."
+    },
+    {
+      "head": "Parse.",
+      "text": "A small parser in the pane reads the sum with the usual order of operations. Nothing is run with eval."
+    },
+    {
+      "head": "Answer.",
+      "text": "The answer updates as you type, with open brackets closed for you; = keeps it so you can carry on from it."
+    }
+  ]
+}

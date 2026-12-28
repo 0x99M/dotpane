@@ -1,0 +1,21 @@
+{
+  "order": 3502,
+  "plan": "pro",
+  "summary": "The newest companies, people or deals in your Attio workspace.",
+  "tags": ["attio", "crm", "sales", "contacts"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Attio's REST API for the 25 newest records of the object you pick, with your API key as a placeholder."
+    },
+    {
+      "head": "Read.",
+      "text": "Each record shows its name and one useful detail: a company's domain, a person's job and email, or a deal's stage and value."
+    },
+    {
+      "head": "Age.",
+      "text": "On the right you see how long ago the record was added."
+    }
+  ]
+}

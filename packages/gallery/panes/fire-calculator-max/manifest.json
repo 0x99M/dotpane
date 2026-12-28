@@ -1,0 +1,31 @@
+{
+  "name": "FIRE planner",
+  "description": "Financial independence for three spending scenarios side by side: what each needs, what you save, the year and age you get there, a chart of the paths, a table of years by savings rate and the coast number for each. Inputs are kept in pane storage.",
+  "size": { "default": [7, 6], "min": [5, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    }
+  },
+  "network": []
+}

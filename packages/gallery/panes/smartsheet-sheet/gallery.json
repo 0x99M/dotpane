@@ -1,0 +1,21 @@
+{
+  "order": 3704,
+  "plan": "pro",
+  "summary": "The rows of a Smartsheet sheet, primary column first, with the next columns as labels.",
+  "tags": ["smartsheet", "spreadsheet", "tracker", "project-management"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Give a sheet ID in settings, or leave it empty and the pane lists your sheets once every 10 minutes and takes the one changed most recently."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes it asks Smartsheet's API in your region for the first rows of that sheet, with your access token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row shows its primary column as the title, its row number, and the next four visible columns as labelled values; empty cells are left out."
+    }
+  ]
+}

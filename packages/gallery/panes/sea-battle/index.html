@@ -1,0 +1,26 @@
+<div class="pane">
+  <div class="bar">
+    <p id="status" class="status" aria-live="polite">Fire at the enemy waters</p>
+    <button id="shuffle" type="button" class="btn">Shuffle</button>
+    <button id="new" type="button" class="btn new">New game</button>
+  </div>
+  <div class="arena">
+    <div class="boards">
+      <section class="sea">
+        <h2>Enemy waters</h2>
+        <div id="enemy" class="board enemy" role="group" aria-label="Enemy waters, 10 by 10"></div>
+        <p role="group" id="enemy-fleet" class="fleet" aria-label="Enemy ships"></p>
+      </section>
+      <section class="sea">
+        <h2>Your fleet</h2>
+        <div id="mine" class="board mine" role="group" aria-label="Your fleet, 10 by 10"></div>
+        <p role="group" id="my-fleet" class="fleet" aria-label="Your ships"></p>
+      </section>
+    </div>
+  </div>
+  <p class="score">
+    <span>Won <b id="s-won">0</b></span>
+    <span id="shots">No shots yet</span>
+    <span>Lost <b id="s-lost">0</b></span>
+  </p>
+</div>

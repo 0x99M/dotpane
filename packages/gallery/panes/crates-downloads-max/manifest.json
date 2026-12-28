@@ -1,0 +1,13 @@
+{
+  "name": "Crate download chart",
+  "description": "Several Rust crates side by side from crates.io: downloads in the last 90 days and in all, latest version and its age; and for the crate you pick, a chart of its daily downloads over 90 days split by its busiest versions. No key needed.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "crates": {
+      "type": "string[]",
+      "label": "Crate names (up to 8)",
+      "default": ["serde", "tokio", "clap", "rand", "anyhow"]
+    }
+  },
+  "network": ["crates.io"]
+}

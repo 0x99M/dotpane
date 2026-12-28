@@ -1,0 +1,26 @@
+{
+  "order": 413,
+  "plan": "max",
+  "extends": "github-contributions",
+  "summary": "Your contribution calendar with streaks, weekdays, year against year and top repositories.",
+  "tags": ["github", "devops", "stats", "calendar", "charts"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every hour the pane sends one GraphQL query to GitHub for the last two years of contributions of you, or of the username in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Streaks.",
+      "text": "It counts the days in a row with at least one contribution: the streak running now (today may still be empty) and the longest of the year."
+    },
+    {
+      "head": "Compare.",
+      "text": "Contributions are added up per weekday, and per month against the same month a year earlier."
+    },
+    {
+      "head": "Repositories.",
+      "text": "The repositories you committed to most are listed with their commit counts, next to your pull requests, issues and reviews."
+    }
+  ]
+}

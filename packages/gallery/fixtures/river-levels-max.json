@@ -1,0 +1,2143 @@
+{
+  "responses": [
+    {
+      "match": ["/latest-continuous/items"],
+      "json": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-07010000",
+              "parameter_code": "00065",
+              "time": "__AGO_9m__",
+              "value": "10.03",
+              "time_series_id": "7528efb8588d40199723d81b3a2867b5"
+            },
+            "id": "2aa05f9b-2cf3-4b6a-9533-09a53e27030d",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-08158000",
+              "parameter_code": "00065",
+              "time": "__AGO_49m__",
+              "value": "17.63",
+              "time_series_id": "784947270d3f4dfd8fb527118c54b4a2"
+            },
+            "id": "6807ab91-cc36-42f0-b115-7defc1d05a6a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-07010000",
+              "parameter_code": "00060",
+              "time": "__AGO_9m__",
+              "value": "195000",
+              "time_series_id": "50bec7c48f97417c8b5d749777329d7f"
+            },
+            "id": "93275117-8b71-431b-b912-c0456376e987",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-08158000",
+              "parameter_code": "00060",
+              "time": "__AGO_49m__",
+              "value": "2670",
+              "time_series_id": "a90bdfbc796642009915a408fef03a04"
+            },
+            "id": "93e88258-9765-4883-a1f8-ba6455141ecd",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-01646500",
+              "parameter_code": "00060",
+              "time": "__AGO_49m__",
+              "value": "1640",
+              "time_series_id": "66a4e3fb8abe42fcb0942b5c0fe98f68"
+            },
+            "id": "bddb7403-7c86-4bde-bce8-3a4ca53398fc",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_id": "USGS-01646500",
+              "parameter_code": "00065",
+              "time": "__AGO_49m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d31ab713-124b-4a27-b195-fd10bb38f528",
+            "geometry": null
+          }
+        ],
+        "numberReturned": 6,
+        "links": [
+          {
+            "type": "application/geo+json",
+            "rel": "self",
+            "title": "This document as GeoJSON",
+            "href": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/latest-continuous/items?f=json&skipGeometry=true&parameter_code=00065,00060&properties=monitoring_location_id,parameter_code,time,value,time_series_id&monitoring_location_id=USGS-01646500,USGS-07010000,USGS-08158000"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/monitoring-locations/items?"],
+      "json": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+            },
+            "id": "USGS-01646500",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_name": "Mississippi River at St. Louis, MO"
+            },
+            "id": "USGS-07010000",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "monitoring_location_name": "Colorado Rv at Austin, TX"
+            },
+            "id": "USGS-08158000",
+            "geometry": null
+          }
+        ],
+        "numberReturned": 3,
+        "links": [
+          {
+            "type": "application/geo+json",
+            "rel": "self",
+            "title": "This document as GeoJSON",
+            "href": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items?f=json&skipGeometry=true&properties=monitoring_location_name&id=USGS-01646500,USGS-07010000,USGS-08158000"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["/continuous/items", "USGS-01646500", "parameter_code=00065"],
+      "json": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_10047m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "b5fe6206-24db-4a25-94a3-dfe079b7ed68",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9987m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "a328b8d8-3219-4cf9-9d89-619a4507b6d8",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9927m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "e73acd7f-849e-4e68-b4fb-4daa4d93a5b0",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9867m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "60ea6d98-5e54-4beb-9cce-86514556d51f",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9807m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "82b986aa-4df8-4dc8-9fa3-93bb88b430f2",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9747m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "22cd8d74-6d14-499f-ba49-b18c12be04f2",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9687m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "56654b4a-60df-4593-8818-27f9cfdbaa18",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9627m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "1c9c41e7-4282-4372-b118-c6e6f14bb00e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9567m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "0f53ec9c-67f3-4a4f-b52a-1f04fdc39ef5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9507m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "55218426-3a4a-444a-b71d-dd50a08872dd",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9447m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "ae45a1e6-ccb2-417d-a032-c7a0f9242277",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9387m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f2a002da-e840-4fa9-8e44-4cb75701fae1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9327m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "ec6dfa44-73fc-4ad4-9764-83cb629f6cb0",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9267m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d3249a9b-5789-4185-939c-163c78ba1242",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9207m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2e745a36-12db-41af-a89b-c036f198524c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9147m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "64dfe44e-f896-42fe-b06b-11d8dcd73b28",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9087m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "688b45d6-ce19-47f5-a639-63933a79caae",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_9027m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "78901ee4-0506-432a-b139-78633d045797",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8967m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "eadbc88f-762d-4525-b282-d3ddbe8b24f1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8907m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "3fdf1e68-dc8d-4896-97b4-7bdc75a9d19c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8847m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "75cd6c35-2b20-4248-bf6b-b981b78942f6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8787m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "04114f39-8d3a-4937-a088-bb53632504ea",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8727m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "01f9af95-ef8d-40ce-8912-1a03a02f7c82",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8667m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7963bd0c-91de-4d67-a731-c7705b1a7f4e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8607m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "5e473b1c-6835-4520-9caf-9c1d0df11a5c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8547m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "89cd87a0-7fe4-4800-a368-a8b19d3a1847",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8487m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "388ec301-27f2-4391-9ed2-62ed91608dad",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8427m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "45176898-fdc2-440b-b4cd-c924586f6b27",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8367m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "c2fbc770-31dc-46a8-b69a-4ab77402375a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8307m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "99c98871-8f7f-4b62-b5f1-fef0bfafcdc1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8247m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7baf9702-a5b3-4da4-abdd-d36bd952c982",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8187m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2bad3a0b-148b-4b35-b4ca-139ad148c4ab",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8127m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "a64225c3-56e4-47df-9819-54e270b24f1a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8067m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "0c817bbe-c460-43eb-9aa4-3fdfa3245d69",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_8007m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6fce5791-69a8-4bb8-bf5c-05ebb5a5c1ed",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7947m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8619bbe6-a562-4c71-9caa-a9bb95c33456",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7887m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "770f5643-f38e-4a01-b98b-42d66f7c6d59",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7827m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "9353f672-fd7c-4baf-b732-293b76f6b3b3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7767m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f413544b-247f-4fde-86fc-fff731818018",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7707m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "67093f53-df24-457f-a797-90457874910c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7647m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "132f5030-5546-436f-95cc-5d850a57f8ac",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7587m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6451bf25-3ec4-4bbc-9e9b-265f605ffafd",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7527m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "c972c1b8-5259-4b54-bdce-12f294a904da",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7467m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "ead7ca22-ca99-4871-89d7-03aca3e5c5ec",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7407m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "ef5956ed-d1bf-407e-aea0-0d2ce8aa9e4b",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7347m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "380eda60-2a58-4293-81e4-cb6885aeffec",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7287m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "1ea858d3-06ec-4d0d-b176-a7b21cc0648a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7227m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "125ff26a-0c4e-4a0c-aaad-956c7dae61c1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7167m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "cbacb6d8-132f-44aa-9cf6-eb008bdd39b9",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7107m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "0d780e3a-9a39-42c3-b72d-490a55967cc2",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_7047m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "dd0523f1-4c81-439f-8213-490a0a9eb751",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6987m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "35706f23-e24d-4e63-9a60-ca2c2fdbd709",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6927m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d50b77ce-d5b7-4fe3-bc8e-75d66ec9b7b8",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6867m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "82752151-cca9-4c0e-8093-3913bf9b5878",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6807m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8973d180-6be0-42b3-92d3-e2c1cecf59e0",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6747m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "aafd2c9b-5b26-413d-be20-43144ed17ac4",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6687m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8ecb9a2a-d88a-4696-a6cc-e546559fe704",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6627m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "9b4aa392-f59c-4a86-ad3e-6e4c711c35a6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6567m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "12902e99-8699-45ee-8452-058a7382b77f",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6507m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "14c308e6-d484-44ea-b7aa-eca67f6de261",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6447m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "3d0a90a7-0afe-49e8-ac80-b6be06fa7ee1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6387m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "bc1ba0d7-c91e-4521-b77f-33ebbf473e43",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6327m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "fc369101-9ff7-474c-984e-de022820254e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6267m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "960ab96a-bfcc-44ed-bcc5-ec681c7948db",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6207m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2d600e33-eaec-44b1-9b6e-9cd50143cce8",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6147m__",
+              "value": "2.82",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "807d6ca8-8478-4f8c-9442-4c33e43a464c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6087m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6f3ba719-0d1f-4b5c-97fb-91ff2f6d80d6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_6027m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "bb9981a5-e262-4e1b-966e-b1140a779ec5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5967m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "49269ea3-558b-459b-92c0-e03203bba1af",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5907m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6015a549-2c19-4b4a-bc12-33f110906ef6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5847m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "fd608ab5-63f9-418d-9e4c-40caed71f730",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5787m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "08fb71e2-b716-4f14-9bc4-92991f094661",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5727m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7ae0f6d7-6140-4080-aad4-bbc50727e0eb",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5667m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "10bdd6c9-d778-4e8b-a1e4-6f2666c76fe5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5607m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "cc8219fd-c515-4f46-8314-8d0ab720d4c5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5547m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "60c6cf61-37ed-47da-8ff6-195bd858b608",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5487m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "806572ce-62f7-46cb-883b-050e81bcc29e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5427m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "87fb9126-9a9a-42a0-99d5-e6ca93c78515",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5367m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f04b3b30-edc0-4a28-b047-1950538cf7c7",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5307m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "5c453818-9557-4dfc-8dd4-4f2f3af9fb76",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5247m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8a134a82-be76-4c44-9b5c-c626ad687649",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5187m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2f05e75f-38d7-4e23-b089-d0656409cca7",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5127m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "4402576c-6f56-4d33-8add-288060287bc8",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5067m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8c5aad82-0a3e-4083-a227-6e5d32ecfe96",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_5007m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "81cedc6f-8277-4df4-ac0f-e3bc0c2c8c06",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4947m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "058512fc-1b32-48de-a148-491da5443395",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4887m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "cfe28082-654e-43ea-9572-473fcad70260",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4827m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "313deb47-e38a-49eb-a9f4-fbdbfdd0c304",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4767m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "05c87877-a580-4899-a151-01a4430013d5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4707m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "3385bd1e-0413-49ce-8d2c-db7dc6e914d6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4647m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "e89f8342-2134-4284-868d-49f4e6d60ed7",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4587m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "089c0581-cf93-46e4-911e-de3033e9e7d3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4527m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "1bd7bfe2-d320-444f-905d-9ee2b5e32dab",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4467m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "4557d8f8-d00a-458c-b999-9850b2c33439",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4407m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "3c912f70-167a-4d3c-b10e-9f6e5f9e5d90",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4347m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "825bc7f4-7393-4e59-924d-e5146d3817a9",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4287m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7ed68905-3722-4257-b02d-2008d7c60531",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4227m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "80028714-7465-4916-8f68-5bd3dd51a6b1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4167m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6b95ba67-8c3e-4ac8-aae5-267bad9ea015",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4107m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "60e8b67c-7d1f-459a-a4a1-5042439187ba",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_4047m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6153e718-9a90-48ba-a2e9-7579e68c4a4d",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3987m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "03c3c9ba-a553-4a55-a28d-79c19dd1819a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3927m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "ebe91831-a2b5-4889-8d5e-7136b4dd3c91",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3867m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f21a2cb6-4ad4-4bce-a186-0174f8703579",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3807m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f52f5935-8399-43c0-8b2a-8b2326511c28",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3747m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "c3704b94-5c74-4e66-b46a-9dfff3f4a4c2",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3687m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "29956e8f-be0a-4d11-a71f-be67e9a0bff8",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3627m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2570059a-6ecc-4962-be7e-8142e3ff8c56",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3567m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7d7a6347-87f8-44d3-b457-c210d4fe55a7",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3507m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f72088d1-6e29-446a-baa1-48ade447ae4f",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3447m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "320923be-e78a-4285-8419-4b1bd5351fe6",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3387m__",
+              "value": "2.81",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "70d11406-0128-41ab-b501-8cf4623efcdb",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3327m__",
+              "value": "2.80",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8ccf7108-72cf-414c-9f7d-ac967d6a808e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3267m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d88c9e45-73f6-447f-bd54-bbff5d868e96",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3207m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "95736ecd-5279-4812-9594-96aa1afb1f10",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3147m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "bda7da42-7432-45a8-a5c2-67f46a3c88a1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3087m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "e3467dea-d7c3-43db-92bd-f15adcda53cc",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_3027m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "be75ba5e-d161-4446-aff0-c2c4c35490e5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2967m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "4039f385-6e42-495b-9cfb-b63769a2c49b",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2907m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "0a6848a9-2ffc-418d-8cc7-640974a3ca40",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2847m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "61e3f3b5-5d57-4018-96ee-bb0face1d2a3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2787m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "9e0fcc52-f3b2-4c05-8f8c-2356c2d292c5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2727m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "b3eb4680-fcf8-421b-ba85-c7114420604a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2667m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "e6eec153-ac16-488b-9ed3-46aa0437b3c5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2607m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6e0879af-e836-47d3-8665-b4d0285188db",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2547m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f45c9cdc-e006-4da8-b854-4b5a733df283",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2487m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "91a1907c-17a7-4c5d-9de8-57aa8964eec2",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2427m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "bd41a5ad-3f43-4aa4-b8ee-6964a79132c3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2367m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d773264a-721a-4b83-95bd-56a5f29d2e39",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2307m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "0d46583a-eb35-46c2-aea8-3d5adcdf7de3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2247m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "5dfd3349-a1a2-4994-b3a6-de1df4d33c50",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2187m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "05ff8286-4146-4f67-b173-a3526093bc0a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2127m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "efc25fcd-1027-4306-ae2b-7226aa5db91e",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2067m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "a424487a-9b6d-44f5-b5a7-208b2f19d6fc",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_2007m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "9c1843d5-42ec-4676-8c2f-67e497f5fd31",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1947m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "e2e20735-aa42-4c27-88b9-e94f7abfdd5c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1887m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7aeed8a0-f872-4011-b220-c74fecb65344",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1827m__",
+              "value": "2.79",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "bd905e87-7c04-4340-9881-cd92dde02151",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1767m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "31978434-30ab-49bf-b2dd-3d6cb8530df1",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1707m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "2c1dca59-b587-4fea-93c9-b6b77ae98fc0",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1647m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "01130829-2e5e-497c-8589-b9dc6480b75c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1587m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "4c6eed45-722c-4dac-b4d0-343af11a178a",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1527m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "378afac5-c1f0-4630-8a5f-088ece4e37d0",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1467m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "64df812e-7577-4e1a-924d-88f49b90fe80",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1407m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "548e2e14-4925-4f68-9c31-334ece1b2f72",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1347m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "a510f91a-8a18-44c6-a1a1-f53ad1e90b27",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1287m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "a796b933-0afc-46b0-8f3d-e34869017aa5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1227m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "fd455fde-498c-4782-9872-e947efe13c24",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1167m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "18f92c5a-9b03-4049-9e44-005f5773f59c",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1107m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "45012067-dc75-4d83-843e-1a2d274cee03",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_1047m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "5eae98b0-652a-4483-97d5-b929f9f0c2a5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_987m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "19755e62-4c94-47fe-9a73-83fd9b4f0d53",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_927m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "c45413d3-cb77-4cec-898e-db70eb2cdeab",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_867m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "f0cba571-9289-4060-8bf7-f630e823b4f3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_807m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "133cc7f1-9417-45e2-9c2b-1974cb3a36f3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_747m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "40367799-e49e-4d9f-acb4-4e7b9dbe4a07",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_687m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "7a89a01f-9b0f-4255-9b1c-48b9eddaacc3",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_627m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "8c0e1670-0eb5-4edc-af0c-c3cb06fc26ee",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_567m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "6bee8b22-0faf-4ba8-85c0-fdf9c68d1ec5",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_507m__",
+              "value": "2.77",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "60687333-2ca5-470a-84ad-f4aca079d797",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_447m__",
+              "value": "2.78",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "31fd3b1a-d663-430f-82c6-33daa6093cfc",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_387m__",
+              "value": "2.76",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "5ac956bc-be41-4220-8873-1676f90a9477",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_327m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "3d63fcdd-0c7f-4b3e-ade5-58e4b64402bd",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_267m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "d94f2dd8-f2e3-45ba-9dce-5a3733067273",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_207m__",
+              "value": "2.75",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "21e1fdf8-fdc8-4f42-b695-cf0c37d4bdab",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_147m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "dd76bef2-6aa8-4df4-9324-fe647d3e8b82",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_87m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "b1645ab5-2bf7-4190-a6fd-4ed0321ee626",
+            "geometry": null
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "time": "__AGO_27m__",
+              "value": "2.74",
+              "time_series_id": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+            },
+            "id": "cbb37c5a-eb21-4f5f-8163-e5c60cbd7724",
+            "geometry": null
+          }
+        ],
+        "numberReturned": 168,
+        "links": [
+          {
+            "type": "application/geo+json",
+            "rel": "self",
+            "title": "This document as GeoJSON",
+            "href": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&time=P7D&properties=time,value&skipGeometry=true&limit=3000"
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.water.noaa.gov/nwps/v1/gauges/01646500"],
+      "json": {
+        "lid": "BRKM2",
+        "usgsId": "01646500",
+        "reachId": "4512772",
+        "name": "Potomac River near Washington DC (Little Falls)",
+        "description": "",
+        "rfc": {
+          "abbreviation": "MARFC",
+          "name": "Middle Atlantic River Forecast Center"
+        },
+        "wfo": {
+          "abbreviation": "LWX",
+          "name": "Sterling"
+        },
+        "state": {
+          "abbreviation": "MD",
+          "name": "Maryland"
+        },
+        "county": "Montgomery",
+        "timeZone": "EST5EDT",
+        "latitude": 38.949722222222,
+        "longitude": -77.127777777778,
+        "pedts": {
+          "observed": "HGIRG",
+          "forecast": "HGIFF"
+        },
+        "status": {
+          "observed": {
+            "primary": 2.74,
+            "primaryUnit": "ft",
+            "secondary": 1.64,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          },
+          "forecast": {
+            "primary": 2.7,
+            "primaryUnit": "ft",
+            "secondary": 1.48,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          }
+        },
+        "flood": {
+          "stageUnits": "ft",
+          "flowUnits": "cfs",
+          "categories": {
+            "major": {
+              "stage": 14,
+              "flow": -9999
+            },
+            "moderate": {
+              "stage": 12,
+              "flow": -9999
+            },
+            "minor": {
+              "stage": 10,
+              "flow": -9999
+            },
+            "action": {
+              "stage": 5,
+              "flow": 22000
+            }
+          },
+          "crests": {
+            "historic": [
+              {
+                "occurredTime": "1936-03-19T16:45:00Z",
+                "stage": 28.1,
+                "flow": 484000,
+                "preliminary": "R",
+                "olddatum": true
+              },
+              {
+                "occurredTime": "1942-10-17T05:45:00Z",
+                "stage": 26.88,
+                "flow": 447000,
+                "preliminary": "O",
+                "olddatum": true
+              }
+            ],
+            "recent": [
+              {
+                "occurredTime": "2025-05-16T02:45:00Z",
+                "stage": 11.73,
+                "flow": 160200,
+                "preliminary": "P",
+                "olddatum": false
+              },
+              {
+                "occurredTime": "2022-05-09T03:45:00Z",
+                "stage": 10.16,
+                "flow": 117999,
+                "preliminary": "P",
+                "olddatum": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "match": ["api.water.noaa.gov/nwps/v1/gauges/07010000"],
+      "json": {
+        "lid": "EADM7",
+        "usgsId": "07010000",
+        "reachId": "3624735",
+        "name": "Mississippi River at St. Louis",
+        "description": "",
+        "rfc": {
+          "abbreviation": "NCRFC",
+          "name": "North Central River Forecast Center"
+        },
+        "wfo": {
+          "abbreviation": "LSX",
+          "name": "St. Charles"
+        },
+        "state": {
+          "abbreviation": "MO",
+          "name": "Missouri"
+        },
+        "county": "St. Louis City",
+        "timeZone": "CST6CDT",
+        "latitude": 38.628888888889,
+        "longitude": -90.179722222222,
+        "pedts": {
+          "observed": "HGIR2",
+          "forecast": "HGIFF"
+        },
+        "status": {
+          "observed": {
+            "primary": 10.06,
+            "primaryUnit": "ft",
+            "secondary": 195,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          },
+          "forecast": {
+            "primary": 10,
+            "primaryUnit": "ft",
+            "secondary": 194,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          }
+        },
+        "flood": {
+          "stageUnits": "ft",
+          "flowUnits": "cfs",
+          "categories": {
+            "major": {
+              "stage": 40,
+              "flow": -9999
+            },
+            "moderate": {
+              "stage": 35,
+              "flow": -9999
+            },
+            "minor": {
+              "stage": 30,
+              "flow": -9999
+            },
+            "action": {
+              "stage": 28,
+              "flow": -9999
+            }
+          },
+          "crests": {
+            "historic": [
+              {
+                "occurredTime": "1993-08-01T00:00:00Z",
+                "stage": 49.58,
+                "flow": 1070000,
+                "preliminary": "R",
+                "olddatum": false
+              },
+              {
+                "occurredTime": "2019-06-09T02:30:00Z",
+                "stage": 46.02,
+                "flow": 941000,
+                "preliminary": "O",
+                "olddatum": false
+              }
+            ],
+            "recent": [
+              {
+                "occurredTime": "2026-05-01T10:00:00Z",
+                "stage": 29.68,
+                "flow": 517000,
+                "preliminary": "O",
+                "olddatum": false
+              },
+              {
+                "occurredTime": "2024-07-10T08:00:00Z",
+                "stage": 32.33,
+                "flow": 553000,
+                "preliminary": "O",
+                "olddatum": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "match": ["api.water.noaa.gov/nwps/v1/gauges/08158000"],
+      "json": {
+        "lid": "ACRT2",
+        "usgsId": "08158000",
+        "reachId": "5781917",
+        "name": "Colorado River (TX) at Austin",
+        "description": "",
+        "rfc": {
+          "abbreviation": "WGRFC",
+          "name": "West Gulf River Forecast Center"
+        },
+        "wfo": {
+          "abbreviation": "EWX",
+          "name": "New Braunfels"
+        },
+        "state": {
+          "abbreviation": "TX",
+          "name": "Texas"
+        },
+        "county": "Travis",
+        "timeZone": "CST6CDT",
+        "latitude": 30.246111111111,
+        "longitude": -97.68,
+        "pedts": {
+          "observed": "HGIRG",
+          "forecast": "HGIFF"
+        },
+        "status": {
+          "observed": {
+            "primary": 17.64,
+            "primaryUnit": "ft",
+            "secondary": 2.68,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          },
+          "forecast": {
+            "primary": 18.4,
+            "primaryUnit": "ft",
+            "secondary": 3.48,
+            "secondaryUnit": "kcfs",
+            "floodCategory": "no_flooding",
+            "validTime": "__AGO_30m__"
+          }
+        },
+        "flood": {
+          "stageUnits": "ft",
+          "flowUnits": "cfs",
+          "categories": {
+            "major": {
+              "stage": 42,
+              "flow": -9999
+            },
+            "moderate": {
+              "stage": 38,
+              "flow": -9999
+            },
+            "minor": {
+              "stage": 33,
+              "flow": -9999
+            },
+            "action": {
+              "stage": 25,
+              "flow": -9999
+            }
+          },
+          "crests": {
+            "historic": [
+              {
+                "occurredTime": "1869-07-07T00:00:00Z",
+                "stage": 51,
+                "flow": 550000,
+                "preliminary": "R",
+                "olddatum": false
+              },
+              {
+                "occurredTime": "1935-06-15T00:00:00Z",
+                "stage": 50,
+                "flow": 481000,
+                "preliminary": "O",
+                "olddatum": false
+              }
+            ],
+            "recent": [
+              {
+                "occurredTime": "2015-10-30T18:00:00Z",
+                "stage": 33.22,
+                "flow": 32129,
+                "preliminary": "P",
+                "olddatum": false
+              },
+              {
+                "occurredTime": "2015-05-26T00:40:00Z",
+                "stage": 34.09,
+                "flow": 34400,
+                "preliminary": "O",
+                "olddatum": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

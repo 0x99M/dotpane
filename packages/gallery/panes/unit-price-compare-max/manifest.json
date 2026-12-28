@@ -1,0 +1,37 @@
+{
+  "name": "Price book",
+  "description": "A book of the products you buy and the prices you have seen for them at each store, ranked by price per 100 g, kg, oz, lb, litre or item. Type a price you see in a shop and it is checked against the best one saved. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 5] },
+  "props": {
+    "currency": {
+      "type": "select",
+      "label": "Currency",
+      "options": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD",
+        "AUD",
+        "NZD",
+        "CHF",
+        "SEK",
+        "NOK",
+        "DKK",
+        "JPY",
+        "INR",
+        "SGD",
+        "ZAR",
+        "BRL",
+        "MXN"
+      ],
+      "default": "USD"
+    },
+    "measure": {
+      "type": "select",
+      "label": "Show prices per",
+      "options": ["100 g or 100 ml", "kg or litre", "oz or fl oz", "lb or fl oz"],
+      "default": "100 g or 100 ml"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Snake trail",
+  "description": "Steer a growing lime trail across a dotted board to eat seeds without hitting the edge or yourself. Arrow keys, WASD or the buttons steer; your best score is kept.",
+  "size": { "default": [4, 4], "min": [3, 4] },
+  "props": {
+    "speed": {
+      "type": "select",
+      "label": "Speed",
+      "options": ["Slow", "Normal", "Fast"],
+      "default": "Normal"
+    }
+  },
+  "network": []
+}

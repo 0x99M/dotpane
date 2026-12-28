@@ -1,0 +1,20 @@
+{
+  "name": "Front inboxes",
+  "description": "Up to three Front inboxes in one queue, the longest waiting first, with open conversations counted per inbox, tag and teammate, and an Archive button on each conversation.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "inboxes": {
+      "type": "string[]",
+      "label": "Inbox names or IDs, up to three (empty for your first three)",
+      "default": []
+    }
+  },
+  "secrets": {
+    "FRONT_TOKEN": {
+      "label": "Front API token with access to your shared inboxes",
+      "hosts": ["api2.frontapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api2.frontapp.com"]
+}

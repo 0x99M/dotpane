@@ -1,0 +1,22 @@
+{
+  "order": 3117,
+  "plan": "max",
+  "extends": "hn-jobs",
+  "summary": "The Hacker News \"Who is hiring?\" thread as a job board, with filters, full posts and a saved list.",
+  "tags": ["hacker-news", "jobs", "hiring", "search", "remote"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Fetch.",
+      "text": "Every hour the pane asks the HN Algolia search API for this month's (or last month's) \"Who is hiring?\" thread and all its job posts, the top-level comments, in one call. No key is needed; answers are cached for 30 minutes."
+    },
+    {
+      "head": "Filter.",
+      "text": "Turn each of your words on or off, choose any or every word, remote or on-site, and type to narrow further. All filtering happens in the pane, so it costs no calls."
+    },
+    {
+      "head": "Keep.",
+      "text": "Click a post to read it in full, open it on Hacker News, or star it. Starred posts stay in the Saved tab, in this pane's own storage, even after the month ends."
+    }
+  ]
+}

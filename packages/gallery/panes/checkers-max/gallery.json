@@ -1,0 +1,26 @@
+{
+  "order": 4905,
+  "plan": "max",
+  "extends": "checkers",
+  "summary": "Checkers with four computer levels, two-player mode, rule variants, undo, hints, a move list and a record.",
+  "tags": ["fun", "games", "board-game", "strategy", "checkers", "two-player"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set the table.",
+      "text": "Play the computer at Easy to Expert, or pass the pane between two players. Pick required or optional captures, short kings or flying kings that move and capture along a whole diagonal."
+    },
+    {
+      "head": "Think.",
+      "text": "The computer runs an alpha-beta search, deepened step by step inside 0.14 seconds and following captures to the end. Higher levels look further and never play loose."
+    },
+    {
+      "head": "Help.",
+      "text": "Undo takes back your move and the reply. Hint runs the same search for you and marks the move it likes. Every move is listed in numbered square notation."
+    },
+    {
+      "head": "Record.",
+      "text": "Wins, losses and draws per level and the game in progress are kept in dash.storage, so you can close the pane mid-game."
+    }
+  ]
+}

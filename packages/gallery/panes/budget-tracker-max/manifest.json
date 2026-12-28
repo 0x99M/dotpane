@@ -1,0 +1,28 @@
+{
+  "name": "Budget book",
+  "description": "A monthly budget with categories and their own limits, charts of where the money went, the last 12 months side by side, recurring expenses added on their day, and a CSV export. Kept in pane storage; no network.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "budget": { "type": "number", "label": "Monthly budget", "default": 2000, "min": 0 },
+    "currency": { "type": "string", "label": "Currency (ISO code, such as USD)", "default": "USD" },
+    "categories": {
+      "type": "string[]",
+      "label": "Categories",
+      "default": [
+        "Groceries",
+        "Rent",
+        "Transport",
+        "Eating out",
+        "Shopping",
+        "Fun",
+        "Bills",
+        "Other"
+      ]
+    },
+    "limits": {
+      "type": "string[]",
+      "label": "Category limits as Category=amount, such as Groceries=400",
+      "default": ["Groceries=400", "Eating out=150", "Shopping=200", "Fun=100"]
+    }
+  }
+}

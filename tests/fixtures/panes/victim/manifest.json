@@ -1,0 +1,13 @@
+{
+  "name": "Victim",
+  "description": "Fetches mock-upstream with TEST_TOKEN every second.",
+  "size": { "default": [3, 2] },
+  "secrets": {
+    "TEST_TOKEN": {
+      "label": "Test token",
+      "hosts": ["upstream.mock.dotpane.com"],
+      "required": true
+    }
+  },
+  "network": ["upstream.mock.dotpane.com"]
+}

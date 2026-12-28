@@ -1,0 +1,21 @@
+{
+  "order": 714,
+  "plan": "pro",
+  "summary": "The time you tracked in Clockify today, by project, with the running timer.",
+  "tags": ["clockify", "time-tracking", "timer", "productivity"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Find.",
+      "text": "The first time, the pane asks Clockify's API who you are and which workspace is active, in the region set in settings, and keeps both IDs."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes it asks for today's time entries with their projects, with your API key as a placeholder; Clockify's Free plan allows 30 calls an hour."
+    },
+    {
+      "head": "Count.",
+      "text": "It adds up the day by project with a bar in each project's colour. A running timer is shown on lime and counted up every second in the pane."
+    }
+  ]
+}

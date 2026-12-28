@@ -1,0 +1,21 @@
+{
+  "name": "Wrike tasks",
+  "description": "The active Wrike tasks assigned to you, the soonest due first, with their importance and dates.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "host": {
+      "type": "select",
+      "label": "Wrike data centre",
+      "options": ["www.wrike.com", "app-eu.wrike.com", "app-us2.wrike.com"],
+      "default": "www.wrike.com"
+    }
+  },
+  "secrets": {
+    "WRIKE_TOKEN": {
+      "label": "Wrike permanent access token",
+      "hosts": ["www.wrike.com", "app-eu.wrike.com", "app-us2.wrike.com"],
+      "required": true
+    }
+  },
+  "network": ["www.wrike.com", "app-eu.wrike.com", "app-us2.wrike.com"]
+}

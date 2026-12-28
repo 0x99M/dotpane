@@ -1,0 +1,22 @@
+{
+  "order": 3707,
+  "plan": "max",
+  "extends": "baserow-table",
+  "summary": "A Baserow table with search, filters, sorting and paging, plus a form to add rows.",
+  "tags": ["baserow", "database", "no-code", "table", "forms"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes, and whenever you press Apply or turn a page, the pane reads 50 rows from api.baserow.io with your database token as a placeholder."
+    },
+    {
+      "head": "Narrow.",
+      "text": "Search all fields, filter one field (contains, empty, more or less than) and sort by any field; Baserow does the filtering, so counts and pages stay right."
+    },
+    {
+      "head": "Add.",
+      "text": "The Add row tab builds a form from the table's text, number, date, checkbox and single select fields and creates the row in Baserow."
+    }
+  ]
+}

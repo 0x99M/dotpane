@@ -1,0 +1,20 @@
+{
+  "order": 3308,
+  "summary": "Active Rollbar error items of one project, newest first, with level, environment and occurrence counts.",
+  "tags": ["rollbar", "errors", "exceptions", "observability", "devops", "monitoring"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane lists your project's active items from api.rollbar.com, with a project access token (read scope) as a placeholder in the request header."
+    },
+    {
+      "head": "Count.",
+      "text": "Chips count the active items by level, from critical down to debug. The header shows the project's total of active items at the chosen levels."
+    },
+    {
+      "head": "List.",
+      "text": "Items with the newest occurrence come first, each with its level, item number, environment, total occurrences and when it first and last happened. Set levels and an environment in settings."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Markdown notebook",
+  "description": "Up to 60 Markdown notes in one pane, with search across all of them, #tags to group them, tables, and task boxes you tick in the preview. Write, preview or both side by side. Kept in pane storage.",
+  "size": { "default": [8, 5], "min": [5, 4] },
+  "props": {
+    "view": {
+      "type": "select",
+      "label": "Open on",
+      "options": ["Split", "Write", "Preview"],
+      "default": "Split"
+    }
+  },
+  "network": []
+}

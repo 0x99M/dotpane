@@ -1,0 +1,34 @@
+<div class="pane">
+  <header>
+    <span>Intercom team inbox</span>
+    <span id="count"></span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="label">Open</span><span id="t-open" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Waiting for you</span
+      ><span id="t-waiting" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Unassigned</span
+      ><span id="t-unassigned" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile">
+      <span class="label">Snoozed</span
+      ><span id="t-snoozed" data-dash-private class="value">–</span>
+    </div>
+    <div class="tile hi">
+      <span class="label">Longest wait</span><span id="t-longest" class="value">–</span>
+    </div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-queue" aria-selected="true">Queue</button>
+    <button type="button" role="tab" id="tab-people" aria-selected="false">Teammates</button>
+    <button type="button" role="tab" id="tab-teams" aria-selected="false">Teams</button>
+    <button type="button" role="tab" id="tab-waits" aria-selected="false">Wait times</button>
+  </div>
+  <ol id="list" class="list" role="tabpanel"></ol>
+  <p id="note" class="note">Loading…</p>
+</div>

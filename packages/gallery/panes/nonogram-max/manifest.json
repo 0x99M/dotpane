@@ -1,0 +1,25 @@
+{
+  "name": "Nonogram workshop",
+  "description": "Picture logic puzzles from 5×5 to 15×15, made in the pane in three picture styles, each with exactly one solution. Undo, hints, auto-cross, a timer, a live preview and your best and average times per size.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "size": {
+      "type": "select",
+      "label": "Size of a new puzzle",
+      "options": ["5×5", "8×8", "10×10", "12×12", "15×15"],
+      "default": "10×10"
+    },
+    "style": {
+      "type": "select",
+      "label": "Kind of picture",
+      "options": ["Mirrored", "Shapes", "Random"],
+      "default": "Mirrored"
+    },
+    "autoCross": {
+      "type": "boolean",
+      "label": "Cross out the rest of a line once its numbers are met",
+      "default": true
+    }
+  },
+  "network": []
+}

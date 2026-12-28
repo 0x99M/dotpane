@@ -1,0 +1,26 @@
+{
+  "order": 3819,
+  "plan": "max",
+  "extends": "mini-gantt",
+  "summary": "A Gantt chart with dependency arrows, milestones, progress, zoom and a task editor.",
+  "tags": ["planning", "projects", "timeline", "gantt", "milestones", "productivity"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Plan.",
+      "text": "Add tasks and milestones, then open one to set its dates, progress and the task it waits for. Arrows link each task to the one before it."
+    },
+    {
+      "head": "Shift.",
+      "text": "When a task moves later, every task that waits for it moves too, so the plan stays in order. Turn this off in the pane settings to see conflicts in red instead."
+    },
+    {
+      "head": "Zoom.",
+      "text": "Switch between days, weeks and months, step through time, or jump back to today. Late tasks and missed milestones are marked."
+    },
+    {
+      "head": "Keep.",
+      "text": "Up to 40 tasks are kept in dash.storage and saved a second after the last change."
+    }
+  ]
+}

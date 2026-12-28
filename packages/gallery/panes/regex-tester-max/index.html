@@ -1,0 +1,85 @@
+<div class="pane">
+  <div class="pattern">
+    <span aria-hidden="true">/</span>
+    <input
+      id="pattern"
+      spellcheck="false"
+      autocomplete="off"
+      aria-label="Pattern"
+      placeholder="pattern"
+    />
+    <span aria-hidden="true">/</span>
+    <div class="flags" role="group" aria-label="Flags">
+      <button type="button" data-flag="g" title="Global: every match">g</button>
+      <button type="button" data-flag="i" title="Ignore case">i</button>
+      <button type="button" data-flag="m" title="Multiline: ^ and $ at each line">m</button>
+      <button type="button" data-flag="s" title="Dot matches new lines">s</button>
+      <button type="button" data-flag="u" title="Unicode">u</button>
+      <button type="button" data-flag="y" title="Sticky: only at lastIndex">y</button>
+    </div>
+  </div>
+  <div class="work">
+    <div class="col">
+      <textarea
+        id="text"
+        data-dash-private
+        spellcheck="false"
+        maxlength="20000"
+        aria-label="Test text"
+        placeholder="Text to test"
+      ></textarea>
+      <div
+        role="group"
+        id="view"
+        data-dash-private
+        class="view"
+        aria-label="Text with matches marked"
+      ></div>
+      <div class="foot">
+        <p id="status" class="status" aria-live="polite"></p>
+        <button id="run" type="button" class="primary" hidden>Run anyway</button>
+      </div>
+    </div>
+    <div class="col">
+      <div class="tabs" role="tablist" aria-label="Tools">
+        <button type="button" role="tab" data-tab="groups">Groups</button>
+        <button type="button" role="tab" data-tab="replace">Replace</button>
+        <button type="button" role="tab" data-tab="saved">Saved</button>
+        <button type="button" role="tab" data-tab="cheat">Cheat sheet</button>
+      </div>
+      <div data-panel="groups" id="groups" data-dash-private class="panel scroll"></div>
+      <div data-panel="replace" class="panel">
+        <input
+          id="repl"
+          spellcheck="false"
+          aria-label="Replace with"
+          placeholder="Replace with, e.g. $1 or $<name>"
+        />
+        <div
+          role="group"
+          id="replaced"
+          data-dash-private
+          class="view out"
+          aria-label="Text after replacing"
+        ></div>
+        <div class="foot">
+          <p id="repl-sum" class="status" aria-live="polite"></p>
+          <button id="copy" type="button" class="quiet">Copy result</button>
+        </div>
+      </div>
+      <div data-panel="saved" class="panel">
+        <div class="foot">
+          <input
+            id="name"
+            maxlength="40"
+            placeholder="Name for this pattern"
+            aria-label="Name for this pattern"
+          />
+          <button id="save" type="button" class="primary">Save</button>
+        </div>
+        <ul id="saved" data-dash-private class="saved scroll"></ul>
+      </div>
+      <div data-panel="cheat" id="cheat" class="panel scroll cheat"></div>
+    </div>
+  </div>
+</div>

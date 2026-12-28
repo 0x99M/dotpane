@@ -1,0 +1,20 @@
+{
+  "name": "Anagram sprint",
+  "description": "Timed rounds of anagrams: unscramble as many words as you can before the clock runs out, with hints, streak bonuses, a round summary, your best score for every setting and a chart of recent rounds.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "duration": {
+      "type": "select",
+      "label": "Round length",
+      "options": ["1 minute", "90 seconds", "2 minutes", "3 minutes"],
+      "default": "90 seconds"
+    },
+    "length": {
+      "type": "select",
+      "label": "Word length",
+      "options": ["Mixed", "4–5 letters", "6 letters", "7–8 letters"],
+      "default": "Mixed"
+    }
+  },
+  "network": []
+}

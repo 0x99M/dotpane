@@ -1,0 +1,60 @@
+<div class="pane">
+  <header>
+    <span id="who" data-dash-private>WaniKani study</span>
+    <span id="note"></span>
+  </header>
+  <ul class="tiles">
+    <li id="t-lessons">
+      <p class="label">Lessons</p>
+      <p id="lessons" class="big">–</p>
+    </li>
+    <li id="t-reviews">
+      <p class="label">Reviews</p>
+      <p id="reviews" class="big">–</p>
+    </li>
+    <li>
+      <p class="label">Next reviews</p>
+      <p id="next" class="mid">–</p>
+    </li>
+    <li>
+      <p class="label" id="level-label">Level</p>
+      <p id="kanji" class="mid">–</p>
+      <div class="track" id="kanji-track" role="img" aria-label="Kanji passed at this level">
+        <span id="kanji-fill"></span>
+        <i></i>
+      </div>
+    </li>
+  </ul>
+  <div class="body">
+    <section>
+      <div class="row">
+        <h3>Reviews in the next 24 hours</h3>
+        <span id="day-total" class="small"></span>
+      </div>
+      <svg
+        id="forecast"
+        viewBox="0 0 480 90"
+        preserveAspectRatio="none"
+        role="img"
+        aria-label="Review forecast"
+      >
+        <g id="bars"></g>
+        <polyline id="cum" points=""></polyline>
+        <line x1="0" x2="480" y1="89.5" y2="89.5" class="base"></line>
+      </svg>
+      <div class="row axis"><span>Now</span><span>+12 h</span><span>+24 h</span></div>
+      <h3>Items by stage</h3>
+      <ul id="stages" class="stages"></ul>
+    </section>
+    <section>
+      <h3>Days per level</h3>
+      <ol id="levels" class="levels"></ol>
+      <div class="row">
+        <h3>Weak items</h3>
+        <span id="weak-total" class="small"></span>
+      </div>
+      <ul id="weak" class="weak"></ul>
+    </section>
+  </div>
+  <p id="msg" class="msg" hidden></p>
+</div>

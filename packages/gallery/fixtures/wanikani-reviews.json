@@ -1,0 +1,166 @@
+{
+  "responses": [
+    {
+      "match": ["api.wanikani.com/v2/summary"],
+      "json": {
+        "object": "report",
+        "url": "https://api.wanikani.com/v2/summary",
+        "data_updated_at": "__AGO_1m__",
+        "data": {
+          "lessons": [
+            {
+              "available_at": "__AGO_1m__",
+              "subject_ids": [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+            }
+          ],
+          "next_reviews_at": "__AGO_1m__",
+          "reviews": [
+            {
+              "available_at": "__AGO_1m__",
+              "subject_ids": [
+                8761, 8762, 8763, 8764, 8765, 8766, 8767, 8768, 8769, 8770, 8771, 8772, 8773, 8774,
+                8775, 8776, 8777, 8778, 8779, 8780, 8781, 8782, 8783, 8784, 8785, 8786, 8787, 8788,
+                8789, 8790, 8791, 8792, 8793, 8794, 8795, 8796, 8797
+              ]
+            },
+            {
+              "available_at": "__IN_30m__",
+              "subject_ids": [
+                9000, 9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9009, 9010, 9011
+              ]
+            },
+            {
+              "available_at": "__IN_90m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_150m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_210m__",
+              "subject_ids": [9012, 9013, 9014, 9015]
+            },
+            {
+              "available_at": "__IN_270m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_330m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_390m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_450m__",
+              "subject_ids": [9016, 9017, 9018, 9019, 9020, 9021, 9022, 9023, 9024]
+            },
+            {
+              "available_at": "__IN_510m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_570m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_630m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_690m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_750m__",
+              "subject_ids": [
+                9025, 9026, 9027, 9028, 9029, 9030, 9031, 9032, 9033, 9034, 9035, 9036, 9037, 9038,
+                9039, 9040, 9041, 9042, 9043, 9044, 9045
+              ]
+            },
+            {
+              "available_at": "__IN_810m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_870m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_930m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_990m__",
+              "subject_ids": [9046, 9047, 9048]
+            },
+            {
+              "available_at": "__IN_1050m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_1110m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_1170m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_1230m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_1290m__",
+              "subject_ids": [
+                9049, 9050, 9051, 9052, 9053, 9054, 9055, 9056, 9057, 9058, 9059, 9060, 9061, 9062
+              ]
+            },
+            {
+              "available_at": "__IN_1350m__",
+              "subject_ids": []
+            },
+            {
+              "available_at": "__IN_1410m__",
+              "subject_ids": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "match": ["api.wanikani.com/v2/user"],
+      "json": {
+        "object": "user",
+        "url": "https://api.wanikani.com/v2/user",
+        "data_updated_at": "__AGO_2d__",
+        "data": {
+          "id": "5a6a5234-a392-4a87-8f3f-33342afe8a42",
+          "username": "example_user",
+          "level": 12,
+          "profile_url": "https://www.wanikani.com/users/example_user",
+          "started_at": "2025-05-11T00:52:18.958466Z",
+          "current_vacation_started_at": null,
+          "subscription": {
+            "active": true,
+            "type": "recurring",
+            "max_level_granted": 60,
+            "period_ends_at": "2027-05-11T13:32:19.485748Z"
+          },
+          "preferences": {
+            "default_voice_actor_id": 1,
+            "extra_study_autoplay_audio": false,
+            "lessons_autoplay_audio": false,
+            "lessons_batch_size": 5,
+            "lessons_presentation_order": "ascending_level_then_subject",
+            "reviews_autoplay_audio": false,
+            "reviews_display_srs_indicator": true,
+            "reviews_presentation_order": "shuffled"
+          }
+        }
+      }
+    }
+  ]
+}

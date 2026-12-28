@@ -1,0 +1,26 @@
+{
+  "name": "Square sales today",
+  "description": "Today's Square sales at a glance: takings so far, the number of payments and the average ticket, sales by hour, and the latest payments.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "environment": {
+      "type": "select",
+      "label": "Square environment",
+      "options": ["production", "sandbox"],
+      "default": "production"
+    },
+    "location": {
+      "type": "string",
+      "label": "Location ID (empty for your main location)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "SQUARE_TOKEN": {
+      "label": "Square personal access token (Payments read)",
+      "hosts": ["connect.squareup.com", "connect.squareupsandbox.com"],
+      "required": true
+    }
+  },
+  "network": ["connect.squareup.com", "connect.squareupsandbox.com"]
+}

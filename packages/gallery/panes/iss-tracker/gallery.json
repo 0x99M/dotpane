@@ -1,0 +1,20 @@
+{
+  "order": 1012,
+  "summary": "The International Space Station on a world map, moving every few seconds, with its height and speed.",
+  "tags": ["space", "iss", "science", "maps", "satellites"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Orbit.",
+      "text": "Once an hour the pane fetches the ISS's orbit (a two-line element set) from the free Where the ISS at? API. No key is needed."
+    },
+    {
+      "head": "Work out.",
+      "text": "Every 5 seconds it works out where the station is from that orbit, with Kepler's equation and the drift caused by Earth's bulge. It stays within about 15 km."
+    },
+    {
+      "head": "Draw.",
+      "text": "A lime dot marks the ISS on an SVG world map. The shaded circle around it is the part of Earth that can see the station."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Unit converter Max",
+  "description": "Eleven categories, including speed, data, area, energy and cooking (cups to grams by ingredient). Shows the value in every unit at once and keeps favourite pairs and recent conversions in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Category to open with",
+      "options": [
+        "Length",
+        "Weight",
+        "Temperature",
+        "Volume",
+        "Area",
+        "Speed",
+        "Data",
+        "Energy",
+        "Pressure",
+        "Time",
+        "Cooking"
+      ],
+      "default": "Length"
+    }
+  },
+  "network": []
+}

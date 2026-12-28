@@ -1,0 +1,34 @@
+{
+  "storage": {
+    "wheels": [
+      {
+        "id": "settings",
+        "name": "Lunch",
+        "items": [
+          { "label": "Pizza", "w": 3 },
+          { "label": "Sushi", "w": 1 },
+          { "label": "Tacos", "w": 2 }
+        ],
+        "removed": [],
+        "removeMode": false
+      },
+      {
+        "id": "1763200000000",
+        "name": "Stand-up order",
+        "items": [
+          { "label": "Ana", "w": 1 },
+          { "label": "Ben", "w": 1 },
+          { "label": "Chloe", "w": 1 },
+          { "label": "Dev", "w": 1 }
+        ],
+        "removed": ["Ben"],
+        "removeMode": true
+      }
+    ],
+    "active": "1763200000000",
+    "history": [
+      { "label": "Ben", "wheel": "Stand-up order", "at": 1763190000000 },
+      { "label": "Pizza", "wheel": "Lunch", "at": 1763100000000 }
+    ]
+  }
+}

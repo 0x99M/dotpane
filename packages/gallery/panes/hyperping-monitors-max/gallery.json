@@ -1,0 +1,27 @@
+{
+  "order": 3319,
+  "plan": "max",
+  "extends": "hyperping-monitors",
+  "summary": "Hyperping monitors with SLA, a downtime timeline, the outage log and Pause or Resume.",
+  "note": "Hyperping’s API is on its paid plans; a key from a free plan won’t work.",
+  "tags": ["hyperping", "uptime", "monitoring", "sla", "outages", "devops", "incidents"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Hyperping for your monitors, their SLA report for the chosen period and the latest outages, with your API token as a placeholder."
+    },
+    {
+      "head": "Measure.",
+      "text": "Pick a monitor to see its SLA, total downtime, outage count and mean time to recovery, and a timeline of when it was down. That report is fetched at most every 30 minutes."
+    },
+    {
+      "head": "Look back.",
+      "text": "The Outages tab lists ongoing outages first, then resolved ones, with the status code, where it was seen and how long it lasted."
+    },
+    {
+      "head": "Act.",
+      "text": "Pause a monitor during planned work and resume it after. The button asks for a second click before it changes anything."
+    }
+  ]
+}

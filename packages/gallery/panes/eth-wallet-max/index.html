@@ -1,0 +1,53 @@
+<div class="pane">
+  <header>
+    <div class="total">
+      <span class="label">All wallets</span>
+      <strong id="total" data-dash-private>–</strong>
+      <span id="totalUsd" class="sub" data-dash-private></span>
+    </div>
+    <span id="gasPill" class="pill" hidden></span>
+  </header>
+  <nav class="tabs" role="group" aria-label="View">
+    <button type="button" data-tab="Wallets">Wallets</button>
+    <button type="button" data-tab="Activity">Activity</button>
+    <button type="button" data-tab="Tokens">Tokens</button>
+    <button type="button" data-tab="Gas">Gas</button>
+  </nav>
+  <section id="Wallets" class="view">
+    <ul id="wallets" class="list" data-dash-private></ul>
+  </section>
+  <section id="Activity" class="view" hidden>
+    <div class="bar">
+      <span id="actWho" class="who" data-dash-private></span>
+      <div class="tabs small" role="group" aria-label="Kind of activity">
+        <button type="button" data-kind="eth" aria-pressed="true">ETH</button>
+        <button type="button" data-kind="tokens" aria-pressed="false">Tokens</button>
+      </div>
+    </div>
+    <ul id="activity" class="list" data-dash-private></ul>
+  </section>
+  <section id="Tokens" class="view" hidden>
+    <div class="bar">
+      <span id="tokWho" class="who" data-dash-private></span><span id="tokAt" class="sub"></span>
+    </div>
+    <ul id="tokens" class="list" data-dash-private></ul>
+  </section>
+  <section id="Gas" class="view" hidden>
+    <div class="tiles">
+      <div><span class="label">Safe</span><strong id="gSafe">–</strong></div>
+      <div><span class="label">Normal</span><strong id="gPropose">–</strong></div>
+      <div><span class="label">Fast</span><strong id="gFast">–</strong></div>
+      <div><span class="label">Base fee</span><strong id="gBase">–</strong></div>
+    </div>
+    <p class="sub">Gwei per gas · how full the last blocks were</p>
+    <svg
+      id="ratio"
+      viewBox="0 0 100 40"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="Gas used in recent blocks"
+    ></svg>
+    <p id="gBlock" class="sub"></p>
+  </section>
+  <p id="note" class="note">Loading…</p>
+</div>

@@ -1,0 +1,26 @@
+{
+  "name": "Prediction markets",
+  "description": "Open yes/no questions on Manifold, the play-money prediction market: the crowd's chance for each, how much was traded today and when it closes. Filter by topic. No key needed.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "sort": {
+      "type": "select",
+      "label": "Show",
+      "options": ["Most traded today", "Most popular", "Most liquid", "Closing soon", "Newest"],
+      "default": "Most traded today"
+    },
+    "topic": {
+      "type": "string",
+      "label": "Search words (optional), such as election or AI",
+      "default": ""
+    },
+    "count": {
+      "type": "number",
+      "label": "Markets to show",
+      "default": 8,
+      "min": 1,
+      "max": 20
+    }
+  },
+  "network": ["api.manifold.markets"]
+}

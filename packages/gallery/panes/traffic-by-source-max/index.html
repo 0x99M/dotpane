@@ -1,0 +1,38 @@
+<div class="pane">
+  <header>
+    <span id="title" data-dash-private class="title">Traffic</span>
+    <span id="status" class="status" role="status">Loading…</span>
+  </header>
+  <div class="tiles">
+    <div class="tile">
+      <span class="k">Visitors</span>
+      <span id="v-visitors" data-dash-private class="v">–</span>
+      <span id="c-visitors" data-dash-private class="c"></span>
+    </div>
+    <div class="tile">
+      <span class="k">Pageviews</span>
+      <span id="v-pageviews" data-dash-private class="v">–</span>
+      <span id="c-pageviews" data-dash-private class="c"></span>
+    </div>
+    <div class="tile">
+      <span class="k">Bounce rate</span>
+      <span id="v-bounce_rate" data-dash-private class="v">–</span>
+      <span id="c-bounce_rate" data-dash-private class="c"></span>
+    </div>
+    <div class="tile">
+      <span class="k">Visit duration</span>
+      <span id="v-visit_duration" data-dash-private class="v">–</span>
+      <span id="c-visit_duration" data-dash-private class="c"></span>
+    </div>
+  </div>
+  <svg
+    id="line"
+    data-dash-private
+    viewBox="0 0 300 60"
+    preserveAspectRatio="none"
+    role="img"
+    aria-label="Loading"
+  ></svg>
+  <div id="views" class="views" role="group" aria-label="Break down by"></div>
+  <ol id="rows" class="rows"></ol>
+</div>

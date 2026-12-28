@@ -1,0 +1,21 @@
+{
+  "order": 3012,
+  "plan": "pro",
+  "summary": "The latest active discussions of a GitHub repository, with category and answer marks.",
+  "tags": ["github", "community", "discussions"],
+  "refresh": "Every 15 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 15 minutes the pane makes one GitHub GraphQL call for the 15 most recently active discussions of the repository in its settings, with your token as a placeholder."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the title, its category, who started it, the comment count and when it was last active."
+    },
+    {
+      "head": "Answers.",
+      "text": "Questions in Q&A categories get a mark: a lime tick once answered, a grey question mark until then."
+    }
+  ]
+}

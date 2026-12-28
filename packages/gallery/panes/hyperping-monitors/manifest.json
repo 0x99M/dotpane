@@ -1,0 +1,21 @@
+{
+  "name": "Hyperping monitors",
+  "description": "Your Hyperping uptime monitors, up, down or paused, with the ones that are down first and a warning when a certificate or domain is close to expiring.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "props": {
+    "show": {
+      "type": "select",
+      "label": "Show",
+      "options": ["All monitors", "Only down or paused"],
+      "default": "All monitors"
+    }
+  },
+  "secrets": {
+    "HYPERPING_TOKEN": {
+      "label": "Hyperping API token (project settings, Developers)",
+      "hosts": ["api.hyperping.io"],
+      "required": true
+    }
+  },
+  "network": ["api.hyperping.io"]
+}

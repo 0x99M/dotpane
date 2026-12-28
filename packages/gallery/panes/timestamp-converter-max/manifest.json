@@ -1,0 +1,22 @@
+{
+  "name": "Time converter",
+  "description": "Unix timestamps and dates in every format and zone you need, the ISO week and day of the year, a batch converter for a whole list of timestamps with CSV copy, and the time between two dates in days, hours and business days.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "zones": {
+      "type": "string[]",
+      "label": "Time zones to show, such as Asia/Tokyo (up to 8)",
+      "default": [
+        "UTC",
+        "America/Los_Angeles",
+        "America/New_York",
+        "Europe/London",
+        "Europe/Berlin",
+        "Asia/Kolkata",
+        "Asia/Tokyo",
+        "Australia/Sydney"
+      ]
+    }
+  },
+  "network": []
+}

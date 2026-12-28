@@ -1,0 +1,27 @@
+{
+  "name": "Trello kanban",
+  "description": "A Trello board as columns: move cards between lists, tick off due dates, and filter by member, label or what is due this week.",
+  "size": { "default": [8, 5], "min": [4, 4] },
+  "props": {
+    "board": {
+      "type": "string",
+      "label": "Board link or ID (trello.com/b/…)",
+      "default": ""
+    }
+  },
+  "secrets": {
+    "TRELLO_KEY": {
+      "label": "Trello API key (from your Power-Up's admin page)",
+      "hosts": ["api.trello.com"],
+      "required": true,
+      "in": "url"
+    },
+    "TRELLO_TOKEN": {
+      "label": "Trello token made with that key (read and write)",
+      "hosts": ["api.trello.com"],
+      "required": true,
+      "in": "url"
+    }
+  },
+  "network": ["api.trello.com"]
+}

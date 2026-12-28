@@ -1,0 +1,13 @@
+{
+  "name": "Timestamp converter",
+  "description": "Turn a Unix timestamp (seconds or milliseconds, found automatically) into a date, or a date into a timestamp. Shows ISO 8601, UTC, your local time, how long ago it was, and the time in the zones you choose.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "zones": {
+      "type": "string[]",
+      "label": "Time zones to show, such as Asia/Tokyo (up to 6)",
+      "default": ["UTC", "America/New_York", "Europe/London", "Asia/Tokyo"]
+    }
+  },
+  "network": []
+}

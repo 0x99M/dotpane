@@ -1,0 +1,26 @@
+{
+  "order": 1707,
+  "plan": "max",
+  "extends": "subscription-tracker",
+  "summary": "Subscriptions in any currency, with yearly cost by category and a calendar of renewals.",
+  "tags": ["subscriptions", "money", "bills", "home", "renewals", "chart", "calendar"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Add.",
+      "text": "Each subscription has a price in its own currency, a billing cycle, the next renewal and a category. Edit or delete it from the list."
+    },
+    {
+      "head": "Convert.",
+      "text": "Prices in other currencies are turned into your main currency with the rates from the pane settings, such as EUR=1.08. Nothing is fetched."
+    },
+    {
+      "head": "Chart.",
+      "text": "By category shows what each category costs a year, largest first, with its share of the total."
+    },
+    {
+      "head": "Calendar.",
+      "text": "The calendar marks every renewal of the month, with the amount and the month's total; step forward through the coming months."
+    }
+  ]
+}

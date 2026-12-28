@@ -1,0 +1,21 @@
+{
+  "order": 4922,
+  "summary": "Your open Jira issues, or any JQL search, with status, priority and due date.",
+  "note": "Jira Cloud only. Your email and API token are two secrets, joined on the server as Jira's Basic sign-in.",
+  "tags": ["jira", "atlassian", "issues", "productivity", "project-management", "devops"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes one call to your Jira site's search API runs the JQL in settings, with your email and API token as a Basic placeholder that Dotpane fills in on the server."
+    },
+    {
+      "head": "Order.",
+      "text": "Issues come in the JQL's order: by default your open issues, highest priority first, then the most recently updated."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the issue key, summary, status with its colour, priority and due date. Overdue dates are marked, and the summary opens the issue in Jira."
+    }
+  ]
+}

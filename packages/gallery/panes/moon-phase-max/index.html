@@ -1,0 +1,31 @@
+<div class="pane">
+  <section class="side" aria-label="The Moon on the chosen day">
+    <div class="hero">
+      <div id="big" class="big"></div>
+      <div>
+        <span id="day" class="muted"></span>
+        <strong id="name">Moon</strong>
+        <span id="lit" class="muted"></span>
+      </div>
+    </div>
+    <dl>
+      <dt>Moonrise</dt>
+      <dd id="rise">--:--</dd>
+      <dt>Moonset</dt>
+      <dd id="set">--:--</dd>
+    </dl>
+    <p id="up" class="muted"></p>
+    <h2>Coming up</h2>
+    <ol id="next"></ol>
+    <p id="note" role="status"></p>
+  </section>
+  <section class="month" aria-label="Phases this month">
+    <header>
+      <button id="prev" type="button" aria-label="Previous month">‹</button>
+      <strong id="month" aria-live="polite">Month</strong>
+      <button id="today" type="button">Today</button>
+      <button id="nextm" type="button" aria-label="Next month">›</button>
+    </header>
+    <div id="cal" class="cal"></div>
+  </section>
+</div>

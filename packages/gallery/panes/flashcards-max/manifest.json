@@ -1,0 +1,15 @@
+{
+  "name": "Flashcard trainer",
+  "description": "Several decks of flashcards on a spaced-repetition schedule in the style of SM-2: grade each card Again, Hard, Good or Easy and it comes back just before you would forget it. Daily due counts, review stats and a 14-day chart, and import or export a deck as front | back lines. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [5, 4] },
+  "props": {
+    "newPerDay": {
+      "type": "number",
+      "label": "New cards a day",
+      "default": 10,
+      "min": 1,
+      "max": 100
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,21 @@
+{
+  "order": 702,
+  "plan": "pro",
+  "summary": "Your Todoist tasks for today and the overdue ones, the most urgent first.",
+  "tags": ["todoist", "tasks", "productivity", "todo"],
+  "refresh": "Every 5 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 5 minutes the pane asks Todoist's API for the tasks matching its filter, \"today | overdue\" unless you change it, with your API token as a placeholder."
+    },
+    {
+      "head": "Order.",
+      "text": "Overdue tasks come first, then the rest by priority and by time of day."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has a priority mark, the task, when it is due and its labels."
+    }
+  ]
+}

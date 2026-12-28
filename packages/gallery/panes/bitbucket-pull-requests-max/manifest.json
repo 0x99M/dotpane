@@ -1,0 +1,20 @@
+{
+  "name": "Bitbucket review queue",
+  "description": "Open pull requests across up to five Bitbucket Cloud repositories, sorted into waiting, approved, changes requested and drafts, with every reviewer's state and buttons to approve, request changes or decline. One repository needs a repository access token; several need a workspace or project access token.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "repos": {
+      "type": "string[]",
+      "label": "Repositories (workspace/repository), up to 5",
+      "default": ["atlassian/atlassian-connect-express"]
+    }
+  },
+  "secrets": {
+    "BITBUCKET_TOKEN": {
+      "label": "Bitbucket access token with Pull requests write (workspace token for many)",
+      "hosts": ["api.bitbucket.org"],
+      "required": true
+    }
+  },
+  "network": ["api.bitbucket.org"]
+}

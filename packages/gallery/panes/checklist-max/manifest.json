@@ -1,0 +1,12 @@
+{
+  "name": "Checklists",
+  "description": "Several to-do lists with due dates, drag to reorder, and a history of what you finished. Kept in pane storage.",
+  "size": { "default": [7, 5], "min": [6, 4] },
+  "props": {
+    "lists": {
+      "type": "string[]",
+      "label": "Lists to start with (only used while the pane is empty)",
+      "default": ["Home", "Work", "Shopping"]
+    }
+  }
+}

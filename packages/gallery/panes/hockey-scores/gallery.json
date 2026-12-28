@@ -1,0 +1,22 @@
+{
+  "order": 4614,
+  "plan": "pro",
+  "summary": "Today's hockey games in a league: scores, the live period and start times.",
+  "note": "API-Sports’ free plan allows 100 calls a day for each sport and may not cover the current season.",
+  "tags": ["sports", "hockey", "nhl", "scores", "api-sports"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks API-Sports for today's games in the league, in your time zone, with your key as a placeholder. That is 48 of the free plan's 100 calls a day."
+    },
+    {
+      "head": "Score.",
+      "text": "Each game shows both teams and the score, with live games marked by their period, finished ones as Final (with OT or SO) and the rest by start time."
+    },
+    {
+      "head": "Explain.",
+      "text": "If your plan does not cover the season, or the day's calls are used up, the pane shows API-Sports' own message instead."
+    }
+  ]
+}

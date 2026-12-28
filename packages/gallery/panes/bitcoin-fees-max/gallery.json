@@ -1,0 +1,26 @@
+{
+  "order": 815,
+  "plan": "max",
+  "extends": "bitcoin-fees",
+  "summary": "Bitcoin fees, projected and latest blocks, and confirmations of a transaction you follow.",
+  "tags": ["bitcoin", "crypto", "fees", "mempool", "blocks", "blockchain"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks mempool.space's public API, which needs no key, for recommended fees, the projected next blocks and the latest mined blocks."
+    },
+    {
+      "head": "Project.",
+      "text": "Six bars show the next blocks the mempool would fill, each with its median fee, fee range and number of transactions."
+    },
+    {
+      "head": "Mined.",
+      "text": "The latest eight blocks list their height, mining pool, age, transaction count and median fee."
+    },
+    {
+      "head": "Follow.",
+      "text": "Put a transaction id in settings to see it go from unconfirmed to its number of confirmations. Once confirmed its block is kept in dash.storage and not asked for again."
+    }
+  ]
+}

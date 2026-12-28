@@ -1,0 +1,737 @@
+{
+  "props": {
+    "projectId": "proj1ab2c3d4",
+    "projectName": "Weather app",
+    "projectId2": "proj5e6f7a8b",
+    "projectName2": "Recipes app"
+  },
+  "responses": [
+    {
+      "match": ["/v2/projects/proj1ab2c3d4/metrics/overview"],
+      "json": {
+        "object": "overview_metrics",
+        "metrics": [
+          {
+            "object": "overview_metric",
+            "id": "active_trials",
+            "name": "Active Trials",
+            "description": "Active Trials",
+            "unit": "#",
+            "period": "P0D",
+            "value": 48,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_subscriptions",
+            "name": "Active Subscriptions",
+            "description": "Active Subscriptions",
+            "unit": "#",
+            "period": "P0D",
+            "value": 612,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "mrr",
+            "name": "MRR",
+            "description": "MRR",
+            "unit": "$",
+            "period": "P28D",
+            "value": 4821.37,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "revenue",
+            "name": "Revenue",
+            "description": "Revenue",
+            "unit": "$",
+            "period": "P28D",
+            "value": 5190.12,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "new_customers",
+            "name": "New Customers",
+            "description": "New Customers",
+            "unit": "#",
+            "period": "P28D",
+            "value": 1340,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_users",
+            "name": "Active Users",
+            "description": "Active Users",
+            "unit": "#",
+            "period": "P28D",
+            "value": 9875,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          }
+        ],
+        "currency": "USD"
+      }
+    },
+    {
+      "match": ["/v2/projects/proj5e6f7a8b/metrics/overview"],
+      "json": {
+        "object": "overview_metrics",
+        "metrics": [
+          {
+            "object": "overview_metric",
+            "id": "active_trials",
+            "name": "Active Trials",
+            "description": "Active Trials",
+            "unit": "#",
+            "period": "P0D",
+            "value": 21,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_subscriptions",
+            "name": "Active Subscriptions",
+            "description": "Active Subscriptions",
+            "unit": "#",
+            "period": "P0D",
+            "value": 188,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "mrr",
+            "name": "MRR",
+            "description": "MRR",
+            "unit": "$",
+            "period": "P28D",
+            "value": 1290.5,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "revenue",
+            "name": "Revenue",
+            "description": "Revenue",
+            "unit": "$",
+            "period": "P28D",
+            "value": 1402.75,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "new_customers",
+            "name": "New Customers",
+            "description": "New Customers",
+            "unit": "#",
+            "period": "P28D",
+            "value": 410,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          },
+          {
+            "object": "overview_metric",
+            "id": "active_users",
+            "name": "Active Users",
+            "description": "Active Users",
+            "unit": "#",
+            "period": "P28D",
+            "value": 2210,
+            "last_updated_at": "__UNIX_AGO_40m__",
+            "last_updated_at_iso8601": "__AGO_40m__"
+          }
+        ],
+        "currency": "USD"
+      }
+    },
+    {
+      "match": ["/v2/projects/proj1ab2c3d4/charts/mrr", "resolution=0"],
+      "json": {
+        "object": "chart_data",
+        "category": "revenue",
+        "display_type": "line",
+        "display_name": "MRR",
+        "description": "Monthly recurring revenue, normalized to a month.",
+        "documentation_link": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart",
+        "last_computed_at": null,
+        "start_date": null,
+        "end_date": null,
+        "yaxis_currency": "USD",
+        "filtering_allowed": true,
+        "segmenting_allowed": true,
+        "resolution": "day",
+        "values": [
+          {
+            "cohort": "__UNIX_AGO_90d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4104.2
+          },
+          {
+            "cohort": "__UNIX_AGO_89d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4121.0
+          },
+          {
+            "cohort": "__UNIX_AGO_88d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4123.1
+          },
+          {
+            "cohort": "__UNIX_AGO_87d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4137.8
+          },
+          {
+            "cohort": "__UNIX_AGO_86d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4137.8
+          },
+          {
+            "cohort": "__UNIX_AGO_85d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4150.4
+          },
+          {
+            "cohort": "__UNIX_AGO_84d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4148.3
+          },
+          {
+            "cohort": "__UNIX_AGO_83d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4158.8
+          },
+          {
+            "cohort": "__UNIX_AGO_82d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4154.6
+          },
+          {
+            "cohort": "__UNIX_AGO_81d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4163.0
+          },
+          {
+            "cohort": "__UNIX_AGO_80d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4156.7
+          },
+          {
+            "cohort": "__UNIX_AGO_79d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4163.0
+          },
+          {
+            "cohort": "__UNIX_AGO_78d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4154.6
+          },
+          {
+            "cohort": "__UNIX_AGO_77d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4158.8
+          },
+          {
+            "cohort": "__UNIX_AGO_76d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4175.6
+          },
+          {
+            "cohort": "__UNIX_AGO_75d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4177.7
+          },
+          {
+            "cohort": "__UNIX_AGO_74d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4192.4
+          },
+          {
+            "cohort": "__UNIX_AGO_73d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4192.4
+          },
+          {
+            "cohort": "__UNIX_AGO_72d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4205.0
+          },
+          {
+            "cohort": "__UNIX_AGO_71d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4202.9
+          },
+          {
+            "cohort": "__UNIX_AGO_70d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4213.4
+          },
+          {
+            "cohort": "__UNIX_AGO_69d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4209.2
+          },
+          {
+            "cohort": "__UNIX_AGO_68d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4217.6
+          },
+          {
+            "cohort": "__UNIX_AGO_67d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4211.3
+          },
+          {
+            "cohort": "__UNIX_AGO_66d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4217.6
+          },
+          {
+            "cohort": "__UNIX_AGO_65d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4209.2
+          },
+          {
+            "cohort": "__UNIX_AGO_64d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4213.4
+          },
+          {
+            "cohort": "__UNIX_AGO_63d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4230.2
+          },
+          {
+            "cohort": "__UNIX_AGO_62d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4232.3
+          },
+          {
+            "cohort": "__UNIX_AGO_61d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4247.0
+          },
+          {
+            "cohort": "__UNIX_AGO_60d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4247.0
+          },
+          {
+            "cohort": "__UNIX_AGO_59d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4259.6
+          },
+          {
+            "cohort": "__UNIX_AGO_58d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4257.5
+          },
+          {
+            "cohort": "__UNIX_AGO_57d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4268.0
+          },
+          {
+            "cohort": "__UNIX_AGO_56d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4263.8
+          },
+          {
+            "cohort": "__UNIX_AGO_55d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4272.2
+          },
+          {
+            "cohort": "__UNIX_AGO_54d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4265.9
+          },
+          {
+            "cohort": "__UNIX_AGO_53d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4272.2
+          },
+          {
+            "cohort": "__UNIX_AGO_52d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4263.8
+          },
+          {
+            "cohort": "__UNIX_AGO_51d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4268.0
+          },
+          {
+            "cohort": "__UNIX_AGO_50d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4284.8
+          },
+          {
+            "cohort": "__UNIX_AGO_49d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4286.9
+          },
+          {
+            "cohort": "__UNIX_AGO_48d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4301.6
+          },
+          {
+            "cohort": "__UNIX_AGO_47d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4301.6
+          },
+          {
+            "cohort": "__UNIX_AGO_46d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4314.2
+          },
+          {
+            "cohort": "__UNIX_AGO_45d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4312.1
+          },
+          {
+            "cohort": "__UNIX_AGO_44d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4322.6
+          },
+          {
+            "cohort": "__UNIX_AGO_43d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4318.4
+          },
+          {
+            "cohort": "__UNIX_AGO_42d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4326.8
+          },
+          {
+            "cohort": "__UNIX_AGO_41d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4320.5
+          },
+          {
+            "cohort": "__UNIX_AGO_40d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4326.8
+          },
+          {
+            "cohort": "__UNIX_AGO_39d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4318.4
+          },
+          {
+            "cohort": "__UNIX_AGO_38d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4322.6
+          },
+          {
+            "cohort": "__UNIX_AGO_37d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4339.4
+          },
+          {
+            "cohort": "__UNIX_AGO_36d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4341.5
+          },
+          {
+            "cohort": "__UNIX_AGO_35d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4356.2
+          },
+          {
+            "cohort": "__UNIX_AGO_34d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4356.2
+          },
+          {
+            "cohort": "__UNIX_AGO_33d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4368.8
+          },
+          {
+            "cohort": "__UNIX_AGO_32d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4366.7
+          },
+          {
+            "cohort": "__UNIX_AGO_31d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4377.2
+          },
+          {
+            "cohort": "__UNIX_AGO_30d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4373.0
+          },
+          {
+            "cohort": "__UNIX_AGO_29d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4381.4
+          },
+          {
+            "cohort": "__UNIX_AGO_28d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4375.1
+          },
+          {
+            "cohort": "__UNIX_AGO_27d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4381.4
+          },
+          {
+            "cohort": "__UNIX_AGO_26d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4373.0
+          },
+          {
+            "cohort": "__UNIX_AGO_25d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4377.2
+          },
+          {
+            "cohort": "__UNIX_AGO_24d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4394.0
+          },
+          {
+            "cohort": "__UNIX_AGO_23d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4396.1
+          },
+          {
+            "cohort": "__UNIX_AGO_22d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4410.8
+          },
+          {
+            "cohort": "__UNIX_AGO_21d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4410.8
+          },
+          {
+            "cohort": "__UNIX_AGO_20d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4423.4
+          },
+          {
+            "cohort": "__UNIX_AGO_19d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4421.3
+          },
+          {
+            "cohort": "__UNIX_AGO_18d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4431.8
+          },
+          {
+            "cohort": "__UNIX_AGO_17d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4427.6
+          },
+          {
+            "cohort": "__UNIX_AGO_16d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4436.0
+          },
+          {
+            "cohort": "__UNIX_AGO_15d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4429.7
+          },
+          {
+            "cohort": "__UNIX_AGO_14d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4436.0
+          },
+          {
+            "cohort": "__UNIX_AGO_13d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4427.6
+          },
+          {
+            "cohort": "__UNIX_AGO_12d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4431.8
+          },
+          {
+            "cohort": "__UNIX_AGO_11d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4448.6
+          },
+          {
+            "cohort": "__UNIX_AGO_10d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4450.7
+          },
+          {
+            "cohort": "__UNIX_AGO_9d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4465.4
+          },
+          {
+            "cohort": "__UNIX_AGO_8d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4465.4
+          },
+          {
+            "cohort": "__UNIX_AGO_7d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4478.0
+          },
+          {
+            "cohort": "__UNIX_AGO_6d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4475.9
+          },
+          {
+            "cohort": "__UNIX_AGO_5d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4486.4
+          },
+          {
+            "cohort": "__UNIX_AGO_4d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4482.2
+          },
+          {
+            "cohort": "__UNIX_AGO_3d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4490.6
+          },
+          {
+            "cohort": "__UNIX_AGO_2d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4484.3
+          },
+          {
+            "cohort": "__UNIX_AGO_1d__",
+            "incomplete": false,
+            "measure": 0,
+            "value": 4490.6
+          },
+          {
+            "cohort": "__UNIX_AGO_0d__",
+            "incomplete": true,
+            "measure": 0,
+            "value": 4482.2
+          }
+        ],
+        "summary": {},
+        "yaxis": "$",
+        "segments": null,
+        "segments_limit": null,
+        "measures": [
+          {
+            "display_name": "MRR",
+            "unit": "$",
+            "decimal_precision": 2
+          }
+        ]
+      }
+    }
+  ]
+}

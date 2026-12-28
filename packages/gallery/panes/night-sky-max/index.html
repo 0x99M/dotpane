@@ -1,0 +1,29 @@
+<div class="pane">
+  <header>
+    <strong id="place">Sky chart</strong>
+    <span id="sky"></span>
+  </header>
+  <div class="time">
+    <label for="slider" id="when">Now</label>
+    <input id="slider" type="range" min="0" max="96" step="1" value="0" />
+    <button type="button" id="now">Now</button>
+  </div>
+  <div class="body">
+    <svg id="chart" role="img" aria-label="Sky chart"></svg>
+    <div class="side">
+      <p id="dark"></p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Body</th>
+            <th scope="col">Now</th>
+            <th scope="col">Rises</th>
+            <th scope="col">Highest</th>
+            <th scope="col">Sets</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</div>

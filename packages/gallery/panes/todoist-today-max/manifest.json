@@ -1,0 +1,20 @@
+{
+  "name": "Todoist planner",
+  "description": "Today, the next 7 days and your projects from Todoist. Tick tasks off and add new ones without leaving the canvas.",
+  "size": { "default": [7, 5], "min": [4, 4] },
+  "props": {
+    "defaultDue": {
+      "type": "string",
+      "label": "Due date for new tasks, in Todoist's words",
+      "default": "today"
+    }
+  },
+  "secrets": {
+    "TODOIST_TOKEN": {
+      "label": "Todoist API token (Settings → Integrations → Developer)",
+      "hosts": ["api.todoist.com"],
+      "required": true
+    }
+  },
+  "network": ["api.todoist.com"]
+}

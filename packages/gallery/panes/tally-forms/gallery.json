@@ -1,0 +1,21 @@
+{
+  "order": 3510,
+  "plan": "pro",
+  "summary": "The newest submissions to a Tally form, with completed and partial counts.",
+  "tags": ["tally", "forms", "surveys", "submissions"],
+  "refresh": "Every 10 minutes",
+  "steps": [
+    {
+      "head": "Pick.",
+      "text": "Leave the form ID empty and the pane uses the Tally form you edited last; your forms are looked up once an hour."
+    },
+    {
+      "head": "Ask.",
+      "text": "Every 10 minutes the pane asks Tally's API for the 10 newest completed submissions, with your API key as a placeholder."
+    },
+    {
+      "head": "Preview.",
+      "text": "The big number counts completed submissions, partial ones are counted beside it, and each new submission shows its first answer."
+    }
+  ]
+}

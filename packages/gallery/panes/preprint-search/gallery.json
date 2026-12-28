@@ -1,0 +1,20 @@
+{
+  "order": 4302,
+  "summary": "The newest preprints for a search, from bioRxiv, medRxiv and more, through Europe PMC.",
+  "tags": ["science", "research", "preprints", "biology", "reading"],
+  "refresh": "Every hour",
+  "steps": [
+    {
+      "head": "Search.",
+      "text": "Once an hour the pane asks Europe PMC's free REST API for the 25 newest preprints that match your search words. No key is needed."
+    },
+    {
+      "head": "Show.",
+      "text": "Each row has the title, the preprint server, the first authors and how long ago it was posted."
+    },
+    {
+      "head": "Read.",
+      "text": "Choose a title and Dotpane offers to open the preprint on Europe PMC in a new tab."
+    }
+  ]
+}

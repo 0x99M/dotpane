@@ -1,0 +1,59 @@
+<div class="pane">
+  <header>
+    <div class="nav">
+      <button id="prev" type="button" class="icon" aria-label="Previous day">‹</button>
+      <strong id="day">Today</strong>
+      <button id="next" type="button" class="icon" aria-label="Next day">›</button>
+      <button id="today" type="button">Today</button>
+    </div>
+    <span id="status" data-dash-private></span>
+  </header>
+  <div class="body">
+    <section class="plan" aria-label="Timeline">
+      <div class="scroll">
+        <div id="timeline" class="timeline" role="list" aria-label="Time blocks"></div>
+      </div>
+      <form id="form" class="form">
+        <label class="sr" for="start">Start</label>
+        <input id="start" type="time" value="09:00" required />
+        <label class="sr" for="end">End</label>
+        <input id="end" type="time" value="10:00" required />
+        <label class="sr" for="kind">Kind</label>
+        <select id="kind"></select>
+        <label class="sr" for="title">Title</label>
+        <input id="title" maxlength="60" autocomplete="off" placeholder="Block title" />
+        <button id="submit" type="submit" class="primary">Add</button>
+        <button id="delete" type="button" class="danger" hidden>Delete</button>
+        <button id="cancel" type="button" hidden>Cancel</button>
+      </form>
+      <p id="msg" class="msg" role="status"></p>
+    </section>
+    <section class="side">
+      <div class="tabs" role="group" aria-label="Show">
+        <button type="button" data-tab="totals" aria-pressed="true">Totals</button>
+        <button type="button" data-tab="templates" aria-pressed="false">Templates</button>
+      </div>
+      <div id="totals" class="panel">
+        <h2 id="day-h">Today</h2>
+        <ul id="day-kinds" class="kinds"></ul>
+        <h2 id="week-h">This week</h2>
+        <svg
+          id="week"
+          class="week"
+          role="img"
+          aria-label="Hours by kind for each day of the week"
+        ></svg>
+        <ul id="week-kinds" class="legend"></ul>
+      </div>
+      <div id="templates" class="panel" hidden>
+        <form id="save-t" class="save-t">
+          <label class="sr" for="t-name">Template name</label>
+          <input id="t-name" maxlength="40" autocomplete="off" placeholder="Name this day" />
+          <button type="submit">Save day</button>
+        </form>
+        <ul id="t-list" class="t-list"></ul>
+        <p id="t-empty" class="muted">Save a planned day as a template to reuse it.</p>
+      </div>
+    </section>
+  </div>
+</div>

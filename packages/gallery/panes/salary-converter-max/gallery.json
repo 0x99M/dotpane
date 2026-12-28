@@ -1,0 +1,26 @@
+{
+  "order": 3913,
+  "plan": "max",
+  "extends": "salary-converter",
+  "summary": "Three job offers side by side before tax: total pay, commuting and pay per hour of your time.",
+  "tags": ["finance", "money", "calculator", "salary", "work", "pay", "jobs"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Enter.",
+      "text": "Fill in up to three offers: base salary, bonus, equity a year, sign-on bonus, retirement match, other benefits, hours, days off and the commute."
+    },
+    {
+      "head": "Compare.",
+      "text": "The table adds each offer up for a year and for the first year, takes off commuting costs, and marks the best figure on each row."
+    },
+    {
+      "head": "Your time.",
+      "text": "Pay per hour of your time divides the yearly total by the hours you work plus the hours spent commuting, so a shorter trip can beat a bigger salary."
+    },
+    {
+      "head": "Mix.",
+      "text": "Pay mix draws what each offer is made of; Convert turns any pay into an hour, day, week, month and year. All before tax, kept in dash.storage."
+    }
+  ]
+}

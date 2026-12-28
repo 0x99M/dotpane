@@ -1,0 +1,30 @@
+{
+  "responses": [
+    {
+      "match": ["plausible.io/api/v2/query"],
+      "method": "POST",
+      "json": {
+        "results": [
+          {
+            "metrics": [14, 52],
+            "dimensions": []
+          }
+        ],
+        "meta": {},
+        "query": {
+          "site_id": "example.com",
+          "metrics": ["visitors"],
+          "date_range": ["2026-11-15T18:00:00Z", "2026-11-15T18:05:00Z"],
+          "filters": [],
+          "dimensions": [],
+          "order_by": [["visitors", "desc"]],
+          "include": {},
+          "pagination": {
+            "offset": 0,
+            "limit": 10000
+          }
+        }
+      }
+    }
+  ]
+}

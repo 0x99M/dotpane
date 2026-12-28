@@ -1,0 +1,20 @@
+{
+  "name": "GitLab issues",
+  "description": "The open issues of a GitLab.com project, newest first, with their coloured labels, assignees, due dates and comment counts.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "project": {
+      "type": "string",
+      "label": "Project path (group/project) or ID",
+      "default": "gitlab-org/cli"
+    }
+  },
+  "secrets": {
+    "GITLAB_TOKEN": {
+      "label": "GitLab personal access token with the read_api scope",
+      "hosts": ["gitlab.com"],
+      "required": true
+    }
+  },
+  "network": ["gitlab.com"]
+}

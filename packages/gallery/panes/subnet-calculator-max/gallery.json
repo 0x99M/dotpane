@@ -1,0 +1,26 @@
+{
+  "order": 3213,
+  "plan": "max",
+  "extends": "subnet-calculator",
+  "summary": "IPv4 and IPv6 subnet facts, splits into smaller subnets, and overlap, merge and lookup for lists.",
+  "tags": ["network", "ip", "subnet", "cidr", "ipv6", "developer", "tools"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Info.",
+      "text": "Any IPv4 or IPv6 CIDR: network, host range and count, masks, compressed and expanded IPv6, the kind of range and its reverse DNS zone, with the network bits marked."
+    },
+    {
+      "head": "Split.",
+      "text": "Cut a network into equal subnets by prefix, or say how many hosts each needs and get the right size. Copy the plan as CSV."
+    },
+    {
+      "head": "Lists.",
+      "text": "Paste networks one per line, with an optional name. The pane finds every overlap, merges them into the fewest CIDRs, and shows which ones hold an address, longest match first."
+    },
+    {
+      "head": "Private.",
+      "text": "All the maths runs in your browser with 128-bit integers. Your inputs are kept in dash.storage."
+    }
+  ]
+}

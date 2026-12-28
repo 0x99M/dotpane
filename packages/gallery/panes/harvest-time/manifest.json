@@ -1,0 +1,27 @@
+{
+  "name": "Harvest today",
+  "description": "The hours you have tracked in Harvest today against a daily target, the timer that is running, and each entry with its project, task and notes.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "targetHours": {
+      "type": "number",
+      "label": "Daily target (hours)",
+      "default": 8,
+      "min": 0.5,
+      "max": 24
+    }
+  },
+  "secrets": {
+    "HARVEST_TOKEN": {
+      "label": "Harvest personal access token (id.getharvest.com/developers)",
+      "hosts": ["api.harvestapp.com"],
+      "required": true
+    },
+    "HARVEST_ACCOUNT_ID": {
+      "label": "Harvest account ID (shown next to the token)",
+      "hosts": ["api.harvestapp.com"],
+      "required": true
+    }
+  },
+  "network": ["api.harvestapp.com"]
+}

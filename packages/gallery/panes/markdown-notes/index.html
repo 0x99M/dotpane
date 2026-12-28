@@ -1,0 +1,19 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-view="write">Write</button>
+      <button type="button" role="tab" data-view="preview">Preview</button>
+    </div>
+    <span id="status" aria-live="polite"></span>
+  </header>
+  <div id="body" class="body">
+    <textarea
+      id="src"
+      data-dash-private
+      maxlength="20000"
+      aria-label="Note in Markdown"
+      placeholder="Write in Markdown"
+    ></textarea>
+    <article id="out" class="md" data-dash-private aria-label="Preview"></article>
+  </div>
+</div>

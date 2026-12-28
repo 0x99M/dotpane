@@ -1,0 +1,15 @@
+{
+  "name": "Word counter",
+  "description": "Paste or type text: words, characters, sentences, paragraphs and reading time, as you type. The text is kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "wpm": {
+      "type": "number",
+      "label": "Reading speed in words a minute",
+      "default": 238,
+      "min": 50,
+      "max": 1000
+    }
+  },
+  "network": []
+}

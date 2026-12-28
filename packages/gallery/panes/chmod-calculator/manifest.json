@@ -1,0 +1,18 @@
+{
+  "name": "chmod calculator",
+  "description": "Tick read, write and run for the owner, the group and everyone else, or type an octal mode like 755: the pane keeps both in step and shows the rwx string and the chmod command to copy. Kept in pane storage.",
+  "size": { "default": [4, 4], "min": [3, 3] },
+  "props": {
+    "mode": {
+      "type": "string",
+      "label": "Starting mode (octal)",
+      "default": "644"
+    },
+    "path": {
+      "type": "string",
+      "label": "File in the command",
+      "default": "file.txt"
+    }
+  },
+  "network": []
+}

@@ -1,0 +1,21 @@
+{
+  "order": 214,
+  "plan": "pro",
+  "summary": "The book you are reading, pages read today and how far through you are.",
+  "tags": ["reading", "books", "personal", "tracking"],
+  "refresh": null,
+  "steps": [
+    {
+      "head": "Set.",
+      "text": "Put the book's title and its number of pages in the pane settings. A new title starts again from page 0."
+    },
+    {
+      "head": "Update.",
+      "text": "Type the page you are on and press Save, or +10. The difference is added to today's pages."
+    },
+    {
+      "head": "See.",
+      "text": "The bar shows how far through you are, with the pages left and today's total. Everything is kept in dash.storage."
+    }
+  ]
+}

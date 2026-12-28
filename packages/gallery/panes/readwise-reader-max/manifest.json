@@ -1,0 +1,21 @@
+{
+  "name": "Reader triage",
+  "description": "Readwise Reader's Inbox, Later and Shortlist as tabs with their counts, a filter by type, a bar of what kinds of documents wait, and buttons to move each one to Later, the Inbox or the Archive.",
+  "size": { "default": [6, 5], "min": [4, 4] },
+  "props": {
+    "category": {
+      "type": "select",
+      "label": "Start with this type",
+      "options": ["all", "article", "email", "rss", "pdf", "epub", "tweet", "video"],
+      "default": "all"
+    }
+  },
+  "secrets": {
+    "READWISE_TOKEN": {
+      "label": "Readwise access token (readwise.io/access_token)",
+      "hosts": ["readwise.io"],
+      "required": true
+    }
+  },
+  "network": ["readwise.io"]
+}

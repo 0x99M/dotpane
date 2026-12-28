@@ -1,0 +1,769 @@
+{
+  "responses": [
+    {
+      "match": ["api.uptimerobot.com/v2/getMonitors"],
+      "method": "POST",
+      "json": {
+        "stat": "ok",
+        "pagination": {
+          "offset": 0,
+          "limit": 50,
+          "total": 4
+        },
+        "monitors": [
+          {
+            "id": 777749809,
+            "friendly_name": "Website",
+            "url": "https://example.com/",
+            "type": 1,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 2,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0,
+            "custom_uptime_ratio": "100.000-99.954-99.981",
+            "logs": [
+              {
+                "id": 1,
+                "type": 2,
+                "datetime": 1794507300,
+                "duration": 259200,
+                "reason": {
+                  "code": "200",
+                  "detail": "OK"
+                }
+              },
+              {
+                "id": 2,
+                "type": 1,
+                "datetime": 1794506820,
+                "duration": 480,
+                "reason": {
+                  "code": "503",
+                  "detail": "Service Unavailable"
+                }
+              },
+              {
+                "id": 3,
+                "type": 98,
+                "datetime": 1791310500,
+                "duration": 3196320,
+                "reason": {
+                  "code": "",
+                  "detail": "Started"
+                }
+              }
+            ],
+            "response_times": [
+              {
+                "datetime": 1794766500,
+                "value": 212
+              },
+              {
+                "datetime": 1794764700,
+                "value": 238
+              },
+              {
+                "datetime": 1794762900,
+                "value": 262
+              },
+              {
+                "datetime": 1794761100,
+                "value": 261
+              },
+              {
+                "datetime": 1794759300,
+                "value": 276
+              },
+              {
+                "datetime": 1794757500,
+                "value": 265
+              },
+              {
+                "datetime": 1794755700,
+                "value": 269
+              },
+              {
+                "datetime": 1794753900,
+                "value": 267
+              },
+              {
+                "datetime": 1794752100,
+                "value": 240
+              },
+              {
+                "datetime": 1794750300,
+                "value": 232
+              },
+              {
+                "datetime": 1794748500,
+                "value": 202
+              },
+              {
+                "datetime": 1794746700,
+                "value": 194
+              },
+              {
+                "datetime": 1794744900,
+                "value": 189
+              },
+              {
+                "datetime": 1794743100,
+                "value": 167
+              },
+              {
+                "datetime": 1794741300,
+                "value": 172
+              },
+              {
+                "datetime": 1794739500,
+                "value": 161
+              },
+              {
+                "datetime": 1794737700,
+                "value": 177
+              },
+              {
+                "datetime": 1794735900,
+                "value": 198
+              },
+              {
+                "datetime": 1794734100,
+                "value": 201
+              },
+              {
+                "datetime": 1794732300,
+                "value": 227
+              },
+              {
+                "datetime": 1794730500,
+                "value": 232
+              },
+              {
+                "datetime": 1794728700,
+                "value": 255
+              },
+              {
+                "datetime": 1794726900,
+                "value": 275
+              },
+              {
+                "datetime": 1794725100,
+                "value": 268
+              },
+              {
+                "datetime": 1794723300,
+                "value": 277
+              },
+              {
+                "datetime": 1794721500,
+                "value": 259
+              },
+              {
+                "datetime": 1794719700,
+                "value": 257
+              },
+              {
+                "datetime": 1794717900,
+                "value": 251
+              },
+              {
+                "datetime": 1794716100,
+                "value": 221
+              },
+              {
+                "datetime": 1794714300,
+                "value": 212
+              },
+              {
+                "datetime": 1794712500,
+                "value": 183
+              },
+              {
+                "datetime": 1794710700,
+                "value": 179
+              },
+              {
+                "datetime": 1794708900,
+                "value": 179
+              },
+              {
+                "datetime": 1794707100,
+                "value": 163
+              },
+              {
+                "datetime": 1794705300,
+                "value": 175
+              },
+              {
+                "datetime": 1794703500,
+                "value": 170
+              },
+              {
+                "datetime": 1794701700,
+                "value": 192
+              },
+              {
+                "datetime": 1794699900,
+                "value": 217
+              },
+              {
+                "datetime": 1794698100,
+                "value": 222
+              },
+              {
+                "datetime": 1794696300,
+                "value": 247
+              },
+              {
+                "datetime": 1794694500,
+                "value": 249
+              },
+              {
+                "datetime": 1794692700,
+                "value": 268
+              },
+              {
+                "datetime": 1794690900,
+                "value": 281
+              },
+              {
+                "datetime": 1794689100,
+                "value": 268
+              },
+              {
+                "datetime": 1794687300,
+                "value": 270
+              },
+              {
+                "datetime": 1794685500,
+                "value": 246
+              },
+              {
+                "datetime": 1794683700,
+                "value": 240
+              },
+              {
+                "datetime": 1794681900,
+                "value": 231
+              }
+            ],
+            "average_response_time": "212.000"
+          },
+          {
+            "id": 777749810,
+            "friendly_name": "API",
+            "url": "https://api.example.com/health",
+            "type": 2,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 60,
+            "status": 9,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0,
+            "custom_uptime_ratio": "98.611-99.802-99.915",
+            "logs": [
+              {
+                "id": 4,
+                "type": 1,
+                "datetime": 1794765300,
+                "duration": 1200,
+                "reason": {
+                  "code": "502",
+                  "detail": "Bad Gateway"
+                }
+              },
+              {
+                "id": 5,
+                "type": 2,
+                "datetime": 1794680100,
+                "duration": 85200,
+                "reason": {
+                  "code": "200",
+                  "detail": "OK"
+                }
+              },
+              {
+                "id": 6,
+                "type": 1,
+                "datetime": 1794679800,
+                "duration": 300,
+                "reason": {
+                  "code": "0",
+                  "detail": "Connection Timeout"
+                }
+              }
+            ],
+            "response_times": [
+              {
+                "datetime": 1794766500,
+                "value": 388
+              },
+              {
+                "datetime": 1794764700,
+                "value": 435
+              },
+              {
+                "datetime": 1794762900,
+                "value": 479
+              },
+              {
+                "datetime": 1794761100,
+                "value": 477
+              },
+              {
+                "datetime": 1794759300,
+                "value": 506
+              },
+              {
+                "datetime": 1794757500,
+                "value": 485
+              },
+              {
+                "datetime": 1794755700,
+                "value": 492
+              },
+              {
+                "datetime": 1794753900,
+                "value": 489
+              },
+              {
+                "datetime": 1794752100,
+                "value": 440
+              },
+              {
+                "datetime": 1794750300,
+                "value": 425
+              },
+              {
+                "datetime": 1794748500,
+                "value": 370
+              },
+              {
+                "datetime": 1794746700,
+                "value": 355
+              },
+              {
+                "datetime": 1794744900,
+                "value": 346
+              },
+              {
+                "datetime": 1794743100,
+                "value": 306
+              },
+              {
+                "datetime": 1794741300,
+                "value": 314
+              },
+              {
+                "datetime": 1794739500,
+                "value": 295
+              },
+              {
+                "datetime": 1794737700,
+                "value": 325
+              },
+              {
+                "datetime": 1794735900,
+                "value": 363
+              },
+              {
+                "datetime": 1794734100,
+                "value": 369
+              },
+              {
+                "datetime": 1794732300,
+                "value": 416
+              },
+              {
+                "datetime": 1794730500,
+                "value": 424
+              },
+              {
+                "datetime": 1794728700,
+                "value": 467
+              },
+              {
+                "datetime": 1794726900,
+                "value": 503
+              },
+              {
+                "datetime": 1794725100,
+                "value": 491
+              },
+              {
+                "datetime": 1794723300,
+                "value": 507
+              },
+              {
+                "datetime": 1794721500,
+                "value": 474
+              },
+              {
+                "datetime": 1794719700,
+                "value": 470
+              },
+              {
+                "datetime": 1794717900,
+                "value": 459
+              },
+              {
+                "datetime": 1794716100,
+                "value": 405
+              },
+              {
+                "datetime": 1794714300,
+                "value": 388
+              },
+              {
+                "datetime": 1794712500,
+                "value": 335
+              },
+              {
+                "datetime": 1794710700,
+                "value": 327
+              },
+              {
+                "datetime": 1794708900,
+                "value": 327
+              },
+              {
+                "datetime": 1794707100,
+                "value": 299
+              },
+              {
+                "datetime": 1794705300,
+                "value": 320
+              },
+              {
+                "datetime": 1794703500,
+                "value": 312
+              },
+              {
+                "datetime": 1794701700,
+                "value": 351
+              },
+              {
+                "datetime": 1794699900,
+                "value": 397
+              },
+              {
+                "datetime": 1794698100,
+                "value": 405
+              },
+              {
+                "datetime": 1794696300,
+                "value": 452
+              },
+              {
+                "datetime": 1794694500,
+                "value": 455
+              },
+              {
+                "datetime": 1794692700,
+                "value": 490
+              },
+              {
+                "datetime": 1794690900,
+                "value": 515
+              },
+              {
+                "datetime": 1794689100,
+                "value": 491
+              },
+              {
+                "datetime": 1794687300,
+                "value": 495
+              },
+              {
+                "datetime": 1794685500,
+                "value": 451
+              },
+              {
+                "datetime": 1794683700,
+                "value": 439
+              },
+              {
+                "datetime": 1794681900,
+                "value": 423
+              }
+            ],
+            "average_response_time": "388.000"
+          },
+          {
+            "id": 777749811,
+            "friendly_name": "Mail server",
+            "url": "mail.example.com",
+            "type": 4,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 2,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0,
+            "custom_uptime_ratio": "100.000-100.000-100.000",
+            "logs": [
+              {
+                "id": 7,
+                "type": 98,
+                "datetime": 1789582500,
+                "duration": 5184000,
+                "reason": {
+                  "code": "",
+                  "detail": "Started"
+                }
+              }
+            ],
+            "response_times": [
+              {
+                "datetime": 1794766500,
+                "value": 41
+              },
+              {
+                "datetime": 1794764700,
+                "value": 46
+              },
+              {
+                "datetime": 1794762900,
+                "value": 51
+              },
+              {
+                "datetime": 1794761100,
+                "value": 50
+              },
+              {
+                "datetime": 1794759300,
+                "value": 53
+              },
+              {
+                "datetime": 1794757500,
+                "value": 51
+              },
+              {
+                "datetime": 1794755700,
+                "value": 52
+              },
+              {
+                "datetime": 1794753900,
+                "value": 52
+              },
+              {
+                "datetime": 1794752100,
+                "value": 47
+              },
+              {
+                "datetime": 1794750300,
+                "value": 45
+              },
+              {
+                "datetime": 1794748500,
+                "value": 39
+              },
+              {
+                "datetime": 1794746700,
+                "value": 38
+              },
+              {
+                "datetime": 1794744900,
+                "value": 37
+              },
+              {
+                "datetime": 1794743100,
+                "value": 32
+              },
+              {
+                "datetime": 1794741300,
+                "value": 33
+              },
+              {
+                "datetime": 1794739500,
+                "value": 31
+              },
+              {
+                "datetime": 1794737700,
+                "value": 34
+              },
+              {
+                "datetime": 1794735900,
+                "value": 38
+              },
+              {
+                "datetime": 1794734100,
+                "value": 39
+              },
+              {
+                "datetime": 1794732300,
+                "value": 44
+              },
+              {
+                "datetime": 1794730500,
+                "value": 45
+              },
+              {
+                "datetime": 1794728700,
+                "value": 49
+              },
+              {
+                "datetime": 1794726900,
+                "value": 53
+              },
+              {
+                "datetime": 1794725100,
+                "value": 52
+              },
+              {
+                "datetime": 1794723300,
+                "value": 54
+              },
+              {
+                "datetime": 1794721500,
+                "value": 50
+              },
+              {
+                "datetime": 1794719700,
+                "value": 50
+              },
+              {
+                "datetime": 1794717900,
+                "value": 49
+              },
+              {
+                "datetime": 1794716100,
+                "value": 43
+              },
+              {
+                "datetime": 1794714300,
+                "value": 41
+              },
+              {
+                "datetime": 1794712500,
+                "value": 35
+              },
+              {
+                "datetime": 1794710700,
+                "value": 35
+              },
+              {
+                "datetime": 1794708900,
+                "value": 35
+              },
+              {
+                "datetime": 1794707100,
+                "value": 32
+              },
+              {
+                "datetime": 1794705300,
+                "value": 34
+              },
+              {
+                "datetime": 1794703500,
+                "value": 33
+              },
+              {
+                "datetime": 1794701700,
+                "value": 37
+              },
+              {
+                "datetime": 1794699900,
+                "value": 42
+              },
+              {
+                "datetime": 1794698100,
+                "value": 43
+              },
+              {
+                "datetime": 1794696300,
+                "value": 48
+              },
+              {
+                "datetime": 1794694500,
+                "value": 48
+              },
+              {
+                "datetime": 1794692700,
+                "value": 52
+              },
+              {
+                "datetime": 1794690900,
+                "value": 54
+              },
+              {
+                "datetime": 1794689100,
+                "value": 52
+              },
+              {
+                "datetime": 1794687300,
+                "value": 52
+              },
+              {
+                "datetime": 1794685500,
+                "value": 48
+              },
+              {
+                "datetime": 1794683700,
+                "value": 46
+              },
+              {
+                "datetime": 1794681900,
+                "value": 45
+              }
+            ],
+            "average_response_time": "41.000"
+          },
+          {
+            "id": 777749812,
+            "friendly_name": "Staging",
+            "url": "https://staging.example.com/",
+            "type": 1,
+            "sub_type": "",
+            "keyword_type": "",
+            "keyword_case_type": "",
+            "keyword_value": "",
+            "http_username": "",
+            "http_password": "",
+            "port": "",
+            "interval": 300,
+            "status": 0,
+            "create_datetime": 1762565497,
+            "monitor_group": 0,
+            "is_group_main": 0,
+            "custom_uptime_ratio": "0.000-35.120-71.204",
+            "logs": [
+              {
+                "id": 8,
+                "type": 99,
+                "datetime": 1794420900,
+                "duration": 345600,
+                "reason": {
+                  "code": "",
+                  "detail": "Paused"
+                }
+              }
+            ],
+            "response_times": [],
+            "average_response_time": "0.000"
+          }
+        ]
+      }
+    }
+  ]
+}

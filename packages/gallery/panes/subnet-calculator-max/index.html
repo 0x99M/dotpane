@@ -1,0 +1,77 @@
+<div class="pane">
+  <header>
+    <div class="tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" data-tab="info">Info</button>
+      <button type="button" role="tab" data-tab="split">Split</button>
+      <button type="button" role="tab" data-tab="lists">Lists</button>
+    </div>
+    <p id="sum" class="sum" aria-live="polite"></p>
+  </header>
+  <section data-panel="info" class="panel">
+    <input
+      id="cidr"
+      class="cidr"
+      spellcheck="false"
+      autocomplete="off"
+      aria-label="IPv4 or IPv6 address and prefix"
+      placeholder="10.0.0.0/16 or 2001:db8::/48"
+    />
+    <div class="slide">
+      <input id="prefix" type="range" min="0" max="32" value="16" aria-label="Prefix length" />
+      <output id="plen" for="prefix">/16</output>
+    </div>
+    <dl id="facts" class="facts"></dl>
+    <div role="group" id="bits" class="bits" aria-label="Address bits, network part marked"></div>
+  </section>
+  <section data-panel="split" class="panel">
+    <div class="bar">
+      <input
+        id="base"
+        class="cidr grow"
+        spellcheck="false"
+        autocomplete="off"
+        aria-label="Network to split"
+        placeholder="10.0.0.0/16"
+      />
+      <label class="field">into /<input id="sub" type="number" min="0" max="128" /></label>
+      <label class="field">or hosts each <input id="need" type="number" min="1" /></label>
+      <button id="copy-split" type="button" class="quiet">Copy CSV</button>
+    </div>
+    <p id="split-note" class="note"></p>
+    <div class="wrap">
+      <table id="split-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Subnet</th>
+            <th>Hosts from</th>
+            <th>to</th>
+            <th>Broadcast</th>
+          </tr>
+        </thead>
+        <tbody id="split-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section data-panel="lists" class="panel">
+    <div class="cols">
+      <textarea
+        id="list"
+        spellcheck="false"
+        aria-label="Networks, one per line, with an optional name"
+        placeholder="10.0.0.0/16 main"
+      ></textarea>
+      <div class="side">
+        <input
+          id="find"
+          class="cidr"
+          spellcheck="false"
+          autocomplete="off"
+          aria-label="Find an address"
+          placeholder="Find an address, like 10.0.1.200"
+        />
+        <div id="report" class="report"></div>
+      </div>
+    </div>
+  </section>
+</div>

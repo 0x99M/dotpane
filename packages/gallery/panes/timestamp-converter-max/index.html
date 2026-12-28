@@ -1,0 +1,85 @@
+<div class="pane">
+  <div class="tabs" role="tablist" aria-label="Tool">
+    <button type="button" role="tab" data-tab="convert">Convert</button>
+    <button type="button" role="tab" data-tab="batch">Batch</button>
+    <button type="button" role="tab" data-tab="duration">Duration</button>
+  </div>
+
+  <section data-panel="convert" class="panel">
+    <form class="bar" id="convert-form">
+      <input
+        id="input"
+        type="text"
+        spellcheck="false"
+        autocomplete="off"
+        placeholder="1763290000 or 2026-11-16 09:30"
+        aria-label="Timestamp or date"
+      />
+      <button id="now" type="button" class="primary">Now</button>
+    </form>
+    <p id="note" class="note" aria-live="polite"></p>
+    <div class="cols">
+      <div>
+        <h3>Formats</h3>
+        <dl id="rows" class="rows"></dl>
+      </div>
+      <div>
+        <h3>
+          Calendar in
+          <select id="cal-zone" aria-label="Time zone for the calendar"></select>
+        </h3>
+        <dl id="cal" class="rows"></dl>
+      </div>
+    </div>
+    <h3>Time zones</h3>
+    <ul id="zones" class="zones"></ul>
+  </section>
+
+  <section data-panel="batch" class="panel">
+    <div class="bar">
+      <label class="inline"
+        >Show in
+        <select id="batch-zone" aria-label="Time zone for the table"></select
+      ></label>
+      <span id="batch-note" class="note grow" aria-live="polite"></span>
+      <button id="csv" type="button" class="quiet">Copy CSV</button>
+    </div>
+    <div class="split">
+      <textarea
+        id="batch"
+        spellcheck="false"
+        placeholder="One timestamp or date a line"
+        aria-label="Timestamps, one a line"
+      ></textarea>
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Input</th>
+              <th>Unix seconds</th>
+              <th>ISO 8601 (UTC)</th>
+              <th id="batch-head">Zone</th>
+            </tr>
+          </thead>
+          <tbody id="batch-out"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section data-panel="duration" class="panel">
+    <div class="pair">
+      <label for="from">From</label>
+      <input id="from" type="text" spellcheck="false" autocomplete="off" placeholder="Now" />
+      <button type="button" class="quiet" data-now="from">Now</button>
+    </div>
+    <div class="pair">
+      <label for="to">To</label>
+      <input id="to" type="text" spellcheck="false" autocomplete="off" placeholder="Now" />
+      <button type="button" class="quiet" data-now="to">Now</button>
+    </div>
+    <p id="dur-note" class="note" aria-live="polite"></p>
+    <p id="dur-main" class="big"></p>
+    <dl id="dur" class="stats"></dl>
+  </section>
+</div>

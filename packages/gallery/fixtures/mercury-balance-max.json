@@ -1,0 +1,167 @@
+{
+  "responses": [
+    {
+      "match": ["api.mercury.com/api/v1/account/4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f/transactions"],
+      "json": {
+        "total": 4,
+        "transactions": [
+          {
+            "id": "00000000-0000-0000-0000-000000000011",
+            "accountId": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "amount": -42.5,
+            "createdAt": "__AGO_5h__",
+            "postedAt": null,
+            "estimatedDeliveryDate": "__AGO_5h__",
+            "failedAt": null,
+            "status": "pending",
+            "kind": "debitCardTransaction",
+            "counterpartyId": "00000000-0000-0000-0000-000000000003",
+            "counterpartyName": "Example Software",
+            "counterpartyNickname": null,
+            "bankDescription": "EXAMPLE SOFTWARE",
+            "externalMemo": null,
+            "note": null,
+            "dashboardLink": "https://app.mercury.com/transactions/00000000-0000-0000-0000-000000000011",
+            "reasonForFailure": null,
+            "mercuryCategory": "Software",
+            "attachments": []
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000012",
+            "accountId": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "amount": 48000,
+            "createdAt": "__AGO_6d__",
+            "postedAt": "__AGO_6d__",
+            "estimatedDeliveryDate": "__AGO_6d__",
+            "failedAt": null,
+            "status": "sent",
+            "kind": "externalTransfer",
+            "counterpartyId": "00000000-0000-0000-0000-000000000004",
+            "counterpartyName": "Example Customer LLC",
+            "counterpartyNickname": null,
+            "bankDescription": "ACH CREDIT EXAMPLE CUSTOMER",
+            "externalMemo": "Invoice 1042",
+            "note": null,
+            "dashboardLink": "https://app.mercury.com/transactions/00000000-0000-0000-0000-000000000012",
+            "reasonForFailure": null,
+            "mercuryCategory": null,
+            "attachments": []
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000013",
+            "accountId": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "amount": -61250,
+            "createdAt": "__AGO_12d__",
+            "postedAt": "__AGO_12d__",
+            "estimatedDeliveryDate": "__AGO_12d__",
+            "failedAt": null,
+            "status": "sent",
+            "kind": "outgoingPayment",
+            "counterpartyId": "00000000-0000-0000-0000-000000000005",
+            "counterpartyName": "Example Payroll Inc",
+            "counterpartyNickname": "Payroll",
+            "bankDescription": "PAYROLL",
+            "externalMemo": null,
+            "note": "November payroll",
+            "dashboardLink": "https://app.mercury.com/transactions/00000000-0000-0000-0000-000000000013",
+            "reasonForFailure": null,
+            "mercuryCategory": "Payroll",
+            "attachments": []
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000014",
+            "accountId": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "amount": -8400,
+            "createdAt": "__AGO_20d__",
+            "postedAt": "__AGO_20d__",
+            "estimatedDeliveryDate": "__AGO_20d__",
+            "failedAt": null,
+            "status": "sent",
+            "kind": "outgoingPayment",
+            "counterpartyId": "00000000-0000-0000-0000-000000000006",
+            "counterpartyName": "Example Properties",
+            "counterpartyNickname": null,
+            "bankDescription": "OFFICE RENT",
+            "externalMemo": null,
+            "note": null,
+            "dashboardLink": "https://app.mercury.com/transactions/00000000-0000-0000-0000-000000000014",
+            "reasonForFailure": null,
+            "mercuryCategory": "Rent",
+            "attachments": []
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.mercury.com/api/v1/account/7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d/transactions"],
+      "json": {
+        "total": 1,
+        "transactions": [
+          {
+            "id": "00000000-0000-0000-0000-000000000021",
+            "accountId": "7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d",
+            "amount": 3920.55,
+            "createdAt": "__AGO_16d__",
+            "postedAt": "__AGO_16d__",
+            "estimatedDeliveryDate": "__AGO_16d__",
+            "failedAt": null,
+            "status": "sent",
+            "kind": "treasuryTransfer",
+            "counterpartyId": null,
+            "counterpartyName": "Interest",
+            "counterpartyNickname": null,
+            "bankDescription": "INTEREST PAYMENT",
+            "externalMemo": null,
+            "note": null,
+            "dashboardLink": "https://app.mercury.com/transactions/00000000-0000-0000-0000-000000000021",
+            "reasonForFailure": null,
+            "mercuryCategory": null,
+            "attachments": []
+          }
+        ]
+      }
+    },
+    {
+      "match": ["api.mercury.com/api/v1/accounts"],
+      "json": {
+        "accounts": [
+          {
+            "id": "4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f",
+            "accountNumber": "202212345678",
+            "routingNumber": "091311229",
+            "name": "Mercury Checking ••5678",
+            "nickname": "Operating",
+            "status": "active",
+            "type": "mercury",
+            "createdAt": "2023-02-14T16:20:11Z",
+            "availableBalance": 248310.42,
+            "currentBalance": 251090.42,
+            "kind": "checking",
+            "canSendRealTimePayments": true,
+            "canReceiveTransactions": true,
+            "legalBusinessName": "Example Labs, Inc.",
+            "dashboardLink": "https://app.mercury.com/accounts/4f0c2b9e-6a1d-4b7e-9c3f-1a2b3c4d5e6f"
+          },
+          {
+            "id": "7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d",
+            "accountNumber": "202287654321",
+            "routingNumber": "091311229",
+            "name": "Mercury Savings ••4321",
+            "nickname": null,
+            "status": "active",
+            "type": "mercury",
+            "createdAt": "2023-02-14T16:22:40Z",
+            "availableBalance": 1200000,
+            "currentBalance": 1200000,
+            "kind": "savings",
+            "canSendRealTimePayments": false,
+            "canReceiveTransactions": true,
+            "legalBusinessName": "Example Labs, Inc.",
+            "dashboardLink": "https://app.mercury.com/accounts/7a8b9c0d-1e2f-4a3b-8c4d-5e6f7a8b9c0d"
+          }
+        ],
+        "page": { "nextPage": null, "previousPage": null }
+      }
+    }
+  ]
+}

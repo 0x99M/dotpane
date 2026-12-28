@@ -1,0 +1,15 @@
+<div class="pane">
+  <form id="form">
+    <label class="sr" for="dname">Counter</label>
+    <input id="dname" name="name" maxlength="60" autocomplete="off" placeholder="Days since…" />
+    <label for="dstart">from</label>
+    <input id="dstart" name="start" type="date" />
+    <button type="submit">Add counter</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <div class="body">
+    <div id="grid" class="grid" data-dash-private></div>
+    <section id="detail" class="detail" data-dash-private aria-label="History" hidden></section>
+  </div>
+  <p id="empty" hidden>No counters yet. Name one above; leave the date empty to start today.</p>
+</div>

@@ -1,0 +1,13 @@
+{
+  "name": "Newsletter audience",
+  "description": "Your Buttondown newsletter: subscriber count, sign-ups in the last 30 days, and how your last email did.",
+  "size": { "default": [3, 4], "min": [3, 3] },
+  "secrets": {
+    "BUTTONDOWN_KEY": {
+      "label": "Buttondown API key",
+      "hosts": ["api.buttondown.com"],
+      "required": true
+    }
+  },
+  "network": ["api.buttondown.com"]
+}

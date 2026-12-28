@@ -1,0 +1,23 @@
+<div class="pane">
+  <header>
+    <span class="stat"><b id="wpm">0</b> WPM</span>
+    <span class="stat"><b id="acc">100%</b> accuracy</span>
+    <span class="stat"><b id="time">0.0</b> s</span>
+    <span id="best" class="best">No best yet</span>
+  </header>
+  <p id="text" class="text"></p>
+  <input
+    id="type"
+    type="text"
+    autocomplete="off"
+    autocapitalize="off"
+    spellcheck="false"
+    aria-label="Type the text here"
+    aria-describedby="text"
+    placeholder="Start typing to begin"
+  />
+  <div class="bar">
+    <span id="msg" class="msg" aria-live="polite">The timer starts at your first key.</span>
+    <button id="restart" type="button" class="quiet">New text</button>
+  </div>
+</div>

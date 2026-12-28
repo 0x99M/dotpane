@@ -1,0 +1,27 @@
+{
+  "order": 4815,
+  "plan": "max",
+  "extends": "solana-wallet",
+  "summary": "Up to three Solana wallets added up, with an allocation bar and each wallet's recent activity.",
+  "note": "Helius’s Wallet API is in beta and may change. Each call uses 100 of your Helius credits.",
+  "tags": ["solana", "crypto", "wallet", "helius", "blockchain", "portfolio", "tokens"],
+  "refresh": "Every 30 minutes",
+  "steps": [
+    {
+      "head": "Ask.",
+      "text": "Every 30 minutes the pane asks the Helius Wallet API for each wallet's balances, one after the other, with your free Helius key as a placeholder the server fills in."
+    },
+    {
+      "head": "Add up.",
+      "text": "Holdings of the same token are merged across wallets. The bar shows the four biggest holdings and the rest; pick a wallet to see only its holdings."
+    },
+    {
+      "head": "Activity.",
+      "text": "Only while the Activity view is open, the pane also asks for the picked wallet's 20 latest transactions: what came in and went out, the fee, and failures."
+    },
+    {
+      "head": "Credits.",
+      "text": "Each call uses 100 Helius credits. Three wallets with Activity open all month stay under 600,000 of the free plan's 1M credits."
+    }
+  ]
+}
